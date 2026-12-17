@@ -1,6 +1,7 @@
 import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { detik, gayaBadan, gayaMerek, gradasiNavy, warna, zonaAman } from "../brand";
 import { AreaAman } from "./AreaAman";
+import { AksenSapuan } from "./Latar";
 import { maju, pegas } from "./gerak";
 import { TombolChatWA } from "./TombolChatWA";
 
@@ -62,7 +63,9 @@ export const OutroKelolify: React.FC = () => {
           background: gradasiNavy,
           transform: `translateY(${(1 - band) * 100}%)`,
         }}
-      />
+      >
+        <AksenSapuan />
+      </AbsoluteFill>
       {/* Isi di TENGAH layar (540, 960), bukan di tengah zona aman yang miring ke kiri-atas:
           tepi kiri-kanan sama 120 px, atas-bawah sama 220 px. Isi setinggi ±970 px, jadi
           ujung bawahnya (±1445) tetap di atas batas aman bawah 1500. */}

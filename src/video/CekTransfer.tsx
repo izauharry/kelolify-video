@@ -79,9 +79,9 @@ const BarisTagihan: React.FC<{ nomor: string; nama: string; total: number; mulai
 };
 
 const Hook: React.FC = () => (
-  <Latar varian="mailer">
+  <Latar varian="navy">
     <AreaAman style={{ display: "flex", alignItems: "center" }}>
-      <TeksHook baris={["Masih cek", "mutasi", "satu-satu?"]} stabilo="satu-satu?" ukuran={160} jeda={5} mulai={-6} />
+      <TeksHook baris={["Masih cek", "mutasi", "satu-satu?"]} stabilo="satu-satu?" ukuran={160} jeda={5} mulai={-6} gelap />
     </AreaAman>
   </Latar>
 );
@@ -90,13 +90,13 @@ const Masalah: React.FC = () => {
   const frame = useCurrentFrame();
   const kertas = pegas(frame, 62, 200);
   return (
-    <Latar varian="mailer">
+    <Latar varian="navy">
       <AreaAman style={{ display: "flex", flexDirection: "column", gap: 34 }}>
         <TeksHook
           baris={["Tiap transfer, Anda", "cocokkan sendiri."]}
           ukuran={76}
           jeda={3}
-          warnaTeks={warna.tinta}
+          gelap
         />
         <div style={{ display: "flex", flexDirection: "column", gap: 26, marginTop: 16 }}>
           <GelembungChat nama="Rina" pesan="Kak, DP sudah aku transfer ya" jam="09.02" mulai={14} miring={-1} />
@@ -158,7 +158,7 @@ const Solusi: React.FC = () => {
   const hp = pegas(frame, T.hp, 120);
   const label = pegas(frame, T.label, 200);
   return (
-    <Latar varian="mailer">
+    <Latar varian="navy">
       {/* HP menjorok keluar bawah frame: bagian bawahnya cukup jadi latar. */}
       <AbsoluteFill style={{ alignItems: "center" }}>
         <div
@@ -218,7 +218,7 @@ const Solusi: React.FC = () => {
         </div>
       </AbsoluteFill>
       <AreaAman>
-        <TeksHook baris={["Biar Kelolify", "yang cek."]} stabilo="Kelolify" ukuran={100} jeda={4} />
+        <TeksHook baris={["Biar Kelolify", "yang cek."]} stabilo="Kelolify" ukuran={100} jeda={4} gelap />
         <div
           style={{
             position: "absolute",

@@ -50,7 +50,8 @@ lewat percakapan/berkas project.
 
 ## Visual — arah "Label & Stempel" (sama dengan situs kelolify.com)
 - Warna hanya dari `src/brand/warna.ts`. Navy `#27228F` = tinta stempel: judul besar, stempel, tombol
-  utama, adegan penutup. Abu `mailer` = latar bawaan. Stabilo `#FFE400` = sapuan di kata penting,
+  utama. **Latar adegan = hero navy** (`<Latar varian="navy">`: gradasi navy → navy gelap + sapuan aksen
+  diagonal samar, pemilik 17 Des 2026) dengan judul putih; abu `mailer`/putih untuk adegan dokumen besar. Stabilo `#FFE400` = sapuan di kata penting,
   **satu sapuan per adegan**. Teks badan `tinta` #222126; teks sekunder = tinta berpudar, bukan abu.
 - Font (`src/brand/font.ts`): **Plus Jakarta Sans** Bold (`gayaMerek`) untuk slogan merek di outro, huruf besar di
   awal kata (pilihan pemilik 17 Des 2026); **Plus Jakarta Sans** ExtraBold (`gayaJudul`) untuk judul adegan & hook; **Archivo** `gayaPadat` hanya untuk
@@ -61,7 +62,7 @@ lewat percakapan/berkas project.
 - Dokumen = kertas (`<Kertas>`, sudut 4px, bayangan ber-offset), bukan kartu mengambang.
 - **Dilarang:** kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji. Gradasi hanya untuk latar
   hero navy (`gradasiNavy`, navy → navy gelap; pemilik 17 Des 2026), bukan di abu, kertas, atau teks.
-- Band navy penuh hanya di adegan penutup.
+- Stabilo di atas navy = blok kuning setinggi huruf dengan teks gelap (`gelap` di `TeksHook`/`Stabilo`).
 - **Tombol WhatsApp: teks gelap di atas hijau** (putih di atas #25D366 kontrasnya ±2:1). Ikon chat umum,
   bukan logo WhatsApp.
 - Logo hanya dari berkas asli (`public/brand/`, `<Logo>`). Jangan menggambar ulang huruf K.
