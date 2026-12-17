@@ -11,7 +11,7 @@ export * from "./Latar";
 export * from "./Logo";
 export * from "./NotifikasiHP";
 export * from "./Penghitung";
-export * from "./PenutupCTA";
+export * from "./OutroKelolify";
 export * from "./Stabilo";
 export * from "./Stempel";
 export * from "./TeksHook";

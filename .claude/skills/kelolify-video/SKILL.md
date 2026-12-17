@@ -25,7 +25,7 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
   Pembagian font (putusan pemilik 17 Des 2026): **Plus Jakarta Sans ExtraBold (`gayaJudul`) untuk judul
   adegan, hook, dan judul tutorial**; Plus Jakarta Sans Bold untuk slogan (huruf besar di awal kata); Inter
   untuk sub judul, deskripsi, angka, tombol, subtitle; Archivo padat hanya untuk label dan stempel.
-  Komponen tutorial mengambil judul dari `gayaJudulTutorial` (`src/komponen/tutorial/gaya.ts`).
+  Komponen tutorial mengambil judul dari `gayaJudulTutorial` (= `gayaJudul`, `src/komponen/tutorial/gaya.ts`).
 - **Warna hanya dari `src/brand/warna.ts`.** Contoh warna sorot di `remotion-captions` (hijau) diganti
   stabilo `#FFE400` di belakang kata, teks tetap tinta `#222126`.
 - **Gradasi hanya navy hero** (`gradasiNavy` di `src/brand/warna.ts`, lewat `<Latar varian="navy">`):

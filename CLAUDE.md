@@ -50,30 +50,35 @@ lewat percakapan/berkas project.
 - **Hook di 3 detik pertama**, ≤ 6 kata, berupa masalah yang dikenali pemilik toko dari mejanya sendiri
   ("Masih cek mutasi satu-satu?"). **Frame pertama sudah berisi teks**: frame 0 jadi kesan pertama di feed.
 - Susunan: hook → masalah → solusi Kelolify (layar bergerak) → **ajakan**.
-- **Ajakan selalu ke WhatsApp** (kampanye iklan klik-ke-WhatsApp): `<PenutupCTA>` dengan tombol
+- **Ajakan selalu ke WhatsApp** (kampanye iklan klik-ke-WhatsApp): **`<SisipOutro>`** (outro merek yang sama di semua video, `src/komponen/OutroKelolify.tsx`) dengan tombol
   "Chat WA untuk demo gratis" dan `kelolify.com`, tahan ≥ 3 detik. Nomor WA dipasang di tombol iklan, bukan
   di video.
 - **Zona aman:** teks dan tombol di dalam `<AreaAman>` (atas 220, bawah 420, kiri 60, kanan 120 px). Latar
   dan HP boleh sampai tepi. UI aplikasi berubah-ubah: tetap cek pratinjau di TikTok/IG sebelum tayang.
 - Semua kalimat inti tampil sebagai teks di layar: banyak orang menonton tanpa suara.
-- Video dirender tanpa audio; musik dan suara ditambah di CapCut (atau `public/musik/`, `public/suara/`).
+- Video promosi dirender tanpa musik; musik dan suara ditambah di CapCut (atau `public/musik/`, `public/suara/`).
+  Serial tutorial membawa musik bawaan `MUSIK_BAWAAN` (Happy Home, Mixkit; pilihan pemilik 17 Des 2026).
+  Kecuali **sonic logo** (`public/suara/sonic-logo.mp3`) yang sudah tertanam di outro.
 
 ## Visual — arah "Label & Stempel" (sama dengan situs kelolify.com)
 - Warna hanya dari `src/brand/warna.ts`. Navy `#27228F` = tinta stempel: judul besar, stempel, tombol
-  utama, adegan penutup. Abu `mailer` = latar bawaan. Stabilo `#FFE400` = sapuan di kata penting,
+  utama. **Latar adegan = hero navy** (`<Latar varian="navy">`: gradasi navy → navy gelap + sapuan aksen
+  diagonal samar, pemilik 17 Des 2026) dengan judul putih; abu `mailer`/putih untuk adegan dokumen besar. Stabilo `#FFE400` = sapuan di kata penting,
   **satu sapuan per adegan**. Teks badan `tinta` #222126; teks sekunder = tinta berpudar, bukan abu.
-- Font hanya **Archivo** (`src/brand/font.ts`): `gayaPadat` untuk judul/label/stempel, `gayaBadan` untuk isi.
+- Font (`src/brand/font.ts`): **Plus Jakarta Sans** Bold (`gayaMerek`) untuk slogan merek di outro, huruf besar di
+  awal kata (pilihan pemilik 17 Des 2026); **Plus Jakarta Sans** ExtraBold (`gayaJudul`) untuk judul adegan & hook; **Archivo** `gayaPadat` hanya untuk
+  label/stempel;
+  **Inter** (`gayaSemiPadat` sub judul/angka/tombol, `gayaBadan` deskripsi) sebagai font sekunder (pemilik 17 Des 2026).
 - **Stempel hanya untuk status yang memang informasinya** (Lunas, Siap kirim, Siap cetak, Gratis coba).
   Gerak khasnya: stempel mendarat dari 1,9× ke ukurannya, sekali.
 - Dokumen = kertas (`<Kertas>`, sudut 4px, bayangan ber-offset), bukan kartu mengambang.
-- **Gradasi hanya navy hero** (`gradasiNavy` di `src/brand/warna.ts`, lewat `<Latar varian="navy">`, sama dengan outro):
-  navy → navy gelap, putusan pemilik 17 Des 2026 supaya tidak flat. Varian navy membawa `AksenSapuan` (tiga sapuan
-  diagonal samar). Serial tutorial memakainya di semua adegan; teks di atasnya putih, kata sorot = blok stabilo bertinta gelap
-  (`<Stabilo gelap>`). Tanpa gradasi warna-warni atau di teks.
+- **Dilarang:** kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji.
+- **Gradasi hanya latar hero navy** (`gradasiNavy`, navy → navy gelap, lewat `<Latar varian="navy">`; pemilik 17 Des
+  2026), bukan di abu, kertas, atau teks. Varian navy membawa `AksenSapuan` (tiga sapuan diagonal samar). Serial
+  tutorial memakainya di semua adegan. Teks di atas navy putih.
+- Stabilo di atas navy = blok kuning setinggi huruf dengan teks gelap (`gelap` di `TeksHook`/`Stabilo`).
 - **Mockup HP berdimensi** (`<LayarHP>`): rim logam, tombol samping, bayangan berlapis, pantulan kaca samar; di
   tutorial HP masuk sedikit miring lalu tegak (masukan pemilik 17 Des 2026: "terlalu flat"). Jangan diganti bingkai datar.
-- **Dilarang:** kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji.
-- Video promosi: band navy penuh hanya di adegan penutup (serial tutorial: `<Latar varian="navy">` di semua adegan).
 - **Tombol WhatsApp: teks gelap di atas hijau** (putih di atas #25D366 kontrasnya ±2:1). Ikon chat umum,
   bukan logo WhatsApp.
 - Logo hanya dari berkas asli (`public/brand/`, `<Logo>`). Jangan menggambar ulang huruf K.
@@ -110,7 +115,7 @@ naskah/            naskah per video (+ templat di README.md)
 src/brand/         warna, font, format & zona aman (satu sumber untuk semua video)
 src/komponen/      potongan siap pakai: Latar, AreaAman, TeksHook, Stabilo, Stempel, Kertas, LayarHP,
                    NotifikasiHP, GelembungChat, KartuTagihan, LabelKeterangan, Penghitung, TombolChatWA,
-                   Logo, PenutupCTA, ikon, pembantu gerak & rupiah
+                   Logo, OutroKelolify, ikon, pembantu gerak & rupiah
 src/video/         satu berkas per video
 src/Root.tsx       daftar komposisi (id = nama video untuk perintah render)
 public/brand/      logo asli + turunannya (scripts/salin-brand.py dari repo Kelolify)

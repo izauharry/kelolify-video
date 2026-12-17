@@ -1,5 +1,6 @@
 import { Composition, Still } from "remotion";
 import { FPS, FPS_TUTORIAL, LEBAR, TINGGI } from "./brand";
+import { DURASI_OUTRO, OutroMandiri } from "./komponen";
 import { CekTransfer, DURASI_CEK_TRANSFER } from "./video/CekTransfer";
 import { EPISODE } from "./video/tutorial/daftar";
 import { durasiEpisode } from "./video/tutorial/episode";
@@ -12,6 +13,15 @@ import { SampulTutorial } from "./video/tutorial/Sampul";
  */
 export const RemotionRoot: React.FC = () => (
   <>
+    {/* Outro merek yang sama di akhir semua video. Bisa dirender sendiri untuk CapCut. */}
+    <Composition
+      id="OutroKelolify"
+      component={OutroMandiri}
+      durationInFrames={DURASI_OUTRO}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
     <Composition
       id="CekTransfer"
       component={CekTransfer}
