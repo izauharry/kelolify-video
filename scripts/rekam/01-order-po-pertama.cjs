@@ -96,24 +96,31 @@ const BURAM = `
     if (REHEARSE) console.log('  narasi', (lama / 1000).toFixed(1), teks);
     if (tunggu) await jeda(lama);
   }
+  // scrollIntoView ikut menggulir wadah bergulir terdekat (isi modal Edit Pesanan), bukan hanya jendela.
+  // Tanpa ini Playwright menggulir sendiri SAAT mengetuk dan kotak ketukan yang tercatat meleset
+  // (17 Des: Simpan & Download Detail Tagihan dikoreksi manual dari video).
   async function gulirKe(el) {
-    await el.evaluate((e, nav) => {
-      const r = e.getBoundingClientRect();
-      const tujuan = window.scrollY + r.top + r.height / 2 - (window.innerHeight - nav) / 2;
-      window.scrollTo({ top: Math.max(0, tujuan), behavior: 'smooth' });
-    }, NAV_BAWAH);
+    await el.evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'smooth' }));
     await jeda(900);
   }
-  async function kotak(el, label) {
+  async function kotak(el, label, cekLayar = true) {
     if (!(await el.isVisible().catch(() => false))) throw new Error(`Tidak terlihat: ${label}`);
-    const b = await el.boundingBox();
+    // Tunggu tata letak diam (gambar dimuat, gulir halus selesai): dua ukuran berturut-turut sama.
+    let b = await el.boundingBox();
+    for (let i = 0; i < 10; i++) {
+      await jeda(150);
+      const c = await el.boundingBox();
+      if (b && c && Math.abs(c.x - b.x) < 1 && Math.abs(c.y - b.y) < 1) break;
+      b = c;
+    }
     if (!b) throw new Error(`Tanpa kotak: ${label}`);
+    if (cekLayar && (b.y < 0 || b.y + b.height > VIEW.height - NAV_BAWAH)) throw new Error(`Di luar layar (akan digulir Playwright saat diketuk): ${label} y=${Math.round(b.y)}`);
     return b;
   }
   async function ketuk(el, label, { tunggu = 1500, gulir = true, zoom } = {}) {
     if (gulir) await gulirKe(el);
     await jeda(600);
-    const b = await kotak(el, label);
+    const b = await kotak(el, label, gulir);
     if (REHEARSE) console.log('OK ketuk', label, Math.round(b.x), Math.round(b.y), Math.round(b.width), Math.round(b.height));
     await jeda(900); // kamera mendekat sebelum ketukan
     data.ketukan.push({ t: detik(), x: b.x, y: b.y, w: b.width, h: b.height, label, ...(zoom ? { zoom } : {}) });
@@ -126,7 +133,7 @@ const BURAM = `
     if (gulir) await gulirKe(daftar[0]);
     await jeda(500);
     const bs = [];
-    for (const el of daftar) bs.push(await kotak(el, label));
+    for (const el of daftar) bs.push(await kotak(el, label, gulir));
     const x = Math.min(...bs.map((b) => b.x)), y = Math.min(...bs.map((b) => b.y));
     const x2 = Math.max(...bs.map((b) => b.x + b.width)), y2 = Math.max(...bs.map((b) => b.y + b.height));
     if (REHEARSE) console.log('OK sorot', label, Math.round(x), Math.round(y), Math.round(x2 - x), Math.round(y2 - y));
@@ -241,8 +248,8 @@ const BURAM = `
       await kalimat('Selama PO masih buka, kamu bisa menambah atau mengurangi pesanan sendiri.', false);
       await ketuk(kartu.getByRole('button', { name: /Edit Pesanan/ }), 'Edit Pesanan', { tunggu: 2000 });
       await ketuk(page.getByRole('button', { name: 'Tambah qty', exact: true }).nth(1), 'Tambah qty Koko Kids Pendek', { tunggu: 1200 });
-      // Simpan ada di kaki modal yang menempel: jangan digulir (menggulir isi modal ke Tambah variasi).
-      await ketuk(tombol('Simpan'), 'Simpan', { gulir: false, tunggu: 1000 });
+      // Simpan ada di ujung isi modal: digulir lewat scrollIntoView supaya kotak ketukan tepat.
+      await ketuk(tombol('Simpan'), 'Simpan', { tunggu: 1000 });
       await page.getByText(/Menyimpan/).first().waitFor({ state: 'hidden', timeout: 30000 }).catch(() => {});
       await jeda(800);
       // Sesudah disimpan daftar dimuat ulang: tunjukkan lagi kartunya, Koko Kids kini 2 pcs.

@@ -30,6 +30,12 @@ export type DataEpisode = {
 /** Musik latar bawaan serial tutorial: "Happy Home" (Mixkit, bebas royalti), pilihan pemilik 17 Des 2026. */
 export const MUSIK_BAWAAN = "musik/mixkit-happy-home.mp3";
 
+/**
+ * Volume musik latar tutorial: SELALU kecil dan rata, tanpa naik-turun mengikuti narasi (putusan pemilik
+ * 18 Des 2026: "jangan buat dinamis suaranya tapi selalu kecil"). Juga berlaku untuk versi tanpa narasi.
+ */
+export const VOLUME_MUSIK_TUTORIAL = 0.06;
+
 /** Takaran waktu tetap (detik) per bagian episode. */
 export const TAKARAN = { judul: 3, ringkasan: 4, penutup: 3.5 } as const;
 

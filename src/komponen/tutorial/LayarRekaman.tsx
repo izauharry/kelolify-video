@@ -128,7 +128,7 @@ export const LayarRekaman: React.FC<{
   blurGerak?: boolean;
 }> = ({ src, data, atas = 330, lebarHP = 700, pusatKamera = { x: 540, y: 880 }, geser = 0, blurGerak = true }) => {
   const frame = useCurrentFrame();
-  const { fps, width } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
   const detik = frame / fps + geser;
   const g = ukuranLayarRekaman(data, lebarHP);
   const kiriHP = (width - lebarHP) / 2;
@@ -141,8 +141,16 @@ export const LayarRekaman: React.FC<{
   const px = ox + kam.fokusX * g.skala;
   const py = oy + kam.fokusY * g.skala;
   // Titik fokus p dipetakan ke p + k·(pusat − p) dengan skala s: translate = (1 − s)·p + k·(pusat − p).
-  const tx = (1 - kam.skala) * px + kam.k * (pusatKamera.x - px);
-  const ty = (1 - kam.skala) * py + kam.k * (pusatKamera.y - py);
+  // Jepit geseran kamera: tombol di tepi layar (ikon keranjang kanan atas, tombol + paling kanan) tidak
+  // boleh menyeret HP keluar bingkai video. HP lebih kecil dari bingkai = tetap utuh di dalam; lebih
+  // besar = tetap menutupi bingkai.
+  const jepitGeser = (t: number, a0: number, a1: number, batas: number) => {
+    const s = kam.skala;
+    const [min, maks] = s * (a1 - a0) <= batas ? [-s * a0, batas - s * a1] : [batas - s * a1, -s * a0];
+    return Math.min(maks, Math.max(min, t));
+  };
+  const tx = jepitGeser((1 - kam.skala) * px + kam.k * (pusatKamera.x - px), kiriHP, kiriHP + lebarHP, width);
+  const ty = jepitGeser((1 - kam.skala) * py + kam.k * (pusatKamera.y - py), atas, atas + g.tinggiHP, height);
 
   const isi = (
     <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${kam.skala})`, transformOrigin: "0 0" }}>
