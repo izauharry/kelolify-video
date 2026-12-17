@@ -17,7 +17,7 @@ node scripts/qa-visual.mjs out/<nomor>-<slug>.mp4 --setiap=6 --jenis=tutorial
 ```
 Container tanpa Chrome Headless Shell: `REMOTION_BROWSER_EXECUTABLE=$(find /opt/pw-browsers -name headless_shell -type f | head -1)`.
 
-Skrip memeriksa format (1080×1920, H.264, yuv420p; promosi 30 fps 15–30 dtk, tutorial 60 fps ≤ 150 dtk)
+Skrip memeriksa format (1080×1920, H.264, yuv420p; promosi 30 fps 15–30 dtk, tutorial 60 fps ≤ 300 dtk)
 dan membuat potret berkala + `lembar-kontak.png` di `out/qa/<nama>/` dengan **area di luar zona aman
 diarsir merah**. Exit code ≠ 0 = ada syarat format yang gagal.
 
