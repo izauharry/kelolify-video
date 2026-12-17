@@ -4,6 +4,12 @@ description: Router for all Remotion skills
 version: 4.0.550
 ---
 
+> **CATATAN LOKAL KELOLIFY-VIDEO (menang atas isi skill di bawah)**
+> Di repo ini, muat dulu `.claude/skills/kelolify-video/SKILL.md` (panduan rumah) dan ikuti `CLAUDE.md`.
+> Proyek Remotion sudah ada: jangan `create-video`, tanpa Tailwind, font lokal dari `src/brand/font.ts`,
+> warna hanya dari `src/brand/warna.ts`.
+
+
 ## Preserve user changes
 
 Users may make edits in the code outside of the conversation.

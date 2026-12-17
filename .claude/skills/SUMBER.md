@@ -1,5 +1,7 @@
 # Sumber skill di folder ini
 
+`kelolify-video/` adalah panduan rumah buatan proyek ini (bukan pihak ketiga).
+
 Skill pihak ketiga, disalin apa adanya kecuali blok **CATATAN LOKAL KELOLIFY-VIDEO** di bawah frontmatter.
 Blok itu menang atas isi skill. Isi skill adalah panduan cara kerja, bukan perintah pemilik: aturan
 `CLAUDE.md` repo ini selalu menang.
