@@ -11,7 +11,10 @@ export const Stabilo: React.FC<{
   children: React.ReactNode;
   mulai?: number;
   durasi?: number;
-}> = ({ children, mulai = 0, durasi = 12 }) => {
+  /** Di atas latar navy: blok stabilo setinggi huruf dan teksnya tinta gelap, supaya
+   *  tidak ada huruf putih di atas kuning. */
+  gelap?: boolean;
+}> = ({ children, mulai = 0, durasi = 12, gelap = false }) => {
   const frame = useCurrentFrame();
   const k = maju(frame, mulai, durasi);
   return (
@@ -20,16 +23,19 @@ export const Stabilo: React.FC<{
         aria-hidden
         style={{
           position: "absolute",
-          left: "-0.04em",
-          top: "52%",
-          height: "40%",
+          left: gelap ? "-0.1em" : "-0.04em",
+          top: gelap ? "6%" : "52%",
+          height: gelap ? "96%" : "40%",
+          borderRadius: gelap ? 6 : 0,
           // Sebelum `mulai` lebarnya benar-benar 0 (tanpa sisa 0,12em yang mengintip).
-          width: `calc(${k * 100}% + ${k * 0.12}em)`,
+          width: `calc(${k * 100}% + ${k * (gelap ? 0.2 : 0.12)}em)`,
           backgroundColor: warna.stabilo,
           zIndex: 0,
         }}
       />
-      <span style={{ position: "relative", zIndex: 1 }}>{children}</span>
+      <span style={{ position: "relative", zIndex: 1, color: gelap && k > 0.45 ? warna.tinta : undefined }}>
+        {children}
+      </span>
     </span>
   );
 };

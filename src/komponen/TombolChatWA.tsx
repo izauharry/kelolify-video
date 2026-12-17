@@ -27,7 +27,7 @@ export const TombolChatWA: React.FC<{
         borderRadius: 16,
         padding: `${ukuran * 0.42}px ${ukuran * 0.7}px`,
         ...gayaSemiPadat,
-        fontWeight: 800,
+        fontWeight: 700,
         fontSize: ukuran,
         lineHeight: 1,
         boxShadow: "0 18px 40px -18px rgba(0, 0, 0, 0.45)",

@@ -31,6 +31,10 @@ export const warna = {
   whatsapp: "#25D366",
 } as const;
 
+/** Latar hero navy bergradasi (permintaan pemilik 17 Des 2026: "biar tidak terlihat flat").
+ *  Navy terang di kiri-atas ke navy gelap di kanan-bawah, hanya dua warna merek. */
+export const gradasiNavy = `linear-gradient(165deg, ${warna.navy} 10%, ${warna.navyGelap} 95%)`;
+
 export type NamaWarna = keyof typeof warna;
 
 /** `tinta` dengan opasitas, untuk teks sekunder (bukan abu mati). */

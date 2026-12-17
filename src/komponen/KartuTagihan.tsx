@@ -77,7 +77,7 @@ export const KartuTagihan: React.FC<{
               {sudahLunas ? "Lunas" : "Menunggu transfer"}
             </span>
           </div>
-          <div style={{ ...gayaSemiPadat, fontSize: 72, fontWeight: 800, fontStretch: "84%", whiteSpace: "nowrap" }}>
+          <div style={{ ...gayaSemiPadat, fontSize: 72, fontWeight: 700, whiteSpace: "nowrap" }}>
             {depan}
             {cocokMulai !== undefined ? (
               <Stabilo mulai={cocokMulai} durasi={10}>

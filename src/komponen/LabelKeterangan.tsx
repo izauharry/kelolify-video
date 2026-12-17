@@ -1,5 +1,5 @@
 import { interpolate, useCurrentFrame } from "remotion";
-import { gayaPadat, warna } from "../brand";
+import { gayaJudul, warna } from "../brand";
 import { pegas } from "./gerak";
 import { Kertas } from "./Kertas";
 
@@ -26,7 +26,7 @@ export const LabelKeterangan: React.FC<{
       }}
     >
       <Kertas miring={miring} style={{ borderTop: `8px solid ${warna.tinta}`, padding: "22px 34px 24px" }}>
-        <div style={{ ...gayaPadat, fontSize: ukuran, lineHeight: 1.02, color: warna.tinta }}>{children}</div>
+        <div style={{ ...gayaJudul, fontSize: ukuran, lineHeight: 1.08, color: warna.tinta }}>{children}</div>
       </Kertas>
     </div>
   );
