@@ -42,7 +42,7 @@ Bar langkah bernomor di atas layar HP; subtitle per kalimat di bawah, satu kata 
 |---|---|---|---|---|
 | 1 | 0:00–0:05 | Kartu judul tulisan: "Tutorial · Order PO pertama sampai tagihan DP" | – | Baru pertama ikut PO? Yuk ikuti langkahnya, dari masuk akun sampai tagihan DP. |
 | 2 | 0:05–0:20 | Beranda belum masuk → ketuk Akun Saya → halaman Masuk. Isi nomor WhatsApp (diburamkan) dan password, ketuk **Masuk** | 1 Masuk ke akunmu | Buka website toko, ketuk Akun Saya. Isi nomor WhatsApp dan password, lalu ketuk Masuk. |
-| 3 | 0:20–0:32 | Beranda sudah masuk, tab **Pre-Order**, rail PO Segera Ditutup, ketuk Sarimbit Ayu Lestari Batch 2 | 2 Pilih produk PO | Buka tab Pre-Order, lalu ketuk produk yang mau kamu ikuti. |
+| 3 | 0:20–0:32 | Beranda sudah masuk, tab **Pre-Order**, rail PO Segera Ditutup, ketuk Sarimbit Ayu Lestari Batch 2 | 2 Pilih produk PO | Buka tab Pre-Order, lalu ketuk produk yang mau kamu order. |
 | 4 | 0:32–0:47 | Halaman produk: sorot chip OPEN PO, Tutup PO 31 Jan 2027, Estimasi Tengah Februari 2027, DP Rp30.000/pcs | 3 Cek tanggal tutup PO dan DP | Cek dulu tanggal tutup PO dan perkiraan barang ready. DP Rp30.000 per pcs baru ditagih setelah PO ditutup. |
 | 5 | 0:47–1:00 | Sorot harga besar, harga coret, badge diskon | 4 Kenali harga khususmu | Harga besar ini harga khusus untukmu. Harga coret adalah harga normal untuk pelangganmu. |
 | 6 | 1:00–1:20 | Pilih Royal Black · Dress Mom Glamour · M, Tambah ke Keranjang. Lalu Koko Kids Pendek · M, Tambah ke Keranjang | 5 Pilih warna, style, ukuran | Pilih warna, style, dan ukuran, lalu ketuk Tambah ke Keranjang. Boleh beberapa variasi sekaligus. |
