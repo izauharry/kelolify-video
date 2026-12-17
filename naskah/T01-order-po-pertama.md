@@ -47,7 +47,7 @@ Bar langkah bernomor di atas layar HP; subtitle per kalimat di bawah, satu kata 
 | 5 | 0:47–1:00 | Sorot harga yang tertera, harga coret, badge diskon | 4 Kenali harga khususmu | Harga yang tertera ini harga khusus untukmu. Harga coret adalah harga normal sebelum diskon. |
 | 6 | 1:00–1:20 | Pilih Royal Black · Dress Mom Glamour · M, Tambah ke Keranjang. Lalu Koko Kids Pendek · M, Tambah ke Keranjang | 5 Pilih warna, style, ukuran | Pilih warna, style, dan ukuran, lalu ketuk Tambah ke Keranjang. Boleh beberapa variasi sekaligus. |
 | 7 | 1:20–1:32 | Di baris Koko Kids, isi catatan "Tika (tetangga)" | 6 Tulis catatan per variasi | Ada titipan? Tulis catatan di variasinya, misalnya nama pemesannya. |
-| 8 | 1:32–1:45 | Ikon tas → halaman Keranjang; sorot "belum jadi pesanan" | 7 Keranjang belum pesanan | Ingat, barang di keranjang belum terpesan. Kalau berhenti di sini, PO bisa keburu tutup. |
+| 8 | 1:32–1:45 | Ikon tas → halaman Keranjang; sorot "belum jadi pesanan" | 7 Keranjang belum pesanan | Ingat, barang di keranjang belum terpesan. Kalau berhenti di sini, PO bisa keburu tutup dan orderan kamu belum masuk. |
 | 9 | 1:45–2:00 | Kembali ke produk, ketuk **Keep Produk** → halaman Keep, sub Belum Ready, chip "Open PO · bisa diedit" | 8 Ketuk Keep Produk | Ketuk Keep Produk. Pesananmu tercatat dan tersimpan di halaman Keep. |
 | 10 | 2:00–2:15 | Ketuk **Edit**, ubah Koko Kids jadi 2, simpan | 9 Ubah selama PO masih buka | Selama PO masih buka, kamu bisa menambah atau mengurangi pesanan sendiri. |
 | 11 | 2:15–2:23 | Transisi "Saat PO ditutup…": chip kartu jadi PO Ditutup, angka merah di menu Tagihan | 10 PO ditutup | Begitu PO ditutup, pesanan terkunci dan tagihan DP terbit otomatis. |
