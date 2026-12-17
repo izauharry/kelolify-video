@@ -45,7 +45,8 @@ lewat percakapan/berkas project.
 - **Zona aman:** teks dan tombol di dalam `<AreaAman>` (atas 220, bawah 420, kiri 60, kanan 120 px). Latar
   dan HP boleh sampai tepi. UI aplikasi berubah-ubah: tetap cek pratinjau di TikTok/IG sebelum tayang.
 - Semua kalimat inti tampil sebagai teks di layar: banyak orang menonton tanpa suara.
-- Video dirender tanpa audio; musik dan suara ditambah di CapCut (atau `public/musik/`, `public/suara/`).
+- Video dirender tanpa musik; musik dan suara ditambah di CapCut (atau `public/musik/`, `public/suara/`).
+  Kecuali **sonic logo** (`public/suara/sonic-logo.mp3`) yang sudah tertanam di outro.
 
 ## Visual — arah "Label & Stempel" (sama dengan situs kelolify.com)
 - Warna hanya dari `src/brand/warna.ts`. Navy `#27228F` = tinta stempel: judul besar, stempel, tombol

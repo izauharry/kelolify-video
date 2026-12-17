@@ -1,6 +1,6 @@
 /**
  * Video 01 · Cek Transfer Otomatis — naskah: `naskah/01-cek-transfer.md`.
- * Contoh pertama sekaligus uji render kerangka repo. 18,6 detik: 3 adegan + outro merek.
+ * Contoh pertama sekaligus uji render kerangka repo. 20 detik: 3 adegan + outro merek.
  */
 import { AbsoluteFill, interpolate, Sequence, useCurrentFrame } from "remotion";
 import { detik, gayaBadan, gayaPadat, gayaSemiPadat, tintaPudar, warna, warnaNamaChat } from "../brand";

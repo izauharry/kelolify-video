@@ -1,5 +1,5 @@
-import { AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
-import { detik, gayaBadan, gayaMerek, warna } from "../brand";
+import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { detik, gayaBadan, gayaMerek, warna, zonaAman } from "../brand";
 import { AreaAman } from "./AreaAman";
 import { maju, pegas } from "./gerak";
 import { TombolChatWA } from "./TombolChatWA";
@@ -17,9 +17,16 @@ import { TombolChatWA } from "./TombolChatWA";
  * - 20–32  wordmark menyusul.
  * - 32–58  slogan tiga baris, "ringan." berwarna stabilo.
  * - 54–    tombol "Chat WA untuk demo gratis" + kelolify.com, ditahan sampai habis
- *          (±3,2 detik terbaca, aturan ajakan ≥ 3 detik).
+ *          (±4,6 detik terbaca, aturan ajakan ≥ 3 detik).
+ *
+ * Suara: sonic logo dari pemilik (`public/suara/sonic-logo.mp3`, 6,1 dtk) mulai frame
+ * `MULAI_SONIC`, jadi pukulan pertamanya (0,05 dtk di berkas) jatuh saat lambang K
+ * mendarat. Outro dibuat 6,4 dtk supaya sonic logo habis utuh, tidak terpotong.
  */
-export const DURASI_OUTRO = detik(5);
+export const DURASI_OUTRO = detik(6.4);
+
+/** Frame outro saat sonic logo mulai diputar. */
+const MULAI_SONIC = 9;
 
 /** Frame tumpang dengan adegan terakhir, selama band navy naik. */
 export const TUMPANG_OUTRO = 12;
@@ -47,14 +54,22 @@ export const OutroKelolify: React.FC = () => {
 
   return (
     <AbsoluteFill>
+      <Sequence from={MULAI_SONIC} name="Sonic logo" layout="none">
+        <Audio src={staticFile("suara/sonic-logo.mp3")} />
+      </Sequence>
       <AbsoluteFill
         style={{
           backgroundColor: warna.navy,
           transform: `translateY(${(1 - band) * 100}%)`,
         }}
       />
+      {/* Isi di TENGAH layar (540, 960), bukan di tengah zona aman yang miring ke kiri-atas:
+          tepi kiri-kanan sama 120 px, atas-bawah sama 220 px. Isi setinggi ±970 px, jadi
+          ujung bawahnya (±1445) tetap di atas batas aman bawah 1500. */}
       <AreaAman
         style={{
+          left: zonaAman.kanan,
+          bottom: zonaAman.atas,
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
