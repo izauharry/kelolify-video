@@ -1,6 +1,6 @@
 # 00 · Outro merek Kelolify
 
-- **Status:** draf 17 Des 2026, menunggu persetujuan pemilik
+- **Status:** disetujui pemilik 17 Des 2026
 - **Komposisi:** `OutroKelolify` (`src/komponen/OutroKelolify.tsx`), dipasang di semua video lewat
   `<SisipOutro setelah={DURASI_ISI} />`; bisa juga dirender sendiri untuk CapCut
 - **Durasi:** 6,4 detik (sonic logo 6,1 dtk utuh) · 1080 × 1920 · 30 fps · 12 frame pertama tumpang dengan adegan terakhir video
