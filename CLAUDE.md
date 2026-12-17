@@ -39,7 +39,7 @@ lewat percakapan/berkas project.
 - **Hook di 3 detik pertama**, ≤ 6 kata, berupa masalah yang dikenali pemilik toko dari mejanya sendiri
   ("Masih cek mutasi satu-satu?"). **Frame pertama sudah berisi teks**: frame 0 jadi kesan pertama di feed.
 - Susunan: hook → masalah → solusi Kelolify (layar bergerak) → **ajakan**.
-- **Ajakan selalu ke WhatsApp** (kampanye iklan klik-ke-WhatsApp): `<PenutupCTA>` dengan tombol
+- **Ajakan selalu ke WhatsApp** (kampanye iklan klik-ke-WhatsApp): **`<SisipOutro>`** (outro merek yang sama di semua video, `src/komponen/OutroKelolify.tsx`) dengan tombol
   "Chat WA untuk demo gratis" dan `kelolify.com`, tahan ≥ 3 detik. Nomor WA dipasang di tombol iklan, bukan
   di video.
 - **Zona aman:** teks dan tombol di dalam `<AreaAman>` (atas 220, bawah 420, kiri 60, kanan 120 px). Latar
@@ -89,7 +89,7 @@ naskah/            naskah per video (+ templat di README.md)
 src/brand/         warna, font, format & zona aman (satu sumber untuk semua video)
 src/komponen/      potongan siap pakai: Latar, AreaAman, TeksHook, Stabilo, Stempel, Kertas, LayarHP,
                    NotifikasiHP, GelembungChat, KartuTagihan, LabelKeterangan, Penghitung, TombolChatWA,
-                   Logo, PenutupCTA, ikon, pembantu gerak & rupiah
+                   Logo, OutroKelolify, ikon, pembantu gerak & rupiah
 src/video/         satu berkas per video
 src/Root.tsx       daftar komposisi (id = nama video untuk perintah render)
 public/brand/      logo asli + turunannya (scripts/salin-brand.py dari repo Kelolify)

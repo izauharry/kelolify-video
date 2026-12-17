@@ -1,6 +1,6 @@
 /**
  * Video 01 · Cek Transfer Otomatis — naskah: `naskah/01-cek-transfer.md`.
- * Contoh pertama sekaligus uji render kerangka repo. 18 detik, 4 adegan.
+ * Contoh pertama sekaligus uji render kerangka repo. 18,6 detik: 3 adegan + outro merek.
  */
 import { AbsoluteFill, interpolate, Sequence, useCurrentFrame } from "remotion";
 import { detik, gayaBadan, gayaPadat, gayaSemiPadat, tintaPudar, warna, warnaNamaChat } from "../brand";
@@ -16,8 +16,9 @@ import {
   NotifikasiHP,
   pegas,
   Penghitung,
-  PenutupCTA,
   rupiah,
+  SisipOutro,
+  durasiDenganOutro,
   TeksHook,
 } from "../komponen";
 
@@ -25,10 +26,10 @@ const ADEGAN = {
   hook: detik(3),
   masalah: detik(4),
   solusi: detik(7),
-  penutup: detik(4),
 };
 
-export const DURASI_CEK_TRANSFER = Object.values(ADEGAN).reduce((a, b) => a + b, 0);
+const DURASI_ISI = Object.values(ADEGAN).reduce((a, b) => a + b, 0);
+export const DURASI_CEK_TRANSFER = durasiDenganOutro(DURASI_ISI);
 
 // Data fiktif satu tagihan.
 const TAGIHAN = {
@@ -265,9 +266,7 @@ export const CekTransfer: React.FC = () => {
       <Sequence name="3 Solusi" {...urut(ADEGAN.solusi)}>
         <Solusi />
       </Sequence>
-      <Sequence name="4 Penutup" {...urut(ADEGAN.penutup)}>
-        <PenutupCTA judul={["Jualan PO", "lebih tenang."]} aksen="tenang." />
-      </Sequence>
+      <SisipOutro setelah={DURASI_ISI} />
     </AbsoluteFill>
   );
 };

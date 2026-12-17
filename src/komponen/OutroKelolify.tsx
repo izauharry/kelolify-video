@@ -1,0 +1,146 @@
+import { AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { detik, gayaBadan, gayaPadat, warna } from "../brand";
+import { AreaAman } from "./AreaAman";
+import { maju, pegas } from "./gerak";
+import { TombolChatWA } from "./TombolChatWA";
+
+/**
+ * Outro merek Kelolify: SAMA PERSIS di akhir setiap video, supaya penonton mengenali
+ * Kelolify dari penutupnya. Isinya tetap, tanpa props teks: kalau mau pesan khusus per
+ * video, taruh di adegan sebelum outro.
+ *
+ * Urutan (30 fps):
+ * - 0–12   band navy naik dari bawah menutup adegan sebelumnya (latar di atasnya
+ *          transparan, jadi pasang outro tumpang `TUMPANG_OUTRO` frame dengan adegan
+ *          terakhir; lihat `src/video/CekTransfer.tsx`).
+ * - 10–24  lambang K mendarat 1,9× → 1× (gerak stempel khas Kelolify), sekali.
+ * - 20–32  wordmark menyusul.
+ * - 32–50  tagline situs kelolify.com, "tenang." berwarna stabilo.
+ * - 48–    tombol "Chat WA untuk demo gratis" + kelolify.com, ditahan sampai habis
+ *          (±3,4 detik terbaca, aturan ajakan ≥ 3 detik).
+ */
+export const DURASI_OUTRO = detik(5);
+
+/** Frame tumpang dengan adegan terakhir, selama band navy naik. */
+export const TUMPANG_OUTRO = 12;
+
+const TAGLINE = [
+  ["Kelola", "toko", "lebih", "rapi."],
+  ["Jualan", "lebih", "tenang."],
+];
+const AKSEN = "tenang.";
+
+export const OutroKelolify: React.FC = () => {
+  const frame = useCurrentFrame();
+
+  // Band navy naik dari bawah. Tepi atasnya lurus seperti pita lakban, tanpa lengkung.
+  const band = maju(frame, 0, TUMPANG_OUTRO);
+
+  // Lambang K mendarat seperti stempel.
+  const lambang = pegas(frame, 10, 260);
+  const lambangSkala = interpolate(lambang, [0, 1], [1.9, 1]);
+  const lambangOpasitas = frame < 10 ? 0 : interpolate(lambang, [0, 0.5], [0, 1], { extrapolateRight: "clamp" });
+
+  const wordmark = pegas(frame, 20, 180);
+  const domain = pegas(frame, 60, 160);
+
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill
+        style={{
+          backgroundColor: warna.navy,
+          transform: `translateY(${(1 - band) * 100}%)`,
+        }}
+      />
+      <AreaAman
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          textAlign: "center",
+        }}
+      >
+        <Img
+          src={staticFile("brand/lambang-k-putih.png")}
+          style={{
+            height: 230,
+            opacity: lambangOpasitas,
+            transform: `scale(${lambangSkala})`,
+          }}
+        />
+        <Img
+          src={staticFile("brand/wordmark-putih.png")}
+          style={{
+            height: 104,
+            marginTop: 44,
+            opacity: wordmark,
+            transform: `translateY(${interpolate(wordmark, [0, 1], [24, 0])}px)`,
+          }}
+        />
+
+        <div style={{ ...gayaPadat, fontSize: 104, color: warna.kertas, marginTop: 90 }}>
+          {TAGLINE.map((baris, i) => (
+            <div key={i}>
+              {baris.map((kata, j) => {
+                const p = pegas(frame, 32 + i * 8 + j * 2, 200);
+                return (
+                  <span
+                    key={j}
+                    style={{
+                      display: "inline-block",
+                      marginRight: j < baris.length - 1 ? "0.24em" : 0,
+                      color: kata === AKSEN ? warna.stabilo : undefined,
+                      opacity: p,
+                      transform: `translateY(${interpolate(p, [0, 1], [28, 0])}px)`,
+                    }}
+                  >
+                    {kata}
+                  </span>
+                );
+              })}
+            </div>
+          ))}
+        </div>
+
+        <div style={{ marginTop: 90 }}>
+          <TombolChatWA teks="Chat WA untuk demo gratis" mulai={48} ukuran={54} />
+        </div>
+        <div
+          style={{
+            ...gayaBadan,
+            fontWeight: 700,
+            fontSize: 44,
+            color: warna.kertas,
+            marginTop: 44,
+            opacity: domain * 0.85,
+          }}
+        >
+          kelolify.com
+        </div>
+      </AreaAman>
+    </AbsoluteFill>
+  );
+};
+
+/** Durasi total video = isi + outro − tumpang. Pakai untuk `durationInFrames` di Root. */
+export const durasiDenganOutro = (durasiIsi: number) => durasiIsi + DURASI_OUTRO - TUMPANG_OUTRO;
+
+/**
+ * Pasang outro sesudah isi video. `setelah` = frame berakhirnya adegan terakhir; outro
+ * mulai `TUMPANG_OUTRO` frame lebih awal supaya band navy naik menutup adegan itu.
+ * Taruh sebagai anak TERAKHIR komposisi supaya berada di atas.
+ */
+export const SisipOutro: React.FC<{ setelah: number }> = ({ setelah }) => (
+  <Sequence name="Outro Kelolify" from={setelah - TUMPANG_OUTRO} durationInFrames={DURASI_OUTRO}>
+    <OutroKelolify />
+  </Sequence>
+);
+
+/** Outro berdiri sendiri (komposisi `OutroKelolify` di Root, untuk disambung di CapCut):
+ *  band navy naik di atas latar abu, karena tidak ada adegan sebelumnya. */
+export const OutroMandiri: React.FC = () => (
+  <AbsoluteFill style={{ backgroundColor: warna.mailer }}>
+    <OutroKelolify />
+  </AbsoluteFill>
+);
