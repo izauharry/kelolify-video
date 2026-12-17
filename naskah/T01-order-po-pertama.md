@@ -68,4 +68,4 @@ Narasi ±1.100 karakter.
 ## Catatan produksi
 - Layar direkam dari browser ukuran HP (390 px) di toko contoh, dirangkai di Remotion dalam bingkai HP,
   dengan lingkaran ketukan dan kotak sorot.
-- Narasi ElevenLabs per adegan; subtitle mengikuti narasi. Musik Happy Home pelan di bawah narasi.
+- Narasi ElevenLabs per adegan; subtitle mengikuti narasi. Musik Happy Home otomatis mengecil saat narasi dibacakan (volume 8%, di luar narasi 35%), supaya suara narasi tetap jelas. Dicek dengar sebelum kirim; kalau masih terasa besar, diturunkan lagi.
