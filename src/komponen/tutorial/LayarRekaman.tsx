@@ -1,13 +1,13 @@
 import { CameraMotionBlur } from "@remotion/motion-blur";
 import { AbsoluteFill, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { tintaPudar, warna } from "../../brand";
-import { PRESET_GERAK } from "../gerak";
-import { LayarHP } from "../LayarHP";
+import { pegasDetik, PRESET_GERAK } from "../gerak";
+import { BEZEL_HP, LayarHP } from "../LayarHP";
 import { kameraPada, type DataRekaman, type Ketukan } from "./rekaman";
 
 /** Geometri bingkai HP untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
 export const ukuranLayarRekaman = (data: DataRekaman, lebarHP = 700) => {
-  const bezel = 18;
+  const bezel = BEZEL_HP;
   const bilahStatus = 70;
   const lebarLayar = lebarHP - bezel * 2;
   const skala = lebarLayar / data.lebar; // piksel CSS rekaman → piksel video
@@ -134,6 +134,7 @@ export const LayarRekaman: React.FC<{
   const ox = kiriHP + g.bezel;
   const oy = atas + g.bezel + g.bilahStatus;
 
+  const masuk = pegasDetik(frame, fps, 0);
   const kam = kameraPada(detik, data);
   const px = ox + kam.fokusX * g.skala;
   const py = oy + kam.fokusY * g.skala;
@@ -143,7 +144,16 @@ export const LayarRekaman: React.FC<{
 
   const isi = (
     <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${kam.skala})`, transformOrigin: "0 0" }}>
-      <div style={{ position: "absolute", left: kiriHP, top: atas }}>
+      <div
+        style={{
+          position: "absolute",
+          left: kiriHP,
+          top: atas,
+          // Masuk berdimensi: HP sedikit miring (perspektif) lalu tegak; sesudahnya datar supaya kamera tepat.
+          transform: `perspective(2400px) translateY(${(1 - masuk) * 120}px) rotateX(${(1 - masuk) * 14}deg) rotateY(${(1 - masuk) * -16}deg)`,
+          transformOrigin: "50% 40%",
+        }}
+      >
         <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={warna.kertas}>
           <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
             <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />

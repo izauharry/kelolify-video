@@ -66,10 +66,14 @@ lewat percakapan/berkas project.
 - **Stempel hanya untuk status yang memang informasinya** (Lunas, Siap kirim, Siap cetak, Gratis coba).
   Gerak khasnya: stempel mendarat dari 1,9× ke ukurannya, sekali.
 - Dokumen = kertas (`<Kertas>`, sudut 4px, bayangan ber-offset), bukan kartu mengambang.
-- **Gradasi hanya dari warna hero** (token `gradasi` di `src/brand/warna.ts`, dipakai `<Latar>`): abu mailer → kertas,
-  navy → navy gelap. Putusan pemilik 17 Des 2026 supaya tidak flat. Tanpa gradasi warna-warni atau di teks.
+- **Gradasi hanya navy hero** (`gradasiNavy` di `src/brand/warna.ts`, lewat `<Latar varian="navy">`, sama dengan outro):
+  navy → navy gelap, putusan pemilik 17 Des 2026 supaya tidak flat. Varian navy membawa `AksenSapuan` (tiga sapuan
+  diagonal samar). Serial tutorial memakainya di semua adegan; teks di atasnya putih, kata sorot = blok stabilo bertinta gelap
+  (`<Stabilo gelap>`). Tanpa gradasi warna-warni atau di teks.
+- **Mockup HP berdimensi** (`<LayarHP>`): rim logam, tombol samping, bayangan berlapis, pantulan kaca samar; di
+  tutorial HP masuk sedikit miring lalu tegak (masukan pemilik 17 Des 2026: "terlalu flat"). Jangan diganti bingkai datar.
 - **Dilarang:** kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji.
-- Band navy penuh hanya di adegan penutup.
+- Video promosi: band navy penuh hanya di adegan penutup (serial tutorial: `<Latar varian="navy">` di semua adegan).
 - **Tombol WhatsApp: teks gelap di atas hijau** (putih di atas #25D366 kontrasnya ±2:1). Ikon chat umum,
   bukan logo WhatsApp.
 - Logo hanya dari berkas asli (`public/brand/`, `<Logo>`). Jangan menggambar ulang huruf K.

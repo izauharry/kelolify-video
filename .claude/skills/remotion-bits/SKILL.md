@@ -10,7 +10,7 @@ description: Animation components and utilities for Remotion video projects. Use
 > - Salin kode yang dipakai ke `src/komponen/` lalu ganti warna dan font dengan token `src/brand/`
 >   ("theme colors" dari docs mereka TIDAK dipakai).
 > - **Dilarang** di repo ini: `GradientTransition` (gradasi bergerak warna-warni), `Particles`/particle system,
->   `MatrixRain`, kartu 3D melayang. Gradasi latar hanya token `gradasi` merek (lihat CLAUDE.md §Visual).
+>   `MatrixRain`, kartu 3D melayang. Gradasi latar hanya `gradasiNavy` merek (`<Latar varian="navy">`) (lihat CLAUDE.md §Visual).
 >   `CodeBlock` tidak relevan.
 > - Yang cocok: `StaggeredMotion` (daftar/kartu muncul berurutan), `AnimatedCounter` (nominal, jumlah pcs),
 >   `AnimatedText` (reveal per kata, pakai aturan `kinetic-typography` lokal), `TypeWriter` (mengetik di kolom

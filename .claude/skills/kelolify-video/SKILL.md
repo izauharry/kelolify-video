@@ -28,8 +28,8 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
   Komponen tutorial mengambil judul dari `gayaJudulTutorial` (`src/komponen/tutorial/gaya.ts`).
 - **Warna hanya dari `src/brand/warna.ts`.** Contoh warna sorot di `remotion-captions` (hijau) diganti
   stabilo `#FFE400` di belakang kata, teks tetap tinta `#222126`.
-- **Gradasi hanya dari warna hero** (`gradasi` di `src/brand/warna.ts`, lewat `<Latar>`): abu → kertas,
-  navy → navy gelap. **Dilarang** walau ada di skill: gradasi warna-warni, light leaks, motion blur
+- **Gradasi hanya navy hero** (`gradasiNavy` di `src/brand/warna.ts`, lewat `<Latar varian="navy">`):
+  navy → navy gelap; varian navy membawa `AksenSapuan` (tiga sapuan diagonal samar, disetujui pemilik 17 Des). **Dilarang** walau ada di skill: gradasi warna-warni, light leaks, motion blur
   dekoratif (blur hanya untuk gerak kamera), kaca buram, emoji, 3D, peta. Transisi cukup potong, geser, atau usap singkat (`@remotion/transitions`) bila memang perlu.
 - Jangan menambah paket (`npx remotion add …`) tanpa menyebutkannya di PR; versi semua `@remotion/*`
   harus sama dengan `remotion` di `package.json`.
@@ -104,7 +104,10 @@ hanya untuk label status.
   kurva kamera, transisi 0,4 dtk, teks tampil ≥ 1,5 dtk, sapuan 0,4 dtk, ketuk (jeda 0,35 / tekan 0,12 /
   riak 0,5). Komponen baru memakai preset ini, bukan angka frame (tutorial 60 fps, promosi 30 fps).
 - **Efek suara:** `public/sfx/ketuk.wav` dan `langkah.wav`, buatan sendiri (`scripts/buat-sfx.sh`), pelan.
-- **Latar:** `<Latar>` bergradasi warna hero (`gradasi` di `src/brand/warna.ts`).
+- **Latar:** `<Latar varian="navy">` di semua adegan (sama dengan outro). Teks di atas navy putih,
+  `<Stabilo gelap>`, `<Logo varian="putih">`; bar langkah & subtitle tetap chip kertas.
+- **HP:** `<LayarHP>` berdimensi (rim logam, tombol samping, bayangan, pantulan); `LayarRekaman` memiringkannya
+  sebentar saat masuk lalu tegak, supaya kamera tetap tepat. Tebal bingkai = `BEZEL_HP`.
 - Notifikasi/konfirmasi pakai `<NotifikasiHP>`/`<GelembungChat>` yang sudah ada sebelum membuat baru.
 
 ## Bahasa

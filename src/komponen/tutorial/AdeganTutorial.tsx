@@ -1,10 +1,13 @@
 import { Audio, Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { gayaBadan, gayaSemiPadat, tintaPudar, warna } from "../../brand";
+import { gayaBadan, gayaSemiPadat, warna } from "../../brand";
 import { AreaAman } from "../AreaAman";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { Kertas } from "../Kertas";
 import { gayaJudulTutorial } from "./gaya";
 import { Latar } from "../Latar";
+
+/** Teks di atas latar navy hero: judul putih, teks sekunder putih berpudar. */
+const teksHero = { judul: warna.kertas, sekunder: "rgba(255, 255, 255, 0.78)" } as const;
 import { Logo } from "../Logo";
 import { Stabilo } from "../Stabilo";
 import { volumeMusik } from "./rekaman";
@@ -27,14 +30,14 @@ export const KartuJudul: React.FC<{
   const kIlus = diam ? 1 : pegasDetik(frame, fps, 0.4);
   const i = sorot ? judul.indexOf(sorot) : -1;
   return (
-    <Latar varian="mailer">
+    <Latar varian="navy">
       <AreaAman style={{ display: "flex", flexDirection: "column", justifyContent: "center", gap: 48 }}>
-        <div style={{ ...gayaSemiPadat, fontSize: 40, color: tintaPudar(0.7) }}>{label}</div>
+        <div style={{ ...gayaSemiPadat, fontSize: 40, color: teksHero.sekunder }}>{label}</div>
         <div
           style={{
             ...gayaJudulTutorial,
             fontSize: 112,
-            color: warna.navy,
+            color: teksHero.judul,
             // Frame 0 sudah berisi teks (kesan pertama di feed): judul tidak memudar masuk, hanya bergeser.
             transform: `translateY(${(1 - kJudul) * 40}px)`,
           }}
@@ -42,7 +45,7 @@ export const KartuJudul: React.FC<{
           {i >= 0 && sorot ? (
             <>
               {judul.slice(0, i)}
-              <Stabilo mulai={diam ? -100 : Math.round(0.6 * fps)} durasi={Math.max(1, Math.round(PRESET_GERAK.sapuan * fps))}>{sorot}</Stabilo>
+              <Stabilo gelap mulai={diam ? -100 : Math.round(0.6 * fps)} durasi={Math.max(1, Math.round(PRESET_GERAK.sapuan * fps))}>{sorot}</Stabilo>
               {judul.slice(i + sorot.length)}
             </>
           ) : (
@@ -75,9 +78,9 @@ export const RingkasanLangkah: React.FC<{ judul?: string; langkah: string[] }> =
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   return (
-    <Latar varian="mailer">
+    <Latar varian="navy">
       <AreaAman style={{ display: "flex", flexDirection: "column", justifyContent: "center", gap: 40 }}>
-        <div style={{ ...gayaJudulTutorial, fontSize: 96, color: warna.navy }}>{judul}</div>
+        <div style={{ ...gayaJudulTutorial, fontSize: 96, color: teksHero.judul }}>{judul}</div>
         <Kertas style={{ padding: "36px 40px", display: "flex", flexDirection: "column", gap: 28 }}>
           {langkah.map((l, n) => {
             const k = pegasDetik(frame, fps, 0.2 + n * 0.2);
@@ -111,15 +114,15 @@ export const PenutupTutorial: React.FC<{ salam?: string; sub?: string }> = ({
   const k = pegasDetik(frame, fps, 0.07);
   const kLogo = pegasDetik(frame, fps, 0.55);
   return (
-    <Latar varian="mailer">
+    <Latar varian="navy">
       <AreaAman style={{ display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", gap: 56 }}>
-        <div style={{ ...gayaJudulTutorial, fontSize: 120, color: warna.navy, opacity: k, transform: `scale(${0.9 + 0.1 * k})` }}>
+        <div style={{ ...gayaJudulTutorial, fontSize: 120, color: teksHero.judul, opacity: k, transform: `scale(${0.9 + 0.1 * k})` }}>
           {salam}
         </div>
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 24, opacity: kLogo }}>
-          <div style={{ ...gayaBadan, fontSize: 44, color: tintaPudar(0.75), textAlign: "center" }}>{sub}</div>
-          <Logo tinggi={96} />
-          <div style={{ ...gayaSemiPadat, fontSize: 40, color: warna.navy }}>kelolify.com</div>
+          <div style={{ ...gayaBadan, fontSize: 44, color: teksHero.sekunder, textAlign: "center" }}>{sub}</div>
+          <Logo varian="putih" tinggi={96} />
+          <div style={{ ...gayaSemiPadat, fontSize: 40, color: warna.stabilo }}>kelolify.com</div>
         </div>
       </AreaAman>
     </Latar>

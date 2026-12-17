@@ -21,7 +21,7 @@ import { durasiEpisode, durasiIsi, TAKARAN, type PropsEpisode } from "./episode"
  */
 export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNarasi, dataRekaman }) => {
   const { fps } = useVideoConfig();
-  if (!dataRekaman) return <Latar />;
+  if (!dataRekaman) return <Latar varian="navy" />;
   const f = (detik: number) => Math.round(detik * fps);
   const awalIsi = TAKARAN.judul;
   const isi = durasiIsi(ep);
@@ -39,7 +39,7 @@ export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNar
       </Sequence>
 
       <Sequence from={f(awalIsi)} durationInFrames={f(isi)} name="Rekaman">
-        <Latar />
+        <Latar varian="navy" />
         <LayarRekaman src={`${ep.rekaman}.mp4`} data={data} geser={geser} />
         <BarLangkah langkah={ep.langkah} geser={geser} />
         <SubtitleKalimat kalimat={ep.kalimat} geser={geser} />

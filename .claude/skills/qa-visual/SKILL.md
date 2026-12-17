@@ -33,7 +33,7 @@ Buka `lembar-kontak.png`, lalu potret satu per satu yang meragukan. Tambah potre
 | 4 | Ukuran huruf | ada teks < 24 px; teks inti < 60 px (bandingkan dengan lebar 1080) |
 | 5 | Kontras | teks pudar di atas latar mirip; tombol WA berteks putih (wajib teks gelap di hijau) |
 | 6 | Font | bukan font di `src/brand/font.ts`: judul/hook Plus Jakarta Sans ExtraBold, slogan Plus Jakarta Sans Bold, sekunder & subtitle Inter, label/stempel Archivo padat |
-| 7 | Warna | warna di luar `src/brand/warna.ts`; gradasi selain token `gradasi` (warna hero); latar datar tanpa `<Latar>`; lebih dari satu sapuan stabilo per adegan; kaca buram, emoji |
+| 7 | Warna | warna di luar `src/brand/warna.ts`; gradasi selain `gradasiNavy` (warna hero); tutorial tanpa `<Latar varian="navy">`; teks gelap di atas navy atau teks putih di atas stabilo; HP bingkai datar (bukan `<LayarHP>`); lebih dari satu sapuan stabilo per adegan; kaca buram, emoji |
 | 8 | Layar kosong | ada potret tanpa teks sama sekali di tengah video (penonton tanpa suara kehilangan alur) |
 | 9 | Outro | promosi: potret terakhir bukan outro merek (lambang K, slogan, tombol "Chat WA untuk demo gratis", kelolify.com); tutorial: bukan penutup "Selamat belanja!" + logo Kelolify |
 | 10 | Data | nama, nomor tagihan, nominal bukan data fiktif; ada logo bank/marketplace/merek ponsel |
