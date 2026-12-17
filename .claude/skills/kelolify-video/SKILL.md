@@ -15,12 +15,13 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
 3. Narasi: `text-to-speech`. Waktu tiap kata untuk subtitle: `speech-to-text` (Scribe, `timestamps_granularity: "word"`).
 4. Rekam layar toko demo (khusus tutorial): `ui-demo` dengan catatan lokalnya.
    Teks bergerak: `kinetic-typography`; katalog contoh gerak: `remotion-bits` (dengan catatan lokalnya). Kamera dan komponen mikro: bagian di bawah.
-5. Render + gerbang: `remotion-render`, lalu gerbang di `CLAUDE.md`.
+5. Render + gerbang: `remotion-render`, lalu **`qa-visual`** (skrip `scripts/qa-visual.mjs`) dan gerbang di `CLAUDE.md`.
 
 ## Saran skill Remotion yang TIDAK dipakai di repo ini
 - **Tanpa Tailwind**, tanpa `create-video` baru: proyek sudah ada. Gaya inline dari token `src/brand/`.
-- **Font lokal** dari `src/brand/font.ts` (`staticFile`), bukan `@remotion/google-fonts`: render tak boleh
-  bergantung jaringan. Font merek: Plus Jakarta Sans Bold untuk slogan (huruf besar di awal kata),
+- **Font lokal** dari `src/brand/font.ts` (`staticFile`) untuk video jadi: render tak boleh bergantung
+  jaringan. `@remotion/google-fonts` terpasang hanya untuk mencoba font baru di Studio; font yang dipilih
+  pemilik disalin ke `public/font/` (+ lisensi OFL) sebelum dipakai di video. Font merek: Plus Jakarta Sans Bold untuk slogan (huruf besar di awal kata),
   Inter untuk sub judul, deskripsi, angka, tombol; Archivo padat untuk judul adegan/label/stempel.
   (Putusan pemilik 17 Des 2026; ikuti `src/brand/font.ts` terbaru di `main`.)
 - **Warna hanya dari `src/brand/warna.ts`.** Contoh warna sorot di `remotion-captions` (hijau) diganti
@@ -61,6 +62,26 @@ Narasi dibuat dari teks naskah, jadi kata-katanya sudah pasti; yang dicari hanya
 3. Tampilkan dengan `remotion-captions` (`createTikTokStyleCaptions`, satu kalimat per halaman), kata
    kunci disapu stabilo.
 `remotion whisper transcribe` (`@remotion/whisper-webgpu`) butuh GPU: tidak jalan di container cloud.
+
+### Jalur Whisper (gratis, tanpa kuota)
+`node scripts/transkrip-whisper.mjs <audio> [model]` memakai `@remotion/install-whisper-cpp` (whisper.cpp
+di CPU, model `small` ±490 MB, diunduh sekali ke `whisper.cpp/` yang di-.gitignore) dan menulis
+`<audio>.captions.json` dalam format `Caption`. Diuji 17 Des 2026: ±20 dtk audio ±22 dtk proses. Hasilnya
+potongan suku kata ("Ter", "ima") dan ejaan bisa meleset ("kerana"): gabungkan per kata dan ambil ejaan dari
+naskah. Pakai Whisper untuk audio yang bukan dari ElevenLabs (rekaman suara pemilik) atau saat kuota habis.
+
+## Paket pendukung (versi `@remotion/*` = versi `remotion`)
+- `@remotion/captions`: `Caption`, `createTikTokStyleCaptions` untuk subtitle.
+- `@remotion/media-utils`: durasi audio/video (`getAudioDurationInSeconds`, `getVideoMetadata`) untuk
+  menghitung `durationInFrames` dari narasi; `visualizeAudio` hanya bila memang perlu gelombang suara.
+- `@remotion/paths`: animasi garis (`evolvePath`) untuk garis stempel, centang, panah penunjuk tombol.
+- `lucide-react` (ISC): ikon umum (chat, keranjang, truk, struk). Ukuran dan `strokeWidth` seragam per
+  video, warna dari token. **Bukan** untuk logo merek (WhatsApp, bank, marketplace): logo merek dilarang.
+
+## Angka bergerak (counter)
+Pakai `<Penghitung>` (`src/komponen/`): naik `dari` → `ke` dengan easing keluar, format `id-ID`,
+`tabular-nums` supaya lebar angka tak bergoyang. Rupiah lewat pembantu rupiah yang ada; contoh lain di
+`remotion-bits` (`AnimatedCounter`) hanya sebagai rujukan. Durasi 20–40 frame, angka akhir ditahan ≥ 1 dtk.
 
 ## Kinetic typography
 Skill `kinetic-typography` (resep Remotion saja). Teks muncul per kata atau per baris dengan mask/clip

@@ -35,7 +35,8 @@ lewat percakapan/berkas project.
 
 ## Format — aturan yang mengikat
 - **1080 × 1920, 9:16, 30 fps, H.264** (`src/brand/format.ts`, `remotion.config.ts`).
-- **Durasi 15–30 detik.** Satu video, satu fitur.
+- **Durasi 15–30 detik.** Satu video, satu fitur. Pengecualian: serial tutorial pembeli ±2 menit per episode
+  (sapaan **kamu**, alurnya di `.claude/skills/kelolify-video/SKILL.md`).
 - **Hook di 3 detik pertama**, ≤ 6 kata, berupa masalah yang dikenali pemilik toko dari mejanya sendiri
   ("Masih cek mutasi satu-satu?"). **Frame pertama sudah berisi teks**: frame 0 jadi kesan pertama di feed.
 - Susunan: hook → masalah → solusi Kelolify (layar bergerak) → **ajakan**.
@@ -77,6 +78,7 @@ lewat percakapan/berkas project.
   toko penyewa sungguhan.
 
 ## Gerbang sebelum menyatakan video selesai
+Jalankan skill `qa-visual` (`node scripts/qa-visual.mjs <mp4>`: cek format + potret berarsir zona aman).
 1. `npm run typecheck` lolos.
 2. Potret **satu frame per adegan** (`remotion still`) dan lihat sendiri: teks tidak terpotong/terbungkus
    aneh, semua di dalam zona aman, frame 0 berisi teks.
@@ -101,7 +103,8 @@ public/musik/ · public/suara/ · public/screenshot/   lihat README di tiap fold
 `.claude/skills/kelolify-video/` = **panduan rumah**, dimuat sebelum skill lain (cara memakai skill pihak
 ketiga tanpa melanggar aturan ini, alur promosi dan serial tutorial). Lainnya: skill resmi Remotion (`remotion-*`; `remotion-captions` untuk subtitle per kata),
 ElevenLabs (`text-to-speech`, `speech-to-text` untuk waktu tiap kata), `ui-demo` (rekam layar toko demo
-dengan Playwright), `kinetic-typography` (teks bergerak), dan `remotion-bits` (katalog contoh gerak). Sumber, lisensi, dan cara memperbarui: `.claude/skills/SUMBER.md`. Blok "CATATAN LOKAL"
+dengan Playwright), `kinetic-typography` (teks bergerak), `remotion-bits` (katalog contoh gerak), dan `qa-visual` (gerbang visual).
+Paket tambahan dan kapan dipakai (captions, media-utils, paths, google-fonts, lucide-react, Whisper): panduan rumah. Sumber, lisensi, dan cara memperbarui: `.claude/skills/SUMBER.md`. Blok "CATATAN LOKAL"
 di tiap SKILL.md menang atas isi skill; CLAUDE.md ini menang atas semuanya.
 
 ## Lisensi
