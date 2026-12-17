@@ -1,17 +1,17 @@
 import { AbsoluteFill } from "remotion";
-import { warna } from "../brand";
+import { gradasiNavy, warna } from "../brand";
 
 type Varian = "mailer" | "kertas" | "navy";
 
 const isi: Record<Varian, string> = {
   mailer: warna.mailer,
   kertas: warna.kertas,
-  navy: warna.navy,
+  navy: gradasiNavy,
 };
 
 /**
- * Latar satu warna penuh, tanpa gradasi atau pola (aturan arah "Label & Stempel":
- * gradasi, kaca buram, dan pola titik terbaca "template SaaS").
+ * Latar penuh tanpa pola. `navy` bergradasi navy → navy gelap (permintaan pemilik
+ * 17 Des 2026); abu dan putih tetap rata.
  * - `mailer` abu polymailer: latar bawaan adegan.
  * - `kertas` putih: adegan yang menampilkan dokumen besar.
  * - `navy`: hanya untuk adegan penutup/ajakan. Satu video, paling banyak satu adegan navy.
@@ -19,4 +19,4 @@ const isi: Record<Varian, string> = {
 export const Latar: React.FC<{ varian?: Varian; children?: React.ReactNode }> = ({
   varian = "mailer",
   children,
-}) => <AbsoluteFill style={{ backgroundColor: isi[varian] }}>{children}</AbsoluteFill>;
+}) => <AbsoluteFill style={{ background: isi[varian] }}>{children}</AbsoluteFill>;

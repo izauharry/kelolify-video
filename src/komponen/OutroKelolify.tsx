@@ -1,5 +1,5 @@
 import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
-import { detik, gayaBadan, gayaMerek, warna, zonaAman } from "../brand";
+import { detik, gayaBadan, gayaMerek, gradasiNavy, warna, zonaAman } from "../brand";
 import { AreaAman } from "./AreaAman";
 import { maju, pegas } from "./gerak";
 import { TombolChatWA } from "./TombolChatWA";
@@ -59,7 +59,7 @@ export const OutroKelolify: React.FC = () => {
       </Sequence>
       <AbsoluteFill
         style={{
-          backgroundColor: warna.navy,
+          background: gradasiNavy,
           transform: `translateY(${(1 - band) * 100}%)`,
         }}
       />

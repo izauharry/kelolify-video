@@ -59,7 +59,8 @@ lewat percakapan/berkas project.
 - **Stempel hanya untuk status yang memang informasinya** (Lunas, Siap kirim, Siap cetak, Gratis coba).
   Gerak khasnya: stempel mendarat dari 1,9× ke ukurannya, sekali.
 - Dokumen = kertas (`<Kertas>`, sudut 4px, bayangan ber-offset), bukan kartu mengambang.
-- **Dilarang:** gradasi, kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji.
+- **Dilarang:** kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji. Gradasi hanya untuk latar
+  hero navy (`gradasiNavy`, navy → navy gelap; pemilik 17 Des 2026), bukan di abu, kertas, atau teks.
 - Band navy penuh hanya di adegan penutup.
 - **Tombol WhatsApp: teks gelap di atas hijau** (putih di atas #25D366 kontrasnya ±2:1). Ikon chat umum,
   bukan logo WhatsApp.
