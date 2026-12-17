@@ -5,7 +5,7 @@
  *
  * Satu keluarga untuk semuanya:
  * - judul, stempel, label → `gayaPadat` (lebar 68%, suara label thermal & stempel)
- * - teks badan → `gayaBadan` (lebar normal)
+ * - sub judul, angka, tombol → `gayaSemiPadat`; teks badan → `gayaBadan` (keduanya Inter, di bawah)
  *
  * Berkasnya lokal (`staticFile`), bukan Google Fonts, supaya render tidak bergantung
  * pada jaringan.
@@ -33,20 +33,33 @@ export const gayaPadat: CSSProperties = {
   lineHeight: 0.95,
 };
 
-/** Setengah padat, untuk subjudul dan angka. */
+/**
+ * Inter (OFL, `public/font/OFL-Inter.txt`): font sekunder untuk sub judul, deskripsi,
+ * angka, dan tombol. Pilihan pemilik 17 Des 2026: netral dan jelas di layar HP, kontras
+ * dengan Plus Jakarta Sans di slogan.
+ */
+export const FONT_ISI = "Inter";
+
+export const fontIsiSiap = loadFont({
+  family: FONT_ISI,
+  url: staticFile("font/Inter-variable.ttf"),
+  weight: "100 900",
+  format: "truetype",
+});
+
+/** Sub judul, angka, tombol (Inter semibold). */
 export const gayaSemiPadat: CSSProperties = {
-  fontFamily: FONT,
-  fontStretch: "84%",
-  fontWeight: 700,
-  lineHeight: 1.1,
+  fontFamily: FONT_ISI,
+  fontWeight: 600,
+  letterSpacing: "-0.01em",
+  lineHeight: 1.15,
 };
 
 /** Teks badan. */
 export const gayaBadan: CSSProperties = {
-  fontFamily: FONT,
-  fontStretch: "100%",
-  fontWeight: 500,
-  lineHeight: 1.3,
+  fontFamily: FONT_ISI,
+  fontWeight: 400,
+  lineHeight: 1.35,
 };
 
 /**
