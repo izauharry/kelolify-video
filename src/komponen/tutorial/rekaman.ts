@@ -19,7 +19,17 @@ export type Ketukan = {
   label: string;
   /** Perbesaran kamera saat mendekat. Kosong = dihitung dari ukuran elemen; 1 = tanpa zoom. */
   zoom?: number;
+  /**
+   * Hanya sorot, tanpa ketukan: kamera mendekat dan kotak stabilo tampil `lama` detik, tanpa titik
+   * sentuh dan tanpa efek suara ketuk. Untuk menunjuk info di layar (tanggal tutup PO, harga).
+   */
+  sorot?: boolean;
+  /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
+  lama?: number;
 };
+
+/** Lama kamera ditahan sesudah ketukan/sorotan. */
+export const lamaTahan = (k: Ketukan) => (k.sorot ? (k.lama ?? 2) : TEMPO_KAMERA.tahan);
 
 export type Langkah = { nomor: number; judul: string; mulai: number };
 
@@ -55,8 +65,8 @@ export const zoomBawaan = (k: Ketukan, lebarViewport: number) =>
  * Kemajuan kamera 0 → 1 → 0 di sekitar satu ketukan: mendekat sebelum ketukan, tahan sebentar
  * sesudahnya, lalu menjauh. Kurva ease-in-out, tanpa pantulan.
  */
-export const kemajuanKamera = (detik: number, t: number) => {
-  const { mendekat, sebelum, tahan, menjauh } = TEMPO_KAMERA;
+export const kemajuanKamera = (detik: number, t: number, tahan: number = TEMPO_KAMERA.tahan) => {
+  const { mendekat, sebelum, menjauh } = TEMPO_KAMERA;
   const a = t - sebelum - mendekat;
   const b = t - sebelum;
   const c = t + tahan;
@@ -77,7 +87,7 @@ export type Kamera = { skala: number; fokusX: number; fokusY: number; k: number 
 export const kameraPada = (detik: number, data: DataRekaman): Kamera => {
   let terbaik: Kamera = { skala: 1, fokusX: data.lebar / 2, fokusY: data.tinggi / 2, k: 0 };
   for (const kt of data.ketukan) {
-    const k = kemajuanKamera(detik, kt.t);
+    const k = kemajuanKamera(detik, kt.t, lamaTahan(kt));
     if (k > terbaik.k) {
       const z = kt.zoom ?? zoomBawaan(kt, data.lebar);
       terbaik = { skala: 1 + (z - 1) * k, fokusX: kt.x + kt.w / 2, fokusY: kt.y + kt.h / 2, k };

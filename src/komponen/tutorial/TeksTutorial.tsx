@@ -16,6 +16,7 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
   const detik = frame / fps + geser;
   const aktif = langkahPada(detik, langkah);
   if (!aktif) return null;
+  const ringkas = langkah.length > 5;
   const masuk = interpolate(detik - aktif.mulai, [0, PRESET_GERAK.transisi], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
@@ -37,6 +38,31 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
         zIndex: 2,
       }}
     >
+      {ringkas ? (
+        // Banyak langkah: satu lingkaran nomor aktif + "dari N" dan garis kemajuan, supaya judul langkah
+        // tetap utuh (12 lingkaran memakan seluruh lebar bar).
+        <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 8, flexShrink: 0 }}>
+          <div
+            style={{
+              width: 64,
+              height: 64,
+              borderRadius: 32,
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              ...gayaSemiPadat,
+              fontSize: 34,
+              backgroundColor: warna.navy,
+              color: warna.kertas,
+            }}
+          >
+            {aktif.nomor}
+          </div>
+          <div style={{ ...gayaSemiPadat, fontSize: 24, color: tintaPudar(0.6), whiteSpace: "nowrap" }}>
+            dari {langkah.length}
+          </div>
+        </div>
+      ) : (
       <div style={{ display: "flex", gap: 10 }}>
         {langkah.map((l) => (
           <div
@@ -59,6 +85,8 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
           </div>
         ))}
       </div>
+      )}
+      <div style={{ display: "flex", flexDirection: "column", gap: 14, minWidth: 0, flex: 1 }}>
       <div
         style={{
           ...gayaJudulTutorial,
@@ -72,6 +100,17 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
         }}
       >
         {aktif.judul}
+      </div>
+      {ringkas ? (
+        <div style={{ display: "flex", gap: 8 }}>
+          {langkah.map((l) => (
+            <div
+              key={l.nomor}
+              style={{ height: 8, flex: 1, borderRadius: 4, backgroundColor: l.nomor <= aktif.nomor ? warna.navy : warna.mailerTua }}
+            />
+          ))}
+        </div>
+      ) : null}
       </div>
     </div>
   );

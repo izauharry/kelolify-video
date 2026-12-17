@@ -3,12 +3,15 @@
   "ganti": [
     { "tulisan": "Kelolify", "ucapan": "Kelolifai", "dengar": false },
     { "tulisan": "kelolify.com", "ucapan": "kelolifai titik kom", "dengar": false },
-    { "tulisan": "Pre-Order", "ucapan": "pri-order", "dengar": false },
+    { "tulisan": "Pre-Order", "ucapan": "pri-order", "dengar": true },
     { "tulisan": "Ready Stock", "ucapan": "redi stok", "dengar": false },
     { "tulisan": "ready stock", "ucapan": "redi stok", "dengar": false },
-    { "tulisan": "Keep", "ucapan": "kiip", "dengar": false },
-    { "tulisan": "DP", "ucapan": "de pe", "dengar": false },
-    { "tulisan": "PO", "ucapan": "pe o", "dengar": false },
-    { "tulisan": "pcs", "ucapan": "pis", "dengar": false }
+    { "tulisan": "Keep", "ucapan": "kiip", "dengar": true },
+    { "tulisan": "DP", "ucapan": "de pe", "dengar": true },
+    { "tulisan": "PO", "ucapan": "pe o", "dengar": true },
+    { "tulisan": "pcs", "ucapan": "pis", "dengar": true },
+    { "tulisan": "Rp30.000", "ucapan": "tiga puluh ribu rupiah", "dengar": false },
+    { "tulisan": "Rp90.000", "ucapan": "sembilan puluh ribu rupiah", "dengar": false },
+    { "tulisan": "PDF", "ucapan": "pe de ef", "dengar": false }
   ]
 }

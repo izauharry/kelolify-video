@@ -3,7 +3,7 @@ import { AbsoluteFill, interpolate, OffthreadVideo, staticFile, useCurrentFrame,
 import { tintaPudar, warna } from "../../brand";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { BEZEL_HP, LayarHP } from "../LayarHP";
-import { kameraPada, type DataRekaman, type Ketukan } from "./rekaman";
+import { kameraPada, lamaTahan, type DataRekaman, type Ketukan } from "./rekaman";
 
 /** Geometri bingkai HP untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
 export const ukuranLayarRekaman = (data: DataRekaman, lebarHP = 700) => {
@@ -88,8 +88,10 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
 const KotakSorot: React.FC<{ kt: Ketukan; detik: number; skala: number }> = ({ kt, detik, skala }) => {
   const d = detik - kt.t;
   const t = PRESET_GERAK.transisi;
-  if (d < -1.2 || d > 0.2 + t) return null;
-  const opasitas = interpolate(d, [-1.2, -1.2 + t / 2, 0.2, 0.2 + t], [0, 1, 1, 0], jepit);
+  // Ketukan: sorotan hilang sesaat setelah ditekan. Sorot saja: ditahan selama kamera ditahan.
+  const ekor = kt.sorot ? lamaTahan(kt) : 0.2;
+  if (d < -1.2 || d > ekor + t) return null;
+  const opasitas = interpolate(d, [-1.2, -1.2 + t / 2, ekor, ekor + t], [0, 1, 1, 0], jepit);
   const pad = 6;
   return (
     <div
@@ -160,9 +162,11 @@ export const LayarRekaman: React.FC<{
             {data.ketukan.map((kt) => (
               <KotakSorot key={`s${kt.t}`} kt={kt} detik={detik} skala={g.skala} />
             ))}
-            {data.ketukan.map((kt, i) => (
-              <TitikSentuh key={`k${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} data={data} />
-            ))}
+            {data.ketukan.map((kt, i) =>
+              kt.sorot ? null : (
+                <TitikSentuh key={`k${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} data={data} />
+              ),
+            )}
           </div>
         </LayarHP>
       </div>

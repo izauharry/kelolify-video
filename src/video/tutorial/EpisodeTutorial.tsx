@@ -60,7 +60,7 @@ export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNar
           <Audio src={staticFile(k.narasi!)} />
         </Sequence>
       ))}
-      {dataRekaman.ketukan.filter((kt) => dalamPotongan(kt.t)).map((kt) => (
+      {dataRekaman.ketukan.filter((kt) => !kt.sorot && dalamPotongan(kt.t)).map((kt) => (
         <Sequence key={`t${kt.t}`} from={f(keKomposisi(kt.t))} durationInFrames={f(0.3)} name={`Ketuk: ${kt.label}`}>
           <Audio src={staticFile("sfx/ketuk.wav")} volume={0.6} />
         </Sequence>

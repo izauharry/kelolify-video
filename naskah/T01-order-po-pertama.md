@@ -1,11 +1,11 @@
 # T01 · Order PO pertama sampai tagihan DP (serial tutorial pembeli)
 
-- **Status:** draf 17 Des 2026, rancangan adegan disetujui pemilik 17 Des (6 putusan di bawah); naskah final menunggu persetujuan
-- **Komposisi:** `TutorialOrderPO` (`src/video/tutorial/TutorialOrderPO.tsx`, belum dibuat)
-- **Durasi:** ±3 menit · 1080 × 1920 · 30 fps
+- **Status:** naskah disetujui pemilik 17 Des 2026; diproduksi sebagai episode data `naskah/tutorial/01-order-po-pertama.json`
+- **Komposisi:** `Tutorial-01-order-po-pertama` (template `EpisodeTutorial`), rekaman `scripts/rekam/01-order-po-pertama.cjs`
+- **Durasi:** ±3 menit 15 detik · 1080 × 1920 · 60 fps
 - **Penonton:** pembeli/reseller toko penyewa Kelolify, sapaan **kamu**. Dibagikan penjual ke pembelinya.
 - **Penutup:** outro merek Kelolify (`OutroKelolify`), tanpa ajakan WA demo (serial ini bukan promosi).
-- **Suara:** narasi AI (ElevenLabs) + subtitle per kalimat; musik latar Happy Home.
+- **Suara:** narasi AI ElevenLabs suara Laras (pilihan pemilik 17 Des) + subtitle per kalimat; musik latar Happy Home.
 - **Toko dan data:** `contoh.kelolify.com`, akun pembeli demo "rima" (nomor WA diburamkan), produk
   Sarimbit Ayu Lestari Batch 2 (disalin dari Gallery Hasanah, putusan pemilik 17 Des).
 
