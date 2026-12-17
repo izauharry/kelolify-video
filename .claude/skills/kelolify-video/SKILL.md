@@ -14,6 +14,7 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
    untuk animasi, sequencing, transitions, audio, embedding-videos; `remotion-captions` untuk subtitle).
 3. Narasi: `text-to-speech`. Waktu tiap kata untuk subtitle: `speech-to-text` (Scribe, `timestamps_granularity: "word"`).
 4. Rekam layar toko demo (khusus tutorial): `ui-demo` dengan catatan lokalnya.
+   Teks bergerak: `kinetic-typography`. Kamera dan komponen mikro: bagian di bawah.
 5. Render + gerbang: `remotion-render`, lalu gerbang di `CLAUDE.md`.
 
 ## Saran skill Remotion yang TIDAK dipakai di repo ini
@@ -50,6 +51,32 @@ ditulis persis seperti di layar. Ambil pola dari referensi, jangan meniru tampil
    subtitle per kalimat (`remotion-captions`, kata kunci disapu stabilo), lingkaran ketukan + kotak sorot
    dari JSON rekaman, gerak kamera (zoom/geser ke area yang diketuk) secukupnya. Tutup dengan outro.
 5. Subtitle tetap di zona aman `<AreaAman>`; huruf ≥ 24 px, teks inti ≥ 60 px.
+
+## Kinetic typography
+Skill `kinetic-typography` (resep Remotion saja). Teks muncul per kata atau per baris dengan mask/clip
+reveal (naik dari garis dasar tersembunyi), jeda antarkata 2–3 frame, lalu diam terbaca. Penekanan cukup
+sapuan stabilo di satu kata, bukan huruf membesar atau berwarna-warni. Gerak stempel (1,9× → 1×, sekali)
+hanya untuk label status.
+
+## Camera rig (zoom & geser ke bagian layar)
+Tidak ada skill pihak ketiga yang layak; pakai pola ini. Satu komponen kamera membungkus `<LayarHP>`:
+- Kamera = `transform: translate(x, y) scale(s)` pada pembungkus, `transformOrigin: "0 0"`, dihitung dari
+  titik fokus (pusat elemen dari JSON rekaman `ui-demo`, dalam piksel rekaman 780×1688 dikali skala layar).
+- Tiap gerak: `spring({ frame, fps, config: { damping: 200 } })` atau `interpolate` dengan
+  `Easing.inOut(Easing.cubic)`, 12–18 frame. Zoom 1× → 1,6–2,2× ke tombol yang akan diketuk, tahan selama
+  narasi kalimat itu, lalu kembali 1× sebelum pindah halaman. Satu zoom per langkah, tanpa goyang/whip pan.
+- Fokus dijepit supaya tepi layar HP tidak keluar bingkai (clamp translate ke batas layar).
+- Lingkaran ketukan dan kotak sorot ikut di dalam pembungkus kamera supaya tetap menempel di tombolnya;
+  subtitle dan bar langkah di luar pembungkus (tidak ikut zoom), tetap di `<AreaAman>`.
+
+## Komponen mikro tutorial (dibuat sendiri di `src/komponen/`)
+- **Lingkaran ketukan:** lingkaran navy transparan ±60 px di titik ketukan, membesar 0,6× → 1× lalu
+  memudar dalam ±10 frame, tepat di frame ketukan dari JSON rekaman.
+- **Kotak sorot:** bingkai 4 px sudut 4 px warna stabilo di sekeliling tombol/kolom yang dibahas, muncul
+  sebelum ketukan dan hilang sesudahnya. Satu sorotan pada satu waktu.
+- **Bar langkah bernomor** di atas HP: "Langkah 2 dari 5 · Keep Produk"; nomor aktif navy, sisanya pudar.
+- **Notifikasi/konfirmasi** pakai `<NotifikasiHP>`/`<GelembungChat>` yang sudah ada sebelum membuat baru.
+- Semua komponen baru masuk `src/komponen/index.ts`, warna dan font dari token `src/brand/`.
 
 ## Bahasa
 Bahasa Indonesia, kalimat pendek seperti chat WA, satu baris ≤ 8 kata. Kosakata: tagihan (bukan nota),
