@@ -25,7 +25,7 @@ sebelum outro.
 | 0–12 | 0–0,4 dtk | Band navy naik dari bawah menutup adegan terakhir video | (teks adegan sebelumnya) |
 | 10–24 | 0,3–0,8 dtk | Lambang K putih mendarat 1,9× → 1× (gerak stempel khas Kelolify) | |
 | 20–32 | 0,7–1,1 dtk | Wordmark "kelolify" menyusul dari bawah | kelolify |
-| 32–58 | 1,1–1,9 dtk | Slogan kata demi kata, tiga baris, "Ringan." berwarna stabilo, Archivo lebar normal tebal 600 (tidak dipadatkan), huruf besar di awal kata | Kelola Pre-Order dan · Ready Stock Lebih Mudah. · Tim Kerja Lebih **Ringan.** |
+| 32–58 | 1,1–1,9 dtk | Slogan kata demi kata, tiga baris, "Ringan." berwarna stabilo, Plus Jakarta Sans Bold, huruf besar di awal kata | Kelola Pre-Order dan · Ready Stock Lebih Mudah. · Tim Kerja Lebih **Ringan.** |
 | 54–150 | 1,8–5 dtk | Tombol WA hijau (teks gelap) muncul lalu berdenyut, domain di bawahnya | Chat WA untuk demo gratis · kelolify.com |
 
 ## Catatan untuk CapCut

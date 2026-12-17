@@ -51,7 +51,9 @@ lewat percakapan/berkas project.
 - Warna hanya dari `src/brand/warna.ts`. Navy `#27228F` = tinta stempel: judul besar, stempel, tombol
   utama, adegan penutup. Abu `mailer` = latar bawaan. Stabilo `#FFE400` = sapuan di kata penting,
   **satu sapuan per adegan**. Teks badan `tinta` #222126; teks sekunder = tinta berpudar, bukan abu.
-- Font hanya **Archivo** (`src/brand/font.ts`): `gayaPadat` untuk judul/label/stempel, `gayaBadan` untuk isi.
+- Font (`src/brand/font.ts`): **Plus Jakarta Sans** Bold (`gayaMerek`) untuk slogan merek di outro, huruf besar di
+  awal kata (pilihan pemilik 17 Des 2026); **Archivo** `gayaPadat` untuk judul/label/stempel, `gayaBadan` untuk isi.
+  Font sekunder untuk sub judul & deskripsi sedang dipilih pemilik.
 - **Stempel hanya untuk status yang memang informasinya** (Lunas, Siap kirim, Siap cetak, Gratis coba).
   Gerak khasnya: stempel mendarat dari 1,9× ke ukurannya, sekali.
 - Dokumen = kertas (`<Kertas>`, sudut 4px, bayangan ber-offset), bukan kartu mengambang.

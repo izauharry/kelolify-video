@@ -48,3 +48,25 @@ export const gayaBadan: CSSProperties = {
   fontWeight: 500,
   lineHeight: 1.3,
 };
+
+/**
+ * Plus Jakarta Sans (OFL, `public/font/OFL-PlusJakartaSans.txt`): font slogan merek, dipilih
+ * pemilik 17 Des 2026 karena paling senada dengan wordmark "kelolify" di logo. Dipakai di
+ * outro merek; huruf besar di awal kata.
+ */
+export const FONT_MEREK = "Plus Jakarta Sans";
+
+export const fontMerekSiap = loadFont({
+  family: FONT_MEREK,
+  url: staticFile("font/PlusJakartaSans-variable.ttf"),
+  weight: "200 800",
+  format: "truetype",
+});
+
+/** Slogan merek. */
+export const gayaMerek: CSSProperties = {
+  fontFamily: FONT_MEREK,
+  fontWeight: 700,
+  lineHeight: 1.2,
+  letterSpacing: "-0.02em",
+};

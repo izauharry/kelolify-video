@@ -1,5 +1,5 @@
 import { AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
-import { detik, gayaBadan, warna } from "../brand";
+import { detik, gayaBadan, gayaMerek, warna } from "../brand";
 import { AreaAman } from "./AreaAman";
 import { maju, pegas } from "./gerak";
 import { TombolChatWA } from "./TombolChatWA";
@@ -80,15 +80,12 @@ export const OutroKelolify: React.FC = () => {
           }}
         />
 
-        {/* Slogan lebih santai dari judul adegan: Archivo lebar normal, tebal sedang
-            (permintaan pemilik 17 Des: "terlalu bold dan formal"), huruf besar di awal kata. */}
+        {/* Slogan memakai font merek Plus Jakarta Sans Bold (pilihan pemilik 17 Des), huruf
+            besar di awal kata. */}
         <div
           style={{
-            ...gayaBadan,
-            fontWeight: 600,
-            fontSize: 70,
-            lineHeight: 1.18,
-            letterSpacing: "-0.015em",
+            ...gayaMerek,
+            fontSize: 64,
             color: warna.kertas,
             marginTop: 80,
           }}
