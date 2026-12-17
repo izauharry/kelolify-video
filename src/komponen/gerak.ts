@@ -27,3 +27,26 @@ export const pudarKeluar = (frame: number, akhir: number, durasi = 8) =>
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
+
+/**
+ * PRESET GERAK — satu sumber ritme untuk semua video, dalam DETIK (aman untuk 30 maupun 60 fps).
+ * Komponen baru wajib memakai preset ini, bukan angka frame sendiri.
+ */
+export const PRESET_GERAK = {
+  /** Teks/kartu masuk: pegas tanpa pantulan berlebihan. */
+  masuk: { damping: 18, stiffness: 170, mass: 0.7 },
+  /** Kamera: ease-in-out kubik, tanpa pantulan. */
+  kamera: Easing.inOut(Easing.cubic),
+  /** Lama transisi antaradegan/teks. */
+  transisi: 0.4,
+  /** Teks minimal terbaca diam di layar. */
+  tampilMin: 1.5,
+  /** Sapuan stabilo. */
+  sapuan: 0.4,
+  /** Tekan-ketuk: jeda sebelum menekan, lama tekan, lama riak. */
+  ketuk: { jeda: 0.35, tekan: 0.12, riak: 0.5 },
+} as const;
+
+/** Pegas 0 → 1 mulai `mulaiDetik`, sadar fps. */
+export const pegasDetik = (frame: number, fps: number, mulaiDetik = 0) =>
+  spring({ frame: frame - mulaiDetik * fps, fps, config: PRESET_GERAK.masuk });

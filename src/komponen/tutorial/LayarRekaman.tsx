@@ -1,0 +1,180 @@
+import { CameraMotionBlur } from "@remotion/motion-blur";
+import { AbsoluteFill, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { tintaPudar, warna } from "../../brand";
+import { pegasDetik, PRESET_GERAK } from "../gerak";
+import { BEZEL_HP, LayarHP } from "../LayarHP";
+import { kameraPada, type DataRekaman, type Ketukan } from "./rekaman";
+
+/** Geometri bingkai HP untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
+export const ukuranLayarRekaman = (data: DataRekaman, lebarHP = 700) => {
+  const bezel = BEZEL_HP;
+  const bilahStatus = 70;
+  const lebarLayar = lebarHP - bezel * 2;
+  const skala = lebarLayar / data.lebar; // piksel CSS rekaman → piksel video
+  const tinggiVideo = data.tinggi * skala;
+  return { bezel, bilahStatus, lebarLayar, skala, tinggiVideo, tinggiHP: tinggiVideo + bilahStatus + bezel * 2 };
+};
+
+const jepit = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const pusat = (kt: Ketukan) => ({ x: kt.x + kt.w / 2, y: kt.y + kt.h / 2 });
+
+/**
+ * Titik sentuh (jari): muncul, bergerak di jalur melengkung dari ketukan sebelumnya (atau dari bawah
+ * layar), berhenti `jeda` detik, menekan (mengecil), lalu riak melebar dan memudar. Satu ketukan,
+ * satu titik; tidak ada kursor panah (penonton memakai HP).
+ */
+const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; skala: number; data: DataRekaman }> = ({
+  kt,
+  sebelum,
+  detik,
+  skala,
+  data,
+}) => {
+  const { jeda, tekan, riak } = PRESET_GERAK.ketuk;
+  const lamaJalan = 0.7;
+  const muncul = kt.t - jeda - lamaJalan - 0.15;
+  const tiba = kt.t - jeda;
+  const akhir = kt.t + riak;
+  if (detik < muncul || detik > akhir) return null;
+
+  const tujuan = pusat(kt);
+  const asal = sebelum && kt.t - sebelum.t < 3 ? pusat(sebelum) : { x: data.lebar * 0.62, y: data.tinggi * 0.92 };
+  // Kurva kuadrat: titik kendali digeser tegak lurus supaya jalurnya melengkung, bukan lurus.
+  const kendali = { x: (asal.x + tujuan.x) / 2 + (tujuan.y - asal.y) * 0.25, y: (asal.y + tujuan.y) / 2 - (tujuan.x - asal.x) * 0.25 };
+  const u = PRESET_GERAK.kamera(interpolate(detik, [muncul + 0.15, tiba], [0, 1], jepit));
+  const x = (1 - u) ** 2 * asal.x + 2 * (1 - u) * u * kendali.x + u ** 2 * tujuan.x;
+  const y = (1 - u) ** 2 * asal.y + 2 * (1 - u) * u * kendali.y + u ** 2 * tujuan.y;
+
+  const tampak = interpolate(detik, [muncul, muncul + 0.15, kt.t + tekan, akhir], [0, 1, 1, 0], jepit);
+  const tekanK = interpolate(detik, [kt.t - tekan, kt.t, kt.t + tekan], [1, 0.82, 1], jepit);
+  const riakK = interpolate(detik, [kt.t, akhir], [0, 1], jepit);
+  const r = 26;
+  return (
+    <>
+      {detik >= kt.t ? (
+        <div
+          style={{
+            position: "absolute",
+            left: x * skala - r * (1 + riakK * 1.6),
+            top: y * skala - r * (1 + riakK * 1.6),
+            width: r * 2 * (1 + riakK * 1.6),
+            height: r * 2 * (1 + riakK * 1.6),
+            borderRadius: "50%",
+            border: `5px solid ${warna.navy}`,
+            opacity: 1 - riakK,
+          }}
+        />
+      ) : null}
+      <div
+        style={{
+          position: "absolute",
+          left: x * skala - r,
+          top: y * skala - r,
+          width: r * 2,
+          height: r * 2,
+          borderRadius: "50%",
+          backgroundColor: "rgba(39, 34, 143, 0.35)",
+          border: `4px solid ${warna.kertas}`,
+          boxShadow: `0 6px 14px ${tintaPudar(0.3)}`,
+          opacity: tampak,
+          transform: `scale(${tekanK})`,
+        }}
+      />
+    </>
+  );
+};
+
+/** Kotak sorot stabilo di sekeliling elemen yang akan diketuk; satu sorotan pada satu waktu. */
+const KotakSorot: React.FC<{ kt: Ketukan; detik: number; skala: number }> = ({ kt, detik, skala }) => {
+  const d = detik - kt.t;
+  const t = PRESET_GERAK.transisi;
+  if (d < -1.2 || d > 0.2 + t) return null;
+  const opasitas = interpolate(d, [-1.2, -1.2 + t / 2, 0.2, 0.2 + t], [0, 1, 1, 0], jepit);
+  const pad = 6;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: kt.x * skala - pad,
+        top: kt.y * skala - pad,
+        width: kt.w * skala + pad * 2,
+        height: kt.h * skala + pad * 2,
+        border: `6px solid ${warna.stabilo}`,
+        borderRadius: 4,
+        boxShadow: `0 0 0 3px ${tintaPudar(0.25)}`,
+        opacity: opasitas,
+      }}
+    />
+  );
+};
+
+/**
+ * Rekaman layar toko demo di dalam bingkai HP, dengan kamera (zoom & geser ke tombol yang diketuk),
+ * kotak sorot, dan titik sentuh dari `DataRekaman`. Komposisi penuh 1080 × 1920: HP berpusat
+ * horizontal di `atas` px. Teks (bar langkah, subtitle) ditaruh DI LUAR komponen ini supaya tidak
+ * ikut zoom. `blurGerak` = motion blur kamera (@remotion/motion-blur); matikan untuk pratinjau cepat.
+ */
+export const LayarRekaman: React.FC<{
+  src: string;
+  data: DataRekaman;
+  atas?: number;
+  lebarHP?: number;
+  /** Titik di layar video tempat fokus kamera dibawa saat zoom penuh. */
+  pusatKamera?: { x: number; y: number };
+  /** Detik rekaman pada frame 0 komponen ini (bagian awal rekaman dipotong). */
+  geser?: number;
+  blurGerak?: boolean;
+}> = ({ src, data, atas = 330, lebarHP = 700, pusatKamera = { x: 540, y: 880 }, geser = 0, blurGerak = true }) => {
+  const frame = useCurrentFrame();
+  const { fps, width } = useVideoConfig();
+  const detik = frame / fps + geser;
+  const g = ukuranLayarRekaman(data, lebarHP);
+  const kiriHP = (width - lebarHP) / 2;
+  // Titik asal layar rekaman dalam koordinat komposisi.
+  const ox = kiriHP + g.bezel;
+  const oy = atas + g.bezel + g.bilahStatus;
+
+  const masuk = pegasDetik(frame, fps, 0);
+  const kam = kameraPada(detik, data);
+  const px = ox + kam.fokusX * g.skala;
+  const py = oy + kam.fokusY * g.skala;
+  // Titik fokus p dipetakan ke p + k·(pusat − p) dengan skala s: translate = (1 − s)·p + k·(pusat − p).
+  const tx = (1 - kam.skala) * px + kam.k * (pusatKamera.x - px);
+  const ty = (1 - kam.skala) * py + kam.k * (pusatKamera.y - py);
+
+  const isi = (
+    <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${kam.skala})`, transformOrigin: "0 0" }}>
+      <div
+        style={{
+          position: "absolute",
+          left: kiriHP,
+          top: atas,
+          // Masuk berdimensi: HP sedikit miring (perspektif) lalu tegak; sesudahnya datar supaya kamera tepat.
+          transform: `perspective(2400px) translateY(${(1 - masuk) * 120}px) rotateX(${(1 - masuk) * 14}deg) rotateY(${(1 - masuk) * -16}deg)`,
+          transformOrigin: "50% 40%",
+        }}
+      >
+        <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={warna.kertas}>
+          <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
+            <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />
+            {data.ketukan.map((kt) => (
+              <KotakSorot key={`s${kt.t}`} kt={kt} detik={detik} skala={g.skala} />
+            ))}
+            {data.ketukan.map((kt, i) => (
+              <TitikSentuh key={`k${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} data={data} />
+            ))}
+          </div>
+        </LayarHP>
+      </div>
+    </AbsoluteFill>
+  );
+  // Blur hanya saat kamera bergerak (0 < k < 1): hemat waktu render di bagian diam.
+  const bergerak = kam.k > 0.001 && kam.k < 0.999;
+  return blurGerak && bergerak ? (
+    <CameraMotionBlur samples={6} shutterAngle={180}>
+      {isi}
+    </CameraMotionBlur>
+  ) : (
+    isi
+  );
+};

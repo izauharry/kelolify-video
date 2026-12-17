@@ -1,0 +1,24 @@
+{
+  "catatan": "Nama tombol/tab/menu persis seperti di layar toko (contoh.kelolify.com, dicek 17 Des 2026) dan kosakata baku. Naskah, subtitle, bar langkah, dan sorotan WAJIB memakai ejaan di sini. Tambah istilah baru hanya setelah dilihat di layar.",
+  "layar": [
+    { "istilah": "Beranda", "tempat": "menu bawah" },
+    { "istilah": "Jelajah", "tempat": "menu bawah" },
+    { "istilah": "Keep", "tempat": "menu bawah" },
+    { "istilah": "Tagihan", "tempat": "menu bawah" },
+    { "istilah": "Akun Saya", "tempat": "menu bawah" },
+    { "istilah": "Pre-Order", "tempat": "tab beranda" },
+    { "istilah": "Ready Stock", "tempat": "tab beranda, label kartu produk" },
+    { "istilah": "Masuk", "tempat": "tombol kartu Masuk untuk belanja" },
+    { "istilah": "Lihat Semua", "tempat": "judul bagian beranda" },
+    { "istilah": "Kategori", "tempat": "bagian beranda" },
+    { "istilah": "Merek", "tempat": "bagian beranda" },
+    { "istilah": "PO Segera Ditutup", "tempat": "bagian beranda" }
+  ],
+  "kosakata": ["tagihan", "DP", "ongkir", "resi", "PO", "ready", "ready stock", "keep", "pcs", "lunas", "transfer", "varian", "harga", "foto produk"],
+  "hindari": [
+    { "kata": "nota", "ganti": "tagihan" },
+    { "kata": "invoice", "ganti": "tagihan" },
+    { "kata": "checkout", "ganti": "nama tombol di layar" },
+    { "kata": "keranjang belanja", "ganti": "Keep (bila yang dimaksud menu Keep)" }
+  ]
+}

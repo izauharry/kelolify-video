@@ -1,7 +1,11 @@
-import { Composition } from "remotion";
-import { FPS, LEBAR, TINGGI } from "./brand";
+import { Composition, Still } from "remotion";
+import { FPS, FPS_TUTORIAL, LEBAR, TINGGI } from "./brand";
 import { DURASI_OUTRO, OutroMandiri } from "./komponen";
 import { CekTransfer, DURASI_CEK_TRANSFER } from "./video/CekTransfer";
+import { EPISODE } from "./video/tutorial/daftar";
+import { durasiEpisode } from "./video/tutorial/episode";
+import { EpisodeTutorial, metadataEpisode } from "./video/tutorial/EpisodeTutorial";
+import { SampulTutorial } from "./video/tutorial/Sampul";
 
 /**
  * Daftar semua video. Satu `<Composition>` per video; id = nama komponennya
@@ -26,5 +30,30 @@ export const RemotionRoot: React.FC = () => (
       width={LEBAR}
       height={TINGGI}
     />
+    {EPISODE.flatMap((ep) => [
+      <Composition
+        key={`t-${ep.id}`}
+        id={`Tutorial-${ep.id}`}
+        component={EpisodeTutorial}
+        durationInFrames={Math.round(durasiEpisode(ep) * FPS_TUTORIAL)}
+        fps={FPS_TUTORIAL}
+        width={LEBAR}
+        height={TINGGI}
+        defaultProps={{ episode: ep, denganNarasi: true }}
+        calculateMetadata={metadataEpisode}
+      />,
+      <Composition
+        key={`tn-${ep.id}`}
+        id={`Tutorial-${ep.id}-tanpa-narasi`}
+        component={EpisodeTutorial}
+        durationInFrames={Math.round(durasiEpisode(ep) * FPS_TUTORIAL)}
+        fps={FPS_TUTORIAL}
+        width={LEBAR}
+        height={TINGGI}
+        defaultProps={{ episode: ep, denganNarasi: false }}
+        calculateMetadata={metadataEpisode}
+      />,
+      <Still key={`s-${ep.id}`} id={`Sampul-${ep.id}`} component={SampulTutorial} width={LEBAR} height={TINGGI} defaultProps={{ episode: ep }} />,
+    ])}
   </>
 );
