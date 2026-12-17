@@ -16,3 +16,4 @@ export * from "./Stabilo";
 export * from "./Stempel";
 export * from "./TeksHook";
 export * from "./TombolChatWA";
+export * from "./tutorial";

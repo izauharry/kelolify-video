@@ -26,3 +26,9 @@ export const zonaAman = {
 
 export const lebarAman = LEBAR - zonaAman.kiri - zonaAman.kanan; // 900
 export const tinggiAman = TINGGI - zonaAman.atas - zonaAman.bawah; // 1280
+
+/**
+ * Serial tutorial pembeli dirender 60 fps supaya zoom/geser kamera dan titik sentuh halus.
+ * Rekaman layar sumbernya tetap ±30 fps (Playwright); promosi tetap 30 fps (`FPS`).
+ */
+export const FPS_TUTORIAL = 60;

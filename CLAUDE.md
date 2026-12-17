@@ -21,6 +21,14 @@ npx remotion render <Id> out/<nomor>-<slug>.mp4               # render MP4
 Container tanpa Chrome Headless Shell: `npx remotion browser ensure` (unduh ±100 MB). Kalau unduhan diblok,
 pakai browser terpasang: `REMOTION_BROWSER_EXECUTABLE=/path/ke/headless_shell` (dibaca `remotion.config.ts`).
 
+## Hemat token (wajib)
+- File ini singkat; rincian dibaca **saat dibutuhkan**: panduan rumah `.claude/skills/kelolify-video/`,
+  SOP episode `.claude/skills/buat-episode/`, QA `.claude/skills/qa-visual/`. Jangan memuat semua skill.
+- Pakai ulang komponen `src/komponen/` (termasuk `tutorial/`); jangan menulis ulang yang sudah ada.
+- Cek murah dulu: `scripts/cek-naskah.mjs`, lalu potret beberapa frame (`remotion still --scale=0.4`),
+  baru render penuh. Subtitle dari teks naskah; waktu kata dari Whisper lokal (gratis) bila perlu.
+- Dokumen besar repo Kelolify dibaca dengan grep + offset, tidak utuh.
+
 ## Alur kerja satu video
 1. **Naskah dulu.** Tulis `naskah/<nomor>-<slug>.md` dari templat `naskah/README.md`, termasuk bagian
    "Fakta yang dipegang naskah" yang dicek ke repo Kelolify (`docs/LAPORAN-FITUR.md`, kode fiturnya).
@@ -35,7 +43,10 @@ lewat percakapan/berkas project.
 
 ## Format — aturan yang mengikat
 - **1080 × 1920, 9:16, 30 fps, H.264** (`src/brand/format.ts`, `remotion.config.ts`).
-- **Durasi 15–30 detik.** Satu video, satu fitur.
+- **Durasi 15–30 detik.** Satu video, satu fitur. Pengecualian: **serial tutorial pembeli** ±2 menit per episode,
+  60 fps, sapaan **kamu**, ikuti SOP skill `buat-episode` (naskah disetujui dulu, template `EpisodeTutorial`).
+  Penutup tutorial **sengaja memperlihatkan Kelolify** (putusan pemilik 17 Des 2026: pembeli toko penyewa perlu
+  kenal Kelolify); tidak ada versi bermerek penyewa.
 - **Hook di 3 detik pertama**, ≤ 6 kata, berupa masalah yang dikenali pemilik toko dari mejanya sendiri
   ("Masih cek mutasi satu-satu?"). **Frame pertama sudah berisi teks**: frame 0 jadi kesan pertama di feed.
 - Susunan: hook → masalah → solusi Kelolify (layar bergerak) → **ajakan**.
@@ -45,8 +56,9 @@ lewat percakapan/berkas project.
 - **Zona aman:** teks dan tombol di dalam `<AreaAman>` (atas 220, bawah 420, kiri 60, kanan 120 px). Latar
   dan HP boleh sampai tepi. UI aplikasi berubah-ubah: tetap cek pratinjau di TikTok/IG sebelum tayang.
 - Semua kalimat inti tampil sebagai teks di layar: banyak orang menonton tanpa suara.
-- Video dirender tanpa musik; musik dan suara ditambah di CapCut (atau `public/musik/`, `public/suara/`).
-  Kecuali **sonic logo** (`public/suara/sonic-logo.mp3`) yang sudah tertanam di outro.
+- Video promosi dirender tanpa musik; musik dan suara ditambah di CapCut (atau `public/musik/`, `public/suara/`).
+  Kecuali **sonic logo** (`public/suara/sonic-logo.mp3`) yang sudah tertanam di outro. Serial tutorial membawa
+  musik bawaan `MUSIK_BAWAAN` (Happy Home, Mixkit; pilihan pemilik 17 Des 2026).
 
 ## Visual — arah "Label & Stempel" (sama dengan situs kelolify.com)
 - Warna hanya dari `src/brand/warna.ts`. Navy `#27228F` = tinta stempel: judul besar, stempel, tombol
@@ -60,9 +72,13 @@ lewat percakapan/berkas project.
 - **Stempel hanya untuk status yang memang informasinya** (Lunas, Siap kirim, Siap cetak, Gratis coba).
   Gerak khasnya: stempel mendarat dari 1,9× ke ukurannya, sekali.
 - Dokumen = kertas (`<Kertas>`, sudut 4px, bayangan ber-offset), bukan kartu mengambang.
-- **Dilarang:** kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji. Gradasi hanya untuk latar
-  hero navy (`gradasiNavy`, navy → navy gelap; pemilik 17 Des 2026), bukan di abu, kertas, atau teks.
+- **Dilarang:** kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji.
+- **Gradasi hanya latar hero navy** (`gradasiNavy`, navy → navy gelap, lewat `<Latar varian="navy">`; pemilik 17 Des
+  2026), bukan di abu, kertas, atau teks. Varian navy membawa `AksenSapuan` (tiga sapuan diagonal samar). Serial
+  tutorial memakainya di semua adegan. Teks di atas navy putih.
 - Stabilo di atas navy = blok kuning setinggi huruf dengan teks gelap (`gelap` di `TeksHook`/`Stabilo`).
+- **Mockup HP berdimensi** (`<LayarHP>`): rim logam, tombol samping, bayangan berlapis, pantulan kaca samar; di
+  tutorial HP masuk sedikit miring lalu tegak (masukan pemilik 17 Des 2026: "terlalu flat"). Jangan diganti bingkai datar.
 - **Tombol WhatsApp: teks gelap di atas hijau** (putih di atas #25D366 kontrasnya ±2:1). Ikon chat umum,
   bukan logo WhatsApp.
 - Logo hanya dari berkas asli (`public/brand/`, `<Logo>`). Jangan menggambar ulang huruf K.
@@ -70,6 +86,9 @@ lewat percakapan/berkas project.
 - Huruf terkecil di video 24 px (di layar HP ±9 pt). Teks inti ≥ 60 px.
 
 ## Bahasa
+- **Natural, bukan terjemahan:** kalimat pendek seperti chat WA, bahasa percakapan; rapikan naskah dengan
+  skill `humanizer-id` bila tersedia di sesi. Nama tombol dan istilah dari `naskah/tutorial/kamus-istilah.json`;
+  ucapan narasi dari `naskah/tutorial/ejaan-bunyi.json`.
 - Penonton = pemilik toko → sapaan **Anda**. Chat reseller di dalam adegan boleh gaya WA ("Kak", "aku").
 - Kosakata reseller: **tagihan** (bukan nota/invoice), DP, ongkir, resi, PO, ready, keep, pcs, lunas, transfer.
 - Tanpa HURUF KAPITAL untuk penekanan (label stempel dan "KEPADA" di kertas adalah gaya label, bukan penekanan).
@@ -83,6 +102,7 @@ lewat percakapan/berkas project.
   toko penyewa sungguhan.
 
 ## Gerbang sebelum menyatakan video selesai
+Jalankan skill `qa-visual` (`node scripts/qa-visual.mjs <mp4>`: cek format + potret berarsir zona aman).
 1. `npm run typecheck` lolos.
 2. Potret **satu frame per adegan** (`remotion still`) dan lihat sendiri: teks tidak terpotong/terbungkus
    aneh, semua di dalam zona aman, frame 0 berisi teks.
@@ -102,6 +122,14 @@ public/brand/      logo asli + turunannya (scripts/salin-brand.py dari repo Kelo
 public/font/       Archivo variable + lisensi OFL
 public/musik/ · public/suara/ · public/screenshot/   lihat README di tiap folder
 ```
+
+## Skill Claude
+`.claude/skills/kelolify-video/` = **panduan rumah**, dimuat sebelum skill lain (cara memakai skill pihak
+ketiga tanpa melanggar aturan ini, alur promosi dan serial tutorial). Lainnya: skill resmi Remotion (`remotion-*`; `remotion-captions` untuk subtitle per kata),
+ElevenLabs (`text-to-speech`, `speech-to-text` untuk waktu tiap kata), `ui-demo` (rekam layar toko demo
+dengan Playwright), `kinetic-typography` (teks bergerak), `remotion-bits` (katalog contoh gerak), dan `qa-visual` (gerbang visual).
+Paket tambahan dan kapan dipakai (captions, media-utils, paths, google-fonts, lucide-react, Whisper): panduan rumah. Sumber, lisensi, dan cara memperbarui: `.claude/skills/SUMBER.md`. Blok "CATATAN LOKAL"
+di tiap SKILL.md menang atas isi skill; CLAUDE.md ini menang atas semuanya.
 
 ## Lisensi
 - Remotion gratis untuk perorangan dan organisasi ≤ 3 orang; lebih dari itu wajib Company License

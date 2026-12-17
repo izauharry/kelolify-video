@@ -1,0 +1,28 @@
+{
+  "id": "00-contoh",
+  "status": "draf",
+  "catatan": "Episode contoh untuk menguji template, bukan episode tayang.",
+  "label": "Tutorial belanja · Contoh",
+  "judul": "Cara buka produk ready stock",
+  "sorotJudul": "ready stock",
+  "ilustrasi": null,
+  "rekaman": "rekaman/00-contoh",
+  "potong": { "mulai": 8.6, "selesai": 20.3 },
+  "langkah": [
+    { "nomor": 1, "judul": "Buka toko", "mulai": 0 },
+    { "nomor": 2, "judul": "Ketuk Ready Stock", "mulai": 9.8 },
+    { "nomor": 3, "judul": "Buka produk", "mulai": 14.0 }
+  ],
+  "kalimat": [
+    { "teks": "Ini beranda toko langganan kamu.", "mulai": 8.6, "selesai": 10.3 },
+    { "teks": "Ketuk Ready Stock untuk barang siap kirim.", "sorot": "Ready Stock", "mulai": 10.3, "selesai": 12.8 },
+    { "teks": "Semua produk ready stock tampil di bawah.", "mulai": 12.8, "selesai": 14.5 },
+    { "teks": "Ketuk foto produk yang kamu mau.", "sorot": "foto produk", "mulai": 14.5, "selesai": 16.6 },
+    { "teks": "Halaman produk terbuka. Cek harga di sini.", "sorot": "harga", "mulai": 16.6, "selesai": 20.3 }
+  ],
+  "ringkasan": ["Buka toko", "Ketuk Ready Stock", "Ketuk produk yang kamu mau"],
+  "caption": {
+    "pembuka": "Belanja barang ready di toko kami gampang kok. Begini caranya:",
+    "tagar": ["#tutorialbelanja", "#readystock"]
+  }
+}

@@ -1,0 +1,95 @@
+/**
+ * Bahan QA visual dari MP4 hasil render (skill `qa-visual`).
+ *
+ *   node scripts/qa-visual.mjs out/01-cek-transfer.mp4 [--setiap=2] [--jenis=promosi|tutorial]
+ *
+ * Hasil di `out/qa/<nama>/`:
+ * - `laporan.txt`      : ukuran, fps, codec, durasi, audio, dan lolos/gagal tiap syarat format
+ * - `f-<detik>.png`    : potret per `--setiap` detik (+ frame 0 dan frame terakhir), dengan garis zona aman
+ * - `lembar-kontak.png`: semua potret dalam satu lembar untuk dilihat sekaligus
+ *
+ * Garis merah = batas zona aman (src/brand/format.ts). Teks/tombol yang menyentuh area merah = gagal.
+ * Skrip ini hanya menyiapkan bahan; penilaian (teks terpotong, kontras, font, warna) dilakukan dengan
+ * MELIHAT potretnya, mengikuti daftar di .claude/skills/qa-visual/SKILL.md.
+ */
+import { execFileSync } from "node:child_process";
+import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import path from "node:path";
+
+const args = process.argv.slice(2);
+const mp4 = args.find((a) => !a.startsWith("--"));
+const opsi = Object.fromEntries(
+  args.filter((a) => a.startsWith("--")).map((a) => a.slice(2).split("=")),
+);
+if (!mp4) {
+  console.error("Pakai: node scripts/qa-visual.mjs <video.mp4> [--setiap=2] [--jenis=promosi|tutorial]");
+  process.exit(1);
+}
+const setiap = Number(opsi.setiap ?? 2);
+const jenis = opsi.jenis ?? "promosi";
+
+// Sama dengan src/brand/format.ts (skrip ini JS murni, jadi angkanya disalin; ubah keduanya bersamaan).
+const LEBAR = 1080;
+const TINGGI = 1920;
+const FPS = jenis === "tutorial" ? 60 : 30; // tutorial 60 fps (FPS_TUTORIAL)
+const AMAN = { atas: 220, bawah: 420, kiri: 60, kanan: 120 };
+const DURASI = jenis === "tutorial" ? [15, 150] : [15, 30]; // detik, termasuk penutup (tutorial ±2 menit; contoh boleh pendek)
+
+const probe = JSON.parse(
+  execFileSync("ffprobe", ["-v", "error", "-show_streams", "-show_format", "-of", "json", mp4]).toString(),
+);
+const v = probe.streams.find((s) => s.codec_type === "video");
+const a = probe.streams.find((s) => s.codec_type === "audio");
+const [fn, fd] = v.r_frame_rate.split("/").map(Number);
+const fps = fn / fd;
+const durasi = Number(probe.format.duration);
+
+const cek = [
+  [`ukuran ${v.width}×${v.height} = ${LEBAR}×${TINGGI}`, v.width === LEBAR && v.height === TINGGI],
+  [`fps ${fps} = ${FPS}`, Math.abs(fps - FPS) < 0.01],
+  [`codec ${v.codec_name} = h264`, v.codec_name === "h264"],
+  [`pix_fmt ${v.pix_fmt} = yuv420p`, v.pix_fmt === "yuv420p"],
+  [`durasi ${durasi.toFixed(2)} dtk dalam ${DURASI[0]}–${DURASI[1]} dtk (${jenis})`, durasi >= DURASI[0] && durasi <= DURASI[1]],
+];
+const laporan = [
+  `QA visual: ${mp4}`,
+  ...cek.map(([t, ok]) => `${ok ? "LOLOS" : "GAGAL"}  ${t}`),
+  `info   audio: ${a ? `${a.codec_name} ${a.sample_rate} Hz` : "tidak ada"}`,
+].join("\n");
+
+const nama = path.basename(mp4).replace(/\.[^.]+$/, "");
+const folder = path.join("out", "qa", nama);
+rmSync(folder, { recursive: true, force: true });
+mkdirSync(folder, { recursive: true });
+writeFileSync(path.join(folder, "laporan.txt"), laporan + "\n");
+
+// Garis zona aman: area di luar zona diarsir merah tipis + garis batas merah.
+const kotak = [
+  `drawbox=x=0:y=0:w=iw:h=${AMAN.atas}:color=red@0.18:t=fill`,
+  `drawbox=x=0:y=ih-${AMAN.bawah}:w=iw:h=${AMAN.bawah}:color=red@0.18:t=fill`,
+  `drawbox=x=0:y=${AMAN.atas}:w=${AMAN.kiri}:h=ih-${AMAN.atas + AMAN.bawah}:color=red@0.18:t=fill`,
+  `drawbox=x=iw-${AMAN.kanan}:y=${AMAN.atas}:w=${AMAN.kanan}:h=ih-${AMAN.atas + AMAN.bawah}:color=red@0.18:t=fill`,
+  `drawbox=x=${AMAN.kiri}:y=${AMAN.atas}:w=iw-${AMAN.kiri + AMAN.kanan}:h=ih-${AMAN.atas + AMAN.bawah}:color=red:t=4`,
+].join(",");
+
+const waktu = [0];
+for (let t = setiap; t < durasi - 0.05; t += setiap) waktu.push(t);
+waktu.push(Math.max(0, durasi - 1 / FPS));
+for (const t of waktu) {
+  const berkas = path.join(folder, `f-${t.toFixed(1).padStart(5, "0")}.png`);
+  execFileSync("ffmpeg", ["-v", "error", "-y", "-ss", String(t), "-i", mp4, "-frames:v", "1", "-vf", kotak, berkas]);
+}
+
+const potret = readdirSync(folder).filter((f) => f.startsWith("f-")).sort();
+const kolom = Math.min(6, potret.length);
+const baris = Math.ceil(potret.length / kolom);
+execFileSync("ffmpeg", [
+  "-v", "error", "-y",
+  "-pattern_type", "glob", "-i", path.join(folder, "f-*.png"),
+  "-vf", `scale=270:480,tile=${kolom}x${baris}:padding=8:color=white`,
+  "-frames:v", "1", path.join(folder, "lembar-kontak.png"),
+]);
+
+console.log(laporan);
+console.log(`${potret.length} potret + lembar kontak -> ${folder}/`);
+process.exit(cek.every(([, ok]) => ok) ? 0 : 2);

@@ -1,0 +1,56 @@
+/**
+ * Render semua (atau satu) episode tutorial sekaligus, lengkap dengan hasil ekspornya.
+ *
+ *   node scripts/render-tutorial.mjs            # semua episode berstatus "disetujui"
+ *   node scripts/render-tutorial.mjs 00-contoh  # satu episode, apa pun statusnya
+ *
+ * Per episode, di out/tutorial/<id>/:
+ *   <id>.mp4               versi dengan narasi (bila ada narasi)
+ *   <id>-tanpa-narasi.mp4  versi subtitle saja
+ *   <id>-sampul.png        sampul 1080 × 1920
+ *   <id>-caption.txt       teks unggahan WhatsApp/Instagram
+ *   qa/                    bahan qa-visual (laporan + lembar kontak)
+ * Container cloud: set REMOTION_BROWSER_EXECUTABLE (lihat skill qa-visual).
+ */
+import { execFileSync } from "node:child_process";
+import { mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+
+const pilih = process.argv[2];
+const semua = readdirSync("naskah/tutorial")
+  .filter((f) => /^\d{2}-.+\.json$/.test(f))
+  .map((f) => JSON.parse(readFileSync(`naskah/tutorial/${f}`, "utf8")));
+const daftar = pilih ? semua.filter((e) => e.id === pilih) : semua.filter((e) => e.status === "disetujui");
+if (!daftar.length) {
+  console.error(pilih ? `Episode ${pilih} tidak ada.` : "Belum ada episode berstatus disetujui.");
+  process.exit(1);
+}
+
+const jalankan = (perintah, args) => execFileSync(perintah, args, { stdio: "inherit" });
+const captionUnggahan = (ep) =>
+  [
+    ep.judul.charAt(0).toUpperCase() + ep.judul.slice(1),
+    "",
+    ep.caption.pembuka,
+    ...ep.ringkasan.map((l, i) => `${i + 1}. ${l}`),
+    "",
+    "Toko online ini dibuat dengan Kelolify (kelolify.com).",
+    "",
+    ep.caption.tagar.join(" "),
+  ].join("\n");
+
+for (const ep of daftar) {
+  const folder = `out/tutorial/${ep.id}`;
+  mkdirSync(folder, { recursive: true });
+  jalankan("node", ["scripts/cek-naskah.mjs", `naskah/tutorial/${ep.id}.json`, "--rekaman"]);
+  const adaNarasi = ep.kalimat.some((k) => k.narasi);
+  const versi = adaNarasi ? [[`Tutorial-${ep.id}`, ep.id], [`Tutorial-${ep.id}-tanpa-narasi`, `${ep.id}-tanpa-narasi`]] : [[`Tutorial-${ep.id}-tanpa-narasi`, `${ep.id}-tanpa-narasi`]];
+  for (const [komposisi, nama] of versi) {
+    jalankan("npx", ["remotion", "render", komposisi, `${folder}/${nama}.mp4`, "--log=error"]);
+    jalankan("node", ["scripts/qa-visual.mjs", `${folder}/${nama}.mp4`, "--jenis=tutorial", "--setiap=6"]);
+    rmSync(`${folder}/qa-${nama}`, { recursive: true, force: true });
+    renameSync(`out/qa/${nama}`, `${folder}/qa-${nama}`);
+  }
+  jalankan("npx", ["remotion", "still", `Sampul-${ep.id}`, `${folder}/${ep.id}-sampul.png`, "--log=error"]);
+  writeFileSync(`${folder}/${ep.id}-caption.txt`, captionUnggahan(ep) + "\n");
+  console.log(`Episode ${ep.id} selesai -> ${folder}/`);
+}
