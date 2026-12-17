@@ -41,19 +41,19 @@ Bar langkah bernomor di atas layar HP; subtitle per kalimat di bawah, satu kata 
 | # | Waktu | Layar dan aksi | Bar langkah | Narasi = subtitle |
 |---|---|---|---|---|
 | 1 | 0:00–0:05 | Kartu judul tulisan: "Tutorial · Order PO pertama sampai tagihan DP" | – | Baru pertama ikut PO? Yuk ikuti langkahnya, dari masuk akun sampai tagihan DP. |
-| 2 | 0:05–0:20 | Beranda belum masuk → ketuk Akun Saya → halaman Masuk. Isi nomor WhatsApp (diburamkan) dan password, ketuk **Masuk** | 1 Masuk ke akunmu | Buka website toko, ketuk Akun Saya. Isi nomor WhatsApp dan password, lalu ketuk Masuk. |
-| 3 | 0:20–0:32 | Beranda sudah masuk, tab **Pre-Order**, rail PO Segera Ditutup, ketuk Sarimbit Ayu Lestari Batch 2 | 2 Pilih produk PO | Buka tab Pre-Order, lalu ketuk produk yang mau kamu order. |
+| 2 | 0:05–0:20 | Beranda belum masuk → klik Akun Saya → halaman Masuk. Isi nomor WhatsApp (diburamkan) dan password, klik **Masuk** | 1 Masuk ke akunmu | Buka website toko, klik Akun Saya. Isi nomor WhatsApp dan password, lalu klik Masuk. |
+| 3 | 0:20–0:32 | Beranda sudah masuk, tab **Pre-Order**, rail PO Segera Ditutup, klik Sarimbit Ayu Lestari Batch 2 | 2 Pilih produk PO | Buka tab Pre-Order, lalu klik produk yang mau kamu order. |
 | 4 | 0:32–0:47 | Halaman produk: sorot chip OPEN PO, Tutup PO 31 Jan 2027, Estimasi Tengah Februari 2027, DP Rp30.000/pcs | 3 Cek tanggal tutup PO dan DP | Cek dulu tanggal tutup PO dan perkiraan barang ready. DP Rp30.000 per pcs baru ditagih setelah PO ditutup. |
 | 5 | 0:47–1:00 | Sorot harga yang tertera, harga coret, badge diskon | 4 Kenali harga khususmu | Harga yang tertera ini harga khusus untukmu. Harga coret adalah harga normal sebelum diskon. |
-| 6 | 1:00–1:20 | Pilih Royal Black · Dress Mom Glamour · M, Tambah ke Keranjang. Lalu Koko Kids Pendek · M, Tambah ke Keranjang | 5 Pilih warna, style, ukuran | Pilih warna, style, dan ukuran, lalu ketuk Tambah ke Keranjang. Boleh beberapa variasi sekaligus. |
+| 6 | 1:00–1:20 | Pilih Royal Black · Dress Mom Glamour · M, Tambah ke Keranjang. Lalu Koko Kids Pendek · M, Tambah ke Keranjang | 5 Pilih warna, style, ukuran | Pilih warna, style, dan ukuran, lalu klik Tambah ke Keranjang. Boleh beberapa variasi sekaligus. |
 | 7 | 1:20–1:32 | Di baris Koko Kids, isi catatan "Tika (tetangga)" | 6 Tulis catatan per variasi | Ada titipan? Tulis catatan di variasinya, misalnya nama pemesannya. |
 | 8 | 1:32–1:45 | Ikon tas → halaman Keranjang; sorot "belum jadi pesanan" | 7 Keranjang belum pesanan | Ingat, barang di keranjang belum terpesan. Kalau berhenti di sini, PO bisa keburu tutup dan orderan kamu belum masuk. |
-| 9 | 1:45–2:00 | Kembali ke produk, ketuk **Keep Produk** → halaman Keep, sub Belum Ready, chip "Open PO · bisa diedit" | 8 Ketuk Keep Produk | Ketuk Keep Produk. Pesananmu tercatat dan tersimpan di halaman Keep. |
-| 10 | 2:00–2:15 | Ketuk **Edit**, ubah Koko Kids jadi 2, simpan | 9 Ubah selama PO masih buka | Selama PO masih buka, kamu bisa menambah atau mengurangi pesanan sendiri. |
+| 9 | 1:45–2:00 | Kembali ke produk, klik **Keep Produk** → halaman Keep, sub Belum Ready, chip "Open PO · bisa diedit" | 8 Klik Keep Produk | Klik Keep Produk. Pesananmu tercatat dan tersimpan di halaman Keep. |
+| 10 | 2:00–2:15 | Klik **Edit**, ubah Koko Kids jadi 2, simpan | 9 Ubah selama PO masih buka | Selama PO masih buka, kamu bisa menambah atau mengurangi pesanan sendiri. |
 | 11 | 2:15–2:23 | Transisi "Saat PO ditutup…": chip kartu jadi PO Ditutup, angka merah di menu Tagihan | 10 PO ditutup | Begitu PO ditutup, pesanan terkunci dan tagihan DP terbit otomatis. |
 | 12 | 2:23–2:40 | Menu Tagihan: kartu Tagihan DP Rp90.000 (3 pcs × Rp30.000), tombol Bayar Sekarang disorot | 11 Cek tagihan DP | Buka menu Tagihan. Ini tagihan DP-mu: tiga pcs, Rp90.000. |
-| 13 | 2:40–2:52 | Buka detail tagihan, gulir rincian, ketuk **Download Detail Tagihan (PDF)** | 12 Simpan rincian tagihan | Ketuk tagihannya untuk melihat rincian, dan unduh PDF-nya kalau perlu. |
-| 14 | 2:52–3:00 | Ringkasan 3 poin di kartu | – | Ingat tiga hal: cek tanggal tutup PO, ketuk Keep Produk, dan pantau DP di menu Tagihan. Cara bayarnya ada di video berikutnya. |
+| 13 | 2:40–2:52 | Buka detail tagihan, gulir rincian, klik **Download Detail Tagihan (PDF)** | 12 Simpan rincian tagihan | Klik tagihannya untuk melihat rincian, dan unduh PDF-nya kalau perlu. |
+| 14 | 2:52–3:00 | Ringkasan 3 poin di kartu | – | Ingat tiga hal: cek tanggal tutup PO, klik Keep Produk, dan pantau DP di menu Tagihan. Cara bayarnya ada di video berikutnya. |
 | 15 | 3:00–3:05 | Outro merek Kelolify | – | – |
 
 Narasi ±1.100 karakter.
