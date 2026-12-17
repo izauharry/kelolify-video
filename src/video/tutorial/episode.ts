@@ -18,14 +18,17 @@ export type DataEpisode = {
   rekaman: string;
   /** Bagian rekaman yang dipakai. */
   potong: { mulai: number; selesai: number };
-  /** Musik latar bebas royalti di `public/musik/` (opsional). */
-  musik: string | null;
+  /** Musik latar di `public/musik/`. Tidak diisi = `MUSIK_BAWAAN`; `null` = tanpa musik. */
+  musik?: string | null;
   /** Judul langkah dari naskah (menimpa judul langkah dari skrip rekam). */
   langkah: Langkah[];
   kalimat: Kalimat[];
   ringkasan: string[];
   caption: { pembuka: string; tagar: string[] };
 };
+
+/** Musik latar bawaan serial tutorial: "Happy Home" (Mixkit, bebas royalti), pilihan pemilik 17 Des 2026. */
+export const MUSIK_BAWAAN = "musik/mixkit-happy-home.mp3";
 
 /** Takaran waktu tetap (detik) per bagian episode. */
 export const TAKARAN = { judul: 3, ringkasan: 4, penutup: 3.5 } as const;

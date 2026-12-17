@@ -139,12 +139,14 @@ export const MusikLatar: React.FC<{
   dasar?: number;
   saatNarasi?: number;
 }> = ({ src, rentangNarasi, dasar, saatNarasi }) => {
-  const { fps } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
+  // Memudar 1,5 detik di akhir video supaya lagu tidak terpotong mendadak.
+  const pudar = (f: number) => Math.min(1, Math.max(0, (durationInFrames - f) / (1.5 * fps)));
   return (
     <Audio
       src={staticFile(src)}
       loop
-      volume={(f) => volumeMusik(f / fps, rentangNarasi, { dasar, saatNarasi })}
+      volume={(f) => volumeMusik(f / fps, rentangNarasi, { dasar, saatNarasi }) * pudar(f)}
     />
   );
 };
