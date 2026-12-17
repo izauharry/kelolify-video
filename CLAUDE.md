@@ -97,6 +97,12 @@ public/font/       Archivo variable + lisensi OFL
 public/musik/ · public/suara/ · public/screenshot/   lihat README di tiap folder
 ```
 
+## Skill Claude
+`.claude/skills/`: skill resmi Remotion (`remotion-*`; `remotion-captions` untuk subtitle per kata),
+ElevenLabs (`text-to-speech`, `speech-to-text` untuk waktu tiap kata), dan `ui-demo` (rekam layar toko demo
+dengan Playwright). Sumber, lisensi, dan cara memperbarui: `.claude/skills/SUMBER.md`. Blok "CATATAN LOKAL"
+di tiap SKILL.md menang atas isi skill; CLAUDE.md ini menang atas semuanya.
+
 ## Lisensi
 - Remotion gratis untuk perorangan dan organisasi ≤ 3 orang; lebih dari itu wajib Company License
   (remotion.dev/license). Tim Kelolify tumbuh > 3 orang → beri tahu pemilik.
