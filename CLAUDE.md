@@ -57,8 +57,8 @@ lewat percakapan/berkas project.
   dan HP boleh sampai tepi. UI aplikasi berubah-ubah: tetap cek pratinjau di TikTok/IG sebelum tayang.
 - Semua kalimat inti tampil sebagai teks di layar: banyak orang menonton tanpa suara.
 - Video promosi dirender tanpa musik; musik dan suara ditambah di CapCut (atau `public/musik/`, `public/suara/`).
-  Serial tutorial membawa musik bawaan `MUSIK_BAWAAN` (Happy Home, Mixkit; pilihan pemilik 17 Des 2026).
-  Kecuali **sonic logo** (`public/suara/sonic-logo.mp3`) yang sudah tertanam di outro.
+  Kecuali **sonic logo** (`public/suara/sonic-logo.mp3`) yang sudah tertanam di outro. Serial tutorial membawa
+  musik bawaan `MUSIK_BAWAAN` (Happy Home, Mixkit; pilihan pemilik 17 Des 2026).
 
 ## Visual — arah "Label & Stempel" (sama dengan situs kelolify.com)
 - Warna hanya dari `src/brand/warna.ts`. Navy `#27228F` = tinta stempel: judul besar, stempel, tombol
