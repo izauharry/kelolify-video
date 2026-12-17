@@ -1,5 +1,5 @@
 import { AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
-import { detik, gayaBadan, gayaPadat, warna } from "../brand";
+import { detik, gayaBadan, warna } from "../brand";
 import { AreaAman } from "./AreaAman";
 import { maju, pegas } from "./gerak";
 import { TombolChatWA } from "./TombolChatWA";
@@ -25,11 +25,11 @@ export const DURASI_OUTRO = detik(5);
 export const TUMPANG_OUTRO = 12;
 
 const TAGLINE = [
-  ["Kelola", "pre-order", "dan"],
-  ["ready", "stock", "lebih", "mudah."],
-  ["Tim", "kerja", "lebih", "ringan."],
+  ["Kelola", "Pre-Order", "dan"],
+  ["Ready", "Stock", "Lebih", "Mudah."],
+  ["Tim", "Kerja", "Lebih", "Ringan."],
 ];
-const AKSEN = "ringan.";
+const AKSEN = "Ringan.";
 
 export const OutroKelolify: React.FC = () => {
   const frame = useCurrentFrame();
@@ -80,7 +80,19 @@ export const OutroKelolify: React.FC = () => {
           }}
         />
 
-        <div style={{ ...gayaPadat, fontSize: 90, color: warna.kertas, marginTop: 80 }}>
+        {/* Slogan lebih santai dari judul adegan: Archivo lebar normal, tebal sedang
+            (permintaan pemilik 17 Des: "terlalu bold dan formal"), huruf besar di awal kata. */}
+        <div
+          style={{
+            ...gayaBadan,
+            fontWeight: 600,
+            fontSize: 70,
+            lineHeight: 1.18,
+            letterSpacing: "-0.015em",
+            color: warna.kertas,
+            marginTop: 80,
+          }}
+        >
           {TAGLINE.map((baris, i) => (
             <div key={i} style={{ display: "flex", justifyContent: "center", whiteSpace: "nowrap" }}>
               {baris.map((kata, j) => {
@@ -90,7 +102,7 @@ export const OutroKelolify: React.FC = () => {
                     key={j}
                     style={{
                       display: "inline-block",
-                      marginRight: j < baris.length - 1 ? "0.24em" : 0,
+                      marginRight: j < baris.length - 1 ? "0.26em" : 0,
                       color: kata === AKSEN ? warna.stabilo : undefined,
                       opacity: p,
                       transform: `translateY(${interpolate(p, [0, 1], [28, 0])}px)`,

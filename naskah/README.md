@@ -22,7 +22,7 @@ syaratnya, dan batasannya. Klaim di video tidak boleh melewati daftar ini.
 | 1 | 0–3 dtk | Hook | ≤ 6 kata, masalah yang dikenali |
 | 2 | … | Masalah | |
 | 3 | … | Solusi Kelolify | |
-| 4 | 5 dtk terakhir | Outro merek (`SisipOutro`, sama di semua video) | Kelola pre-order dan ready stock lebih mudah. Tim kerja lebih ringan. · Chat WA untuk demo gratis · kelolify.com |
+| 4 | 5 dtk terakhir | Outro merek (`SisipOutro`, sama di semua video) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com |
 
 ## Catatan untuk CapCut
 Ketukan musik, titik yang perlu efek suara, dan bagian yang perlu narasi (bila ada).
