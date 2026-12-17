@@ -1,0 +1,108 @@
+# CLAUDE.md — kelolify-video
+
+Video promosi Kelolify untuk **TikTok dan Instagram Reels**, dibuat dengan kode (Remotion). Kelolify adalah
+platform toko online preorder + ready stock untuk distributor fashion grosir Indonesia (`kelolify.com`).
+Penontonnya **pemilik toko/brand fashion yang jualan PO**, banyak yang tidak akrab teknologi.
+
+Repo aplikasi Kelolify (`izauharry/kelolify`) adalah **sumber fakta dan merek, hanya dibaca**. Jangan pernah
+mengubahnya dari pekerjaan video.
+
+## Tech stack — jangan diganti tanpa diminta
+Remotion 4 · React 19 · TypeScript. Tanpa Tailwind: gaya inline dari token `src/brand/`.
+
+```bash
+npm install
+npm run studio                      # pratinjau di browser (localhost:3000)
+npm run typecheck
+npx remotion still <Id> out/cek.png --frame=<n> --scale=0.5   # potret satu frame
+npx remotion render <Id> out/<nomor>-<slug>.mp4               # render MP4
+```
+
+Container tanpa Chrome Headless Shell: `npx remotion browser ensure` (unduh ±100 MB). Kalau unduhan diblok,
+pakai browser terpasang: `REMOTION_BROWSER_EXECUTABLE=/path/ke/headless_shell` (dibaca `remotion.config.ts`).
+
+## Alur kerja satu video
+1. **Naskah dulu.** Tulis `naskah/<nomor>-<slug>.md` dari templat `naskah/README.md`, termasuk bagian
+   "Fakta yang dipegang naskah" yang dicek ke repo Kelolify (`docs/LAPORAN-FITUR.md`, kode fiturnya).
+   Kirim naskahnya ke pemilik dan **tunggu persetujuan** sebelum merangkai animasi.
+2. **Rangkai** `src/video/<NamaVideo>.tsx` dari komponen `src/komponen/`; daftarkan di `src/Root.tsx`.
+   Komponen baru yang bisa dipakai video lain masuk `src/komponen/` + `src/komponen/index.ts`.
+3. **Periksa** (gerbang di bawah), render MP4, kirim MP4 + satu potret per adegan ke pemilik.
+4. Pemilik menambah musik tren / suara di CapCut. Jangan mencoba memasukkan musik tren lewat kode.
+
+Satu video = satu PR berisi naskah + kode. MP4 tidak di-commit (`out/` di-.gitignore); hasilnya dikirim
+lewat percakapan/berkas project.
+
+## Format — aturan yang mengikat
+- **1080 × 1920, 9:16, 30 fps, H.264** (`src/brand/format.ts`, `remotion.config.ts`).
+- **Durasi 15–30 detik.** Satu video, satu fitur.
+- **Hook di 3 detik pertama**, ≤ 6 kata, berupa masalah yang dikenali pemilik toko dari mejanya sendiri
+  ("Masih cek mutasi satu-satu?"). **Frame pertama sudah berisi teks**: frame 0 jadi kesan pertama di feed.
+- Susunan: hook → masalah → solusi Kelolify (layar bergerak) → **ajakan**.
+- **Ajakan selalu ke WhatsApp** (kampanye iklan klik-ke-WhatsApp): `<PenutupCTA>` dengan tombol
+  "Chat WA untuk demo gratis" dan `kelolify.com`, tahan ≥ 3 detik. Nomor WA dipasang di tombol iklan, bukan
+  di video.
+- **Zona aman:** teks dan tombol di dalam `<AreaAman>` (atas 220, bawah 420, kiri 60, kanan 120 px). Latar
+  dan HP boleh sampai tepi. UI aplikasi berubah-ubah: tetap cek pratinjau di TikTok/IG sebelum tayang.
+- Semua kalimat inti tampil sebagai teks di layar: banyak orang menonton tanpa suara.
+- Video dirender tanpa audio; musik dan suara ditambah di CapCut (atau `public/musik/`, `public/suara/`).
+
+## Visual — arah "Label & Stempel" (sama dengan situs kelolify.com)
+- Warna hanya dari `src/brand/warna.ts`. Navy `#27228F` = tinta stempel: judul besar, stempel, tombol
+  utama, adegan penutup. Abu `mailer` = latar bawaan. Stabilo `#FFE400` = sapuan di kata penting,
+  **satu sapuan per adegan**. Teks badan `tinta` #222126; teks sekunder = tinta berpudar, bukan abu.
+- Font hanya **Archivo** (`src/brand/font.ts`): `gayaPadat` untuk judul/label/stempel, `gayaBadan` untuk isi.
+- **Stempel hanya untuk status yang memang informasinya** (Lunas, Siap kirim, Siap cetak, Gratis coba).
+  Gerak khasnya: stempel mendarat dari 1,9× ke ukurannya, sekali.
+- Dokumen = kertas (`<Kertas>`, sudut 4px, bayangan ber-offset), bukan kartu mengambang.
+- **Dilarang:** gradasi, kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji.
+- Band navy penuh hanya di adegan penutup.
+- **Tombol WhatsApp: teks gelap di atas hijau** (putih di atas #25D366 kontrasnya ±2:1). Ikon chat umum,
+  bukan logo WhatsApp.
+- Logo hanya dari berkas asli (`public/brand/`, `<Logo>`). Jangan menggambar ulang huruf K.
+- Tanpa logo bank, logo marketplace, atau merek ponsel. Aplikasi bank ditulis "m-Banking" (`<IkonBank>`).
+- Huruf terkecil di video 24 px (di layar HP ±9 pt). Teks inti ≥ 60 px.
+
+## Bahasa
+- Penonton = pemilik toko → sapaan **Anda**. Chat reseller di dalam adegan boleh gaya WA ("Kak", "aku").
+- Kosakata reseller: **tagihan** (bukan nota/invoice), DP, ongkir, resi, PO, ready, keep, pcs, lunas, transfer.
+- Tanpa HURUF KAPITAL untuk penekanan (label stempel dan "KEPADA" di kertas adalah gaya label, bukan penekanan).
+- Satu baris di layar ≤ 8 kata. Kalimat pendek seperti chat WA, bukan brosur. Tanpa "solusi terbaik",
+  "revolusioner", "all-in-one", dan kata kosong sejenis.
+- **Klaim harus benar menurut repo Kelolify.** Jangan menjanjikan yang belum ada (contoh: Cek Transfer hanya
+  BRI, Mandiri, BCA, lewat HP Android). Ragu → tanyakan pemilik.
+- **Jangan menulis harga langganan Kelolify** di video: harga diatur dari panel platform dan bisa berubah.
+- Data di video **fiktif**: nama pembeli, nomor tagihan, nominal. Jangan pakai nama/nomor pelanggan asli.
+- Tangkapan layar asli hanya dari toko demo `contoh.kelolify.com` (`public/screenshot/`), tidak pernah dari
+  toko penyewa sungguhan.
+
+## Gerbang sebelum menyatakan video selesai
+1. `npm run typecheck` lolos.
+2. Potret **satu frame per adegan** (`remotion still`) dan lihat sendiri: teks tidak terpotong/terbungkus
+   aneh, semua di dalam zona aman, frame 0 berisi teks.
+3. Render MP4, lalu `ffprobe` memastikan 1080×1920, 30 fps, durasinya sesuai naskah.
+4. Laporan ke pemilik: MP4 + potret adegan + daftar teks di layar.
+
+## Struktur
+```
+naskah/            naskah per video (+ templat di README.md)
+src/brand/         warna, font, format & zona aman (satu sumber untuk semua video)
+src/komponen/      potongan siap pakai: Latar, AreaAman, TeksHook, Stabilo, Stempel, Kertas, LayarHP,
+                   NotifikasiHP, GelembungChat, KartuTagihan, LabelKeterangan, Penghitung, TombolChatWA,
+                   Logo, PenutupCTA, ikon, pembantu gerak & rupiah
+src/video/         satu berkas per video
+src/Root.tsx       daftar komposisi (id = nama video untuk perintah render)
+public/brand/      logo asli + turunannya (scripts/salin-brand.py dari repo Kelolify)
+public/font/       Archivo variable + lisensi OFL
+public/musik/ · public/suara/ · public/screenshot/   lihat README di tiap folder
+```
+
+## Lisensi
+- Remotion gratis untuk perorangan dan organisasi ≤ 3 orang; lebih dari itu wajib Company License
+  (remotion.dev/license). Tim Kelolify tumbuh > 3 orang → beri tahu pemilik.
+- Archivo: SIL Open Font License (`public/font/OFL-Archivo.txt`).
+- Musik di `public/musik/` wajib bebas royalti dan lisensinya dicatat di README folder itu.
+
+## Gaya jawaban
+Bahasa Indonesia, ringkas. Identifier dan path tetap Inggris/sesuai kode. Saat mengubah kode, sebutkan
+berkas + alasan singkat.
