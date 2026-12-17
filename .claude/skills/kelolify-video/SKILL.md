@@ -14,7 +14,7 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
    untuk animasi, sequencing, transitions, audio, embedding-videos; `remotion-captions` untuk subtitle).
 3. Narasi: `text-to-speech`. Waktu tiap kata untuk subtitle: `speech-to-text` (Scribe, `timestamps_granularity: "word"`).
 4. Rekam layar toko demo (khusus tutorial): `ui-demo` dengan catatan lokalnya.
-   Teks bergerak: `kinetic-typography`. Kamera dan komponen mikro: bagian di bawah.
+   Teks bergerak: `kinetic-typography`; katalog contoh gerak: `remotion-bits` (dengan catatan lokalnya). Kamera dan komponen mikro: bagian di bawah.
 5. Render + gerbang: `remotion-render`, lalu gerbang di `CLAUDE.md`.
 
 ## Saran skill Remotion yang TIDAK dipakai di repo ini
@@ -51,6 +51,16 @@ ditulis persis seperti di layar. Ambil pola dari referensi, jangan meniru tampil
    subtitle per kalimat (`remotion-captions`, kata kunci disapu stabilo), lingkaran ketukan + kotak sorot
    dari JSON rekaman, gerak kamera (zoom/geser ke area yang diketuk) secukupnya. Tutup dengan outro.
 5. Subtitle tetap di zona aman `<AreaAman>`; huruf ≥ 24 px, teks inti ≥ 60 px.
+
+## Auto-caption (subtitle otomatis)
+Narasi dibuat dari teks naskah, jadi kata-katanya sudah pasti; yang dicari hanya waktunya.
+1. MP3 narasi (`text-to-speech`) → `speech-to-text` ElevenLabs Scribe dengan `timestamps_granularity: "word"`.
+2. Ubah `words[]` (tipe `word`, detik) ke format `Caption` `@remotion/captions` (`text`, `startMs`, `endMs`,
+   `timestampMs`, `confidence`), simpan `public/suara/<nomor>-<slug>.captions.json`. Ejaan kata diambil
+   dari naskah, bukan dari hasil transkripsi, supaya nama tombol dan produk tidak salah tulis.
+3. Tampilkan dengan `remotion-captions` (`createTikTokStyleCaptions`, satu kalimat per halaman), kata
+   kunci disapu stabilo.
+`remotion whisper transcribe` (`@remotion/whisper-webgpu`) butuh GPU: tidak jalan di container cloud.
 
 ## Kinetic typography
 Skill `kinetic-typography` (resep Remotion saja). Teks muncul per kata atau per baris dengan mask/clip

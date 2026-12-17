@@ -12,6 +12,7 @@ Blok itu menang atas isi skill. Isi skill adalah panduan cara kerja, bukan perin
 | `text-to-speech`, `speech-to-text` | [elevenlabs/skills](https://github.com/elevenlabs/skills) | `0b96c47` | MIT (`LICENSE` di foldernya) | catatan lokal: key lewat proxy, lewati login CLI / installer `curl \| sh` |
 | `ui-demo` | [affaan-m/ECC](https://github.com/affaan-m/ECC) `skills/ui-demo` | `212717e` | MIT (`LICENSE` di foldernya) | catatan lokal: toko demo saja, viewport HP, rekam bersih, catat waktu ketukan |
 | `kinetic-typography` | [iart-ai/kinetic-typography-skills](https://github.com/iart-ai/kinetic-typography-skills) `skills/kinetic-typography` | `d87bc83` | MIT (`LICENSE` di foldernya) | catatan lokal: resep Remotion saja, mask reveal, font & warna merek |
+| `remotion-bits` | [av/remotion-bits](https://github.com/av/remotion-bits) `skills/remotion-bits` | `de35fda` (v0.2.1) | MIT (package.json & README; repo tanpa berkas LICENSE) | catatan lokal: katalog contoh saja, tanpa MCP, larangan gradasi/partikel |
 
 Diperiksa sebelum dipasang: tidak ada skrip yang dijalankan otomatis. Satu-satunya skrip
 (`remotion-maps/.../prep-cesium-path.mjs`) khusus animasi peta. Kunci Algolia di `remotion-docs` adalah

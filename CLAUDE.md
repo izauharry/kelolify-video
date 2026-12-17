@@ -101,7 +101,7 @@ public/musik/ · public/suara/ · public/screenshot/   lihat README di tiap fold
 `.claude/skills/kelolify-video/` = **panduan rumah**, dimuat sebelum skill lain (cara memakai skill pihak
 ketiga tanpa melanggar aturan ini, alur promosi dan serial tutorial). Lainnya: skill resmi Remotion (`remotion-*`; `remotion-captions` untuk subtitle per kata),
 ElevenLabs (`text-to-speech`, `speech-to-text` untuk waktu tiap kata), `ui-demo` (rekam layar toko demo
-dengan Playwright), dan `kinetic-typography` (teks bergerak). Sumber, lisensi, dan cara memperbarui: `.claude/skills/SUMBER.md`. Blok "CATATAN LOKAL"
+dengan Playwright), `kinetic-typography` (teks bergerak), dan `remotion-bits` (katalog contoh gerak). Sumber, lisensi, dan cara memperbarui: `.claude/skills/SUMBER.md`. Blok "CATATAN LOKAL"
 di tiap SKILL.md menang atas isi skill; CLAUDE.md ini menang atas semuanya.
 
 ## Lisensi
