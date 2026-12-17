@@ -13,8 +13,9 @@ sama tiap video. Jadi outro **tidak punya teks per video**. Pesan khusus fitur d
 sebelum outro.
 
 ## Fakta yang dipegang naskah
-- Tagline = hero situs kelolify.com: "Kelola Toko Lebih Rapi. Jualan Lebih Tenang."
-  (repo Kelolify `src/lib/platformCopy.ts`), ditulis huruf kalimat biasa di video.
+- Slogan outro dipilih pemilik 17 Des 2026: "Kelola pre-order dan ready stock lebih mudah. Tim kerja
+  lebih ringan." (tagline situs "Kelola Toko Lebih Rapi…" dinilai terlalu sempit di "toko").
+  Benar menurut repo Kelolify: platform ini untuk pre-order + ready stock.
 - Ajakan ke WhatsApp; nomor WA dipasang di tombol iklan, tidak ditulis di video.
 - Logo dari berkas asli `public/brand/` (lambang K + wordmark putih).
 
@@ -24,10 +25,10 @@ sebelum outro.
 | 0–12 | 0–0,4 dtk | Band navy naik dari bawah menutup adegan terakhir video | (teks adegan sebelumnya) |
 | 10–24 | 0,3–0,8 dtk | Lambang K putih mendarat 1,9× → 1× (gerak stempel khas Kelolify) | |
 | 20–32 | 0,7–1,1 dtk | Wordmark "kelolify" menyusul dari bawah | kelolify |
-| 32–50 | 1,1–1,7 dtk | Tagline kata demi kata, "tenang." berwarna stabilo | Kelola toko lebih rapi. · Jualan lebih **tenang.** |
-| 48–150 | 1,6–5 dtk | Tombol WA hijau (teks gelap) muncul lalu berdenyut, domain di bawahnya | Chat WA untuk demo gratis · kelolify.com |
+| 32–58 | 1,1–1,9 dtk | Slogan kata demi kata, tiga baris, "ringan." berwarna stabilo | Kelola pre-order dan · ready stock lebih mudah. · Tim kerja lebih **ringan.** |
+| 54–150 | 1,8–5 dtk | Tombol WA hijau (teks gelap) muncul lalu berdenyut, domain di bawahnya | Chat WA untuk demo gratis · kelolify.com |
 
 ## Catatan untuk CapCut
 - Titik ketukan musik yang pas: frame 10–14 (lambang mendarat), cocok untuk satu "tuk" stempel.
-- Bila nanti ada narasi: "Kelolify. Kelola toko lebih rapi, jualan lebih tenang. Chat WA untuk
-  demo gratis." (±4 detik).
+- Bila nanti ada narasi: "Kelolify. Kelola pre-order dan ready stock lebih mudah. Tim kerja lebih
+  ringan. Chat WA untuk demo gratis." (±4 detik).

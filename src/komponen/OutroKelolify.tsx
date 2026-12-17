@@ -15,9 +15,9 @@ import { TombolChatWA } from "./TombolChatWA";
  *          terakhir; lihat `src/video/CekTransfer.tsx`).
  * - 10–24  lambang K mendarat 1,9× → 1× (gerak stempel khas Kelolify), sekali.
  * - 20–32  wordmark menyusul.
- * - 32–50  tagline situs kelolify.com, "tenang." berwarna stabilo.
- * - 48–    tombol "Chat WA untuk demo gratis" + kelolify.com, ditahan sampai habis
- *          (±3,4 detik terbaca, aturan ajakan ≥ 3 detik).
+ * - 32–58  slogan tiga baris, "ringan." berwarna stabilo.
+ * - 54–    tombol "Chat WA untuk demo gratis" + kelolify.com, ditahan sampai habis
+ *          (±3,2 detik terbaca, aturan ajakan ≥ 3 detik).
  */
 export const DURASI_OUTRO = detik(5);
 
@@ -25,10 +25,11 @@ export const DURASI_OUTRO = detik(5);
 export const TUMPANG_OUTRO = 12;
 
 const TAGLINE = [
-  ["Kelola", "toko", "lebih", "rapi."],
-  ["Jualan", "lebih", "tenang."],
+  ["Kelola", "pre-order", "dan"],
+  ["ready", "stock", "lebih", "mudah."],
+  ["Tim", "kerja", "lebih", "ringan."],
 ];
-const AKSEN = "tenang.";
+const AKSEN = "ringan.";
 
 export const OutroKelolify: React.FC = () => {
   const frame = useCurrentFrame();
@@ -42,7 +43,7 @@ export const OutroKelolify: React.FC = () => {
   const lambangOpasitas = frame < 10 ? 0 : interpolate(lambang, [0, 0.5], [0, 1], { extrapolateRight: "clamp" });
 
   const wordmark = pegas(frame, 20, 180);
-  const domain = pegas(frame, 60, 160);
+  const domain = pegas(frame, 64, 160);
 
   return (
     <AbsoluteFill>
@@ -79,11 +80,11 @@ export const OutroKelolify: React.FC = () => {
           }}
         />
 
-        <div style={{ ...gayaPadat, fontSize: 104, color: warna.kertas, marginTop: 90 }}>
+        <div style={{ ...gayaPadat, fontSize: 90, color: warna.kertas, marginTop: 80 }}>
           {TAGLINE.map((baris, i) => (
-            <div key={i}>
+            <div key={i} style={{ display: "flex", justifyContent: "center", whiteSpace: "nowrap" }}>
               {baris.map((kata, j) => {
-                const p = pegas(frame, 32 + i * 8 + j * 2, 200);
+                const p = pegas(frame, 32 + i * 7 + j * 2, 200);
                 return (
                   <span
                     key={j}
@@ -103,8 +104,8 @@ export const OutroKelolify: React.FC = () => {
           ))}
         </div>
 
-        <div style={{ marginTop: 90 }}>
-          <TombolChatWA teks="Chat WA untuk demo gratis" mulai={48} ukuran={54} />
+        <div style={{ marginTop: 80 }}>
+          <TombolChatWA teks="Chat WA untuk demo gratis" mulai={54} ukuran={54} />
         </div>
         <div
           style={{
