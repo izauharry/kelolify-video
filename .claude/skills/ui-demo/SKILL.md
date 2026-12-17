@@ -24,6 +24,8 @@ metadata:
 > - Skrip rekaman: `scripts/rekam/<nomor>-<slug>.cjs`. Hasil: `out/rekaman/` (di-.gitignore), kirim lewat
 >   berkas project. Playwright + Chromium sudah terpasang di container cloud: jangan `playwright install`.
 > - Akun pembeli uji dibaca dari env (`CONTOH_HP`, `CONTOH_SANDI`), tidak pernah ditulis ke repo.
+> - Contoh lengkap yang sudah diuji: `scripts/rekam/00-contoh.cjs` (format JSON = `DataRekaman`,
+>   `src/komponen/tutorial/rekaman.ts`). Jeda sesudah tiap ketukan ≥ panjang kalimat narasinya (SOP `buat-episode`).
 > - Tahap Discover → Rehearse → Record di bawah tetap wajib.
 
 

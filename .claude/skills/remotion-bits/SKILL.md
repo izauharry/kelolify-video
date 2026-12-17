@@ -9,8 +9,9 @@ description: Animation components and utilities for Remotion video projects. Use
 >   `npx remotion-bits@0.2.1 find "…" --json` / `fetch <id> --json`. Jangan `npm i` paketnya tanpa disebut di PR.
 > - Salin kode yang dipakai ke `src/komponen/` lalu ganti warna dan font dengan token `src/brand/`
 >   ("theme colors" dari docs mereka TIDAK dipakai).
-> - **Dilarang** di repo ini: `GradientTransition`, `Particles`/particle system, `MatrixRain`, latar gradasi,
->   kartu 3D melayang (lihat CLAUDE.md §Visual). `CodeBlock` tidak relevan.
+> - **Dilarang** di repo ini: `GradientTransition` (gradasi bergerak warna-warni), `Particles`/particle system,
+>   `MatrixRain`, kartu 3D melayang. Gradasi latar hanya token `gradasi` merek (lihat CLAUDE.md §Visual).
+>   `CodeBlock` tidak relevan.
 > - Yang cocok: `StaggeredMotion` (daftar/kartu muncul berurutan), `AnimatedCounter` (nominal, jumlah pcs),
 >   `AnimatedText` (reveal per kata, pakai aturan `kinetic-typography` lokal), `TypeWriter` (mengetik di kolom
 >   pencarian/chat), `Scene3D` hanya sebagai rujukan langkah kamera 2D (pola camera rig di panduan rumah).

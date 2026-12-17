@@ -39,3 +39,17 @@ export const tintaPudar = (opasitas: number) => `rgba(34, 33, 38, ${opasitas})`;
 /** Warna nama pengirim di gelembung chat grup, meniru nama berwarna di grup WA.
  *  Hanya untuk `GelembungChat`, bukan warna merek. */
 export const warnaNamaChat = [warna.navy, "#B4237A", "#0E7C66", "#9A5B00"] as const;
+
+/**
+ * Gradasi latar dari warna hero kelolify.com (putusan pemilik 17 Des 2026: "warna hero dan gradasi
+ * agar tidak terlihat flat"). Hanya dalam keluarga warna merek: abu mailer → kertas, navy → navy gelap.
+ * Tanpa gradasi warna-warni, tanpa gradasi di teks.
+ */
+export const gradasi = {
+  /** Latar bawaan: abu hero, sedikit lebih terang di atas. */
+  mailer: `linear-gradient(180deg, #F4F5F8 0%, ${warna.mailer} 48%, #D9DCE5 100%)`,
+  /** Latar kertas: putih ke abu sangat muda. */
+  kertas: `linear-gradient(180deg, ${warna.kertas} 0%, #F1F2F6 100%)`,
+  /** Band navy: navy di kiri atas ke navy gelap, dengan cahaya navy terang samar. */
+  navy: `radial-gradient(120% 70% at 20% 0%, rgba(109, 102, 222, 0.35) 0%, rgba(109, 102, 222, 0) 60%), linear-gradient(165deg, ${warna.navy} 0%, ${warna.navyGelap} 100%)`,
+} as const;

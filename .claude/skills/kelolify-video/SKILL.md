@@ -21,16 +21,20 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
 - **Tanpa Tailwind**, tanpa `create-video` baru: proyek sudah ada. Gaya inline dari token `src/brand/`.
 - **Font lokal** dari `src/brand/font.ts` (`staticFile`) untuk video jadi: render tak boleh bergantung
   jaringan. `@remotion/google-fonts` terpasang hanya untuk mencoba font baru di Studio; font yang dipilih
-  pemilik disalin ke `public/font/` (+ lisensi OFL) sebelum dipakai di video. Font merek: Plus Jakarta Sans Bold untuk slogan (huruf besar di awal kata),
-  Inter untuk sub judul, deskripsi, angka, tombol; Archivo padat untuk judul adegan/label/stempel.
-  (Putusan pemilik 17 Des 2026; ikuti `src/brand/font.ts` terbaru di `main`.)
+  pemilik disalin ke `public/font/` (+ lisensi OFL) sebelum dipakai di video.
+  Pembagian font (putusan pemilik 17 Des 2026): **Plus Jakarta Sans ExtraBold (`gayaJudul`) untuk judul
+  adegan, hook, dan judul tutorial**; Plus Jakarta Sans Bold untuk slogan (huruf besar di awal kata); Inter
+  untuk sub judul, deskripsi, angka, tombol, subtitle; Archivo padat hanya untuk label dan stempel.
+  Komponen tutorial mengambil judul dari `gayaJudulTutorial` (`src/komponen/tutorial/gaya.ts`).
 - **Warna hanya dari `src/brand/warna.ts`.** Contoh warna sorot di `remotion-captions` (hijau) diganti
   stabilo `#FFE400` di belakang kata, teks tetap tinta `#222126`.
-- **Dilarang** walau ada di skill: light leaks, gradasi, motion blur dekoratif, kaca buram, emoji, 3D,
-  peta. Transisi cukup potong, geser, atau usap singkat (`@remotion/transitions`) bila memang perlu.
+- **Gradasi hanya dari warna hero** (`gradasi` di `src/brand/warna.ts`, lewat `<Latar>`): abu → kertas,
+  navy → navy gelap. **Dilarang** walau ada di skill: gradasi warna-warni, light leaks, motion blur
+  dekoratif (blur hanya untuk gerak kamera), kaca buram, emoji, 3D, peta. Transisi cukup potong, geser, atau usap singkat (`@remotion/transitions`) bila memang perlu.
 - Jangan menambah paket (`npx remotion add …`) tanpa menyebutkannya di PR; versi semua `@remotion/*`
   harus sama dengan `remotion` di `package.json`.
-- Musik tren tidak lewat kode (CapCut). Audio yang boleh ditanam: narasi ElevenLabs dan sonic logo outro.
+- Musik tren tidak lewat kode (CapCut). Audio yang boleh ditanam: narasi ElevenLabs, sonic logo outro,
+  efek suara `public/sfx/`, dan musik bebas royalti tercatat di `public/musik/README.md`.
 
 ## Promosi fitur (TikTok/Reels)
 - 1080 × 1920, 30 fps, **15–30 detik**, satu video satu fitur. Hook ≤ 6 kata di 3 detik pertama,
@@ -41,17 +45,14 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
 - Sapaan **Anda**. Naskah dulu (`naskah/`), tunggu persetujuan pemilik sebelum merangkai.
 
 ## Serial tutorial pembeli (±2 menit per episode)
-Dibagikan penyewa ke pembelinya, jadi sapaan **kamu**. Satu episode = satu situasi pembeli, nama tombol
-ditulis persis seperti di layar. Ambil pola dari referensi, jangan meniru tampilan platform lain.
-1. **Naskah** per langkah: teks narasi per kalimat + tombol yang diketuk + kata kunci yang disorot.
-2. **Rekam** `contoh.kelolify.com` dengan `ui-demo` (viewport HP, rekam bersih, simpan JSON waktu & posisi
-   ketukan). Data yang diketik fiktif.
-3. **Narasi** per kalimat dengan `text-to-speech` (hemat kuota: render ulang hanya kalimat yang berubah),
-   lalu `speech-to-text` untuk waktu tiap kata.
-4. **Rangkai** di Remotion: rekaman di dalam bingkai HP (`<LayarHP>`), bar langkah bernomor di atas,
-   subtitle per kalimat (`remotion-captions`, kata kunci disapu stabilo), lingkaran ketukan + kotak sorot
-   dari JSON rekaman, gerak kamera (zoom/geser ke area yang diketuk) secukupnya. Tutup dengan outro.
-5. Subtitle tetap di zona aman `<AreaAman>`; huruf ≥ 24 px, teks inti ≥ 60 px.
+Dibagikan penyewa ke pembelinya: sapaan **kamu**, satu episode satu situasi pembeli, nama tombol persis
+seperti di layar. Jenis komponen setara referensi (ChicSpace), tampilan tetap gaya Kelolify, bukan tiruan.
+**SOP lengkap: skill `buat-episode`.** Episode = data, bukan kode: `naskah/tutorial/<id>.json` +
+rekaman, dirangkai template `src/video/tutorial/EpisodeTutorial.tsx` (60 fps):
+kartu judul (3 dtk) → rekaman di bingkai HP → ringkasan (4 dtk) → penutup "Selamat belanja!" + Kelolify (3,5 dtk).
+Komposisi per episode: `Tutorial-<id>`, `Tutorial-<id>-tanpa-narasi` (subtitle saja), `Sampul-<id>` (gambar diam).
+Skrip: `scripts/rekam/`, `cek-naskah.mjs`, `narasi-elevenlabs.mjs`, `render-tutorial.mjs` (render sekaligus +
+sampul + caption unggahan + QA).
 
 ## Auto-caption (subtitle otomatis)
 Narasi dibuat dari teks naskah, jadi kata-katanya sudah pasti; yang dicari hanya waktunya.
@@ -89,27 +90,26 @@ reveal (naik dari garis dasar tersembunyi), jeda antarkata 2–3 frame, lalu dia
 sapuan stabilo di satu kata, bukan huruf membesar atau berwarna-warni. Gerak stempel (1,9× → 1×, sekali)
 hanya untuk label status.
 
-## Camera rig (zoom & geser ke bagian layar)
-Tidak ada skill pihak ketiga yang layak; pakai pola ini. Satu komponen kamera membungkus `<LayarHP>`:
-- Kamera = `transform: translate(x, y) scale(s)` pada pembungkus, `transformOrigin: "0 0"`, dihitung dari
-  titik fokus (pusat elemen dari JSON rekaman `ui-demo`, dalam piksel rekaman 780×1688 dikali skala layar).
-- Tiap gerak: `spring({ frame, fps, config: { damping: 200 } })` atau `interpolate` dengan
-  `Easing.inOut(Easing.cubic)`, 12–18 frame. Zoom 1× → 1,6–2,2× ke tombol yang akan diketuk, tahan selama
-  narasi kalimat itu, lalu kembali 1× sebelum pindah halaman. Satu zoom per langkah, tanpa goyang/whip pan.
-- Fokus dijepit supaya tepi layar HP tidak keluar bingkai (clamp translate ke batas layar).
-- Lingkaran ketukan dan kotak sorot ikut di dalam pembungkus kamera supaya tetap menempel di tombolnya;
-  subtitle dan bar langkah di luar pembungkus (tidak ikut zoom), tetap di `<AreaAman>`.
-
-## Komponen mikro tutorial (dibuat sendiri di `src/komponen/`)
-- **Lingkaran ketukan:** lingkaran navy transparan ±60 px di titik ketukan, membesar 0,6× → 1× lalu
-  memudar dalam ±10 frame, tepat di frame ketukan dari JSON rekaman.
-- **Kotak sorot:** bingkai 4 px sudut 4 px warna stabilo di sekeliling tombol/kolom yang dibahas, muncul
-  sebelum ketukan dan hilang sesudahnya. Satu sorotan pada satu waktu.
-- **Bar langkah bernomor** di atas HP: "Langkah 2 dari 5 · Keep Produk"; nomor aktif navy, sisanya pudar.
-- **Notifikasi/konfirmasi** pakai `<NotifikasiHP>`/`<GelembungChat>` yang sudah ada sebelum membuat baru.
-- Semua komponen baru masuk `src/komponen/index.ts`, warna dan font dari token `src/brand/`.
+## Komponen tutorial (`src/komponen/tutorial/`, sudah ada: pakai ulang)
+- `LayarRekaman`: rekaman di `<LayarHP>` + **camera rig** (zoom & geser ke tombol, dari `DataRekaman`),
+  kotak sorot stabilo, **titik sentuh** (jalur melengkung, jeda sebelum menekan, tekan, riak), motion blur
+  hanya saat kamera bergerak (`@remotion/motion-blur`, `blurGerak={false}` untuk pratinjau cepat).
+  Zoom bawaan 1,15–1,6× (lebih dari itu HP menutupi bar langkah); `zoom` per ketukan bisa menimpa.
+- `BarLangkah` (kertas di atas HP, nomor aktif navy) dan `SubtitleKalimat` (kertas, satu kata disapu
+  stabilo): di luar kamera, di zona aman. Huruf subtitle 52 px.
+- `KartuJudul` (tempat ilustrasi opsional, judul terlihat sejak frame 0), `RingkasanLangkah`,
+  `PenutupTutorial` (Kelolify sengaja diperlihatkan), `MusikLatar` (mengecil saat narasi, `volumeMusik`).
+- Hitungan murni di `rekaman.ts` (`kameraPada`, `kemajuanKamera`, `volumeMusik`, `langkahPada`).
+- **Gerak seragam:** semua waktu dalam detik dari `PRESET_GERAK` (`src/komponen/gerak.ts`): pegas masuk,
+  kurva kamera, transisi 0,4 dtk, teks tampil ≥ 1,5 dtk, sapuan 0,4 dtk, ketuk (jeda 0,35 / tekan 0,12 /
+  riak 0,5). Komponen baru memakai preset ini, bukan angka frame (tutorial 60 fps, promosi 30 fps).
+- **Efek suara:** `public/sfx/ketuk.wav` dan `langkah.wav`, buatan sendiri (`scripts/buat-sfx.sh`), pelan.
+- **Latar:** `<Latar>` bergradasi warna hero (`gradasi` di `src/brand/warna.ts`).
+- Notifikasi/konfirmasi pakai `<NotifikasiHP>`/`<GelembungChat>` yang sudah ada sebelum membuat baru.
 
 ## Bahasa
-Bahasa Indonesia, kalimat pendek seperti chat WA, satu baris ≤ 8 kata. Kosakata: tagihan (bukan nota),
+Bahasa Indonesia natural (bukan terjemahan), kalimat pendek seperti chat WA, satu baris ≤ 8 kata; rapikan
+dengan `humanizer-id` bila ada. Istilah dari `naskah/tutorial/kamus-istilah.json`, ucapan narasi dari
+`naskah/tutorial/ejaan-bunyi.json`. Kosakata: tagihan (bukan nota),
 DP, ongkir, resi, PO, ready, keep, pcs, lunas, transfer. Klaim harus benar menurut repo Kelolify
 (hanya dibaca). Tanpa harga langganan, tanpa logo bank/marketplace/merek ponsel.

@@ -1,0 +1,14 @@
+{
+  "catatan": "Penggantian teks KHUSUS untuk narasi suara (ElevenLabs), supaya suara AI mengucapkan istilah dengan benar. Subtitle tetap memakai ejaan asli. Entri bertanda dengar=false belum didengar pemilik: dengarkan contoh narasinya, lalu ubah jadi true atau perbaiki ejaannya.",
+  "ganti": [
+    { "tulisan": "Kelolify", "ucapan": "Kelolifai", "dengar": false },
+    { "tulisan": "kelolify.com", "ucapan": "kelolifai titik kom", "dengar": false },
+    { "tulisan": "Pre-Order", "ucapan": "pri-order", "dengar": false },
+    { "tulisan": "Ready Stock", "ucapan": "redi stok", "dengar": false },
+    { "tulisan": "ready stock", "ucapan": "redi stok", "dengar": false },
+    { "tulisan": "Keep", "ucapan": "kiip", "dengar": false },
+    { "tulisan": "DP", "ucapan": "de pe", "dengar": false },
+    { "tulisan": "PO", "ucapan": "pe o", "dengar": false },
+    { "tulisan": "pcs", "ucapan": "pis", "dengar": false }
+  ]
+}

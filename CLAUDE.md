@@ -21,6 +21,14 @@ npx remotion render <Id> out/<nomor>-<slug>.mp4               # render MP4
 Container tanpa Chrome Headless Shell: `npx remotion browser ensure` (unduh ±100 MB). Kalau unduhan diblok,
 pakai browser terpasang: `REMOTION_BROWSER_EXECUTABLE=/path/ke/headless_shell` (dibaca `remotion.config.ts`).
 
+## Hemat token (wajib)
+- File ini singkat; rincian dibaca **saat dibutuhkan**: panduan rumah `.claude/skills/kelolify-video/`,
+  SOP episode `.claude/skills/buat-episode/`, QA `.claude/skills/qa-visual/`. Jangan memuat semua skill.
+- Pakai ulang komponen `src/komponen/` (termasuk `tutorial/`); jangan menulis ulang yang sudah ada.
+- Cek murah dulu: `scripts/cek-naskah.mjs`, lalu potret beberapa frame (`remotion still --scale=0.4`),
+  baru render penuh. Subtitle dari teks naskah; waktu kata dari Whisper lokal (gratis) bila perlu.
+- Dokumen besar repo Kelolify dibaca dengan grep + offset, tidak utuh.
+
 ## Alur kerja satu video
 1. **Naskah dulu.** Tulis `naskah/<nomor>-<slug>.md` dari templat `naskah/README.md`, termasuk bagian
    "Fakta yang dipegang naskah" yang dicek ke repo Kelolify (`docs/LAPORAN-FITUR.md`, kode fiturnya).
@@ -35,8 +43,10 @@ lewat percakapan/berkas project.
 
 ## Format — aturan yang mengikat
 - **1080 × 1920, 9:16, 30 fps, H.264** (`src/brand/format.ts`, `remotion.config.ts`).
-- **Durasi 15–30 detik.** Satu video, satu fitur. Pengecualian: serial tutorial pembeli ±2 menit per episode
-  (sapaan **kamu**, alurnya di `.claude/skills/kelolify-video/SKILL.md`).
+- **Durasi 15–30 detik.** Satu video, satu fitur. Pengecualian: **serial tutorial pembeli** ±2 menit per episode,
+  60 fps, sapaan **kamu**, ikuti SOP skill `buat-episode` (naskah disetujui dulu, template `EpisodeTutorial`).
+  Penutup tutorial **sengaja memperlihatkan Kelolify** (putusan pemilik 17 Des 2026: pembeli toko penyewa perlu
+  kenal Kelolify); tidak ada versi bermerek penyewa.
 - **Hook di 3 detik pertama**, ≤ 6 kata, berupa masalah yang dikenali pemilik toko dari mejanya sendiri
   ("Masih cek mutasi satu-satu?"). **Frame pertama sudah berisi teks**: frame 0 jadi kesan pertama di feed.
 - Susunan: hook → masalah → solusi Kelolify (layar bergerak) → **ajakan**.
@@ -56,7 +66,9 @@ lewat percakapan/berkas project.
 - **Stempel hanya untuk status yang memang informasinya** (Lunas, Siap kirim, Siap cetak, Gratis coba).
   Gerak khasnya: stempel mendarat dari 1,9× ke ukurannya, sekali.
 - Dokumen = kertas (`<Kertas>`, sudut 4px, bayangan ber-offset), bukan kartu mengambang.
-- **Dilarang:** gradasi, kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji.
+- **Gradasi hanya dari warna hero** (token `gradasi` di `src/brand/warna.ts`, dipakai `<Latar>`): abu mailer → kertas,
+  navy → navy gelap. Putusan pemilik 17 Des 2026 supaya tidak flat. Tanpa gradasi warna-warni atau di teks.
+- **Dilarang:** kaca buram, pola titik, gelombang, kartu seragam ber-ikon, emoji.
 - Band navy penuh hanya di adegan penutup.
 - **Tombol WhatsApp: teks gelap di atas hijau** (putih di atas #25D366 kontrasnya ±2:1). Ikon chat umum,
   bukan logo WhatsApp.
@@ -65,6 +77,9 @@ lewat percakapan/berkas project.
 - Huruf terkecil di video 24 px (di layar HP ±9 pt). Teks inti ≥ 60 px.
 
 ## Bahasa
+- **Natural, bukan terjemahan:** kalimat pendek seperti chat WA, bahasa percakapan; rapikan naskah dengan
+  skill `humanizer-id` bila tersedia di sesi. Nama tombol dan istilah dari `naskah/tutorial/kamus-istilah.json`;
+  ucapan narasi dari `naskah/tutorial/ejaan-bunyi.json`.
 - Penonton = pemilik toko → sapaan **Anda**. Chat reseller di dalam adegan boleh gaya WA ("Kak", "aku").
 - Kosakata reseller: **tagihan** (bukan nota/invoice), DP, ongkir, resi, PO, ready, keep, pcs, lunas, transfer.
 - Tanpa HURUF KAPITAL untuk penekanan (label stempel dan "KEPADA" di kertas adalah gaya label, bukan penekanan).

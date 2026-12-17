@@ -31,9 +31,9 @@ const jenis = opsi.jenis ?? "promosi";
 // Sama dengan src/brand/format.ts (skrip ini JS murni, jadi angkanya disalin; ubah keduanya bersamaan).
 const LEBAR = 1080;
 const TINGGI = 1920;
-const FPS = 30;
+const FPS = jenis === "tutorial" ? 60 : 30; // tutorial 60 fps (FPS_TUTORIAL)
 const AMAN = { atas: 220, bawah: 420, kiri: 60, kanan: 120 };
-const DURASI = jenis === "tutorial" ? [60, 150] : [15, 30]; // detik, termasuk outro
+const DURASI = jenis === "tutorial" ? [15, 150] : [15, 30]; // detik, termasuk penutup (tutorial ±2 menit; contoh boleh pendek)
 
 const probe = JSON.parse(
   execFileSync("ffprobe", ["-v", "error", "-show_streams", "-show_format", "-of", "json", mp4]).toString(),

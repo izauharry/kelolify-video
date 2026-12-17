@@ -7,8 +7,8 @@ version: 0.1.0
 > **CATATAN LOKAL KELOLIFY-VIDEO (menang atas isi skill di bawah)**
 > - Di repo ini hanya resep **Remotion** yang dipakai (`interpolate`/`spring` per frame). Abaikan CSS
 >   transition, GSAP, Framer Motion, After Effects: Remotion merender per frame.
-> - Ikuti `.claude/skills/kelolify-video/SKILL.md`: font lokal (Plus Jakarta Sans untuk slogan, Inter,
->   Archivo padat untuk judul adegan), warna dari `src/brand/warna.ts`, satu sapuan stabilo per adegan.
+> - Ikuti `.claude/skills/kelolify-video/SKILL.md`: font lokal (Plus Jakarta Sans ExtraBold untuk judul
+>   adegan/hook, Bold untuk slogan, Inter sekunder, Archivo padat hanya label/stempel), warna dari `src/brand/warna.ts`, satu sapuan stabilo per adegan.
 > - Pilihan gerak: utamakan **mask/clip reveal** per kata atau per baris. Hindari blur-in, text on path,
 >   morph bobot huruf, dan pecah per huruf untuk kalimat panjang: penonton kita membaca di HP, cepat.
 > - Teks harus terbaca diam paling tidak ±1,5 detik sesudah gerak selesai; satu baris ≤ 8 kata.

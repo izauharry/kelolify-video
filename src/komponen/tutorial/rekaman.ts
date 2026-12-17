@@ -1,0 +1,117 @@
+/**
+ * Data rekaman layar toko demo (ditulis `scripts/rekam/*.cjs`, skill `ui-demo`) dan hitungan murni
+ * yang dipakai komponen tutorial: kamera, ketukan, dan volume musik.
+ *
+ * Semua waktu dalam DETIK sejak rekaman mulai (sama dengan waktu di video rekaman: diuji 17 Des 2026,
+ * ketukan jatuh pada frame yang sama). Semua posisi dalam piksel CSS viewport HP (390 × 844).
+ */
+import { interpolate } from "remotion";
+import { PRESET_GERAK } from "../gerak";
+
+export type Ketukan = {
+  /** Detik ketukan terjadi. */
+  t: number;
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  /** Nama tombol persis seperti di layar. */
+  label: string;
+  /** Perbesaran kamera saat mendekat. Kosong = dihitung dari ukuran elemen; 1 = tanpa zoom. */
+  zoom?: number;
+};
+
+export type Langkah = { nomor: number; judul: string; mulai: number };
+
+export type DataRekaman = {
+  /** Lebar & tinggi viewport CSS saat merekam (390 × 844). */
+  lebar: number;
+  tinggi: number;
+  durasi: number;
+  langkah: Langkah[];
+  ketukan: Ketukan[];
+};
+
+/** Kalimat narasi/subtitle. `mulai`/`selesai` dalam detik rekaman. */
+export type Kalimat = {
+  teks: string;
+  /** Satu kata/frasa di `teks` yang disapu stabilo (nama tombol, angka). */
+  sorot?: string;
+  mulai: number;
+  selesai: number;
+  /** Berkas narasi kalimat ini di `public/` (mis. `suara/tutorial/00-contoh/01.mp3`). */
+  narasi?: string;
+};
+
+/** Tempo kamera (detik relatif terhadap ketukan). */
+export const TEMPO_KAMERA = { mendekat: 0.9, sebelum: 0.25, tahan: 0.7, menjauh: 0.6 } as const;
+
+/** Perbesaran bawaan: elemen kira-kira mengisi 40% lebar layar, dijepit 1,15–1,6× (lebih dari itu
+ *  HP menutupi bar langkah dan penonton kehilangan konteks layar). */
+export const zoomBawaan = (k: Ketukan, lebarViewport: number) =>
+  Math.min(1.6, Math.max(1.15, (0.4 * lebarViewport) / Math.max(k.w, 1)));
+
+/**
+ * Kemajuan kamera 0 → 1 → 0 di sekitar satu ketukan: mendekat sebelum ketukan, tahan sebentar
+ * sesudahnya, lalu menjauh. Kurva ease-in-out, tanpa pantulan.
+ */
+export const kemajuanKamera = (detik: number, t: number) => {
+  const { mendekat, sebelum, tahan, menjauh } = TEMPO_KAMERA;
+  const a = t - sebelum - mendekat;
+  const b = t - sebelum;
+  const c = t + tahan;
+  const d = c + menjauh;
+  if (detik <= a || detik >= d) return 0;
+  const kurva = PRESET_GERAK.kamera;
+  if (detik < b) return kurva((detik - a) / (b - a));
+  if (detik <= c) return 1;
+  return 1 - kurva((detik - c) / (d - c));
+};
+
+export type Kamera = { skala: number; fokusX: number; fokusY: number; k: number };
+
+/**
+ * Kamera pada detik tertentu: ketukan dengan kemajuan terbesar yang menang (satu zoom per
+ * langkah). `fokus*` dalam piksel CSS viewport; `k` = kemajuan 0–1.
+ */
+export const kameraPada = (detik: number, data: DataRekaman): Kamera => {
+  let terbaik: Kamera = { skala: 1, fokusX: data.lebar / 2, fokusY: data.tinggi / 2, k: 0 };
+  for (const kt of data.ketukan) {
+    const k = kemajuanKamera(detik, kt.t);
+    if (k > terbaik.k) {
+      const z = kt.zoom ?? zoomBawaan(kt, data.lebar);
+      terbaik = { skala: 1 + (z - 1) * k, fokusX: kt.x + kt.w / 2, fokusY: kt.y + kt.h / 2, k };
+    }
+  }
+  return terbaik;
+};
+
+/** Langkah yang sedang berjalan pada detik tertentu (null sebelum langkah pertama). */
+export const langkahPada = (detik: number, langkah: Langkah[]) => {
+  let aktif: Langkah | null = null;
+  for (const l of langkah) if (detik >= l.mulai) aktif = l;
+  return aktif;
+};
+
+/**
+ * Volume musik latar yang mengecil saat narasi ("ducking"): `dasar` di luar narasi, `saatNarasi`
+ * selama rentang narasi, dengan transisi `transisi` detik di kedua sisi.
+ */
+export const volumeMusik = (
+  detik: number,
+  rentangNarasi: { mulai: number; selesai: number }[],
+  opsi: { dasar?: number; saatNarasi?: number; transisi?: number } = {},
+) => {
+  const { dasar = 0.35, saatNarasi = 0.08, transisi = 0.3 } = opsi;
+  let tekan = 0;
+  for (const r of rentangNarasi) {
+    const k = interpolate(
+      detik,
+      [r.mulai - transisi, r.mulai, r.selesai, r.selesai + transisi],
+      [0, 1, 1, 0],
+      { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+    );
+    tekan = Math.max(tekan, k);
+  }
+  return dasar + (saatNarasi - dasar) * tekan;
+};
