@@ -83,3 +83,13 @@ export const gayaMerek: CSSProperties = {
   lineHeight: 1.2,
   letterSpacing: "-0.02em",
 };
+
+/** Judul besar adegan (hook, judul masalah/solusi, label keterangan): Plus Jakarta Sans
+ *  ExtraBold, pilihan pemilik 17 Des 2026. Lebih lebar dari Archivo padat, jadi ukurannya
+ *  ±0,65× ukuran Archivo padat yang lama. */
+export const gayaJudul: CSSProperties = {
+  fontFamily: FONT_MEREK,
+  fontWeight: 800,
+  letterSpacing: "-0.025em",
+  lineHeight: 1.05,
+};

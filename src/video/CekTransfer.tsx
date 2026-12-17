@@ -3,7 +3,7 @@
  * Contoh pertama sekaligus uji render kerangka repo. 20 detik: 3 adegan + outro merek.
  */
 import { AbsoluteFill, interpolate, Sequence, useCurrentFrame } from "remotion";
-import { detik, gayaBadan, gayaPadat, gayaSemiPadat, tintaPudar, warna, warnaNamaChat } from "../brand";
+import { detik, gayaBadan, gayaJudul, gayaPadat, gayaSemiPadat, tintaPudar, warna, warnaNamaChat } from "../brand";
 import {
   AreaAman,
   GelembungChat,
@@ -81,7 +81,7 @@ const BarisTagihan: React.FC<{ nomor: string; nama: string; total: number; mulai
 const Hook: React.FC = () => (
   <Latar varian="mailer">
     <AreaAman style={{ display: "flex", alignItems: "center" }}>
-      <TeksHook baris={["Masih cek", "mutasi", "satu-satu?"]} stabilo="satu-satu?" ukuran={200} jeda={5} mulai={-6} />
+      <TeksHook baris={["Masih cek", "mutasi", "satu-satu?"]} stabilo="satu-satu?" ukuran={160} jeda={5} mulai={-6} />
     </AreaAman>
   </Latar>
 );
@@ -94,7 +94,7 @@ const Masalah: React.FC = () => {
       <AreaAman style={{ display: "flex", flexDirection: "column", gap: 34 }}>
         <TeksHook
           baris={["Tiap transfer, Anda", "cocokkan sendiri."]}
-          ukuran={104}
+          ukuran={76}
           jeda={3}
           warnaTeks={warna.tinta}
         />
@@ -126,7 +126,7 @@ const Masalah: React.FC = () => {
         >
           <Kertas style={{ padding: "20px 36px", display: "flex", alignItems: "center", gap: 26 }}>
             <IkonBank ukuran={84} />
-            <div style={{ ...gayaPadat, fontSize: 150, color: warna.navy, lineHeight: 0.9 }}>
+            <div style={{ ...gayaJudul, fontSize: 120, color: warna.navy, lineHeight: 0.9 }}>
               <Penghitung dari={3} ke={23} mulai={66} durasi={40} />
             </div>
             <div style={{ ...gayaSemiPadat, fontSize: 48, lineHeight: 1.02 }}>
@@ -218,7 +218,7 @@ const Solusi: React.FC = () => {
         </div>
       </AbsoluteFill>
       <AreaAman>
-        <TeksHook baris={["Biar Kelolify", "yang cek."]} stabilo="Kelolify" ukuran={130} jeda={4} />
+        <TeksHook baris={["Biar Kelolify", "yang cek."]} stabilo="Kelolify" ukuran={100} jeda={4} />
         <div
           style={{
             position: "absolute",
@@ -233,7 +233,7 @@ const Solusi: React.FC = () => {
             miring={-1.5}
             style={{ borderTop: `8px solid ${warna.tinta}`, padding: "22px 34px 24px" }}
           >
-            <div style={{ ...gayaPadat, fontSize: 70, lineHeight: 1.02 }}>
+            <div style={{ ...gayaJudul, fontSize: 54, lineHeight: 1.1 }}>
               Transfer masuk,
               <br />
               tagihan langsung lunas.

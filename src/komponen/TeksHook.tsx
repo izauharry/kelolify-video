@@ -1,5 +1,5 @@
 import { interpolate, useCurrentFrame } from "remotion";
-import { gayaPadat, warna } from "../brand";
+import { gayaJudul, warna } from "../brand";
 import { pegas } from "./gerak";
 import { Stabilo } from "./Stabilo";
 
@@ -27,7 +27,7 @@ export const TeksHook: React.FC<{
   let urutan = 0;
 
   return (
-    <div style={{ ...gayaPadat, fontSize: ukuran, color: warnaTeks, textAlign: rata }}>
+    <div style={{ ...gayaJudul, fontSize: ukuran, color: warnaTeks, textAlign: rata }}>
       {baris.map((b, i) => (
         <div key={i} style={{ display: "block" }}>
           {b.split(" ").map((kata, j) => {

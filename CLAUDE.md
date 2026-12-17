@@ -53,7 +53,8 @@ lewat percakapan/berkas project.
   utama, adegan penutup. Abu `mailer` = latar bawaan. Stabilo `#FFE400` = sapuan di kata penting,
   **satu sapuan per adegan**. Teks badan `tinta` #222126; teks sekunder = tinta berpudar, bukan abu.
 - Font (`src/brand/font.ts`): **Plus Jakarta Sans** Bold (`gayaMerek`) untuk slogan merek di outro, huruf besar di
-  awal kata (pilihan pemilik 17 Des 2026); **Archivo** `gayaPadat` untuk judul adegan/label/stempel;
+  awal kata (pilihan pemilik 17 Des 2026); **Plus Jakarta Sans** ExtraBold (`gayaJudul`) untuk judul adegan & hook; **Archivo** `gayaPadat` hanya untuk
+  label/stempel;
   **Inter** (`gayaSemiPadat` sub judul/angka/tombol, `gayaBadan` deskripsi) sebagai font sekunder (pemilik 17 Des 2026).
 - **Stempel hanya untuk status yang memang informasinya** (Lunas, Siap kirim, Siap cetak, Gratis coba).
   Gerak khasnya: stempel mendarat dari 1,9× ke ukurannya, sekali.
