@@ -51,6 +51,16 @@ pada lembar kontaknya. Hanya audio yang berubah (musik/narasi)? Render audio saj
 (`npx remotion render Tutorial-<id> out/a.wav --codec=wav`) lalu ganti trek audionya dengan ffmpeg `-c:v copy`,
 jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TUTORIAL`), tanpa naik-turun.
 
+**SOP pemilik 18 Des 2026 (mengikat):**
+- **Kamera:** sekali zoom in, kamera tetap dekat lalu bergeser naik/turun ke tombol berikutnya, tanpa zoom out
+  di antaranya. Zoom out hanya bila perlu: di sambungan rekaman (pindah bagian) atau jeda ketukan > 7 dtk
+  (`JEDA_GABUNG_KAMERA`, `kelompokKamera` di `rekaman.ts`). Jangan kembali ke zoom in/out per ketukan.
+- **Jeda antar narasi rapat:** sesudah `hapus-jeda.mjs`, jalankan `node scripts/rapatkan-narasi.mjs <id>`
+  (mempercepat rekaman di sela narasi, ±1,3 dtk per ketukan, maks ×2,5), lalu cek ulang tiap narasi muat.
+- **Pratinjau dulu:** render versi ringan (`--scale=0.5`, tanpa motion blur) untuk dicek pemilik sebelum
+  render penuh. Render penuh hanya satu versi, selalu bernarasi.
+- **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
+
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).
 Satu episode = satu PR (naskah + skrip rekam + daftar episode). MP4 dan rekaman tidak di-commit.

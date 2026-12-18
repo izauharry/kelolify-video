@@ -40,6 +40,8 @@ export type DataRekaman = {
   durasi: number;
   langkah: Langkah[];
   ketukan: Ketukan[];
+  /** Detik sambungan antar bagian rekaman (gabung-rekaman); kamera menjauh di sini. */
+  sambungan?: number[];
 };
 
 /** Kalimat narasi/subtitle. `mulai`/`selesai` dalam detik rekaman. */
@@ -81,19 +83,73 @@ export const kemajuanKamera = (detik: number, t: number, tahan: number = TEMPO_K
 export type Kamera = { skala: number; fokusX: number; fokusY: number; k: number };
 
 /**
- * Kamera pada detik tertentu: ketukan dengan kemajuan terbesar yang menang (satu zoom per
- * langkah). `fokus*` dalam piksel CSS viewport; `k` = kemajuan 0–1.
+ * Gaya kamera ala reel tutorial (pemilik 18 Des 2026: "zoom lalu scroll atas atau bawah tanpa zoom out,
+ * zoom out kalau perlu saja"): sekali mendekat, kamera tetap dekat dan hanya bergeser ke tombol berikutnya.
+ * Menjauh hanya di sambungan rekaman (pindah bagian) atau bila ketukan berikutnya lebih dari
+ * `JEDA_GABUNG_KAMERA` detik sesudah kamera selesai menahan ketukan sebelumnya.
+ */
+export const JEDA_GABUNG_KAMERA = 7;
+
+type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number };
+
+/** Kelompokkan ketukan berurutan yang berdekatan; satu kelompok = satu kali mendekat dan menjauh. */
+export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
+  const { mendekat, sebelum, menjauh } = TEMPO_KAMERA;
+  const titik = [...data.ketukan]
+    .sort((a, b) => a.t - b.t)
+    .map((kt) => ({
+      t: kt.t,
+      tahan: lamaTahan(kt),
+      z: kt.zoom ?? zoomBawaan(kt, data.lebar),
+      x: kt.x + kt.w / 2,
+      y: kt.y + kt.h / 2,
+    }));
+  const hasil: TitikKamera[][] = [];
+  for (const p of titik) {
+    const akhir = hasil[hasil.length - 1];
+    const prev = akhir?.[akhir.length - 1];
+    const lewatSambungan = prev && (data.sambungan ?? []).some((x) => x > prev.t && x < p.t);
+    if (prev && !lewatSambungan && p.t - sebelum - mendekat - (prev.t + prev.tahan + menjauh) <= JEDA_GABUNG_KAMERA) akhir.push(p);
+    else hasil.push([p]);
+  }
+  return hasil;
+};
+
+const cacheKelompok = new WeakMap<DataRekaman, TitikKamera[][]>();
+
+/**
+ * Kamera pada detik tertentu. Tiap kelompok ketukan: mendekat sebelum ketukan pertama, lalu bergeser
+ * (tanpa menjauh) dari tombol ke tombol, dan baru menjauh sesudah ketukan terakhir. `fokus*` dalam
+ * piksel CSS viewport; `k` = kemajuan 0–1.
  */
 export const kameraPada = (detik: number, data: DataRekaman): Kamera => {
-  let terbaik: Kamera = { skala: 1, fokusX: data.lebar / 2, fokusY: data.tinggi / 2, k: 0 };
-  for (const kt of data.ketukan) {
-    const k = kemajuanKamera(detik, kt.t, lamaTahan(kt));
-    if (k > terbaik.k) {
-      const z = kt.zoom ?? zoomBawaan(kt, data.lebar);
-      terbaik = { skala: 1 + (z - 1) * k, fokusX: kt.x + kt.w / 2, fokusY: kt.y + kt.h / 2, k };
-    }
+  const diam: Kamera = { skala: 1, fokusX: data.lebar / 2, fokusY: data.tinggi / 2, k: 0 };
+  let kel = cacheKelompok.get(data);
+  if (!kel) {
+    kel = kelompokKamera(data);
+    cacheKelompok.set(data, kel);
   }
-  return terbaik;
+  const { mendekat, sebelum } = TEMPO_KAMERA;
+  const kurva = PRESET_GERAK.kamera;
+  for (const g of kel) {
+    const awal = g[0];
+    const akhir = g[g.length - 1];
+    if (detik <= awal.t - sebelum - mendekat) continue;
+    const k = Math.max(kemajuanKamera(Math.min(detik, awal.t), awal.t, 0), kemajuanKamera(Math.max(detik, akhir.t), akhir.t, akhir.tahan));
+    if (k <= 0) continue;
+    // Titik aktif: geser dari titik sebelumnya ke titik berikutnya selama `mendekat` detik sebelum ketukannya.
+    let p = awal;
+    for (let i = 1; i < g.length; i++) {
+      const q = g[i];
+      const geserMulai = q.t - sebelum - mendekat;
+      if (detik <= geserMulai) break;
+      const u = kurva(Math.min(1, (detik - geserMulai) / mendekat));
+      p = { t: q.t, tahan: q.tahan, z: g[i - 1].z + (q.z - g[i - 1].z) * u, x: g[i - 1].x + (q.x - g[i - 1].x) * u, y: g[i - 1].y + (q.y - g[i - 1].y) * u };
+      if (u < 1) break;
+    }
+    return { skala: 1 + (p.z - 1) * k, fokusX: p.x, fokusY: p.y, k };
+  }
+  return diam;
 };
 
 /** Langkah yang sedang berjalan pada detik tertentu (null sebelum langkah pertama). */
