@@ -1,7 +1,7 @@
 {
   "id": "03-lunasi-dan-kirim",
-  "status": "draf",
-  "catatan": "Episode 3 serial tutorial pembeli: barang PO datang, lunasi + kirim sekaligus lewat Buat Tagihan + Kirim (lanjutan ep2). Rancangan dibahas pemilik 18 Des 2026. Waktu kalimat perkiraan; dirapikan sesudah rekaman. Fakta layar dicek di contoh.kelolify.com 18 Des: ongkir kurir pilihan pembeli ikut masuk tagihan yang sama (tak ada tagihan ongkir terpisah), catatan untuk admin ada di langkah 2, tombol akhir 'Buat Tagihan + Kirim'.",
+  "status": "disetujui",
+  "catatan": "Episode 3 serial tutorial pembeli: barang PO datang, lunasi + kirim sekaligus lewat Buat Tagihan + Kirim (lanjutan ep2). Rancangan dibahas pemilik 18 Des 2026; naskah disetujui pemilik 18 Des 2026 (Pesanan Diterima dipindah ke paling akhir, tambah produk ready stock). Waktu kalimat perkiraan; dirapikan sesudah rekaman. Fakta layar dicek di contoh.kelolify.com 18 Des: ongkir kurir pilihan pembeli ikut masuk tagihan yang sama (tak ada tagihan ongkir terpisah), catatan untuk admin ada di langkah 2, tombol akhir 'Buat Tagihan + Kirim'.",
   "label": "Tutorial belanja · Episode 3",
   "judul": "Barang PO datang? Lunasi dan kirim",
   "sorotJudul": "Lunasi dan kirim",
@@ -9,7 +9,7 @@
   "rekaman": "rekaman/03-lunasi-dan-kirim",
   "potong": {
     "mulai": 0,
-    "selesai": 249.74
+    "selesai": 250.58
   },
   "langkah": [
     {
@@ -25,57 +25,57 @@
     {
       "nomor": 3,
       "judul": "Centang di Sudah Ready",
-      "mulai": 49.54
+      "mulai": 49.96
     },
     {
       "nomor": 4,
       "judul": "Atur jumlah pcs",
-      "mulai": 76.1
+      "mulai": 76.94
     },
     {
       "nomor": 5,
       "judul": "Ganti Alamat",
-      "mulai": 90.02
+      "mulai": 90.86
     },
     {
       "nomor": 6,
       "judul": "Centang Kirim sebagai dropship",
-      "mulai": 108.58
+      "mulai": 109.42
     },
     {
       "nomor": 7,
       "judul": "Pilih ekspedisi & Ongkir",
-      "mulai": 124.6
+      "mulai": 125.44
     },
     {
       "nomor": 8,
       "judul": "Catatan untuk admin, lalu Lanjut",
-      "mulai": 151.16
+      "mulai": 152.0
     },
     {
       "nomor": 9,
       "judul": "Cek Kredit DP & Ongkir",
-      "mulai": 161.7
+      "mulai": 162.54
     },
     {
       "nomor": 10,
       "judul": "Tunggu dicek admin, cek Tagihan",
-      "mulai": 186.58
+      "mulai": 187.42
     },
     {
       "nomor": 11,
       "judul": "Bayar tagihan",
-      "mulai": 197.12
+      "mulai": 197.96
     },
     {
       "nomor": 12,
       "judul": "Pantau tab Pengiriman",
-      "mulai": 214.42
+      "mulai": 215.26
     },
     {
       "nomor": 13,
       "judul": "Salin nomor resi",
-      "mulai": 229.6
+      "mulai": 230.44
     }
   ],
   "kalimat": [
@@ -124,230 +124,230 @@
       "selesai": 42.74
     },
     {
-      "teks": "Klik Sudah Ready. Sarimbit dan tas Velia sudah di sini.",
+      "teks": "Klik Sudah Ready. Sarimbit, tas Velia, dan tunik ada di sini.",
       "mulai": 43.64,
-      "selesai": 48.64
+      "selesai": 49.06
     },
     {
-      "teks": "Punya lebih dari satu produk PO? Centang saja semuanya.",
-      "mulai": 49.54,
-      "selesai": 54.12
+      "teks": "Punya produk PO lain atau ready stock? Centang saja semuanya.",
+      "mulai": 49.96,
+      "selesai": 54.96
     },
     {
       "teks": "Begitu dicentang, tiga tombol muncul di bawah.",
-      "mulai": 55.02,
-      "selesai": 58.76
+      "mulai": 55.86,
+      "selesai": 59.6
     },
     {
       "teks": "Buat Tagihan Saja: bayar dulu, kirimnya nanti.",
       "sorot": "Buat Tagihan Saja",
-      "mulai": 59.66,
-      "selesai": 63.4
+      "mulai": 60.5,
+      "selesai": 64.24
     },
     {
       "teks": "Request Kirim untuk barang yang sudah lunas, jadi masih mati.",
       "sorot": "Request Kirim",
-      "mulai": 64.3,
-      "selesai": 69.3
+      "mulai": 65.14,
+      "selesai": 70.14
     },
     {
       "teks": "Mau bayar sekaligus kirim? Klik Buat Tagihan + Kirim Barang.",
       "sorot": "Buat Tagihan + Kirim Barang",
-      "mulai": 70.2,
-      "selesai": 75.2
+      "mulai": 71.04,
+      "selesai": 76.04
     },
     {
       "teks": "Halamannya terbuka. Langkah pertama, cek barangnya.",
-      "mulai": 76.1,
-      "selesai": 79.42
+      "mulai": 76.94,
+      "selesai": 80.26
     },
     {
       "teks": "Jumlah pcs bisa kamu atur di sini. Sisanya tetap di Keep.",
       "sorot": "pcs",
-      "mulai": 80.32,
-      "selesai": 85.74
+      "mulai": 81.16,
+      "selesai": 86.58
     },
     {
       "teks": "Sudah pas? Klik Lanjut.",
       "sorot": "Lanjut",
-      "mulai": 86.64,
-      "selesai": 89.12
+      "mulai": 87.48,
+      "selesai": 89.96
     },
     {
       "teks": "Langkah kedua, alamat. Alamat utamamu langsung terpilih.",
-      "mulai": 90.02,
-      "selesai": 93.76
+      "mulai": 90.86,
+      "selesai": 94.6
     },
     {
       "teks": "Mau kirim ke alamat lain? Klik Ganti Alamat.",
       "sorot": "Ganti Alamat",
-      "mulai": 94.66,
-      "selesai": 98.82
+      "mulai": 95.5,
+      "selesai": 99.66
     },
     {
       "teks": "Pilih dari alamat yang sudah kamu simpan.",
-      "mulai": 99.72,
-      "selesai": 103.46
+      "mulai": 100.56,
+      "selesai": 104.3
     },
     {
       "teks": "Kita pilih alamat pelanggan, Bu Sinta.",
-      "mulai": 104.36,
-      "selesai": 107.68
+      "mulai": 105.2,
+      "selesai": 108.52
     },
     {
       "teks": "Paketnya atas nama tokomu? Centang Kirim sebagai dropship.",
       "sorot": "Kirim sebagai dropship",
-      "mulai": 108.58,
-      "selesai": 112.74
+      "mulai": 109.42,
+      "selesai": 113.58
     },
     {
       "teks": "Isi nama online shop kamu dan nomor HP pengirim.",
-      "mulai": 113.64,
-      "selesai": 118.22
+      "mulai": 114.48,
+      "selesai": 119.06
     },
     {
       "teks": "Tombol Lanjut masih mati? Alasannya tertulis di atas tombol.",
       "sorot": "Lanjut",
-      "mulai": 119.12,
-      "selesai": 123.7
+      "mulai": 119.96,
+      "selesai": 124.54
     },
     {
       "teks": "Ternyata ekspedisinya belum dipilih. Ongkir tiap kurir langsung kelihatan.",
       "sorot": "Ongkir",
-      "mulai": 124.6,
-      "selesai": 129.18
+      "mulai": 125.44,
+      "selesai": 130.02
     },
     {
       "teks": "Sudah punya resi sendiri? Klik Punya Resi Sendiri.",
       "sorot": "Punya Resi Sendiri",
-      "mulai": 130.08,
-      "selesai": 134.24
+      "mulai": 130.92,
+      "selesai": 135.08
     },
     {
       "teks": "Isi nama kurir, lalu tempel nomor resinya.",
-      "mulai": 135.14,
-      "selesai": 138.88
+      "mulai": 135.98,
+      "selesai": 139.72
     },
     {
       "teks": "Ongkirnya sudah kamu bayar, atau mau ditagihkan? Tinggal pilih.",
-      "mulai": 139.78,
-      "selesai": 144.36
+      "mulai": 140.62,
+      "selesai": 145.2
     },
     {
       "teks": "Kali ini kita pakai kurir yang ada. Klik J&T EZ.",
-      "mulai": 145.26,
-      "selesai": 150.26
+      "mulai": 146.1,
+      "selesai": 151.1
     },
     {
       "teks": "Ada pesan untuk admin? Tulis di catatan, misalnya kirim hari ini.",
-      "mulai": 151.16,
-      "selesai": 156.58
+      "mulai": 152.0,
+      "selesai": 157.42
     },
     {
       "teks": "Lengkap, tombolnya sudah nyala. Klik Lanjut.",
       "sorot": "Lanjut",
-      "mulai": 157.48,
-      "selesai": 160.8
+      "mulai": 158.32,
+      "selesai": 161.64
     },
     {
       "teks": "Langkah terakhir, konfirmasi. Cek barang dan ongkirnya.",
-      "mulai": 161.7,
-      "selesai": 165.44
+      "mulai": 162.54,
+      "selesai": 166.28
     },
     {
       "teks": "Lihat Kredit DP. Uang DP tadi sudah memotong tagihan.",
       "sorot": "Kredit DP",
-      "mulai": 166.34,
-      "selesai": 170.92
+      "mulai": 167.18,
+      "selesai": 171.76
     },
     {
       "teks": "Ongkir ikut masuk tagihan ini, jadi bayarnya sekali saja.",
-      "mulai": 171.82,
-      "selesai": 176.4
+      "mulai": 172.66,
+      "selesai": 177.24
     },
     {
       "teks": "Salah isi? Klik nomor langkahnya untuk kembali.",
-      "mulai": 177.3,
-      "selesai": 181.04
+      "mulai": 178.14,
+      "selesai": 181.88
     },
     {
       "teks": "Sudah benar? Klik Buat Tagihan + Kirim.",
       "sorot": "Buat Tagihan + Kirim",
-      "mulai": 181.94,
-      "selesai": 185.68
+      "mulai": 182.78,
+      "selesai": 186.52
     },
     {
       "teks": "Tagihan terbit! Admin mengeceknya dulu, baru bisa dibayar.",
-      "mulai": 186.58,
-      "selesai": 190.74
+      "mulai": 187.42,
+      "selesai": 191.58
     },
     {
       "teks": "Berubah pikiran sebelum lunas? Buka tagihannya, klik Batalkan Tagihan.",
       "sorot": "Batalkan Tagihan",
-      "mulai": 191.64,
-      "selesai": 196.22
+      "mulai": 192.48,
+      "selesai": 197.06
     },
     {
       "teks": "Sudah dicek admin? Bayar lewat menu Tagihan.",
       "sorot": "Tagihan",
-      "mulai": 197.12,
-      "selesai": 200.86
+      "mulai": 197.96,
+      "selesai": 201.7
     },
     {
       "teks": "Cara bayarnya sama seperti episode dua.",
-      "mulai": 201.76,
-      "selesai": 205.08
+      "mulai": 202.6,
+      "selesai": 205.92
     },
     {
       "teks": "Begitu admin cek transfermu, tagihannya Lunas.",
       "sorot": "Lunas",
-      "mulai": 205.98,
-      "selesai": 209.3
+      "mulai": 206.82,
+      "selesai": 210.14
     },
     {
       "teks": "Pesananmu pun langsung disiapkan untuk dikirim.",
-      "mulai": 210.2,
-      "selesai": 213.52
+      "mulai": 211.04,
+      "selesai": 214.36
     },
     {
       "teks": "Buka Keep, lalu tab Pengiriman.",
       "sorot": "Pengiriman",
-      "mulai": 214.42,
-      "selesai": 217.32
+      "mulai": 215.26,
+      "selesai": 218.16
     },
     {
       "teks": "Paketmu ada di kolom Dikemas. Klik Lihat Detail.",
       "sorot": "Lihat Detail",
-      "mulai": 218.22,
-      "selesai": 222.38
+      "mulai": 219.06,
+      "selesai": 223.22
     },
     {
       "teks": "Di sini ada alamat tujuan, pengirim dropship, ongkir, dan isi paket.",
-      "mulai": 223.28,
-      "selesai": 228.7
+      "mulai": 224.12,
+      "selesai": 229.54
     },
     {
       "teks": "Begitu admin isi resinya, paket pindah ke Dikirim.",
       "sorot": "Dikirim",
-      "mulai": 229.6,
-      "selesai": 233.76
+      "mulai": 230.44,
+      "selesai": 234.6
     },
     {
       "teks": "Salin nomor resinya untuk lacak paket.",
       "sorot": "resi",
-      "mulai": 234.66,
-      "selesai": 237.98
+      "mulai": 235.5,
+      "selesai": 238.82
+    },
+    {
+      "teks": "Selesai! Barang PO-mu sudah dalam perjalanan.",
+      "mulai": 239.72,
+      "selesai": 243.04
     },
     {
       "teks": "Paket sudah sampai? Klik Pesanan Diterima, ya.",
       "sorot": "Pesanan Diterima",
-      "mulai": 238.88,
-      "selesai": 242.62
-    },
-    {
-      "teks": "Selesai! Barang PO-mu sudah dalam perjalanan.",
-      "mulai": 243.52,
-      "selesai": 246.84
+      "mulai": 243.94,
+      "selesai": 247.68
     }
   ],
   "ringkasan": [
