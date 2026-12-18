@@ -3,7 +3,7 @@ import { AbsoluteFill, interpolate, OffthreadVideo, staticFile, useCurrentFrame,
 import { tintaPudar, warna } from "../../brand";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { BEZEL_HP, LayarHP } from "../LayarHP";
-import { kameraPada, type DataRekaman, type Ketukan } from "./rekaman";
+import { kameraPada, lamaTahan, type DataRekaman, type Ketukan } from "./rekaman";
 
 /** Geometri bingkai HP untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
 export const ukuranLayarRekaman = (data: DataRekaman, lebarHP = 700) => {
@@ -31,21 +31,28 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
   data,
 }) => {
   const { jeda, tekan, riak } = PRESET_GERAK.ketuk;
-  const lamaJalan = 0.7;
-  const muncul = kt.t - jeda - lamaJalan - 0.15;
-  const tiba = kt.t - jeda;
+  // Koordinat tombol baru pasti 0,9 dtk sebelum ketukan (perekam menggulir dulu, lalu mengukur). Titik
+  // muncul sesudahnya supaya tidak melayang di atas halaman yang masih bergulir (pemilik 18 Des 2026:
+  // "animasi klik berantakan").
+  const lamaJalan = 0.2;
+  const muncul = kt.segera ? kt.t : kt.t - jeda - lamaJalan - 0.12;
+  const tiba = kt.segera ? kt.t : kt.t - jeda;
   const akhir = kt.t + riak;
   if (detik < muncul || detik > akhir) return null;
 
   const tujuan = pusat(kt);
-  const asal = sebelum && kt.t - sebelum.t < 3 ? pusat(sebelum) : { x: data.lebar * 0.62, y: data.tinggi * 0.92 };
+  // Jalan pendek dari sedikit di bawah-kanan tombol (bukan dari ketukan sebelumnya: halaman sudah berganti).
+  const asal = kt.segera ? tujuan : { x: tujuan.x + Math.min(60, data.lebar * 0.12), y: tujuan.y + 70 };
+  void sebelum;
   // Kurva kuadrat: titik kendali digeser tegak lurus supaya jalurnya melengkung, bukan lurus.
   const kendali = { x: (asal.x + tujuan.x) / 2 + (tujuan.y - asal.y) * 0.25, y: (asal.y + tujuan.y) / 2 - (tujuan.x - asal.x) * 0.25 };
-  const u = PRESET_GERAK.kamera(interpolate(detik, [muncul + 0.15, tiba], [0, 1], jepit));
+  const u = kt.segera ? 1 : PRESET_GERAK.kamera(interpolate(detik, [muncul + 0.12, tiba], [0, 1], jepit));
   const x = (1 - u) ** 2 * asal.x + 2 * (1 - u) * u * kendali.x + u ** 2 * tujuan.x;
   const y = (1 - u) ** 2 * asal.y + 2 * (1 - u) * u * kendali.y + u ** 2 * tujuan.y;
 
-  const tampak = interpolate(detik, [muncul, muncul + 0.15, kt.t + tekan, akhir], [0, 1, 1, 0], jepit);
+  const tampak = kt.segera
+    ? interpolate(detik, [kt.t, kt.t + 0.05, kt.t + 0.3, kt.t + 0.45], [0, 1, 1, 0], jepit)
+    : interpolate(detik, [muncul, muncul + 0.12, kt.t + tekan, kt.t + tekan + 0.15], [0, 1, 1, 0], jepit);
   const tekanK = interpolate(detik, [kt.t - tekan, kt.t, kt.t + tekan], [1, 0.82, 1], jepit);
   const riakK = interpolate(detik, [kt.t, akhir], [0, 1], jepit);
   const r = 26;
@@ -88,8 +95,13 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
 const KotakSorot: React.FC<{ kt: Ketukan; detik: number; skala: number }> = ({ kt, detik, skala }) => {
   const d = detik - kt.t;
   const t = PRESET_GERAK.transisi;
-  if (d < -1.2 || d > 0.2 + t) return null;
-  const opasitas = interpolate(d, [-1.2, -1.2 + t / 2, 0.2, 0.2 + t], [0, 1, 1, 0], jepit);
+  // Kotak hanya tampil saat koordinatnya benar: ketukan diukur 0,9 dtk sebelum ditekan (sorot 1,2 dtk) dan
+  // halaman bisa berganti begitu ditekan. Ketukan: hilang cepat sesudah ditekan. Sorot: ditahan selama kamera.
+  const awal = kt.sorot ? -1.0 : kt.segera ? 0 : -0.5; // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
+  const ekor = kt.sorot ? lamaTahan(kt) : kt.segera ? 0.3 : 0.05;
+  const pudar = kt.sorot ? t : 0.12;
+  if (d < awal || d > ekor + pudar) return null;
+  const opasitas = interpolate(d, [awal, awal + 0.12, ekor, ekor + pudar], [0, 1, 1, 0], jepit);
   const pad = 6;
   return (
     <div
@@ -126,7 +138,7 @@ export const LayarRekaman: React.FC<{
   blurGerak?: boolean;
 }> = ({ src, data, atas = 330, lebarHP = 700, pusatKamera = { x: 540, y: 880 }, geser = 0, blurGerak = true }) => {
   const frame = useCurrentFrame();
-  const { fps, width } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
   const detik = frame / fps + geser;
   const g = ukuranLayarRekaman(data, lebarHP);
   const kiriHP = (width - lebarHP) / 2;
@@ -139,8 +151,16 @@ export const LayarRekaman: React.FC<{
   const px = ox + kam.fokusX * g.skala;
   const py = oy + kam.fokusY * g.skala;
   // Titik fokus p dipetakan ke p + k·(pusat − p) dengan skala s: translate = (1 − s)·p + k·(pusat − p).
-  const tx = (1 - kam.skala) * px + kam.k * (pusatKamera.x - px);
-  const ty = (1 - kam.skala) * py + kam.k * (pusatKamera.y - py);
+  // Jepit geseran kamera: tombol di tepi layar (ikon keranjang kanan atas, tombol + paling kanan) tidak
+  // boleh menyeret HP keluar bingkai video. HP lebih kecil dari bingkai = tetap utuh di dalam; lebih
+  // besar = tetap menutupi bingkai.
+  const jepitGeser = (t: number, a0: number, a1: number, batas: number) => {
+    const s = kam.skala;
+    const [min, maks] = s * (a1 - a0) <= batas ? [-s * a0, batas - s * a1] : [batas - s * a1, -s * a0];
+    return Math.min(maks, Math.max(min, t));
+  };
+  const tx = jepitGeser((1 - kam.skala) * px + kam.k * (pusatKamera.x - px), kiriHP, kiriHP + lebarHP, width);
+  const ty = jepitGeser((1 - kam.skala) * py + kam.k * (pusatKamera.y - py), atas, atas + g.tinggiHP, height);
 
   const isi = (
     <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${kam.skala})`, transformOrigin: "0 0" }}>
@@ -160,9 +180,11 @@ export const LayarRekaman: React.FC<{
             {data.ketukan.map((kt) => (
               <KotakSorot key={`s${kt.t}`} kt={kt} detik={detik} skala={g.skala} />
             ))}
-            {data.ketukan.map((kt, i) => (
-              <TitikSentuh key={`k${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} data={data} />
-            ))}
+            {data.ketukan.map((kt, i) =>
+              kt.sorot ? null : (
+                <TitikSentuh key={`k${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} data={data} />
+              ),
+            )}
           </div>
         </LayarHP>
       </div>

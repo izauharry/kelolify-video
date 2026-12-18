@@ -5,6 +5,12 @@ description: SOP membuat satu episode serial tutorial pembeli Kelolify dari nol 
 
 # SOP satu episode tutorial pembeli
 
+> **WAJIB dipatuhi tanpa kecuali** (pemilik 18 Des 2026: "semua revisi jadi SOP, agent selalu mematuhi SOP").
+> Sebelum mengirim pratinjau atau render: `node scripts/cek-sop.mjs <id>` harus 0 GAGAL (render-tutorial
+> menjalankannya otomatis dan berhenti bila GAGAL), lalu cek mata §7b butir yang tak bisa dicek mesin, dan
+> laporkan hasil tiap butir ke pemilik. Revisi baru dari pemilik → tambahkan ke §7b DAN ke cek-sop.mjs bila
+> bisa dihitung, di giliran yang sama.
+
 Urutan ini tetap. Jangan melompati langkah 2: narasi dan render tanpa naskah yang disetujui membuang
 kuota ElevenLabs dan waktu render. Rincian komponen: `.claude/skills/kelolify-video/SKILL.md`.
 
@@ -33,19 +39,73 @@ Kirim daftar kalimat + langkah ke pemilik. Tunggu jawabannya. Sesudah disetujui:
 Sesuaikan `potong`, `langkah[].mulai`, dan `kalimat[].mulai/selesai` ke `public/rekaman/<id>.json`.
 `node scripts/cek-naskah.mjs naskah/tutorial/<id>.json --rekaman` sampai tanpa GAGAL.
 
-## 5. Narasi (opsional, butuh naskah disetujui)
-`ELEVENLABS_VOICE_ID=<id> node scripts/narasi-elevenlabs.mjs naskah/tutorial/<id>.json`. Hanya kalimat
-yang berubah yang dibuat ulang. Ejaan bunyi dari `naskah/tutorial/ejaan-bunyi.json`; entri `dengar:false`
-diperdengarkan ke pemilik. Kalimat yang suaranya lebih panjang dari jendelanya → rekam ulang dengan jeda
-lebih lama (langkah 3), bukan mempercepat suara. Audio bukan dari ElevenLabs: `scripts/transkrip-whisper.mjs`.
+## 5. Narasi (butuh naskah disetujui, lalu ACC suara dari pemilik)
+Suara final: **Laras (`xmeqfYv3CimyxhI8WGDT`) + `eleven_v4` lewat konektor ElevenLabs MCP**
+(`creative_generate_speech`, generations_count 1), bukan API langsung. Tag arahan di awal kalimat
+(`[cheerfully]`/`[friendly]`/`[warmly]`): narasi harus bersemangat dan ramah. Ucapan dari
+`naskah/tutorial/ejaan-bunyi.json` (PO = "P,O", DP = "d.p.", Keep = "kiip", pcs = "pis"); tulis prompt
+lengkap di `narasiDari` tiap kalimat. Kirim gabungan semua kalimat ke pemilik dan **tunggu ACC sebelum
+render**. Cek panjang tiap mp3 terhadap jendelanya (mulai kalimat bernarasi berikutnya − mulai); kelebihan
+kecil → `atempo` ≤ 1,10 dan catat di `narasiDari`.
 
 ## 6. Pratinjau murah dulu
 Daftarkan episode di `src/video/tutorial/daftar.ts`. Potret beberapa frame (kartu judul, tiap ketukan,
 ringkasan, penutup) dengan `npx remotion still Tutorial-<id> … --scale=0.4` sebelum render penuh.
 
 ## 7. Render + QA + ekspor
-`node scripts/render-tutorial.mjs <id>` → `out/tutorial/<id>/`: MP4 bernarasi, MP4 tanpa narasi, sampul,
-caption unggahan, dan bahan QA. Jalankan daftar lihat-sendiri skill `qa-visual` pada lembar kontaknya.
+`node scripts/cek-ketukan.mjs <id>` DULU (murah, sebelum render ±50 menit): lihat lembar ketukannya,
+perbaiki yang meleset. Lalu `node scripts/render-tutorial.mjs <id>` → `out/tutorial/<id>/`: SATU MP4 bernarasi
+(pemilik 18 Des 2026: render satu jenis saja, selalu dengan narasi; jangan render versi tanpa narasi), sampul, caption unggahan, dan bahan QA. Jalankan daftar lihat-sendiri skill `qa-visual`
+pada lembar kontaknya. Hanya audio yang berubah (musik/narasi)? Render audio saja
+(`npx remotion render Tutorial-<id> out/a.wav --codec=wav`) lalu ganti trek audionya dengan ffmpeg `-c:v copy`,
+jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TUTORIAL`), tanpa naik-turun.
+
+**SOP pemilik 18 Des 2026 (mengikat):**
+- **Kamera:** sekali zoom in, kamera tetap dekat lalu bergeser naik/turun ke tombol berikutnya, tanpa zoom out
+  di antaranya. Zoom out hanya bila perlu: di sambungan rekaman (pindah bagian) atau jeda ketukan > 7 dtk
+  (`JEDA_GABUNG_KAMERA`, `kelompokKamera` di `rekaman.ts`). Jangan kembali ke zoom in/out per ketukan.
+- **Jeda antar narasi rapat:** sesudah `hapus-jeda.mjs`, jalankan `node scripts/rapatkan-narasi.mjs <id>`
+  (mempercepat rekaman di sela narasi, ±1,3 dtk per ketukan, maks ×2,5), lalu cek ulang tiap narasi muat.
+- **Pratinjau dulu:** render versi ringan (`--scale=0.5`, tanpa motion blur) untuk dicek pemilik sebelum
+  render penuh. Render penuh hanya satu versi, selalu bernarasi.
+- **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
+
+## 7b. Daftar cek wajib sebelum mengirim (pelajaran revisi episode 1, 17–18 Des 2026)
+Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya format.
+1. **Data akun demo**: nama profil di Akun Saya benar ("Rima"), tidak ada salah ketik. Login: nomor
+   WhatsApp TIDAK diburamkan (kolom password tetap titik-titik).
+2. **Kamera**: zoom sekali lalu bergeser antar tombol; zoom out hanya di sambungan/jeda > 7 dtk. Kamera
+   tidak mengarah ke elemen yang tidak dibahas (ketukan pendukung pakai `ketuk(..., { diam: true })`).
+3. **Animasi klik**: potret per frame −0,6/−0,3/0/+0,2 dtk tiap ketukan (`cek-ketukan.mjs` + still).
+   Kotak kuning dan titik sentuh harus menempel di tombol yang benar, tidak melayang saat halaman masih
+   bergulir, dan hilang begitu diklik. Tombol tampak "Memuat/Menyimpan" SEBELUM titik menekan = waktu
+   ketukan meleset → perbaiki waktunya di JSON rekaman.
+4. **Jeda**: tidak ada diam di sambungan (`hapus-jeda.mjs`), jeda antar narasi rapat
+   (`rapatkan-narasi.mjs`; jendela ketukan tidak ikut dipercepat). Lalu cek ulang tiap narasi muat.
+5. **Narasi**: ejaan bunyi sesuai daftar (P,O, d.p., kiip, pis), nada bersemangat, tidak tumpang tindih.
+5b. **Narasi harus nyambung** (pemilik 18 Des): buat tabel per kalimat (mulai, sela dari akhir suara
+   sebelumnya, ketukan di dalamnya). Setiap sela > 2,5 dtk ATAU layar yang berganti tanpa disebut
+   (pindah halaman, kembali ke Beranda, halaman produk dimuat, waktu meloncat ke "PO sudah ditutup")
+   wajib diisi kalimat penyambung, atau dipotong bila memang tidak ada yang perlu dijelaskan. Pola:
+   - Konfirmasi hasil klik sebelumnya: "Berhasil masuk!", "Sudah masuk keranjang.", "Perubahan tersimpan."
+   - Sebut layar baru: "Di halaman produk, ...", "Sekarang kembali ke Beranda."
+   - Penanda waktu bila adegan meloncat: "Nanti, begitu PO ditutup, ..."
+   - Alasan sebelum perintah: "Supaya orderanmu masuk, klik Keep Produk."
+   - Arah ke langkah berikutnya: "Tagihan DP-nya ada di menu Tagihan."
+   Ajukan daftar kalimat penyambung ke pemilik (waktu, sela, usulan) sebelum membuat suaranya.
+6. **Caption**: kertas putih gaya Kelolify, tanpa sapuan kuning; tidak menutupi info yang sedang dibahas.
+7. **Musik**: Happy Home kecil dan rata dari awal sampai akhir, tanpa lubang hening di titik ulang lagu
+   (cek RMS per detik versi audio).
+5c. **Waktu narasi vs klik**: kalimat yang mengonfirmasi hasil klik ("Sudah masuk keranjang", "Perubahan
+   tersimpan", "Berhasil masuk") mulai SESUDAH klik itu, bukan sebelumnya. Kurang ruang → `atempo` ≤ 1,10.
+5d. **Tombol yang tergulir saat ditekan** (koordinat baru benar tepat saat tap): tandai ketukan `segera: true`
+   di JSON rekaman dan samakan `t` dengan frame tombol berubah (cek YAVG area tombol dengan ffmpeg).
+5e. **Kotak sorot** (pelajaran ep2, 18 Des): kotak tidak boleh berada di bawah subtitle atau bar langkah
+   (pilih blok lain yang memuat info yang sama), dan `lama` sorot dipotong sampai akhir kalimat yang
+   membahasnya. Sorot yang menahan layar lebih lama dari narasinya = jeda baru.
+5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
+8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
+   hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).

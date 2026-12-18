@@ -3,7 +3,6 @@ import { gayaBadan, gayaSemiPadat, tintaPudar, warna, zonaAman } from "../../bra
 import { PRESET_GERAK } from "../gerak";
 import { Kertas } from "../Kertas";
 import { gayaJudulTutorial } from "./gaya";
-import { Stabilo } from "../Stabilo";
 import { langkahPada, type Kalimat, type Langkah } from "./rekaman";
 
 /**
@@ -16,6 +15,7 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
   const detik = frame / fps + geser;
   const aktif = langkahPada(detik, langkah);
   if (!aktif) return null;
+  const ringkas = langkah.length > 5;
   const masuk = interpolate(detik - aktif.mulai, [0, PRESET_GERAK.transisi], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
@@ -37,6 +37,31 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
         zIndex: 2,
       }}
     >
+      {ringkas ? (
+        // Banyak langkah: satu lingkaran nomor aktif + "dari N" dan garis kemajuan, supaya judul langkah
+        // tetap utuh (12 lingkaran memakan seluruh lebar bar).
+        <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 8, flexShrink: 0 }}>
+          <div
+            style={{
+              width: 64,
+              height: 64,
+              borderRadius: 32,
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              ...gayaSemiPadat,
+              fontSize: 34,
+              backgroundColor: warna.navy,
+              color: warna.kertas,
+            }}
+          >
+            {aktif.nomor}
+          </div>
+          <div style={{ ...gayaSemiPadat, fontSize: 24, color: tintaPudar(0.6), whiteSpace: "nowrap" }}>
+            dari {langkah.length}
+          </div>
+        </div>
+      ) : (
       <div style={{ display: "flex", gap: 10 }}>
         {langkah.map((l) => (
           <div
@@ -59,6 +84,8 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
           </div>
         ))}
       </div>
+      )}
+      <div style={{ display: "flex", flexDirection: "column", gap: 14, minWidth: 0, flex: 1 }}>
       <div
         style={{
           ...gayaJudulTutorial,
@@ -73,20 +100,25 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
       >
         {aktif.judul}
       </div>
+      {ringkas ? (
+        <div style={{ display: "flex", gap: 8 }}>
+          {langkah.map((l) => (
+            <div
+              key={l.nomor}
+              style={{ height: 8, flex: 1, borderRadius: 4, backgroundColor: l.nomor <= aktif.nomor ? warna.navy : warna.mailerTua }}
+            />
+          ))}
+        </div>
+      ) : null}
+      </div>
     </div>
   );
 };
 
-/** Pecah teks jadi [sebelum, sorot, sesudah] untuk sapuan stabilo. */
-const pecahSorot = (teks: string, sorot?: string) => {
-  const i = sorot ? teks.indexOf(sorot) : -1;
-  if (!sorot || i < 0) return [teks, "", ""] as const;
-  return [teks.slice(0, i), sorot, teks.slice(i + sorot.length)] as const;
-};
-
 /**
- * Subtitle per kalimat di atas kertas putih, kata kunci disapu stabilo. Diletakkan di dalam zona
- * aman bagian bawah (`bawah` px dari tepi bawah zona aman). Waktu dalam detik rekaman.
+ * Subtitle per kalimat di atas kertas putih (gaya Kelolify), TANPA sapuan stabilo kuning (pemilik 18 Des 2026).
+ * Field `sorot` di naskah tetap ada tapi tidak dipakai di subtitle. Diletakkan di dalam zona aman
+ * bagian bawah (`bawah` px dari tepi bawah zona aman). Waktu dalam detik rekaman.
  */
 export const SubtitleKalimat: React.FC<{ kalimat: Kalimat[]; geser?: number; bawah?: number }> = ({
   kalimat,
@@ -100,7 +132,6 @@ export const SubtitleKalimat: React.FC<{ kalimat: Kalimat[]; geser?: number; baw
   if (!k) return null;
   const frameMulai = Math.round((k.mulai - geser) * fps);
   const masuk = interpolate(frame - frameMulai, [0, PRESET_GERAK.transisi * fps * 0.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const [a, s, b] = pecahSorot(k.teks, k.sorot);
   return (
     <div
       style={{
@@ -115,11 +146,7 @@ export const SubtitleKalimat: React.FC<{ kalimat: Kalimat[]; geser?: number; baw
       }}
     >
       <Kertas style={{ padding: "22px 30px", maxWidth: "100%" }}>
-        <div style={{ ...gayaBadan, fontWeight: 600, fontSize: 52, lineHeight: 1.22, textAlign: "center" }}>
-          {a}
-          {s ? <Stabilo mulai={frameMulai + Math.round(0.15 * fps)} durasi={Math.max(1, Math.round(PRESET_GERAK.sapuan * fps))}>{s}</Stabilo> : null}
-          {b}
-        </div>
+        <div style={{ ...gayaBadan, fontWeight: 600, fontSize: 52, lineHeight: 1.22, textAlign: "center" }}>{k.teks}</div>
       </Kertas>
     </div>
   );

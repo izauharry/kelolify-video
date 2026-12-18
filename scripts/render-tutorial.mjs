@@ -5,8 +5,8 @@
  *   node scripts/render-tutorial.mjs 00-contoh  # satu episode, apa pun statusnya
  *
  * Per episode, di out/tutorial/<id>/:
- *   <id>.mp4               versi dengan narasi (bila ada narasi)
- *   <id>-tanpa-narasi.mp4  versi subtitle saja
+ *   <id>.mp4               SATU versi saja, selalu dengan narasi (pemilik 18 Des 2026: jangan render
+ *                          dua versi; versi tanpa narasi tidak dirender)
  *   <id>-sampul.png        sampul 1080 × 1920
  *   <id>-caption.txt       teks unggahan WhatsApp/Instagram
  *   qa/                    bahan qa-visual (laporan + lembar kontak)
@@ -42,8 +42,14 @@ for (const ep of daftar) {
   const folder = `out/tutorial/${ep.id}`;
   mkdirSync(folder, { recursive: true });
   jalankan("node", ["scripts/cek-naskah.mjs", `naskah/tutorial/${ep.id}.json`, "--rekaman"]);
+  // Gerbang SOP (pemilik 18 Des 2026): GAGAL = berhenti, jangan render.
+  jalankan("node", ["scripts/cek-sop.mjs", ep.id]);
   const adaNarasi = ep.kalimat.some((k) => k.narasi);
-  const versi = adaNarasi ? [[`Tutorial-${ep.id}`, ep.id], [`Tutorial-${ep.id}-tanpa-narasi`, `${ep.id}-tanpa-narasi`]] : [[`Tutorial-${ep.id}-tanpa-narasi`, `${ep.id}-tanpa-narasi`]];
+  if (!adaNarasi) {
+    console.error(`${ep.id}: narasi belum ada. Tutorial selalu dirender DENGAN narasi (pemilik 18 Des 2026); buat narasi + ACC dulu.`);
+    process.exit(1);
+  }
+  const versi = [[`Tutorial-${ep.id}`, ep.id]];
   for (const [komposisi, nama] of versi) {
     jalankan("npx", ["remotion", "render", komposisi, `${folder}/${nama}.mp4`, "--log=error"]);
     jalankan("node", ["scripts/qa-visual.mjs", `${folder}/${nama}.mp4`, "--jenis=tutorial", "--setiap=6"]);

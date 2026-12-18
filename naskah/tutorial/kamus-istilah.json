@@ -12,7 +12,16 @@
     { "istilah": "Lihat Semua", "tempat": "judul bagian beranda" },
     { "istilah": "Kategori", "tempat": "bagian beranda" },
     { "istilah": "Merek", "tempat": "bagian beranda" },
-    { "istilah": "PO Segera Ditutup", "tempat": "bagian beranda" }
+    { "istilah": "PO Segera Ditutup", "tempat": "bagian beranda" },
+    { "istilah": "Tutup PO", "tempat": "kotak halaman produk PO" },
+    { "istilah": "Estimasi", "tempat": "kotak halaman produk PO" },
+    { "istilah": "Tambah ke Keranjang", "tempat": "tombol halaman produk" },
+    { "istilah": "Keranjang", "tempat": "bagian halaman produk, ikon kanan atas" },
+    { "istilah": "Keep Produk", "tempat": "tombol bawah keranjang" },
+    { "istilah": "Edit Pesanan", "tempat": "tombol kartu Keep (Open PO)" },
+    { "istilah": "Simpan", "tempat": "tombol Edit Pesanan" },
+    { "istilah": "Tagihan DP", "tempat": "filter halaman Tagihan" },
+    { "istilah": "Download Detail Tagihan (PDF)", "tempat": "tombol rincian tagihan" }
   ],
   "kosakata": ["tagihan", "DP", "ongkir", "resi", "PO", "ready", "ready stock", "keep", "pcs", "lunas", "transfer", "varian", "harga", "foto produk"],
   "hindari": [
