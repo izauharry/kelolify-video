@@ -190,15 +190,15 @@
       "teks": "dan orderan kamu belum masuk.",
       "sorot": "belum masuk",
       "mulai": 84.842,
-      "selesai": 87.412
+      "selesai": 87.35
     },
     {
-      "teks": "Klik Keep Produk.",
+      "teks": "Supaya orderanmu masuk, klik Keep Produk.",
       "sorot": "Keep Produk",
-      "mulai": 89.022,
+      "mulai": 87.35,
       "selesai": 91.002,
       "narasi": "suara/tutorial/01-order-po-pertama/16.mp3",
-      "narasiDari": "[cheerfully] Klik kiip Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Supaya orderanmu masuk, klik kiip Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pesananmu tercatat dan tersimpan di halaman Keep.",
