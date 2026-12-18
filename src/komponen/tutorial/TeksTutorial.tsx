@@ -1,6 +1,7 @@
 import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { gayaBadan, gayaSemiPadat, tintaPudar, warna, zonaAman } from "../../brand";
 import { PRESET_GERAK } from "../gerak";
+import { Kertas } from "../Kertas";
 import { gayaJudulTutorial } from "./gaya";
 import { langkahPada, type Kalimat, type Langkah } from "./rekaman";
 
@@ -115,8 +116,7 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
 };
 
 /**
- * Subtitle per kalimat: gaya caption biasa (kotak gelap transparan, huruf putih tidak tebal, tanpa
- * stabilo). Pemilik 18 Des 2026: caption jangan bergaya Kelolify, tanpa huruf tebal dan sapuan kuning.
+ * Subtitle per kalimat di atas kertas putih (gaya Kelolify), TANPA sapuan stabilo kuning (pemilik 18 Des 2026).
  * Field `sorot` di naskah tetap ada tapi tidak dipakai di subtitle. Diletakkan di dalam zona aman
  * bagian bawah (`bawah` px dari tepi bawah zona aman). Waktu dalam detik rekaman.
  */
@@ -131,7 +131,7 @@ export const SubtitleKalimat: React.FC<{ kalimat: Kalimat[]; geser?: number; baw
   const k = kalimat.find((x) => detik >= x.mulai && detik < x.selesai);
   if (!k) return null;
   const frameMulai = Math.round((k.mulai - geser) * fps);
-  const masuk = interpolate(frame - frameMulai, [0, PRESET_GERAK.transisi * fps * 0.4], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const masuk = interpolate(frame - frameMulai, [0, PRESET_GERAK.transisi * fps * 0.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <div
       style={{
@@ -142,24 +142,12 @@ export const SubtitleKalimat: React.FC<{ kalimat: Kalimat[]; geser?: number; baw
         display: "flex",
         justifyContent: "center",
         opacity: masuk,
+        transform: `translateY(${(1 - masuk) * 16}px)`,
       }}
     >
-      <div
-        style={{
-          ...gayaBadan,
-          fontWeight: 500,
-          fontSize: 50,
-          lineHeight: 1.3,
-          textAlign: "center",
-          color: "#FFFFFF",
-          backgroundColor: "rgba(0, 0, 0, 0.72)",
-          borderRadius: 14,
-          padding: "16px 28px",
-          maxWidth: "100%",
-        }}
-      >
-        {k.teks}
-      </div>
+      <Kertas style={{ padding: "22px 30px", maxWidth: "100%" }}>
+        <div style={{ ...gayaBadan, fontWeight: 600, fontSize: 52, lineHeight: 1.22, textAlign: "center" }}>{k.teks}</div>
+      </Kertas>
     </div>
   );
 };
