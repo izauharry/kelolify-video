@@ -29,7 +29,8 @@ const baris = [];
 daftar.forEach((k, i) => {
   const detikVideo = JUDUL + (k.t - 0.05 - ep.potong.mulai);
   const nama = `${folder}/k${String(i).padStart(2, "0")}.png`;
-  execFileSync("npx", ["remotion", "still", `Tutorial-${id}`, nama, `--frame=${Math.round(detikVideo * FPS)}`, "--scale=0.3", "--log=error"]);
+  // Windows: "npx" tak bisa lewat execFileSync (npx.cmd) — panggil CLI Remotion lewat Node yang berjalan.
+  execFileSync(process.execPath, ["node_modules/@remotion/cli/remotion-cli.js", "still", `Tutorial-${id}`, nama, `--frame=${Math.round(detikVideo * FPS)}`, "--scale=0.3", "--log=error"]);
   const mm = Math.floor(detikVideo / 60);
   const ss = String(Math.floor(detikVideo % 60)).padStart(2, "0");
   baris.push(`${i}\t${mm}:${ss}\t${k.sorot ? "sorot" : "ketuk"}\t${k.label}`);
