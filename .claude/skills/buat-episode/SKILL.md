@@ -127,7 +127,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5h. **Waktu rekaman vs ketukan** (ep3): video Playwright bisa mendahului jam peristiwa ±1 dtk per bagian
    (bingkai pertama telat). Ukur per bagian (efek ketukan/gulir di video vs `t`) dan koreksi di `--gabung`
    (`MENDAHULUI`). Layar yang membeku kosong saat memuat dibuang; bila tak ada bingkai bersih, bingkai diam
-   tambalan (`TAHAN`) dan sebut di laporan.
+   tambalan (`TAHAN`) dan sebut di laporan. Kotak sorot baru boleh muncul SESUDAH layar yang disorotnya tampil
+   (cek bingkai video, bukan hanya data), dan beri jarak ≥ 1,2 dtk antara klik dan sorot berikutnya supaya kamera
+   tidak sudah bergeser (dan menutup tombol yang diklik) saat klik (pratinjau 3 ep3: kotak "Dikemas" di layar kosong).
+   Sorot di dalam bingkai diam: `PINDAH` `{ t, lewat }`.
 5i. **Gaya bahasa tidak kaku** (pemilik 18 Des, ep3): semua kalimat lolos aturan "Jangan kaku" di §1. cek-sop
    GAGAL bila subtitle/ucapan memuat "halaman(nya) terbuka", tombol "mati"/"nyala", "terbit", kata berakhiran
    " pun", atau "Begitu" dipakai > 2 kali per episode. Sisanya dicek dengan membaca nyaring, lalu dilaporkan.

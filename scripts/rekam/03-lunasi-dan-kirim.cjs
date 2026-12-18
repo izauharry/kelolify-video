@@ -58,7 +58,9 @@ const MENDAHULUI = { 1: 0.95, 4: 1.1 };
  */
 const PINDAH = {
   1: { ketukan: { 'Tiga tombol': [58.1, 4.4], 'Buat Tagihan Saja': [62.5, 4.4], 'Request Kirim (mati)': [66.9, 8.2] } },
-  4: { ketukan: { Pengiriman: 26.2, Dikemas: 35.4, 'Lihat Detail': 35.45 }, tanda: { 'Paketmu ada': 35.4 } },
+  // Pengiriman diketuk 0,1 dtk sebelum bingkai diam berdaftar (tab langsung berganti, tanpa layar kosong);
+  // kotak Dikemas 1,2 dtk sesudahnya (pratinjau 3: kotak muncul sebelum daftar + kamera menutup tab saat klik).
+  4: { ketukan: { Pengiriman: 26.7, Dikemas: { t: 35.4, lewat: 1.2 }, 'Lihat Detail': 35.45 }, tanda: { 'Paketmu ada': 35.4 } },
 };
 const TAMBAH = {
   1: [{ t: 75.1, x: 27, y: 669, w: 336, h: 48, label: 'Buat Tagihan + Kirim Barang (sorot)', sorot: true, lama: 8.3, tetap: true }],
@@ -418,7 +420,9 @@ function gabung() {
     const pin = PINDAH[n] || {};
     for (const x of d.ketukan) if (pin.ketukan && x.label in pin.ketukan) {
       const v = pin.ketukan[x.label];
-      if (Array.isArray(v)) [x.t, x.lama] = v; else x.t = v;
+      if (Array.isArray(v)) [x.t, x.lama] = v;
+      else if (typeof v === 'object') Object.assign(x, v); // { t, lewat }: lewat = detik sesudah awal bingkai diam di t
+      else x.t = v;
       x.tetap = true;
     }
     d.ketukan.push(...(TAMBAH[n] || []).map((x) => ({ ...x })));
@@ -440,7 +444,12 @@ function gabung() {
       }
       return null; // jatuh di bagian yang dibuang
     };
-    const pasang = (x, kunci) => { const t = peta(x[kunci]); return t === null ? null : { ...x, [kunci]: t }; };
+    const pasang = (x, kunci) => {
+      const t = peta(x[kunci]);
+      if (t === null) return null;
+      const { lewat, ...y } = x;
+      return { ...y, [kunci]: t + (lewat || 0) };
+    };
     // Sorot yang ujungnya kena potongan: lama = sisa yang tampil.
     const ujung = (t) => { let u = peta(t); for (let e = t; u === null && e > 0; e -= 0.05) u = peta(e); return u; };
     data.langkah.push(...d.langkah.map((x) => pasang(x, 'mulai')).filter(Boolean));
