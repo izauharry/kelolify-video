@@ -5,10 +5,11 @@
  * mempercepat sela yang berisi ketukan supaya ketukannya tetap terlihat.
  *
  * Sela = dari akhir suara narasi ke awal narasi berikutnya. Sela lebih panjang dari target dipercepat:
- *   target = max(--min, --per-ketuk × jumlah ketukan/sorot di sela), faktor = sela / target, maks --maks.
+ *   bagian sela di luar jendela ketukan (0,95 dtk sebelum s.d. 0,45 dtk sesudah; sorot: selama ditahan)
+ *   dipercepat ×--maks. Jendela ketukan tetap kecepatan asli supaya animasi klik pas dengan layar.
  * Video dipercepat per sela (ffmpeg setpts), lalu SEMUA waktu dipetakan ulang (rekaman + naskah).
  *
- * Pakai: node scripts/rapatkan-narasi.mjs <id> [--min=0.8] [--per-ketuk=1.3] [--maks=2.5] [--kering]
+ * Pakai: node scripts/rapatkan-narasi.mjs <id> [--min=0.8] [--maks=2.5] [--kering]
  * Cadangan: public/rekaman/<id>.sebelum-rapat.{mp4,json} dan naskah/tutorial/<id>.sebelum-rapat.json
  */
 import { readFileSync, writeFileSync, copyFileSync, renameSync } from "node:fs";
@@ -22,10 +23,9 @@ const opsi = Object.fromEntries(
   }),
 );
 const MIN = Number(opsi.min ?? 0.8);
-const PER_KETUK = Number(opsi["per-ketuk"] ?? 1.3);
 const MAKS = Number(opsi.maks ?? 2.5);
 if (!id) {
-  console.error("Pakai: node scripts/rapatkan-narasi.mjs <id> [--min=0.8] [--per-ketuk=1.3] [--maks=2.5] [--kering]");
+  console.error("Pakai: node scripts/rapatkan-narasi.mjs <id> [--min=0.8] [--maks=2.5] [--kering]");
   process.exit(1);
 }
 
@@ -42,17 +42,25 @@ const narasi = nas.kalimat
   .map((k) => [k.mulai, k.mulai + durasi(`public/${k.narasi}`)])
   .sort((a, b) => a[0] - b[0]);
 
-// Rentang dipercepat: [mulai, selesai, faktor].
+// Rentang dipercepat: [mulai, selesai, faktor]. Jendela tiap ketukan [t-LINDUNG_SEBELUM, t+LINDUNG_SESUDAH]
+// TIDAK dipercepat: koordinat tombol hanya benar di sekitar saat ketukan; kalau sela sebelum ketukan ikut
+// dipercepat, kotak sorot dan titik sentuh muncul saat halaman masih bergulir (pemilik 18 Des: "animasi
+// klik berantakan").
+const LINDUNG_SEBELUM = Number(opsi["lindung-sebelum"] ?? 0.95);
+const LINDUNG_SESUDAH = Number(opsi["lindung-sesudah"] ?? 0.45);
+const lindung = rek.ketukan
+  .map((k) => [k.t - (k.sorot ? 1.25 : LINDUNG_SEBELUM), k.t + (k.sorot ? (k.lama ?? 2) : LINDUNG_SESUDAH)])
+  .sort((a, b) => a[0] - b[0]);
 const cepat = [];
 for (let i = 1; i < narasi.length; i++) {
-  const m = narasi[i - 1][1] + 0.15;
-  const s = narasi[i][0] - 0.1;
-  const sela = s - m;
-  const n = rek.ketukan.filter((k) => k.t > m - 0.3 && k.t < s + 0.9).length;
-  const target = Math.max(MIN, PER_KETUK * n);
-  if (sela <= target + 0.2) continue;
-  const f = Math.min(MAKS, sela / target);
-  cepat.push([+m.toFixed(3), +s.toFixed(3), +f.toFixed(3)]);
+  const m0 = narasi[i - 1][1] + 0.15;
+  const s0 = narasi[i][0] - 0.1;
+  if (s0 - m0 <= MIN + 0.2) continue;
+  // Bagian sela di luar jendela lindung.
+  let potong = [[m0, s0]];
+  for (const [lm, ls] of lindung)
+    potong = potong.flatMap(([m, s]) => (ls <= m || lm >= s ? [[m, s]] : [[m, lm], [ls, s]].filter(([x, y]) => y - x > 0.05)));
+  for (const [m, s] of potong) if (s - m > 0.4) cepat.push([+m.toFixed(3), +s.toFixed(3), MAKS]);
 }
 let hemat = 0;
 for (const [m, s, f] of cepat) {
