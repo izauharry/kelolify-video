@@ -83,9 +83,12 @@ for (const t of waktu) {
 const potret = readdirSync(folder).filter((f) => f.startsWith("f-")).sort();
 const kolom = Math.min(6, potret.length);
 const baris = Math.ceil(potret.length / kolom);
+// Daftar berkas, bukan pola glob: ffmpeg Windows tidak mendukung -pattern_type glob.
+const daftarPotret = path.join(folder, "potret.txt");
+writeFileSync(daftarPotret, potret.map((f) => `file '${f}'`).join("\n") + "\n");
 execFileSync("ffmpeg", [
   "-v", "error", "-y",
-  "-pattern_type", "glob", "-i", path.join(folder, "f-*.png"),
+  "-f", "concat", "-safe", "0", "-i", daftarPotret,
   "-vf", `scale=270:480,tile=${kolom}x${baris}:padding=8:color=white`,
   "-frames:v", "1", path.join(folder, "lembar-kontak.png"),
 ]);
