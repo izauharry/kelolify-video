@@ -37,9 +37,26 @@ const VIEW = { width: 390, height: 844 };
  * jadi memotong bingkai diam tidak terlihat; `lama` sorot yang terpotong ikut dipendekkan di --gabung.
  * Awal bagian 2–5 dibuang otomatis sampai 1,2 dtk sebelum peristiwa pertama.
  */
+/**
+ * Video bagian bisa MENDAHULUI jam peristiwa: bingkai pertama rekaman Playwright tiba terlambat, lalu ffmpeg
+ * menggeser awal video ke 0. Diukur 18 Des dari selisih gerak gulir/efek ketukan vs waktu tercatat
+ * (b1: efek ketukan 0,93 dtk SEBELUM t; b4: 1,1 dtk; b2/b3/b5 ≈ 0). Dikurangkan dari semua waktu di --gabung.
+ */
+const MENDAHULUI = { 1: 0.95, 4: 1.1 };
+/**
+ * Bagian 4: tab Keep memuat ±10 dtk dan rekaman Playwright membeku kosong (25,5–35,4 dtk video); daftar Pengiriman
+ * baru tampil sesudah Lihat Detail diketuk (sudah ada kotak "Memuat…"). Rentang kosong dibuang (BUANG), peristiwanya
+ * DIPINDAH (detik video bagian), dan di 35,4 disisipkan bingkai diam 3,3 dtk (TAHAN) untuk sorot Dikemas + narasinya:
+ * bingkai 35,42 yang kotak "Memuat…"-nya ditambal baris yang sama dari rekaman bagian 5
+ * (public/rekaman/03-lunasi-dan-kirim-b4-tahan.png, dibuat 18 Des; teks dan susunan sama persis). Dicek per 0,1 dtk.
+ */
+const PINDAH = {
+  4: { ketukan: { Pengiriman: 25.95, Dikemas: 35.4, 'Lihat Detail': 35.45 }, tanda: { 'Paketmu ada': 35.4 } },
+};
+const TAHAN = { 4: [[35.4, 3.3, `${NAMA}-b4-tahan.png`]] };
 const BUANG = {
   3: [[13.4, 15.6], [19.4, 21.3]], // memuat daftar Tagihan; memuat rincian tagihan
-  4: [[36.9, 38.2], [44.7, 46.1], [47.5, 48.2], [49.3, 50.9]], // memuat Detail Pengiriman; diam di sekitar sorot isi paket / ongkir
+  4: [[26.1, 35.4], [36.9, 38.2], [44.7, 46.1], [47.5, 48.2], [49.3, 50.9]], // memuat Detail Pengiriman; diam di sekitar sorot isi paket / ongkir
   5: [[15.9, 16.9], [24.7, 26.7]], // diam sesudah tab Dikirim; memuat Detail Pengiriman
 };
 const NAV_BAWAH = 72; // tinggi menu bawah (px CSS): elemen digulir ke tengah area di atasnya
@@ -384,14 +401,27 @@ function gabung() {
   let offset = 0;
   for (const n of [1, 2, 3, 4, 5].filter((n) => fs.existsSync(`${b(n)}.json`))) {
     const d = JSON.parse(fs.readFileSync(`${b(n)}.json`, 'utf8'));
+    const g = MENDAHULUI[n] || 0;
+    for (const x of d.langkah) x.mulai -= g;
+    for (const x of d.ketukan) x.t -= g;
+    for (const x of d.tanda) x.t -= g;
+    const pin = PINDAH[n] || {};
+    for (const x of d.ketukan) if (pin.ketukan && x.label in pin.ketukan) { x.t = pin.ketukan[x.label]; x.tetap = true; }
+    for (const x of d.tanda) for (const [awalan, t] of Object.entries(pin.tanda || {})) if (x.teks.startsWith(awalan)) x.t = t;
     const pertama = Math.min(...[...d.langkah.map((x) => x.mulai), ...d.ketukan.map((x) => x.t), ...d.tanda.map((x) => x.t)]);
     const awal = n === 1 ? 0 : Math.max(0, pertama - 1.2);
     // Rentang yang dipakai = [awal, durasi] dikurangi BUANG.
     let rentang = [[awal, d.durasi]];
     for (const [x, y] of BUANG[n] || []) rentang = rentang.flatMap(([a, c]) => (y <= a || x >= c ? [[a, c]] : [[a, x], [y, c]].filter(([p, q]) => q > p)));
+    // TAHAN: [a, a, lama] = bingkai a dibekukan `lama` detik.
+    for (const [x, h, gbr] of TAHAN[n] || []) rentang = rentang.flatMap((r) => (r[2] || x < r[0] || x >= r[1] ? [r] : [...(x > r[0] ? [[r[0], x]] : []), [x, x, h, gbr], [x, r[1]]]));
+    const panjang = ([a, c, h]) => (h ? h : c - a);
     const peta = (t) => {
       let o = offset;
-      for (const [a, c] of rentang) { if (t >= a && t <= c) return o + (t - a); o += c - a; }
+      for (const r of rentang) {
+        if (r[2] ? t === r[0] : t >= r[0] && t <= r[1]) return o + (r[2] ? 0 : t - r[0]);
+        o += panjang(r);
+      }
       return null; // jatuh di bagian yang dibuang
     };
     const pasang = (x, kunci) => { const t = peta(x[kunci]); return t === null ? null : { ...x, [kunci]: t }; };
@@ -400,15 +430,17 @@ function gabung() {
     data.langkah.push(...d.langkah.map((x) => pasang(x, 'mulai')).filter(Boolean));
     data.ketukan.push(...d.ketukan.map((x) => {
       const y = pasang(x, 't');
-      if (y && x.sorot) y.lama = Math.max(0.6, Math.round((ujung(x.t + x.lama) - y.t) * 1000) / 1000);
+      if (y && x.sorot && !x.tetap) y.lama = Math.max(0.6, Math.round((ujung(x.t + x.lama) - y.t) * 1000) / 1000);
       return y;
     }).filter(Boolean));
     data.tanda.push(...d.tanda.map((x) => pasang(x, 't')).filter(Boolean));
-    for (const [a, c] of rentang) { potongan.push([`${b(n)}.mp4`, a, c]); offset += c - a; data.sambungan.push(offset); }
+    for (const r of rentang) { potongan.push([r[3] ? path.join(KELUAR, r[3]) : `${b(n)}.mp4`, r[0], r[1], r[2]]); offset += panjang(r); data.sambungan.push(offset); }
   }
   const mp4 = path.join(KELUAR, `${NAMA}.mp4`);
-  const masukan = potongan.flatMap(([f]) => ['-i', f]);
-  const filter = potongan.map(([, a, c], i) => `[${i}:v]trim=start=${a.toFixed(3)}:end=${c.toFixed(3)},setpts=PTS-STARTPTS[v${i}]`).join(';')
+  const masukan = potongan.flatMap(([f, , , h]) => (h ? ['-loop', '1', '-t', String(h), '-i', f] : ['-i', f]));
+  const filter = potongan.map(([, a, c, h], i) => (h
+    ? `[${i}:v]fps=30,format=yuv420p,setsar=1,setpts=PTS-STARTPTS[v${i}]`
+    : `[${i}:v]trim=start=${a.toFixed(3)}:end=${c.toFixed(3)},setpts=PTS-STARTPTS[v${i}]`)).join(';')
     + ';' + potongan.map((_, i) => `[v${i}]`).join('') + `concat=n=${potongan.length}:v=1:a=0[v]`;
   execFileSync('ffmpeg', ['-v', 'error', '-y', ...masukan, '-filter_complex', filter, '-map', '[v]', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-r', '30', '-crf', '18', mp4]);
   data.langkah = data.langkah.map((l, i) => ({ ...l, nomor: i + 1 }));
