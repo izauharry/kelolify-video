@@ -50,6 +50,19 @@ for (const k of narasi) {
   for (const [re, pesan] of EJAAN_SALAH) if (re.test(ucapan)) GAGAL(`${komp(k.mulai)} dtk "${k.teks}": ${pesan}`);
 }
 
+// 1b. Gaya bahasa tidak kaku (pemilik 18 Des, ep3: "masih kaku dan kurang jelas"; SKILL §1 + §7b 5i).
+const KAKU = [
+  [/\bhalaman(nya)?\s+(sudah\s+)?terbuka\b/i, 'mengumumkan layar ("halamannya terbuka"): langsung sebut langkahnya'],
+  [/\b(masih|jadi|sudah)\s+mati\b|\btombol\w*\s+(sudah\s+)?(nyala|mati)\b|\bsudah\s+nyala\b/i, 'tombol "mati/nyala": tulis "belum/sudah bisa diklik"'],
+  [/\bterbit\b/i, '"terbit" kaku: "sudah jadi"/"sudah dibuat"'],
+  [/\b\w+\s+pun\b/i, '"…pun" kaku untuk narasi'],
+  [/\bternyata\b/i, '"Ternyata" kaku: "Oh, …"'],
+];
+const teksBahasa = nas.kalimat.map((k) => ({ k, s: [k.teks, (k.narasiDari ?? "").replace(/\{.*$/, "")].join(" ") }));
+for (const { k, s } of teksBahasa) for (const [re, pesan] of KAKU) if (re.test(s)) GAGAL(`${komp(k.mulai)} dtk "${k.teks}": ${pesan}`);
+const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
+if (nBegitu > 2) GAGAL(`"Begitu …" dipakai ${nBegitu} kali (maks 2): ganti dengan "Setelah …"/"Kalau …"`);
+
 // 2. Narasi tidak tumpang tindih, muat dalam potongan, dan sela antar narasi rapat/nyambung.
 const urut = narasi.map((k) => ({ k, akhir: k.mulai + (existsSync(`public/${k.narasi}`) ? durasi(`public/${k.narasi}`) : 0) }));
 urut.sort((a, b) => a.k.mulai - b.k.mulai);

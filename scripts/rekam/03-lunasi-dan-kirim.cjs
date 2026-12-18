@@ -50,10 +50,20 @@ const MENDAHULUI = { 1: 0.95, 4: 1.1 };
  * bingkai 35,42 yang kotak "Memuat…"-nya ditambal baris yang sama dari rekaman bagian 5
  * (public/rekaman/03-lunasi-dan-kirim-b4-tahan.png, dibuat 18 Des; teks dan susunan sama persis). Dicek per 0,1 dtk.
  */
+/**
+ * Bagian 1 (revisi narasi tiga tombol, 18 Des malam): tiap tombol dijelaskan satu kalimat, jadi layar tiga tombol
+ * (statis 59,6–75,2 dtk video) perlu ±8,3 dtk lebih lama. Bingkai 74,3 dibekukan di 75,1 (TAHAN), kotak sorot
+ * dipin tepat saat nama tombolnya disebut ([t, lama] = waktu + lama tampil), dan kotak "Buat Tagihan + Kirim Barang"
+ * ditambah (TAMBAH) selama kalimatnya. Waktu = detik video bagian (sesudah MENDAHULUI).
+ */
 const PINDAH = {
+  1: { ketukan: { 'Tiga tombol': [58.1, 4.4], 'Buat Tagihan Saja': [62.5, 4.4], 'Request Kirim (mati)': [66.9, 8.2] } },
   4: { ketukan: { Pengiriman: 26.2, Dikemas: 35.4, 'Lihat Detail': 35.45 }, tanda: { 'Paketmu ada': 35.4 } },
 };
-const TAHAN = { 4: [[35.4, 3.3, `${NAMA}-b4-tahan.png`]] };
+const TAMBAH = {
+  1: [{ t: 75.1, x: 27, y: 669, w: 336, h: 48, label: 'Buat Tagihan + Kirim Barang (sorot)', sorot: true, lama: 8.3, tetap: true }],
+};
+const TAHAN = { 1: [[75.1, 8.3, `${NAMA}-b1-tahan.png`]], 4: [[35.4, 3.3, `${NAMA}-b4-tahan.png`]] };
 const BUANG = {
   3: [[13.4, 15.6], [19.4, 21.3]], // memuat daftar Tagihan; memuat rincian tagihan
   4: [[23.8, 25.1], [26.8, 35.4], [36.9, 38.2], [44.7, 46.1], [47.5, 48.2], [49.3, 50.9]], // memuat Detail Pengiriman; diam di sekitar sorot isi paket / ongkir
@@ -406,7 +416,13 @@ function gabung() {
     for (const x of d.ketukan) x.t -= g;
     for (const x of d.tanda) x.t -= g;
     const pin = PINDAH[n] || {};
-    for (const x of d.ketukan) if (pin.ketukan && x.label in pin.ketukan) { x.t = pin.ketukan[x.label]; x.tetap = true; }
+    for (const x of d.ketukan) if (pin.ketukan && x.label in pin.ketukan) {
+      const v = pin.ketukan[x.label];
+      if (Array.isArray(v)) [x.t, x.lama] = v; else x.t = v;
+      x.tetap = true;
+    }
+    d.ketukan.push(...(TAMBAH[n] || []).map((x) => ({ ...x })));
+    d.ketukan.sort((a, c) => a.t - c.t);
     for (const x of d.tanda) for (const [awalan, t] of Object.entries(pin.tanda || {})) if (x.teks.startsWith(awalan)) x.t = t;
     const pertama = Math.min(...[...d.langkah.map((x) => x.mulai), ...d.ketukan.map((x) => x.t), ...d.tanda.map((x) => x.t)]);
     const awal = n === 1 ? 0 : Math.max(0, pertama - 1.2);

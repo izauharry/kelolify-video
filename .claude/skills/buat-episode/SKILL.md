@@ -24,6 +24,19 @@ kuota ElevenLabs dan waktu render. Rincian komponen: `.claude/skills/kelolify-vi
   ("Ketuk Ready Stock, ya." bukan "Silakan melakukan pemilihan tab Ready Stock"). Satu kalimat satu
   tindakan, ≤ 12 kata. Rapikan dengan skill `humanizer-id` bila ada di sesi, tanpa mengubah fakta
   dan nama tombol.
+- **Jangan kaku** (SOP pemilik 18 Des, revisi ep3: "masih kaku dan kurang jelas"). Baca nyaring tiap kalimat
+  sebelum diajukan; tulis seperti menjelaskan ke teman lewat chat WA:
+  - Jangan mengumumkan layar ("Halamannya terbuka."); langsung sebut langkah atau tujuannya.
+  - Tombol "belum bisa diklik" / "sudah bisa diklik", bukan "mati"/"nyala".
+  - Beberapa tombol sekaligus: satu tombol satu kalimat, sebut **gunanya** ("Buat Tagihan Saja: kamu bayar dulu,
+    barangnya dikirim nanti."), kotak sorot pindah tepat saat namanya disebut.
+  - Jangan hanya mengulang nama tombol ("Sudah punya resi sendiri? Klik Punya Resi Sendiri."): sebut kapan dipakai
+    ("Sudah pesan kurir sendiri? …"). Pilihan di layar disebut persis ("Pilih Sudah saya bayar.").
+  - Kata rujukan harus jelas: "sisanya" sisa apa, "nomor langkah" di mana ("di atas").
+  - Hindari kata kaku/kantor: "terbit", "…pun", "konfirmasi" sebagai nama langkah, "Ternyata"; jangan membuka
+    banyak kalimat dengan "Begitu …" (pakai "Setelah …", "Kalau …").
+  - Penjelasan uang ditulis dari sisi pembeli ("Tagihanmu otomatis dipotong DP yang sudah kamu bayar.").
+  `cek-sop.mjs` GAGAL pada pola kaku yang bisa dikenali mesin (lihat §7b butir 5i).
 - `node scripts/cek-naskah.mjs naskah/tutorial/<id>.json` sampai tanpa GAGAL.
 
 ## 2. Persetujuan pemilik (berhenti di sini)
@@ -115,6 +128,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    (bingkai pertama telat). Ukur per bagian (efek ketukan/gulir di video vs `t`) dan koreksi di `--gabung`
    (`MENDAHULUI`). Layar yang membeku kosong saat memuat dibuang; bila tak ada bingkai bersih, bingkai diam
    tambalan (`TAHAN`) dan sebut di laporan.
+5i. **Gaya bahasa tidak kaku** (pemilik 18 Des, ep3): semua kalimat lolos aturan "Jangan kaku" di §1. cek-sop
+   GAGAL bila subtitle/ucapan memuat "halaman(nya) terbuka", tombol "mati"/"nyala", "terbit", kata berakhiran
+   " pun", atau "Begitu" dipakai > 2 kali per episode. Sisanya dicek dengan membaca nyaring, lalu dilaporkan.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
