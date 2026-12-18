@@ -34,23 +34,25 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
   // Koordinat tombol baru pasti 0,9 dtk sebelum ketukan (perekam menggulir dulu, lalu mengukur). Titik
   // muncul sesudahnya supaya tidak melayang di atas halaman yang masih bergulir (pemilik 18 Des 2026:
   // "animasi klik berantakan").
-  const lamaJalan = 0.35;
-  const muncul = kt.t - jeda - lamaJalan - 0.12;
-  const tiba = kt.t - jeda;
+  const lamaJalan = 0.2;
+  const muncul = kt.segera ? kt.t : kt.t - jeda - lamaJalan - 0.12;
+  const tiba = kt.segera ? kt.t : kt.t - jeda;
   const akhir = kt.t + riak;
   if (detik < muncul || detik > akhir) return null;
 
   const tujuan = pusat(kt);
   // Jalan pendek dari sedikit di bawah-kanan tombol (bukan dari ketukan sebelumnya: halaman sudah berganti).
-  const asal = { x: tujuan.x + Math.min(60, data.lebar * 0.12), y: tujuan.y + 70 };
+  const asal = kt.segera ? tujuan : { x: tujuan.x + Math.min(60, data.lebar * 0.12), y: tujuan.y + 70 };
   void sebelum;
   // Kurva kuadrat: titik kendali digeser tegak lurus supaya jalurnya melengkung, bukan lurus.
   const kendali = { x: (asal.x + tujuan.x) / 2 + (tujuan.y - asal.y) * 0.25, y: (asal.y + tujuan.y) / 2 - (tujuan.x - asal.x) * 0.25 };
-  const u = PRESET_GERAK.kamera(interpolate(detik, [muncul + 0.12, tiba], [0, 1], jepit));
+  const u = kt.segera ? 1 : PRESET_GERAK.kamera(interpolate(detik, [muncul + 0.12, tiba], [0, 1], jepit));
   const x = (1 - u) ** 2 * asal.x + 2 * (1 - u) * u * kendali.x + u ** 2 * tujuan.x;
   const y = (1 - u) ** 2 * asal.y + 2 * (1 - u) * u * kendali.y + u ** 2 * tujuan.y;
 
-  const tampak = interpolate(detik, [muncul, muncul + 0.12, kt.t + tekan, kt.t + tekan + 0.15], [0, 1, 1, 0], jepit);
+  const tampak = kt.segera
+    ? interpolate(detik, [kt.t, kt.t + 0.05, kt.t + 0.3, kt.t + 0.45], [0, 1, 1, 0], jepit)
+    : interpolate(detik, [muncul, muncul + 0.12, kt.t + tekan, kt.t + tekan + 0.15], [0, 1, 1, 0], jepit);
   const tekanK = interpolate(detik, [kt.t - tekan, kt.t, kt.t + tekan], [1, 0.82, 1], jepit);
   const riakK = interpolate(detik, [kt.t, akhir], [0, 1], jepit);
   const r = 26;
@@ -95,8 +97,8 @@ const KotakSorot: React.FC<{ kt: Ketukan; detik: number; skala: number }> = ({ k
   const t = PRESET_GERAK.transisi;
   // Kotak hanya tampil saat koordinatnya benar: ketukan diukur 0,9 dtk sebelum ditekan (sorot 1,2 dtk) dan
   // halaman bisa berganti begitu ditekan. Ketukan: hilang cepat sesudah ditekan. Sorot: ditahan selama kamera.
-  const awal = kt.sorot ? -1.0 : -0.8;
-  const ekor = kt.sorot ? lamaTahan(kt) : 0.05;
+  const awal = kt.sorot ? -1.0 : kt.segera ? 0 : -0.5; // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
+  const ekor = kt.sorot ? lamaTahan(kt) : kt.segera ? 0.3 : 0.05;
   const pudar = kt.sorot ? t : 0.12;
   if (d < awal || d > ekor + pudar) return null;
   const opasitas = interpolate(d, [awal, awal + 0.12, ekor, ekor + pudar], [0, 1, 1, 0], jepit);

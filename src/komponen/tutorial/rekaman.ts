@@ -24,6 +24,11 @@ export type Ketukan = {
    * sentuh dan tanpa efek suara ketuk. Untuk menunjuk info di layar (tanggal tutup PO, harga).
    */
   sorot?: boolean;
+  /**
+   * Tombol baru terlihat tepat saat ditekan (mis. Playwright menggulir otomatis saat tap): kotak dan titik
+   * sentuh tampil mulai saat ketukan, tanpa ancang-ancang, supaya tidak melayang di posisi yang salah.
+   */
+  segera?: boolean;
   /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
   lama?: number;
 };

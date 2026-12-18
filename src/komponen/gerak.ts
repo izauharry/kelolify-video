@@ -44,7 +44,7 @@ export const PRESET_GERAK = {
   /** Sapuan stabilo. */
   sapuan: 0.4,
   /** Tekan-ketuk: jeda sebelum menekan, lama tekan, lama riak. */
-  ketuk: { jeda: 0.25, tekan: 0.12, riak: 0.4 },
+  ketuk: { jeda: 0.2, tekan: 0.12, riak: 0.4 },
 } as const;
 
 /** Pegas 0 → 1 mulai `mulaiDetik`, sadar fps. */
