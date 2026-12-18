@@ -1,7 +1,7 @@
 {
   "id": "04-isi-saldo-bayar-sekaligus",
   "status": "disetujui",
-  "catatan": "Episode 4 serial tutorial pembeli: isi Saldo (Top-up), bayar Tagihan Barang + DP + Ongkir sekaligus pakai saldo, lalu saldo kurang = Kombinasi saldo + transfer. Topik dipilih pemilik 18 Des 2026; skenario Kombinasi dan tiga jenis tagihan ditambah pemilik 19 Des; narasi disetujui pemilik 19 Des 02.57 WIB (rancangan /mnt/project-files/video/tutorial/04-rancangan/T04-rancangan.md). Waktu kalimat perkiraan; dirapikan sesudah rekaman. Persiapan: saldo Rima dihabiskan lewat belanja di luar kamera (putusan pemilik).",
+  "catatan": "Episode 4 serial tutorial pembeli: isi Saldo (Top-up), bayar Tagihan Barang + DP + Ongkir sekaligus pakai saldo, lalu saldo kurang = Kombinasi saldo + transfer. Topik dipilih pemilik 18 Des 2026; skenario Kombinasi dan tiga jenis tagihan ditambah pemilik 19 Des; narasi disetujui pemilik 19 Des 02.57 WIB (rancangan /mnt/project-files/video/tutorial/04-rancangan/T04-rancangan.md). Waktu kalimat perkiraan; dirapikan sesudah rekaman. Persiapan: saldo Rima dihabiskan lewat belanja di luar kamera (putusan pemilik). Koreksi gladi 19 Des (6 kalimat: Top-up Saldo, tiga angka kode unik, lembar Lanjut Bayar, dua baris Kombinasi, Total kombinasi, Bukti transfer metode ini) diajukan ke pemilik.",
   "label": "Tutorial belanja · Episode 4",
   "judul": "Isi Saldo, bayar banyak tagihan sekaligus",
   "sorotJudul": "Saldo",
@@ -9,7 +9,7 @@
   "rekaman": "rekaman/04-isi-saldo-bayar-sekaligus",
   "potong": {
     "mulai": 5.0,
-    "selesai": 158.157
+    "selesai": 161.557
   },
   "langkah": [
     {
@@ -101,215 +101,221 @@
       "selesai": 17.986
     },
     {
-      "teks": "Saldomu tinggal sedikit? Isi dulu lewat Top-up.",
+      "teks": "Saldomu tinggal sedikit? Isi dulu lewat Top-up Saldo.",
       "mulai": 18.386,
-      "selesai": 21.743,
-      "sorot": "Top-up"
+      "selesai": 22.171,
+      "sorot": "Top-up Saldo"
     },
     {
       "teks": "Pilih nominalnya.",
-      "mulai": 22.143,
-      "selesai": 23.943
+      "mulai": 22.571,
+      "selesai": 24.371
     },
     {
       "teks": "Mau angka lain? Ketik sendiri juga bisa.",
-      "mulai": 24.343,
-      "selesai": 27.2
+      "mulai": 24.771,
+      "selesai": 27.629
     },
     {
       "teks": "Lalu pilih rekening tujuan transfer.",
-      "mulai": 27.6,
-      "selesai": 30.171
+      "mulai": 28.029,
+      "selesai": 30.6
     },
     {
       "teks": "Klik Salin Nominal, supaya angka transfermu pas.",
-      "mulai": 30.571,
-      "selesai": 34.0,
+      "mulai": 31.0,
+      "selesai": 34.429,
       "sorot": "Salin Nominal"
     },
     {
-      "teks": "Angka paling belakang itu kode unik.",
-      "mulai": 34.4,
-      "selesai": 36.971,
+      "teks": "Tiga angka terakhir itu kode unik.",
+      "mulai": 34.829,
+      "selesai": 37.257,
       "sorot": "kode unik"
     },
     {
       "teks": "Kode unik bikin transfermu gampang dikenali admin.",
-      "mulai": 37.371,
-      "selesai": 40.943
+      "mulai": 37.657,
+      "selesai": 41.229
     },
     {
       "teks": "Sudah transfer dari m-Banking? Klik Pilih foto, lalu pilih buktinya.",
-      "mulai": 41.343,
-      "selesai": 46.2,
+      "mulai": 41.629,
+      "selesai": 46.486,
       "sorot": "Pilih foto"
     },
     {
       "teks": "Terakhir, klik Top-up Sekarang.",
-      "mulai": 46.6,
-      "selesai": 48.814,
+      "mulai": 46.886,
+      "selesai": 49.1,
       "sorot": "Top-up Sekarang"
     },
     {
       "teks": "Statusnya Menunggu Verifikasi. Artinya admin lagi cek transfermu.",
-      "mulai": 49.214,
-      "selesai": 53.857,
+      "mulai": 49.5,
+      "selesai": 54.143,
       "sorot": "Menunggu Verifikasi"
     },
     {
       "teks": "Setelah dicek, kamu dapat notifikasi.",
-      "mulai": 54.257,
-      "selesai": 56.9
+      "mulai": 54.543,
+      "selesai": 57.186
     },
     {
       "teks": "Saldomu langsung bertambah.",
-      "mulai": 57.3,
-      "selesai": 59.229
+      "mulai": 57.586,
+      "selesai": 59.514
     },
     {
       "teks": "Saldo sudah terisi. Sekarang buka menu Tagihan di bawah.",
-      "mulai": 59.629,
-      "selesai": 63.629,
+      "mulai": 59.914,
+      "selesai": 63.914,
       "sorot": "Tagihan"
     },
     {
       "teks": "Pilih Semua, supaya tagihan barang, DP, dan ongkir tampil bareng.",
-      "mulai": 64.029,
-      "selesai": 68.671,
+      "mulai": 64.314,
+      "selesai": 68.957,
       "sorot": "Semua"
     },
     {
       "teks": "Centang yang mau kamu bayar.",
-      "mulai": 69.071,
-      "selesai": 71.071
+      "mulai": 69.357,
+      "selesai": 71.357
     },
     {
       "teks": "Beda jenis juga boleh sekaligus.",
-      "mulai": 71.471,
-      "selesai": 73.757
+      "mulai": 71.757,
+      "selesai": 74.043
     },
     {
       "teks": "Jumlah yang harus dibayar langsung muncul di bawah.",
-      "mulai": 74.157,
-      "selesai": 77.8
+      "mulai": 74.443,
+      "selesai": 78.086
     },
     {
       "teks": "Saldonya cukup? Klik Pakai Saldo.",
-      "mulai": 78.2,
-      "selesai": 80.557,
+      "mulai": 78.486,
+      "selesai": 80.843,
       "sorot": "Pakai Saldo"
     },
     {
       "teks": "Di sini kelihatan saldo yang terpakai.",
-      "mulai": 80.957,
-      "selesai": 83.671
+      "mulai": 81.243,
+      "selesai": 83.957
     },
     {
       "teks": "Juga tagihan mana saja yang jadi lunas.",
-      "mulai": 84.071,
-      "selesai": 86.857
+      "mulai": 84.357,
+      "selesai": 87.143
     },
     {
       "teks": "Sudah pas? Klik tombol Bayar.",
-      "mulai": 87.257,
-      "selesai": 89.329,
+      "mulai": 87.543,
+      "selesai": 89.614,
       "sorot": "Bayar"
     },
     {
       "teks": "Langsung lunas! Tanpa perlu menunggu admin cek transfer.",
-      "mulai": 89.729,
-      "selesai": 93.729
+      "mulai": 90.014,
+      "selesai": 94.014
     },
     {
       "teks": "Masih ada satu tagihan lagi, tapi sisa saldomu kurang.",
-      "mulai": 94.129,
-      "selesai": 97.986
+      "mulai": 94.414,
+      "selesai": 98.271
     },
     {
       "teks": "Tenang, bisa bayar sebagian pakai saldo, sisanya transfer.",
-      "mulai": 98.386,
-      "selesai": 102.529
+      "mulai": 98.671,
+      "selesai": 102.814
     },
     {
       "teks": "Buka tagihannya, lalu klik Bayar Sekarang.",
-      "mulai": 102.929,
-      "selesai": 105.929,
+      "mulai": 103.214,
+      "selesai": 106.214,
       "sorot": "Bayar Sekarang"
     },
     {
+      "teks": "Pilih Transfer / QRIS, lalu klik Lanjut Bayar.",
+      "sorot": "Lanjut Bayar",
+      "mulai": 106.614,
+      "selesai": 109.9
+    },
+    {
       "teks": "Klik Kombinasi.",
-      "mulai": 106.329,
-      "selesai": 108.129,
+      "mulai": 110.3,
+      "selesai": 112.1,
       "sorot": "Kombinasi"
     },
     {
       "teks": "Artinya kamu bayar pakai dua cara sekaligus.",
-      "mulai": 108.529,
-      "selesai": 111.671
+      "mulai": 112.5,
+      "selesai": 115.643
     },
     {
       "teks": "Baris pertama pilih Saldo. Pakai semua sisa saldomu.",
-      "mulai": 112.071,
-      "selesai": 115.786
+      "mulai": 116.043,
+      "selesai": 119.757
     },
     {
-      "teks": "Klik Tambah Metode, lalu pilih rekening.",
-      "mulai": 116.186,
-      "selesai": 119.043,
-      "sorot": "Tambah Metode"
+      "teks": "Baris kedua pilih rekening tujuan.",
+      "mulai": 120.157,
+      "selesai": 122.586
     },
     {
-      "teks": "Isi dengan sisa yang belum terbayar.",
-      "mulai": 119.443,
-      "selesai": 122.014
+      "teks": "Isi nominalnya dengan sisa yang belum terbayar.",
+      "mulai": 122.986,
+      "selesai": 126.343
     },
     {
-      "teks": "Lihat Sisa setelah bayar. Kalau sudah nol, berarti pas.",
-      "mulai": 122.414,
-      "selesai": 126.343,
-      "sorot": "Sisa setelah bayar"
-    },
-    {
-      "teks": "Transfer kekurangannya dari m-Banking, lalu pilih foto buktinya.",
+      "teks": "Cek Total kombinasi. Harus sama dengan sisa tagihan.",
       "mulai": 126.743,
-      "selesai": 131.314
+      "selesai": 130.457,
+      "sorot": "Total kombinasi"
+    },
+    {
+      "teks": "Transfer sisanya, lalu klik Bukti transfer metode ini.",
+      "mulai": 130.857,
+      "selesai": 134.714,
+      "sorot": "Bukti transfer metode ini"
     },
     {
       "teks": "Klik Bayar dengan Kombinasi.",
-      "mulai": 131.714,
-      "selesai": 133.714,
+      "mulai": 135.114,
+      "selesai": 137.114,
       "sorot": "Bayar dengan Kombinasi"
     },
     {
       "teks": "Potongan saldonya langsung tercatat.",
-      "mulai": 134.114,
-      "selesai": 136.686
+      "mulai": 137.514,
+      "selesai": 140.086
     },
     {
       "teks": "Bagian transfernya dicek admin dulu.",
-      "mulai": 137.086,
-      "selesai": 139.657
+      "mulai": 140.486,
+      "selesai": 143.057
     },
     {
       "teks": "Setelah admin cek transfermu, tagihannya Lunas.",
-      "mulai": 140.057,
-      "selesai": 143.414,
+      "mulai": 143.457,
+      "selesai": 146.814,
       "sorot": "Lunas"
     },
     {
       "teks": "Mau lihat pemakaian saldomu? Buka lagi halaman Saldo.",
-      "mulai": 143.814,
-      "selesai": 147.6
+      "mulai": 147.214,
+      "selesai": 151.0
     },
     {
       "teks": "Semua keluar-masuk saldo tercatat di riwayat.",
-      "mulai": 148.0,
-      "selesai": 151.214
+      "mulai": 151.4,
+      "selesai": 154.614
     },
     {
       "teks": "Ringkasnya: isi saldo, centang tagihan, lalu Pakai Saldo atau Kombinasi.",
-      "mulai": 151.614,
-      "selesai": 156.757
+      "mulai": 155.014,
+      "selesai": 160.157
     }
   ],
   "ringkasan": [
