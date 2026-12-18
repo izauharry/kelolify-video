@@ -1,0 +1,51 @@
+{
+  "id": "02-bayar-tagihan-dp",
+  "status": "draf",
+  "catatan": "Episode 2 serial tutorial pembeli: bayar tagihan DP lewat transfer (pilihan pemilik 18 Des 2026). Waktu kalimat perkiraan; dirapikan sesudah rekaman.",
+  "label": "Tutorial belanja · Episode 2",
+  "judul": "Bayar tagihan DP lewat transfer",
+  "sorotJudul": "tagihan DP",
+  "ilustrasi": null,
+  "rekaman": "rekaman/02-bayar-tagihan-dp",
+  "potong": { "mulai": 0, "selesai": 112 },
+  "langkah": [
+    { "nomor": 1, "judul": "Buka tagihan DP", "mulai": 6 },
+    { "nomor": 2, "judul": "Klik Bayar Sekarang", "mulai": 17 },
+    { "nomor": 3, "judul": "Pilih rekening tujuan", "mulai": 22 },
+    { "nomor": 4, "judul": "Cek Jumlah Nominal", "mulai": 28 },
+    { "nomor": 5, "judul": "Salin rekening dan nominal", "mulai": 38 },
+    { "nomor": 6, "judul": "Transfer lewat m-Banking", "mulai": 45 },
+    { "nomor": 7, "judul": "Upload bukti transfer", "mulai": 52 },
+    { "nomor": 8, "judul": "Klik Saya Sudah Transfer", "mulai": 58 },
+    { "nomor": 9, "judul": "Tunggu verifikasi", "mulai": 66 },
+    { "nomor": 10, "judul": "Tagihan Lunas", "mulai": 82 }
+  ],
+  "kalimat": [
+    { "teks": "Tagihan DP sudah muncul? Yuk bayar sampai lunas.", "sorot": "Tagihan DP", "mulai": 0, "selesai": 3.4 },
+    { "teks": "Caranya cuma beberapa klik, kok.", "mulai": 3.4, "selesai": 6 },
+    { "teks": "Buka menu Tagihan, lalu klik tagihan DP-mu.", "sorot": "Tagihan", "mulai": 6, "selesai": 9.6 },
+    { "teks": "Ini rinciannya: tiga pcs, totalnya Rp90.000.", "sorot": "Rp90.000", "mulai": 10.5, "selesai": 14.2 },
+    { "teks": "Siap bayar? Klik Bayar Sekarang.", "sorot": "Bayar Sekarang", "mulai": 15, "selesai": 17.8 },
+    { "teks": "Di halaman pembayaran, pilih rekening tujuan dulu.", "sorot": "rekening tujuan", "mulai": 19, "selesai": 22.6 },
+    { "teks": "Nomor rekening toko langsung tampil di bawahnya.", "sorot": "Nomor rekening", "mulai": 23.5, "selesai": 27 },
+    { "teks": "Jumlah Nominal sudah terisi sisa tagihanmu.", "sorot": "Jumlah Nominal", "mulai": 28, "selesai": 31.2 },
+    { "teks": "Mau bayar sebagian dulu? Ubah saja nominalnya.", "sorot": "sebagian", "mulai": 32, "selesai": 35.4 },
+    { "teks": "Klik Salin Nomor Rekening, lalu Salin Nominal.", "sorot": "Salin Nominal", "mulai": 37, "selesai": 40.6 },
+    { "teks": "Sudah tersalin. Sekarang transfer dari m-Banking kamu.", "sorot": "m-Banking", "mulai": 42, "selesai": 45.8 },
+    { "teks": "Pastikan nominalnya sama persis, ya.", "sorot": "sama persis", "mulai": 46.5, "selesai": 49.2 },
+    { "teks": "Sudah transfer? Upload foto bukti transfernya di sini.", "sorot": "bukti transfer", "mulai": 51, "selesai": 55 },
+    { "teks": "Terakhir, klik Saya Sudah Transfer.", "sorot": "Saya Sudah Transfer", "mulai": 57, "selesai": 59.8 },
+    { "teks": "Chat WhatsApp ke admin terbuka. Kirim saja pesannya.", "sorot": "WhatsApp", "mulai": 61, "selesai": 65 },
+    { "teks": "Statusnya sekarang Menunggu Verifikasi.", "sorot": "Menunggu Verifikasi", "mulai": 66, "selesai": 68.8 },
+    { "teks": "Artinya admin sedang mengecek transfermu.", "mulai": 69.5, "selesai": 72.4 },
+    { "teks": "Nanti, begitu admin konfirmasi, tagihanmu jadi Lunas.", "sorot": "Lunas", "mulai": 80, "selesai": 83.8 },
+    { "teks": "Kamu juga dapat notifikasinya.", "mulai": 84.5, "selesai": 86.8 },
+    { "teks": "Ingat tiga hal: salin nominal, upload bukti, klik Saya Sudah Transfer.", "sorot": "Saya Sudah Transfer", "mulai": 100, "selesai": 105.5 },
+    { "teks": "Sampai ketemu di video berikutnya!", "mulai": 106, "selesai": 108.5 }
+  ],
+  "ringkasan": ["Salin nominal persis", "Upload bukti transfer", "Klik Saya Sudah Transfer"],
+  "caption": {
+    "pembuka": "Tagihan DP sudah muncul? Begini cara bayarnya lewat transfer sampai lunas:",
+    "tagar": ["#tutorialbelanja", "#preorder", "#carabayar"]
+  }
+}
