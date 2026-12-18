@@ -44,10 +44,12 @@ Daftarkan episode di `src/video/tutorial/daftar.ts`. Potret beberapa frame (kart
 ringkasan, penutup) dengan `npx remotion still Tutorial-<id> … --scale=0.4` sebelum render penuh.
 
 ## 7. Render + QA + ekspor
-`node scripts/cek-ketukan.mjs <id>` DULU (murah, sebelum render ±50 menit/versi): lihat lembar ketukannya,
-perbaiki yang meleset. Lalu `node scripts/render-tutorial.mjs <id>` → `out/tutorial/<id>/`: MP4 bernarasi,
-MP4 tanpa narasi, sampul, caption unggahan, dan bahan QA. Jalankan daftar lihat-sendiri skill `qa-visual`
-pada lembar kontaknya. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TUTORIAL`), tanpa naik-turun.
+`node scripts/cek-ketukan.mjs <id>` DULU (murah, sebelum render ±50 menit): lihat lembar ketukannya,
+perbaiki yang meleset. Lalu `node scripts/render-tutorial.mjs <id>` → `out/tutorial/<id>/`: SATU MP4 bernarasi
+(pemilik 18 Des 2026: render satu jenis saja, selalu dengan narasi; jangan render versi tanpa narasi), sampul, caption unggahan, dan bahan QA. Jalankan daftar lihat-sendiri skill `qa-visual`
+pada lembar kontaknya. Hanya audio yang berubah (musik/narasi)? Render audio saja
+(`npx remotion render Tutorial-<id> out/a.wav --codec=wav`) lalu ganti trek audionya dengan ffmpeg `-c:v copy`,
+jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TUTORIAL`), tanpa naik-turun.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).
