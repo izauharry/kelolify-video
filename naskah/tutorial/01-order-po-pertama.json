@@ -220,9 +220,22 @@
       "teks": "Begitu PO ditutup, pesanan terkunci dan tagihan DP terbit otomatis.",
       "sorot": "tagihan DP",
       "mulai": 106.623,
-      "selesai": 111.893,
+      "selesai": 111.95,
       "narasi": "suara/tutorial/01-order-po-pertama/19.mp3",
       "narasiDari": "[friendly] Begitu P,O ditutup, pesanan terkunci dan tagihan d.p. terbit otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lihat, statusnya sekarang PO Ditutup.",
+      "mulai": 111.95,
+      "selesai": 115.0,
+      "narasi": "suara/tutorial/01-order-po-pertama/19b-penyambung.mp3",
+      "narasiDari": "[friendly] Lihat, statusnya sekarang P,O Ditutup. [cheerfully] Tagihan d.p.-nya ada di menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiGabung": true
+    },
+    {
+      "teks": "Tagihan DP-nya ada di menu Tagihan.",
+      "mulai": 115.0,
+      "selesai": 118.229
     },
     {
       "teks": "Buka menu Tagihan.",
