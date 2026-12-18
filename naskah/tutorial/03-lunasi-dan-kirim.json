@@ -9,7 +9,7 @@
   "rekaman": "rekaman/03-lunasi-dan-kirim",
   "potong": {
     "mulai": 0,
-    "selesai": 243.0
+    "selesai": 237.94
   },
   "langkah": [
     {
@@ -70,12 +70,12 @@
     {
       "nomor": 12,
       "judul": "Pantau tab Pengiriman",
-      "mulai": 207.68
+      "mulai": 202.62
     },
     {
       "nomor": 13,
       "judul": "Salin nomor resi",
-      "mulai": 222.86
+      "mulai": 217.8
     }
   ],
   "kalimat": [
@@ -283,66 +283,60 @@
       "selesai": 189.06
     },
     {
-      "teks": "Punya beberapa tagihan? Centang, lalu klik Bayar Sekaligus.",
-      "sorot": "Bayar Sekaligus",
-      "mulai": 189.96,
-      "selesai": 194.12
-    },
-    {
       "teks": "Cara bayarnya sama seperti episode dua.",
-      "mulai": 195.02,
-      "selesai": 198.34
+      "mulai": 189.96,
+      "selesai": 193.28
     },
     {
       "teks": "Begitu admin cek transfermu, tagihannya Lunas.",
       "sorot": "Lunas",
-      "mulai": 199.24,
-      "selesai": 202.56
+      "mulai": 194.18,
+      "selesai": 197.5
     },
     {
       "teks": "Pesananmu pun langsung disiapkan untuk dikirim.",
-      "mulai": 203.46,
-      "selesai": 206.78
+      "mulai": 198.4,
+      "selesai": 201.72
     },
     {
       "teks": "Buka Keep, lalu tab Pengiriman.",
       "sorot": "Pengiriman",
-      "mulai": 207.68,
-      "selesai": 210.58
+      "mulai": 202.62,
+      "selesai": 205.52
     },
     {
       "teks": "Paketmu ada di kolom Dikemas. Klik Lihat Detail.",
       "sorot": "Lihat Detail",
-      "mulai": 211.48,
-      "selesai": 215.64
+      "mulai": 206.42,
+      "selesai": 210.58
     },
     {
       "teks": "Di sini ada alamat tujuan, pengirim dropship, ongkir, dan isi paket.",
-      "mulai": 216.54,
-      "selesai": 221.96
+      "mulai": 211.48,
+      "selesai": 216.9
     },
     {
       "teks": "Begitu admin isi resinya, paket pindah ke Dikirim.",
       "sorot": "Dikirim",
-      "mulai": 222.86,
-      "selesai": 227.02
+      "mulai": 217.8,
+      "selesai": 221.96
     },
     {
       "teks": "Salin nomor resinya untuk lacak paket.",
       "sorot": "resi",
-      "mulai": 227.92,
-      "selesai": 231.24
+      "mulai": 222.86,
+      "selesai": 226.18
     },
     {
       "teks": "Paket sudah sampai? Klik Pesanan Diterima, ya.",
       "sorot": "Pesanan Diterima",
-      "mulai": 232.14,
-      "selesai": 235.88
+      "mulai": 227.08,
+      "selesai": 230.82
     },
     {
       "teks": "Selesai! Barang PO-mu sudah dalam perjalanan.",
-      "mulai": 236.78,
-      "selesai": 240.1
+      "mulai": 231.72,
+      "selesai": 235.04
     }
   ],
   "ringkasan": [
