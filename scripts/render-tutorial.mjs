@@ -25,7 +25,12 @@ if (!daftar.length) {
   process.exit(1);
 }
 
-const jalankan = (perintah, args) => execFileSync(perintah, args, { stdio: "inherit" });
+// Windows tidak bisa menjalankan "npx" lewat execFileSync (npx = npx.cmd): panggil Node yang sedang
+// berjalan, dan CLI Remotion langsung dari node_modules.
+const jalankan = (perintah, args) =>
+  perintah === "npx" && args[0] === "remotion"
+    ? execFileSync(process.execPath, ["node_modules/@remotion/cli/remotion-cli.js", ...args.slice(1)], { stdio: "inherit" })
+    : execFileSync(perintah === "node" ? process.execPath : perintah, args, { stdio: "inherit" });
 const captionUnggahan = (ep) =>
   [
     ep.judul.charAt(0).toUpperCase() + ep.judul.slice(1),
