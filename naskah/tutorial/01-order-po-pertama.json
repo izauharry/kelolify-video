@@ -9,7 +9,7 @@
   "rekaman": "rekaman/01-order-po-pertama",
   "potong": {
     "mulai": 10.6,
-    "selesai": 195.6
+    "selesai": 157.61
   },
   "langkah": [
     {
@@ -20,57 +20,57 @@
     {
       "nomor": 2,
       "judul": "Pilih produk PO",
-      "mulai": 36.56
+      "mulai": 30.599
     },
     {
       "nomor": 3,
       "judul": "Cek tanggal tutup PO dan DP",
-      "mulai": 49.03
+      "mulai": 39.391
     },
     {
       "nomor": 4,
       "judul": "Kenali harga khususmu",
-      "mulai": 60.17
+      "mulai": 50.531
     },
     {
       "nomor": 5,
       "judul": "Pilih warna, style, ukuran",
-      "mulai": 69.63
+      "mulai": 59.991
     },
     {
       "nomor": 6,
       "judul": "Tulis catatan per variasi",
-      "mulai": 93.22
+      "mulai": 80.085
     },
     {
       "nomor": 7,
       "judul": "Keranjang belum pesanan",
-      "mulai": 100.1
+      "mulai": 85.796
     },
     {
       "nomor": 8,
       "judul": "Klik Keep Produk",
-      "mulai": 110.4
+      "mulai": 96.096
     },
     {
       "nomor": 9,
       "judul": "Ubah selama PO masih buka",
-      "mulai": 127.57
+      "mulai": 103.727
     },
     {
       "nomor": 10,
       "judul": "PO ditutup",
-      "mulai": 147.7
+      "mulai": 117.25
     },
     {
       "nomor": 11,
       "judul": "Cek tagihan DP",
-      "mulai": 159.63
+      "mulai": 129.18
     },
     {
       "nomor": 12,
       "judul": "Simpan rincian tagihan",
-      "mulai": 174.84
+      "mulai": 140.249
     }
   ],
   "kalimat": [
@@ -108,80 +108,80 @@
     {
       "teks": "Buka tab Pre-Order, lalu klik produk yang mau kamu order.",
       "sorot": "Pre-Order",
-      "mulai": 36.61,
-      "selesai": 40.97,
+      "mulai": 30.649,
+      "selesai": 35.009,
       "narasi": "suara/tutorial/01-order-po-pertama/05.mp3",
       "narasiDari": "[cheerfully] Buka tab pri-order, lalu klik produk yang mau kamu order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Cek dulu tanggal tutup PO dan perkiraan barang ready.",
       "sorot": "tanggal tutup PO",
-      "mulai": 49.1,
-      "selesai": 53.46,
+      "mulai": 39.461,
+      "selesai": 43.821,
       "narasi": "suara/tutorial/01-order-po-pertama/06.mp3",
       "narasiDari": "[friendly] Cek dulu tanggal tutup pe o dan perkiraan barang ready. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "DP Rp30.000 per pcs baru ditagih setelah PO ditutup.",
       "sorot": "DP Rp30.000",
-      "mulai": 54.55,
-      "selesai": 59.09,
+      "mulai": 44.911,
+      "selesai": 49.451,
       "narasi": "suara/tutorial/01-order-po-pertama/07.mp3",
       "narasiDari": "[friendly] d.p. tiga puluh ribu rupiah per pis baru ditagih setelah pe o ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Harga yang tertera ini harga khusus untukmu.",
       "sorot": "harga khusus",
-      "mulai": 60.22,
-      "selesai": 63.51,
+      "mulai": 50.581,
+      "selesai": 53.871,
       "narasi": "suara/tutorial/01-order-po-pertama/08.mp3",
       "narasiDari": "[cheerfully] Harga yang tertera ini harga khusus untukmu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Harga coret adalah harga normal sebelum diskon.",
       "sorot": "Harga coret",
-      "mulai": 65.31,
-      "selesai": 68.55,
+      "mulai": 55.671,
+      "selesai": 58.911,
       "narasi": "suara/tutorial/01-order-po-pertama/09.mp3",
       "narasiDari": "[friendly] Harga coret adalah harga normal sebelum diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih warna, style, dan ukuran, lalu klik Tambah ke Keranjang.",
       "sorot": "Tambah ke Keranjang",
-      "mulai": 69.67,
-      "selesai": 74.76,
+      "mulai": 60.031,
+      "selesai": 65.121,
       "narasi": "suara/tutorial/01-order-po-pertama/10.mp3",
       "narasiDari": "[cheerfully] Pilih warna, style, dan ukuran, lalu klik Tambah ke Keranjang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Boleh beberapa variasi sekaligus.",
       "sorot": "beberapa variasi",
-      "mulai": 82.59,
-      "selesai": 85.31,
+      "mulai": 71.206,
+      "selesai": 73.926,
       "narasi": "suara/tutorial/01-order-po-pertama/11.mp3",
       "narasiDari": "[cheerfully] Boleh beberapa variasi sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ada titipan? Tulis catatan di variasinya, misalnya nama pemesannya.",
       "sorot": "catatan",
-      "mulai": 93.27,
-      "selesai": 98.55,
+      "mulai": 80.135,
+      "selesai": 85.406,
       "narasi": "suara/tutorial/01-order-po-pertama/12.mp3",
       "narasiDari": "[friendly] Ada titipan? Tulis catatan di variasinya, misalnya nama pemesannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ingat, barang di keranjang belum terpesan.",
       "sorot": "belum terpesan",
-      "mulai": 100.15,
-      "selesai": 103.1,
+      "mulai": 85.846,
+      "selesai": 88.796,
       "narasi": "suara/tutorial/01-order-po-pertama/13.mp3",
       "narasiDari": "[friendly] Ingat, barang di keranjang belum terpesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau berhenti di sini, PO bisa keburu tutup",
       "sorot": "keburu tutup",
-      "mulai": 103.27,
-      "selesai": 106.27,
+      "mulai": 88.966,
+      "selesai": 91.966,
       "narasi": "suara/tutorial/01-order-po-pertama/14-gabung.mp3",
       "narasiDari": "[friendly] Kalau berhenti di sini, pe o bisa keburu tutup dan orderan kamu belum masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true
@@ -189,70 +189,70 @@
     {
       "teks": "dan orderan kamu belum masuk.",
       "sorot": "belum masuk",
-      "mulai": 106.27,
-      "selesai": 108.84
+      "mulai": 91.966,
+      "selesai": 94.536
     },
     {
       "teks": "Klik Keep Produk.",
       "sorot": "Keep Produk",
-      "mulai": 110.45,
-      "selesai": 112.43,
+      "mulai": 96.146,
+      "selesai": 98.126,
       "narasi": "suara/tutorial/01-order-po-pertama/16.mp3",
       "narasiDari": "[cheerfully] Klik kiip Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pesananmu tercatat dan tersimpan di halaman Keep.",
       "sorot": "Keep",
-      "mulai": 121.53,
-      "selesai": 125.19,
+      "mulai": 99.971,
+      "selesai": 103.631,
       "narasi": "suara/tutorial/01-order-po-pertama/17.mp3",
       "narasiDari": "[cheerfully] Pesananmu tercatat dan tersimpan di halaman kiip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Selama PO masih buka, kamu bisa menambah atau mengurangi pesanan sendiri.",
       "sorot": "masih buka",
-      "mulai": 130.74,
-      "selesai": 136.2,
+      "mulai": 106.676,
+      "selesai": 112.136,
       "narasi": "suara/tutorial/01-order-po-pertama/18.mp3",
       "narasiDari": "[friendly] Selama pe o masih buka, kamu bisa menambah atau mengurangi pesanan sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Begitu PO ditutup, pesanan terkunci dan tagihan DP terbit otomatis.",
       "sorot": "tagihan DP",
-      "mulai": 147.75,
-      "selesai": 153.02,
+      "mulai": 117.3,
+      "selesai": 122.57,
       "narasi": "suara/tutorial/01-order-po-pertama/19.mp3",
       "narasiDari": "[friendly] Begitu pe o ditutup, pesanan terkunci dan tagihan d.p. terbit otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Buka menu Tagihan.",
       "sorot": "Tagihan",
-      "mulai": 159.67,
-      "selesai": 161.78,
+      "mulai": 129.22,
+      "selesai": 131.33,
       "narasi": "suara/tutorial/01-order-po-pertama/20.mp3",
       "narasiDari": "[cheerfully] Buka menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ini tagihan DP-mu: tiga pcs, Rp90.000.",
       "sorot": "Rp90.000",
-      "mulai": 169.02,
-      "selesai": 173.22,
+      "mulai": 134.429,
+      "selesai": 138.629,
       "narasi": "suara/tutorial/01-order-po-pertama/21.mp3",
       "narasiDari": "[cheerfully] Ini tagihan d.p. kamu: tiga pis, sembilan puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik tagihannya untuk melihat rincian, dan unduh PDF-nya kalau perlu.",
       "sorot": "unduh PDF",
-      "mulai": 174.91,
-      "selesai": 180.23,
+      "mulai": 140.319,
+      "selesai": 145.12,
       "narasi": "suara/tutorial/01-order-po-pertama/22.mp3",
       "narasiDari": "[friendly] Klik tagihannya untuk melihat rincian, dan unduh pe de ef-nya kalau perlu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ingat tiga hal: cek tanggal tutup PO,",
       "sorot": "tiga hal",
-      "mulai": 185.85,
-      "selesai": 188.85,
+      "mulai": 147.86,
+      "selesai": 150.86,
       "narasi": "suara/tutorial/01-order-po-pertama/23-gabung.mp3",
       "narasiDari": "[warmly] Ingat tiga hal: cek tanggal tutup pe o, klik kiip Produk, dan pantau d.p. di menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true
@@ -260,14 +260,14 @@
     {
       "teks": "klik Keep Produk, dan pantau DP di menu Tagihan.",
       "sorot": "menu Tagihan",
-      "mulai": 188.85,
-      "selesai": 192.88
+      "mulai": 150.86,
+      "selesai": 154.89
     },
     {
       "teks": "Cara bayarnya ada di video berikutnya.",
       "sorot": "video berikutnya",
-      "mulai": 192.88,
-      "selesai": 195.6,
+      "mulai": 154.89,
+      "selesai": 157.61,
       "narasi": "suara/tutorial/01-order-po-pertama/25.mp3",
       "narasiDari": "[cheerfully] Cara bayarnya ada di video berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"} atempo1.10"
     }
