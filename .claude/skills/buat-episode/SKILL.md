@@ -77,6 +77,16 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 4. **Jeda**: tidak ada diam di sambungan (`hapus-jeda.mjs`), jeda antar narasi rapat
    (`rapatkan-narasi.mjs`; jendela ketukan tidak ikut dipercepat). Lalu cek ulang tiap narasi muat.
 5. **Narasi**: ejaan bunyi sesuai daftar (P,O, d.p., kiip, pis), nada bersemangat, tidak tumpang tindih.
+5b. **Narasi harus nyambung** (pemilik 18 Des): buat tabel per kalimat (mulai, sela dari akhir suara
+   sebelumnya, ketukan di dalamnya). Setiap sela > 2,5 dtk ATAU layar yang berganti tanpa disebut
+   (pindah halaman, kembali ke Beranda, halaman produk dimuat, waktu meloncat ke "PO sudah ditutup")
+   wajib diisi kalimat penyambung, atau dipotong bila memang tidak ada yang perlu dijelaskan. Pola:
+   - Konfirmasi hasil klik sebelumnya: "Berhasil masuk!", "Sudah masuk keranjang.", "Perubahan tersimpan."
+   - Sebut layar baru: "Di halaman produk, ...", "Sekarang kembali ke Beranda."
+   - Penanda waktu bila adegan meloncat: "Nanti, begitu PO ditutup, ..."
+   - Alasan sebelum perintah: "Supaya orderanmu masuk, klik Keep Produk."
+   - Arah ke langkah berikutnya: "Tagihan DP-nya ada di menu Tagihan."
+   Ajukan daftar kalimat penyambung ke pemilik (waktu, sela, usulan) sebelum membuat suaranya.
 6. **Caption**: kertas putih gaya Kelolify, tanpa sapuan kuning; tidak menutupi info yang sedang dibahas.
 7. **Musik**: Happy Home kecil dan rata dari awal sampai akhir, tanpa lubang hening di titik ulang lagu
    (cek RMS per detik versi audio).

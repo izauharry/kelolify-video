@@ -101,25 +101,32 @@
       "teks": "Isi nomor WhatsApp dan password, lalu klik Masuk.",
       "sorot": "Masuk",
       "mulai": 21.52,
-      "selesai": 25.186,
+      "selesai": 28.4,
       "narasi": "suara/tutorial/01-order-po-pertama/04.mp3",
       "narasiDari": "[friendly] Isi nomor WhatsApp dan password, lalu klik Masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
+      "teks": "Berhasil masuk! Sekarang kembali ke Beranda.",
+      "mulai": 28.4,
+      "selesai": 32.0,
+      "narasi": "suara/tutorial/01-order-po-pertama/04b-berhasil-masuk.mp3",
+      "narasiDari": "[cheerfully] Berhasil masuk! Sekarang kembali ke Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
       "teks": "Buka tab Pre-Order, lalu klik produk yang mau kamu order.",
       "sorot": "Pre-Order",
-      "mulai": 28.882,
-      "selesai": 33.242,
+      "mulai": 32.0,
+      "selesai": 36.25,
       "narasi": "suara/tutorial/01-order-po-pertama/05.mp3",
       "narasiDari": "[cheerfully] Buka tab pri-order, lalu klik produk yang mau kamu order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Cek dulu tanggal tutup PO dan perkiraan barang ready.",
+      "teks": "Di halaman produk, cek dulu tanggal tutup PO dan perkiraan barang ready.",
       "sorot": "tanggal tutup PO",
-      "mulai": 36.528,
+      "mulai": 36.25,
       "selesai": 40.888,
       "narasi": "suara/tutorial/01-order-po-pertama/06.mp3",
-      "narasiDari": "[friendly] Cek dulu tanggal tutup P,O dan perkiraan barang ready. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di halaman produk, cek dulu tanggal tutup P,O dan perkiraan barang ready. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "DP Rp30.000 per pcs baru ditagih setelah PO ditutup.",
@@ -149,25 +156,31 @@
       "teks": "Pilih warna, style, dan ukuran, lalu klik Tambah ke Keranjang.",
       "sorot": "Tambah ke Keranjang",
       "mulai": 57.098,
-      "selesai": 62.188,
+      "selesai": 65.6,
       "narasi": "suara/tutorial/01-order-po-pertama/10.mp3",
       "narasiDari": "[cheerfully] Pilih warna, style, dan ukuran, lalu klik Tambah ke Keranjang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Boleh beberapa variasi sekaligus.",
-      "sorot": "beberapa variasi",
-      "mulai": 66.183,
-      "selesai": 68.903,
+      "teks": "Sudah masuk keranjang. Mau variasi lain? Boleh pilih lagi sekaligus.",
+      "sorot": "variasi lain",
+      "mulai": 65.6,
+      "selesai": 72.25,
       "narasi": "suara/tutorial/01-order-po-pertama/11.mp3",
-      "narasiDari": "[cheerfully] Boleh beberapa variasi sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Sudah masuk keranjang. Mau variasi lain? Boleh pilih lagi sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Dua variasi sudah di keranjang.",
+      "mulai": 72.25,
+      "selesai": 74.15,
+      "narasi": "suara/tutorial/01-order-po-pertama/12-gabung.mp3",
+      "narasiDari": "[cheerfully] Dua variasi sudah di keranjang. [friendly] Ada titipan? Tulis catatan di variasinya, misalnya nama pemesannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"} atempo1.10",
+      "narasiGabung": true
     },
     {
       "teks": "Ada titipan? Tulis catatan di variasinya, misalnya nama pemesannya.",
-      "sorot": "catatan",
-      "mulai": 73.011,
+      "mulai": 74.15,
       "selesai": 78.282,
-      "narasi": "suara/tutorial/01-order-po-pertama/12.mp3",
-      "narasiDari": "[friendly] Ada titipan? Tulis catatan di variasinya, misalnya nama pemesannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "sorot": "catatan"
     },
     {
       "teks": "Ingat, barang di keranjang belum terpesan.",
@@ -212,29 +225,35 @@
       "teks": "Selama PO masih buka, kamu bisa menambah atau mengurangi pesanan sendiri.",
       "sorot": "masih buka",
       "mulai": 97.879,
-      "selesai": 102.969,
+      "selesai": 105.65,
       "narasi": "suara/tutorial/01-order-po-pertama/18.mp3",
       "narasiDari": "[friendly] Selama P,O masih buka, kamu bisa menambah atau mengurangi pesanan sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Begitu PO ditutup, pesanan terkunci dan tagihan DP terbit otomatis.",
-      "sorot": "tagihan DP",
-      "mulai": 106.623,
-      "selesai": 111.95,
-      "narasi": "suara/tutorial/01-order-po-pertama/19.mp3",
-      "narasiDari": "[friendly] Begitu P,O ditutup, pesanan terkunci dan tagihan d.p. terbit otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Perubahan tersimpan.",
+      "mulai": 105.65,
+      "selesai": 107.2,
+      "narasi": "suara/tutorial/01-order-po-pertama/19-gabung.mp3",
+      "narasiDari": "[cheerfully] Perubahan tersimpan. [friendly] Nanti, begitu P,O ditutup, pesanan terkunci dan tagihan d.p. terbit otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"} atempo1.08",
+      "narasiGabung": true
+    },
+    {
+      "teks": "Nanti, begitu PO ditutup, pesanan terkunci dan tagihan DP terbit otomatis.",
+      "mulai": 107.2,
+      "selesai": 112.45,
+      "sorot": "tagihan DP"
     },
     {
       "teks": "Lihat, statusnya sekarang PO Ditutup.",
-      "mulai": 111.95,
-      "selesai": 115.0,
+      "mulai": 112.45,
+      "selesai": 115.26,
       "narasi": "suara/tutorial/01-order-po-pertama/19b-penyambung.mp3",
-      "narasiDari": "[friendly] Lihat, statusnya sekarang P,O Ditutup. [cheerfully] Tagihan d.p.-nya ada di menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[friendly] Lihat, statusnya sekarang P,O Ditutup. [cheerfully] Tagihan d.p.-nya ada di menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"} atempo1.08",
       "narasiGabung": true
     },
     {
       "teks": "Tagihan DP-nya ada di menu Tagihan.",
-      "mulai": 115.0,
+      "mulai": 115.26,
       "selesai": 118.229
     },
     {
