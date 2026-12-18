@@ -157,7 +157,8 @@ const BURAM = `
       await ketuk(dp, 'Tagihan DP #29413', { tunggu: 2500 });
       await page.waitForLoadState('networkidle');
       await kalimat('Ini rinciannya: tiga pcs, totalnya Rp90.000.', false);
-      await sorot(page.getByText('Sisa DP', { exact: true }).first().locator('xpath=..'), 'Sisa DP Rp 90.000', 3, { zoom: 1.15 });
+      // Rp 30.000 × 3 pcs (blok Perhitungan DP); Sisa DP di bawah tertutup subtitle.
+      await sorot([page.getByText(/^Subtotal harga produk/).first(), page.getByText('DP yang ditagihkan', { exact: true }).first()], 'Perhitungan DP 3 pcs', 3, { zoom: 1.15 });
 
       langkah('Klik Bayar Sekarang');
       await kalimat('Siap bayar? Klik Bayar Sekarang.', false);
@@ -220,7 +221,8 @@ const BURAM = `
       await jeda(1500);
       langkah('Tagihan Lunas');
       await kalimat('Nanti, begitu admin konfirmasi, tagihanmu jadi Lunas.', false);
-      await sorot(page.getByText('DP Lunas', { exact: true }).first().locator('xpath=..'), 'DP Lunas', 3.4, { zoom: 1.2 });
+      // Lencana DP Lunas di pojok atas tertutup bar langkah: sorot baris Sisa DP "Rp 0 · Lunas".
+      await sorot(page.getByText(/Rp\s?0\s?·\s?Lunas/).first().locator('xpath=..'), 'Sisa DP Rp 0 Lunas', 3.4, { zoom: 1.2 });
       await jeda(2200);
       await kalimat('Ingat tiga hal: salin nominal, upload bukti, klik Saya Sudah Transfer.');
       await jeda(2500); // ekor: kalimat penutup tidak terpotong

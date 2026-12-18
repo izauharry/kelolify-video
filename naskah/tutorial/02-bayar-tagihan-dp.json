@@ -9,7 +9,7 @@
   "rekaman": "rekaman/02-bayar-tagihan-dp",
   "potong": {
     "mulai": 11.15,
-    "selesai": 103.86
+    "selesai": 103.737
   },
   "langkah": [
     {
@@ -212,14 +212,14 @@
       "teks": "Ingat tiga hal: salin nominal, upload bukti, klik Saya Sudah Transfer.",
       "sorot": "Saya Sudah Transfer",
       "mulai": 93.707,
-      "selesai": 98.687,
+      "selesai": 98.677,
       "narasi": "suara/tutorial/02-bayar-tagihan-dp/20-gabung.mp3",
       "narasiDari": "[warmly] Ingat tiga hal: salin nominal, upload bukti, klik Saya Sudah Transfer. [cheerfully] Sampai ketemu di video berikutnya! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true
     },
     {
       "teks": "Sampai ketemu di video berikutnya!",
-      "mulai": 98.687,
+      "mulai": 98.677,
       "selesai": 101.347
     }
   ],
