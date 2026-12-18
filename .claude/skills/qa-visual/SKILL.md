@@ -38,6 +38,7 @@ Buka `lembar-kontak.png`, lalu potret satu per satu yang meragukan. Tambah potre
 | 9 | Outro | promosi: potret terakhir bukan outro merek (lambang K, slogan, tombol "Chat WA untuk demo gratis", kelolify.com); tutorial: bukan penutup "Selamat belanja!" + logo Kelolify |
 | 10 | Data | nama, nomor tagihan, nominal bukan data fiktif; ada logo bank/marketplace/merek ponsel |
 | 11 | Tutorial: kamera | bar langkah dan subtitle ikut zoom; zoom > 1,6× atau HP menutupi bar langkah; titik sentuh tidak tepat di tombol yang dinarasikan |
+| 12 | Tutorial: SETIAP ketukan | `node scripts/cek-ketukan.mjs <id>` lalu lihat `out/qa/<id>-ketukan/lembar-ketukan.png`: titik sentuh/kotak stabilo meleset dari tombolnya (layar belum digulir saat ketukan), HP terseret keluar bingkai, bar langkah menutupi target. Wajib untuk tutorial (pemilik 18 Des 2026: QA format saja tidak cukup). Meleset → perbaiki skrip rekam/data ketukan, bukan dibiarkan |
 | 12 | Tutorial: takaran | `scripts/cek-naskah.mjs --rekaman` ada GAGAL (teks < 1,5 dtk, kalimat bertumpuk, istilah di luar kamus) |
 | 13 | Tutorial: urutan | bukan kartu judul → rekaman → ringkasan → penutup Kelolify; ringkasan tak sama dengan langkah |
 | 14 | Tutorial: suara | versi bernarasi tanpa musik yang mengecil saat narasi; efek ketuk tidak pas di frame ketukan; versi tanpa narasi masih bersuara narasi |

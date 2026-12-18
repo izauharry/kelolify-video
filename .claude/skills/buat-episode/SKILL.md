@@ -44,8 +44,10 @@ Daftarkan episode di `src/video/tutorial/daftar.ts`. Potret beberapa frame (kart
 ringkasan, penutup) dengan `npx remotion still Tutorial-<id> … --scale=0.4` sebelum render penuh.
 
 ## 7. Render + QA + ekspor
-`node scripts/render-tutorial.mjs <id>` → `out/tutorial/<id>/`: MP4 bernarasi, MP4 tanpa narasi, sampul,
-caption unggahan, dan bahan QA. Jalankan daftar lihat-sendiri skill `qa-visual` pada lembar kontaknya.
+`node scripts/cek-ketukan.mjs <id>` DULU (murah, sebelum render ±50 menit/versi): lihat lembar ketukannya,
+perbaiki yang meleset. Lalu `node scripts/render-tutorial.mjs <id>` → `out/tutorial/<id>/`: MP4 bernarasi,
+MP4 tanpa narasi, sampul, caption unggahan, dan bahan QA. Jalankan daftar lihat-sendiri skill `qa-visual`
+pada lembar kontaknya. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TUTORIAL`), tanpa naik-turun.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).

@@ -117,13 +117,15 @@ const BURAM = `
     if (cekLayar && (b.y < 0 || b.y + b.height > VIEW.height - NAV_BAWAH)) throw new Error(`Di luar layar (akan digulir Playwright saat diketuk): ${label} y=${Math.round(b.y)}`);
     return b;
   }
-  async function ketuk(el, label, { tunggu = 1500, gulir = true, zoom } = {}) {
+  // diam: tetap diklik, tapi tanpa kamera/titik/kotak (pemilik 18 Des: adegan "barang di keranjang belum
+  // terpesan" jangan mengarah ke ikon keranjang di pojok kanan atas).
+  async function ketuk(el, label, { tunggu = 1500, gulir = true, zoom, diam = false } = {}) {
     if (gulir) await gulirKe(el);
     await jeda(600);
     const b = await kotak(el, label, gulir);
     if (REHEARSE) console.log('OK ketuk', label, Math.round(b.x), Math.round(b.y), Math.round(b.width), Math.round(b.height));
     await jeda(900); // kamera mendekat sebelum ketukan
-    data.ketukan.push({ t: detik(), x: b.x, y: b.y, w: b.width, h: b.height, label, ...(zoom ? { zoom } : {}) });
+    if (!diam) data.ketukan.push({ t: detik(), x: b.x, y: b.y, w: b.width, h: b.height, label, ...(zoom ? { zoom } : {}) });
     await el.tap();
     await jeda(tunggu);
   }
@@ -222,7 +224,7 @@ const BURAM = `
 
       langkah('Keranjang belum pesanan');
       await kalimat('Ingat, barang di keranjang belum terpesan.', false);
-      await ketuk(page.locator('button[aria-label="Lihat keranjang"]:visible').first(), 'Keranjang', { gulir: false, tunggu: 1500 });
+      await ketuk(page.locator('button[aria-label="Lihat keranjang"]:visible').first(), 'Keranjang', { gulir: false, tunggu: 1500, diam: true });
       await kalimat('Kalau berhenti di sini, PO bisa keburu tutup dan orderan kamu belum masuk.', false);
       await sorot(page.locator('text="Keranjang" >> visible=true').first().locator('xpath=..'), 'Keranjang', 4.5, { zoom: 1.15 });
 
