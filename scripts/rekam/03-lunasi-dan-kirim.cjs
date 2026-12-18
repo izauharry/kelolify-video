@@ -60,14 +60,14 @@ const PINDAH = {
   1: { ketukan: { 'Tiga tombol': [58.1, 4.4], 'Buat Tagihan Saja': [62.5, 4.4], 'Request Kirim (mati)': [66.9, 8.2] } },
   // Pengiriman diketuk 0,1 dtk sebelum bingkai diam berdaftar (tab langsung berganti, tanpa layar kosong);
   // kotak Dikemas 1,2 dtk sesudahnya (pratinjau 3: kotak muncul sebelum daftar + kamera menutup tab saat klik).
-  4: { ketukan: { Pengiriman: 26.7, Dikemas: { t: 35.4, lewat: 1.2 }, 'Lihat Detail': 35.45 }, tanda: { 'Paketmu ada': 35.4 } },
+  4: { ketukan: { Pengiriman: 26.7, Dikemas: { t: 35.4, lewat: 1.5 }, 'Lihat Detail': 35.45 }, tanda: { 'Paketmu ada': 35.4 } },
 };
 const TAMBAH = {
   1: [{ t: 75.1, x: 27, y: 669, w: 336, h: 48, label: 'Buat Tagihan + Kirim Barang (sorot)', sorot: true, lama: 8.3, tetap: true }],
 };
 const TAHAN = { 1: [[75.1, 8.3, `${NAMA}-b1-tahan.png`]], 4: [[35.4, 3.3, `${NAMA}-b4-tahan.png`]] };
 const BUANG = {
-  1: [[78.15, 78.45]], // halaman Buat Tagihan + Kirim sekejap kosong "0 dari 4 item dipilih / Pilih minimal satu item" sebelum terisi (pratinjau 3: "tampilan error")
+  1: [[75.6, 78.45]], // layar Keep sesudah klik Buat Tagihan + Kirim Barang (memuat ±2,6 dtk; pratinjau 4: narasi langkah 1 mendahului halaman) + halaman sekejap kosong "0 dari 4 item dipilih / Pilih minimal satu item" sebelum terisi (pratinjau 3: "tampilan error")
   3: [[13.4, 15.6], [19.4, 21.3]], // memuat daftar Tagihan; memuat rincian tagihan
   4: [[23.8, 25.1], [26.8, 35.4], [36.9, 38.2], [44.7, 46.1], [47.5, 48.2], [49.3, 50.9]], // memuat Detail Pengiriman; diam di sekitar sorot isi paket / ongkir
   5: [[15.9, 16.9], [24.7, 26.7]], // diam sesudah tab Dikirim; memuat Detail Pengiriman

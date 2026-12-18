@@ -9,7 +9,7 @@
   "rekaman": "rekaman/03-lunasi-dan-kirim",
   "potong": {
     "mulai": 5.821,
-    "selesai": 229.333
+    "selesai": 228.916
   },
   "langkah": [
     {
@@ -30,52 +30,52 @@
     {
       "nomor": 4,
       "judul": "Atur jumlah pcs",
-      "mulai": 78.337
+      "mulai": 75.787
     },
     {
       "nomor": 5,
       "judul": "Ganti Alamat",
-      "mulai": 88.987
+      "mulai": 88.587
     },
     {
       "nomor": 6,
       "judul": "Centang Kirim sebagai dropship",
-      "mulai": 103.674
+      "mulai": 103.274
     },
     {
       "nomor": 7,
       "judul": "Pilih ekspedisi & Ongkir",
-      "mulai": 118.048
+      "mulai": 117.648
     },
     {
       "nomor": 8,
       "judul": "Catatan untuk admin, lalu Lanjut",
-      "mulai": 145.389
+      "mulai": 144.989
     },
     {
       "nomor": 9,
       "judul": "Cek Kredit DP & Ongkir",
-      "mulai": 154.367
+      "mulai": 153.967
     },
     {
       "nomor": 10,
       "judul": "Tunggu dicek admin, cek Tagihan",
-      "mulai": 171.678
+      "mulai": 171.278
     },
     {
       "nomor": 11,
       "judul": "Bayar tagihan",
-      "mulai": 176.848
+      "mulai": 176.448
     },
     {
       "nomor": 12,
       "judul": "Pantau tab Pengiriman",
-      "mulai": 194.788
+      "mulai": 194.388
     },
     {
       "nomor": 13,
       "judul": "Salin nomor resi",
-      "mulai": 208.373
+      "mulai": 207.973
     }
   ],
   "kalimat": [
@@ -211,8 +211,8 @@
     {
       "teks": "Sudah pas? Klik Lanjut.",
       "sorot": "Lanjut",
-      "mulai": 85.96,
-      "selesai": 87.919,
+      "mulai": 85.56,
+      "selesai": 87.519,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/11.mp3",
       "narasiDari": "[friendly] Sudah pas? Klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
@@ -221,40 +221,40 @@
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/12.mp3",
       "narasiDari": "[warmly] Langkah kedua, pilih alamat. Alamat utamamu sudah terpilih. Mau kirim ke alamat lain? Klik Ganti Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true,
-      "mulai": 89.028,
-      "selesai": 93.308
+      "mulai": 88.628,
+      "selesai": 92.908
     },
     {
       "teks": "Mau kirim ke alamat lain? Klik Ganti Alamat.",
       "sorot": "Ganti Alamat",
-      "mulai": 93.308,
-      "selesai": 96.5
+      "mulai": 92.908,
+      "selesai": 96.1
     },
     {
       "teks": "Pilih dari alamat yang sudah kamu simpan.",
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/13.mp3",
       "narasiDari": "[cheerfully] Pilih dari alamat yang sudah kamu simpan. Contohnya, kita kirim ke Bu Sinta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true,
-      "mulai": 97.389,
-      "selesai": 100.159
+      "mulai": 96.989,
+      "selesai": 99.759
     },
     {
       "teks": "Contohnya, kita kirim ke Bu Sinta.",
-      "mulai": 100.159,
-      "selesai": 102.456
+      "mulai": 99.759,
+      "selesai": 102.056
     },
     {
       "teks": "Mau paketnya dikirim atas nama tokomu? Centang Kirim sebagai dropship.",
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/14.mp3",
       "narasiDari": "[friendly] Mau paketnya dikirim atas nama tokomu? Centang Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "sorot": "Kirim sebagai dropship",
-      "mulai": 103.711,
-      "selesai": 108.387
+      "mulai": 103.311,
+      "selesai": 107.987
     },
     {
       "teks": "Isi nama online shop kamu dan nomor HP pengirim.",
-      "mulai": 108.578,
-      "selesai": 112.287,
+      "mulai": 108.178,
+      "selesai": 111.887,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/15.mp3",
       "narasiDari": "[warmly] Isi nama online shop kamu dan nomor ha-pe pengirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
@@ -264,54 +264,54 @@
       "narasiDari": "[cheerfully] Tombol Lanjut belum bisa diklik? Cek keterangan di atasnya. Oh, ekspedisinya belum dipilih. Ongkir tiap kurir bisa kamu lihat di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true,
       "sorot": "Lanjut",
-      "mulai": 113.687,
-      "selesai": 117.639
+      "mulai": 113.287,
+      "selesai": 117.239
     },
     {
       "teks": "Oh, ekspedisinya belum dipilih. Ongkir tiap kurir bisa kamu lihat di sini.",
       "sorot": "Ongkir",
-      "mulai": 117.639,
-      "selesai": 122.595
+      "mulai": 117.239,
+      "selesai": 122.195
     },
     {
       "teks": "Sudah pesan kurir sendiri? Klik Punya Resi Sendiri.",
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/17.mp3",
       "narasiDari": "[friendly] Sudah pesan kurir sendiri? Klik Punya Resi Sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "sorot": "Punya Resi Sendiri",
-      "mulai": 123.635,
-      "selesai": 127.109
+      "mulai": 123.235,
+      "selesai": 126.709
     },
     {
       "teks": "Isi nama kurir, lalu tempel nomor resinya.",
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/18.mp3",
       "narasiDari": "[warmly] Isi nama kurir, lalu tempel nomor resinya. Ongkirnya sudah kamu bayar? Pilih Sudah saya bayar. Kalau belum, pilih Belum, tagihkan ke saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true,
-      "mulai": 128.509,
-      "selesai": 131.486
+      "mulai": 128.109,
+      "selesai": 131.086
     },
     {
       "teks": "Ongkirnya sudah kamu bayar? Pilih Sudah saya bayar.",
       "sorot": "Sudah saya bayar",
-      "mulai": 131.486,
-      "selesai": 135.101
+      "mulai": 131.086,
+      "selesai": 134.701
     },
     {
       "teks": "Kalau belum, pilih Belum, tagihkan ke saya.",
-      "mulai": 135.101,
-      "selesai": 138.149
+      "mulai": 134.701,
+      "selesai": 137.749
     },
     {
       "teks": "Kali ini kita pakai kurir dari toko saja. Klik J&T EZ.",
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/19.mp3",
       "narasiDari": "[cheerfully] Kali ini kita pakai kurir dari toko saja. Klik Je en Te, i-zi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "sorot": "J&T EZ",
-      "mulai": 139.456,
-      "selesai": 144.367
+      "mulai": 139.056,
+      "selesai": 143.967
     },
     {
       "teks": "Ada pesan untuk admin? Tulis di catatan, misalnya kirim hari ini.",
-      "mulai": 145.426,
-      "selesai": 150.18,
+      "mulai": 145.026,
+      "selesai": 149.78,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/20.mp3",
       "narasiDari": "[friendly] Ada pesan untuk admin? Tulis di catatan, misalnya kirim hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
@@ -320,15 +320,15 @@
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/21.mp3",
       "narasiDari": "[warmly] Semua sudah lengkap. Klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "sorot": "Lanjut",
-      "mulai": 150.57,
-      "selesai": 153.078
+      "mulai": 150.17,
+      "selesai": 152.678
     },
     {
       "teks": "Langkah terakhir, cek lagi barang dan ongkirnya.",
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/22.mp3",
       "narasiDari": "[cheerfully] Langkah terakhir, cek lagi barang dan ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "mulai": 154.405,
-      "selesai": 157.958
+      "mulai": 154.005,
+      "selesai": 157.558
     },
     {
       "teks": "Lihat Kredit DP. Tagihanmu otomatis dipotong DP yang sudah kamu bayar.",
@@ -336,19 +336,19 @@
       "narasiDari": "[friendly] Lihat Kredit d.p. Tagihanmu otomatis dipotong d.p. yang sudah kamu bayar. Ongkir ikut masuk tagihan ini, jadi bayarnya sekali saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true,
       "sorot": "Kredit DP",
-      "mulai": 158.479,
-      "selesai": 163.259
+      "mulai": 158.079,
+      "selesai": 162.859
     },
     {
       "teks": "Ongkir ikut masuk tagihan ini, jadi bayarnya sekali saja.",
-      "mulai": 163.259,
-      "selesai": 167.151
+      "mulai": 162.859,
+      "selesai": 166.751
     },
     {
       "teks": "Sudah benar? Klik Buat Tagihan + Kirim.",
       "sorot": "Buat Tagihan + Kirim",
-      "mulai": 167.6,
-      "selesai": 170.918,
+      "mulai": 167.2,
+      "selesai": 170.518,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/25.mp3",
       "narasiDari": "[cheerfully] Sudah benar? Klik Buat Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
@@ -356,14 +356,14 @@
       "teks": "Tagihanmu sudah jadi! Tunggu dicek admin dulu, baru bisa kamu bayar.",
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/26.mp3",
       "narasiDari": "[cheerfully] Tagihanmu sudah jadi! Tunggu dicek admin dulu, baru bisa kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "mulai": 171.718,
-      "selesai": 176.551
+      "mulai": 171.318,
+      "selesai": 176.151
     },
     {
       "teks": "Sudah dicek admin? Bayar lewat menu Tagihan.",
       "sorot": "Tagihan",
-      "mulai": 177.359,
-      "selesai": 180.677,
+      "mulai": 176.959,
+      "selesai": 180.277,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/27a.mp3",
       "narasiDari": "[warmly] Sudah dicek admin? Bayar lewat menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
@@ -371,8 +371,8 @@
       "teks": "Cara bayarnya sudah kita bahas di episode dua.",
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/27b.mp3",
       "narasiDari": "[warmly] Cara bayarnya sudah kita bahas di episode dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "mulai": 182.077,
-      "selesai": 185.238
+      "mulai": 181.677,
+      "selesai": 184.838
     },
     {
       "teks": "Setelah admin cek transfermu, tagihannya jadi Lunas.",
@@ -380,34 +380,34 @@
       "narasiDari": "[cheerfully] Setelah admin cek transfermu, tagihannya jadi Lunas. Pesananmu langsung disiapkan untuk dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true,
       "sorot": "Lunas",
-      "mulai": 187.001,
-      "selesai": 190.39
+      "mulai": 186.601,
+      "selesai": 189.99
     },
     {
       "teks": "Pesananmu langsung disiapkan untuk dikirim.",
-      "mulai": 190.39,
-      "selesai": 193.192
+      "mulai": 189.99,
+      "selesai": 192.792
     },
     {
       "teks": "Buka Keep, lalu tab Pengiriman.",
       "sorot": "Pengiriman",
-      "mulai": 194.592,
-      "selesai": 197.1,
+      "mulai": 194.192,
+      "selesai": 196.7,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/29.mp3",
       "narasiDari": "[friendly] Buka kip, lalu tab Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Paketmu ada di kolom Dikemas. Klik Lihat Detail.",
       "sorot": "Lihat Detail",
-      "mulai": 197.941,
-      "selesai": 201.494,
+      "mulai": 197.541,
+      "selesai": 201.094,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/30.mp3",
       "narasiDari": "[warmly] Paketmu ada di kolom Dikemas. Klik Lihat Detail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Di sini ada alamat tujuan, pengirim dropship, ongkir, dan isi paket.",
-      "mulai": 202.762,
-      "selesai": 208.013,
+      "mulai": 202.362,
+      "selesai": 207.613,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/31.mp3",
       "narasiDari": "[cheerfully] Di sini ada alamat tujuan, pengirim dropship, ongkir, dan isi paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
@@ -416,21 +416,21 @@
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/32.mp3",
       "narasiDari": "[friendly] Kalau resinya sudah diisi admin, paketmu pindah ke Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "sorot": "Dikirim",
-      "mulai": 208.813,
-      "selesai": 212.679
+      "mulai": 208.413,
+      "selesai": 212.279
     },
     {
       "teks": "Salin nomor resinya untuk lacak paket.",
       "sorot": "resi",
-      "mulai": 214.079,
-      "selesai": 216.587,
+      "mulai": 213.679,
+      "selesai": 216.187,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/33.mp3",
       "narasiDari": "[warmly] Salin nomor resinya untuk lacak paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Selesai! Barang PO-mu sudah dalam perjalanan.",
-      "mulai": 217.987,
-      "selesai": 221.294,
+      "mulai": 217.587,
+      "selesai": 220.894,
       "narasi": "suara/tutorial/03-lunasi-dan-kirim/34.mp3",
       "narasiDari": "[cheerfully] Selesai! Barang P,O-mu sudah dalam perjalanan. Paket sudah sampai? Klik Pesanan Diterima, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasiGabung": true
@@ -438,8 +438,8 @@
     {
       "teks": "Paket sudah sampai? Klik Pesanan Diterima, ya.",
       "sorot": "Pesanan Diterima",
-      "mulai": 221.294,
-      "selesai": 224.674
+      "mulai": 220.894,
+      "selesai": 224.274
     }
   ],
   "ringkasan": [
