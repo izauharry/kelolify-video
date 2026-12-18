@@ -66,7 +66,7 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   (`JEDA_GABUNG_KAMERA`, `kelompokKamera` di `rekaman.ts`). Jangan kembali ke zoom in/out per ketukan.
 - **Jeda antar narasi rapat:** sesudah `hapus-jeda.mjs`, jalankan `node scripts/rapatkan-narasi.mjs <id>`
   (mempercepat rekaman di sela narasi ×6, jendela ketukan 0,6 dtk sebelum s.d. 0,3 dtk sesudah tetap normal,
-  sorot hanya 0,9 dtk pertama; sela yang masih > 1,9 dtk: kalimat berikutnya dimajukan, paling awal 1,0 dtk
+  sorot hanya 0,9 dtk pertama; sela yang masih > 1,9 dtk: kalimat berikutnya dimajukan, paling awal 0,3 dtk
   sebelum klik terakhir di selanya), lalu cek ulang tiap narasi muat.
 - **Pratinjau dulu:** render versi ringan (`--scale=0.5 --props='{"pratinjau":true}'` = tanpa motion blur) untuk dicek pemilik sebelum
   render penuh. Render penuh hanya satu versi, selalu bernarasi.

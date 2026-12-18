@@ -118,6 +118,11 @@ nas.kalimat = nas.kalimat.map((k) => ({ ...k, mulai: geser(k.mulai), selesai: ge
 // subtitlenya yang tanpa MP3) dimajukan sampai selanya --tarik dtk. Narasi jadi mendahului kliknya ±1 dtk,
 // wajar untuk "Klik …" (pemilik 18 Des: "masih ada beberapa jeda"; cek-sop: sela > 2,0 = GAGAL).
 const TARIK = Number(opsi.tarik ?? 1.4);
+// Kalimat boleh mulai paling awal sekian dtk sebelum klik terakhir di selanya. Pratinjau 2 ep3: "Selesai!"
+// terdengar 1 dtk sebelum klik Salin resi (pemilik tidak boleh mendengar hasil sebelum kliknya) → 0,3.
+const KLIK_MENDAHULUI = Number(opsi["klik-mendahului"] ?? 0.3);
+// Kalimat perintah ("Klik …", "Buka …") wajar terdengar sebelum kliknya: boleh mendahului 1 dtk.
+const PERINTAH = /\b(Klik|Buka|Centang|Salin|Pilih|Isi|Tulis|Ketik)\b/;
 {
   const ks = nas.kalimat;
   let akhirSebelum = null;
@@ -129,7 +134,10 @@ const TARIK = Number(opsi.tarik ?? 1.4);
       const sela = ks[i].mulai - akhirSebelum;
       // Kalimat sesudah klik biasanya membahas HASIL klik itu: jangan dimajukan melewati klik terakhir di selanya.
       const klikTerakhir = Math.max(-Infinity, ...rek.ketukan.filter((t) => !t.sorot && t.t > akhirSebelum && t.t < ks[i].mulai).map((t) => t.t));
-      const mulaiBaru = Math.max(akhirSebelum + TARIK, klikTerakhir - 1.0);
+      // Sorot di sela = info yang dibahas kalimat ini: kalimat tidak boleh mulai sebelum sorotnya (pratinjau 2 ep3:
+      // "Paketmu ada di kolom Dikemas" terdengar saat daftar belum tampil).
+      const sorotTerakhir = Math.max(-Infinity, ...rek.ketukan.filter((t) => t.sorot && t.t > akhirSebelum && t.t <= ks[i].mulai + 0.01).map((t) => t.t));
+      const mulaiBaru = Math.max(akhirSebelum + TARIK, klikTerakhir - (ks[i].bolehMendahului ?? (PERINTAH.test(ks[i].teks) ? 1.0 : KLIK_MENDAHULUI)), sorotTerakhir - 0.05);
       if (sela > 1.9 && ks[i].mulai - mulaiBaru > 0.05) {
         const maju = +(ks[i].mulai - mulaiBaru).toFixed(3);
         for (const k of grup) { k.mulai = +(k.mulai - maju).toFixed(3); k.selesai = +(k.selesai - maju).toFixed(3); }
