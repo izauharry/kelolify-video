@@ -32,7 +32,10 @@ const KELUAR = path.join(__dirname, '..', '..', 'public', 'rekaman');
 const SESI = path.join(os.tmpdir(), 'kelolify-video-T01-sesi.json');
 const arg = (n) => process.argv.find((a) => a.startsWith(`--${n}`));
 const REHEARSE = !!arg('rehearse');
-const BAGIAN = Number((arg('bagian') || '--bagian=1').split('=')[1]);
+const BAGIAN_ARG = (arg('bagian') || '--bagian=1').split('=')[1];
+// --bagian=login: rekam ulang potongan login s.d. klik produk saja (disambung ke rekaman lama, tanpa Keep).
+const LOGIN = BAGIAN_ARG === 'login';
+const BAGIAN = LOGIN ? 1 : Number(BAGIAN_ARG);
 const VIEW = { width: 390, height: 844 };
 /**
  * Bagian rekaman yang dibuang di dalam satu bagian (detik bagian itu): layar "Memuat…" sesudah Masuk.
@@ -41,10 +44,11 @@ const VIEW = { width: 390, height: 844 };
 const BUANG = { 1: [[32.4, 35.0]] };
 const NAV_BAWAH = 72; // tinggi menu bawah (px CSS): elemen digulir ke tengah area di atasnya
 
-// Nomor HP pembeli tidak boleh terbaca: kolom masuk diburamkan, teks bernomor HP diburamkan.
+// Teks bernomor HP di halaman (mis. Akun Saya) diburamkan; kolom masuk tidak (pemilik 18 Des).
 const BURAM = `
   (() => {
-    const css = 'input[placeholder^="08xx"]{filter:blur(7px)!important}';
+    // Pemilik 18 Des: saat login nomor WhatsApp dan password TIDAK diburamkan (password tetap titik-titik).
+    const css = '';
     const pasang = () => { if (!document.getElementById('buram-hp')) { const s = document.createElement('style'); s.id = 'buram-hp'; s.textContent = css; (document.head||document.documentElement).appendChild(s); } };
     const pola = /(\\+?62|0)8\\d[\\d\\s-]{6,}/;
     const pindai = () => {
@@ -186,6 +190,8 @@ const BURAM = `
         await page.waitForLoadState('networkidle');
       }
       await ketuk(page.getByRole('button', { name: /^Pre-Order/ }).first(), 'Pre-Order', { gulir: false, tunggu: 1800 });
+      // Mode login berhenti di sini: PO produk episode 1 sudah ditutup, kartunya tak tampil lagi.
+      if (LOGIN) { await jeda(1500); return; }
       await ketuk(page.locator(`a[href="${PRODUK}"]:visible`).last(), 'Sarimbit Ayu Lestari Batch 2', { tunggu: 3000 });
       await page.waitForLoadState('networkidle');
 
@@ -291,11 +297,11 @@ const BURAM = `
     await context.close();
     if (!REHEARSE) {
       const webm = await page.video().path();
-      const mp4 = path.join(KELUAR, `${NAMA}-b${BAGIAN}.mp4`);
+      const mp4 = path.join(KELUAR, `${NAMA}-b${LOGIN ? 'login' : BAGIAN}.mp4`);
       execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', webm, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-r', '30', '-crf', '18', mp4]);
       fs.unlinkSync(webm);
       data.durasi = durasi(mp4);
-      fs.writeFileSync(path.join(KELUAR, `${NAMA}-b${BAGIAN}.json`), JSON.stringify(data, null, 2));
+      fs.writeFileSync(path.join(KELUAR, `${NAMA}-b${LOGIN ? 'login' : BAGIAN}.json`), JSON.stringify(data, null, 2));
       console.log('Tersimpan', mp4, data.durasi.toFixed(1), 'dtk');
     }
     await browser.close();
