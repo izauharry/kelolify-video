@@ -1,33 +1,195 @@
 {
   "catatan": "Nama tombol/tab/menu persis seperti di layar toko (contoh.kelolify.com, dicek 17 Des 2026) dan kosakata baku. Naskah, subtitle, bar langkah, dan sorotan WAJIB memakai ejaan di sini. Tambah istilah baru hanya setelah dilihat di layar.",
   "layar": [
-    { "istilah": "Beranda", "tempat": "menu bawah" },
-    { "istilah": "Jelajah", "tempat": "menu bawah" },
-    { "istilah": "Keep", "tempat": "menu bawah" },
-    { "istilah": "Tagihan", "tempat": "menu bawah" },
-    { "istilah": "Akun Saya", "tempat": "menu bawah" },
-    { "istilah": "Pre-Order", "tempat": "tab beranda" },
-    { "istilah": "Ready Stock", "tempat": "tab beranda, label kartu produk" },
-    { "istilah": "Masuk", "tempat": "tombol kartu Masuk untuk belanja" },
-    { "istilah": "Lihat Semua", "tempat": "judul bagian beranda" },
-    { "istilah": "Kategori", "tempat": "bagian beranda" },
-    { "istilah": "Merek", "tempat": "bagian beranda" },
-    { "istilah": "PO Segera Ditutup", "tempat": "bagian beranda" },
-    { "istilah": "Tutup PO", "tempat": "kotak halaman produk PO" },
-    { "istilah": "Estimasi", "tempat": "kotak halaman produk PO" },
-    { "istilah": "Tambah ke Keranjang", "tempat": "tombol halaman produk" },
-    { "istilah": "Keranjang", "tempat": "bagian halaman produk, ikon kanan atas" },
-    { "istilah": "Keep Produk", "tempat": "tombol bawah keranjang" },
-    { "istilah": "Edit Pesanan", "tempat": "tombol kartu Keep (Open PO)" },
-    { "istilah": "Simpan", "tempat": "tombol Edit Pesanan" },
-    { "istilah": "Tagihan DP", "tempat": "filter halaman Tagihan" },
-    { "istilah": "Download Detail Tagihan (PDF)", "tempat": "tombol rincian tagihan" }
+    {
+      "istilah": "Beranda",
+      "tempat": "menu bawah"
+    },
+    {
+      "istilah": "Jelajah",
+      "tempat": "menu bawah"
+    },
+    {
+      "istilah": "Keep",
+      "tempat": "menu bawah"
+    },
+    {
+      "istilah": "Tagihan",
+      "tempat": "menu bawah"
+    },
+    {
+      "istilah": "Akun Saya",
+      "tempat": "menu bawah"
+    },
+    {
+      "istilah": "Pre-Order",
+      "tempat": "tab beranda"
+    },
+    {
+      "istilah": "Ready Stock",
+      "tempat": "tab beranda, label kartu produk"
+    },
+    {
+      "istilah": "Masuk",
+      "tempat": "tombol kartu Masuk untuk belanja"
+    },
+    {
+      "istilah": "Lihat Semua",
+      "tempat": "judul bagian beranda"
+    },
+    {
+      "istilah": "Kategori",
+      "tempat": "bagian beranda"
+    },
+    {
+      "istilah": "Merek",
+      "tempat": "bagian beranda"
+    },
+    {
+      "istilah": "PO Segera Ditutup",
+      "tempat": "bagian beranda"
+    },
+    {
+      "istilah": "Tutup PO",
+      "tempat": "kotak halaman produk PO"
+    },
+    {
+      "istilah": "Estimasi",
+      "tempat": "kotak halaman produk PO"
+    },
+    {
+      "istilah": "Tambah ke Keranjang",
+      "tempat": "tombol halaman produk"
+    },
+    {
+      "istilah": "Keranjang",
+      "tempat": "bagian halaman produk, ikon kanan atas"
+    },
+    {
+      "istilah": "Keep Produk",
+      "tempat": "tombol bawah keranjang"
+    },
+    {
+      "istilah": "Edit Pesanan",
+      "tempat": "tombol kartu Keep (Open PO)"
+    },
+    {
+      "istilah": "Simpan",
+      "tempat": "tombol Edit Pesanan"
+    },
+    {
+      "istilah": "Tagihan DP",
+      "tempat": "filter halaman Tagihan"
+    },
+    {
+      "istilah": "Download Detail Tagihan (PDF)",
+      "tempat": "tombol rincian tagihan"
+    },
+    {
+      "istilah": "Barang Siap",
+      "tempat": "judul notifikasi (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Belum Ready",
+      "tempat": "bagian di Keep (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Sudah Ready",
+      "tempat": "bagian di Keep (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Pengiriman",
+      "tempat": "tab di Keep (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Buat Tagihan Saja",
+      "tempat": "tombol bawah Keep (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Request Kirim",
+      "tempat": "tombol bawah Keep (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Buat Tagihan + Kirim Barang",
+      "tempat": "tombol bawah Keep (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Buat Tagihan + Kirim",
+      "tempat": "tombol akhir langkah Konfirmasi (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Lanjut",
+      "tempat": "tombol langkah (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Ganti Alamat",
+      "tempat": "langkah Alamat & Kurir (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Kirim sebagai dropship",
+      "tempat": "langkah Alamat & Kurir (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Punya Resi Sendiri",
+      "tempat": "kartu ekspedisi (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Ongkir",
+      "tempat": "kartu ekspedisi / ringkasan (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Kredit DP",
+      "tempat": "langkah Konfirmasi (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Batalkan Tagihan",
+      "tempat": "teks petunjuk langkah 1 (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Dikemas",
+      "tempat": "kolom tab Pengiriman (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Dikirim",
+      "tempat": "kolom tab Pengiriman (dilihat 18 Des 2026)"
+    },
+    {
+      "istilah": "Lihat Detail",
+      "tempat": "kartu paket Pengiriman (dilihat 18 Des 2026)"
+    }
   ],
-  "kosakata": ["tagihan", "DP", "ongkir", "resi", "PO", "ready", "ready stock", "keep", "pcs", "lunas", "transfer", "varian", "harga", "foto produk"],
+  "kosakata": [
+    "tagihan",
+    "DP",
+    "ongkir",
+    "resi",
+    "PO",
+    "ready",
+    "ready stock",
+    "keep",
+    "pcs",
+    "lunas",
+    "transfer",
+    "varian",
+    "harga",
+    "foto produk"
+  ],
   "hindari": [
-    { "kata": "nota", "ganti": "tagihan" },
-    { "kata": "invoice", "ganti": "tagihan" },
-    { "kata": "checkout", "ganti": "nama tombol di layar" },
-    { "kata": "keranjang belanja", "ganti": "Keep (bila yang dimaksud menu Keep)" }
+    {
+      "kata": "nota",
+      "ganti": "tagihan"
+    },
+    {
+      "kata": "invoice",
+      "ganti": "tagihan"
+    },
+    {
+      "kata": "checkout",
+      "ganti": "nama tombol di layar"
+    },
+    {
+      "kata": "keranjang belanja",
+      "ganti": "Keep (bila yang dimaksud menu Keep)"
+    }
   ]
 }

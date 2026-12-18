@@ -96,6 +96,9 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
           whiteSpace: "nowrap",
           overflow: "hidden",
           textOverflow: "ellipsis",
+          // overflow hidden + lineHeight 1,05 memotong ekor huruf p/g/j (pratinjau ep3 18 Des): beri ruang bawah.
+          lineHeight: 1.3,
+          marginBottom: -6,
         }}
       >
         {aktif.judul}

@@ -15,6 +15,11 @@ export const ukuranLayarRekaman = (data: DataRekaman, lebarHP = 700) => {
   return { bezel, bilahStatus, lebarLayar, skala, tinggiVideo, tinggiHP: tinggiVideo + bilahStatus + bezel * 2 };
 };
 
+/** Titik fokus kamera (pusat elemen yang diketuk/disorot) tidak boleh lebih rendah dari ini saat zoom:
+ *  subtitle mulai ±1300 px. Dicek juga oleh scripts/cek-sop.mjs (butir zona subtitle). */
+export const BATAS_FOKUS_BAWAH = 920;
+/** Batas atas titik fokus saat zoom: bar langkah berakhir ±340 px. */
+export const BATAS_FOKUS_ATAS = 520;
 const jepit = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const pusat = (kt: Ketukan) => ({ x: kt.x + kt.w / 2, y: kt.y + kt.h / 2 });
 
@@ -160,7 +165,14 @@ export const LayarRekaman: React.FC<{
     return Math.min(maks, Math.max(min, t));
   };
   const tx = jepitGeser((1 - kam.skala) * px + kam.k * (pusatKamera.x - px), kiriHP, kiriHP + lebarHP, width);
-  const ty = jepitGeser((1 - kam.skala) * py + kam.k * (pusatKamera.y - py), atas, atas + g.tinggiHP, height);
+  const tyJepit = jepitGeser((1 - kam.skala) * py + kam.k * (pusatKamera.y - py), atas, atas + g.tinggiHP, height);
+  // Pemilik 18 Des (pratinjau ep3): tombol di bagian bawah layar tertutup subtitle karena jepitan di atas menahan
+  // HP menutupi dasar video. Saat zoom, HP boleh terangkat (latar terlihat di bawahnya) supaya titik fokus
+  // tidak turun melewati BATAS_FOKUS_BAWAH, yaitu tetap di atas zona subtitle.
+  // Sama untuk bagian atas: bar langkah (±220–340 px) menutupi tombol di puncak layar (pemilik 18 Des).
+  const fokusLayar = kam.skala * py + tyJepit;
+  const lewat = Math.max(0, fokusLayar - BATAS_FOKUS_BAWAH) - Math.max(0, BATAS_FOKUS_ATAS - fokusLayar);
+  const ty = tyJepit - kam.k * lewat;
 
   const isi = (
     <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${kam.skala})`, transformOrigin: "0 0" }}>

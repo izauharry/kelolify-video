@@ -24,6 +24,19 @@ kuota ElevenLabs dan waktu render. Rincian komponen: `.claude/skills/kelolify-vi
   ("Ketuk Ready Stock, ya." bukan "Silakan melakukan pemilihan tab Ready Stock"). Satu kalimat satu
   tindakan, ≤ 12 kata. Rapikan dengan skill `humanizer-id` bila ada di sesi, tanpa mengubah fakta
   dan nama tombol.
+- **Jangan kaku** (SOP pemilik 18 Des, revisi ep3: "masih kaku dan kurang jelas"). Baca nyaring tiap kalimat
+  sebelum diajukan; tulis seperti menjelaskan ke teman lewat chat WA:
+  - Jangan mengumumkan layar ("Halamannya terbuka."); langsung sebut langkah atau tujuannya.
+  - Tombol "belum bisa diklik" / "sudah bisa diklik", bukan "mati"/"nyala".
+  - Beberapa tombol sekaligus: satu tombol satu kalimat, sebut **gunanya** ("Buat Tagihan Saja: kamu bayar dulu,
+    barangnya dikirim nanti."), kotak sorot pindah tepat saat namanya disebut.
+  - Jangan hanya mengulang nama tombol ("Sudah punya resi sendiri? Klik Punya Resi Sendiri."): sebut kapan dipakai
+    ("Sudah pesan kurir sendiri? …"). Pilihan di layar disebut persis ("Pilih Sudah saya bayar.").
+  - Kata rujukan harus jelas: "sisanya" sisa apa, "nomor langkah" di mana ("di atas").
+  - Hindari kata kaku/kantor: "terbit", "…pun", "konfirmasi" sebagai nama langkah, "Ternyata"; jangan membuka
+    banyak kalimat dengan "Begitu …" (pakai "Setelah …", "Kalau …").
+  - Penjelasan uang ditulis dari sisi pembeli ("Tagihanmu otomatis dipotong DP yang sudah kamu bayar.").
+  `cek-sop.mjs` GAGAL pada pola kaku yang bisa dikenali mesin (lihat §7b butir 5i).
 - `node scripts/cek-naskah.mjs naskah/tutorial/<id>.json` sampai tanpa GAGAL.
 
 ## 2. Persetujuan pemilik (berhenti di sini)
@@ -43,7 +56,7 @@ Sesuaikan `potong`, `langkah[].mulai`, dan `kalimat[].mulai/selesai` ke `public/
 Suara final: **Laras (`xmeqfYv3CimyxhI8WGDT`) + `eleven_v4` lewat konektor ElevenLabs MCP**
 (`creative_generate_speech`, generations_count 1), bukan API langsung. Tag arahan di awal kalimat
 (`[cheerfully]`/`[friendly]`/`[warmly]`): narasi harus bersemangat dan ramah. Ucapan dari
-`naskah/tutorial/ejaan-bunyi.json` (PO = "P,O", DP = "d.p.", Keep = "kiip", pcs = "pis"); tulis prompt
+`naskah/tutorial/ejaan-bunyi.json` (PO = "P,O", DP = "d.p.", Keep = "kip" (BUKAN "kiip"; revisi pemilik 18 Des), pcs = "pis"); tulis prompt
 lengkap di `narasiDari` tiap kalimat. Kirim gabungan semua kalimat ke pemilik dan **tunggu ACC sebelum
 render**. Cek panjang tiap mp3 terhadap jendelanya (mulai kalimat bernarasi berikutnya − mulai); kelebihan
 kecil → `atempo` ≤ 1,10 dan catat di `narasiDari`.
@@ -62,11 +75,14 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
 
 **SOP pemilik 18 Des 2026 (mengikat):**
 - **Kamera:** sekali zoom in, kamera tetap dekat lalu bergeser naik/turun ke tombol berikutnya, tanpa zoom out
-  di antaranya. Zoom out hanya bila perlu: di sambungan rekaman (pindah bagian) atau jeda ketukan > 7 dtk
-  (`JEDA_GABUNG_KAMERA`, `kelompokKamera` di `rekaman.ts`). Jangan kembali ke zoom in/out per ketukan.
+  di antaranya. Zoom out hanya bila jeda ketukan > 7 dtk (`JEDA_GABUNG_KAMERA`, `kelompokKamera` di `rekaman.ts`);
+  sambungan bagian TIDAK lagi memicu zoom out, dan satu kelompok memakai satu perbesaran (`ZOOM_DASAR`) (pratinjau 3
+  ep3, §7b 5j). Jangan kembali ke zoom in/out per ketukan.
 - **Jeda antar narasi rapat:** sesudah `hapus-jeda.mjs`, jalankan `node scripts/rapatkan-narasi.mjs <id>`
-  (mempercepat rekaman di sela narasi, ±1,3 dtk per ketukan, maks ×2,5), lalu cek ulang tiap narasi muat.
-- **Pratinjau dulu:** render versi ringan (`--scale=0.5`, tanpa motion blur) untuk dicek pemilik sebelum
+  (mempercepat rekaman di sela narasi ×6, jendela ketukan 0,6 dtk sebelum s.d. 0,3 dtk sesudah tetap normal,
+  sorot hanya 0,9 dtk pertama; sela yang masih > 1,9 dtk: kalimat berikutnya dimajukan, paling awal 0,3 dtk
+  sebelum klik terakhir di selanya), lalu cek ulang tiap narasi muat.
+- **Pratinjau dulu:** render versi ringan (`--scale=0.5 --props='{"pratinjau":true}'` = tanpa motion blur) untuk dicek pemilik sebelum
   render penuh. Render penuh hanya satu versi, selalu bernarasi.
 - **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
 
@@ -74,7 +90,7 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
 Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya format.
 1. **Data akun demo**: nama profil di Akun Saya benar ("Rima"), tidak ada salah ketik. Login: nomor
    WhatsApp TIDAK diburamkan (kolom password tetap titik-titik).
-2. **Kamera**: zoom sekali lalu bergeser antar tombol; zoom out hanya di sambungan/jeda > 7 dtk. Kamera
+2. **Kamera**: zoom sekali lalu bergeser antar tombol; zoom out hanya bila jeda > 7 dtk (bukan di sambungan, 5j). Kamera
    tidak mengarah ke elemen yang tidak dibahas (ketukan pendukung pakai `ketuk(..., { diam: true })`).
 3. **Animasi klik**: potret per frame −0,6/−0,3/0/+0,2 dtk tiap ketukan (`cek-ketukan.mjs` + still).
    Kotak kuning dan titik sentuh harus menempel di tombol yang benar, tidak melayang saat halaman masih
@@ -82,9 +98,11 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    ketukan meleset → perbaiki waktunya di JSON rekaman.
 4. **Jeda**: tidak ada diam di sambungan (`hapus-jeda.mjs`), jeda antar narasi rapat
    (`rapatkan-narasi.mjs`; jendela ketukan tidak ikut dipercepat). Lalu cek ulang tiap narasi muat.
-5. **Narasi**: ejaan bunyi sesuai daftar (P,O, d.p., kiip, pis), nada bersemangat, tidak tumpang tindih.
+   Pemilik 18 Des (pratinjau ep3: "masih ada beberapa jeda"): sela antar narasi > 2,0 dtk = GAGAL cek-sop,
+   berisi klik atau tidak. Sela berisi banyak klik → geser kalimat sebelumnya agar bicara selama klik.
+5. **Narasi**: ejaan bunyi sesuai daftar (P,O, d.p., kip, pis; "Keep"/"kiip" di teks ucapan = GAGAL cek-sop), nada bersemangat, tidak tumpang tindih.
 5b. **Narasi harus nyambung** (pemilik 18 Des): buat tabel per kalimat (mulai, sela dari akhir suara
-   sebelumnya, ketukan di dalamnya). Setiap sela > 2,5 dtk ATAU layar yang berganti tanpa disebut
+   sebelumnya, ketukan di dalamnya). Setiap sela > 2,0 dtk ATAU layar yang berganti tanpa disebut
    (pindah halaman, kembali ke Beranda, halaman produk dimuat, waktu meloncat ke "PO sudah ditutup")
    wajib diisi kalimat penyambung, atau dipotong bila memang tidak ada yang perlu dijelaskan. Pola:
    - Konfirmasi hasil klik sebelumnya: "Berhasil masuk!", "Sudah masuk keranjang.", "Perubahan tersimpan."
@@ -103,6 +121,28 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5e. **Kotak sorot** (pelajaran ep2, 18 Des): kotak tidak boleh berada di bawah subtitle atau bar langkah
    (pilih blok lain yang memuat info yang sama), dan `lama` sorot dipotong sampai akhir kalimat yang
    membahasnya. Sorot yang menahan layar lebih lama dari narasinya = jeda baru.
+5g. **Tombol di tepi atas/bawah layar** (pemilik 18 Des, pratinjau ep3: "bagian bawah tertutup subtitle", "bagian
+   atas juga tertutup"): saat zoom, kamera membawa tombol ke tengah, HP boleh terangkat/turun (latar terlihat).
+   `BATAS_FOKUS_BAWAH`/`ATAS` di `LayarRekaman.tsx`; cek-sop GAGAL bila kotak klik/sorot masuk zona subtitle
+   (≥ 1290 px) atau bar langkah (≤ 345 px). Judul bar langkah tidak boleh terpotong (ekor p/g/j).
+5h. **Waktu rekaman vs ketukan** (ep3): video Playwright bisa mendahului jam peristiwa ±1 dtk per bagian
+   (bingkai pertama telat). Ukur per bagian (efek ketukan/gulir di video vs `t`) dan koreksi di `--gabung`
+   (`MENDAHULUI`). Layar yang membeku kosong saat memuat dibuang; bila tak ada bingkai bersih, bingkai diam
+   tambalan (`TAHAN`) dan sebut di laporan. Kotak sorot baru boleh muncul SESUDAH layar yang disorotnya tampil
+   (cek bingkai video, bukan hanya data), dan beri jarak ≥ 1,2 dtk antara klik dan sorot berikutnya supaya kamera
+   tidak sudah bergeser (dan menutup tombol yang diklik) saat klik (pratinjau 3 ep3: kotak "Dikemas" di layar kosong).
+   Sorot di dalam bingkai diam: `PINDAH` `{ t, lewat }`.
+5j. **Revisi pratinjau 3 ep3** (pemilik 18 Des): (a) **layar error/belum terisi** ("0 dari 4 item dipilih",
+   "Pilih minimal satu item", "error", "gagal") tidak boleh tampil, sekejap pun: buang bingkainya (`BUANG`); cek-sop 4d
+   meng-OCR rekaman tiap 0,5 dtk (butuh tesseract, jalan di cloud). (b) **Kotak sorot pas dengan elemennya**: tepi
+   kotak tidak memotong teks dan elemennya benar-benar tampil di layar saat itu (bukan sudah tergulir keluar);
+   cek-sop 4c memeriksa tepi kotak di bingkai rekaman. Kotak kartu = seluruh kartu, bukan mulai dari judulnya.
+   (c) **Zoom in/out jarang**: kamera tidak lagi menjauh di sambungan bagian, satu kelompok satu perbesaran
+   (`ZOOM_DASAR`); cek-sop 4a GAGAL bila > 3 kali mendekat-menjauh per 60 dtk atau perbesaran melompat > 0,25×.
+   (d) Tombol di tab paling atas (mis. Pengiriman) harus terlihat di bawah bar langkah saat diklik: potret bingkai klik.
+5i. **Gaya bahasa tidak kaku** (pemilik 18 Des, ep3): semua kalimat lolos aturan "Jangan kaku" di §1. cek-sop
+   GAGAL bila subtitle/ucapan memuat "halaman(nya) terbuka", tombol "mati"/"nyala", "terbit", kata berakhiran
+   " pun", atau "Begitu" dipakai > 2 kali per episode. Sisanya dicek dengan membaca nyaring, lalu dilaporkan.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
