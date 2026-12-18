@@ -42,6 +42,8 @@ for (const ep of daftar) {
   const folder = `out/tutorial/${ep.id}`;
   mkdirSync(folder, { recursive: true });
   jalankan("node", ["scripts/cek-naskah.mjs", `naskah/tutorial/${ep.id}.json`, "--rekaman"]);
+  // Gerbang SOP (pemilik 18 Des 2026): GAGAL = berhenti, jangan render.
+  jalankan("node", ["scripts/cek-sop.mjs", ep.id]);
   const adaNarasi = ep.kalimat.some((k) => k.narasi);
   if (!adaNarasi) {
     console.error(`${ep.id}: narasi belum ada. Tutorial selalu dirender DENGAN narasi (pemilik 18 Des 2026); buat narasi + ACC dulu.`);

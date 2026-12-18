@@ -5,6 +5,12 @@ description: SOP membuat satu episode serial tutorial pembeli Kelolify dari nol 
 
 # SOP satu episode tutorial pembeli
 
+> **WAJIB dipatuhi tanpa kecuali** (pemilik 18 Des 2026: "semua revisi jadi SOP, agent selalu mematuhi SOP").
+> Sebelum mengirim pratinjau atau render: `node scripts/cek-sop.mjs <id>` harus 0 GAGAL (render-tutorial
+> menjalankannya otomatis dan berhenti bila GAGAL), lalu cek mata §7b butir yang tak bisa dicek mesin, dan
+> laporkan hasil tiap butir ke pemilik. Revisi baru dari pemilik → tambahkan ke §7b DAN ke cek-sop.mjs bila
+> bisa dihitung, di giliran yang sama.
+
 Urutan ini tetap. Jangan melompati langkah 2: narasi dan render tanpa naskah yang disetujui membuang
 kuota ElevenLabs dan waktu render. Rincian komponen: `.claude/skills/kelolify-video/SKILL.md`.
 
@@ -90,6 +96,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 6. **Caption**: kertas putih gaya Kelolify, tanpa sapuan kuning; tidak menutupi info yang sedang dibahas.
 7. **Musik**: Happy Home kecil dan rata dari awal sampai akhir, tanpa lubang hening di titik ulang lagu
    (cek RMS per detik versi audio).
+5c. **Waktu narasi vs klik**: kalimat yang mengonfirmasi hasil klik ("Sudah masuk keranjang", "Perubahan
+   tersimpan", "Berhasil masuk") mulai SESUDAH klik itu, bukan sebelumnya. Kurang ruang → `atempo` ≤ 1,10.
+5d. **Tombol yang tergulir saat ditekan** (koordinat baru benar tepat saat tap): tandai ketukan `segera: true`
+   di JSON rekaman dan samakan `t` dengan frame tombol berubah (cek YAVG area tombol dengan ffmpeg).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 

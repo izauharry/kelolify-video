@@ -45,6 +45,9 @@ lewat percakapan/berkas project.
 - **1080 × 1920, 9:16, 30 fps, H.264** (`src/brand/format.ts`, `remotion.config.ts`).
 - **Durasi 15–30 detik.** Satu video, satu fitur. Pengecualian: **serial tutorial pembeli** ±2 menit per episode,
   60 fps, sapaan **kamu**, ikuti SOP skill `buat-episode` (naskah disetujui dulu, template `EpisodeTutorial`).
+  **SOP episode MENGIKAT** (pemilik 18 Des 2026): baca `.claude/skills/buat-episode/SKILL.md` (terutama §7b daftar
+  cek revisi) SEBELUM naskah/narasi/rekam/render; `node scripts/cek-sop.mjs <id>` wajib 0 GAGAL sebelum pratinjau
+  atau render; laporkan hasil tiap butir §7b ke pemilik. Revisi baru pemilik masuk §7b + cek-sop.mjs saat itu juga.
   Penutup tutorial **sengaja memperlihatkan Kelolify** (putusan pemilik 17 Des 2026: pembeli toko penyewa perlu
   kenal Kelolify); tidak ada versi bermerek penyewa.
 - **Hook di 3 detik pertama**, ≤ 6 kata, berupa masalah yang dikenali pemilik toko dari mejanya sendiri
