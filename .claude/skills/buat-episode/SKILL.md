@@ -43,7 +43,7 @@ Sesuaikan `potong`, `langkah[].mulai`, dan `kalimat[].mulai/selesai` ke `public/
 Suara final: **Laras (`xmeqfYv3CimyxhI8WGDT`) + `eleven_v4` lewat konektor ElevenLabs MCP**
 (`creative_generate_speech`, generations_count 1), bukan API langsung. Tag arahan di awal kalimat
 (`[cheerfully]`/`[friendly]`/`[warmly]`): narasi harus bersemangat dan ramah. Ucapan dari
-`naskah/tutorial/ejaan-bunyi.json` (PO = "P,O", DP = "d.p.", Keep = "kiip", pcs = "pis"); tulis prompt
+`naskah/tutorial/ejaan-bunyi.json` (PO = "P,O", DP = "d.p.", Keep = "kip" (BUKAN "kiip"; revisi pemilik 18 Des), pcs = "pis"); tulis prompt
 lengkap di `narasiDari` tiap kalimat. Kirim gabungan semua kalimat ke pemilik dan **tunggu ACC sebelum
 render**. Cek panjang tiap mp3 terhadap jendelanya (mulai kalimat bernarasi berikutnya − mulai); kelebihan
 kecil → `atempo` ≤ 1,10 dan catat di `narasiDari`.
@@ -82,7 +82,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    ketukan meleset → perbaiki waktunya di JSON rekaman.
 4. **Jeda**: tidak ada diam di sambungan (`hapus-jeda.mjs`), jeda antar narasi rapat
    (`rapatkan-narasi.mjs`; jendela ketukan tidak ikut dipercepat). Lalu cek ulang tiap narasi muat.
-5. **Narasi**: ejaan bunyi sesuai daftar (P,O, d.p., kiip, pis), nada bersemangat, tidak tumpang tindih.
+5. **Narasi**: ejaan bunyi sesuai daftar (P,O, d.p., kip, pis; "Keep"/"kiip" di teks ucapan = GAGAL cek-sop), nada bersemangat, tidak tumpang tindih.
 5b. **Narasi harus nyambung** (pemilik 18 Des): buat tabel per kalimat (mulai, sela dari akhir suara
    sebelumnya, ketukan di dalamnya). Setiap sela > 2,5 dtk ATAU layar yang berganti tanpa disebut
    (pindah halaman, kembali ke Beranda, halaman produk dimuat, waktu meloncat ke "PO sudah ditutup")

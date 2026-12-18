@@ -36,7 +36,7 @@ const EJAAN_SALAH = [
   [/\bpe o\b|\bpe-o\b/i, 'PO harus "P,O"'],
   [/\bPO\b/, 'PO harus ditulis "P,O" di teks ucapan'],
   [/\bDP\b|\bdepe\b/i, 'DP harus "d.p."'],
-  [/\bKeep\b|\bkip\b/, 'Keep harus "kiip"'],
+  [/\bkeep\b|\bkiip\b/i, 'Keep harus ditulis "kip" di teks ucapan (pemilik 18 Des: "kiip"/"Keep" terdengar salah)'],
   [/\bpcs\b/i, 'pcs harus "pis"'],
 ];
 for (const k of narasi) {
