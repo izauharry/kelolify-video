@@ -67,6 +67,7 @@ const TAMBAH = {
 };
 const TAHAN = { 1: [[75.1, 8.3, `${NAMA}-b1-tahan.png`]], 4: [[35.4, 3.3, `${NAMA}-b4-tahan.png`]] };
 const BUANG = {
+  1: [[78.15, 78.45]], // halaman Buat Tagihan + Kirim sekejap kosong "0 dari 4 item dipilih / Pilih minimal satu item" sebelum terisi (pratinjau 3: "tampilan error")
   3: [[13.4, 15.6], [19.4, 21.3]], // memuat daftar Tagihan; memuat rincian tagihan
   4: [[23.8, 25.1], [26.8, 35.4], [36.9, 38.2], [44.7, 46.1], [47.5, 48.2], [49.3, 50.9]], // memuat Detail Pengiriman; diam di sekitar sorot isi paket / ongkir
   5: [[15.9, 16.9], [24.7, 26.7]], // diam sesudah tab Dikirim; memuat Detail Pengiriman
@@ -452,14 +453,19 @@ function gabung() {
     };
     // Sorot yang ujungnya kena potongan: lama = sisa yang tampil.
     const ujung = (t) => { let u = peta(t); for (let e = t; u === null && e > 0; e -= 0.05) u = peta(e); return u; };
-    data.langkah.push(...d.langkah.map((x) => pasang(x, 'mulai')).filter(Boolean));
+    // Langkah yang jatuh di bingkai yang dibuang pindah ke bingkai pertama sesudahnya.
+    const majuKe = (t) => { let u = peta(t); for (let e = t; u === null && e < d.durasi; e += 0.05) u = peta(e); return u; };
+    data.langkah.push(...d.langkah.map((x) => { const t = majuKe(x.mulai); return t === null ? null : { ...x, mulai: t }; }).filter(Boolean));
     data.ketukan.push(...d.ketukan.map((x) => {
       const y = pasang(x, 't');
       if (y && x.sorot && !x.tetap) y.lama = Math.max(0.6, Math.round((ujung(x.t + x.lama) - y.t) * 1000) / 1000);
       return y;
     }).filter(Boolean));
     data.tanda.push(...d.tanda.map((x) => pasang(x, 't')).filter(Boolean));
-    for (const r of rentang) { potongan.push([r[3] ? path.join(KELUAR, r[3]) : `${b(n)}.mp4`, r[0], r[1], r[2]]); offset += panjang(r); data.sambungan.push(offset); }
+    // Sambungan (kamera menjauh) hanya di pergantian bagian, bukan di tiap potongan BUANG/TAHAN di dalam
+    // bagian: pratinjau 3 ep3 menjauh-mendekat terus di bagian akhir (pemilik 18 Des: "terlalu sering zoom").
+    for (const r of rentang) { potongan.push([r[3] ? path.join(KELUAR, r[3]) : `${b(n)}.mp4`, r[0], r[1], r[2]]); offset += panjang(r); }
+    data.sambungan.push(offset);
   }
   const mp4 = path.join(KELUAR, `${NAMA}.mp4`);
   const masukan = potongan.flatMap(([f, , , h]) => (h ? ['-loop', '1', '-t', String(h), '-i', f] : ['-i', f]));

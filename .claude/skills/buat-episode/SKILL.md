@@ -89,7 +89,7 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
 Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya format.
 1. **Data akun demo**: nama profil di Akun Saya benar ("Rima"), tidak ada salah ketik. Login: nomor
    WhatsApp TIDAK diburamkan (kolom password tetap titik-titik).
-2. **Kamera**: zoom sekali lalu bergeser antar tombol; zoom out hanya di sambungan/jeda > 7 dtk. Kamera
+2. **Kamera**: zoom sekali lalu bergeser antar tombol; zoom out hanya bila jeda > 7 dtk (bukan di sambungan, 5j). Kamera
    tidak mengarah ke elemen yang tidak dibahas (ketukan pendukung pakai `ketuk(..., { diam: true })`).
 3. **Animasi klik**: potret per frame −0,6/−0,3/0/+0,2 dtk tiap ketukan (`cek-ketukan.mjs` + still).
    Kotak kuning dan titik sentuh harus menempel di tombol yang benar, tidak melayang saat halaman masih
@@ -131,6 +131,14 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    (cek bingkai video, bukan hanya data), dan beri jarak ≥ 1,2 dtk antara klik dan sorot berikutnya supaya kamera
    tidak sudah bergeser (dan menutup tombol yang diklik) saat klik (pratinjau 3 ep3: kotak "Dikemas" di layar kosong).
    Sorot di dalam bingkai diam: `PINDAH` `{ t, lewat }`.
+5j. **Revisi pratinjau 3 ep3** (pemilik 18 Des): (a) **layar error/belum terisi** ("0 dari 4 item dipilih",
+   "Pilih minimal satu item", "error", "gagal") tidak boleh tampil, sekejap pun: buang bingkainya (`BUANG`); cek-sop 4d
+   meng-OCR rekaman tiap 0,5 dtk (butuh tesseract, jalan di cloud). (b) **Kotak sorot pas dengan elemennya**: tepi
+   kotak tidak memotong teks dan elemennya benar-benar tampil di layar saat itu (bukan sudah tergulir keluar);
+   cek-sop 4c memeriksa tepi kotak di bingkai rekaman. Kotak kartu = seluruh kartu, bukan mulai dari judulnya.
+   (c) **Zoom in/out jarang**: kamera tidak lagi menjauh di sambungan bagian, satu kelompok satu perbesaran
+   (`ZOOM_DASAR`); cek-sop 4a GAGAL bila > 3 kali mendekat-menjauh per 60 dtk atau perbesaran melompat > 0,25×.
+   (d) Tombol di tab paling atas (mis. Pengiriman) harus terlihat di bawah bar langkah saat diklik: potret bingkai klik.
 5i. **Gaya bahasa tidak kaku** (pemilik 18 Des, ep3): semua kalimat lolos aturan "Jangan kaku" di §1. cek-sop
    GAGAL bila subtitle/ucapan memuat "halaman(nya) terbuka", tombol "mati"/"nyala", "terbit", kata berakhiran
    " pun", atau "Begitu" dipakai > 2 kali per episode. Sisanya dicek dengan membaca nyaring, lalu dilaporkan.

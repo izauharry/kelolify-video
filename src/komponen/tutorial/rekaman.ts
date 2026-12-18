@@ -90,12 +90,15 @@ export type Kamera = { skala: number; fokusX: number; fokusY: number; k: number 
 /**
  * Gaya kamera ala reel tutorial (pemilik 18 Des 2026: "zoom lalu scroll atas atau bawah tanpa zoom out,
  * zoom out kalau perlu saja"): sekali mendekat, kamera tetap dekat dan hanya bergeser ke tombol berikutnya.
- * Menjauh hanya di sambungan rekaman (pindah bagian) atau bila ketukan berikutnya lebih dari
+ * Menjauh hanya bila ketukan berikutnya lebih dari
  * `JEDA_GABUNG_KAMERA` detik sesudah kamera selesai menahan ketukan sebelumnya.
  */
 export const JEDA_GABUNG_KAMERA = 7;
 
-type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number };
+/** Perbesaran tetap selama satu kelompok kamera (pemilik 18 Des: zoom sekali, lalu geser). */
+export const ZOOM_DASAR = 1.3;
+
+type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number; w: number };
 
 /** Kelompokkan ketukan berurutan yang berdekatan; satu kelompok = satu kali mendekat dan menjauh. */
 export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
@@ -108,14 +111,24 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
       z: kt.zoom ?? zoomBawaan(kt, data.lebar),
       x: kt.x + kt.w / 2,
       y: kt.y + kt.h / 2,
+      w: kt.w,
     }));
   const hasil: TitikKamera[][] = [];
   for (const p of titik) {
     const akhir = hasil[hasil.length - 1];
     const prev = akhir?.[akhir.length - 1];
-    const lewatSambungan = prev && (data.sambungan ?? []).some((x) => x > prev.t && x < p.t);
-    if (prev && !lewatSambungan && p.t - sebelum - mendekat - (prev.t + prev.tahan + menjauh) <= JEDA_GABUNG_KAMERA) akhir.push(p);
+    // Sambungan bagian tidak lagi memaksa menjauh (pemilik 18 Des, pratinjau 3 ep3: "di akhir masih terlalu sering
+    // zoom in zoom out" — bagian akhir pendek-pendek): kamera tetap dekat dan bergeser melewati sambungan.
+    if (prev && p.t - sebelum - mendekat - (prev.t + prev.tahan + menjauh) <= JEDA_GABUNG_KAMERA) akhir.push(p);
     else hasil.push([p]);
+  }
+  // Satu kelompok = satu perbesaran (pemilik 18 Des, pratinjau 3 ep3: "masih terlalu sering zoom in zoom out").
+  // Perbesaran tiap tombol berbeda (1,15–1,6×) membuat kamera maju-mundur di dalam kelompok; kini kelompok
+  // memakai SATU perbesaran dasar (ZOOM_DASAR, atau lebih kecil bila semua anggotanya lebar); hanya kotak yang tak muat di perbesaran itu (lebih > 8%)
+  // yang membuat kamera sedikit mundur, jadi selebihnya kamera hanya bergeser.
+  for (const g of hasil) {
+    const dasar = Math.min(ZOOM_DASAR, Math.max(...g.map((p) => p.z)));
+    for (const p of g) p.z = Math.max(1.1, Math.min(dasar, (1.08 * data.lebar) / Math.max(p.w, 1)));
   }
   return hasil;
 };
@@ -152,7 +165,7 @@ export const kameraPada = (detik: number, data: DataRekaman): Kamera => {
       const geserMulai = q.t - sebelum - mendekat;
       if (detik <= geserMulai) break;
       const u = kurva(Math.min(1, (detik - geserMulai) / mendekat));
-      p = { t: q.t, tahan: q.tahan, z: g[i - 1].z + (q.z - g[i - 1].z) * u, x: g[i - 1].x + (q.x - g[i - 1].x) * u, y: g[i - 1].y + (q.y - g[i - 1].y) * u };
+      p = { t: q.t, tahan: q.tahan, w: q.w, z: g[i - 1].z + (q.z - g[i - 1].z) * u, x: g[i - 1].x + (q.x - g[i - 1].x) * u, y: g[i - 1].y + (q.y - g[i - 1].y) * u };
       if (u < 1) break;
     }
     return { skala: 1 + (p.z - 1) * k, fokusX: p.x, fokusY: p.y, k };

@@ -92,6 +92,101 @@ for (const t of rek.ketukan) {
   if (!dibahas) AWAS(`klik "${t.label}" di ${komp(t.t)} dtk tanpa kalimat di dekatnya: perlu dijelaskan atau pakai ketuk {diam:true}`);
 }
 
+// 4a. Kamera (pemilik 18 Des, pratinjau 3 ep3: "di akhir masih terlalu sering zoom in zoom out"). Meniru
+// kelompokKamera di rekaman.ts (konstanta dibaca dari kodenya): kamera menjauh hanya bila jeda
+// > JEDA_GABUNG_KAMERA (sambungan bagian tidak lagi); satu kelompok satu perbesaran (ZOOM_DASAR, mundur hanya untuk kotak lebar).
+const zoomKetukan = new Map();
+{
+  const kode = readFileSync("src/komponen/tutorial/rekaman.ts", "utf8");
+  const angka = (nama) => Number((kode.match(new RegExp(`${nama} = ([\\d.]+)`)) || [])[1]);
+  const JEDA = angka("JEDA_GABUNG_KAMERA"), DASAR = angka("ZOOM_DASAR");
+  if (!JEDA || !DASAR) GAGAL("rekaman.ts tanpa JEDA_GABUNG_KAMERA/ZOOM_DASAR: kamera tidak bisa diperiksa");
+  else {
+    const [mendekat, sebelum, menjauh] = [0.9, 0.25, 0.6];
+    const zb = (k) => k.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(k.w, 1)));
+    const titik = [...rek.ketukan].sort((a, b) => a.t - b.t);
+    const kel = [];
+    for (const p of titik) {
+      const g = kel[kel.length - 1], q = g?.[g.length - 1];
+      const tahan = q ? (q.sorot ? (q.lama ?? 2) : 0.7) : 0;
+      if (q && p.t - sebelum - mendekat - (q.t + tahan + menjauh) <= JEDA) g.push(p);
+      else kel.push([p]);
+    }
+    for (const g of kel) {
+      const dasar = Math.min(DASAR, Math.max(...g.map(zb)));
+      for (const k of g) zoomKetukan.set(k, Math.max(1.1, Math.min(dasar, (1.08 * rek.lebar) / Math.max(k.w, 1))));
+    }
+    // Maks 3 kali mendekat-menjauh dalam 60 dtk video.
+    const mulai = kel.map((g) => g[0].t);
+    for (let i = 0; i < mulai.length; i++) {
+      const n = mulai.filter((t) => t >= mulai[i] && t < mulai[i] + 60).length;
+      if (n > 3) { GAGAL(`${komp(mulai[i])} dtk: kamera mendekat-menjauh ${n} kali dalam 60 dtk (maks 3): kurangi sambungan/jeda`); break; }
+    }
+    // Di dalam kelompok perbesaran tidak melompat > 0,25× (terlihat seperti zoom in-out).
+    for (const g of kel) for (let i = 1; i < g.length; i++) {
+      const d = Math.abs(zoomKetukan.get(g[i]) - zoomKetukan.get(g[i - 1]));
+      if (d > 0.25) GAGAL(`${komp(g[i].t)} dtk "${g[i].label}": perbesaran melompat ${d.toFixed(2)}× di tengah kelompok`);
+    }
+    console.log(`Kamera: ${kel.length} kali mendekat-menjauh`);
+  }
+}
+
+// 4c. Kotak sorot pas dengan elemennya (pemilik 18 Des, pratinjau 3 ep3: "kotak fokusnya tidak sesuai"): tepi
+// kotak tidak boleh memotong teks/gambar di bingkai rekaman (garis 3 px di dalam DAN di luar tepi sama-sama
+// melintasi isi = kotak memotong konten, atau elemennya tidak tampil di layar).
+{
+  const mp4 = `public/rekaman/${id}.mp4`;
+  if (existsSync(mp4)) {
+    const W = rek.lebar, H = rek.tinggi;
+    for (const k of rek.ketukan.filter((k) => k.sorot)) {
+      const buf = execFileSync("ffmpeg", ["-v", "error", "-ss", String(k.t + 0.15), "-i", mp4, "-frames:v", "1", "-vf", `scale=${W}:${H},format=gray`, "-f", "rawvideo", "-"]);
+      const px = (x, y) => buf[Math.min(H - 1, Math.max(0, Math.round(y))) * W + Math.min(W - 1, Math.max(0, Math.round(x)))];
+      const garis = (x0, y0, x1, y1) => {
+        const n = Math.max(2, Math.round(Math.hypot(x1 - x0, y1 - y0)));
+        let lompat = 0, sebelum = px(x0, y0);
+        for (let i = 1; i < n; i++) { const v = px(x0 + ((x1 - x0) * i) / (n - 1), y0 + ((y1 - y0) * i) / (n - 1)); if (Math.abs(v - sebelum) > 40) lompat++; sebelum = v; }
+        return lompat / n;
+      };
+      const { x, y, w, h } = k;
+      const tepi = {
+        atas: (o) => garis(x, y + o, x + w, y + o), bawah: (o) => garis(x, y + h + o, x + w, y + h + o),
+        kiri: (o) => garis(x + o, y, x + o, y + h), kanan: (o) => garis(x + w + o, y, x + w + o, y + h),
+      };
+      for (const [nama, f] of Object.entries(tepi)) {
+        const skor = Math.min(f(-3), f(3));
+        if (skor > 0.02) GAGAL(`${komp(k.t)} dtk "${k.label}": tepi ${nama} kotak memotong isi layar (skor ${skor.toFixed(2)}): kotak tidak pas dengan elemennya, atau elemennya tidak tampil`);
+      }
+    }
+  }
+}
+
+// 4d. Layar error/kosong-sementara di rekaman (pemilik 18 Des, pratinjau 3 ep3: "1:13 tampilan error"): OCR
+// bingkai tiap 0,5 dtk dalam potongan. Butuh tesseract (cloud); tanpa itu AWAS dan cek di cloud.
+{
+  const mp4 = `public/rekaman/${id}.mp4`;
+  let ada = false;
+  try { execFileSync("tesseract", ["--version"], { stdio: "ignore" }); ada = true; } catch {}
+  if (!ada) AWAS("tesseract tidak ada: cek layar error (4d) dilewati, jalankan cek-sop di cloud");
+  else if (existsSync(mp4)) {
+    const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|[0O] dari \d+ item dipilih)\b/i;
+    const dir = execFileSync("mktemp", ["-d"]).toString().trim();
+    const a = Math.max(0, nas.potong.mulai), b = nas.potong.selesai;
+    execFileSync("ffmpeg", ["-v", "error", "-ss", String(a), "-to", String(b), "-i", mp4, "-vf", "fps=2,format=gray", `${dir}/b%04d.png`]);
+    const hasil = execFileSync("bash", ["-c", `cd ${dir} && ls b*.png | xargs -P 4 -I{} sh -c 'OMP_THREAD_LIMIT=1 tesseract {} - -l ind 2>/dev/null | tr "\\n" " " | sed "s/^/{}\\t/"; echo'`]).toString();
+    const temuan = new Map();
+    for (const baris of hasil.split("\n")) {
+      const [f, isi] = baris.split("\t");
+      const m = isi?.match(POLA);
+      if (m) temuan.set(f, m[0]);
+    }
+    for (const [f, kata] of [...temuan].sort()) {
+      const t = a + (Number(f.match(/\d+/)[0]) - 1) / 2;
+      GAGAL(`${komp(t)} dtk: layar memuat "${kata}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
+    }
+    execFileSync("rm", ["-rf", dir]);
+  }
+}
+
 // 4b. Zona tertutup (pemilik 18 Des, pratinjau ep3): elemen yang diklik/disorot tidak boleh berada di bawah
 // subtitle atau di bawah bar langkah saat kamera zoom. Meniru hitungan kamera di LayarRekaman.tsx (konstanta dibaca
 // dari kodenya supaya tidak menyimpang).
@@ -107,7 +202,7 @@ for (const t of rek.ketukan) {
     const tinggiHP = rek.tinggi * sk + bilah + bezel * 2;
     const oy = atas + bezel + bilah;
     for (const t of rek.ketukan) {
-      const s = t.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(t.w, 1)));
+      const s = zoomKetukan.get(t) ?? t.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(t.w, 1)));
       const py = oy + (t.y + t.h / 2) * sk;
       let ty = (1 - s) * py + (pusatY - py);
       const [a0, a1] = [atas, atas + tinggiHP];
