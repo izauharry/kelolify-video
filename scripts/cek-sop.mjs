@@ -61,9 +61,9 @@ for (let i = 0; i < urut.length; i++) {
   if (k.mulai < sebelum.akhir + 0.05) GAGAL(`${komp(k.mulai)} dtk "${k.teks}" menumpuk narasi sebelumnya (${(sebelum.akhir - k.mulai).toFixed(2)} dtk)`);
   const sela = k.mulai - sebelum.akhir;
   const ketuk = rek.ketukan.filter((t) => t.t > sebelum.akhir - 0.2 && t.t < k.mulai + 0.2).length;
-  if (sela > 2.5 && ketuk === 0) GAGAL(`${komp(sebelum.akhir)} dtk: sela ${sela.toFixed(1)} dtk tanpa klik. Isi kalimat penyambung atau potong (hapus-jeda / rapatkan-narasi)`);
-  else if (sela > 4) GAGAL(`${komp(sebelum.akhir)} dtk: sela ${sela.toFixed(1)} dtk (${ketuk} klik). Terlalu lama: penyambung atau rapatkan-narasi`);
-  else if (sela > 2.5) AWAS(`${komp(sebelum.akhir)} dtk: sela ${sela.toFixed(1)} dtk berisi ${ketuk} klik. Pastikan klik itu sudah dijelaskan kalimat sebelumnya`);
+  // Pemilik 18 Des (pratinjau ep3: "masih ada beberapa jeda"): sela > 2,0 dtk = GAGAL, berisi klik atau tidak.
+  if (sela > 2.0) GAGAL(`${komp(sebelum.akhir)} dtk: sela ${sela.toFixed(1)} dtk (${ketuk} klik). Maks 2,0: rapatkan-narasi, geser kalimat, atau penyambung`);
+  else if (sela > 1.5) AWAS(`${komp(sebelum.akhir)} dtk: sela ${sela.toFixed(1)} dtk berisi ${ketuk} klik`);
 }
 
 // 3. Subtitle: tiap kalimat tampil ≥ 1,5 dtk dan berurutan.
@@ -77,6 +77,36 @@ nas.kalimat.forEach((k, i) => {
 for (const t of rek.ketukan) {
   const dibahas = nas.kalimat.some((k) => t.t >= k.mulai - 1.5 && t.t <= k.selesai + 1.5);
   if (!dibahas) AWAS(`klik "${t.label}" di ${komp(t.t)} dtk tanpa kalimat di dekatnya: perlu dijelaskan atau pakai ketuk {diam:true}`);
+}
+
+// 4b. Zona tertutup (pemilik 18 Des, pratinjau ep3): elemen yang diklik/disorot tidak boleh berada di bawah
+// subtitle atau di bawah bar langkah saat kamera zoom. Meniru hitungan kamera di LayarRekaman.tsx (konstanta dibaca
+// dari kodenya supaya tidak menyimpang).
+{
+  const kode = readFileSync("src/komponen/tutorial/LayarRekaman.tsx", "utf8");
+  const angka = (nama) => Number((kode.match(new RegExp(`${nama} = (\\d+)`)) || [])[1]);
+  const batasBawah = angka("BATAS_FOKUS_BAWAH"), batasAtas = angka("BATAS_FOKUS_ATAS");
+  if (!batasBawah || !batasAtas) GAGAL("LayarRekaman.tsx tanpa BATAS_FOKUS_BAWAH/ATAS: kamera bisa mendorong tombol ke bawah subtitle/bar langkah");
+  else {
+    const W = 1080, H = 1920, lebarHP = 700, atas = 330, bezel = 18, bilah = 70, pusatY = 880;
+    const ZONA_SUB = 1290, ZONA_BAR = 345; // subtitle mulai ±1290 px; bar langkah berakhir ±345 px
+    const sk = (lebarHP - bezel * 2) / rek.lebar;
+    const tinggiHP = rek.tinggi * sk + bilah + bezel * 2;
+    const oy = atas + bezel + bilah;
+    for (const t of rek.ketukan) {
+      const s = t.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(t.w, 1)));
+      const py = oy + (t.y + t.h / 2) * sk;
+      let ty = (1 - s) * py + (pusatY - py);
+      const [a0, a1] = [atas, atas + tinggiHP];
+      const [mn, mx] = s * (a1 - a0) <= H ? [-s * a0, H - s * a1] : [H - s * a1, -s * a0];
+      ty = Math.min(mx, Math.max(mn, ty));
+      const f = s * py + ty;
+      ty -= Math.max(0, f - batasBawah) - Math.max(0, batasAtas - f);
+      const atasKotak = s * (oy + t.y * sk) + ty, bawahKotak = s * (oy + (t.y + t.h) * sk) + ty;
+      if (bawahKotak > ZONA_SUB) GAGAL(`${komp(t.t)} dtk "${t.label}": kotak sampai ${Math.round(bawahKotak)} px, tertutup subtitle (mulai ${ZONA_SUB})`);
+      if (atasKotak < ZONA_BAR) GAGAL(`${komp(t.t)} dtk "${t.label}": kotak mulai ${Math.round(atasKotak)} px, tertutup bar langkah (sampai ${ZONA_BAR})`);
+    }
+  }
 }
 
 // 5. Kode: caption tanpa stabilo, musik rata, render satu versi.

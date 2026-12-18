@@ -140,7 +140,10 @@ export const kameraPada = (detik: number, data: DataRekaman): Kamera => {
     const awal = g[0];
     const akhir = g[g.length - 1];
     if (detik <= awal.t - sebelum - mendekat) continue;
-    const k = Math.max(kemajuanKamera(Math.min(detik, awal.t), awal.t, 0), kemajuanKamera(Math.max(detik, akhir.t), akhir.t, akhir.tahan));
+    // Mendekat sebelum ketukan pertama, tetap dekat sampai ketukan terakhir, lalu menahan + menjauh.
+    // (Dulu Math.max(kemajuan(min(detik, awal.t)), …) bernilai 1 selamanya sesudah kelompok lewat: kamera
+    // tersangkut di tombol terakhir kelompok pertama yang lewat; ketahuan di pratinjau ep3 18 Des.)
+    const k = detik < awal.t ? kemajuanKamera(detik, awal.t, 0) : detik <= akhir.t ? 1 : kemajuanKamera(detik, akhir.t, akhir.tahan);
     if (k <= 0) continue;
     // Titik aktif: geser dari titik sebelumnya ke titik berikutnya selama `mendekat` detik sebelum ketukannya.
     let p = awal;

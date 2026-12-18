@@ -65,8 +65,10 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   di antaranya. Zoom out hanya bila perlu: di sambungan rekaman (pindah bagian) atau jeda ketukan > 7 dtk
   (`JEDA_GABUNG_KAMERA`, `kelompokKamera` di `rekaman.ts`). Jangan kembali ke zoom in/out per ketukan.
 - **Jeda antar narasi rapat:** sesudah `hapus-jeda.mjs`, jalankan `node scripts/rapatkan-narasi.mjs <id>`
-  (mempercepat rekaman di sela narasi, ±1,3 dtk per ketukan, maks ×2,5), lalu cek ulang tiap narasi muat.
-- **Pratinjau dulu:** render versi ringan (`--scale=0.5`, tanpa motion blur) untuk dicek pemilik sebelum
+  (mempercepat rekaman di sela narasi ×6, jendela ketukan 0,6 dtk sebelum s.d. 0,3 dtk sesudah tetap normal,
+  sorot hanya 0,9 dtk pertama; sela yang masih > 1,9 dtk: kalimat berikutnya dimajukan, paling awal 1,0 dtk
+  sebelum klik terakhir di selanya), lalu cek ulang tiap narasi muat.
+- **Pratinjau dulu:** render versi ringan (`--scale=0.5 --props='{"pratinjau":true}'` = tanpa motion blur) untuk dicek pemilik sebelum
   render penuh. Render penuh hanya satu versi, selalu bernarasi.
 - **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
 
@@ -82,9 +84,11 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    ketukan meleset → perbaiki waktunya di JSON rekaman.
 4. **Jeda**: tidak ada diam di sambungan (`hapus-jeda.mjs`), jeda antar narasi rapat
    (`rapatkan-narasi.mjs`; jendela ketukan tidak ikut dipercepat). Lalu cek ulang tiap narasi muat.
+   Pemilik 18 Des (pratinjau ep3: "masih ada beberapa jeda"): sela antar narasi > 2,0 dtk = GAGAL cek-sop,
+   berisi klik atau tidak. Sela berisi banyak klik → geser kalimat sebelumnya agar bicara selama klik.
 5. **Narasi**: ejaan bunyi sesuai daftar (P,O, d.p., kip, pis; "Keep"/"kiip" di teks ucapan = GAGAL cek-sop), nada bersemangat, tidak tumpang tindih.
 5b. **Narasi harus nyambung** (pemilik 18 Des): buat tabel per kalimat (mulai, sela dari akhir suara
-   sebelumnya, ketukan di dalamnya). Setiap sela > 2,5 dtk ATAU layar yang berganti tanpa disebut
+   sebelumnya, ketukan di dalamnya). Setiap sela > 2,0 dtk ATAU layar yang berganti tanpa disebut
    (pindah halaman, kembali ke Beranda, halaman produk dimuat, waktu meloncat ke "PO sudah ditutup")
    wajib diisi kalimat penyambung, atau dipotong bila memang tidak ada yang perlu dijelaskan. Pola:
    - Konfirmasi hasil klik sebelumnya: "Berhasil masuk!", "Sudah masuk keranjang.", "Perubahan tersimpan."
@@ -103,6 +107,14 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5e. **Kotak sorot** (pelajaran ep2, 18 Des): kotak tidak boleh berada di bawah subtitle atau bar langkah
    (pilih blok lain yang memuat info yang sama), dan `lama` sorot dipotong sampai akhir kalimat yang
    membahasnya. Sorot yang menahan layar lebih lama dari narasinya = jeda baru.
+5g. **Tombol di tepi atas/bawah layar** (pemilik 18 Des, pratinjau ep3: "bagian bawah tertutup subtitle", "bagian
+   atas juga tertutup"): saat zoom, kamera membawa tombol ke tengah, HP boleh terangkat/turun (latar terlihat).
+   `BATAS_FOKUS_BAWAH`/`ATAS` di `LayarRekaman.tsx`; cek-sop GAGAL bila kotak klik/sorot masuk zona subtitle
+   (≥ 1290 px) atau bar langkah (≤ 345 px). Judul bar langkah tidak boleh terpotong (ekor p/g/j).
+5h. **Waktu rekaman vs ketukan** (ep3): video Playwright bisa mendahului jam peristiwa ±1 dtk per bagian
+   (bingkai pertama telat). Ukur per bagian (efek ketukan/gulir di video vs `t`) dan koreksi di `--gabung`
+   (`MENDAHULUI`). Layar yang membeku kosong saat memuat dibuang; bila tak ada bingkai bersih, bingkai diam
+   tambalan (`TAHAN`) dan sebut di laporan.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.

@@ -50,4 +50,6 @@ export type PropsEpisode = {
   denganNarasi: boolean;
   /** Diisi `calculateMetadata` dari `<rekaman>.json`. */
   dataRekaman?: DataRekaman;
+  /** Pratinjau ringan: tanpa motion blur kamera (`--props='{"pratinjau":true}'`, SOP buat-episode §7). */
+  pratinjau?: boolean;
 };

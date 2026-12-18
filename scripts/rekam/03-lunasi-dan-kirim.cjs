@@ -44,19 +44,19 @@ const VIEW = { width: 390, height: 844 };
  */
 const MENDAHULUI = { 1: 0.95, 4: 1.1 };
 /**
- * Bagian 4: tab Keep memuat ±10 dtk dan rekaman Playwright membeku kosong (25,5–35,4 dtk video); daftar Pengiriman
+ * Bagian 4: tab Keep memuat ±10 dtk dan rekaman Playwright membeku kosong (25,3–35,4 dtk video; ketukan Pengiriman dipin 26,4, kosong dibuang 27,7–35,4); daftar Pengiriman
  * baru tampil sesudah Lihat Detail diketuk (sudah ada kotak "Memuat…"). Rentang kosong dibuang (BUANG), peristiwanya
  * DIPINDAH (detik video bagian), dan di 35,4 disisipkan bingkai diam 3,3 dtk (TAHAN) untuk sorot Dikemas + narasinya:
  * bingkai 35,42 yang kotak "Memuat…"-nya ditambal baris yang sama dari rekaman bagian 5
  * (public/rekaman/03-lunasi-dan-kirim-b4-tahan.png, dibuat 18 Des; teks dan susunan sama persis). Dicek per 0,1 dtk.
  */
 const PINDAH = {
-  4: { ketukan: { Pengiriman: 25.95, Dikemas: 35.4, 'Lihat Detail': 35.45 }, tanda: { 'Paketmu ada': 35.4 } },
+  4: { ketukan: { Pengiriman: 26.4, Dikemas: 35.4, 'Lihat Detail': 35.45 }, tanda: { 'Paketmu ada': 35.4 } },
 };
 const TAHAN = { 4: [[35.4, 3.3, `${NAMA}-b4-tahan.png`]] };
 const BUANG = {
   3: [[13.4, 15.6], [19.4, 21.3]], // memuat daftar Tagihan; memuat rincian tagihan
-  4: [[26.1, 35.4], [36.9, 38.2], [44.7, 46.1], [47.5, 48.2], [49.3, 50.9]], // memuat Detail Pengiriman; diam di sekitar sorot isi paket / ongkir
+  4: [[27.7, 35.4], [36.9, 38.2], [44.7, 46.1], [47.5, 48.2], [49.3, 50.9]], // memuat Detail Pengiriman; diam di sekitar sorot isi paket / ongkir
   5: [[15.9, 16.9], [24.7, 26.7]], // diam sesudah tab Dikirim; memuat Detail Pengiriman
 };
 const NAV_BAWAH = 72; // tinggi menu bawah (px CSS): elemen digulir ke tengah area di atasnya

@@ -9,7 +9,7 @@
  *   dipercepat ×--maks. Jendela ketukan tetap kecepatan asli supaya animasi klik pas dengan layar.
  * Video dipercepat per sela (ffmpeg setpts), lalu SEMUA waktu dipetakan ulang (rekaman + naskah).
  *
- * Pakai: node scripts/rapatkan-narasi.mjs <id> [--min=0.8] [--maks=2.5] [--kering]
+ * Pakai: node scripts/rapatkan-narasi.mjs <id> [--min=0.8] [--maks=4] [--kering]
  * Cadangan: public/rekaman/<id>.sebelum-rapat.{mp4,json} dan naskah/tutorial/<id>.sebelum-rapat.json
  */
 import { readFileSync, writeFileSync, copyFileSync, renameSync } from "node:fs";
@@ -23,9 +23,9 @@ const opsi = Object.fromEntries(
   }),
 );
 const MIN = Number(opsi.min ?? 0.8);
-const MAKS = Number(opsi.maks ?? 2.5);
+const MAKS = Number(opsi.maks ?? 6);
 if (!id) {
-  console.error("Pakai: node scripts/rapatkan-narasi.mjs <id> [--min=0.8] [--maks=2.5] [--kering]");
+  console.error("Pakai: node scripts/rapatkan-narasi.mjs <id> [--min=0.8] [--maks=4] [--kering]");
   process.exit(1);
 }
 
@@ -46,10 +46,13 @@ const narasi = nas.kalimat
 // TIDAK dipercepat: koordinat tombol hanya benar di sekitar saat ketukan; kalau sela sebelum ketukan ikut
 // dipercepat, kotak sorot dan titik sentuh muncul saat halaman masih bergulir (pemilik 18 Des: "animasi
 // klik berantakan").
-const LINDUNG_SEBELUM = Number(opsi["lindung-sebelum"] ?? 0.95);
-const LINDUNG_SESUDAH = Number(opsi["lindung-sesudah"] ?? 0.45);
+const LINDUNG_SEBELUM = Number(opsi["lindung-sebelum"] ?? 0.6);
+const LINDUNG_SESUDAH = Number(opsi["lindung-sesudah"] ?? 0.3);
+// Sorot: yang dilindungi hanya kamera mendekat + 0,9 dtk pertama kotaknya; sisa tahanan (layar diam) ikut
+// dipercepat di sela narasi (pemilik 18 Des, pratinjau ep3: "masih ada beberapa jeda"). `lama` ikut dipetakan.
+const LINDUNG_SOROT = Number(opsi["lindung-sorot"] ?? 0.9);
 const lindung = rek.ketukan
-  .map((k) => [k.t - (k.sorot ? 1.25 : LINDUNG_SEBELUM), k.t + (k.sorot ? (k.lama ?? 2) : LINDUNG_SESUDAH)])
+  .map((k) => [k.t - (k.sorot ? 0.9 : LINDUNG_SEBELUM), k.t + (k.sorot ? Math.min(k.lama ?? 2, LINDUNG_SOROT) : LINDUNG_SESUDAH)])
   .sort((a, b) => a[0] - b[0]);
 const cepat = [];
 for (let i = 1; i < narasi.length; i++) {
@@ -103,7 +106,7 @@ const tmp = `public/rekaman/${id}.tmp.mp4`;
 execFileSync("ffmpeg", ["-v", "error", "-y", ...masukan, "-filter_complex", filter, "-map", "[v]", "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", tmp], { stdio: "inherit" });
 renameSync(tmp, pVid);
 
-rek.ketukan = rek.ketukan.map((k) => ({ ...k, t: geser(k.t) }));
+rek.ketukan = rek.ketukan.map((k) => ({ ...k, t: geser(k.t), ...(k.sorot ? { lama: +Math.max(0.6, geser(k.t + (k.lama ?? 2)) - geser(k.t)).toFixed(3) } : {}) }));
 rek.tanda = (rek.tanda ?? []).map((k) => ({ ...k, t: geser(k.t) }));
 rek.langkah = (rek.langkah ?? []).map((l) => ({ ...l, mulai: geser(l.mulai) }));
 rek.sambungan = (rek.sambungan ?? []).map(geser);
@@ -111,6 +114,33 @@ rek.durasi = durasi(pVid);
 writeFileSync(pRek, JSON.stringify(rek, null, 2));
 
 nas.kalimat = nas.kalimat.map((k) => ({ ...k, mulai: geser(k.mulai), selesai: geser(k.selesai) }));
+// Sela yang masih > --tarik (sela berisi klik tidak bisa dipercepat): kalimat berikutnya (beserta potongan
+// subtitlenya yang tanpa MP3) dimajukan sampai selanya --tarik dtk. Narasi jadi mendahului kliknya ±1 dtk,
+// wajar untuk "Klik …" (pemilik 18 Des: "masih ada beberapa jeda"; cek-sop: sela > 2,0 = GAGAL).
+const TARIK = Number(opsi.tarik ?? 1.4);
+{
+  const ks = nas.kalimat;
+  let akhirSebelum = null;
+  for (let i = 0; i < ks.length; i++) {
+    if (!ks[i].narasi) continue;
+    const ujung = ks.findIndex((k, j) => j > i && k.narasi);
+    const grup = ks.slice(i, ujung === -1 ? ks.length : ujung);
+    if (akhirSebelum !== null) {
+      const sela = ks[i].mulai - akhirSebelum;
+      // Kalimat sesudah klik biasanya membahas HASIL klik itu: jangan dimajukan melewati klik terakhir di selanya.
+      const klikTerakhir = Math.max(-Infinity, ...rek.ketukan.filter((t) => !t.sorot && t.t > akhirSebelum && t.t < ks[i].mulai).map((t) => t.t));
+      const mulaiBaru = Math.max(akhirSebelum + TARIK, klikTerakhir - 1.0);
+      if (sela > 1.9 && ks[i].mulai - mulaiBaru > 0.05) {
+        const maju = +(ks[i].mulai - mulaiBaru).toFixed(3);
+        for (const k of grup) { k.mulai = +(k.mulai - maju).toFixed(3); k.selesai = +(k.selesai - maju).toFixed(3); }
+        // Subtitle sebelumnya tidak boleh menumpuk.
+        for (let j = i - 1; j >= 0 && ks[j].selesai > ks[i].mulai; j--) ks[j].selesai = ks[i].mulai;
+        console.log(`tarik ${maju.toFixed(2)} dtk: ${ks[i].teks.slice(0, 40)}`);
+      }
+    }
+    akhirSebelum = ks[i].mulai + durasi(`public/${ks[i].narasi}`);
+  }
+}
 nas.potong = { mulai: geser(nas.potong.mulai), selesai: Math.min(geser(nas.potong.selesai), +rek.durasi.toFixed(2)) };
 if (Array.isArray(nas.langkah))
   nas.langkah = nas.langkah.map((l) => (typeof l === "object" && "mulai" in l ? { ...l, mulai: geser(l.mulai) } : l));

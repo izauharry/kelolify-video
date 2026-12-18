@@ -19,7 +19,7 @@ import { durasiEpisode, durasiIsi, MUSIK_BAWAAN, POTONG_MUSIK_BAWAAN, TAKARAN, V
  * `naskah/tutorial/<id>.json` + rekaman; tidak perlu kode baru.
  * `denganNarasi=false` = versi subtitle saja (tanpa suara narasi; musik tetap).
  */
-export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNarasi, dataRekaman }) => {
+export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNarasi, dataRekaman, pratinjau }) => {
   const { fps } = useVideoConfig();
   if (!dataRekaman) return <Latar varian="navy" />;
   const f = (detik: number) => Math.round(detik * fps);
@@ -41,7 +41,7 @@ export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNar
 
       <Sequence from={f(awalIsi)} durationInFrames={f(isi)} name="Rekaman">
         <Latar varian="navy" />
-        <LayarRekaman src={`${ep.rekaman}.mp4`} data={data} geser={geser} />
+        <LayarRekaman src={`${ep.rekaman}.mp4`} data={data} geser={geser} blurGerak={!pratinjau} />
         <BarLangkah langkah={ep.langkah} geser={geser} />
         <SubtitleKalimat kalimat={ep.kalimat} geser={geser} />
       </Sequence>
