@@ -75,8 +75,9 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
 
 **SOP pemilik 18 Des 2026 (mengikat):**
 - **Kamera:** sekali zoom in, kamera tetap dekat lalu bergeser naik/turun ke tombol berikutnya, tanpa zoom out
-  di antaranya. Zoom out hanya bila perlu: di sambungan rekaman (pindah bagian) atau jeda ketukan > 7 dtk
-  (`JEDA_GABUNG_KAMERA`, `kelompokKamera` di `rekaman.ts`). Jangan kembali ke zoom in/out per ketukan.
+  di antaranya. Zoom out hanya bila jeda ketukan > 7 dtk (`JEDA_GABUNG_KAMERA`, `kelompokKamera` di `rekaman.ts`);
+  sambungan bagian TIDAK lagi memicu zoom out, dan satu kelompok memakai satu perbesaran (`ZOOM_DASAR`) (pratinjau 3
+  ep3, §7b 5j). Jangan kembali ke zoom in/out per ketukan.
 - **Jeda antar narasi rapat:** sesudah `hapus-jeda.mjs`, jalankan `node scripts/rapatkan-narasi.mjs <id>`
   (mempercepat rekaman di sela narasi ×6, jendela ketukan 0,6 dtk sebelum s.d. 0,3 dtk sesudah tetap normal,
   sorot hanya 0,9 dtk pertama; sela yang masih > 1,9 dtk: kalimat berikutnya dimajukan, paling awal 0,3 dtk
