@@ -11,7 +11,7 @@ import {
   SubtitleKalimat,
   type DataRekaman,
 } from "../../komponen";
-import { durasiEpisode, durasiIsi, MUSIK_BAWAAN, TAKARAN, VOLUME_MUSIK_TUTORIAL, type PropsEpisode } from "./episode";
+import { durasiEpisode, durasiIsi, MUSIK_BAWAAN, POTONG_MUSIK_BAWAAN, TAKARAN, VOLUME_MUSIK_TUTORIAL, type PropsEpisode } from "./episode";
 
 /**
  * TEMPLATE episode tutorial pembeli: kartu judul → rekaman di bingkai HP (bar langkah, subtitle,
@@ -76,6 +76,7 @@ export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNar
           rentangNarasi={kalimatNarasi.map((k) => ({ mulai: keKomposisi(k.mulai), selesai: keKomposisi(k.selesai) }))}
           dasar={VOLUME_MUSIK_TUTORIAL}
           saatNarasi={VOLUME_MUSIK_TUTORIAL}
+          potongLagu={musik === MUSIK_BAWAAN ? POTONG_MUSIK_BAWAAN : undefined}
         />
       ) : null}
     </AbsoluteFill>

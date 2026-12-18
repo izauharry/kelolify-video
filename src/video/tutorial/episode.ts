@@ -29,6 +29,8 @@ export type DataEpisode = {
 
 /** Musik latar bawaan serial tutorial: "Happy Home" (Mixkit, bebas royalti), pilihan pemilik 17 Des 2026. */
 export const MUSIK_BAWAAN = "musik/mixkit-happy-home.mp3";
+/** Bagian berbunyi Happy Home (berkas 110 dtk: hening 1,7 dtk di awal, ekor pudar sesudah 108,3 dtk). */
+export const POTONG_MUSIK_BAWAAN = { mulai: 1.7, selesai: 108.3 };
 
 /**
  * Volume musik latar tutorial: SELALU kecil dan rata, tanpa naik-turun mengikuti narasi (putusan pemilik
