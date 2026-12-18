@@ -1,51 +1,239 @@
 {
   "id": "02-bayar-tagihan-dp",
-  "status": "draf",
-  "catatan": "Episode 2 serial tutorial pembeli: bayar tagihan DP lewat transfer (pilihan pemilik 18 Des 2026). Waktu kalimat perkiraan; dirapikan sesudah rekaman.",
+  "status": "disetujui",
+  "catatan": "Episode 2 serial tutorial pembeli: bayar tagihan DP lewat transfer (pilihan pemilik 18 Des 2026). Naskah disetujui pemilik 18 Des 2026 (\"Lanjut ke episode 2\"). Waktu kalimat perkiraan; dirapikan sesudah rekaman.",
   "label": "Tutorial belanja · Episode 2",
   "judul": "Bayar tagihan DP lewat transfer",
   "sorotJudul": "tagihan DP",
   "ilustrasi": null,
   "rekaman": "rekaman/02-bayar-tagihan-dp",
-  "potong": { "mulai": 0, "selesai": 112 },
+  "potong": {
+    "mulai": 11.15,
+    "selesai": 103.86
+  },
   "langkah": [
-    { "nomor": 1, "judul": "Buka tagihan DP", "mulai": 6 },
-    { "nomor": 2, "judul": "Klik Bayar Sekarang", "mulai": 17 },
-    { "nomor": 3, "judul": "Pilih rekening tujuan", "mulai": 22 },
-    { "nomor": 4, "judul": "Cek Jumlah Nominal", "mulai": 28 },
-    { "nomor": 5, "judul": "Salin rekening dan nominal", "mulai": 38 },
-    { "nomor": 6, "judul": "Transfer lewat m-Banking", "mulai": 45 },
-    { "nomor": 7, "judul": "Upload bukti transfer", "mulai": 52 },
-    { "nomor": 8, "judul": "Klik Saya Sudah Transfer", "mulai": 58 },
-    { "nomor": 9, "judul": "Tunggu verifikasi", "mulai": 66 },
-    { "nomor": 10, "judul": "Tagihan Lunas", "mulai": 82 }
+    {
+      "nomor": 1,
+      "judul": "Buka tagihan DP",
+      "mulai": 17.99
+    },
+    {
+      "nomor": 2,
+      "judul": "Klik Bayar Sekarang",
+      "mulai": 31.668
+    },
+    {
+      "nomor": 3,
+      "judul": "Pilih rekening tujuan",
+      "mulai": 36.242
+    },
+    {
+      "nomor": 4,
+      "judul": "Cek Jumlah Nominal",
+      "mulai": 44.791
+    },
+    {
+      "nomor": 5,
+      "judul": "Salin rekening dan nominal",
+      "mulai": 53.146
+    },
+    {
+      "nomor": 6,
+      "judul": "Transfer lewat m-Banking",
+      "mulai": 58.759
+    },
+    {
+      "nomor": 7,
+      "judul": "Upload bukti transfer",
+      "mulai": 67.165
+    },
+    {
+      "nomor": 8,
+      "judul": "Klik Saya Sudah Transfer",
+      "mulai": 71.355
+    },
+    {
+      "nomor": 9,
+      "judul": "Tunggu verifikasi",
+      "mulai": 76.096
+    },
+    {
+      "nomor": 10,
+      "judul": "Tagihan Lunas",
+      "mulai": 86.595
+    }
   ],
   "kalimat": [
-    { "teks": "Tagihan DP sudah muncul? Yuk bayar sampai lunas.", "sorot": "Tagihan DP", "mulai": 0, "selesai": 3.4 },
-    { "teks": "Caranya cuma beberapa klik, kok.", "mulai": 3.4, "selesai": 6 },
-    { "teks": "Buka menu Tagihan, lalu klik tagihan DP-mu.", "sorot": "Tagihan", "mulai": 6, "selesai": 9.6 },
-    { "teks": "Ini rinciannya: tiga pcs, totalnya Rp90.000.", "sorot": "Rp90.000", "mulai": 10.5, "selesai": 14.2 },
-    { "teks": "Siap bayar? Klik Bayar Sekarang.", "sorot": "Bayar Sekarang", "mulai": 15, "selesai": 17.8 },
-    { "teks": "Di halaman pembayaran, pilih rekening tujuan dulu.", "sorot": "rekening tujuan", "mulai": 19, "selesai": 22.6 },
-    { "teks": "Nomor rekening toko langsung tampil di bawahnya.", "sorot": "Nomor rekening", "mulai": 23.5, "selesai": 27 },
-    { "teks": "Jumlah Nominal sudah terisi sisa tagihanmu.", "sorot": "Jumlah Nominal", "mulai": 28, "selesai": 31.2 },
-    { "teks": "Mau bayar sebagian dulu? Ubah saja nominalnya.", "sorot": "sebagian", "mulai": 32, "selesai": 35.4 },
-    { "teks": "Klik Salin Nomor Rekening, lalu Salin Nominal.", "sorot": "Salin Nominal", "mulai": 37, "selesai": 40.6 },
-    { "teks": "Sudah tersalin. Sekarang transfer dari m-Banking kamu.", "sorot": "m-Banking", "mulai": 42, "selesai": 45.8 },
-    { "teks": "Pastikan nominalnya sama persis, ya.", "sorot": "sama persis", "mulai": 46.5, "selesai": 49.2 },
-    { "teks": "Sudah transfer? Upload foto bukti transfernya di sini.", "sorot": "bukti transfer", "mulai": 51, "selesai": 55 },
-    { "teks": "Terakhir, klik Saya Sudah Transfer.", "sorot": "Saya Sudah Transfer", "mulai": 57, "selesai": 59.8 },
-    { "teks": "Chat WhatsApp ke admin terbuka. Kirim saja pesannya.", "sorot": "WhatsApp", "mulai": 61, "selesai": 65 },
-    { "teks": "Statusnya sekarang Menunggu Verifikasi.", "sorot": "Menunggu Verifikasi", "mulai": 66, "selesai": 68.8 },
-    { "teks": "Artinya admin sedang mengecek transfermu.", "mulai": 69.5, "selesai": 72.4 },
-    { "teks": "Nanti, begitu admin konfirmasi, tagihanmu jadi Lunas.", "sorot": "Lunas", "mulai": 80, "selesai": 83.8 },
-    { "teks": "Kamu juga dapat notifikasinya.", "mulai": 84.5, "selesai": 86.8 },
-    { "teks": "Ingat tiga hal: salin nominal, upload bukti, klik Saya Sudah Transfer.", "sorot": "Saya Sudah Transfer", "mulai": 100, "selesai": 105.5 },
-    { "teks": "Sampai ketemu di video berikutnya!", "mulai": 106, "selesai": 108.5 }
+    {
+      "teks": "Tagihan DP sudah muncul? Yuk bayar sampai lunas.",
+      "sorot": "Tagihan DP",
+      "mulai": 12.25,
+      "selesai": 15.54,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/01-gabung.mp3",
+      "narasiDari": "[warmly] Tagihan d.p. sudah muncul? [cheerfully] Yuk bayar sampai lunas. Caranya cuma beberapa klik, kok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiGabung": true
+    },
+    {
+      "teks": "Caranya cuma beberapa klik, kok.",
+      "mulai": 15.54,
+      "selesai": 17.99
+    },
+    {
+      "teks": "Buka menu Tagihan, lalu klik tagihan DP-mu.",
+      "sorot": "Tagihan",
+      "mulai": 18.14,
+      "selesai": 21.954,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/03.mp3",
+      "narasiDari": "[cheerfully] Buka menu Tagihan, lalu klik tagihan d.p.-mu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ini rinciannya: tiga pcs, totalnya Rp90.000.",
+      "sorot": "Rp90.000",
+      "mulai": 25.679,
+      "selesai": 30.369,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/04.mp3",
+      "narasiDari": "[friendly] Ini rinciannya: tiga pis, totalnya sembilan puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Siap bayar? Klik Bayar Sekarang.",
+      "sorot": "Bayar Sekarang",
+      "mulai": 31.829,
+      "selesai": 34.669,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/05.mp3",
+      "narasiDari": "[cheerfully] Siap bayar? Klik Bayar Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Di halaman pembayaran, pilih rekening tujuan dulu.",
+      "sorot": "rekening tujuan",
+      "mulai": 36.36,
+      "selesai": 39.69,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/06.mp3",
+      "narasiDari": "[friendly] Di halaman pembayaran, pilih rekening tujuan dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Nomor rekening toko langsung tampil di bawahnya.",
+      "sorot": "Nomor rekening",
+      "mulai": 40.245,
+      "selesai": 43.265,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/07.mp3",
+      "narasiDari": "[friendly] Nomor rekening toko langsung tampil di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Jumlah Nominal sudah terisi sisa tagihanmu.",
+      "sorot": "Jumlah Nominal",
+      "mulai": 44.955,
+      "selesai": 47.945,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/08-gabung.mp3",
+      "narasiDari": "[friendly] Jumlah Nominal sudah terisi sisa tagihanmu. [warmly] Mau bayar sebagian dulu? Ubah saja nominalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiGabung": true
+    },
+    {
+      "teks": "Mau bayar sebagian dulu? Ubah saja nominalnya.",
+      "sorot": "sebagian",
+      "mulai": 47.945,
+      "selesai": 51.395
+    },
+    {
+      "teks": "Klik Salin Nomor Rekening, lalu Salin Nominal.",
+      "sorot": "Salin Nominal",
+      "mulai": 53.295,
+      "selesai": 56.951,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/10.mp3",
+      "narasiDari": "[cheerfully] Klik Salin Nomor Rekening, lalu Salin Nominal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sudah tersalin. Sekarang transfer dari m-Banking kamu.",
+      "sorot": "m-Banking",
+      "mulai": 58.875,
+      "selesai": 62.795,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/11-gabung.mp3",
+      "narasiDari": "[cheerfully] Sudah tersalin. Sekarang transfer dari em-banking kamu. [warmly] Pastikan nominalnya sama persis, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiGabung": true
+    },
+    {
+      "teks": "Pastikan nominalnya sama persis, ya.",
+      "sorot": "sama persis",
+      "mulai": 62.795,
+      "selesai": 65.655
+    },
+    {
+      "teks": "Sudah transfer? Upload foto bukti transfernya di sini.",
+      "sorot": "bukti transfer",
+      "mulai": 67.315,
+      "selesai": 70.965,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/13.mp3",
+      "narasiDari": "[friendly] Sudah transfer? Upload foto bukti transfernya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Terakhir, klik Saya Sudah Transfer.",
+      "sorot": "Saya Sudah Transfer",
+      "mulai": 71.511,
+      "selesai": 74.611,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/14.mp3",
+      "narasiDari": "[cheerfully] Terakhir, klik Saya Sudah Transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Chat WhatsApp ke admin terbuka. Kirim saja pesannya.",
+      "sorot": "WhatsApp",
+      "mulai": 75.397,
+      "selesai": 79.037,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/15.mp3",
+      "narasiDari": "[friendly] Chat WhatsApp ke admin terbuka. Kirim saja pesannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Statusnya sekarang Menunggu Verifikasi.",
+      "sorot": "Menunggu Verifikasi",
+      "mulai": 79.197,
+      "selesai": 82.067,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/16-gabung.mp3",
+      "narasiDari": "[cheerfully] Statusnya sekarang Menunggu Verifikasi. [warmly] Artinya admin sedang mengecek transfermu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiGabung": true
+    },
+    {
+      "teks": "Artinya admin sedang mengecek transfermu.",
+      "mulai": 82.067,
+      "selesai": 85.327
+    },
+    {
+      "teks": "Nanti, begitu admin konfirmasi, tagihanmu jadi Lunas.",
+      "sorot": "Lunas",
+      "mulai": 86.716,
+      "selesai": 90.666,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/18-gabung.mp3",
+      "narasiDari": "[cheerfully] Nanti, begitu admin konfirmasi, tagihanmu jadi Lunas! [friendly] Kamu juga dapat notifikasinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiGabung": true
+    },
+    {
+      "teks": "Kamu juga dapat notifikasinya.",
+      "mulai": 90.666,
+      "selesai": 93.156
+    },
+    {
+      "teks": "Ingat tiga hal: salin nominal, upload bukti, klik Saya Sudah Transfer.",
+      "sorot": "Saya Sudah Transfer",
+      "mulai": 93.707,
+      "selesai": 98.687,
+      "narasi": "suara/tutorial/02-bayar-tagihan-dp/20-gabung.mp3",
+      "narasiDari": "[warmly] Ingat tiga hal: salin nominal, upload bukti, klik Saya Sudah Transfer. [cheerfully] Sampai ketemu di video berikutnya! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiGabung": true
+    },
+    {
+      "teks": "Sampai ketemu di video berikutnya!",
+      "mulai": 98.687,
+      "selesai": 101.347
+    }
   ],
-  "ringkasan": ["Salin nominal persis", "Upload bukti transfer", "Klik Saya Sudah Transfer"],
+  "ringkasan": [
+    "Salin nominal persis",
+    "Upload bukti transfer",
+    "Klik Saya Sudah Transfer"
+  ],
   "caption": {
     "pembuka": "Tagihan DP sudah muncul? Begini cara bayarnya lewat transfer sampai lunas:",
-    "tagar": ["#tutorialbelanja", "#preorder", "#carabayar"]
+    "tagar": [
+      "#tutorialbelanja",
+      "#preorder",
+      "#carabayar"
+    ]
   }
 }
