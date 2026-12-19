@@ -52,6 +52,8 @@ const BUANG = {
  *   w300 h30, t 8,5–20,45 dtk);
  * - kotak "Menunggu Verifikasi" = kartu TAGIHAN TOP-UP (15,123,357,186); "Semua" = chip sesudah ringkasan dimuat
  *   (307,330,62,36); "Lunas pakai saldo" mulai 103,4 dtk (kartu DP Lunas baru tampil ±102,7; kotak muncul ±0,6 dtk sebelum t), lama 1,3.
+ * - pratinjau 2: layar kosong sebelum kartu DP Lunas tampil diganti bingkai termuat (overlay 100,35–102,7 dtk),
+ *   kotak "Lunas pakai saldo" jadi 100,95 dtk lama 3; overlay Beranda dimajukan ke 168,45 ("Memuat…").
  * - pratinjau 1: Beranda/Saldo yang masih memuat di akhir diganti bingkai yang sudah termuat (overlay still
  *   168,75–170,75 dan 171,5–173,05 dtk).
  */
