@@ -4,7 +4,8 @@
  *
  *   ADMIN_EMAIL=… ADMIN_PASS=… node scripts/rekam/04-isi-saldo-bayar-sekaligus.cjs --bagian=1 [--rehearse]
  *   (admin toko contoh memverifikasi top-up)                      → --bagian=2 [--rehearse]
- *   (admin mengonfirmasi porsi transfer kombinasi)                → --bagian=3
+ *   node … --bagian=3   (Kombinasi: Tagihan Tunik › Bayar Sekarang › … › Bayar dengan Kombinasi)
+ *   (admin mengonfirmasi porsi transfer kombinasi)                → --bagian=4
  *   node scripts/rekam/04-isi-saldo-bayar-sekaligus.cjs --gabung
  *
  * Bagian 1: Beranda › strip saldo › Saldo › Top-up Saldo › Rp 500.000 › BCA › Salin Nominal › kode unik › bukti ›
@@ -35,10 +36,23 @@ const BAGIAN = Number((arg('bagian') || '--bagian=1').split('=')[1]);
 const VIEW = { width: 390, height: 844 };
 /** Diisi sesudah rekaman diukur (lihat skrip ep3 untuk arti masing-masing). */
 const MENDAHULUI = {};
-const PINDAH = {};
+const PINDAH = {
+  // Banner "Saldo terpakai" tergulir ke luar layar (y=-3): sorot bagian "DP Lunas" + daftar yang tinggal Tunik.
+  2: { ketukan: { 'Lunas pakai saldo': { t: 70.2, x: 18, y: 525, w: 354, h: 129, lama: 3 } } },
+};
 const TAMBAH = {};
 const TAHAN = {};
-const BUANG = {};
+const BUANG = {
+  1: [[0, 15.6]], // Beranda masih memuat sebelum kalimat pertama
+  2: [[83.2, 1e9]], // sesudah "Tenang, …": Kombinasi direkam ulang di bagian 3
+};
+/**
+ * Koreksi sesudah gabung + hapus-jeda + rapatkan (19 Des, dilakukan sekali di public/rekaman/<id>.{mp4,json}):
+ * - catatan admin "Rapikan data demo video" di Riwayat Saldo bagian 1 ditutup kotak putih (drawbox x150 y1034/1230
+ *   w300 h30, t 8,5–20,45 dtk);
+ * - kotak "Menunggu Verifikasi" = kartu TAGIHAN TOP-UP (15,123,357,186); "Semua" = chip sesudah ringkasan dimuat
+ *   (307,330,62,36).
+ */
 const NAV_BAWAH = 72; // tinggi menu bawah (px CSS): elemen digulir ke tengah area di atasnya
 /** Toko menolak bukti transfer yang sama dipakai dua kali: tiap pemakaian dapat salinan bergeser sendiri. */
 function buktiBaru(nama, geser) {
@@ -208,7 +222,7 @@ const rp = (s) => Number(String(s).replace(/[^0-9]/g, ''));
       await kalimat('Setelah dicek, kamu dapat notifikasi.', false);
       await ketuk(page.locator('a[href="/notifications"]:visible').first(), 'Lonceng notifikasi', { gulir: false, tunggu: 2200 });
       await page.waitForLoadState('networkidle');
-      await sorot(page.locator('main button:visible').first(), 'Notifikasi top-up', 2.4, { gulir: false });
+      await sorot(page.locator('main button:visible').filter({ hasText: 'Top-up Disetujui' }).first(), 'Notifikasi top-up', 2.4, { gulir: false });
       await kalimat('Saldomu langsung bertambah.', false);
       await ketuk(page.locator('a[href="/"]:visible').last(), 'Beranda', { gulir: false, tunggu: 2000 });
       await page.waitForLoadState('networkidle');
@@ -258,6 +272,11 @@ const rp = (s) => Number(String(s).replace(/[^0-9]/g, ''));
       await kalimat('Masih ada satu tagihan lagi, tapi sisa saldomu kurang.', false);
       await sorot(page.getByText(/siap dibayar · saldo Rp/).first().locator('xpath=../..'), 'Sisa tagihan vs saldo', 3, { gulir: false });
       await kalimat('Tenang, bisa bayar sebagian pakai saldo, sisanya transfer.');
+    } else if (BAGIAN === 3) {
+      // Rekaman 19 Des: bagian 2 gagal sesudah Kombinasi (pemilih "METODE 1"); Pakai Saldo sudah terekam di b2,
+      // jadi Kombinasi direkam ulang sebagai bagian sendiri dari daftar Tagihan.
+      await page.goto(`${URL_TOKO}/tagihan`, { waitUntil: 'networkidle' });
+      await jeda(1500);
       await kalimat('Buka tagihannya, lalu klik Bayar Sekarang.', false);
       await ketuk(page.locator(`a[href="/orders/tagihan/${TUNIK}"]:visible`).first(), 'Tagihan #29580', { tunggu: 2500 });
       await page.waitForLoadState('networkidle');
@@ -272,7 +291,7 @@ const rp = (s) => Number(String(s).replace(/[^0-9]/g, ''));
       await kalimat('Klik Kombinasi.', false);
       await ketuk(tombolTeks(/^Kombinasi$/), 'Kombinasi', { tunggu: 1200 });
       await kalimat('Artinya kamu bayar pakai dua cara sekaligus.', false);
-      await sorot(page.getByText('METODE 1', { exact: true }).first().locator('xpath=..'), 'Dua baris metode', 2.4);
+      await sorot(page.getByText('Metode 1', { exact: true }).first().locator('xpath=../..'), 'Dua baris metode', 2.4);
       const metode = page.locator('select:visible');
       const nominal = page.getByPlaceholder('Nominal');
       await kalimat('Baris pertama pilih Saldo. Pakai semua sisa saldomu.', false);
@@ -304,12 +323,17 @@ const rp = (s) => Number(String(s).replace(/[^0-9]/g, ''));
       await ch2.setFiles(buktiBaru('kombinasi', 8));
       await jeda(2500);
       await kalimat('Klik Bayar dengan Kombinasi.', false);
+      if (REHEARSE) {
+        await kotak(tombol('Bayar dengan Kombinasi').last(), 'Bayar dengan Kombinasi', false);
+        console.log('Rehearse berhenti sebelum Bayar dengan Kombinasi.', page.url());
+        return;
+      }
       await ketuk(tombol('Bayar dengan Kombinasi').last(), 'Bayar dengan Kombinasi', { tunggu: 4000 });
       await page.getByText(/Kombinasi terkirim/).first().waitFor({ state: 'visible', timeout: 30000 }).catch(() => {});
       await kalimat('Potongan saldonya langsung tercatat.', false);
       await sorot(page.getByText(/Kombinasi terkirim/).first(), 'Kombinasi terkirim', 2.2, { gulir: false });
       await kalimat('Bagian transfernya dicek admin dulu.');
-    } else if (BAGIAN === 3) {
+    } else if (BAGIAN === 4) {
       // Sesudah admin mengonfirmasi porsi transfer.
       await page.goto(`${URL_TOKO}/orders/tagihan/${TUNIK}`, { waitUntil: 'networkidle' });
       await jeda(1500);
@@ -319,11 +343,16 @@ const rp = (s) => Number(String(s).replace(/[^0-9]/g, ''));
       await kalimat('Mau lihat pemakaian saldomu? Buka lagi halaman Saldo.', false);
       await ketuk(page.locator('a[href="/"]:visible').last(), 'Beranda', { gulir: false, tunggu: 2000 });
       await page.waitForLoadState('networkidle');
+      await page.getByText('Saldo · Halo, Rima', { exact: false }).first().waitFor({ state: 'visible', timeout: 30000 });
+      await jeda(800);
       await ketuk(page.getByText('Saldo · Halo, Rima', { exact: false }).first().locator('xpath=ancestor::a[1]'), 'Lihat saldo', { gulir: false, tunggu: 2200 });
       await page.waitForLoadState('networkidle');
       await kalimat('Semua keluar-masuk saldo tercatat di riwayat.', false);
-      await sorot(page.getByText('Riwayat Saldo', { exact: true }).first().locator('xpath=..'), 'Riwayat Saldo', 3.4);
-      await jeda(1500);
+      await page.getByText('Bayar Tagihan Barang #29580').first().waitFor({ state: 'visible', timeout: 30000 });
+      // Empat baris terbaru saja; catatan lama "Rapikan data demo video" di bawah tak boleh tersorot.
+      await sorot([page.getByText('Riwayat Saldo', { exact: true }).first(), page.getByText('Lihat pengiriman →').first()], 'Riwayat Saldo', 3.4, { gulir: false });
+      await kalimat('Ringkasnya: isi saldo, centang tagihan, lalu Pakai Saldo atau Kombinasi.');
+      await jeda(800);
     } else {
       throw new Error(`Bagian ${BAGIAN} belum ditulis: lihat dulu layarnya sesudah langkah admin.`);
     }
