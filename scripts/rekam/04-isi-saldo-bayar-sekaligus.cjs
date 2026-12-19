@@ -51,7 +51,9 @@ const BUANG = {
  * - catatan admin "Rapikan data demo video" di Riwayat Saldo bagian 1 ditutup kotak putih (drawbox x150 y1034/1230
  *   w300 h30, t 8,5–20,45 dtk);
  * - kotak "Menunggu Verifikasi" = kartu TAGIHAN TOP-UP (15,123,357,186); "Semua" = chip sesudah ringkasan dimuat
- *   (307,330,62,36).
+ *   (307,330,62,36); "Lunas pakai saldo" mulai 103,4 dtk (kartu DP Lunas baru tampil ±102,7; kotak muncul ±0,6 dtk sebelum t), lama 1,3.
+ * - pratinjau 1: Beranda/Saldo yang masih memuat di akhir diganti bingkai yang sudah termuat (overlay still
+ *   168,75–170,75 dan 171,5–173,05 dtk).
  */
 const NAV_BAWAH = 72; // tinggi menu bawah (px CSS): elemen digulir ke tengah area di atasnya
 /** Toko menolak bukti transfer yang sama dipakai dua kali: tiap pemakaian dapat salinan bergeser sendiri. */
