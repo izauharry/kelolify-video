@@ -19,7 +19,7 @@
     },
     {
       "nomor": 2,
-      "judul": "Klik Top-up",
+      "judul": "Klik Top-up Saldo",
       "mulai": 18.386
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "nomor": 12,
-      "judul": "Cek Sisa setelah bayar",
+      "judul": "Cek Total kombinasi",
       "mulai": 122.414
     },
     {
@@ -83,239 +83,327 @@
       "teks": "Punya banyak tagihan? Bayar sekaligus pakai Saldo, yuk.",
       "mulai": 5.0,
       "selesai": 8.929,
-      "sorot": "Saldo"
+      "sorot": "Saldo",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/01.mp3",
+      "narasiDari": "[cheerfully] Punya banyak tagihan? Bayar sekaligus pakai Saldo, yuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Lihat strip saldo di Beranda? Klik, ya.",
       "mulai": 9.329,
-      "selesai": 12.114
+      "selesai": 12.114,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/02.mp3",
+      "narasiDari": "[cheerfully] Lihat strip saldo di Beranda? Klik, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Saldo itu dompetmu di toko ini.",
       "mulai": 12.514,
-      "selesai": 14.729
+      "selesai": 14.729,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/03.mp3",
+      "narasiDari": "[friendly] Saldo itu dompetmu di toko ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Uang refund juga otomatis masuk ke sini.",
       "mulai": 15.129,
-      "selesai": 17.986
+      "selesai": 17.986,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/04.mp3",
+      "narasiDari": "[friendly] Uang refund juga otomatis masuk ke sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Saldomu tinggal sedikit? Isi dulu lewat Top-up Saldo.",
       "mulai": 18.386,
       "selesai": 22.171,
-      "sorot": "Top-up Saldo"
+      "sorot": "Top-up Saldo",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/05.mp3",
+      "narasiDari": "[cheerfully] Saldomu tinggal sedikit? Isi dulu lewat Top-ap Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih nominalnya.",
       "mulai": 22.571,
-      "selesai": 24.371
+      "selesai": 24.371,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/06.mp3",
+      "narasiDari": "[friendly] Pilih nominalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Mau angka lain? Ketik sendiri juga bisa.",
       "mulai": 24.771,
-      "selesai": 27.629
+      "selesai": 27.629,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/07.mp3",
+      "narasiDari": "[cheerfully] Mau angka lain? Ketik sendiri juga bisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Lalu pilih rekening tujuan transfer.",
       "mulai": 28.029,
-      "selesai": 30.6
+      "selesai": 30.6,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/08.mp3",
+      "narasiDari": "[friendly] Lalu pilih rekening tujuan transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Salin Nominal, supaya angka transfermu pas.",
       "mulai": 31.0,
       "selesai": 34.429,
-      "sorot": "Salin Nominal"
+      "sorot": "Salin Nominal",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/09.mp3",
+      "narasiDari": "[friendly] Klik Salin Nominal, supaya angka transfermu pas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tiga angka terakhir itu kode unik.",
       "mulai": 34.829,
       "selesai": 37.257,
-      "sorot": "kode unik"
+      "sorot": "kode unik",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/10.mp3",
+      "narasiDari": "[friendly] Tiga angka terakhir itu kode unik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kode unik bikin transfermu gampang dikenali admin.",
       "mulai": 37.657,
-      "selesai": 41.229
+      "selesai": 41.229,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/11.mp3",
+      "narasiDari": "[friendly] Kode unik bikin transfermu gampang dikenali admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sudah transfer dari m-Banking? Klik Pilih foto, lalu pilih buktinya.",
       "mulai": 41.629,
       "selesai": 46.486,
-      "sorot": "Pilih foto"
+      "sorot": "Pilih foto",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/12.mp3",
+      "narasiDari": "[cheerfully] Sudah transfer dari em-banking? Klik Pilih foto, lalu pilih buktinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Terakhir, klik Top-up Sekarang.",
       "mulai": 46.886,
       "selesai": 49.1,
-      "sorot": "Top-up Sekarang"
+      "sorot": "Top-up Sekarang",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/13.mp3",
+      "narasiDari": "[friendly] Terakhir, klik Top-ap Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Statusnya Menunggu Verifikasi. Artinya admin lagi cek transfermu.",
       "mulai": 49.5,
       "selesai": 54.143,
-      "sorot": "Menunggu Verifikasi"
+      "sorot": "Menunggu Verifikasi",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/14.mp3",
+      "narasiDari": "[friendly] Statusnya Menunggu Verifikasi. Artinya admin lagi cek transfermu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Setelah dicek, kamu dapat notifikasi.",
       "mulai": 54.543,
-      "selesai": 57.186
+      "selesai": 57.186,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/15.mp3",
+      "narasiDari": "[friendly] Setelah dicek, kamu dapat notifikasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Saldomu langsung bertambah.",
       "mulai": 57.586,
-      "selesai": 59.514
+      "selesai": 59.514,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/16.mp3",
+      "narasiDari": "[friendly] Saldomu langsung bertambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Saldo sudah terisi. Sekarang buka menu Tagihan di bawah.",
       "mulai": 59.914,
       "selesai": 63.914,
-      "sorot": "Tagihan"
+      "sorot": "Tagihan",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/17.mp3",
+      "narasiDari": "[friendly] Saldo sudah terisi. Sekarang buka menu Tagihan di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih Semua, supaya tagihan barang, DP, dan ongkir tampil bareng.",
       "mulai": 64.314,
       "selesai": 68.957,
-      "sorot": "Semua"
+      "sorot": "Semua",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/18.mp3",
+      "narasiDari": "[friendly] Pilih Semua, supaya tagihan barang, d.p., dan ongkir tampil bareng. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Centang yang mau kamu bayar.",
       "mulai": 69.357,
-      "selesai": 71.357
+      "selesai": 71.357,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/19.mp3",
+      "narasiDari": "[friendly] Centang yang mau kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Beda jenis juga boleh sekaligus.",
       "mulai": 71.757,
-      "selesai": 74.043
+      "selesai": 74.043,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/20.mp3",
+      "narasiDari": "[friendly] Beda jenis juga boleh sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Jumlah yang harus dibayar langsung muncul di bawah.",
       "mulai": 74.443,
-      "selesai": 78.086
+      "selesai": 78.086,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/21.mp3",
+      "narasiDari": "[friendly] Jumlah yang harus dibayar langsung muncul di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Saldonya cukup? Klik Pakai Saldo.",
       "mulai": 78.486,
       "selesai": 80.843,
-      "sorot": "Pakai Saldo"
+      "sorot": "Pakai Saldo",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/22.mp3",
+      "narasiDari": "[cheerfully] Saldonya cukup? Klik Pakai Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Di sini kelihatan saldo yang terpakai.",
       "mulai": 81.243,
-      "selesai": 83.957
+      "selesai": 83.957,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/23.mp3",
+      "narasiDari": "[friendly] Di sini kelihatan saldo yang terpakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Juga tagihan mana saja yang jadi lunas.",
       "mulai": 84.357,
-      "selesai": 87.143
+      "selesai": 87.143,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/24.mp3",
+      "narasiDari": "[friendly] Juga tagihan mana saja yang jadi lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sudah pas? Klik tombol Bayar.",
       "mulai": 87.543,
       "selesai": 89.614,
-      "sorot": "Bayar"
+      "sorot": "Bayar",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/25.mp3",
+      "narasiDari": "[cheerfully] Sudah pas? Klik tombol Bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Langsung lunas! Tanpa perlu menunggu admin cek transfer.",
       "mulai": 90.014,
-      "selesai": 94.014
+      "selesai": 94.014,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/26.mp3",
+      "narasiDari": "[cheerfully] Langsung lunas! Tanpa perlu menunggu admin cek transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Masih ada satu tagihan lagi, tapi sisa saldomu kurang.",
       "mulai": 94.414,
-      "selesai": 98.271
+      "selesai": 98.271,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/27.mp3",
+      "narasiDari": "[friendly] Masih ada satu tagihan lagi, tapi sisa saldomu kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tenang, bisa bayar sebagian pakai saldo, sisanya transfer.",
       "mulai": 98.671,
-      "selesai": 102.814
+      "selesai": 102.814,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/28.mp3",
+      "narasiDari": "[warmly] Tenang, bisa bayar sebagian pakai saldo, sisanya transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Buka tagihannya, lalu klik Bayar Sekarang.",
       "mulai": 103.214,
       "selesai": 106.214,
-      "sorot": "Bayar Sekarang"
+      "sorot": "Bayar Sekarang",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/29.mp3",
+      "narasiDari": "[friendly] Buka tagihannya, lalu klik Bayar Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih Transfer / QRIS, lalu klik Lanjut Bayar.",
       "sorot": "Lanjut Bayar",
       "mulai": 106.614,
-      "selesai": 109.9
+      "selesai": 109.9,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/30.mp3",
+      "narasiDari": "[friendly] Pilih Transfer atau Kyuris, lalu klik Lanjut Bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Kombinasi.",
       "mulai": 110.3,
       "selesai": 112.1,
-      "sorot": "Kombinasi"
+      "sorot": "Kombinasi",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/31.mp3",
+      "narasiDari": "[friendly] Klik Kombinasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Artinya kamu bayar pakai dua cara sekaligus.",
       "mulai": 112.5,
-      "selesai": 115.643
+      "selesai": 115.643,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/32.mp3",
+      "narasiDari": "[friendly] Artinya kamu bayar pakai dua cara sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Baris pertama pilih Saldo. Pakai semua sisa saldomu.",
       "mulai": 116.043,
-      "selesai": 119.757
+      "selesai": 119.757,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/33.mp3",
+      "narasiDari": "[friendly] Baris pertama pilih Saldo. Pakai semua sisa saldomu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Baris kedua pilih rekening tujuan.",
       "mulai": 120.157,
-      "selesai": 122.586
+      "selesai": 122.586,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/34.mp3",
+      "narasiDari": "[friendly] Baris kedua pilih rekening tujuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Isi nominalnya dengan sisa yang belum terbayar.",
       "mulai": 122.986,
-      "selesai": 126.343
+      "selesai": 126.343,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/35.mp3",
+      "narasiDari": "[friendly] Isi nominalnya dengan sisa yang belum terbayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Cek Total kombinasi. Harus sama dengan sisa tagihan.",
       "mulai": 126.743,
       "selesai": 130.457,
-      "sorot": "Total kombinasi"
+      "sorot": "Total kombinasi",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/36.mp3",
+      "narasiDari": "[friendly] Cek Total kombinasi. Harus sama dengan sisa tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Transfer sisanya, lalu klik Bukti transfer metode ini.",
       "mulai": 130.857,
       "selesai": 134.714,
-      "sorot": "Bukti transfer metode ini"
+      "sorot": "Bukti transfer metode ini",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/37.mp3",
+      "narasiDari": "[friendly] Transfer sisanya, lalu klik Bukti transfer metode ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Bayar dengan Kombinasi.",
       "mulai": 135.114,
       "selesai": 137.114,
-      "sorot": "Bayar dengan Kombinasi"
+      "sorot": "Bayar dengan Kombinasi",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/38.mp3",
+      "narasiDari": "[friendly] Klik Bayar dengan Kombinasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Potongan saldonya langsung tercatat.",
       "mulai": 137.514,
-      "selesai": 140.086
+      "selesai": 140.086,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/39.mp3",
+      "narasiDari": "[friendly] Potongan saldonya langsung tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Bagian transfernya dicek admin dulu.",
       "mulai": 140.486,
-      "selesai": 143.057
+      "selesai": 143.057,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/40.mp3",
+      "narasiDari": "[warmly] Bagian transfernya dicek admin dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Setelah admin cek transfermu, tagihannya Lunas.",
       "mulai": 143.457,
       "selesai": 146.814,
-      "sorot": "Lunas"
+      "sorot": "Lunas",
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/41.mp3",
+      "narasiDari": "[friendly] Setelah admin cek transfermu, tagihannya Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Mau lihat pemakaian saldomu? Buka lagi halaman Saldo.",
       "mulai": 147.214,
-      "selesai": 151.0
+      "selesai": 151.0,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/42.mp3",
+      "narasiDari": "[cheerfully] Mau lihat pemakaian saldomu? Buka lagi halaman Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Semua keluar-masuk saldo tercatat di riwayat.",
       "mulai": 151.4,
-      "selesai": 154.614
+      "selesai": 154.614,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/43.mp3",
+      "narasiDari": "[friendly] Semua keluar-masuk saldo tercatat di riwayat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ringkasnya: isi saldo, centang tagihan, lalu Pakai Saldo atau Kombinasi.",
       "mulai": 155.014,
-      "selesai": 160.157
+      "selesai": 160.157,
+      "narasi": "suara/tutorial/04-isi-saldo-bayar-sekaligus/44.mp3",
+      "narasiDari": "[cheerfully] Ringkasnya: isi saldo, centang tagihan, lalu Pakai Saldo atau Kombinasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     }
   ],
   "ringkasan": [
