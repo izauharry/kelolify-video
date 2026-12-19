@@ -134,7 +134,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Sorot di dalam bingkai diam: `PINDAH` `{ t, lewat }`.
 5j. **Revisi pratinjau 3 ep3** (pemilik 18 Des): (a) **layar error/belum terisi** ("0 dari 4 item dipilih",
    "Pilih minimal satu item", "error", "gagal") tidak boleh tampil, sekejap pun: buang bingkainya (`BUANG`); cek-sop 4d
-   meng-OCR rekaman tiap 0,5 dtk (butuh tesseract, jalan di cloud). (b) **Kotak sorot pas dengan elemennya**: tepi
+   meng-OCR rekaman tiap 0,5 dtk (butuh tesseract + bahasa `ind`/paket tesseract-ocr-ind; tanpa itu cek-sop AWAS).
+   Termasuk "Memuat…", kerangka abu-abu, halaman kosong, dan ekor kotak klik di atas halaman baru (pelajaran ep4 19 Des):
+   ganti dengan bingkai termuat (overlay still, pola `scripts/rekam/04-koreksi-bingkai.sh`), lalu tinjau ulang tiap
+   0,05 dtk di sekitar setiap pindah halaman, karena OCR 0,5 dtk melewatkan kedipan pendek. (b) **Kotak sorot pas dengan elemennya**: tepi
    kotak tidak memotong teks dan elemennya benar-benar tampil di layar saat itu (bukan sudah tergulir keluar);
    cek-sop 4c memeriksa tepi kotak di bingkai rekaman. Kotak kartu = seluruh kartu, bukan mulai dari judulnya.
    (c) **Zoom in/out jarang**: kamera tidak lagi menjauh di sambungan bagian, satu kelompok satu perbesaran

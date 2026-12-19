@@ -48,11 +48,11 @@ const BUANG = {
 };
 /**
  * Koreksi sesudah gabung + hapus-jeda + rapatkan (19 Des, sekali di public/rekaman/<id>.{mp4,json}, dari salinan
- * sebelum koreksi): layar "Memuat…"/kosong diganti bingkai termuat (overlay still) di 9,22–12,6 (Saldo), 57,5–58,85
- * (Beranda sebelum Notifikasi), 62,85–63,45, 68,85–73,0 (Tagihan), 100,35–102,7 (DP Lunas), 118,35–118,75,
- * 168,45–170,75, 171,5–173,05 dtk; catatan admin "Rapikan data demo video" ditutup kotak putih (x150 y1034/1230
- * w300 h30, 9,22–20,45 dtk). Kotak: Menunggu Verifikasi = kartu TAGIHAN TOP-UP; Semua = chip posisi akhir;
- * Tagihan lunas = tiga baris + ringkasan; Lunas pakai saldo 101,45 dtk lama 2,5; Bukti transfer = seluruh tombol.
+ * sebelum koreksi): layar "Memuat…"/kosong/ekor kotak klik diganti bingkai termuat (overlay still) — daftar rentang
+ * dan perintahnya di scripts/rekam/04-koreksi-bingkai.sh; catatan admin "Rapikan data demo video" ditutup kotak
+ * putih (x150 y1034/1230 w300 h30, 9,38–20,45 dtk). Kotak: Menunggu Verifikasi = kartu TAGIHAN TOP-UP; Semua = chip
+ * posisi akhir; Tagihan lunas = tiga baris + ringkasan; Lunas pakai saldo 101,45 dtk lama 2,5; Bukti transfer =
+ * seluruh tombol.
  */
 const NAV_BAWAH = 72; // tinggi menu bawah (px CSS): elemen digulir ke tengah area di atasnya
 /** Toko menolak bukti transfer yang sama dipakai dua kali: tiap pemakaian dapat salinan bergeser sendiri. */
