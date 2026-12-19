@@ -160,15 +160,16 @@ const zoomKetukan = new Map();
   }
 }
 
-// 4d. Layar error/kosong-sementara di rekaman (pemilik 18 Des, pratinjau 3 ep3: "1:13 tampilan error"): OCR
+// 4d. Layar error/kosong-sementara/"Memuat…" (ep4 19 Des) di rekaman (pemilik 18 Des, pratinjau 3 ep3: "1:13 tampilan error"): OCR
 // bingkai tiap 0,5 dtk dalam potongan. Butuh tesseract (cloud); tanpa itu AWAS dan cek di cloud.
 {
   const mp4 = `public/rekaman/${id}.mp4`;
   let ada = false;
-  try { execFileSync("tesseract", ["--version"], { stdio: "ignore" }); ada = true; } catch {}
-  if (!ada) AWAS("tesseract tidak ada: cek layar error (4d) dilewati, jalankan cek-sop di cloud");
+  // Bahasa "ind" wajib: tanpa itu tesseract diam-diam tak membaca apa pun (19 Des, ep4: 4d sempat lolos kosong).
+  try { ada = /\bind\b/.test(execFileSync("tesseract", ["--list-langs"], { stdio: ["ignore", "pipe", "pipe"] }).toString()); } catch {}
+  if (!ada) AWAS("tesseract + bahasa ind (apt tesseract-ocr-ind) tidak ada: cek layar error (4d) dilewati, jalankan cek-sop di cloud");
   else if (existsSync(mp4)) {
-    const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|[0O] dari \d+ item dipilih)\b/i;
+    const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b/i;
     const dir = execFileSync("mktemp", ["-d"]).toString().trim();
     const a = Math.max(0, nas.potong.mulai), b = nas.potong.selesai;
     execFileSync("ffmpeg", ["-v", "error", "-ss", String(a), "-to", String(b), "-i", mp4, "-vf", "fps=2,format=gray", `${dir}/b%04d.png`]);
