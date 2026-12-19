@@ -47,15 +47,12 @@ const BUANG = {
   2: [[83.2, 1e9]], // sesudah "Tenang, …": Kombinasi direkam ulang di bagian 3
 };
 /**
- * Koreksi sesudah gabung + hapus-jeda + rapatkan (19 Des, dilakukan sekali di public/rekaman/<id>.{mp4,json}):
- * - catatan admin "Rapikan data demo video" di Riwayat Saldo bagian 1 ditutup kotak putih (drawbox x150 y1034/1230
- *   w300 h30, t 8,5–20,45 dtk);
- * - kotak "Menunggu Verifikasi" = kartu TAGIHAN TOP-UP (15,123,357,186); "Semua" = chip sesudah ringkasan dimuat
- *   (307,330,62,36); "Lunas pakai saldo" mulai 103,4 dtk (kartu DP Lunas baru tampil ±102,7; kotak muncul ±0,6 dtk sebelum t), lama 1,3.
- * - pratinjau 2: layar kosong sebelum kartu DP Lunas tampil diganti bingkai termuat (overlay 100,35–102,7 dtk),
- *   kotak "Lunas pakai saldo" jadi 100,95 dtk lama 3; overlay Beranda dimajukan ke 168,45 ("Memuat…").
- * - pratinjau 1: Beranda/Saldo yang masih memuat di akhir diganti bingkai yang sudah termuat (overlay still
- *   168,75–170,75 dan 171,5–173,05 dtk).
+ * Koreksi sesudah gabung + hapus-jeda + rapatkan (19 Des, sekali di public/rekaman/<id>.{mp4,json}, dari salinan
+ * sebelum koreksi): layar "Memuat…"/kosong diganti bingkai termuat (overlay still) di 9,45–12,6 (Saldo), 57,5–58,85
+ * (Beranda sebelum Notifikasi), 62,85–63,45, 68,85–73,0 (Tagihan), 100,35–102,7 (DP Lunas), 118,35–118,75,
+ * 168,45–170,75, 171,5–173,05 dtk; catatan admin "Rapikan data demo video" ditutup kotak putih (x150 y1034/1230
+ * w300 h30, 9,45–20,45 dtk). Kotak: Menunggu Verifikasi = kartu TAGIHAN TOP-UP; Semua = chip posisi akhir;
+ * Tagihan lunas = tiga baris + ringkasan; Lunas pakai saldo 101,45 dtk lama 2,5; Bukti transfer = seluruh tombol.
  */
 const NAV_BAWAH = 72; // tinggi menu bawah (px CSS): elemen digulir ke tengah area di atasnya
 /** Toko menolak bukti transfer yang sama dipakai dua kali: tiap pemakaian dapat salinan bergeser sendiri. */
