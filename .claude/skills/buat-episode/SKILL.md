@@ -152,6 +152,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5i. **Gaya bahasa tidak kaku** (pemilik 18 Des, ep3): semua kalimat lolos aturan "Jangan kaku" di §1. cek-sop
    GAGAL bila subtitle/ucapan memuat "halaman(nya) terbuka", tombol "mati"/"nyala", "terbit", kata berakhiran
    " pun", atau "Begitu" dipakai > 2 kali per episode. Sisanya dicek dengan membaca nyaring, lalu dilaporkan.
+5k. **Revisi naskah ep5** (pemilik 23 Des 2026, WIB): (a) jangan membandingkan dengan toko induk ("bukan nama toko ini");
+   cukup sebut milik pembelinya ("Di atas ada nama tokomu sendiri."). (b) Langkah menyiapkan Website Toko Saya wajib
+   menyebut isi **Nama Toko**, bukan hanya rekening. (c) Langkah yang sudah dibahas di episode lain cukup "seperti
+   biasanya", tidak diulang seolah baru. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
