@@ -137,7 +137,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    meng-OCR rekaman tiap 0,5 dtk (butuh tesseract + bahasa `ind`/paket tesseract-ocr-ind; tanpa itu cek-sop AWAS).
    Termasuk "Memuat…", kerangka abu-abu, halaman kosong, dan ekor kotak klik di atas halaman baru (pelajaran ep4 19 Des):
    ganti dengan bingkai termuat (overlay still, pola `scripts/rekam/04-koreksi-bingkai.sh`), lalu tinjau ulang tiap
-   0,05 dtk di sekitar setiap pindah halaman, karena OCR 0,5 dtk melewatkan kedipan pendek. (b) **Kotak sorot pas dengan elemennya**: tepi
+   0,05 dtk di sekitar setiap pindah halaman, karena OCR 0,5 dtk melewatkan kedipan pendek.
+   Tutup berdasarkan NOMOR bingkai, bukan detik (22 Des: tambalan berbasis detik meleset 3-6 bingkai, "Memuat" tetap
+   berkedip; pola `04-koreksi-bingkai-2.sh`). Daftar lama yang belum lunas sesudah klik Bayar juga dihitung kedipan. (b) **Kotak sorot pas dengan elemennya**: tepi
    kotak tidak memotong teks dan elemennya benar-benar tampil di layar saat itu (bukan sudah tergulir keluar);
    cek-sop 4c memeriksa tepi kotak di bingkai rekaman. Kotak kartu = seluruh kartu, bukan mulai dari judulnya.
    (c) **Zoom in/out jarang**: kamera tidak lagi menjauh di sambungan bagian, satu kelompok satu perbesaran
