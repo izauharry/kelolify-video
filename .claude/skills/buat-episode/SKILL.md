@@ -116,6 +116,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    (cek RMS per detik versi audio).
 5c. **Waktu narasi vs klik**: kalimat yang mengonfirmasi hasil klik ("Sudah masuk keranjang", "Perubahan
    tersimpan", "Berhasil masuk") mulai SESUDAH klik itu, bukan sebelumnya. Kurang ruang → `atempo` ≤ 1,10.
+   **Klik tidak boleh terlambat** (pemilik 22 Des, ep4 1:13: "animasinya terlambat"): kotak sorot muncul saat nama
+   tombol disebut dan kliknya ≤ 1,0 dtk sesudah nama itu selesai diucapkan, terutama bila namanya di AWAL kalimat
+   ("Pilih Semua, supaya …"). Isi `sorot` kalimat dengan nama tombolnya supaya cek-sop 4e bisa memeriksa. Perbaiki
+   dengan `scripts/geser-klik.mjs` (jeda diam dipindah ke sesudah klik; narasi dan durasi tetap).
 5d. **Tombol yang tergulir saat ditekan** (koordinat baru benar tepat saat tap): tandai ketukan `segera: true`
    di JSON rekaman dan samakan `t` dengan frame tombol berubah (cek YAVG area tombol dengan ffmpeg).
 5e. **Kotak sorot** (pelajaran ep2, 18 Des): kotak tidak boleh berada di bawah subtitle atau bar langkah

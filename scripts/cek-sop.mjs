@@ -92,6 +92,18 @@ for (const t of rek.ketukan) {
   if (!dibahas) AWAS(`klik "${t.label}" di ${komp(t.t)} dtk tanpa kalimat di dekatnya: perlu dijelaskan atau pakai ketuk {diam:true}`);
 }
 
+// 4e. Klik tidak terlambat dari narasinya (pemilik 22 Des, ep4 1:13: "animasinya terlambat"): tombol yang disebut
+// di kalimat (`sorot` = nama tombolnya) diklik paling lambat 1,0 dtk sesudah namanya selesai diucapkan. Saat
+// ucapan diperkirakan dari letak nama di kalimat (meleset ±0,1 dtk terhadap hening di audio ep4).
+for (const { k, akhir } of urut) {
+  if (!k.sorot || !k.teks.includes(k.sorot)) continue;
+  const lama = akhir - k.mulai;
+  const ucap = k.mulai + 0.1 + ((lama - 0.35) * (k.teks.indexOf(k.sorot) + k.sorot.length)) / k.teks.length;
+  const klik = rek.ketukan.find((t) => !t.sorot && t.t >= k.mulai - 0.2 && t.t <= akhir + 1.5 && t.label.toLowerCase().includes(k.sorot.toLowerCase()));
+  if (klik && klik.t - ucap > 1.0)
+    GAGAL(`${komp(klik.t)} dtk "${klik.label}": klik ${(klik.t - ucap).toFixed(1)} dtk sesudah namanya disebut (maks 1,0): majukan dengan geser-klik.mjs`);
+}
+
 // 4a. Kamera (pemilik 18 Des, pratinjau 3 ep3: "di akhir masih terlalu sering zoom in zoom out"). Meniru
 // kelompokKamera di rekaman.ts (konstanta dibaca dari kodenya): kamera menjauh hanya bila jeda
 // > JEDA_GABUNG_KAMERA (sambungan bagian tidak lagi); satu kelompok satu perbesaran (ZOOM_DASAR, mundur hanya untuk kotak lebar).
