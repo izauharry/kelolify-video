@@ -43,6 +43,9 @@ kuota ElevenLabs dan waktu render. Rincian komponen: `.claude/skills/kelolify-vi
   - **Tentukan dulu siapa yang menerima videonya** (pemilik 23 Des 2026, ep8): video untuk pembeli umum dikirim toko langsung
     ke pembelinya, jadi mulai dari cara ordernya. Jangan membuka dengan keadaan akun mereka ("belum punya akun?"), menjelaskan
     tombol yang tidak mereka pakai, atau kemungkinan di toko lain ("belum semua toko punya …").
+  - **Pembuka menyapa dulu, baru masuk ke cara** (pemilik 23 Des 2026, ep8: "tiba-tiba begini cara ordernya"): kalimat pertama
+    berisi sapaan + keadaan penonton + ajakan ("Halo! Sudah dapat link toko dari admin? Yuk, kita order bareng."), bukan
+    langsung "Begini caranya".
   - Penjelasan uang ditulis dari sisi pembeli ("Tagihanmu otomatis dipotong DP yang sudah kamu bayar.").
   `cek-sop.mjs` GAGAL pada pola kaku yang bisa dikenali mesin (lihat §7b butir 5i).
 - `node scripts/cek-naskah.mjs naskah/tutorial/<id>.json` sampai tanpa GAGAL.
