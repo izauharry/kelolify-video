@@ -1,6 +1,6 @@
 {
  "id": "11-dropship-shopee-tiktok",
- "status": "disetujui",
+ "status": "draf",
  "catatan": "Episode 11: dropship ke Shopee dan TikTok Shop. Diminta pemilik 23 Des 2026. Waktu masih perkiraan (huruf : 14,5). Fakta, batas akun seller, dan rencana rekam: naskah/T11-dropship-shopee-tiktok.md.",
  "label": "Tutorial belanja · Episode 11",
  "judul": "Jual di Shopee dan TikTok Shop",
@@ -9,7 +9,7 @@
  "rekaman": "rekaman/11-dropship-shopee-tiktok",
  "potong": {
   "mulai": 0,
-  "selesai": 210.622
+  "selesai": 239.412
  },
  "langkah": [
   {
@@ -44,8 +44,13 @@
   },
   {
    "nomor": 7,
-   "judul": "Kalau ada pesanan",
+   "judul": "Ganti alamat pickup",
    "mulai": 186.183
+  },
+  {
+   "nomor": 8,
+   "judul": "Kalau ada pesanan",
+   "mulai": 214.973
   }
  ],
  "kalimat": [
@@ -371,46 +376,82 @@
    "narasi": "suara/tutorial/11-dropship-shopee-tiktok/44.mp3"
   },
   {
-   "teks": "Nah, kalau ada pesanan masuk, order produknya di website toko.",
+   "teks": "Penting! Alamat pickup harus alamat toko supplier, bukan alamat rumahmu.",
    "mulai": 186.183,
-   "selesai": 190.467,
+   "selesai": 191.149,
+   "narasiDari": "[friendly] Penting! Alamat pik-ap harus alamat toko saplayer, bukan alamat rumahmu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+  },
+  {
+   "teks": "Kalau belum diganti, kurir bisa salah alamat saat jemput barang.",
+   "mulai": 191.499,
+   "selesai": 195.913,
+   "narasiDari": "[friendly] Kalau belum diganti, kurir bisa salah alamat saat jemput barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+  },
+  {
+   "teks": "Di Shopee, buka Pengaturan Pengiriman, lalu Pengaturan Alamat.",
+   "mulai": 196.263,
+   "selesai": 200.47,
+   "narasiDari": "[friendly] Di Syopi, buka Pengaturan Pengiriman, lalu Pengaturan Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+  },
+  {
+   "teks": "Klik Tambah Alamat Baru, isi alamat supplier, centang Jadikan Sebagai Alamat Toko.",
+   "mulai": 200.82,
+   "selesai": 206.475,
+   "narasiDari": "[friendly] Klik Tambah Alamat Baru, isi alamat saplayer, centang Jadikan Sebagai Alamat Toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+  },
+  {
+   "teks": "Di TikTok Shop, buka Logistik, pilih Gudang, lalu klik Ubah.",
+   "mulai": 206.825,
+   "selesai": 210.963,
+   "narasiDari": "[friendly] Di TikTok Shop, buka Logistik, pilih Gudang, lalu klik Ubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+  },
+  {
+   "teks": "Belum tahu alamatnya? Tanya admin toko dulu, ya.",
+   "mulai": 211.313,
+   "selesai": 214.623,
+   "narasiDari": "[friendly] Belum tahu alamatnya? Tanya admin toko dulu, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+  },
+  {
+   "teks": "Nah, kalau ada pesanan masuk, order produknya di website toko.",
+   "mulai": 214.973,
+   "selesai": 219.257,
    "narasiDari": "[friendly] Nah, kalau ada pesanan masuk, order produknya di website toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/11-dropship-shopee-tiktok/45.mp3"
   },
   {
    "teks": "Saat Request Kirim, centang Kirim sebagai dropship.",
-   "mulai": 190.817,
-   "selesai": 194.292,
+   "mulai": 219.607,
+   "selesai": 223.082,
    "sorot": "Kirim sebagai dropship",
    "narasiDari": "[friendly] Saat Rikwes Kirim, centang Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/11-dropship-shopee-tiktok/46.mp3"
   },
   {
    "teks": "Isi nama tokomu, jadi pengirimnya atas nama kamu.",
-   "mulai": 194.642,
-   "selesai": 198.429,
+   "mulai": 223.432,
+   "selesai": 227.219,
    "narasiDari": "[friendly] Isi nama tokomu, jadi pengirimnya atas nama kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/11-dropship-shopee-tiktok/47.mp3"
   },
   {
    "teks": "Lalu pilih Punya Resi Sendiri dan isi nomor resi pesanannya.",
-   "mulai": 198.779,
-   "selesai": 202.985,
+   "mulai": 227.569,
+   "selesai": 231.775,
    "sorot": "Punya Resi Sendiri",
    "narasiDari": "[friendly] Lalu pilih Punya Resi Sendiri dan isi nomor resi pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/11-dropship-shopee-tiktok/48.mp3"
   },
   {
    "teks": "Toko yang kirim barangnya, kamu tinggal fokus jualan.",
-   "mulai": 203.335,
-   "selesai": 206.731,
+   "mulai": 232.125,
+   "selesai": 235.521,
    "narasiDari": "[friendly] Toko yang kirim barangnya, kamu tinggal fokus jualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/11-dropship-shopee-tiktok/49.mp3"
   },
   {
    "teks": "Gampang, kan? Selamat jualan!",
-   "mulai": 207.081,
-   "selesai": 209.772,
+   "mulai": 235.871,
+   "selesai": 238.562,
    "narasiDari": "[cheerfully] Gampang, kan? Selamat jualan! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/11-dropship-shopee-tiktok/50.mp3"
   }
@@ -419,10 +460,11 @@
  "ringkasan": [
   "Masukkan template, pilih produk, atur Markup",
   "Upload filenya di Seller Center",
+  "Alamat pickup = alamat toko supplier",
   "Rutin perbarui stok"
  ],
  "caption": {
-  "pembuka": "Jual produk toko di Shopee dan TikTok Shop tanpa isi produk satu-satu. Begini caranya:",
+  "pembuka": "Jual produk toko di Shopee dan TikTok Shop tanpa isi produk satu-satu. Begini caranya: Penting: ganti alamat pickup di Shopee dan TikTok Shop ke alamat toko supplier, supaya kurir tidak salah jemput.",
   "tagar": [
    "#dropship",
    "#jualandishopee",

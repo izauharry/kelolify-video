@@ -79,6 +79,10 @@ if (id >= "09") {
   for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
 }
 const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
+// Ep11 (pemilik 23 Des, SOP 5u): jualan lewat marketplace wajib mengingatkan alamat pickup = alamat toko supplier.
+const subtitleSemua = nas.kalimat.map((k) => k.teks).join(" ");
+if (/seller cent(er|re)/i.test(subtitleSemua) && !/alamat pickup/i.test(subtitleSemua))
+  GAGAL('naskah menyebut Seller Center tanpa peringatan "alamat pickup" (SOP 5u)');
 if (nBegitu > 2) GAGAL(`"Begitu …" dipakai ${nBegitu} kali (maks 2): ganti dengan "Setelah …"/"Kalau …"`);
 
 // 2. Narasi tidak tumpang tindih, muat dalam potongan, dan sela antar narasi rapat/nyambung.

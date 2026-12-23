@@ -1,6 +1,6 @@
 # T11 · Jual di Shopee dan TikTok Shop (serial tutorial pembeli)
 
-- **Status:** naskah disetujui pemilik 23 Des 2026 20.34 WIB ("lanjut"). Suara Laras 50 kalimat dibuat (flow ElevenLabs `Tq0zeiPJF70YZzxRaFzs`, jangan dibuat ulang), menunggu ACC suara. Rekaman dan render belum. Data episode: `naskah/tutorial/11-dropship-shopee-tiktok.json`.
+- **Status:** naskah disetujui pemilik 23 Des 2026 20.34 WIB ("lanjut"). Suara Laras 50 kalimat dibuat (flow ElevenLabs `Tq0zeiPJF70YZzxRaFzs`, jangan dibuat ulang), menunggu ACC suara. Revisi pemilik 20.48 WIB: tambah 6 kalimat alamat pickup (45–50, langkah 7), menunggu ACC teks, suaranya belum dibuat. Rekaman dan render belum. Data episode: `naskah/tutorial/11-dropship-shopee-tiktok.json`.
 - **Topik diminta pemilik 23 Des 2026.** Penerima video: mitra toko yang punya toko Shopee atau TikTok Shop.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat; 5t khusus akun seller).
 
@@ -18,6 +18,8 @@ Seller Center dilihat langsung 23 Des 2026 (hanya membuka halaman dan menu):
   Pilih File). Mass Update (Template: Informasi Penjualan, tombol Buat). Belum Ditampilkan › Draf: Ubah, Tampilkan.
 - TikTok Shop: Kelola produk › Tindakan sekaligus › Unggah sekaligus (Langkah 1 Unduh templat: platform, kategori, brand; Langkah 2
   Unggah spreadsheet). Kelola stok › Tambah stok sekaligus › Unduh semua SKU, lalu Langkah 2 unggah daftar yang sudah diedit.
+- Alamat pickup Shopee: Pengaturan Pengiriman › Pengaturan Alamat › Tambah Alamat Baru, centang "Jadikan Sebagai Alamat Toko" (ada juga
+  "Pilih sebagai Alamat Pengembalian"). TikTok Shop: Logistik › Gudang › Semua gudang pick-up › Ubah. Alamat dan nomor asli wajib ditutup.
 - Petunjuk di aplikasi Kelolify menulis "Batch Upload" dan tab "Upload"; di layar aslinya "Unggah sekaligus" dan "Upload File".
 
 ## Belum terbukti, dicek saat rekam
@@ -32,4 +34,4 @@ Seller Center dilihat langsung 23 Des 2026 (hanya membuka halaman dan menu):
 - Bagian pesanan berhenti sebelum Request Kirim terkirim.
 
 ## Teks WA pengantar
-Halo Kak, ini cara jual produk kami di Shopee dan TikTok Shop. Kalau menu Dropship belum ada di Akun Saya, kabari admin ya.
+Halo Kak, ini cara jual produk kami di Shopee dan TikTok Shop. Kalau menu Dropship belum ada di Akun Saya, kabari admin ya. Penting: alamat pickup di Shopee dan TikTok Shop harus alamat toko kami, supaya kurir tidak salah jemput. Belum punya alamatnya? Tanya admin.
