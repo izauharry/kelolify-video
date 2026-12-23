@@ -24,6 +24,8 @@ export type DataEpisode = {
   langkah: Langkah[];
   kalimat: Kalimat[];
   ringkasan: string[];
+  /** Salam di layar penutup; bawaan "Selamat belanja!". Harus sama dengan salam di narasi terakhir. */
+  salam?: string;
   caption: { pembuka: string; tagar: string[] };
 };
 
