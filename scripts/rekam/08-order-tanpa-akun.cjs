@@ -56,6 +56,7 @@ async function utama() {
   const simpanan = fs.existsSync(PESAN) ? JSON.parse(fs.readFileSync(PESAN, 'utf8')) : {};
   const browser = await chromium.launch({ args: ['--force-device-scale-factor=2'] });
   const context = await browser.newContext({
+    timezoneId: "Asia/Jakarta", // tanpa ini jam di layar ikut UTC
     viewport: VIEW, deviceScaleFactor: 2, isMobile: true, hasTouch: true, permissions: ['clipboard-read', 'clipboard-write'],
     recordVideo: { dir: KELUAR, size: { width: 780, height: 1688 } },
   });

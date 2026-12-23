@@ -18,7 +18,9 @@ for d in $DAFTAR; do
   lalu="v$n"
 done
 ffmpeg -v error -y "${masuk[@]}" -filter_complex "${saring%;}" -map "[$lalu]" -r 30 -c:v libx264 -preset veryfast -crf 17 -pix_fmt yuv420p "$R.baru.mp4"
-mv "$R.baru.mp4" "$R"
+# Jam UTC di layar (13.06) jadi WIB (20.06).
+python3 scripts/rekam/08-koreksi-jam.py "$R.baru.mp4" "$R"
+rm "$R.baru.mp4"
 # Kotak sorot dipaskan: tidak menyentuh tulisan "Kode pesanan", dan kotak Alamat/Barang hilang sebelum kotak berikutnya muncul.
 node -e '
 const f="public/rekaman/08-order-tanpa-akun.json",fs=require("fs"),d=JSON.parse(fs.readFileSync(f));

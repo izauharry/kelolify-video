@@ -36,7 +36,8 @@ export const KartuJudul: React.FC<{
         <div
           style={{
             ...gayaJudulTutorial,
-            fontSize: 112,
+            // Bagian yang disorot tidak membungkus: di atas 17 huruf dikecilkan supaya tetap di zona aman kanan (ep8).
+            fontSize: (sorot?.length ?? 0) > 17 ? 102 : 112,
             color: teksHero.judul,
             // Frame 0 sudah berisi teks (kesan pertama di feed): judul tidak memudar masuk, hanya bergeser.
             transform: `translateY(${(1 - kJudul) * 40}px)`,
