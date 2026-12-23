@@ -157,6 +157,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    menyebut isi **Nama Toko**, bukan hanya rekening. (c) Langkah yang sudah dibahas di episode lain cukup "seperti
    biasanya", tidak diulang seolah baru. (d) Sebelum suara dibuat, baca seluruh naskah berurutan: pindah adegan/orang harus ada
    sambungannya ("Misalnya, Bu Sinta buka link itu dari HP-nya."), dan jangan membuka banyak kalimat dengan "Mau …?". Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+5l. **Rekam dengan jadwal narasi** (cara ep5, 23 Des 2026): contoh `scripts/rekam/05-website-toko-saya.cjs`. Klik dijadwalkan ke
+   waktu kata ElevenLabs (`05-waktu-kata.json`), layar memuat dibuang dari jam video (`muat`), jam disamakan lewat kilat
+   magenta; `hapus-jeda`/`rapatkan-narasi`/`geser-klik` tidak perlu. Sesudah `--gabung`: potret tiap 2 bingkai sesudah
+   setiap klik, tutup skeleton/isian kosong/"Memeriksa harga"/keranjang kosong lewat `05-koreksi-bingkai.sh`.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
