@@ -12,12 +12,14 @@
     .replace(/UJI [^”]*(?:pending|topup)[^”]*/gi, 'Titip saldo untuk belanja')
     .replace(/a\.n\. UJI[^·\n]*/g, 'a.n. Toko Contoh')
     .replace(/UJI (?:[A-Z0-9]+ )*?(BRI|BCA|BNI|Mandiri)(?: \d{5,})/g, '$1 1234567890')
+    .replace(/UJI (?:[A-Z0-9]+ )*?(BRI|BCA|BNI|BSI|Mandiri|QRIS)\b/g, '$1')
     .replace(/UJI (?:[A-Z0-9]+ )?(?:Brand|BRAND)\b/g, 'Zameera')
     .replace(/UJI DUP\d+[A-Z]? /g, '')
     .replace(/UJI((?: (?:[A-Z]+\d*[A-Z]?|\d+[A-Z]?)(?= |$))+)(?: ([A-Z][a-z]+)(?: ([A-Z][a-z]+)(?= |$))?)?/g, (_, kode, kata, ekor) => {
       const h = cincang(kode + (kata || ''));
+      if (!kata && /\/(payment-accounts|saldo-bank|dana-masuk)/.test(location.pathname)) return 'Toko Contoh';
       if (!kata || (BUKAN_NAMA.test(kata) && /\/(preorder|products)/.test(location.pathname))) return MODEL[h % MODEL.length];
-      if (BARANG.test(kata)) return ekor ? `${kata} ${ekor}` : kata;
+      if (BARANG.test(kata) || /\/(voucher|bundling|hadiah|diskon-grosir|promo|categories|loyalty)/.test(location.pathname)) return ekor ? `${kata} ${ekor}` : kata;
       return `${BUKAN_NAMA.test(kata) ? DEPAN[h % DEPAN.length] : kata} ${BELAKANG[(h >>> 4) % BELAKANG.length]}`;
     })
     .replace(/Jl\. Uji Coba No\. \d+[^·]*?\([^)]*\)/g, 'Jl. Melati No. 12')
@@ -26,6 +28,11 @@
     .replace(/Gamis Menyusul/g, 'Gamis Naura')
     .replace(/admin@kelolify\.com/g, 'admin@tokocontoh.id')
     .replace(/(?<![\d.#])0\d{9,15}(?!\d)/g, (n) => `08xx-xxxx-${n.slice(-4)}`)
+    .replace(/(?<![\d.#])62\d{9,13}(?!\d)/g, (n) => `628xx-xxxx-${n.slice(-4)}`)
+    .replace(/(?<![\d.,#])(?!12345)\d{7,16}(?!\d)/g, (n) => (/\/(payment-accounts|saldo-bank|dana-masuk|pengeluaran)/.test(location.pathname) ? `12345${String(cincang(n)).slice(-5).padStart(5, '0')}` : n))
+    .replace(/[\w.]+@mitrahub\.\w+/g, (e) => `${e.split('@')[0]}@tokocontoh.id`)
+    .replace(/\bMitrahub\b/g, 'Toko Contoh')
+    .replace(/Google sdk_\w+/g, 'HP Toko')
     .replace(/0\d{3}\*+(\d{4})/g, '08xx****$1');
   const sapu = (akar) => {
     if (!akar) return;
@@ -40,7 +47,7 @@
         for (let i = 0; i < 3 && p.parentElement; i++) { p = p.parentElement; const t = p.textContent.replace(/^\s*U/, '').trim(); if (t) { const a = ganti(t)[0]; if (a !== 'U') n.nodeValue = v.replace('U', a); break; } }
       }
     }
-    for (const e of akar.querySelectorAll?.('input,textarea') ?? []) if (/UJI|0899\d/.test(e.value)) e.value = ganti(e.value);
+    for (const e of akar.querySelectorAll?.('input,textarea') ?? []) if (/UJI|0899\d|admin@kelolify|08\d{8,}|mitrahub/i.test(e.value)) e.value = ganti(e.value);
   };
   window.__ganti = ganti;
   const pasang = () => { sapu(document.body); new MutationObserver(() => sapu(document.body)).observe(document.body, { childList: true, subtree: true, characterData: true }); };
