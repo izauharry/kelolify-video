@@ -36,6 +36,8 @@ const EJAAN_SALAH = [
   [/\bpe o\b|\bpe-o\b/i, 'PO harus "P,O"'],
   [/\bPO\b/, 'PO harus ditulis "P,O" di teks ucapan'],
   [/\bDP\b|\bdepe\b/i, 'DP harus "d.p."'],
+  // Ep1–4 dibuat sebelum pilihan ini.
+  ...(nas.id >= "05" ? [[/\bha-pe|\bHP\b/, 'HP harus ditulis "hapé" ("hapénya") di teks ucapan (pilihan pemilik 23 Des)']] : []),
   [/\bkeep\b|\bkiip\b/i, 'Keep harus ditulis "kip" di teks ucapan (pemilik 18 Des: "kiip"/"Keep" terdengar salah)'],
   [/\bpcs\b/i, 'pcs harus "pis"'],
 ];
@@ -237,6 +239,10 @@ if (/<Stabilo/.test(sub)) GAGAL("caption memakai sapuan stabilo kuning (dilarang
 const ep = readFileSync("src/video/tutorial/EpisodeTutorial.tsx", "utf8");
 if (!/saatNarasi=\{VOLUME_MUSIK_TUTORIAL\}/.test(ep)) GAGAL("musik latar tidak rata (saatNarasi harus = VOLUME_MUSIK_TUTORIAL)");
 if (!/potongLagu=/.test(ep)) GAGAL("musik latar diulang tanpa potongLagu: ada lubang hening di titik ulang");
+// Salam di narasi terakhir = salam di layar penutup (ep5, 23 Des 2026: suara "jualan", layar "belanja").
+const salamSuara = narasi.at(-1)?.teks.match(/Selamat \p{L}+/iu)?.[0].toLowerCase();
+const salamLayar = (nas.salam ?? "Selamat belanja!").toLowerCase();
+if (salamSuara && !salamLayar.startsWith(salamSuara)) GAGAL(`salam penutup beda: suara "${salamSuara}", layar "${salamLayar}"`);
 const render = readFileSync("scripts/render-tutorial.mjs", "utf8");
 if (/tanpa-narasi`\]\]/.test(render) || /Tutorial-\$\{ep\.id\}-tanpa-narasi`, `\$\{ep\.id\}-tanpa-narasi`\]/.test(render))
   GAGAL("render-tutorial merender versi tanpa narasi (SOP: satu versi bernarasi)");

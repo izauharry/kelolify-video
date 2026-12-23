@@ -1,0 +1,424 @@
+{
+  "id": "05-website-toko-saya",
+  "status": "disetujui",
+  "catatan": "Episode 5 serial tutorial pembeli: Website Toko Saya (isi nama toko dan rekening, bagikan link, Bagikan ke WA dengan stok terbaru, pesanan pelanggan lewat website, pesankan di toko). Topik dipilih pemilik 22 Des 2026; narasi dikoreksi pemilik dan kalimat pembuka dipilih 23 Des (rancangan: https://claude.ai/artifact/RNwXvtBtLvgDjg6DfVVVXU). Suara Laras di-ACC 23 Des. Direkam 23 Des (3 bagian: Rima, Bu Sinta tanpa akun, Rima); waktu dari public/rekaman/<id>.json. Hanya di rekaman: slug tima-6719 ditulis rima-6719 dan nomor WA akun demo ditulis 081234567890. Revisi pratinjau 1 (23 Des): bagian Bagikan ke WA dihapus (link-nya ke website toko), promosi produk lewat tombol Bagikan Katalog Saya; 45 kalimat, 12 langkah.",
+  "label": "Tutorial belanja · Episode 5",
+  "judul": "Kamu punya website toko sendiri",
+  "sorotJudul": "website toko",
+  "ilustrasi": null,
+  "rekaman": "rekaman/05-website-toko-saya",
+  "potong": {
+    "mulai": 0,
+    "selesai": 183.36
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Buka Website Toko Saya",
+      "mulai": 0.726
+    },
+    {
+      "nomor": 2,
+      "judul": "Edit Profil: isi Nama Toko",
+      "mulai": 14.24
+    },
+    {
+      "nomor": 3,
+      "judul": "Tambah Rekening",
+      "mulai": 27.48
+    },
+    {
+      "nomor": 4,
+      "judul": "Lihat Website Toko Saya",
+      "mulai": 40.33
+    },
+    {
+      "nomor": 5,
+      "judul": "Salin Link atau Bagikan",
+      "mulai": 52.659
+    },
+    {
+      "nomor": 6,
+      "judul": "Bagikan Katalog Saya",
+      "mulai": 61.439
+    },
+    {
+      "nomor": 7,
+      "judul": "Pelanggan pilih produk",
+      "mulai": 95.837
+    },
+    {
+      "nomor": 8,
+      "judul": "Cek Ongkir, Pesan via WhatsApp",
+      "mulai": 107.427
+    },
+    {
+      "nomor": 9,
+      "judul": "Pesanan masuk WhatsApp",
+      "mulai": 124.634
+    },
+    {
+      "nomor": 10,
+      "judul": "Klik Keep Produk",
+      "mulai": 133.272
+    },
+    {
+      "nomor": 11,
+      "judul": "Kirim sebagai dropship",
+      "mulai": 157.018
+    },
+    {
+      "nomor": 12,
+      "judul": "Statistik Website",
+      "mulai": 168.109
+    }
+  ],
+  "kalimat": [
+    {
+      "teks": "Sudah tahu belum? Kamu punya website toko sendiri di sini.",
+      "mulai": 0.726,
+      "selesai": 4.764,
+      "narasi": "suara/tutorial/05-website-toko-saya/01.mp3",
+      "narasiDari": "[cheerfully] Sudah tahu belum? Kamu punya website toko sendiri di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Akun Saya di menu bawah.",
+      "mulai": 4.866,
+      "selesai": 7.467,
+      "sorot": "Akun Saya",
+      "narasi": "suara/tutorial/05-website-toko-saya/02.mp3",
+      "narasiDari": "[friendly] Klik Akun Saya di menu bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Cari kartu Website Toko Saya.",
+      "mulai": 7.56,
+      "selesai": 10.318,
+      "sorot": "Website Toko Saya",
+      "narasi": "suara/tutorial/05-website-toko-saya/03.mp3",
+      "narasiDari": "[friendly] Cari kartu Website Toko Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Isinya katalog produk, siap kamu bagikan ke pelanggan.",
+      "mulai": 10.422,
+      "selesai": 14.146,
+      "narasi": "suara/tutorial/05-website-toko-saya/04.mp3",
+      "narasiDari": "[friendly] Isinya katalog produk, siap kamu bagikan ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sebelum dibagikan, lengkapi dulu datanya. Klik Edit Profil.",
+      "mulai": 14.24,
+      "selesai": 18.774,
+      "sorot": "Edit Profil",
+      "narasi": "suara/tutorial/05-website-toko-saya/05.mp3",
+      "narasiDari": "[friendly] Sebelum dibagikan, lengkapi dulu datanya. Klik Edit Profil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Jangan lupa isi nama tokomu.",
+      "mulai": 18.924,
+      "selesai": 21.603,
+      "narasi": "suara/tutorial/05-website-toko-saya/06.mp3",
+      "narasiDari": "[cheerfully] Jangan lupa isi nama tokomu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Nama ini yang nanti tampil di websitemu.",
+      "mulai": 21.703,
+      "selesai": 24.879,
+      "narasi": "suara/tutorial/05-website-toko-saya/07.mp3",
+      "narasiDari": "[friendly] Nama ini yang nanti tampil di websitemu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lalu klik Simpan Perubahan.",
+      "mulai": 24.979,
+      "selesai": 27.345,
+      "sorot": "Simpan Perubahan",
+      "narasi": "suara/tutorial/05-website-toko-saya/08.mp3",
+      "narasiDari": "[friendly] Lalu klik Simpan Perubahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Di bawahnya ada Rekening Pembayaran. Klik Tambah Rekening.",
+      "mulai": 27.48,
+      "selesai": 31.701,
+      "sorot": "Tambah Rekening",
+      "narasi": "suara/tutorial/05-website-toko-saya/09.mp3",
+      "narasiDari": "[friendly] Di bawahnya ada Rekening Pembayaran. Klik Tambah Rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Isi nama bank, nomor rekening, dan nama pemiliknya.",
+      "mulai": 31.789,
+      "selesai": 35.592,
+      "narasi": "suara/tutorial/05-website-toko-saya/10.mp3",
+      "narasiDari": "[friendly] Isi nama bank, nomor rekening, dan nama pemiliknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Simpan Rekening. Nomornya tampil waktu pelangganmu order.",
+      "mulai": 35.706,
+      "selesai": 40.24,
+      "sorot": "Simpan Rekening",
+      "narasi": "suara/tutorial/05-website-toko-saya/11.mp3",
+      "narasiDari": "[friendly] Klik Simpan Rekening. Nomornya tampil waktu pelangganmu order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sekarang kita intip hasilnya. Klik Lihat Website Toko Saya.",
+      "mulai": 40.33,
+      "selesai": 44.786,
+      "sorot": "Lihat Website Toko Saya",
+      "narasi": "suara/tutorial/05-website-toko-saya/12.mp3",
+      "narasiDari": "[cheerfully] Sekarang kita intip hasilnya. Klik Lihat Website Toko Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Di atas ada nama tokomu sendiri.",
+      "mulai": 44.904,
+      "selesai": 47.583,
+      "narasi": "suara/tutorial/05-website-toko-saya/13.mp3",
+      "narasiDari": "[friendly] Di atas ada nama tokomu sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Yang tampil harga normal. Harga khususmu cuma kamu yang lihat.",
+      "mulai": 47.69,
+      "selesai": 52.538,
+      "narasi": "suara/tutorial/05-website-toko-saya/14.mp3",
+      "narasiDari": "[friendly] Yang tampil harga normal. Harga khususmu cuma kamu yang lihat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Mau pasang di bio Instagram? Klik Salin Link.",
+      "mulai": 52.659,
+      "selesai": 55.991,
+      "sorot": "Salin Link",
+      "narasi": "suara/tutorial/05-website-toko-saya/15.mp3",
+      "narasiDari": "[friendly] Mau pasang di bio Instagram? Klik Salin Link. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Mau kirim lewat WhatsApp? Klik Bagikan, lalu pilih kontaknya.",
+      "mulai": 56.104,
+      "selesai": 60.56,
+      "sorot": "Bagikan",
+      "narasi": "suara/tutorial/05-website-toko-saya/16.mp3",
+      "narasiDari": "[friendly] Mau kirim lewat WhatsApp? Klik Bagikan, lalu pilih kontaknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Bisa juga promosikan satu produk saja. Buka produknya dulu.",
+      "mulai": 61.439,
+      "selesai": 65.816,
+      "narasi": "suara/tutorial/05-website-toko-saya/17.mp3",
+      "narasiDari": "[cheerfully] Bisa juga promosikan satu produk saja. Buka produknya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Bagikan Katalog Saya. Pesannya sudah jadi, tinggal kamu kirim.",
+      "mulai": 65.908,
+      "selesai": 70.52,
+      "sorot": "Bagikan Katalog Saya",
+      "narasi": "suara/tutorial/05-website-toko-saya/18-katalog.mp3",
+      "narasiDari": "[friendly] Klik Bagikan Katalog Saya. Pesannya sudah jadi, tinggal kamu kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lihat, stok tiap warna dan ukuran sudah ada di pesannya.",
+      "mulai": 70.61,
+      "selesai": 74.987,
+      "narasi": "suara/tutorial/05-website-toko-saya/19.mp3",
+      "narasiDari": "[cheerfully] Lihat, stok tiap warna dan ukuran sudah ada di pesannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ada tanggal dan jamnya, jadi pelangganmu tahu ini stok terbaru.",
+      "mulai": 75.08,
+      "selesai": 79.692,
+      "narasi": "suara/tutorial/05-website-toko-saya/20.mp3",
+      "narasiDari": "[friendly] Ada tanggal dan jamnya, jadi pelangganmu tahu ini stok terbaru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Jadi kamu nggak perlu ketik stok satu-satu.",
+      "mulai": 79.804,
+      "selesai": 83.215,
+      "narasi": "suara/tutorial/05-website-toko-saya/21.mp3",
+      "narasiDari": "[cheerfully] Jadi kamu nggak perlu ketik stok satu-satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Besok mau promosi lagi? Buka produknya, lalu bagikan ulang.",
+      "mulai": 83.324,
+      "selesai": 87.858,
+      "narasi": "suara/tutorial/05-website-toko-saya/22.mp3",
+      "narasiDari": "[friendly] Besok mau promosi lagi? Buka produknya, lalu bagikan ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Stok di pesannya langsung ikut yang terbaru.",
+      "mulai": 87.938,
+      "selesai": 90.957,
+      "narasi": "suara/tutorial/05-website-toko-saya/23.mp3",
+      "narasiDari": "[friendly] Stok di pesannya langsung ikut yang terbaru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Link-nya langsung ke websitemu, jadi pelanggan pesannya lewat kamu.",
+      "mulai": 91.044,
+      "selesai": 95.421,
+      "narasi": "suara/tutorial/05-website-toko-saya/24-link.mp3",
+      "narasiDari": "[friendly] Link-nya langsung ke websitemu, jadi pelanggan pesannya lewat kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Misalnya, Bu Sinta buka link itu dari HP-nya.",
+      "mulai": 95.836,
+      "selesai": 99.874,
+      "narasi": "suara/tutorial/05-website-toko-saya/25-hapenya.mp3",
+      "narasiDari": "[cheerfully] Misalnya, Bu Sinta buka link itu dari hapénya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Dia pilih warna, ukuran, dan jumlahnya.",
+      "mulai": 100.004,
+      "selesai": 103.258,
+      "narasi": "suara/tutorial/05-website-toko-saya/27.mp3",
+      "narasiDari": "[friendly] Dia pilih warna, ukuran, dan jumlahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lalu klik Tambah ke Keranjang. Nggak perlu daftar akun.",
+      "mulai": 103.361,
+      "selesai": 107.32,
+      "sorot": "Tambah ke Keranjang",
+      "narasi": "suara/tutorial/05-website-toko-saya/28.mp3",
+      "narasiDari": "[friendly] Lalu klik Tambah ke Keranjang. Nggak perlu daftar akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Di keranjang, Bu Sinta isi nama, nomor HP, dan alamat.",
+      "mulai": 107.427,
+      "selesai": 112.118,
+      "narasi": "suara/tutorial/05-website-toko-saya/28-hape.mp3",
+      "narasiDari": "[friendly] Di keranjang, Bu Sinta isi nama, nomor hapé, dan alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Cek Ongkir, lalu pilih kurirnya.",
+      "mulai": 112.278,
+      "selesai": 115.532,
+      "sorot": "Cek Ongkir",
+      "narasi": "suara/tutorial/05-website-toko-saya/30.mp3",
+      "narasiDari": "[friendly] Klik Cek Ongkir, lalu pilih kurirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Rekening yang kamu isi tadi muncul di sini.",
+      "mulai": 115.623,
+      "selesai": 118.72,
+      "narasi": "suara/tutorial/05-website-toko-saya/31.mp3",
+      "narasiDari": "[cheerfully] Rekening yang kamu isi tadi muncul di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Totalnya sudah termasuk ongkir. Terakhir, klik Pesan via WhatsApp.",
+      "mulai": 118.822,
+      "selesai": 123.826,
+      "sorot": "Pesan via WhatsApp",
+      "narasi": "suara/tutorial/05-website-toko-saya/32.mp3",
+      "narasiDari": "[friendly] Totalnya sudah termasuk ongkir. Terakhir, klik Pesan via WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pesanannya masuk ke WhatsApp kamu, lengkap dengan alamat dan totalnya.",
+      "mulai": 124.634,
+      "selesai": 129.246,
+      "narasi": "suara/tutorial/05-website-toko-saya/33.mp3",
+      "narasiDari": "[cheerfully] Pesanannya masuk ke WhatsApp kamu, lengkap dengan alamat dan totalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Cek stoknya dulu. Masih ada? Minta Bu Sinta transfer.",
+      "mulai": 129.343,
+      "selesai": 133.146,
+      "narasi": "suara/tutorial/05-website-toko-saya/34.mp3",
+      "narasiDari": "[friendly] Cek stoknya dulu. Masih ada? Minta Bu Sinta transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sudah dibayar? Pesankan barangnya seperti biasanya.",
+      "mulai": 133.272,
+      "selesai": 136.918,
+      "narasi": "suara/tutorial/05-website-toko-saya/35.mp3",
+      "narasiDari": "[friendly] Sudah dibayar? Pesankan barangnya seperti biasanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kamu bayar harga khususmu. Selisihnya jadi untungmu.",
+      "mulai": 136.999,
+      "selesai": 141.376,
+      "narasi": "suara/tutorial/05-website-toko-saya/36.mp3",
+      "narasiDari": "[cheerfully] Kamu bayar harga khususmu. Selisihnya jadi untungmu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih warna, ukuran, dan jumlah sesuai pesanan Bu Sinta.",
+      "mulai": 141.477,
+      "selesai": 145.933,
+      "narasi": "suara/tutorial/05-website-toko-saya/37.mp3",
+      "narasiDari": "[friendly] Pilih warna, ukuran, dan jumlah sesuai pesanan Bu Sinta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Tambah ke Keranjang.",
+      "mulai": 146.02,
+      "selesai": 147.994,
+      "sorot": "Tambah ke Keranjang",
+      "narasi": "suara/tutorial/05-website-toko-saya/38.mp3",
+      "narasiDari": "[friendly] Klik Tambah ke Keranjang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lalu klik Keep Produk, biar barangnya disimpan buat kamu.",
+      "mulai": 148.041,
+      "selesai": 152.079,
+      "sorot": "Keep Produk",
+      "narasi": "suara/tutorial/05-website-toko-saya/39.mp3",
+      "narasiDari": "[friendly] Lalu klik kip Produk, biar barangnya disimpan buat kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Keep barang ready ada batas waktunya, jadi langsung buat tagihan, ya.",
+      "mulai": 152.161,
+      "selesai": 156.93,
+      "narasi": "suara/tutorial/05-website-toko-saya/40.mp3",
+      "narasiDari": "[warmly] kip barang redi ada batas waktunya, jadi langsung buat tagihan, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Nanti waktu pilih alamat, centang Kirim sebagai dropship.",
+      "mulai": 157.018,
+      "selesai": 161.056,
+      "sorot": "Kirim sebagai dropship",
+      "narasi": "suara/tutorial/05-website-toko-saya/41.mp3",
+      "narasiDari": "[friendly] Nanti waktu pilih alamat, centang Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Jadi paketnya dikirim atas nama tokomu.",
+      "mulai": 161.158,
+      "selesai": 164.49,
+      "narasi": "suara/tutorial/05-website-toko-saya/42.mp3",
+      "narasiDari": "[friendly] Jadi paketnya dikirim atas nama tokomu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Cara lengkapnya sudah kita bahas di episode tiga.",
+      "mulai": 164.585,
+      "selesai": 167.996,
+      "narasi": "suara/tutorial/05-website-toko-saya/43.mp3",
+      "narasiDari": "[friendly] Cara lengkapnya sudah kita bahas di episode tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Oh iya, mau tahu websitemu ramai? Lihat Statistik Website.",
+      "mulai": 168.109,
+      "selesai": 172.486,
+      "sorot": "Statistik Website",
+      "narasi": "suara/tutorial/05-website-toko-saya/44.mp3",
+      "narasiDari": "[friendly] Oh iya, mau tahu websitemu ramai? Lihat Statistik Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kelihatan berapa kali websitemu dilihat dan tombol pesan diklik.",
+      "mulai": 172.604,
+      "selesai": 176.903,
+      "narasi": "suara/tutorial/05-website-toko-saya/45.mp3",
+      "narasiDari": "[friendly] Kelihatan berapa kali websitemu dilihat dan tombol pesan diklik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Jadi, isi nama toko dan rekening, lalu bagikan link-nya. Selamat jualan!",
+      "mulai": 177.005,
+      "selesai": 182.897,
+      "narasi": "suara/tutorial/05-website-toko-saya/46.mp3",
+      "narasiDari": "[cheerfully] Jadi, isi nama toko dan rekening, lalu bagikan link-nya. Selamat jualan! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    }
+  ],
+  "salam": "Selamat jualan!",
+  "ringkasan": [
+    "Isi nama toko dan rekening",
+    "Bagikan link atau produknya",
+    "Pesankan barangnya, klik Keep Produk"
+  ],
+  "caption": {
+    "pembuka": "Kamu punya website toko sendiri, lho. Begini cara isi, bagikan, dan terima pesanannya:",
+    "tagar": [
+      "#tutorialbelanja",
+      "#websitetoko",
+      "#resellerfashion"
+    ]
+  }
+}

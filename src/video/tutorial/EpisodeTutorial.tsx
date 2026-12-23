@@ -51,7 +51,7 @@ export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNar
       </Sequence>
 
       <Sequence from={f(awalIsi + isi + TAKARAN.ringkasan)} durationInFrames={f(TAKARAN.penutup)} name="Penutup">
-        <PenutupTutorial />
+        <PenutupTutorial salam={ep.salam} />
       </Sequence>
 
       {/* Suara: narasi per kalimat, efek ketuk & pergantian langkah, musik yang mengecil saat narasi. */}

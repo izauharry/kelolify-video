@@ -152,6 +152,21 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5i. **Gaya bahasa tidak kaku** (pemilik 18 Des, ep3): semua kalimat lolos aturan "Jangan kaku" di §1. cek-sop
    GAGAL bila subtitle/ucapan memuat "halaman(nya) terbuka", tombol "mati"/"nyala", "terbit", kata berakhiran
    " pun", atau "Begitu" dipakai > 2 kali per episode. Sisanya dicek dengan membaca nyaring, lalu dilaporkan.
+5k. **Revisi naskah ep5** (pemilik 23 Des 2026, WIB): (a) jangan membandingkan dengan toko induk ("bukan nama toko ini");
+   cukup sebut milik pembelinya ("Di atas ada nama tokomu sendiri."). (b) Langkah menyiapkan Website Toko Saya wajib
+   menyebut isi **Nama Toko**, bukan hanya rekening. (c) Langkah yang sudah dibahas di episode lain cukup "seperti
+   biasanya", tidak diulang seolah baru. (d) Sebelum suara dibuat, baca seluruh naskah berurutan: pindah adegan/orang harus ada
+   sambungannya ("Misalnya, Bu Sinta buka link itu dari HP-nya."), dan jangan membuka banyak kalimat dengan "Mau …?". Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+5l. **Rekam dengan jadwal narasi** (cara ep5, 23 Des 2026): contoh `scripts/rekam/05-website-toko-saya.cjs`. Klik dijadwalkan ke
+   waktu kata ElevenLabs (`05-waktu-kata.json`), layar memuat dibuang dari jam video (`muat`), jam disamakan lewat kilat
+   magenta; `hapus-jeda`/`rapatkan-narasi`/`geser-klik` tidak perlu. Sesudah `--gabung`: potret tiap 2 bingkai sesudah
+   setiap klik, tutup skeleton/isian kosong/"Memeriksa harga"/keranjang kosong lewat `05-koreksi-bingkai.sh`.
+5m. **Promosi produk = Katalog Saya, bukan Bagikan ke WA** (pemilik 23 Des 2026): link Bagikan ke WA mengarah ke website toko,
+   link Katalog Saya ke website reseller sendiri. Episode untuk reseller tidak mengajarkan tombol Bagikan ke WA.
+5n. **Ucapan HP = "hapé"** (pilihan pemilik 23 Des 2026 dari 4 contoh): teks TTS "hapénya", "nomor hapé"; subtitle tetap HP. cek-sop
+   GAGAL pada "ha-pe"/"HP".
+5o. **Salam penutup sama di suara dan layar** (23 Des 2026): isi `salam` di naskah bila narasi terakhir bukan "Selamat belanja".
+   cek-sop GAGAL bila beda.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
