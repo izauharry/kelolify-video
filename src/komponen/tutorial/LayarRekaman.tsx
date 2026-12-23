@@ -1,5 +1,5 @@
 import { CameraMotionBlur } from "@remotion/motion-blur";
-import { AbsoluteFill, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, interpolateColors, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { tintaPudar, warna } from "../../brand";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { BEZEL_HP, LayarHP } from "../LayarHP";
@@ -18,6 +18,17 @@ export const ukuranLayarRekaman = (data: DataRekaman, lebarHP: number = LEBAR_BI
   const skala = lebarLayar / data.lebar; // piksel CSS rekaman → piksel video
   const tinggiVideo = data.tinggi * skala;
   return { bezel, bilahStatus, lebarLayar, skala, tinggiVideo, tinggiHP: tinggiVideo + bilahStatus + bezel * 2 };
+};
+
+/** Warna bilah status pada detik tertentu (`data.bilahStatus`); bawaan kertas + tinta. */
+const statusPada = (detik: number, data: DataRekaman) => {
+  const d = data.bilahStatus ?? [];
+  let i = -1;
+  while (i + 1 < d.length && d[i + 1].t <= detik) i++;
+  if (i < 0) return { latar: warna.kertas as string, teks: warna.tinta as string };
+  if (i === 0) return d[0];
+  const u = [d[i].t, d[i].t + 0.28];
+  return { latar: interpolateColors(detik, u, [d[i - 1].latar, d[i].latar]), teks: interpolateColors(detik, u, [d[i - 1].teks, d[i].teks]) };
 };
 
 /** Titik fokus kamera (pusat elemen yang diketuk/disorot) tidak boleh lebih rendah dari ini saat zoom:
@@ -46,7 +57,7 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
   // "animasi klik berantakan").
   const lamaJalan = 0.2;
   // Klik sebelumnya sangat dekat: titik tidak boleh tampil di atas layar lama.
-  const bebas = bebasSejak(sebelum);
+  const bebas = bebasSejak(kt, sebelum);
   const muncul = kt.segera ? kt.t : Math.min(kt.t - 0.14, Math.max(bebas, kt.t - jeda - lamaJalan - 0.12));
   const pendek = !kt.segera && muncul + 0.12 >= kt.t - jeda - 0.05;
   const tiba = kt.segera ? kt.t : kt.t - jeda;
@@ -104,18 +115,26 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
 };
 
 /** Layar hasil klik sebelumnya tampil ±0,07 dtk sesudah klik; kotak dan titik berikutnya menunggu itu (ep11, 23 Des 2026). */
-const bebasSejak = (sebelum?: Ketukan) => (sebelum && !sebelum.sorot ? sebelum.t + 0.12 : -Infinity);
+const bebasSejak = (kt: Ketukan, sebelum?: Ketukan) =>
+  Math.max(kt.tampilSejak ?? -Infinity, sebelum && !sebelum.sorot ? sebelum.t + 0.12 : -Infinity);
+
+/** Detik (relatif terhadap ketukan) kotak mulai tampil. Sorot sesudah klik menunggu 0,35 dtk lagi: kamera masih
+ * bergeser, kotak sempat menimpa bar langkah/subtitle (ep12). */
+const awalKotak = (kt: Ketukan, sebelum?: Ketukan) =>
+  kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(kt, sebelum) + (kt.sorot && sebelum && !sebelum.sorot ? 0.35 : 0) - kt.t, kt.sorot ? -1.0 : -0.5));
 
 /** Kotak sorot stabilo di sekeliling elemen yang akan diketuk; satu sorotan pada satu waktu. */
-const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; skala: number }> = ({ kt, sebelum, detik, skala }) => {
+const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; sesudah?: Ketukan; detik: number; skala: number }> = ({ kt, sebelum, sesudah, detik, skala }) => {
   const d = detik - kt.t;
   const t = PRESET_GERAK.transisi;
   // Kotak hanya tampil saat koordinatnya benar: ketukan diukur 0,9 dtk sebelum ditekan (sorot 1,2 dtk) dan
   // halaman bisa berganti begitu ditekan. Ketukan: hilang cepat sesudah ditekan. Sorot: ditahan selama kamera.
-  // Sorot tepat sesudah klik menunggu 0,35 dtk lagi: kamera masih bergeser, kotak sempat menimpa bar langkah/subtitle (ep12).
-  const awal = kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(sebelum) + (kt.sorot ? 0.35 : 0) - kt.t, kt.sorot ? -1.0 : -0.5)); // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
-  const ekor = kt.sorot ? lamaTahan(kt) : kt.segera ? 0.3 : 0;
-  const pudar = kt.sorot ? t : kt.segera ? 0.12 : 0.06; // layar berganti ±0,07 dtk sesudah klik
+  const awal = awalKotak(kt, sebelum); // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
+  // Satu kotak pada satu waktu (SOP 5t): sorot selesai sebelum kotak berikutnya mulai.
+  const batas = kt.sorot && sesudah ? sesudah.t + awalKotak(sesudah, kt) - kt.t : Infinity;
+  const penuh = kt.sorot ? lamaTahan(kt) : kt.segera ? 0.3 : 0;
+  const pudar = kt.sorot ? (penuh + t > batas ? 0.15 : t) : kt.segera ? 0.12 : 0.06; // layar berganti ±0,07 dtk sesudah klik
+  const ekor = Math.min(penuh, batas - pudar);
   if (d < awal || d > ekor + pudar) return null;
   const opasitas = interpolate(d, [awal, awal + 0.12, ekor, ekor + pudar], [0, 1, 1, 0], jepit);
   const pad = 6;
@@ -164,6 +183,7 @@ export const LayarRekaman: React.FC<{
   const ox = kiriHP + g.bezel;
   const oy = atas + g.bezel + g.bilahStatus;
 
+  const status = statusPada(detik, data);
   const masuk = pegasDetik(frame, fps, 0);
   const kam = kameraPada(detik, data);
   const px = ox + kam.fokusX * g.skala;
@@ -191,7 +211,7 @@ export const LayarRekaman: React.FC<{
     <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
       <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />
       {data.ketukan.map((kt, i) => (
-        <KotakSorot key={`s${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} />
+        <KotakSorot key={`s${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} sesudah={data.ketukan[i + 1]} detik={detik} skala={g.skala} />
       ))}
       {data.ketukan.map((kt, i) =>
         kt.sorot ? null : (
@@ -217,7 +237,7 @@ export const LayarRekaman: React.FC<{
             {layar}
           </LayarLaptop>
         ) : (
-          <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={warna.kertas}>
+          <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={status.latar} warnaStatus={status.teks}>
             {layar}
           </LayarHP>
         )}

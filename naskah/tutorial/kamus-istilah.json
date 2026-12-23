@@ -285,17 +285,78 @@
       "istilah": "Pesan via WhatsApp",
       "tempat": "tombol keranjang website (dilihat 22 Des 2026)"
     },
-    { "istilah": "Beli tanpa akun", "tempat": "tombol keranjang (hanya bila admin menyalakan Izinkan pesan tanpa akun)" },
-    { "istilah": "Data Kirim", "tempat": "langkah 1 Beli tanpa Akun" },
-    { "istilah": "Ringkasan", "tempat": "langkah 2 Beli tanpa Akun" },
-    { "istilah": "Ubah", "tempat": "tombol kartu Dikirim ke di Ringkasan" },
-    { "istilah": "Lanjut ke Pembayaran", "tempat": "tombol Ringkasan" },
-    { "istilah": "Salin Nomor Rekening", "tempat": "tombol halaman bayar" },
-    { "istilah": "Pilih Foto atau PDF", "tempat": "tombol Bukti transfer, Beli tanpa Akun" },
-    { "istilah": "Kirim Pesanan", "tempat": "tombol akhir Beli tanpa Akun" },
-    { "istilah": "Kirim ke WhatsApp Saya", "tempat": "tombol layar Pesanan terkirim" },
-    { "istilah": "Cek Pesanan", "tempat": "judul halaman link status pesanan" },
-    { "istilah": "Menunggu konfirmasi toko", "tempat": "status di Cek Pesanan" },
+    {
+      "istilah": "Beli tanpa akun",
+      "tempat": "tombol keranjang (hanya bila admin menyalakan Izinkan pesan tanpa akun)"
+    },
+    {
+      "istilah": "Data Kirim",
+      "tempat": "langkah 1 Beli tanpa Akun"
+    },
+    {
+      "istilah": "Ringkasan",
+      "tempat": "langkah 2 Beli tanpa Akun"
+    },
+    {
+      "istilah": "Ubah",
+      "tempat": "tombol kartu Dikirim ke di Ringkasan"
+    },
+    {
+      "istilah": "Lanjut ke Pembayaran",
+      "tempat": "tombol Ringkasan"
+    },
+    {
+      "istilah": "Salin Nomor Rekening",
+      "tempat": "tombol halaman bayar"
+    },
+    {
+      "istilah": "Pilih Foto atau PDF",
+      "tempat": "tombol Bukti transfer, Beli tanpa Akun"
+    },
+    {
+      "istilah": "Kirim Pesanan",
+      "tempat": "tombol akhir Beli tanpa Akun"
+    },
+    {
+      "istilah": "Kirim ke WhatsApp Saya",
+      "tempat": "tombol layar Pesanan terkirim"
+    },
+    {
+      "istilah": "Cek Pesanan",
+      "tempat": "judul halaman link status pesanan"
+    },
+    {
+      "istilah": "Menunggu konfirmasi toko",
+      "tempat": "status di Cek Pesanan"
+    },
+    {
+      "istilah": "Daftar",
+      "tempat": "halaman Masuk, tab pendaftaran akun"
+    },
+    {
+      "istilah": "Lanjut: Isi Alamat",
+      "tempat": "tombol di halaman Daftar Akun"
+    },
+    {
+      "istilah": "Isi Alamat Sekarang",
+      "tempat": "tombol di Lengkapi Pendaftaran"
+    },
+    {
+      "istilah": "Tambah Alamat",
+      "tempat": "tombol simpan di formulir alamat"
+    },
+    {
+      "istilah": "Daftar Sekarang",
+      "tempat": "tombol akhir pendaftaran mitra"
+    },
+    {
+      "istilah": "Mulai Belanja dengan Harga Khusus",
+      "tempat": "tombol sesudah jadi mitra"
+    },
+    {
+      "istilah": "Daftar Mitra",
+      "tempat": "banner di Akun Saya (di layar: Daftar Mitra / Reseller)"
+    },
     { "istilah": "Ready", "tempat": "tab halaman pencarian" },
     { "istilah": "Ukuran", "tempat": "saringan halaman pencarian" },
     { "istilah": "Ukuran 10", "tempat": "saringan terpilih di halaman pencarian" },
@@ -353,7 +414,75 @@
     { "istilah": "Unduh File Shopee", "tempat": "Dropship Shopee/TikTok Shop di Akun Saya (dari kode, cek lagi di layar saat rekam)" },
     { "istilah": "Unduh File TikTok Shop", "tempat": "Dropship Shopee/TikTok Shop di Akun Saya (dari kode, cek lagi di layar saat rekam)" },
     { "istilah": "Update Stok", "tempat": "Dropship Shopee/TikTok Shop di Akun Saya (dari kode, cek lagi di layar saat rekam)" },
-    { "istilah": "Unduh File Shopee Terisi", "tempat": "Dropship Shopee/TikTok Shop di Akun Saya (dari kode, cek lagi di layar saat rekam)" }
+    { "istilah": "Unduh File Shopee Terisi", "tempat": "Dropship Shopee/TikTok Shop di Akun Saya (dari kode, cek lagi di layar saat rekam)" },
+    {
+      "istilah": "Pasang",
+      "tempat": "kotak ajakan pasang di toko (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Pasang sekarang",
+      "tempat": "tombol kotak ajakan pasang di toko (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Instal",
+      "tempat": "menu Chrome Android (Bantuan Google bahasa Indonesia, dicek 23 Des 2026)"
+    },
+    {
+      "istilah": "Instal dan buat pintasan",
+      "tempat": "menu Chrome Android (Bantuan Google bahasa Indonesia, dicek 23 Des 2026)"
+    },
+    {
+      "istilah": "Tambahkan ke layar utama",
+      "tempat": "menu Chrome Android (Bantuan Google bahasa Indonesia, dicek 23 Des 2026), nama lain"
+    },
+    {
+      "istilah": "Tambah ke Layar Utama",
+      "tempat": "Safari iPhone (Panduan Apple bahasa Indonesia, dicek 23 Des 2026)"
+    },
+    {
+      "istilah": "Buka sebagai App Web",
+      "tempat": "Safari iPhone (Panduan Apple bahasa Indonesia, dicek 23 Des 2026)"
+    },
+    {
+      "istilah": "Tambah",
+      "tempat": "Safari iPhone (Panduan Apple bahasa Indonesia, dicek 23 Des 2026)"
+    },
+    {
+      "istilah": "Alamat Pengiriman",
+      "tempat": "baris di Akun Saya, judul halaman (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Alamat Utama",
+      "tempat": "bagian halaman Alamat Pengiriman (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Alamat Dropship",
+      "tempat": "bagian halaman Alamat Pengiriman (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Tambah Alamat Dropship",
+      "tempat": "tombol bawah Alamat Pengiriman (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Tambah Alamat",
+      "tempat": "tombol simpan form alamat (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Jadikan Alamat Utama",
+      "tempat": "tombol kartu alamat dropship (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Kecamatan",
+      "tempat": "kolom form alamat (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Isi Alamat Utama",
+      "tempat": "tombol Alamat Pengiriman saat belum ada alamat (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Alamat Baru",
+      "tempat": "tombol Alamat tujuan di Request Kirim (dilihat 23 Des 2026)"
+    }
   ],
   "kosakata": [
     "tagihan",

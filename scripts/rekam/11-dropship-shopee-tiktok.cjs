@@ -1,6 +1,6 @@
 'use strict';
 /**
- * Rekaman episode T11 "Jual di Shopee dan TikTok Shop" (layar laptop 600 × 540, SOP 5l dan 5t).
+ * Rekaman episode T11 "Jual di Shopee dan TikTok Shop" (layar laptop 600 × 540, SOP 5l dan 5x).
  *
  *   ASET=<folder template + file stok> node scripts/rekam/11-dropship-shopee-tiktok.cjs --bagian=1..5
  *   node scripts/rekam/11-dropship-shopee-tiktok.cjs --gabung
