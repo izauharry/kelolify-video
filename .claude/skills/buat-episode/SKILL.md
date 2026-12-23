@@ -182,6 +182,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    GAGAL pada "ha-pe"/"HP".
 5o. **Salam penutup sama di suara dan layar** (23 Des 2026): isi `salam` di naskah bila narasi terakhir bukan "Selamat belanja".
    cek-sop GAGAL bila beda.
+5z. **Revisi naskah ep7** (pemilik 23 Des 2026): jangan pakai kata "kios" untuk contoh tempat pembeli; pakai "rumah"/"alamat baru".
+   Sebut langsung tujuannya ("Kalau mau ganti alamat utama, …"), jangan mengarang cerita pengantar seperti pindah kios/rumah.
+   Orang atau tempat contoh dikenalkan dulu sebelum disebut ("Misalnya buat Bu Sinta."). cek-sop GAGAL pada "kios".
 5p. **Toko yang di-install disebut "aplikasi"** (pemilik 23 Des 2026, ep6: "aplikasi saja, jangan ikonnya, kaku"): tulis "aplikasinya",
    bukan "ikonnya"/"ikon toko"; "install aja", bukan "pasang tokonya". Nama tombol di layar tetap persis (Pasang sekarang, Instal).
    Pembuka memakai masalah pembeli apa adanya ("Masih cari link order tiap mau order produk?"). cek-sop GAGAL pada "ikonnya".
