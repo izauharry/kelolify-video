@@ -1,382 +1,432 @@
 {
-  "id": "11-dropship-shopee-tiktok",
-  "status": "draf",
-  "catatan": "Episode 11: dropship ke Shopee dan TikTok Shop. Diminta pemilik 23 Des 2026. Waktu masih perkiraan (huruf : 14,5). Fakta, batas akun seller, dan rencana rekam: naskah/T11-dropship-shopee-tiktok.md.",
-  "label": "Tutorial belanja · Episode 11",
-  "judul": "Jual di Shopee dan TikTok Shop",
-  "sorotJudul": "TikTok Shop",
-  "ilustrasi": null,
-  "rekaman": "rekaman/11-dropship-shopee-tiktok",
-  "potong": {
-    "mulai": 0,
-    "selesai": 193.6
+ "id": "11-dropship-shopee-tiktok",
+ "status": "disetujui",
+ "catatan": "Episode 11: dropship ke Shopee dan TikTok Shop. Diminta pemilik 23 Des 2026. Waktu masih perkiraan (huruf : 14,5). Fakta, batas akun seller, dan rencana rekam: naskah/T11-dropship-shopee-tiktok.md.",
+ "label": "Tutorial belanja · Episode 11",
+ "judul": "Jual di Shopee dan TikTok Shop",
+ "sorotJudul": "TikTok Shop",
+ "ilustrasi": null,
+ "rekaman": "rekaman/11-dropship-shopee-tiktok",
+ "potong": {
+  "mulai": 0,
+  "selesai": 210.622
+ },
+ "langkah": [
+  {
+   "nomor": 1,
+   "judul": "Ambil template Shopee",
+   "mulai": 0.7
   },
-  "langkah": [
-    {
-      "nomor": 1,
-      "judul": "Ambil template Shopee",
-      "mulai": 0.7
-    },
-    {
-      "nomor": 2,
-      "judul": "Pilih produk",
-      "mulai": 27.057
-    },
-    {
-      "nomor": 3,
-      "judul": "Atur harga jual",
-      "mulai": 43.864
-    },
-    {
-      "nomor": 4,
-      "judul": "Upload ke Shopee",
-      "mulai": 62.602
-    },
-    {
-      "nomor": 5,
-      "judul": "Upload ke TikTok Shop",
-      "mulai": 89.184
-    },
-    {
-      "nomor": 6,
-      "judul": "Perbarui stok",
-      "mulai": 132.435
-    },
-    {
-      "nomor": 7,
-      "judul": "Kalau ada pesanan",
-      "mulai": 171.359
-    }
-  ],
-  "kalimat": [
-    {
-      "teks": "Halo! Mau jual produk toko di Shopee dan TikTok Shop?",
-      "mulai": 0.7,
-      "selesai": 4.355,
-      "narasiDari": "[cheerfully] Halo! Mau jual produk toko di Syopi dan TikTok Shop? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Yuk, kita siapkan bareng. Produknya tidak perlu kamu isi satu-satu.",
-      "mulai": 4.475,
-      "selesai": 9.096,
-      "narasiDari": "[friendly] Yuk, kita siapkan bareng. Produknya tidak perlu kamu isi satu-satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Cukup pakai file. Siapkan laptop dulu, ya, kita mulai dari Shopee.",
-      "mulai": 9.216,
-      "selesai": 13.768,
-      "narasiDari": "[friendly] Cukup pakai file. Siapkan laptop dulu, ya, kita mulai dari Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Di Seller Centre, buka Produk Saya.",
-      "mulai": 13.888,
-      "selesai": 16.301,
-      "narasiDari": "[friendly] Di Seller Centre, buka Produk Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Klik Pengaturan Massal, lalu pilih Mass Upload.",
-      "mulai": 16.421,
-      "selesai": 19.663,
-      "sorot": "Pengaturan Massal",
-      "narasiDari": "[friendly] Klik Pengaturan Massal, lalu pilih Mass Upload. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Pilih Template Dasar, lalu klik Download.",
-      "mulai": 19.783,
-      "selesai": 22.61,
-      "sorot": "Download",
-      "narasiDari": "[friendly] Pilih Templet Dasar, lalu klik Download. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Simpan filenya. Di laptop ini, template cukup diambil sekali.",
-      "mulai": 22.73,
-      "selesai": 26.937,
-      "narasiDari": "[friendly] Simpan filenya. Di laptop ini, templet cukup diambil sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Sekarang buka website toko, lalu masuk ke Akun Saya.",
-      "mulai": 27.057,
-      "selesai": 30.643,
-      "narasiDari": "[friendly] Sekarang buka website toko, lalu masuk ke Akun Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Geser ke bawah, klik Dropship Shopee.",
-      "mulai": 30.763,
-      "selesai": 33.315,
-      "sorot": "Dropship Shopee",
-      "narasiDari": "[friendly] Geser ke bawah, klik Dropship Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Klik Pilih template Shopee saya, lalu masukkan file yang tadi.",
-      "mulai": 33.435,
-      "selesai": 37.711,
-      "sorot": "Pilih template Shopee saya",
-      "narasiDari": "[friendly] Klik Pilih templet Syopi saya, lalu masukkan file yang tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Di bawahnya tampil produk ready stock dari toko.",
-      "mulai": 37.831,
-      "selesai": 41.141,
-      "narasiDari": "[friendly] Di bawahnya tampil produk redi stok dari toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Centang produk yang ingin kamu jual.",
-      "mulai": 41.261,
-      "selesai": 43.744,
-      "narasiDari": "[friendly] Centang produk yang ingin kamu jual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Lanjut ke harga. Markup itu tambahan dari harga normal toko.",
-      "mulai": 43.864,
-      "selesai": 48.002,
-      "narasiDari": "[friendly] Lanjut ke harga. mark-ap itu tambahan dari harga normal toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Misalnya 20%. Harga Rp65.000 jadi Rp78.000 di Shopee.",
-      "mulai": 48.122,
-      "selesai": 51.777,
-      "narasiDari": "[friendly] Misalnya dua puluh persen. Harga enam puluh lima ribu jadi tujuh puluh delapan ribu di Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Hitung juga potongan biaya dari Shopee, supaya kamu tetap untung.",
-      "mulai": 51.897,
-      "selesai": 56.38,
-      "narasiDari": "[friendly] Hitung juga potongan biaya dari Syopi, supaya kamu tetap untung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Kalau sudah pas, klik Download.",
-      "mulai": 56.5,
-      "selesai": 58.638,
-      "sorot": "Download",
-      "narasiDari": "[friendly] Kalau sudah pas, klik Download. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Cek lagi contoh harganya, lalu klik Unduh File Shopee.",
-      "mulai": 58.758,
-      "selesai": 62.482,
-      "sorot": "Unduh File Shopee",
-      "narasiDari": "[friendly] Cek lagi contoh harganya, lalu klik Unduh File Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Balik lagi ke Mass Upload di Shopee, lalu buka Upload File.",
-      "mulai": 62.602,
-      "selesai": 66.671,
-      "sorot": "Upload File",
-      "narasiDari": "[friendly] Balik lagi ke Mass Upload di Syopi, lalu buka Upload File. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Klik Pilih File, lalu masukkan file yang barusan kamu unduh.",
-      "mulai": 66.791,
-      "selesai": 70.929,
-      "narasiDari": "[friendly] Klik Pilih File, lalu masukkan file yang barusan kamu unduh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Setelah selesai diproses, buka Belum Ditampilkan, lalu Draf.",
-      "mulai": 71.049,
-      "selesai": 75.187,
-      "narasiDari": "[friendly] Setelah selesai diproses, buka Belum Ditampilkan, lalu Draf. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Kalau produkmu ada di sini, klik Ubah dan lengkapi kategorinya.",
-      "mulai": 75.307,
-      "selesai": 79.652,
-      "narasiDari": "[friendly] Kalau produkmu ada di sini, klik Ubah dan lengkapi kategorinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Terakhir, klik Tampilkan supaya pembeli bisa melihat produkmu.",
-      "mulai": 79.772,
-      "selesai": 84.048,
-      "narasiDari": "[friendly] Terakhir, klik Tampilkan supaya pembeli bisa melihat produkmu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Satu lagi, kode SKU-nya jangan diubah. Nanti dipakai untuk update stok.",
-      "mulai": 84.168,
-      "selesai": 89.064,
-      "narasiDari": "[friendly] Satu lagi, kode es-ka-u-nya jangan diubah. Nanti dipakai untuk update stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Sekarang TikTok Shop. Caranya mirip, cuma template-nya beda.",
-      "mulai": 89.184,
-      "selesai": 93.322,
-      "narasiDari": "[friendly] Sekarang TikTok Shop. Caranya mirip, cuma templet-nya beda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Di Seller Center, buka Kelola produk.",
-      "mulai": 93.442,
-      "selesai": 95.994,
-      "narasiDari": "[friendly] Di Seller Center, buka Kelola produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Klik Tindakan sekaligus, lalu pilih Unggah sekaligus.",
-      "mulai": 96.114,
-      "selesai": 99.769,
-      "sorot": "Tindakan sekaligus",
-      "narasiDari": "[friendly] Klik Tindakan sekaligus, lalu pilih Unggah sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Pilih kategori produkmu, lalu klik Unduh templat.",
-      "mulai": 99.889,
-      "selesai": 103.268,
-      "narasiDari": "[friendly] Pilih kategori produkmu, lalu klik Unduh templat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Template-nya beda tiap kategori. Jual baju dan tas? Unduh dua-duanya.",
-      "mulai": 103.388,
-      "selesai": 108.147,
-      "narasiDari": "[friendly] Templet-nya beda tiap kategori. Jual baju dan tas? Unduh dua-duanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Lalu di Akun Saya, klik Dropship TikTok Shop.",
-      "mulai": 108.267,
-      "selesai": 111.37,
-      "sorot": "Dropship TikTok Shop",
-      "narasiDari": "[friendly] Lalu di Akun Saya, klik Dropship TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Masukkan template-nya, centang produk, dan atur Markup seperti tadi.",
-      "mulai": 111.49,
-      "selesai": 116.18,
-      "narasiDari": "[friendly] Masukkan templet-nya, centang produk, dan atur mark-ap seperti tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Setelah klik Download, cek kategori TikTok Shop-nya.",
-      "mulai": 116.3,
-      "selesai": 119.886,
-      "sorot": "Download",
-      "narasiDari": "[friendly] Setelah klik Download, cek kategori TikTok Shop-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Kalau masih ada yang kosong, klik Pilih, lalu cari yang cocok.",
-      "mulai": 120.006,
-      "selesai": 124.282,
-      "narasiDari": "[friendly] Kalau masih ada yang kosong, klik Pilih, lalu cari yang cocok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Kalau sudah lengkap, klik Unduh File TikTok Shop.",
-      "mulai": 124.402,
-      "selesai": 127.781,
-      "sorot": "Unduh File TikTok Shop",
-      "narasiDari": "[friendly] Kalau sudah lengkap, klik Unduh File TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Di Seller Center, buka Langkah 2, lalu masukkan filenya di sini.",
-      "mulai": 127.901,
-      "selesai": 132.315,
-      "narasiDari": "[friendly] Di Seller Center, buka Langkah 2, lalu masukkan filenya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Produkmu sudah tayang? Stoknya perlu rutin kamu perbarui.",
-      "mulai": 132.435,
-      "selesai": 136.366,
-      "narasiDari": "[friendly] Produkmu sudah tayang? Stoknya perlu rutin kamu perbarui. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Jadi tidak ada pesanan masuk padahal barangnya sudah habis.",
-      "mulai": 136.486,
-      "selesai": 140.555,
-      "narasiDari": "[friendly] Jadi tidak ada pesanan masuk padahal barangnya sudah habis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Di Shopee, buka Mass Update, lalu pilih Informasi Penjualan.",
-      "mulai": 140.675,
-      "selesai": 144.813,
-      "narasiDari": "[friendly] Di Syopi, buka Mass Update, lalu pilih Informasi Penjualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Klik Buat, lalu download filenya.",
-      "mulai": 144.933,
-      "selesai": 147.209,
-      "narasiDari": "[friendly] Klik Buat, lalu download filenya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Di Dropship Shopee, buka Update Stok, lalu masukkan file itu.",
-      "mulai": 147.329,
-      "selesai": 151.536,
-      "sorot": "Update Stok",
-      "narasiDari": "[friendly] Di Dropship Syopi, buka Update Stok, lalu masukkan file itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Stoknya langsung diisi sesuai stok toko.",
-      "mulai": 151.656,
-      "selesai": 154.414,
-      "narasiDari": "[friendly] Stoknya langsung diisi sesuai stok toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Klik Unduh File Shopee Terisi, lalu upload lagi di Mass Update.",
-      "mulai": 154.534,
-      "selesai": 158.879,
-      "sorot": "Unduh File Shopee Terisi",
-      "narasiDari": "[friendly] Klik Unduh File Syopi Terisi, lalu upload lagi di Mass Update. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Kalau di TikTok Shop, buka Kelola stok, lalu Tambah stok sekaligus.",
-      "mulai": 158.999,
-      "selesai": 163.62,
-      "narasiDari": "[friendly] Kalau di TikTok Shop, buka Kelola stok, lalu Tambah stok sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Pilih Unduh semua SKU, lalu masukkan filenya di Update Stok.",
-      "mulai": 163.74,
-      "selesai": 167.878,
-      "narasiDari": "[friendly] Pilih Unduh semua es-ka-u, lalu masukkan filenya di Update Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Hasilnya kamu unggah lagi di halaman yang sama.",
-      "mulai": 167.998,
-      "selesai": 171.239,
-      "narasiDari": "[friendly] Hasilnya kamu unggah lagi di halaman yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Nah, kalau ada pesanan masuk, order produknya di website toko.",
-      "mulai": 171.359,
-      "selesai": 175.635,
-      "narasiDari": "[friendly] Nah, kalau ada pesanan masuk, order produknya di website toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Saat Request Kirim, centang Kirim sebagai dropship.",
-      "mulai": 175.755,
-      "selesai": 179.272,
-      "sorot": "Kirim sebagai dropship",
-      "narasiDari": "[friendly] Saat Rikwes Kirim, centang Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Isi nama tokomu, jadi pengirimnya atas nama kamu.",
-      "mulai": 179.392,
-      "selesai": 182.772,
-      "narasiDari": "[friendly] Isi nama tokomu, jadi pengirimnya atas nama kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Lalu pilih Punya Resi Sendiri dan isi nomor resi pesanannya.",
-      "mulai": 182.892,
-      "selesai": 187.03,
-      "sorot": "Punya Resi Sendiri",
-      "narasiDari": "[friendly] Lalu pilih Punya Resi Sendiri dan isi nomor resi pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Toko yang kirim barangnya, kamu tinggal fokus jualan.",
-      "mulai": 187.15,
-      "selesai": 190.805,
-      "narasiDari": "[friendly] Toko yang kirim barangnya, kamu tinggal fokus jualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "teks": "Gampang, kan? Selamat jualan!",
-      "mulai": 190.925,
-      "selesai": 192.925,
-      "narasiDari": "[cheerfully] Gampang, kan? Selamat jualan! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    }
-  ],
-  "salam": "Selamat jualan!",
-  "ringkasan": [
-    "Masukkan template, pilih produk, atur Markup",
-    "Upload filenya di Seller Center",
-    "Rutin perbarui stok"
-  ],
-  "caption": {
-    "pembuka": "Jual produk toko di Shopee dan TikTok Shop tanpa isi produk satu-satu. Begini caranya:",
-    "tagar": [
-      "#dropship",
-      "#jualandishopee",
-      "#tiktokshop"
-    ]
+  {
+   "nomor": 2,
+   "judul": "Pilih produk",
+   "mulai": 28.698
+  },
+  {
+   "nomor": 3,
+   "judul": "Atur harga jual",
+   "mulai": 46.905
+  },
+  {
+   "nomor": 4,
+   "judul": "Upload ke Shopee",
+   "mulai": 68.926
+  },
+  {
+   "nomor": 5,
+   "judul": "Upload ke TikTok Shop",
+   "mulai": 97.044
+  },
+  {
+   "nomor": 6,
+   "judul": "Perbarui stok",
+   "mulai": 143.787
+  },
+  {
+   "nomor": 7,
+   "judul": "Kalau ada pesanan",
+   "mulai": 186.183
   }
+ ],
+ "kalimat": [
+  {
+   "teks": "Halo! Mau jual produk toko di Shopee dan TikTok Shop?",
+   "mulai": 0.7,
+   "selesai": 4.409,
+   "narasiDari": "[cheerfully] Halo! Mau jual produk toko di Syopi dan TikTok Shop? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/01.mp3"
+  },
+  {
+   "teks": "Yuk, kita siapkan bareng. Produknya tidak perlu kamu isi satu-satu.",
+   "mulai": 4.759,
+   "selesai": 9.043,
+   "narasiDari": "[friendly] Yuk, kita siapkan bareng. Produknya tidak perlu kamu isi satu-satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/02.mp3"
+  },
+  {
+   "teks": "Cukup pakai file. Siapkan laptop dulu, ya, kita mulai dari Shopee.",
+   "mulai": 9.393,
+   "selesai": 13.756,
+   "narasiDari": "[friendly] Cukup pakai file. Siapkan laptop dulu, ya, kita mulai dari Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/03.mp3"
+  },
+  {
+   "teks": "Di Seller Centre, buka Produk Saya.",
+   "mulai": 14.106,
+   "selesai": 16.692,
+   "narasiDari": "[friendly] Di Seller Centre, buka Produk Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/04.mp3"
+  },
+  {
+   "teks": "Klik Pengaturan Massal, lalu pilih Mass Upload.",
+   "mulai": 17.042,
+   "selesai": 20.36,
+   "sorot": "Pengaturan Massal",
+   "narasiDari": "[friendly] Klik Pengaturan Massal, lalu pilih Mass Upload. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/05.mp3"
+  },
+  {
+   "teks": "Pilih Template Dasar, lalu klik Download.",
+   "mulai": 20.71,
+   "selesai": 23.635,
+   "sorot": "Download",
+   "narasiDari": "[friendly] Pilih Templet Dasar, lalu klik Download. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/06.mp3"
+  },
+  {
+   "teks": "Simpan filenya. Di laptop ini, template cukup diambil sekali.",
+   "mulai": 23.985,
+   "selesai": 28.348,
+   "narasiDari": "[friendly] Simpan filenya. Di laptop ini, templet cukup diambil sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/07.mp3"
+  },
+  {
+   "teks": "Sekarang buka website toko, lalu masuk ke Akun Saya.",
+   "mulai": 28.698,
+   "selesai": 32.668,
+   "narasiDari": "[friendly] Sekarang buka website toko, lalu masuk ke Akun Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/08.mp3"
+  },
+  {
+   "teks": "Geser ke bawah, klik Dropship Shopee.",
+   "mulai": 33.018,
+   "selesai": 35.866,
+   "sorot": "Dropship Shopee",
+   "narasiDari": "[friendly] Geser ke bawah, klik Dropship Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/09.mp3"
+  },
+  {
+   "teks": "Klik Pilih template Shopee saya, lalu masukkan file yang tadi.",
+   "mulai": 36.216,
+   "selesai": 40.186,
+   "sorot": "Pilih template Shopee saya",
+   "narasiDari": "[friendly] Klik Pilih templet Syopi saya, lalu masukkan file yang tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/10.mp3"
+  },
+  {
+   "teks": "Di bawahnya tampil produk ready stock dari toko.",
+   "mulai": 40.536,
+   "selesai": 43.854,
+   "narasiDari": "[friendly] Di bawahnya tampil produk redi stok dari toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/11.mp3"
+  },
+  {
+   "teks": "Centang produk yang ingin kamu jual.",
+   "mulai": 44.204,
+   "selesai": 46.555,
+   "narasiDari": "[friendly] Centang produk yang ingin kamu jual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/12.mp3"
+  },
+  {
+   "teks": "Lanjut ke harga. Markup itu tambahan dari harga normal toko.",
+   "mulai": 46.905,
+   "selesai": 51.189,
+   "narasiDari": "[friendly] Lanjut ke harga. Markap itu tambahan dari harga normal toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/13.mp3"
+  },
+  {
+   "teks": "Misalnya 20%. Harga Rp65.000 jadi Rp78.000 di Shopee.",
+   "mulai": 51.539,
+   "selesai": 57.417,
+   "narasiDari": "[friendly] Misalnya dua puluh persen. Harga enam puluh lima ribu jadi tujuh puluh delapan ribu di Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/14.mp3"
+  },
+  {
+   "teks": "Hitung juga potongan biaya dari Shopee, supaya kamu tetap untung.",
+   "mulai": 57.767,
+   "selesai": 61.894,
+   "narasiDari": "[friendly] Hitung juga potongan biaya dari Syopi, supaya kamu tetap untung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/15.mp3"
+  },
+  {
+   "teks": "Kalau sudah pas, klik Download.",
+   "mulai": 62.244,
+   "selesai": 64.438,
+   "sorot": "Download",
+   "narasiDari": "[friendly] Kalau sudah pas, klik Download. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/16.mp3"
+  },
+  {
+   "teks": "Cek lagi contoh harganya, lalu klik Unduh File Shopee.",
+   "mulai": 64.788,
+   "selesai": 68.576,
+   "sorot": "Unduh File Shopee",
+   "narasiDari": "[friendly] Cek lagi contoh harganya, lalu klik Unduh File Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/17.mp3"
+  },
+  {
+   "teks": "Balik lagi ke Mass Upload di Shopee, lalu buka Upload File.",
+   "mulai": 68.926,
+   "selesai": 73.367,
+   "sorot": "Upload File",
+   "narasiDari": "[friendly] Balik lagi ke Mass Upload di Syopi, lalu buka Upload File. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/18.mp3"
+  },
+  {
+   "teks": "Klik Pilih File, lalu masukkan file yang barusan kamu unduh.",
+   "mulai": 73.717,
+   "selesai": 77.687,
+   "narasiDari": "[friendly] Klik Pilih File, lalu masukkan file yang barusan kamu unduh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/19.mp3"
+  },
+  {
+   "teks": "Setelah selesai diproses, buka Belum Ditampilkan, lalu Draf.",
+   "mulai": 78.037,
+   "selesai": 82.321,
+   "narasiDari": "[friendly] Setelah selesai diproses, buka Belum Ditampilkan, lalu Draf. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/20.mp3"
+  },
+  {
+   "teks": "Kalau produkmu ada di sini, klik Ubah dan lengkapi kategorinya.",
+   "mulai": 82.671,
+   "selesai": 86.799,
+   "narasiDari": "[friendly] Kalau produkmu ada di sini, klik Ubah dan lengkapi kategorinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/21.mp3"
+  },
+  {
+   "teks": "Terakhir, klik Tampilkan supaya pembeli bisa melihat produkmu.",
+   "mulai": 87.149,
+   "selesai": 91.354,
+   "narasiDari": "[friendly] Terakhir, klik Tampilkan supaya pembeli bisa melihat produkmu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/22.mp3"
+  },
+  {
+   "teks": "Satu lagi, kode SKU-nya jangan diubah. Nanti dipakai untuk update stok.",
+   "mulai": 91.704,
+   "selesai": 96.694,
+   "narasiDari": "[friendly] Satu lagi, kode es ka u-nya jangan diubah. Nanti dipakai untuk update stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/23.mp3"
+  },
+  {
+   "teks": "Sekarang TikTok Shop. Caranya mirip, cuma template-nya beda.",
+   "mulai": 97.044,
+   "selesai": 101.877,
+   "narasiDari": "[friendly] Sekarang TikTok Shop. Caranya mirip, cuma templet-nya beda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/24.mp3"
+  },
+  {
+   "teks": "Di Seller Center, buka Kelola produk.",
+   "mulai": 102.227,
+   "selesai": 105.231,
+   "narasiDari": "[friendly] Di Seller Center, buka Kelola produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/25.mp3"
+  },
+  {
+   "teks": "Klik Tindakan sekaligus, lalu pilih Unggah sekaligus.",
+   "mulai": 105.581,
+   "selesai": 109.133,
+   "sorot": "Tindakan sekaligus",
+   "narasiDari": "[friendly] Klik Tindakan sekaligus, lalu pilih Unggah sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/26.mp3"
+  },
+  {
+   "teks": "Pilih kategori produkmu, lalu klik Unduh templat.",
+   "mulai": 109.483,
+   "selesai": 112.879,
+   "narasiDari": "[friendly] Pilih kategori produkmu, lalu klik Unduh templat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/27.mp3"
+  },
+  {
+   "teks": "Template-nya beda tiap kategori. Jual baju dan tas? Unduh dua-duanya.",
+   "mulai": 113.229,
+   "selesai": 117.827,
+   "narasiDari": "[friendly] Templet-nya beda tiap kategori. Jual baju dan tas? Unduh dua-duanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/28.mp3"
+  },
+  {
+   "teks": "Lalu di Akun Saya, klik Dropship TikTok Shop.",
+   "mulai": 118.177,
+   "selesai": 121.729,
+   "sorot": "Dropship TikTok Shop",
+   "narasiDari": "[friendly] Lalu di Akun Saya, klik Dropship TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/29.mp3"
+  },
+  {
+   "teks": "Masukkan template-nya, centang produk, dan atur Markup seperti tadi.",
+   "mulai": 122.079,
+   "selesai": 126.677,
+   "narasiDari": "[friendly] Masukkan templet-nya, centang produk, dan atur markap seperti tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/30.mp3"
+  },
+  {
+   "teks": "Setelah klik Download, cek kategori TikTok Shop-nya.",
+   "mulai": 127.027,
+   "selesai": 130.423,
+   "sorot": "Download",
+   "narasiDari": "[friendly] Setelah klik Download, cek kategori TikTok Shop-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/31.mp3"
+  },
+  {
+   "teks": "Kalau masih ada yang kosong, klik Pilih, lalu cari yang cocok.",
+   "mulai": 130.773,
+   "selesai": 134.979,
+   "narasiDari": "[friendly] Kalau masih ada yang kosong, klik Pilih, lalu cari yang cocok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/32.mp3"
+  },
+  {
+   "teks": "Kalau sudah lengkap, klik Unduh File TikTok Shop.",
+   "mulai": 135.329,
+   "selesai": 138.568,
+   "sorot": "Unduh File TikTok Shop",
+   "narasiDari": "[friendly] Kalau sudah lengkap, klik Unduh File TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/33.mp3"
+  },
+  {
+   "teks": "Di Seller Center, buka Langkah 2, lalu masukkan filenya di sini.",
+   "mulai": 138.918,
+   "selesai": 143.437,
+   "narasiDari": "[friendly] Di Seller Center, buka Langkah 2, lalu masukkan filenya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/34.mp3"
+  },
+  {
+   "teks": "Produkmu sudah tayang? Stoknya perlu rutin kamu perbarui.",
+   "mulai": 143.787,
+   "selesai": 147.653,
+   "narasiDari": "[friendly] Produkmu sudah tayang? Stoknya perlu rutin kamu perbarui. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/35.mp3"
+  },
+  {
+   "teks": "Jadi tidak ada pesanan masuk padahal barangnya sudah habis.",
+   "mulai": 148.003,
+   "selesai": 151.974,
+   "narasiDari": "[friendly] Jadi tidak ada pesanan masuk padahal barangnya sudah habis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/36.mp3"
+  },
+  {
+   "teks": "Di Shopee, buka Mass Update, lalu pilih Informasi Penjualan.",
+   "mulai": 152.324,
+   "selesai": 156.764,
+   "narasiDari": "[friendly] Di Syopi, buka Mass Update, lalu pilih Informasi Penjualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/37.mp3"
+  },
+  {
+   "teks": "Klik Buat, lalu download filenya.",
+   "mulai": 157.114,
+   "selesai": 159.805,
+   "narasiDari": "[friendly] Klik Buat, lalu download filenya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/38.mp3"
+  },
+  {
+   "teks": "Di Dropship Shopee, buka Update Stok, lalu masukkan file itu.",
+   "mulai": 160.155,
+   "selesai": 164.518,
+   "sorot": "Update Stok",
+   "narasiDari": "[friendly] Di Dropship Syopi, buka Update Stok, lalu masukkan file itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/39.mp3"
+  },
+  {
+   "teks": "Stoknya langsung diisi sesuai stok toko.",
+   "mulai": 164.868,
+   "selesai": 167.558,
+   "narasiDari": "[friendly] Stoknya langsung diisi sesuai stok toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/40.mp3"
+  },
+  {
+   "teks": "Klik Unduh File Shopee Terisi, lalu upload lagi di Mass Update.",
+   "mulai": 167.908,
+   "selesai": 172.192,
+   "sorot": "Unduh File Shopee Terisi",
+   "narasiDari": "[friendly] Klik Unduh File Syopi Terisi, lalu upload lagi di Mass Update. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/41.mp3"
+  },
+  {
+   "teks": "Kalau di TikTok Shop, buka Kelola stok, lalu Tambah stok sekaligus.",
+   "mulai": 172.542,
+   "selesai": 177.375,
+   "narasiDari": "[friendly] Kalau di TikTok Shop, buka Kelola stok, lalu Tambah stok sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/42.mp3"
+  },
+  {
+   "teks": "Pilih Unduh semua SKU, lalu masukkan filenya di Update Stok.",
+   "mulai": 177.725,
+   "selesai": 182.244,
+   "narasiDari": "[friendly] Pilih Unduh semua es ka u, lalu masukkan filenya di Update Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/43.mp3"
+  },
+  {
+   "teks": "Hasilnya kamu unggah lagi di halaman yang sama.",
+   "mulai": 182.594,
+   "selesai": 185.833,
+   "narasiDari": "[friendly] Hasilnya kamu unggah lagi di halaman yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/44.mp3"
+  },
+  {
+   "teks": "Nah, kalau ada pesanan masuk, order produknya di website toko.",
+   "mulai": 186.183,
+   "selesai": 190.467,
+   "narasiDari": "[friendly] Nah, kalau ada pesanan masuk, order produknya di website toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/45.mp3"
+  },
+  {
+   "teks": "Saat Request Kirim, centang Kirim sebagai dropship.",
+   "mulai": 190.817,
+   "selesai": 194.292,
+   "sorot": "Kirim sebagai dropship",
+   "narasiDari": "[friendly] Saat Rikwes Kirim, centang Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/46.mp3"
+  },
+  {
+   "teks": "Isi nama tokomu, jadi pengirimnya atas nama kamu.",
+   "mulai": 194.642,
+   "selesai": 198.429,
+   "narasiDari": "[friendly] Isi nama tokomu, jadi pengirimnya atas nama kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/47.mp3"
+  },
+  {
+   "teks": "Lalu pilih Punya Resi Sendiri dan isi nomor resi pesanannya.",
+   "mulai": 198.779,
+   "selesai": 202.985,
+   "sorot": "Punya Resi Sendiri",
+   "narasiDari": "[friendly] Lalu pilih Punya Resi Sendiri dan isi nomor resi pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/48.mp3"
+  },
+  {
+   "teks": "Toko yang kirim barangnya, kamu tinggal fokus jualan.",
+   "mulai": 203.335,
+   "selesai": 206.731,
+   "narasiDari": "[friendly] Toko yang kirim barangnya, kamu tinggal fokus jualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/49.mp3"
+  },
+  {
+   "teks": "Gampang, kan? Selamat jualan!",
+   "mulai": 207.081,
+   "selesai": 209.772,
+   "narasiDari": "[cheerfully] Gampang, kan? Selamat jualan! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "narasi": "suara/tutorial/11-dropship-shopee-tiktok/50.mp3"
+  }
+ ],
+ "salam": "Selamat jualan!",
+ "ringkasan": [
+  "Masukkan template, pilih produk, atur Markup",
+  "Upload filenya di Seller Center",
+  "Rutin perbarui stok"
+ ],
+ "caption": {
+  "pembuka": "Jual produk toko di Shopee dan TikTok Shop tanpa isi produk satu-satu. Begini caranya:",
+  "tagar": [
+   "#dropship",
+   "#jualandishopee",
+   "#tiktokshop"
+  ]
+ }
 }

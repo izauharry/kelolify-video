@@ -1,6 +1,6 @@
 # T11 · Jual di Shopee dan TikTok Shop (serial tutorial pembeli)
 
-- **Status:** draf, menunggu persetujuan pemilik. Data episode: `naskah/tutorial/11-dropship-shopee-tiktok.json`.
+- **Status:** naskah disetujui pemilik 23 Des 2026 20.34 WIB ("lanjut"). Suara Laras 50 kalimat dibuat (flow ElevenLabs `Tq0zeiPJF70YZzxRaFzs`, jangan dibuat ulang), menunggu ACC suara. Rekaman dan render belum. Data episode: `naskah/tutorial/11-dropship-shopee-tiktok.json`.
 - **Topik diminta pemilik 23 Des 2026.** Penerima video: mitra toko yang punya toko Shopee atau TikTok Shop.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat; 5t khusus akun seller).
 
