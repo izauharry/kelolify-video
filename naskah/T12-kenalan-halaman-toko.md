@@ -1,6 +1,6 @@
 # T12 · Kenalan dengan halaman toko (serial tutorial pembeli)
 
-- **Status:** draf, menunggu persetujuan pemilik. Data episode: `naskah/tutorial/12-kenalan-halaman-toko.json`.
+- **Status:** naskah 53 kalimat dan satu order contoh untuk Rima disetujui pemilik 23 Des 2026 22.15 WIB. Suara Laras lengkap (flow ElevenLabs `pLquzLuORgH35KbHv2A2`, jangan dibuat ulang), menunggu ACC suara. Data episode: `naskah/tutorial/12-kenalan-halaman-toko.json`; waktu di sana sementara sampai direkam.
 - **Topik dipilih pemilik 23 Des 2026.** Penerima video: pembeli dan mitra toko yang sudah punya akun.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat).
 
