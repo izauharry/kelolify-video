@@ -36,6 +36,8 @@ const EJAAN_SALAH = [
   [/\bpe o\b|\bpe-o\b/i, 'PO harus "P,O"'],
   [/\bPO\b/, 'PO harus ditulis "P,O" di teks ucapan'],
   [/\bDP\b|\bdepe\b/i, 'DP harus "d.p."'],
+  // Ep1–4 dibuat sebelum pilihan ini.
+  ...(nas.id >= "05" ? [[/\bha-pe|\bHP\b/, 'HP harus ditulis "hapé" ("hapénya") di teks ucapan (pilihan pemilik 23 Des)']] : []),
   [/\bkeep\b|\bkiip\b/i, 'Keep harus ditulis "kip" di teks ucapan (pemilik 18 Des: "kiip"/"Keep" terdengar salah)'],
   [/\bpcs\b/i, 'pcs harus "pis"'],
 ];

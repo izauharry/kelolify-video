@@ -85,7 +85,7 @@ async function utama() {
       sapu(document.body);
       new MutationObserver(() => sapu(document.body)).observe(document.body, { childList: true, subtree: true, characterData: true });
     });
-  }, { SLUG, SLUG_TAMPIL, HP_TAMPIL, ULANG: BAGIAN === 5 });
+  }, { SLUG, SLUG_TAMPIL, HP_TAMPIL, ULANG: BAGIAN === 5 || BAGIAN === 2 });
   const page = await context.newPage();
   const jeda = (ms) => page.waitForTimeout(ms);
 
@@ -465,7 +465,11 @@ function saatKilat(mp4) {
   for (let i = 0; i * 3 + 2 < raw.length; i++) {
     const m = raw[i * 3] > 150 && raw[i * 3 + 1] < 90 && raw[i * 3 + 2] > 150;
     if (m) lihat = true;
-    else if (lihat) return i / FPS;
+    else if (lihat) {
+      // Normalnya ±1,17 dtk. Jauh lebih awal = perekam terlambat mulai dan jamnya meleset: rekam ulang.
+      if (i / FPS < 0.9) throw new Error(`Perekam terlambat mulai (kilat di ${(i / FPS).toFixed(2)} dtk): rekam ulang bagian ini`);
+      return i / FPS;
+    }
   }
   throw new Error('Kilat penyamaan jam tidak ditemukan');
 }
@@ -523,7 +527,7 @@ function gabung() {
 }
 
 // ---- Layar chat gambar sendiri -------------------------------------------------------------------------------
-function jamKini() { return BAGIAN === 5 ? '08:01' : new Intl.DateTimeFormat('id-ID', { timeZone: 'Asia/Jakarta', hour: '2-digit', minute: '2-digit' }).format(new Date()).replace('.', ':'); }
+function jamKini() { return BAGIAN === 5 ? '08:01' : BAGIAN === 2 ? '08:00' : new Intl.DateTimeFormat('id-ID', { timeZone: 'Asia/Jakarta', hour: '2-digit', minute: '2-digit' }).format(new Date()).replace('.', ':'); }
 function gayaChat() {
   return `<style>*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}html,body{height:100%}body{font:16px/1.42 Inter,"Noto Sans","Noto Color Emoji",sans-serif;color:#222126;background:#EEF0F6;display:flex;flex-direction:column}
   header{background:#fff;padding:14px 14px 12px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #DDE0EA;flex:none}header b{font-size:17px;display:block}header small{color:#6A6A75;font-size:12.5px}

@@ -5,7 +5,7 @@
 set -euo pipefail
 R=public/rekaman/05-website-toko-saya.mp4
 # awal:akhir:pengganti (nomor bingkai 30 fps)
-DAFTAR="186:191:184 192:211:214 561:566:559 567:580:584 1338:1346:1336 1458:1475:1456 1476:1503:1508 4460:4494:4458 4536:4576:4582"
+DAFTAR="186:191:184 192:211:214 561:566:559 567:580:584 1338:1346:1336 1458:1475:1456 1476:1503:1508 4439:4473:4437 4515:4555:4561"
 [ -f "$R.asli" ] || cp "$R" "$R.asli"
 masuk=(-i "$R.asli"); saring=""; lalu="0:v"; n=0
 for d in $DAFTAR; do
