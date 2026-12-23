@@ -237,6 +237,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    bergulir (cek-sop 4l). (c) klik jatuh di tengah nama tombolnya dan kotaknya tampil 0,9 dtk sebelumnya (`dahulu`). (d) layar tidak diam > 3 dtk saat narasi
    menunjuk sesuatu: beri sorot. Tanpa rekam ulang: `scripts/rekam/12-rapatkan.py` menyusun ulang waktu rekaman, klik, sorot, dan suara.
    Video yang lewat rawvideo kehilangan penanda warna (merah toko jadi jingga): pakai `-bsf:v h264_metadata=…`, diperiksa cek-sop 4m.
+5ac. **Kotak sorot hilang sebelum halaman bergeser** (ep13, 24 Des 2026): sesudah `--gabung`/perapatan jalankan `python3 scripts/rekam/tampil-sampai.py <id>`; tanpa itu kotak
+   tersisa 0,1-0,3 dtk di atas isi yang sudah berganti atau terseret ke bawah subtitle. Diperiksa cek-sop mulai episode 13.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.

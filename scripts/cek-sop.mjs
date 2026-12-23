@@ -281,6 +281,14 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
     let beda = 0, n = 0;
     for (let y = Math.max(0, Math.round(k.y)); y < Math.min(T, k.y + k.h); y++) for (let x = Math.max(0, Math.round(k.x)); x < Math.min(L, k.x + k.w); x++) { beda += Math.abs(stdout[f0 * B + y * L + x] - stdout[f1 * B + y * L + x]); n++; }
     if (f1 > f0 && beda / n > 4) GAGAL(`${komp(awal)} dtk "${k.label}": kotak tampil sebelum isinya siap (beri tampilSejak)`);
+    // 5ac. Kotak sorot juga tidak boleh tersisa sesudah isinya berganti atau halamannya bergeser (ep13).
+    if (id >= "13" && k.sorot) {
+      const kotakBerikut = kt[i + 1] ? Math.max(kt[i + 1].tampilSejak ?? -1, kt[i + 1].t - (kt[i + 1].sorot ? 1 : (kt[i + 1].dahulu ?? 0.5))) : Infinity;
+      const f2 = Math.floor((Math.min(k.t + (k.lama ?? 2) + 0.4, kotakBerikut, k.tampilSampai ?? Infinity) - 0.05) * 10), fa = Math.ceil(k.t * 10);
+      let b2 = 0;
+      for (let y = Math.max(0, Math.round(k.y)); y < Math.min(T, k.y + k.h); y++) for (let x = Math.max(0, Math.round(k.x)); x < Math.min(L, k.x + k.w); x++) b2 += Math.abs(stdout[f2 * B + y * L + x] - stdout[fa * B + y * L + x]);
+      if (f2 > fa && b2 / n > 4) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak tersisa sesudah isinya berganti (jalankan scripts/rekam/tampil-sampai.py ${id})`);
+    }
   });
 }
 

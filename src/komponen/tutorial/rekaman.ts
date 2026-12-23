@@ -31,6 +31,8 @@ export type Ketukan = {
   segera?: boolean;
   /** Kotak dan titik baru tampil mulai detik ini (halaman masih bergeser sebelumnya). */
   tampilSejak?: number;
+  /** Kotak sorot sudah hilang pada detik ini (isinya berganti atau halaman bergeser sesudahnya); diisi scripts/rekam/tampil-sampai.py. */
+  tampilSampai?: number;
   /** Kotak klik tampil sekian detik sebelum ditekan (bawaan 0,5). Kamera ikut tiba lebih awal. */
   dahulu?: number;
   /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
