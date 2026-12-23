@@ -1,6 +1,6 @@
 # T12 · Kenalan dengan halaman toko (serial tutorial pembeli)
 
-- **Status:** naskah 53 kalimat dan satu order contoh untuk Rima disetujui pemilik 23 Des 2026 22.15 WIB. Suara Laras lengkap (flow ElevenLabs `pLquzLuORgH35KbHv2A2`, jangan dibuat ulang), menunggu ACC suara. Data episode: `naskah/tutorial/12-kenalan-halaman-toko.json`; waktu di sana sementara sampai direkam.
+- **Status:** naskah 53 kalimat dan satu order contoh untuk Rima disetujui pemilik 23 Des 2026 22.15 WIB. Suara Laras lengkap (flow ElevenLabs `pLquzLuORgH35KbHv2A2`, jangan dibuat ulang), disetujui pemilik 22.24 WIB. Direkam 23 Des malam (`scripts/rekam/12-kenalan-halaman-toko.cjs`), pratinjau menunggu ACC. Data episode: `naskah/tutorial/12-kenalan-halaman-toko.json`.
 - **Topik dipilih pemilik 23 Des 2026.** Penerima video: pembeli dan mitra toko yang sudah punya akun.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat).
 
@@ -17,8 +17,9 @@ Dilihat 23 Des 2026 di contoh.kelolify.com (akun demo Rima) dan dibaca di Keloli
   ("Tagihan Barang + Ongkir").
 - Pengiriman: Dikemas, Dikirim (resi + tombol Pesanan Diterima), Selesai.
 
-## Rencana rekam (sesudah naskah dan suara disetujui)
+## Catatan rekam (23 Des 2026)
 - Akun Rima, paling lambat 29 Des 2026: keep Tunik Army/XL (Belum Lunas + Batas keep) hangus 30 Des.
+- Yang dibuat untuk rekaman: PO-E7560A158D, Tagihan Barang #30502 Rp42.415 (belum lunas, jatuh tempo 26 Des). Produk uji berawalan "UJI" disembunyikan dari Beranda di rekaman.
 - Di luar kamera: order Scarf Samastha 1 pcs, Buat Tagihan Saja, ACC admin, biarkan belum lunas (isi tab Belum Lunas dan
   angka merah menu Tagihan). Jangan menagihkan Tunik Army: batas keep-nya dipakai kalimat 19. Lalu isi Keranjang 1 produk.
 - Hanya disorot, tidak diklik: Keep Produk, Pesanan Diterima, Hubungi Admin.
@@ -26,7 +27,7 @@ Dilihat 23 Des 2026 di contoh.kelolify.com (akun demo Rima) dan dibaca di Keloli
   2/5 Lunas) ditampilkan dengan mengganti teks dan warna label di rekaman saja, sesuai kode (`getStatusTone`, `cartBadgeColor`).
 - Klik nomor tagihan memakai tagihan Scarf yang belum lunas. Bayar Sekarang hanya disorot.
 - Nomor WA dan slug akun demo ditulis ulang di rekaman (pola ep5/ep7). Rossa Legging tidak punya foto.
-- Belum Ready: "PO Ditutup". Sampai rekaman jadi, jangan ada yang mengubah Keep dan Pengiriman Rima.
+- Belum Ready: "PO Ditutup".
 
 ## Tidak dibahas
 - Label Gagal Produksi dan Barang Datang (jarang), label promo, voucher, bundling, hadiah.
