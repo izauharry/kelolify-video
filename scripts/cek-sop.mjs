@@ -219,6 +219,18 @@ const zoomKetukan = new Map();
   }
 }
 
+// 4e. Dua kotak kuning tidak boleh tampil bersamaan (ep9 23 Des 2026: kotak alamat muncul sebelum tombol sebelumnya
+// diklik). Rentang tampil meniru KotakSorot di LayarRekaman.tsx: sorot mulai 1,0 dtk sebelum t, pudar 0,4 dtk.
+if (id >= "09") {
+  const tampil = rek.ketukan
+    .map((k) => ({ k, a: k.t - (k.sorot ? 1.0 : k.segera ? 0 : 0.5), b: k.t + (k.sorot ? (k.lama ?? 2) + 0.4 : (k.segera ? 0.3 : 0.05) + 0.12) }))
+    .sort((x, y) => x.a - y.a);
+  for (let i = 1; i < tampil.length; i++) {
+    const lebih = tampil[i - 1].b - tampil[i].a;
+    if (lebih > 0.25) GAGAL(`${komp(tampil[i].k.t)} dtk: kotak "${tampil[i - 1].k.label}" dan "${tampil[i].k.label}" tampil bersamaan ${lebih.toFixed(2)} dtk`);
+  }
+}
+
 // 4b. Zona tertutup (pemilik 18 Des, pratinjau ep3): elemen yang diklik/disorot tidak boleh berada di bawah
 // subtitle atau di bawah bar langkah saat kamera zoom. Meniru hitungan kamera di LayarRekaman.tsx (konstanta dibaca
 // dari kodenya supaya tidak menyimpang).

@@ -285,17 +285,78 @@
       "istilah": "Pesan via WhatsApp",
       "tempat": "tombol keranjang website (dilihat 22 Des 2026)"
     },
-    { "istilah": "Beli tanpa akun", "tempat": "tombol keranjang (hanya bila admin menyalakan Izinkan pesan tanpa akun)" },
-    { "istilah": "Data Kirim", "tempat": "langkah 1 Beli tanpa Akun" },
-    { "istilah": "Ringkasan", "tempat": "langkah 2 Beli tanpa Akun" },
-    { "istilah": "Ubah", "tempat": "tombol kartu Dikirim ke di Ringkasan" },
-    { "istilah": "Lanjut ke Pembayaran", "tempat": "tombol Ringkasan" },
-    { "istilah": "Salin Nomor Rekening", "tempat": "tombol halaman bayar" },
-    { "istilah": "Pilih Foto atau PDF", "tempat": "tombol Bukti transfer, Beli tanpa Akun" },
-    { "istilah": "Kirim Pesanan", "tempat": "tombol akhir Beli tanpa Akun" },
-    { "istilah": "Kirim ke WhatsApp Saya", "tempat": "tombol layar Pesanan terkirim" },
-    { "istilah": "Cek Pesanan", "tempat": "judul halaman link status pesanan" },
-    { "istilah": "Menunggu konfirmasi toko", "tempat": "status di Cek Pesanan" }
+    {
+      "istilah": "Beli tanpa akun",
+      "tempat": "tombol keranjang (hanya bila admin menyalakan Izinkan pesan tanpa akun)"
+    },
+    {
+      "istilah": "Data Kirim",
+      "tempat": "langkah 1 Beli tanpa Akun"
+    },
+    {
+      "istilah": "Ringkasan",
+      "tempat": "langkah 2 Beli tanpa Akun"
+    },
+    {
+      "istilah": "Ubah",
+      "tempat": "tombol kartu Dikirim ke di Ringkasan"
+    },
+    {
+      "istilah": "Lanjut ke Pembayaran",
+      "tempat": "tombol Ringkasan"
+    },
+    {
+      "istilah": "Salin Nomor Rekening",
+      "tempat": "tombol halaman bayar"
+    },
+    {
+      "istilah": "Pilih Foto atau PDF",
+      "tempat": "tombol Bukti transfer, Beli tanpa Akun"
+    },
+    {
+      "istilah": "Kirim Pesanan",
+      "tempat": "tombol akhir Beli tanpa Akun"
+    },
+    {
+      "istilah": "Kirim ke WhatsApp Saya",
+      "tempat": "tombol layar Pesanan terkirim"
+    },
+    {
+      "istilah": "Cek Pesanan",
+      "tempat": "judul halaman link status pesanan"
+    },
+    {
+      "istilah": "Menunggu konfirmasi toko",
+      "tempat": "status di Cek Pesanan"
+    },
+    {
+      "istilah": "Daftar",
+      "tempat": "halaman Masuk, tab pendaftaran akun"
+    },
+    {
+      "istilah": "Lanjut: Isi Alamat",
+      "tempat": "tombol di halaman Daftar Akun"
+    },
+    {
+      "istilah": "Isi Alamat Sekarang",
+      "tempat": "tombol di Lengkapi Pendaftaran"
+    },
+    {
+      "istilah": "Tambah Alamat",
+      "tempat": "tombol simpan di formulir alamat"
+    },
+    {
+      "istilah": "Daftar Sekarang",
+      "tempat": "tombol akhir pendaftaran mitra"
+    },
+    {
+      "istilah": "Mulai Belanja dengan Harga Khusus",
+      "tempat": "tombol sesudah jadi mitra"
+    },
+    {
+      "istilah": "Daftar Mitra",
+      "tempat": "banner di Akun Saya (di layar: Daftar Mitra / Reseller)"
+    }
   ],
   "kosakata": [
     "tagihan",
