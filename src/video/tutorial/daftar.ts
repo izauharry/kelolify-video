@@ -14,7 +14,8 @@ import ep08 from "../../../naskah/tutorial/08-order-tanpa-akun.json";
 import ep09 from "../../../naskah/tutorial/09-daftar-jadi-mitra.json";
 import ep10 from "../../../naskah/tutorial/10-cari-dan-simpan-produk.json";
 import ep11 from "../../../naskah/tutorial/11-dropship-shopee-tiktok.json";
+import ep12 from "../../../naskah/tutorial/12-kenalan-halaman-toko.json";
 import ep13 from "../../../naskah/tutorial/13-satu-belanja-empat-alamat.json";
 import type { DataEpisode } from "./episode";
 
-export const EPISODE: DataEpisode[] = [contoh as DataEpisode, ep01 as DataEpisode, ep02 as DataEpisode, ep03 as DataEpisode, ep04 as DataEpisode, ep05 as DataEpisode, ep06 as DataEpisode, ep07 as DataEpisode, ep08 as DataEpisode, ep09 as DataEpisode, ep10 as DataEpisode, ep11 as DataEpisode, ep13 as DataEpisode];
+export const EPISODE: DataEpisode[] = [contoh as DataEpisode, ep01 as DataEpisode, ep02 as DataEpisode, ep03 as DataEpisode, ep04 as DataEpisode, ep05 as DataEpisode, ep06 as DataEpisode, ep07 as DataEpisode, ep08 as DataEpisode, ep09 as DataEpisode, ep10 as DataEpisode, ep11 as DataEpisode, ep12 as DataEpisode, ep13 as DataEpisode];

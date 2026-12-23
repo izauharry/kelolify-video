@@ -230,12 +230,13 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Ep13: kedipan juga bisa berisi teks ("Menghitung ulang...", formulir kosong) selama 2-4 bingkai: lihat potret tiap keadaan layar yang
    umurnya < 10 bingkai, bukan hanya layar kosong. Contoh: daftar bingkai di `13-rapatkan.py`.
 5aa. **PO ditulis "p.o." di teks ucapan** (pemilik 23 Des 2026, ep12: "revisi pengucapan PO"): "P,O" dibaca "P… O" dengan jeda sampai 0,7 dtk; "p.o."
-   dibaca menyatu seperti "d.p.". Cek panjang katanya di `media[].words` ElevenLabs (≤ 0,4 dtk). cek-sop GAGAL pada "P,O" mulai episode 12.
+   dibaca menyatu "pe-o" seperti "d.p." (contohnya disetujui pemilik 24 Des 00.00 WIB). Cek panjang katanya di `media[].words` ElevenLabs (≤ 0,4 dtk). cek-sop GAGAL pada "P,O" mulai episode 12.
 5ab. **Hening dan kotak sorot diukur dari hasilnya, bukan dari data** (pemilik 23 Des 2026, ep12: "masih ada jeda atau animasi terlambat"):
    (a) mp3 ElevenLabs membawa 0,3-0,4 dtk hening di ujung, jadi sela "0,35" terdengar 0,7-0,9. Buang hening ujung, hening dalam kalimat ≤ 0,3 dtk;
    cek-sop 2b mengukurnya. (b) kotak sorot muncul 1 dtk sebelum `t`: tanpa `tampilSejak` kotak menyala saat label lama masih tampil atau halaman masih
    bergulir (cek-sop 4l). (c) klik jatuh di tengah nama tombolnya dan kotaknya tampil 0,9 dtk sebelumnya (`dahulu`). (d) layar tidak diam > 3 dtk saat narasi
    menunjuk sesuatu: beri sorot. Tanpa rekam ulang: `scripts/rekam/12-rapatkan.py` menyusun ulang waktu rekaman, klik, sorot, dan suara.
+   Video yang lewat rawvideo kehilangan penanda warna (merah toko jadi jingga): pakai `-bsf:v h264_metadata=…`, diperiksa cek-sop 4m.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
