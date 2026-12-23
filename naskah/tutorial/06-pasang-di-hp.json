@@ -1,7 +1,7 @@
 {
   "id": "06-pasang-di-hp",
-  "status": "draf",
-  "catatan": "Episode 6 serial tutorial pembeli: install aplikasi toko di HP (Android dan iPhone). Narasi dirombak 23 Des 2026 atas permintaan pemilik (versi sebelumnya kaku: ikon, pasang), MENUNGGU persetujuan. Suara versi lama tidak dipakai. Waktu SEMENTARA. Layar Chrome, Safari, dan layar utama HP = mockup buatan sendiri tanpa merek ponsel; halaman toko = contoh.kelolify.com.",
+  "status": "disetujui",
+  "catatan": "Episode 6 serial tutorial pembeli: install aplikasi toko di HP (Android dan iPhone). Narasi dirombak 23 Des 2026 atas permintaan pemilik (versi sebelumnya kaku: ikon, pasang), disetujui hari itu juga. Suara Laras dibuat ulang, MENUNGGU ACC. Waktu SEMENTARA. Layar Chrome, Safari, dan layar utama HP = mockup buatan sendiri tanpa merek ponsel; halaman toko = contoh.kelolify.com.",
   "label": "Tutorial belanja · Episode 6",
   "judul": "Install aplikasi toko di HP",
   "sorotJudul": "aplikasi toko",
@@ -9,180 +9,228 @@
   "rekaman": "rekaman/06-pasang-di-hp",
   "potong": {
     "mulai": 0,
-    "selesai": 81.04
+    "selesai": 83.69
   },
   "langkah": [
     {
       "nomor": 1,
       "judul": "Android: buka tokonya di Chrome",
-      "mulai": 7.99
+      "mulai": 8.06
     },
     {
       "nomor": 2,
       "judul": "Klik Pasang sekarang",
-      "mulai": 11.7
+      "mulai": 11.58
     },
     {
       "nomor": 3,
       "judul": "Buka aplikasinya",
-      "mulai": 20.5
+      "mulai": 20.54
     },
     {
       "nomor": 4,
       "judul": "Lewat menu Chrome: Instal",
-      "mulai": 28.54
+      "mulai": 29.26
     },
     {
       "nomor": 5,
       "judul": "iPhone: buka tokonya di Safari",
-      "mulai": 47.57
+      "mulai": 50.22
     },
     {
       "nomor": 6,
       "judul": "Titik tiga, lalu Bagikan",
-      "mulai": 51.63
+      "mulai": 54.14
     },
     {
       "nomor": 7,
       "judul": "Tambah ke Layar Utama",
-      "mulai": 61.33
+      "mulai": 63.13
     },
     {
       "nomor": 8,
       "judul": "Aplikasi ada di iPhone",
-      "mulai": 69.85
+      "mulai": 72.41
     }
   ],
   "kalimat": [
     {
       "teks": "Masih cari link order tiap mau order produk?",
       "mulai": 0.3,
-      "selesai": 3.33
+      "selesai": 3.26,
+      "narasi": "suara/tutorial/06-pasang-di-hp/01.mp3",
+      "narasiDari": "[cheerfully] Masih cari link order tiap mau order produk? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Install aja aplikasinya di HP, biar order lebih gampang.",
-      "mulai": 3.73,
-      "selesai": 7.59
+      "mulai": 3.66,
+      "selesai": 7.66,
+      "narasi": "suara/tutorial/06-pasang-di-hp/02.mp3",
+      "narasiDari": "[cheerfully] Install aja aplikasinya di hapé, biar order lebih gampang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pakai Android? Buka dulu link tokonya di Chrome.",
-      "mulai": 7.99,
-      "selesai": 11.3
+      "mulai": 8.06,
+      "selesai": 11.18,
+      "narasi": "suara/tutorial/06-pasang-di-hp/03.mp3",
+      "narasiDari": "[friendly] Pakai Android? Buka dulu link tokonya di Chrome. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tunggu sebentar, nanti muncul popup install di bawah.",
-      "mulai": 11.7,
-      "selesai": 15.49
+      "mulai": 11.58,
+      "selesai": 15.18,
+      "narasi": "suara/tutorial/06-pasang-di-hp/04.mp3",
+      "narasiDari": "[friendly] Tunggu sebentar, nanti muncul pop-ap install di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Pasang sekarang.",
-      "mulai": 15.89,
-      "selesai": 17.49,
-      "sorot": "Pasang sekarang"
+      "mulai": 15.58,
+      "selesai": 17.26,
+      "sorot": "Pasang sekarang",
+      "narasi": "suara/tutorial/06-pasang-di-hp/05.mp3",
+      "narasiDari": "[friendly] Klik Pasang sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Di kotak yang muncul, klik Instal.",
-      "mulai": 17.89,
-      "selesai": 20.1,
-      "sorot": "Instal"
+      "mulai": 17.66,
+      "selesai": 20.14,
+      "sorot": "Instal",
+      "narasi": "suara/tutorial/06-pasang-di-hp/06.mp3",
+      "narasiDari": "[friendly] Di kotak yang muncul, klik Instal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Selesai! Aplikasinya sudah ada di HP kamu.",
-      "mulai": 20.5,
-      "selesai": 23.4
+      "mulai": 20.54,
+      "selesai": 24.14,
+      "narasi": "suara/tutorial/06-pasang-di-hp/07.mp3",
+      "narasiDari": "[cheerfully] Selesai! Aplikasinya sudah ada di hapé kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Mau order? Tinggal buka aplikasinya, nggak usah cari link lagi.",
-      "mulai": 23.8,
-      "selesai": 28.14
+      "mulai": 24.54,
+      "selesai": 28.86,
+      "narasi": "suara/tutorial/06-pasang-di-hp/08.mp3",
+      "narasiDari": "[cheerfully] Mau order? Tinggal buka aplikasinya, nggak usah cari link lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Popup-nya nggak muncul? Tenang, ada cara lain.",
-      "mulai": 28.54,
-      "selesai": 32.4
+      "mulai": 29.26,
+      "selesai": 32.94,
+      "narasi": "suara/tutorial/06-pasang-di-hp/09.mp3",
+      "narasiDari": "[warmly] Pop-apnya nggak muncul? Tenang, ada cara lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik titik tiga di kanan atas.",
-      "mulai": 32.8,
-      "selesai": 34.87
+      "mulai": 33.34,
+      "selesai": 35.42,
+      "narasi": "suara/tutorial/06-pasang-di-hp/10.mp3",
+      "narasiDari": "[friendly] Klik titik tiga di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih Instal dan buat pintasan.",
-      "mulai": 35.27,
-      "selesai": 37.41,
-      "sorot": "Instal dan buat pintasan"
+      "mulai": 35.82,
+      "selesai": 38.38,
+      "sorot": "Instal dan buat pintasan",
+      "narasi": "suara/tutorial/06-pasang-di-hp/11.mp3",
+      "narasiDari": "[friendly] Pilih Instal dan buat pintasan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ada juga HP yang tulisannya Tambahkan ke layar utama. Sama aja.",
-      "mulai": 37.81,
-      "selesai": 42.15,
-      "sorot": "Tambahkan ke layar utama"
+      "mulai": 38.78,
+      "selesai": 43.82,
+      "sorot": "Tambahkan ke layar utama",
+      "narasi": "suara/tutorial/06-pasang-di-hp/12.mp3",
+      "narasiDari": "[warmly] Ada juga hapé yang tulisannya Tambahkan ke layar utama. Sama aja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Habis itu, klik Instal.",
-      "mulai": 42.55,
-      "selesai": 44.15,
-      "sorot": "Instal"
+      "mulai": 44.22,
+      "selesai": 46.38,
+      "sorot": "Instal",
+      "narasi": "suara/tutorial/06-pasang-di-hp/13.mp3",
+      "narasiDari": "[friendly] Habis itu, klik Instal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Beres! Aplikasinya sudah bisa dipakai.",
-      "mulai": 44.55,
-      "selesai": 47.17
+      "mulai": 46.78,
+      "selesai": 49.82,
+      "narasi": "suara/tutorial/06-pasang-di-hp/14.mp3",
+      "narasiDari": "[cheerfully] Beres! Aplikasinya sudah bisa dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau kamu pakai iPhone, buka link tokonya di Safari.",
-      "mulai": 47.57,
-      "selesai": 51.23
+      "mulai": 50.22,
+      "selesai": 53.74,
+      "narasi": "suara/tutorial/06-pasang-di-hp/15.mp3",
+      "narasiDari": "[friendly] Kalau kamu pakai iPhone, buka link tokonya di Safari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik titik tiga di sebelah link tokonya.",
-      "mulai": 51.63,
-      "selesai": 54.39
+      "mulai": 54.14,
+      "selesai": 56.54,
+      "narasi": "suara/tutorial/06-pasang-di-hp/16.mp3",
+      "narasiDari": "[friendly] Klik titik tiga di sebelah link tokonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih Bagikan.",
-      "mulai": 54.79,
-      "selesai": 56.39,
-      "sorot": "Bagikan"
+      "mulai": 56.94,
+      "selesai": 58.49,
+      "sorot": "Bagikan",
+      "narasi": "suara/tutorial/06-pasang-di-hp/17.mp3",
+      "narasiDari": "[friendly] Pilih Bagikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Nggak ada titik tiga? Langsung klik tombol Bagikan di bawah.",
-      "mulai": 56.79,
-      "selesai": 60.93,
-      "sorot": "Bagikan"
+      "mulai": 58.89,
+      "selesai": 62.73,
+      "sorot": "Bagikan",
+      "narasi": "suara/tutorial/06-pasang-di-hp/18.mp3",
+      "narasiDari": "[warmly] Nggak ada titik tiga? Langsung klik tombol Bagikan di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Geser ke bawah, pilih Tambah ke Layar Utama.",
-      "mulai": 61.33,
-      "selesai": 64.36,
-      "sorot": "Tambah ke Layar Utama"
+      "mulai": 63.13,
+      "selesai": 66.41,
+      "sorot": "Tambah ke Layar Utama",
+      "narasi": "suara/tutorial/06-pasang-di-hp/19.mp3",
+      "narasiDari": "[friendly] Geser ke bawah, pilih Tambah ke Layar Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Buka sebagai App Web biarkan aktif, ya.",
-      "mulai": 64.76,
-      "selesai": 67.45,
-      "sorot": "Buka sebagai App Web"
+      "mulai": 66.81,
+      "selesai": 69.61,
+      "sorot": "Buka sebagai App Web",
+      "narasi": "suara/tutorial/06-pasang-di-hp/20.mp3",
+      "narasiDari": "[friendly] Buka sebagai App Web biarkan aktif, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Terakhir, klik Tambah.",
-      "mulai": 67.85,
-      "selesai": 69.45,
-      "sorot": "Tambah"
+      "mulai": 70.01,
+      "selesai": 72.01,
+      "sorot": "Tambah",
+      "narasi": "suara/tutorial/06-pasang-di-hp/21.mp3",
+      "narasiDari": "[friendly] Terakhir, klik Tambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Aplikasinya sudah ada di iPhone kamu.",
-      "mulai": 69.85,
-      "selesai": 72.4
+      "mulai": 72.41,
+      "selesai": 75.37,
+      "narasi": "suara/tutorial/06-pasang-di-hp/22.mp3",
+      "narasiDari": "[cheerfully] Aplikasinya sudah ada di iPhone kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau diminta masuk, pakai akun yang biasa kamu pakai.",
-      "mulai": 72.8,
-      "selesai": 76.52
+      "mulai": 75.77,
+      "selesai": 79.21,
+      "narasi": "suara/tutorial/06-pasang-di-hp/23.mp3",
+      "narasiDari": "[friendly] Kalau diminta masuk, pakai akun yang biasa kamu pakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sekarang order tinggal dari aplikasi. Selamat belanja!",
-      "mulai": 76.92,
-      "selesai": 80.64
+      "mulai": 79.61,
+      "selesai": 83.29,
+      "narasi": "suara/tutorial/06-pasang-di-hp/24.mp3",
+      "narasiDari": "[cheerfully] Sekarang order tinggal dari aplikasi. Selamat belanja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     }
   ],
   "ringkasan": [
