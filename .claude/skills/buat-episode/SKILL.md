@@ -258,3 +258,5 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   list (53 ditolak 429 "too many content generations queued"), sambungkan ke satu node tts mode `each`, jalankan satu node per ±28 dtk. Jangan
   baca hasilnya lewat `creative_get_flow_run_status` (±3 rb token per kalimat): ambil mp3-nya dari `GET /v1/history` +
   `/v1/history/<id>/audio` (kunci dummy, `dialogue[0].text` = prompt). Pangkas hening, lalu cocokkan ucapan tiap bab dengan speech-to-text.
+- **Ejaan ucapan hasil uji A02** (24 Des 2026): "AI" dan "ChatGPT" ditulis apa adanya ("ei-ai"/"ji-pi-ti" dibaca berantakan). Huruf sesudah
+  "p.o." ditulis kecil ("p.o. datang"); "p.o. Datang" dibaca seperti kalimat baru dengan jeda 0,4 dtk. Tanda "/" jadi "atau", "&" jadi "dan".

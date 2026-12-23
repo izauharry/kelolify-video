@@ -1,8 +1,8 @@
 {
   "id": "A02-isi-menu-akun",
-  "status": "draf",
+  "status": "disetujui",
   "seri": "admin",
-  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan (14,5 huruf/dtk), dirapikan sesudah rekaman.",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu dari panjang suara Laras + sela 0,35 dtk, dirapikan lagi sesudah rekaman.",
   "label": "Tutorial admin · Episode 2",
   "judul": "Isi menu Akun",
   "sorotJudul": "menu Akun",
@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A02-isi-menu-akun",
   "potong": {
     "mulai": 0,
-    "selesai": 701.44
+    "selesai": 681.67
   },
   "langkah": [
     {
@@ -21,1043 +21,1399 @@
     {
       "nomor": 2,
       "judul": "Pelanggan: data dan levelnya",
-      "mulai": 49.97
+      "mulai": 48.72
     },
     {
       "nomor": 3,
       "judul": "Stok: jumlah barang dan riwayatnya",
-      "mulai": 110.15
+      "mulai": 103.68
     },
     {
       "nomor": 4,
       "judul": "Promo & Diskon: lima cara memberi potongan",
-      "mulai": 149.23
+      "mulai": 144.34
     },
     {
       "nomor": 5,
       "judul": "Laporan dan catatan uang toko",
-      "mulai": 204.3
+      "mulai": 198.71
     },
     {
       "nomor": 6,
       "judul": "Penjualan & Pembelian",
-      "mulai": 298.53
+      "mulai": 296.46
     },
     {
       "nomor": 7,
       "judul": "Katalog: merapikan barang jualan",
-      "mulai": 371.65
+      "mulai": 363.5
     },
     {
       "nomor": 8,
       "judul": "Pelanggan & Admin: level, poin, dan tim",
-      "mulai": 420.44
+      "mulai": 411.95
     },
     {
       "nomor": 9,
       "judul": "Pengaturan: tampilan dan aturan toko",
-      "mulai": 478.07
+      "mulai": 466.38
     },
     {
       "nomor": 10,
       "judul": "Pengaturan: rekening, ongkir, dan cetak",
-      "mulai": 551.24
+      "mulai": 534.94
     },
     {
       "nomor": 11,
       "judul": "Komunikasi, langganan, dan data toko",
-      "mulai": 619.58
+      "mulai": 600.35
     }
   ],
   "kalimat": [
     {
       "mulai": 0.7,
-      "selesai": 4.63,
-      "teks": "Halo! Bingung mencari menu yang tidak ada di bawah layar?"
+      "selesai": 4.23,
+      "teks": "Halo! Bingung mencari menu yang tidak ada di bawah layar?",
+      "narasiDari": "[cheerfully] Halo! Bingung mencari menu yang tidak ada di bawah layar? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/001.mp3"
     },
     {
-      "mulai": 4.78,
-      "selesai": 9.13,
+      "mulai": 4.58,
+      "selesai": 8.48,
       "teks": "Hampir semuanya ada di menu Akun. Yuk, kita buka satu per satu.",
-      "sorot": "Akun"
+      "sorot": "Akun",
+      "narasiDari": "[friendly] Hampir semuanya ada di menu Akun. Yuk, kita buka satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/002.mp3"
     },
     {
-      "mulai": 9.28,
-      "selesai": 13.48,
-      "teks": "Di video sebelumnya, kita sudah kenalan dengan menu utamanya."
+      "mulai": 8.83,
+      "selesai": 12.33,
+      "teks": "Di video sebelumnya, kita sudah kenalan dengan menu utamanya.",
+      "narasiDari": "[friendly] Di video sebelumnya, kita sudah kenalan dengan menu utamanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/003.mp3"
     },
     {
-      "mulai": 13.63,
-      "selesai": 17.77,
-      "teks": "Sekarang kita bahas sisanya, lengkap dengan isi dan gunanya."
+      "mulai": 12.68,
+      "selesai": 16.48,
+      "teks": "Sekarang kita bahas sisanya, lengkap dengan isi dan gunanya.",
+      "narasiDari": "[friendly] Sekarang kita bahas sisanya, lengkap dengan isi dan gunanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/004.mp3"
     },
     {
-      "mulai": 17.92,
-      "selesai": 20.06,
+      "mulai": 16.83,
+      "selesai": 18.86,
       "teks": "Klik Akun di kanan bawah layar.",
-      "sorot": "Akun"
+      "sorot": "Akun",
+      "narasiDari": "[friendly] Klik Akun di kanan bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/005.mp3"
     },
     {
-      "mulai": 20.21,
-      "selesai": 24.21,
-      "teks": "Paling atas ada nama, email, dan nomor WA akun admin Anda."
+      "mulai": 19.21,
+      "selesai": 23.4,
+      "teks": "Paling atas ada nama, email, dan nomor WA akun admin Anda.",
+      "narasiDari": "[friendly] Paling atas ada nama, email, dan nomor w.a. akun admin Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/006.mp3"
     },
     {
-      "mulai": 24.36,
-      "selesai": 27.46,
-      "teks": "Di bawahnya, menu dibagi jadi tujuh kelompok."
+      "mulai": 23.75,
+      "selesai": 27.0,
+      "teks": "Di bawahnya, menu dibagi jadi tujuh kelompok.",
+      "narasiDari": "[friendly] Di bawahnya, menu dibagi jadi tujuh kelompok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/007.mp3"
     },
     {
-      "mulai": 27.61,
-      "selesai": 31.47,
-      "teks": "Tidak perlu dihafal, karena ada kotak pencarian di atas."
+      "mulai": 27.35,
+      "selesai": 31.04,
+      "teks": "Tidak perlu dihafal, karena ada kotak pencarian di atas.",
+      "narasiDari": "[friendly] Tidak perlu dihafal, karena ada kotak pencarian di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/008.mp3"
     },
     {
-      "mulai": 31.62,
-      "selesai": 33.42,
-      "teks": "Misalnya, ketik kode unik."
+      "mulai": 31.39,
+      "selesai": 33.41,
+      "teks": "Misalnya, ketik kode unik.",
+      "narasiDari": "[friendly] Misalnya, ketik kode unik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/009.mp3"
     },
     {
-      "mulai": 33.57,
-      "selesai": 37.92,
-      "teks": "Menu yang cocok langsung muncul, lengkap dengan nama bagiannya."
+      "mulai": 33.76,
+      "selesai": 37.36,
+      "teks": "Menu yang cocok langsung muncul, lengkap dengan nama bagiannya.",
+      "narasiDari": "[friendly] Menu yang cocok langsung muncul, lengkap dengan nama bagiannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/010.mp3"
     },
     {
-      "mulai": 38.07,
-      "selesai": 42.21,
-      "teks": "Klik nama bagian itu, dan Anda langsung sampai di tempatnya."
+      "mulai": 37.71,
+      "selesai": 41.28,
+      "teks": "Klik nama bagian itu, dan Anda langsung sampai di tempatnya.",
+      "narasiDari": "[friendly] Klik nama bagian itu, dan Anda langsung sampai di tempatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/011.mp3"
     },
     {
-      "mulai": 42.36,
-      "selesai": 45.81,
-      "teks": "Ada menu yang tidak muncul atau tidak bisa dibuka?"
+      "mulai": 41.63,
+      "selesai": 44.6,
+      "teks": "Ada menu yang tidak muncul atau tidak bisa dibuka?",
+      "narasiDari": "[friendly] Ada menu yang tidak muncul atau tidak bisa dibuka? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/012.mp3"
     },
     {
-      "mulai": 45.96,
-      "selesai": 49.82,
-      "teks": "Bisa jadi akun Anda belum diberi izin oleh pemilik toko."
+      "mulai": 44.95,
+      "selesai": 48.37,
+      "teks": "Bisa jadi akun Anda belum diberi izin oleh pemilik toko.",
+      "narasiDari": "[friendly] Bisa jadi akun Anda belum diberi izin oleh pemilik toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/013.mp3"
     },
     {
-      "mulai": 49.97,
-      "selesai": 53.0,
-      "teks": "Kita mulai dari kelompok paling atas, Utama."
+      "mulai": 48.72,
+      "selesai": 51.6,
+      "teks": "Kita mulai dari kelompok paling atas, Utama.",
+      "narasiDari": "[cheerfully] Kita mulai dari kelompok paling atas, Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/014.mp3"
     },
     {
-      "mulai": 53.15,
-      "selesai": 58.39,
+      "mulai": 51.95,
+      "selesai": 56.22,
       "teks": "Pusat Tindakan dan Dashboard sudah dibahas, jadi kita langsung ke Pelanggan.",
-      "sorot": "Pelanggan"
+      "sorot": "Pelanggan",
+      "narasiDari": "[friendly] Pusat Tindakan dan Dashboard sudah dibahas, jadi kita langsung ke Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/015.mp3"
     },
     {
-      "mulai": 58.54,
-      "selesai": 62.27,
-      "teks": "Semua orang yang pernah daftar atau pesan ada di sini."
+      "mulai": 56.57,
+      "selesai": 59.72,
+      "teks": "Semua orang yang pernah daftar atau pesan ada di sini.",
+      "narasiDari": "[friendly] Semua orang yang pernah daftar atau pesan ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/016.mp3"
     },
     {
-      "mulai": 62.42,
-      "selesai": 66.62,
-      "teks": "Tab di atas memisahkan pelanggan menurut level dan statusnya."
+      "mulai": 60.07,
+      "selesai": 63.64,
+      "teks": "Tab di atas memisahkan pelanggan menurut level dan statusnya.",
+      "narasiDari": "[friendly] Tab di atas memisahkan pelanggan menurut level dan statusnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/017.mp3"
     },
     {
-      "mulai": 66.77,
-      "selesai": 70.98,
+      "mulai": 63.99,
+      "selesai": 67.48,
       "teks": "Pending isinya pendaftar baru yang menunggu persetujuan Anda.",
-      "sorot": "Pending"
+      "sorot": "Pending",
+      "narasiDari": "[friendly] Pending isinya pendaftar baru yang menunggu persetujuan Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/018.mp3"
     },
     {
-      "mulai": 71.13,
-      "selesai": 75.61,
-      "teks": "Di kartunya terlihat level, total belanja, dan order terakhirnya."
+      "mulai": 67.83,
+      "selesai": 71.92,
+      "teks": "Di kartunya terlihat level, total belanja, dan order terakhirnya.",
+      "narasiDari": "[friendly] Di kartunya terlihat level, total belanja, dan order terakhirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/019.mp3"
     },
     {
-      "mulai": 75.76,
-      "selesai": 79.35,
+      "mulai": 72.27,
+      "selesai": 75.25,
       "teks": "Ada pelanggan baru dari chat? Klik Tambah Pelanggan.",
-      "sorot": "Tambah Pelanggan"
+      "sorot": "Tambah Pelanggan",
+      "narasiDari": "[friendly] Ada pelanggan baru dari chat? Klik Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/020.mp3"
     },
     {
-      "mulai": 79.5,
-      "selesai": 83.64,
+      "mulai": 75.6,
+      "selesai": 78.93,
       "teks": "Buat Pesanan untuk mencatat pesanan atas nama pelanggan itu.",
-      "sorot": "Buat Pesanan"
+      "sorot": "Buat Pesanan",
+      "narasiDari": "[friendly] Buat Pesanan untuk mencatat pesanan atas nama pelanggan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/021.mp3"
     },
     {
-      "mulai": 83.79,
-      "selesai": 86.41,
+      "mulai": 79.28,
+      "selesai": 81.5,
       "teks": "Kalau datanya perlu diubah, klik Edit.",
-      "sorot": "Edit"
+      "sorot": "Edit",
+      "narasiDari": "[friendly] Kalau datanya perlu diubah, klik Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/022.mp3"
     },
     {
-      "mulai": 86.56,
-      "selesai": 90.49,
-      "teks": "Di sini Anda bisa mengganti nama, nomor WA, dan levelnya."
+      "mulai": 81.85,
+      "selesai": 85.82,
+      "teks": "Di sini Anda bisa mengganti nama, nomor WA, dan levelnya.",
+      "narasiDari": "[friendly] Di sini Anda bisa mengganti nama, nomor w.a., dan levelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/023.mp3"
     },
     {
-      "mulai": 90.64,
-      "selesai": 93.88,
-      "teks": "Level menentukan diskon yang didapat pelanggan."
+      "mulai": 86.17,
+      "selesai": 88.74,
+      "teks": "Level menentukan diskon yang didapat pelanggan.",
+      "narasiDari": "[friendly] Level menentukan diskon yang didapat pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/024.mp3"
     },
     {
-      "mulai": 94.03,
-      "selesai": 98.38,
+      "mulai": 89.09,
+      "selesai": 93.09,
       "teks": "Isi juga Alamat Utama, supaya ongkirnya bisa dihitung otomatis.",
-      "sorot": "Alamat Utama"
+      "sorot": "Alamat Utama",
+      "narasiDari": "[friendly] Isi juga Alamat Utama, supaya ongkirnya bisa dihitung otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/025.mp3"
     },
     {
-      "mulai": 98.53,
-      "selesai": 102.32,
+      "mulai": 93.44,
+      "selesai": 96.59,
       "teks": "Admin Handler adalah admin yang melayani pelanggan ini.",
-      "sorot": "Admin Handler"
+      "sorot": "Admin Handler",
+      "narasiDari": "[friendly] Admin Handler adalah admin yang melayani pelanggan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/026.mp3"
     },
     {
-      "mulai": 102.47,
-      "selesai": 106.12,
+      "mulai": 96.94,
+      "selesai": 100.11,
       "teks": "Pelanggan lupa password? Pakai tombol Reset Password.",
-      "sorot": "Reset Password"
+      "sorot": "Reset Password",
+      "narasiDari": "[friendly] Pelanggan lupa password? Pakai tombol Reset Password. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/027.mp3"
     },
     {
-      "mulai": 106.27,
-      "selesai": 110.0,
-      "teks": "Password barunya bisa langsung dikirim lewat WhatsApp."
+      "mulai": 100.46,
+      "selesai": 103.33,
+      "teks": "Password barunya bisa langsung dikirim lewat WhatsApp.",
+      "narasiDari": "[friendly] Password barunya bisa langsung dikirim lewat WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/028.mp3"
     },
     {
-      "mulai": 110.15,
-      "selesai": 114.01,
+      "mulai": 103.68,
+      "selesai": 107.84,
       "teks": "Berikutnya, Stok. Jumlah barang tiap varian ada di sini.",
-      "sorot": "Stok"
+      "sorot": "Stok",
+      "narasiDari": "[cheerfully] Berikutnya, Stok. Jumlah barang tiap varian ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/029.mp3"
     },
     {
-      "mulai": 114.16,
-      "selesai": 118.16,
-      "teks": "Kotak paling atas menunjukkan nilai semua stok milik toko."
+      "mulai": 108.19,
+      "selesai": 111.73,
+      "teks": "Kotak paling atas menunjukkan nilai semua stok milik toko.",
+      "narasiDari": "[friendly] Kotak paling atas menunjukkan nilai semua stok milik toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/030.mp3"
     },
     {
-      "mulai": 118.31,
-      "selesai": 122.52,
-      "teks": "Angkanya dihitung dari HPP, jadi HPP sebaiknya diisi lengkap."
+      "mulai": 112.08,
+      "selesai": 117.15,
+      "teks": "Angkanya dihitung dari HPP, jadi HPP sebaiknya diisi lengkap.",
+      "narasiDari": "[friendly] Angkanya dihitung dari h.p.p., jadi h.p.p. sebaiknya diisi lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/031.mp3"
     },
     {
-      "mulai": 122.67,
-      "selesai": 126.53,
+      "mulai": 117.5,
+      "selesai": 121.09,
       "teks": "Ready Stock isinya barang yang memang dijual siap kirim.",
-      "sorot": "Ready Stock"
+      "sorot": "Ready Stock",
+      "narasiDari": "[friendly] redi stok isinya barang yang memang dijual siap kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/032.mp3"
     },
     {
-      "mulai": 126.68,
-      "selesai": 130.33,
+      "mulai": 121.44,
+      "selesai": 125.26,
       "teks": "PO Datang isinya barang PO yang sudah sampai di toko.",
-      "sorot": "PO Datang"
+      "sorot": "PO Datang",
+      "narasiDari": "[friendly] p.o. datang isinya barang p.o. yang sudah sampai di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/033.mp3"
     },
     {
-      "mulai": 130.48,
-      "selesai": 134.21,
-      "teks": "Di tiap varian, angka bebas artinya masih bisa dijual."
+      "mulai": 125.61,
+      "selesai": 129.41,
+      "teks": "Di tiap varian, angka bebas artinya masih bisa dijual.",
+      "narasiDari": "[friendly] Di tiap varian, angka bebas artinya masih bisa dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/034.mp3"
     },
     {
-      "mulai": 134.36,
-      "selesai": 137.32,
-      "teks": "Angka dipesan artinya sudah ada yang pesan."
+      "mulai": 129.76,
+      "selesai": 132.73,
+      "teks": "Angka dipesan artinya sudah ada yang pesan.",
+      "narasiDari": "[friendly] Angka dipesan artinya sudah ada yang pesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/035.mp3"
     },
     {
-      "mulai": 137.47,
-      "selesai": 140.65,
+      "mulai": 133.08,
+      "selesai": 136.23,
       "teks": "Stoknya tidak cocok? Klik Tambah atau Kurangi.",
-      "sorot": "Tambah"
+      "sorot": "Tambah",
+      "narasiDari": "[friendly] Stoknya tidak cocok? Klik Tambah atau Kurangi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/036.mp3"
     },
     {
-      "mulai": 140.8,
-      "selesai": 143.83,
+      "mulai": 136.58,
+      "selesai": 139.44,
       "teks": "Mau tahu kenapa stoknya berubah? Klik Kartu.",
-      "sorot": "Kartu"
+      "sorot": "Kartu",
+      "narasiDari": "[friendly] Mau tahu kenapa stoknya berubah? Klik Kartu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/037.mp3"
     },
     {
-      "mulai": 143.98,
-      "selesai": 149.08,
-      "teks": "Semua barang masuk dan keluar tercatat di situ, lengkap dengan tanggalnya."
+      "mulai": 139.79,
+      "selesai": 143.99,
+      "teks": "Semua barang masuk dan keluar tercatat di situ, lengkap dengan tanggalnya.",
+      "narasiDari": "[friendly] Semua barang masuk dan keluar tercatat di situ, lengkap dengan tanggalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/038.mp3"
     },
     {
-      "mulai": 149.23,
-      "selesai": 152.13,
+      "mulai": 144.34,
+      "selesai": 147.79,
       "teks": "Lanjut ke Promo & Diskon. Isinya ada lima.",
-      "sorot": "Promo & Diskon"
+      "sorot": "Promo & Diskon",
+      "narasiDari": "[cheerfully] Lanjut ke Promo dan Diskon. Isinya ada lima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/039.mp3"
     },
     {
-      "mulai": 152.28,
-      "selesai": 156.76,
+      "mulai": 148.14,
+      "selesai": 152.39,
       "teks": "Promo / Cuci Gudang untuk memotong harga banyak produk sekaligus.",
-      "sorot": "Promo / Cuci Gudang"
+      "sorot": "Promo / Cuci Gudang",
+      "narasiDari": "[friendly] Promo atau Cuci Gudang untuk memotong harga banyak produk sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/040.mp3"
+    },
+    {
+      "mulai": 152.74,
+      "selesai": 156.56,
+      "teks": "Tanggal berakhirnya bisa diisi, jadi promonya berhenti sendiri.",
+      "narasiDari": "[friendly] Tanggal berakhirnya bisa diisi, jadi promonya berhenti sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/041.mp3"
     },
     {
       "mulai": 156.91,
-      "selesai": 161.26,
-      "teks": "Tanggal berakhirnya bisa diisi, jadi promonya berhenti sendiri."
-    },
-    {
-      "mulai": 161.41,
-      "selesai": 165.55,
+      "selesai": 160.21,
       "teks": "Voucher adalah potongan yang dipilih pelanggan saat belanja.",
-      "sorot": "Voucher"
+      "sorot": "Voucher",
+      "narasiDari": "[friendly] Voucher adalah potongan yang dipilih pelanggan saat belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/042.mp3"
     },
     {
-      "mulai": 165.7,
-      "selesai": 169.01,
-      "teks": "Ada voucher untuk produk, ada juga untuk ongkir."
+      "mulai": 160.56,
+      "selesai": 163.58,
+      "teks": "Ada voucher untuk produk, ada juga untuk ongkir.",
+      "narasiDari": "[friendly] Ada voucher untuk produk, ada juga untuk ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/043.mp3"
     },
     {
-      "mulai": 169.16,
-      "selesai": 172.61,
-      "teks": "Bisa tampil di daftar, bisa juga harus pakai kode."
+      "mulai": 163.93,
+      "selesai": 167.26,
+      "teks": "Bisa tampil di daftar, bisa juga harus pakai kode.",
+      "narasiDari": "[friendly] Bisa tampil di daftar, bisa juga harus pakai kode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/044.mp3"
     },
     {
-      "mulai": 172.76,
-      "selesai": 176.82,
+      "mulai": 167.61,
+      "selesai": 171.07,
       "teks": "Bundling untuk menjual beberapa barang dengan harga khusus.",
-      "sorot": "Bundling"
+      "sorot": "Bundling",
+      "narasiDari": "[friendly] Bundling untuk menjual beberapa barang dengan harga khusus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/045.mp3"
     },
     {
-      "mulai": 176.97,
-      "selesai": 181.53,
-      "teks": "Misalnya gamis ibu dan koko ayah, lebih murah kalau dibeli bareng."
+      "mulai": 171.42,
+      "selesai": 175.96,
+      "teks": "Misalnya gamis ibu dan koko ayah, lebih murah kalau dibeli bareng.",
+      "narasiDari": "[friendly] Misalnya gamis ibu dan koko ayah, lebih murah kalau dibeli bareng. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/046.mp3"
     },
     {
-      "mulai": 181.68,
-      "selesai": 185.68,
+      "mulai": 176.31,
+      "selesai": 180.03,
       "teks": "Hadiah Pembelian untuk promo seperti beli dua gratis satu.",
-      "sorot": "Hadiah Pembelian"
+      "sorot": "Hadiah Pembelian",
+      "narasiDari": "[friendly] Hadiah Pembelian untuk promo seperti beli dua gratis satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/047.mp3"
     },
     {
-      "mulai": 185.83,
-      "selesai": 189.14,
-      "teks": "Hadiahnya otomatis masuk ke keranjang pelanggan."
+      "mulai": 180.38,
+      "selesai": 183.19,
+      "teks": "Hadiahnya otomatis masuk ke keranjang pelanggan.",
+      "narasiDari": "[friendly] Hadiahnya otomatis masuk ke keranjang pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/048.mp3"
     },
     {
-      "mulai": 189.29,
-      "selesai": 193.29,
+      "mulai": 183.54,
+      "selesai": 186.97,
       "teks": "Diskon Grosir memotong harga per pcs kalau belinya banyak.",
-      "sorot": "Diskon Grosir"
+      "sorot": "Diskon Grosir",
+      "narasiDari": "[friendly] Diskon Grosir memotong harga per pis kalau belinya banyak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/049.mp3"
     },
     {
-      "mulai": 193.44,
-      "selesai": 196.68,
-      "teks": "Misalnya beli 12 pcs, tiap pcs dipotong 5 ribu."
+      "mulai": 187.32,
+      "selesai": 191.1,
+      "teks": "Misalnya beli 12 pcs, tiap pcs dipotong 5 ribu.",
+      "narasiDari": "[friendly] Misalnya beli dua belas pis, tiap pis dipotong lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/050.mp3"
     },
     {
-      "mulai": 196.83,
-      "selesai": 200.48,
-      "teks": "Warna dan ukurannya boleh campur, asal modelnya sama."
+      "mulai": 191.45,
+      "selesai": 195.11,
+      "teks": "Warna dan ukurannya boleh campur, asal modelnya sama.",
+      "narasiDari": "[friendly] Warna dan ukurannya boleh campur, asal modelnya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/051.mp3"
     },
     {
-      "mulai": 200.63,
-      "selesai": 204.15,
-      "teks": "Diskon ini khusus pelanggan yang sudah punya level."
+      "mulai": 195.46,
+      "selesai": 198.36,
+      "teks": "Diskon ini khusus pelanggan yang sudah punya level.",
+      "narasiDari": "[friendly] Diskon ini khusus pelanggan yang sudah punya level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/052.mp3"
     },
     {
-      "mulai": 204.3,
-      "selesai": 207.75,
+      "mulai": 198.71,
+      "selesai": 202.63,
       "teks": "Sekarang menu untuk urusan uang. Pertama, Laporan.",
-      "sorot": "Laporan"
+      "sorot": "Laporan",
+      "narasiDari": "[cheerfully] Sekarang menu untuk urusan uang. Pertama, Laporan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/053.mp3"
     },
     {
-      "mulai": 207.9,
-      "selesai": 212.79,
-      "teks": "Laporannya dikelompokkan, dari Keuangan, Penjualan, sampai Operasional."
+      "mulai": 202.98,
+      "selesai": 207.79,
+      "teks": "Laporannya dikelompokkan, dari Keuangan, Penjualan, sampai Operasional.",
+      "narasiDari": "[friendly] Laporannya dikelompokkan, dari Keuangan, Penjualan, sampai Operasional. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/054.mp3"
     },
     {
-      "mulai": 212.94,
-      "selesai": 216.74,
+      "mulai": 208.14,
+      "selesai": 211.82,
       "teks": "Mau tahu toko untung atau rugi? Buka Laporan Laba Rugi.",
-      "sorot": "Laporan Laba Rugi"
+      "sorot": "Laporan Laba Rugi",
+      "narasiDari": "[friendly] Mau tahu toko untung atau rugi? Buka Laporan Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/055.mp3"
     },
     {
-      "mulai": 216.89,
-      "selesai": 221.03,
+      "mulai": 212.17,
+      "selesai": 215.78,
       "teks": "Mau tahu siapa yang belum bayar? Buka Piutang per Pelanggan.",
-      "sorot": "Piutang per Pelanggan"
+      "sorot": "Piutang per Pelanggan",
+      "narasiDari": "[friendly] Mau tahu siapa yang belum bayar? Buka Piutang per Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/056.mp3"
     },
     {
-      "mulai": 221.18,
-      "selesai": 224.42,
+      "mulai": 216.13,
+      "selesai": 218.96,
       "teks": "Barang yang paling laku ada di Produk Terlaris.",
-      "sorot": "Produk Terlaris"
+      "sorot": "Produk Terlaris",
+      "narasiDari": "[friendly] Barang yang paling laku ada di Produk Terlaris. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/057.mp3"
     },
     {
-      "mulai": 224.57,
-      "selesai": 228.57,
+      "mulai": 219.31,
+      "selesai": 223.17,
       "teks": "Pilih tanggalnya, lalu klik Export PDF kalau mau disimpan.",
-      "sorot": "Export PDF"
+      "sorot": "Export PDF",
+      "narasiDari": "[friendly] Pilih tanggalnya, lalu klik Export pe de ef kalau mau disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/058.mp3"
     },
     {
-      "mulai": 228.72,
-      "selesai": 230.79,
+      "mulai": 223.52,
+      "selesai": 225.81,
       "teks": "Berikutnya, Biaya Operasional.",
-      "sorot": "Biaya Operasional"
+      "sorot": "Biaya Operasional",
+      "narasiDari": "[friendly] Berikutnya, Biaya Operasional. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/059.mp3"
     },
     {
-      "mulai": 230.94,
-      "selesai": 234.87,
+      "mulai": 226.16,
+      "selesai": 230.9,
       "teks": "Gaji, listrik, sewa, dan iklan dicatat lewat Catat Biaya.",
-      "sorot": "Catat Biaya"
+      "sorot": "Catat Biaya",
+      "narasiDari": "[friendly] Gaji, listrik, sewa, dan iklan dicatat lewat Catat Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/060.mp3"
     },
     {
-      "mulai": 235.02,
-      "selesai": 239.43,
+      "mulai": 231.25,
+      "selesai": 235.15,
       "teks": "Biaya yang rutin tiap bulan bisa dibuat otomatis di Biaya Rutin.",
-      "sorot": "Biaya Rutin"
+      "sorot": "Biaya Rutin",
+      "narasiDari": "[friendly] Biaya yang rutin tiap bulan bisa dibuat otomatis di Biaya Rutin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/061.mp3"
     },
     {
-      "mulai": 239.58,
-      "selesai": 243.58,
+      "mulai": 235.5,
+      "selesai": 239.0,
       "teks": "Barang untuk sampel atau endorse dicatat di Barang Keluar.",
-      "sorot": "Barang Keluar"
+      "sorot": "Barang Keluar",
+      "narasiDari": "[friendly] Barang untuk sampel atau endorse dicatat di Barang Keluar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/062.mp3"
     },
     {
-      "mulai": 243.73,
-      "selesai": 248.01,
+      "mulai": 239.35,
+      "selesai": 243.74,
       "teks": "Uang yang Anda ambil sendiri dicatat di Prive / Ambil Pemilik.",
-      "sorot": "Prive / Ambil Pemilik"
+      "sorot": "Prive / Ambil Pemilik",
+      "narasiDari": "[friendly] Uang yang Anda ambil sendiri dicatat di Prive atau Ambil Pemilik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/063.mp3"
     },
     {
-      "mulai": 248.16,
-      "selesai": 251.47,
-      "teks": "Jadi uang pribadi dan uang toko tidak tercampur."
+      "mulai": 244.09,
+      "selesai": 247.47,
+      "teks": "Jadi uang pribadi dan uang toko tidak tercampur.",
+      "narasiDari": "[friendly] Jadi uang pribadi dan uang toko tidak tercampur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/064.mp3"
     },
     {
-      "mulai": 251.62,
-      "selesai": 253.42,
+      "mulai": 247.82,
+      "selesai": 250.36,
       "teks": "Lalu ada Saldo Bank / Kas.",
-      "sorot": "Saldo Bank / Kas"
+      "sorot": "Saldo Bank / Kas",
+      "narasiDari": "[friendly] Lalu ada Saldo Bank atau Kas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/065.mp3"
     },
     {
-      "mulai": 253.57,
-      "selesai": 257.15,
-      "teks": "Isinya catatan uang di tiap rekening dan uang tunai."
+      "mulai": 250.71,
+      "selesai": 254.01,
+      "teks": "Isinya catatan uang di tiap rekening dan uang tunai.",
+      "narasiDari": "[friendly] Isinya catatan uang di tiap rekening dan uang tunai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/066.mp3"
     },
     {
-      "mulai": 257.3,
-      "selesai": 261.51,
-      "teks": "Pembayaran yang sudah dikonfirmasi otomatis tercatat di sini."
+      "mulai": 254.36,
+      "selesai": 257.85,
+      "teks": "Pembayaran yang sudah dikonfirmasi otomatis tercatat di sini.",
+      "narasiDari": "[friendly] Pembayaran yang sudah dikonfirmasi otomatis tercatat di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/067.mp3"
     },
     {
-      "mulai": 261.66,
-      "selesai": 264.9,
+      "mulai": 258.2,
+      "selesai": 261.29,
       "teks": "Pindah uang antar rekening? Catat lewat Mutasi.",
-      "sorot": "Mutasi"
+      "sorot": "Mutasi",
+      "narasiDari": "[friendly] Pindah uang antar rekening? Catat lewat Mutasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/068.mp3"
     },
     {
-      "mulai": 265.05,
-      "selesai": 268.43,
-      "teks": "Ini catatan toko, bukan saldo langsung dari bank."
+      "mulai": 261.64,
+      "selesai": 264.85,
+      "teks": "Ini catatan toko, bukan saldo langsung dari bank.",
+      "narasiDari": "[friendly] Ini catatan toko, bukan saldo langsung dari bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/069.mp3"
     },
     {
-      "mulai": 268.58,
-      "selesai": 271.82,
-      "teks": "Jadi sesekali cocokkan dengan mutasi bank Anda."
+      "mulai": 265.2,
+      "selesai": 268.37,
+      "teks": "Jadi sesekali cocokkan dengan mutasi bank Anda.",
+      "narasiDari": "[friendly] Jadi sesekali cocokkan dengan mutasi bank Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/070.mp3"
     },
     {
-      "mulai": 271.97,
-      "selesai": 276.46,
+      "mulai": 268.72,
+      "selesai": 273.38,
       "teks": "Klik rekeningnya, isi saldo sebenarnya, lalu klik Cocokkan Saldo.",
-      "sorot": "Cocokkan Saldo"
+      "sorot": "Cocokkan Saldo",
+      "narasiDari": "[friendly] Klik rekeningnya, isi saldo sebenarnya, lalu klik Cocokkan Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/071.mp3"
     },
     {
-      "mulai": 276.61,
-      "selesai": 280.54,
+      "mulai": 273.73,
+      "selesai": 277.28,
       "teks": "Terakhir di kelompok ini, Terminal Cek Transfer Otomatis.",
-      "sorot": "Terminal Cek Transfer Otomatis"
+      "sorot": "Terminal Cek Transfer Otomatis",
+      "narasiDari": "[friendly] Terakhir di kelompok ini, Terminal Cek Transfer Otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/072.mp3"
     },
     {
-      "mulai": 280.69,
-      "selesai": 285.31,
-      "teks": "Menu ini muncul kalau fitur Cek Transfer Otomatis sudah diaktifkan."
+      "mulai": 277.63,
+      "selesai": 281.81,
+      "teks": "Menu ini muncul kalau fitur Cek Transfer Otomatis sudah diaktifkan.",
+      "narasiDari": "[friendly] Menu ini muncul kalau fitur Cek Transfer Otomatis sudah diaktifkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/073.mp3"
     },
     {
-      "mulai": 285.46,
-      "selesai": 290.42,
-      "teks": "HP Android toko membaca notifikasi transfer dari BRI, Mandiri, atau BCA."
+      "mulai": 282.16,
+      "selesai": 288.24,
+      "teks": "HP Android toko membaca notifikasi transfer dari BRI, Mandiri, atau BCA.",
+      "narasiDari": "[friendly] hapé Android toko membaca notifikasi transfer dari BRI, Mandiri, atau BCA. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/074.mp3"
     },
     {
-      "mulai": 290.57,
-      "selesai": 294.23,
-      "teks": "Transfernya lalu dicocokkan dengan tagihan pelanggan."
+      "mulai": 288.59,
+      "selesai": 291.65,
+      "teks": "Transfernya lalu dicocokkan dengan tagihan pelanggan.",
+      "narasiDari": "[friendly] Transfernya lalu dicocokkan dengan tagihan pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/075.mp3"
     },
     {
-      "mulai": 294.38,
-      "selesai": 298.38,
+      "mulai": 292.0,
+      "selesai": 296.11,
       "teks": "Yang belum cocok ada di Perlu tindakan, menunggu Anda cek.",
-      "sorot": "Perlu tindakan"
+      "sorot": "Perlu tindakan",
+      "narasiDari": "[friendly] Yang belum cocok ada di Perlu tindakan, menunggu Anda cek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/076.mp3"
     },
     {
-      "mulai": 298.53,
-      "selesai": 301.29,
+      "mulai": 296.46,
+      "selesai": 299.24,
       "teks": "Sekarang kelompok Penjualan & Pembelian.",
-      "sorot": "Penjualan & Pembelian"
+      "sorot": "Penjualan & Pembelian",
+      "narasiDari": "[cheerfully] Sekarang kelompok Penjualan dan Pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/077.mp3"
     },
     {
-      "mulai": 301.44,
-      "selesai": 305.57,
+      "mulai": 299.59,
+      "selesai": 302.77,
       "teks": "Kasir (POS) untuk melayani orang yang beli langsung di toko.",
-      "sorot": "Kasir (POS)"
+      "sorot": "Kasir (POS)",
+      "narasiDari": "[friendly] Kasir pos untuk melayani orang yang beli langsung di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/078.mp3"
     },
     {
-      "mulai": 305.72,
-      "selesai": 309.24,
-      "teks": "Halaman kasirnya dibuka lewat laptop atau komputer."
+      "mulai": 303.12,
+      "selesai": 306.15,
+      "teks": "Halaman kasirnya dibuka lewat laptop atau komputer.",
+      "narasiDari": "[friendly] Halaman kasirnya dibuka lewat laptop atau komputer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/079.mp3"
     },
     {
-      "mulai": 309.39,
-      "selesai": 312.63,
+      "mulai": 306.5,
+      "selesai": 309.79,
       "teks": "Kalau dari HP, Anda bisa melihat Riwayat Kasir.",
-      "sorot": "Riwayat Kasir"
+      "sorot": "Riwayat Kasir",
+      "narasiDari": "[friendly] Kalau dari hapé, Anda bisa melihat Riwayat Kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/080.mp3"
     },
     {
-      "mulai": 312.78,
-      "selesai": 316.92,
+      "mulai": 310.14,
+      "selesai": 313.49,
       "teks": "Kasir Marketplace untuk pesanan dari Shopee dan TikTok Shop.",
-      "sorot": "Kasir Marketplace"
+      "sorot": "Kasir Marketplace",
+      "narasiDari": "[friendly] Kasir Marketplace untuk pesanan dari Shopee dan TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/081.mp3"
     },
     {
-      "mulai": 317.07,
-      "selesai": 321.76,
-      "teks": "Scan nomor pesanan dan label barangnya, dan stok langsung terpotong."
+      "mulai": 313.84,
+      "selesai": 317.93,
+      "teks": "Scan nomor pesanan dan label barangnya, dan stok langsung terpotong.",
+      "narasiDari": "[friendly] Scan nomor pesanan dan label barangnya, dan stok langsung terpotong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/082.mp3"
     },
     {
-      "mulai": 321.91,
-      "selesai": 326.46,
+      "mulai": 318.28,
+      "selesai": 322.21,
       "teks": "Berapa uang yang diterima dari marketplace dicatat di Input Biaya.",
-      "sorot": "Input Biaya"
+      "sorot": "Input Biaya",
+      "narasiDari": "[friendly] Berapa uang yang diterima dari marketplace dicatat di Input Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/083.mp3"
     },
     {
-      "mulai": 326.61,
-      "selesai": 330.82,
+      "mulai": 322.56,
+      "selesai": 326.07,
       "teks": "Scan Packing membantu mengecek isi paket sebelum dus ditutup.",
-      "sorot": "Scan Packing"
+      "sorot": "Scan Packing",
+      "narasiDari": "[friendly] Scan Packing membantu mengecek isi paket sebelum dus ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/084.mp3"
     },
     {
-      "mulai": 330.97,
-      "selesai": 334.35,
-      "teks": "Scan surat jalannya, lalu scan label tiap barang."
+      "mulai": 326.42,
+      "selesai": 329.74,
+      "teks": "Scan surat jalannya, lalu scan label tiap barang.",
+      "narasiDari": "[friendly] Scan surat jalannya, lalu scan label tiap barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/085.mp3"
     },
     {
-      "mulai": 334.5,
-      "selesai": 337.46,
-      "teks": "Jadi ketahuan kalau ada barang yang kurang."
+      "mulai": 330.09,
+      "selesai": 332.72,
+      "teks": "Jadi ketahuan kalau ada barang yang kurang.",
+      "narasiDari": "[friendly] Jadi ketahuan kalau ada barang yang kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/086.mp3"
     },
     {
-      "mulai": 337.61,
-      "selesai": 340.44,
+      "mulai": 333.07,
+      "selesai": 335.52,
       "teks": "Ada barang yang dikembalikan? Buka Retur.",
-      "sorot": "Retur"
+      "sorot": "Retur",
+      "narasiDari": "[friendly] Ada barang yang dikembalikan? Buka Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/087.mp3"
     },
     {
-      "mulai": 340.59,
-      "selesai": 344.52,
+      "mulai": 335.87,
+      "selesai": 338.68,
       "teks": "Retur Pelanggan untuk barang yang dikembalikan pelanggan.",
-      "sorot": "Retur Pelanggan"
+      "sorot": "Retur Pelanggan",
+      "narasiDari": "[friendly] Retur Pelanggan untuk barang yang dikembalikan pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/088.mp3"
     },
     {
-      "mulai": 344.67,
-      "selesai": 348.4,
-      "teks": "Kalau sudah dibayar, uangnya masuk ke saldo pelanggan."
+      "mulai": 339.03,
+      "selesai": 342.12,
+      "teks": "Kalau sudah dibayar, uangnya masuk ke saldo pelanggan.",
+      "narasiDari": "[friendly] Kalau sudah dibayar, uangnya masuk ke saldo pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/089.mp3"
     },
     {
-      "mulai": 348.55,
-      "selesai": 352.75,
+      "mulai": 342.47,
+      "selesai": 345.77,
       "teks": "Retur Produksi untuk barang yang Anda kembalikan ke supplier.",
-      "sorot": "Retur Produksi"
+      "sorot": "Retur Produksi",
+      "narasiDari": "[friendly] Retur Produksi untuk barang yang Anda kembalikan ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/090.mp3"
     },
     {
-      "mulai": 352.9,
-      "selesai": 354.97,
+      "mulai": 346.12,
+      "selesai": 348.04,
       "teks": "Nilainya masuk ke Saldo Merek.",
-      "sorot": "Saldo Merek"
+      "sorot": "Saldo Merek",
+      "narasiDari": "[friendly] Nilainya masuk ke Saldo Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/091.mp3"
     },
     {
-      "mulai": 355.12,
-      "selesai": 359.47,
+      "mulai": 348.39,
+      "selesai": 352.1,
       "teks": "Biaya Produksi menunjukkan uang yang sudah dibayar ke supplier.",
-      "sorot": "Biaya Produksi"
+      "sorot": "Biaya Produksi",
+      "narasiDari": "[friendly] Biaya Produksi menunjukkan uang yang sudah dibayar ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/092.mp3"
     },
     {
-      "mulai": 359.62,
-      "selesai": 363.69,
-      "teks": "Di sini kelihatan produk mana yang belum lunas ke supplier."
+      "mulai": 352.45,
+      "selesai": 355.92,
+      "teks": "Di sini kelihatan produk mana yang belum lunas ke supplier.",
+      "narasiDari": "[friendly] Di sini kelihatan produk mana yang belum lunas ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/093.mp3"
     },
     {
-      "mulai": 363.84,
-      "selesai": 367.77,
+      "mulai": 356.27,
+      "selesai": 359.4,
       "teks": "Pembelian Stok untuk mencatat belanja barang ready stock.",
-      "sorot": "Pembelian Stok"
+      "sorot": "Pembelian Stok",
+      "narasiDari": "[friendly] Pembelian Stok untuk mencatat belanja barang redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/094.mp3"
     },
     {
-      "mulai": 367.92,
-      "selesai": 371.5,
-      "teks": "Stoknya bertambah, dan uang keluarnya ikut tercatat."
+      "mulai": 359.75,
+      "selesai": 363.15,
+      "teks": "Stoknya bertambah, dan uang keluarnya ikut tercatat.",
+      "narasiDari": "[friendly] Stoknya bertambah, dan uang keluarnya ikut tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/095.mp3"
     },
     {
-      "mulai": 371.65,
-      "selesai": 373.45,
+      "mulai": 363.5,
+      "selesai": 365.43,
       "teks": "Kelompok ketiga, Katalog.",
-      "sorot": "Katalog"
+      "sorot": "Katalog",
+      "narasiDari": "[cheerfully] Kelompok ketiga, Katalog. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/096.mp3"
     },
     {
-      "mulai": 373.6,
-      "selesai": 376.43,
+      "mulai": 365.78,
+      "selesai": 368.45,
       "teks": "Daftar Merek berisi merek yang Anda jual.",
-      "sorot": "Daftar Merek"
+      "sorot": "Daftar Merek",
+      "narasiDari": "[friendly] Daftar Merek berisi merek yang Anda jual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/097.mp3"
     },
     {
-      "mulai": 376.58,
-      "selesai": 380.58,
-      "teks": "Di sini juga terlihat admin mana yang memegang tiap merek."
+      "mulai": 368.8,
+      "selesai": 372.2,
+      "teks": "Di sini juga terlihat admin mana yang memegang tiap merek.",
+      "narasiDari": "[friendly] Di sini juga terlihat admin mana yang memegang tiap merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/098.mp3"
     },
     {
-      "mulai": 380.73,
-      "selesai": 383.9,
+      "mulai": 372.55,
+      "selesai": 375.35,
       "teks": "Kategori & Segmen untuk mengelompokkan barang.",
-      "sorot": "Kategori & Segmen"
+      "sorot": "Kategori & Segmen",
+      "narasiDari": "[friendly] Kategori dan Segmen untuk mengelompokkan barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/099.mp3"
     },
     {
-      "mulai": 384.05,
-      "selesai": 388.81,
-      "teks": "Kategori misalnya Gamis atau Tunik. Segmen misalnya Anak atau Dewasa."
+      "mulai": 375.7,
+      "selesai": 381.62,
+      "teks": "Kategori misalnya Gamis atau Tunik. Segmen misalnya Anak atau Dewasa.",
+      "narasiDari": "[friendly] Kategori misalnya Gamis atau Tunik. Segmen misalnya Anak atau Dewasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/100.mp3"
     },
     {
-      "mulai": 388.96,
-      "selesai": 392.2,
-      "teks": "Pelanggan jadi lebih cepat menemukan barangnya."
+      "mulai": 381.97,
+      "selesai": 384.48,
+      "teks": "Pelanggan jadi lebih cepat menemukan barangnya.",
+      "narasiDari": "[friendly] Pelanggan jadi lebih cepat menemukan barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/101.mp3"
     },
     {
-      "mulai": 392.35,
-      "selesai": 396.84,
+      "mulai": 384.83,
+      "selesai": 388.68,
       "teks": "Rail Custom Beranda adalah baris produk pilihan di halaman depan.",
-      "sorot": "Rail Custom Beranda"
+      "sorot": "Rail Custom Beranda",
+      "narasiDari": "[friendly] Rail Custom Beranda adalah baris produk pilihan di halaman depan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/102.mp3"
     },
     {
-      "mulai": 396.99,
-      "selesai": 400.57,
-      "teks": "Misalnya Koleksi Lebaran. Isinya Anda pilih sendiri."
+      "mulai": 389.03,
+      "selesai": 392.83,
+      "teks": "Misalnya Koleksi Lebaran. Isinya Anda pilih sendiri.",
+      "narasiDari": "[friendly] Misalnya Koleksi Lebaran. Isinya Anda pilih sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/103.mp3"
     },
     {
-      "mulai": 400.72,
-      "selesai": 405.62,
+      "mulai": 393.18,
+      "selesai": 397.39,
       "teks": "Template Variasi menyimpan daftar warna dan ukuran yang sering dipakai.",
-      "sorot": "Template Variasi"
+      "sorot": "Template Variasi",
+      "narasiDari": "[friendly] Template Variasi menyimpan daftar warna dan ukuran yang sering dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/104.mp3"
     },
     {
-      "mulai": 405.77,
-      "selesai": 410.18,
-      "teks": "Saat menambah produk, tinggal pilih, tidak perlu mengetik ulang."
+      "mulai": 397.74,
+      "selesai": 401.52,
+      "teks": "Saat menambah produk, tinggal pilih, tidak perlu mengetik ulang.",
+      "narasiDari": "[friendly] Saat menambah produk, tinggal pilih, tidak perlu mengetik ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/105.mp3"
     },
     {
-      "mulai": 410.33,
-      "selesai": 413.16,
+      "mulai": 401.87,
+      "selesai": 404.34,
       "teks": "Cetak Barcode untuk membuat label barang.",
-      "sorot": "Cetak Barcode"
+      "sorot": "Cetak Barcode",
+      "narasiDari": "[friendly] Cetak Barcode untuk membuat label barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/106.mp3"
     },
     {
-      "mulai": 413.31,
-      "selesai": 416.28,
-      "teks": "Pilih variannya, isi jumlahnya, lalu cetak."
+      "mulai": 404.69,
+      "selesai": 407.97,
+      "teks": "Pilih variannya, isi jumlahnya, lalu cetak.",
+      "narasiDari": "[friendly] Pilih variannya, isi jumlahnya, lalu cetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/107.mp3"
     },
     {
-      "mulai": 416.43,
-      "selesai": 420.29,
-      "teks": "Label ini yang nanti di-scan saat packing atau di kasir."
+      "mulai": 408.32,
+      "selesai": 411.6,
+      "teks": "Label ini yang nanti di-scan saat packing atau di kasir.",
+      "narasiDari": "[friendly] Label ini yang nanti di-scan saat packing atau di kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/108.mp3"
     },
     {
-      "mulai": 420.44,
-      "selesai": 422.37,
+      "mulai": 411.95,
+      "selesai": 413.99,
       "teks": "Lanjut ke Pelanggan & Admin.",
-      "sorot": "Pelanggan & Admin"
+      "sorot": "Pelanggan & Admin",
+      "narasiDari": "[cheerfully] Lanjut ke Pelanggan dan Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/109.mp3"
     },
     {
-      "mulai": 422.52,
-      "selesai": 425.97,
+      "mulai": 414.34,
+      "selesai": 417.22,
       "teks": "Grup Pelanggan untuk mengatur level dan diskonnya.",
-      "sorot": "Grup Pelanggan"
+      "sorot": "Grup Pelanggan",
+      "narasiDari": "[friendly] Grup Pelanggan untuk mengatur level dan diskonnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/110.mp3"
     },
     {
-      "mulai": 426.12,
-      "selesai": 429.43,
-      "teks": "Nama levelnya bebas, sesuai kebiasaan toko Anda."
+      "mulai": 417.57,
+      "selesai": 420.65,
+      "teks": "Nama levelnya bebas, sesuai kebiasaan toko Anda.",
+      "narasiDari": "[friendly] Nama levelnya bebas, sesuai kebiasaan toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/111.mp3"
     },
     {
-      "mulai": 429.58,
-      "selesai": 434.27,
-      "teks": "Anda juga bisa mengatur syarat supaya pelanggan naik level otomatis."
+      "mulai": 421.0,
+      "selesai": 424.71,
+      "teks": "Anda juga bisa mengatur syarat supaya pelanggan naik level otomatis.",
+      "narasiDari": "[friendly] Anda juga bisa mengatur syarat supaya pelanggan naik level otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/112.mp3"
     },
     {
-      "mulai": 434.42,
-      "selesai": 438.76,
+      "mulai": 425.06,
+      "selesai": 428.67,
       "teks": "Diskon untuk merek tertentu bisa dibedakan di Diskon per Merek.",
-      "sorot": "Diskon per Merek"
+      "sorot": "Diskon per Merek",
+      "narasiDari": "[friendly] Diskon untuk merek tertentu bisa dibedakan di Diskon per Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/113.mp3"
     },
     {
-      "mulai": 438.91,
-      "selesai": 442.71,
-      "teks": "Di sini juga diatur admin yang memegang pelanggan baru."
+      "mulai": 429.02,
+      "selesai": 432.13,
+      "teks": "Di sini juga diatur admin yang memegang pelanggan baru.",
+      "narasiDari": "[friendly] Di sini juga diatur admin yang memegang pelanggan baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/114.mp3"
     },
     {
-      "mulai": 442.86,
-      "selesai": 446.72,
+      "mulai": 432.48,
+      "selesai": 435.65,
       "teks": "Program Poin memberi poin setiap kali pelanggan belanja.",
-      "sorot": "Program Poin"
+      "sorot": "Program Poin",
+      "narasiDari": "[friendly] Program Poin memberi poin setiap kali pelanggan belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/115.mp3"
     },
     {
-      "mulai": 446.87,
-      "selesai": 449.9,
-      "teks": "Poinnya bisa ditukar jadi saldo atau hadiah."
+      "mulai": 436.0,
+      "selesai": 438.86,
+      "teks": "Poinnya bisa ditukar jadi saldo atau hadiah.",
+      "narasiDari": "[friendly] Poinnya bisa ditukar jadi saldo atau hadiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/116.mp3"
     },
     {
-      "mulai": 450.05,
-      "selesai": 452.6,
+      "mulai": 439.21,
+      "selesai": 441.67,
       "teks": "Punya karyawan? Buka Manajemen Admin.",
-      "sorot": "Manajemen Admin"
+      "sorot": "Manajemen Admin",
+      "narasiDari": "[friendly] Punya karyawan? Buka Manajemen Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/117.mp3"
     },
     {
-      "mulai": 452.75,
-      "selesai": 456.27,
+      "mulai": 442.02,
+      "selesai": 445.05,
       "teks": "Klik Tambah Admin Baru untuk membuat akun karyawan.",
-      "sorot": "Tambah Admin Baru"
+      "sorot": "Tambah Admin Baru",
+      "narasiDari": "[friendly] Klik Tambah Admin Baru untuk membuat akun karyawan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/118.mp3"
     },
     {
-      "mulai": 456.42,
-      "selesai": 461.04,
-      "teks": "Jangan pakai satu akun bersama, supaya jelas siapa mengerjakan apa."
+      "mulai": 445.4,
+      "selesai": 449.91,
+      "teks": "Jangan pakai satu akun bersama, supaya jelas siapa mengerjakan apa.",
+      "narasiDari": "[friendly] Jangan pakai satu akun bersama, supaya jelas siapa mengerjakan apa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/119.mp3"
     },
     {
-      "mulai": 461.19,
-      "selesai": 465.19,
+      "mulai": 450.26,
+      "selesai": 453.8,
       "teks": "Di Perizinan Admin, pilih menu apa saja yang boleh dibuka.",
-      "sorot": "Perizinan Admin"
+      "sorot": "Perizinan Admin",
+      "narasiDari": "[friendly] Di Perizinan Admin, pilih menu apa saja yang boleh dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/120.mp3"
     },
     {
-      "mulai": 465.34,
-      "selesai": 469.41,
-      "teks": "Misalnya admin gudang tidak perlu melihat laporan keuangan."
+      "mulai": 454.15,
+      "selesai": 457.93,
+      "teks": "Misalnya admin gudang tidak perlu melihat laporan keuangan.",
+      "narasiDari": "[friendly] Misalnya admin gudang tidak perlu melihat laporan keuangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/121.mp3"
     },
     {
-      "mulai": 469.56,
-      "selesai": 473.63,
+      "mulai": 458.28,
+      "selesai": 462.31,
       "teks": "Log Aktivitas mencatat siapa melakukan apa, dan jam berapa.",
-      "sorot": "Log Aktivitas"
+      "sorot": "Log Aktivitas",
+      "narasiDari": "[friendly] Log Aktivitas mencatat siapa melakukan apa, dan jam berapa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/122.mp3"
     },
     {
-      "mulai": 473.78,
-      "selesai": 477.92,
+      "mulai": 462.66,
+      "selesai": 466.03,
       "teks": "Komisi Admin menghitung komisi tiap admin dari penjualannya.",
-      "sorot": "Komisi Admin"
+      "sorot": "Komisi Admin",
+      "narasiDari": "[friendly] Komisi Admin menghitung komisi tiap admin dari penjualannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/123.mp3"
     },
     {
-      "mulai": 478.07,
-      "selesai": 482.55,
+      "mulai": 466.38,
+      "selesai": 470.5,
       "teks": "Sekarang kelompok Pengaturan. Kita mulai dari Pengaturan Website.",
-      "sorot": "Pengaturan Website"
+      "sorot": "Pengaturan Website",
+      "narasiDari": "[cheerfully] Sekarang kelompok Pengaturan. Kita mulai dari Pengaturan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/124.mp3"
     },
     {
-      "mulai": 482.7,
-      "selesai": 486.56,
-      "teks": "Nama toko, logo, dan nomor WhatsApp admin diisi di sini."
+      "mulai": 470.85,
+      "selesai": 474.91,
+      "teks": "Nama toko, logo, dan nomor WhatsApp admin diisi di sini.",
+      "narasiDari": "[friendly] Nama toko, logo, dan nomor WhatsApp admin diisi di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/125.mp3"
     },
     {
-      "mulai": 486.71,
-      "selesai": 489.75,
-      "teks": "Di bawahnya ada aturan belanja di toko Anda."
+      "mulai": 475.26,
+      "selesai": 477.95,
+      "teks": "Di bawahnya ada aturan belanja di toko Anda.",
+      "narasiDari": "[friendly] Di bawahnya ada aturan belanja di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/126.mp3"
     },
     {
-      "mulai": 489.9,
-      "selesai": 494.86,
+      "mulai": 478.3,
+      "selesai": 482.27,
       "teks": "Pendaftaran Pelanggan Baru mengatur akun baru langsung aktif atau tidak.",
-      "sorot": "Pendaftaran Pelanggan Baru"
+      "sorot": "Pendaftaran Pelanggan Baru",
+      "narasiDari": "[friendly] Pendaftaran Pelanggan Baru mengatur akun baru langsung aktif atau tidak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/127.mp3"
     },
     {
-      "mulai": 495.01,
-      "selesai": 499.22,
+      "mulai": 482.62,
+      "selesai": 486.26,
       "teks": "Pembeli Tanpa Akun mengizinkan orang pesan tanpa daftar dulu.",
-      "sorot": "Pembeli Tanpa Akun"
+      "sorot": "Pembeli Tanpa Akun",
+      "narasiDari": "[friendly] Pembeli Tanpa Akun mengizinkan orang pesan tanpa daftar dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/128.mp3"
     },
     {
-      "mulai": 499.37,
-      "selesai": 503.85,
+      "mulai": 486.61,
+      "selesai": 490.11,
       "teks": "Batas Keep Ready Stock mengatur berapa lama barang boleh di-keep.",
-      "sorot": "Batas Keep Ready Stock"
+      "sorot": "Batas Keep Ready Stock",
+      "narasiDari": "[friendly] Batas kip redi stok mengatur berapa lama barang boleh di-kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/129.mp3"
     },
     {
-      "mulai": 504.0,
-      "selesai": 508.28,
-      "teks": "Kalau lewat batas dan belum dibayar, keep-nya hangus otomatis."
+      "mulai": 490.46,
+      "selesai": 494.27,
+      "teks": "Kalau lewat batas dan belum dibayar, keep-nya hangus otomatis.",
+      "narasiDari": "[friendly] Kalau lewat batas dan belum dibayar, kip-nya hangus otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/130.mp3"
     },
     {
-      "mulai": 508.43,
-      "selesai": 513.05,
+      "mulai": 494.62,
+      "selesai": 498.41,
       "teks": "Tempo Bayar Tagihan membatalkan tagihan yang tidak kunjung dibayar.",
-      "sorot": "Tempo Bayar Tagihan"
+      "sorot": "Tempo Bayar Tagihan",
+      "narasiDari": "[friendly] Tempo Bayar Tagihan membatalkan tagihan yang tidak kunjung dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/131.mp3"
     },
     {
-      "mulai": 513.2,
-      "selesai": 516.65,
+      "mulai": 498.76,
+      "selesai": 502.08,
       "teks": "Selesai mengubah, jangan lupa klik Simpan Setelan.",
-      "sorot": "Simpan Setelan"
+      "sorot": "Simpan Setelan",
+      "narasiDari": "[friendly] Selesai mengubah, jangan lupa klik Simpan Setelan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/132.mp3"
     },
     {
-      "mulai": 516.8,
-      "selesai": 520.11,
+      "mulai": 502.43,
+      "selesai": 505.1,
       "teks": "Tampilan Website untuk mengatur wajah toko Anda.",
-      "sorot": "Tampilan Website"
+      "sorot": "Tampilan Website",
+      "narasiDari": "[friendly] Tampilan Website untuk mengatur wajah toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/133.mp3"
     },
     {
-      "mulai": 520.26,
-      "selesai": 524.46,
-      "teks": "Pilih warna, pasang banner, dan atur urutan halaman depannya."
+      "mulai": 505.45,
+      "selesai": 509.4,
+      "teks": "Pilih warna, pasang banner, dan atur urutan halaman depannya.",
+      "narasiDari": "[friendly] Pilih warna, pasang banner, dan atur urutan halaman depannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/134.mp3"
     },
     {
-      "mulai": 524.61,
-      "selesai": 529.99,
+      "mulai": 509.75,
+      "selesai": 514.61,
       "teks": "Media Sosial & Marketplace untuk memasang link Instagram, TikTok, dan lainnya.",
-      "sorot": "Media Sosial & Marketplace"
+      "sorot": "Media Sosial & Marketplace",
+      "narasiDari": "[friendly] Media Sosial dan Marketplace untuk memasang link Instagram, TikTok, dan lainnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/135.mp3"
     },
     {
-      "mulai": 530.14,
-      "selesai": 534.42,
+      "mulai": 514.96,
+      "selesai": 519.16,
       "teks": "Di dalamnya ada Link Bio, satu halaman berisi semua link toko.",
-      "sorot": "Link Bio"
+      "sorot": "Link Bio",
+      "narasiDari": "[friendly] Di dalamnya ada Link Bio, satu halaman berisi semua link toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/136.mp3"
     },
     {
-      "mulai": 534.57,
-      "selesai": 537.47,
+      "mulai": 519.51,
+      "selesai": 522.47,
       "teks": "Ada juga Posting Otomatis dan Pixel Iklan.",
-      "sorot": "Posting Otomatis"
+      "sorot": "Posting Otomatis",
+      "narasiDari": "[friendly] Ada juga Posting Otomatis dan Pixel Iklan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/137.mp3"
     },
     {
-      "mulai": 537.62,
-      "selesai": 542.44,
+      "mulai": 522.82,
+      "selesai": 526.73,
       "teks": "Menu Shopee dan TikTok Shop untuk menghubungkan toko marketplace Anda.",
-      "sorot": "Shopee"
+      "sorot": "Shopee",
+      "narasiDari": "[friendly] Menu Shopee dan TikTok Shop untuk menghubungkan toko marketplace Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/138.mp3"
     },
     {
-      "mulai": 542.59,
-      "selesai": 546.52,
-      "teks": "Setelah terhubung, stok dan pesanannya bisa ikut sinkron."
+      "mulai": 527.08,
+      "selesai": 530.45,
+      "teks": "Setelah terhubung, stok dan pesanannya bisa ikut sinkron.",
+      "narasiDari": "[friendly] Setelah terhubung, stok dan pesanannya bisa ikut sinkron. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/139.mp3"
     },
     {
-      "mulai": 546.67,
-      "selesai": 551.09,
-      "teks": "Belum terhubung? Produknya tetap bisa dipindah lewat file Excel."
+      "mulai": 530.8,
+      "selesai": 534.59,
+      "teks": "Belum terhubung? Produknya tetap bisa dipindah lewat file Excel.",
+      "narasiDari": "[friendly] Belum terhubung? Produknya tetap bisa dipindah lewat file Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/140.mp3"
     },
     {
-      "mulai": 551.24,
-      "selesai": 554.07,
-      "teks": "Masih di Pengaturan, kita geser ke bawah."
+      "mulai": 534.94,
+      "selesai": 537.53,
+      "teks": "Masih di Pengaturan, kita geser ke bawah.",
+      "narasiDari": "[cheerfully] Masih di Pengaturan, kita geser ke bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/141.mp3"
     },
     {
-      "mulai": 554.22,
-      "selesai": 558.49,
+      "mulai": 537.88,
+      "selesai": 542.0,
       "teks": "Pengaturan Print untuk label, surat jalan, struk, dan tagihan.",
-      "sorot": "Pengaturan Print"
+      "sorot": "Pengaturan Print",
+      "narasiDari": "[friendly] Pengaturan Print untuk label, surat jalan, struk, dan tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/142.mp3"
     },
     {
-      "mulai": 558.64,
-      "selesai": 562.23,
+      "mulai": 542.35,
+      "selesai": 545.62,
       "teks": "Klik Cetak Contoh dulu, supaya ukuran kertasnya pas.",
-      "sorot": "Cetak Contoh"
+      "sorot": "Cetak Contoh",
+      "narasiDari": "[friendly] Klik Cetak Contoh dulu, supaya ukuran kertasnya pas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/143.mp3"
     },
     {
-      "mulai": 562.38,
-      "selesai": 567.07,
+      "mulai": 545.97,
+      "selesai": 549.84,
       "teks": "Template WhatsApp berisi kalimat pesan yang dikirim lewat tombol WA.",
-      "sorot": "Template WhatsApp"
+      "sorot": "Template WhatsApp",
+      "narasiDari": "[friendly] Template WhatsApp berisi kalimat pesan yang dikirim lewat tombol w.a. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/144.mp3"
     },
     {
-      "mulai": 567.22,
-      "selesai": 570.8,
-      "teks": "Kalimatnya bisa diubah sesuai gaya bicara toko Anda."
+      "mulai": 550.19,
+      "selesai": 553.2,
+      "teks": "Kalimatnya bisa diubah sesuai gaya bicara toko Anda.",
+      "narasiDari": "[friendly] Kalimatnya bisa diubah sesuai gaya bicara toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/145.mp3"
     },
     {
-      "mulai": 570.95,
-      "selesai": 574.13,
-      "teks": "Tapi tulisan dalam kurung siku dibiarkan saja."
+      "mulai": 553.55,
+      "selesai": 556.61,
+      "teks": "Tapi tulisan dalam kurung siku dibiarkan saja.",
+      "narasiDari": "[friendly] Tapi tulisan dalam kurung siku dibiarkan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/146.mp3"
     },
     {
-      "mulai": 574.28,
-      "selesai": 577.93,
-      "teks": "Bagian itu nanti otomatis diisi nama atau nominalnya."
+      "mulai": 556.96,
+      "selesai": 560.45,
+      "teks": "Bagian itu nanti otomatis diisi nama atau nominalnya.",
+      "narasiDari": "[friendly] Bagian itu nanti otomatis diisi nama atau nominalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/147.mp3"
     },
     {
-      "mulai": 578.08,
-      "selesai": 582.01,
+      "mulai": 560.8,
+      "selesai": 564.28,
       "teks": "Pengaturan Ekspedisi untuk memilih kurir dan lokasi toko.",
-      "sorot": "Pengaturan Ekspedisi"
+      "sorot": "Pengaturan Ekspedisi",
+      "narasiDari": "[friendly] Pengaturan Ekspedisi untuk memilih kurir dan lokasi toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/148.mp3"
     },
     {
-      "mulai": 582.16,
-      "selesai": 586.16,
-      "teks": "Lokasi toko harus benar, karena ongkir dihitung dari sana."
+      "mulai": 564.63,
+      "selesai": 568.34,
+      "teks": "Lokasi toko harus benar, karena ongkir dihitung dari sana.",
+      "narasiDari": "[friendly] Lokasi toko harus benar, karena ongkir dihitung dari sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/149.mp3"
     },
     {
-      "mulai": 586.31,
-      "selesai": 591.07,
+      "mulai": 568.69,
+      "selesai": 572.51,
       "teks": "Pengaturan Rekening adalah tempat rekening untuk menerima pembayaran.",
-      "sorot": "Pengaturan Rekening"
+      "sorot": "Pengaturan Rekening",
+      "narasiDari": "[friendly] Pengaturan Rekening adalah tempat rekening untuk menerima pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/150.mp3"
     },
     {
-      "mulai": 591.22,
-      "selesai": 595.08,
+      "mulai": 572.86,
+      "selesai": 576.55,
       "teks": "Klik Tambahkan Rekening untuk bank, QRIS, atau e-wallet.",
-      "sorot": "Tambahkan Rekening"
+      "sorot": "Tambahkan Rekening",
+      "narasiDari": "[friendly] Klik Tambahkan Rekening untuk bank, kris, atau e-wallet. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/151.mp3"
     },
     {
-      "mulai": 595.23,
-      "selesai": 598.89,
-      "teks": "Cek lagi nomornya, karena pelanggan transfer ke situ."
+      "mulai": 576.9,
+      "selesai": 579.92,
+      "teks": "Cek lagi nomornya, karena pelanggan transfer ke situ.",
+      "narasiDari": "[friendly] Cek lagi nomornya, karena pelanggan transfer ke situ. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/152.mp3"
     },
     {
-      "mulai": 599.04,
-      "selesai": 603.24,
+      "mulai": 580.27,
+      "selesai": 584.36,
       "teks": "Di bawahnya ada Kode Unik Transfer dan Cek Transfer Otomatis.",
-      "sorot": "Kode Unik Transfer"
+      "sorot": "Kode Unik Transfer",
+      "narasiDari": "[friendly] Di bawahnya ada Kode Unik Transfer dan Cek Transfer Otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/153.mp3"
     },
     {
-      "mulai": 603.39,
-      "selesai": 607.74,
+      "mulai": 584.71,
+      "selesai": 588.37,
       "teks": "Penomoran Dokumen mengatur bentuk nomor tagihan dan pengiriman.",
-      "sorot": "Penomoran Dokumen"
+      "sorot": "Penomoran Dokumen",
+      "narasiDari": "[friendly] Penomoran Dokumen mengatur bentuk nomor tagihan dan pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/154.mp3"
     },
     {
-      "mulai": 607.89,
-      "selesai": 612.17,
+      "mulai": 588.72,
+      "selesai": 592.12,
       "teks": "Halaman Tutorial untuk mengubah panduan yang dibaca pelanggan.",
-      "sorot": "Halaman Tutorial"
+      "sorot": "Halaman Tutorial",
+      "narasiDari": "[friendly] Halaman Tutorial untuk mengubah panduan yang dibaca pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/155.mp3"
     },
     {
-      "mulai": 612.32,
-      "selesai": 616.38,
+      "mulai": 592.47,
+      "selesai": 596.72,
       "teks": "Integrasi AI menghubungkan toko dengan Claude atau ChatGPT.",
-      "sorot": "Integrasi AI"
+      "sorot": "Integrasi AI",
+      "narasiDari": "[friendly] Integrasi AI menghubungkan toko dengan Claude atau ChatGPT. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/156.mp3"
     },
     {
-      "mulai": 616.53,
-      "selesai": 619.43,
-      "teks": "Jadi Anda bisa tanya data toko lewat chat."
+      "mulai": 597.07,
+      "selesai": 600.0,
+      "teks": "Jadi Anda bisa tanya data toko lewat chat.",
+      "narasiDari": "[friendly] Jadi Anda bisa tanya data toko lewat chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/157.mp3"
     },
     {
-      "mulai": 619.58,
-      "selesai": 622.82,
+      "mulai": 600.35,
+      "selesai": 603.59,
       "teks": "Tinggal dua kelompok lagi. Yang ini Komunikasi.",
-      "sorot": "Komunikasi"
+      "sorot": "Komunikasi",
+      "narasiDari": "[cheerfully] Tinggal dua kelompok lagi. Yang ini Komunikasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/158.mp3"
     },
     {
-      "mulai": 622.97,
-      "selesai": 627.04,
+      "mulai": 603.94,
+      "selesai": 607.56,
       "teks": "Broadcast & Popup untuk mengirim kabar ke banyak pelanggan.",
-      "sorot": "Broadcast & Popup"
+      "sorot": "Broadcast & Popup",
+      "narasiDari": "[friendly] Broadcast dan Pop-ap untuk mengirim kabar ke banyak pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/159.mp3"
     },
     {
-      "mulai": 627.19,
-      "selesai": 630.71,
+      "mulai": 607.91,
+      "selesai": 610.89,
       "teks": "Broadcast masuk ke notifikasi pelanggan di website.",
-      "sorot": "Broadcast"
+      "sorot": "Broadcast",
+      "narasiDari": "[friendly] Broadcast masuk ke notifikasi pelanggan di website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/160.mp3"
     },
     {
-      "mulai": 630.86,
-      "selesai": 634.38,
+      "mulai": 611.24,
+      "selesai": 614.52,
       "teks": "Popup Toko muncul saat pelanggan membuka toko Anda.",
-      "sorot": "Popup Toko"
+      "sorot": "Popup Toko",
+      "narasiDari": "[friendly] Pop-ap Toko muncul saat pelanggan membuka toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/161.mp3"
     },
     {
-      "mulai": 634.53,
-      "selesai": 638.18,
+      "mulai": 614.87,
+      "selesai": 618.0,
       "teks": "Masukan dari pelanggan bisa dibaca di Kritik & Saran.",
-      "sorot": "Kritik & Saran"
+      "sorot": "Kritik & Saran",
+      "narasiDari": "[friendly] Masukan dari pelanggan bisa dibaca di Kritik dan Saran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/162.mp3"
     },
     {
-      "mulai": 638.33,
-      "selesai": 640.81,
+      "mulai": 618.35,
+      "selesai": 621.0,
       "teks": "Terakhir, kelompok Langganan & Data.",
-      "sorot": "Langganan & Data"
+      "sorot": "Langganan & Data",
+      "narasiDari": "[cheerfully] Terakhir, kelompok Langganan dan Data. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/163.mp3"
     },
     {
-      "mulai": 640.96,
-      "selesai": 645.1,
+      "mulai": 621.35,
+      "selesai": 624.83,
       "teks": "Langganan Toko menunjukkan masa aktif Kelolify di toko Anda.",
-      "sorot": "Langganan Toko"
+      "sorot": "Langganan Toko",
+      "narasiDari": "[friendly] Langganan Toko menunjukkan masa aktif Kelolifai di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/164.mp3"
     },
     {
-      "mulai": 645.25,
-      "selesai": 649.11,
-      "teks": "Ada kendala? Nomor WhatsApp Tim Teknis juga ada di sana."
+      "mulai": 625.18,
+      "selesai": 628.64,
+      "teks": "Ada kendala? Nomor WhatsApp Tim Teknis juga ada di sana.",
+      "narasiDari": "[friendly] Ada kendala? Nomor WhatsApp Tim Teknis juga ada di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/165.mp3"
     },
     {
-      "mulai": 649.26,
-      "selesai": 653.75,
+      "mulai": 628.99,
+      "selesai": 632.83,
       "teks": "Riwayat Update Website berisi kabar fitur baru dan cara pakainya.",
-      "sorot": "Riwayat Update Website"
+      "sorot": "Riwayat Update Website",
+      "narasiDari": "[friendly] Riwayat Update Website berisi kabar fitur baru dan cara pakainya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/166.mp3"
     },
     {
-      "mulai": 653.9,
-      "selesai": 658.17,
+      "mulai": 633.18,
+      "selesai": 637.23,
       "teks": "Import & Export Data untuk memasukkan banyak data lewat Excel.",
-      "sorot": "Import & Export Data"
+      "sorot": "Import & Export Data",
+      "narasiDari": "[friendly] Import dan Export Data untuk memasukkan banyak data lewat Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/167.mp3"
     },
     {
-      "mulai": 658.32,
-      "selesai": 661.84,
+      "mulai": 637.58,
+      "selesai": 641.21,
       "teks": "Unduh Template dulu, isi datanya, baru unggah lagi.",
-      "sorot": "Template"
+      "sorot": "Template",
+      "narasiDari": "[friendly] Unduh Template dulu, isi datanya, baru unggah lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/168.mp3"
     },
     {
-      "mulai": 661.99,
-      "selesai": 665.85,
+      "mulai": 641.56,
+      "selesai": 644.95,
       "teks": "Stok Opname untuk mencocokkan stok dengan barang di rak.",
-      "sorot": "Stok Opname"
+      "sorot": "Stok Opname",
+      "narasiDari": "[friendly] Stok Opname untuk mencocokkan stok dengan barang di rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/169.mp3"
     },
     {
-      "mulai": 666.0,
-      "selesai": 669.38,
-      "teks": "Bisa lewat Excel, atau scan barang satu per satu."
+      "mulai": 645.3,
+      "selesai": 648.63,
+      "teks": "Bisa lewat Excel, atau scan barang satu per satu.",
+      "narasiDari": "[friendly] Bisa lewat Excel, atau scan barang satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/170.mp3"
     },
     {
-      "mulai": 669.53,
-      "selesai": 673.39,
+      "mulai": 648.98,
+      "selesai": 652.69,
       "teks": "Backup & Restore Toko untuk menyimpan salinan data toko.",
-      "sorot": "Backup & Restore Toko"
+      "sorot": "Backup & Restore Toko",
+      "narasiDari": "[friendly] Backup dan Restore Toko untuk menyimpan salinan data toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/171.mp3"
     },
     {
-      "mulai": 673.54,
-      "selesai": 678.23,
-      "teks": "Hati-hati, Restore mengganti data sekarang dengan data dari salinan."
+      "mulai": 653.04,
+      "selesai": 657.24,
+      "teks": "Hati-hati, Restore mengganti data sekarang dengan data dari salinan.",
+      "narasiDari": "[friendly] Hati-hati, Restore mengganti data sekarang dengan data dari salinan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/172.mp3"
     },
     {
-      "mulai": 678.38,
-      "selesai": 682.31,
+      "mulai": 657.59,
+      "selesai": 661.63,
       "teks": "Yang merah ini Reset Data. Fungsinya menghapus data toko.",
-      "sorot": "Reset Data"
+      "sorot": "Reset Data",
+      "narasiDari": "[friendly] Yang merah ini Reset Data. Fungsinya menghapus data toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/173.mp3"
     },
     {
-      "mulai": 682.46,
-      "selesai": 685.77,
-      "teks": "Jangan dibuka kalau tidak benar-benar perlu, ya."
+      "mulai": 661.98,
+      "selesai": 664.62,
+      "teks": "Jangan dibuka kalau tidak benar-benar perlu, ya.",
+      "narasiDari": "[friendly] Jangan dibuka kalau tidak benar-benar perlu, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/174.mp3"
     },
     {
-      "mulai": 685.92,
-      "selesai": 689.65,
+      "mulai": 664.97,
+      "selesai": 668.35,
       "teks": "Selesai pakai HP bersama? Klik Logout di paling bawah.",
-      "sorot": "Logout"
+      "sorot": "Logout",
+      "narasiDari": "[friendly] Selesai pakai hapé bersama? Klik Logout di paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/175.mp3"
     },
     {
-      "mulai": 689.8,
-      "selesai": 691.8,
+      "mulai": 668.7,
+      "selesai": 671.42,
       "teks": "Nah, itu semua isi menu Akun.",
-      "sorot": "Akun"
+      "sorot": "Akun",
+      "narasiDari": "[cheerfully] Nah, itu semua isi menu Akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/176.mp3"
     },
     {
-      "mulai": 691.95,
-      "selesai": 696.78,
-      "teks": "Untuk toko baru, isi dulu Pengaturan Website, Rekening, dan Ekspedisi."
+      "mulai": 671.77,
+      "selesai": 676.39,
+      "teks": "Untuk toko baru, isi dulu Pengaturan Website, Rekening, dan Ekspedisi.",
+      "narasiDari": "[friendly] Untuk toko baru, isi dulu Pengaturan Website, Rekening, dan Ekspedisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/177.mp3"
     },
     {
-      "mulai": 696.93,
-      "selesai": 700.79,
-      "teks": "Caranya kita bahas di video berikutnya. Selamat bekerja!"
+      "mulai": 676.74,
+      "selesai": 680.32,
+      "teks": "Caranya kita bahas di video berikutnya. Selamat bekerja!",
+      "narasiDari": "[warmly] Caranya kita bahas di video berikutnya. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A02-isi-menu-akun/178.mp3"
     }
   ],
   "ringkasan": [
