@@ -66,6 +66,19 @@ const KAKU = [
 ];
 const teksBahasa = nas.kalimat.map((k) => ({ k, s: [k.teks, (k.narasiDari ?? "").replace(/\{.*$/, "")].join(" ") }));
 for (const { k, s } of teksBahasa) for (const [re, pesan] of KAKU) if (re.test(s)) GAGAL(`${komp(k.mulai)} dtk "${k.teks}": ${pesan}`);
+// Ep9 (pemilik 23 Des, SOP 5r): sebutan umum "mitra"; nama level (Reseller, Agen, …) tergantung kebijakan toko.
+if (id >= "09") {
+  const semuaTeks = [
+    ...teksBahasa.map(({ s }) => s),
+    nas.judul,
+    ...nas.langkah.map((l) => l.judul),
+    ...(nas.ringkasan ?? []),
+    nas.caption?.pembuka ?? "",
+    ...(nas.caption?.tagar ?? []),
+  ];
+  for (const s of semuaTeks) if (/(nggak|tidak|tanpa) (perlu |usah )?(nunggu|menunggu|tunggu) admin/i.test(s)) GAGAL(`"${s}": tidak berlaku di semua toko (SOP 5s)`);
+  for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
+}
 const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
 if (nBegitu > 2) GAGAL(`"Begitu …" dipakai ${nBegitu} kali (maks 2): ganti dengan "Setelah …"/"Kalau …"`);
 
@@ -203,6 +216,18 @@ const zoomKetukan = new Map();
       GAGAL(`${komp(t)} dtk: layar memuat "${kata}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
     execFileSync("rm", ["-rf", dir]);
+  }
+}
+
+// 4k. Dua kotak kuning tidak boleh tampil bersamaan (ep9 23 Des 2026: kotak alamat muncul sebelum tombol sebelumnya
+// diklik). Rentang tampil meniru KotakSorot di LayarRekaman.tsx: sorot mulai 1,0 dtk sebelum t, pudar 0,4 dtk.
+if (id >= "09") {
+  const tampil = rek.ketukan
+    .map((k) => ({ k, a: k.t - (k.sorot ? 1.0 : k.segera ? 0 : 0.5), b: k.t + (k.sorot ? (k.lama ?? 2) + 0.4 : (k.segera ? 0.3 : 0.05) + 0.12) }))
+    .sort((x, y) => x.a - y.a);
+  for (let i = 1; i < tampil.length; i++) {
+    const lebih = tampil[i - 1].b - tampil[i].a;
+    if (lebih > 0.25) GAGAL(`${komp(tampil[i].k.t)} dtk: kotak "${tampil[i - 1].k.label}" dan "${tampil[i].k.label}" tampil bersamaan ${lebih.toFixed(2)} dtk`);
   }
 }
 
