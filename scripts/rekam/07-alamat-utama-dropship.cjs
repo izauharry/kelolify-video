@@ -451,15 +451,21 @@ async function siapkanTiga(p) {
   await jadikanUtama(p, RUMAH.label);
 }
 async function kembalikan(p) {
-  await jadikanUtama(p, RUMAH.label);
-  if ((await labelnya(p)).includes(BARU.label)) await hapus(p, BARU.label);
-  // Kode pos semula (daftar kecamatan mengisi kode pos pertama).
+  const segarkan = async () => { await p.waitForTimeout(2500); await p.reload({ waitUntil: 'load' }); await kartuAlamat(p, RUMAH.label).waitFor({ timeout: 30000 }); };
+  const ada = async () => (await labelnya(p)).map((x) => x.replace(/ Utama$/i, ''));
+  if ((await ada()).includes(BARU.label)) { await hapus(p, BARU.label); await segarkan(); }
+  // Kode pos semula (daftar kecamatan mengisi kode pos pertama). Dimuat ulang tiap langkah: menyimpan form saat tanda
+  // utama belum selesai berpindah membuat alamat itu kembali jadi dropship.
   for (const [x, pos] of [[RUMAH, '40132'], [SINTA, '40162']]) {
+    if (await kartuAlamat(p, x.label).getByText(new RegExp(pos)).count()) continue;
     await kartuAlamat(p, x.label).getByLabel('Edit alamat').tap();
     await p.getByPlaceholder('00000').fill(pos);
     await p.getByRole('button', { name: 'Simpan Perubahan' }).tap();
     await kartuAlamat(p, x.label).getByText(new RegExp(pos)).waitFor({ timeout: 20000 });
+    await segarkan();
   }
+  await jadikanUtama(p, RUMAH.label);
+  await segarkan();
 }
 
 /** Sesi Rima lewat "Login sebagai Pelanggan" (API impersonate) di luar kamera; akun admin dari env. */
