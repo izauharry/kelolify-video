@@ -185,7 +185,12 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5r. **Sebutan umum = "mitra", bukan "reseller"** (pemilik 23 Des 2026, ep9): nama level (Reseller, Agen, …) tergantung kebijakan tiap
    toko. Narasi, judul, ringkasan, dan caption memakai "mitra"; level di layar disebut "yang ini"/"levelnya". cek-sop GAGAL
    pada "reseller" mulai episode 09.
-5t. **Akun seller Shopee/TikTok Shop hanya untuk direkam** (pemilik 23 Des 2026, ep11): akun itu toko sungguhan. Boleh membuka
+5s. **Syarat yang berbeda tiap toko tidak dijanjikan di video** (pemilik 23 Des 2026, ep9): satu video umum mengajarkan langkahnya;
+   angka/syarat disebut sebagai contoh ("Contohnya di toko ini, …") dan jalur lain disinggung singkat. Syarat tiap toko ditulis di
+   teks WA pengantar yang diisi toko (simpan di naskah .md). cek-sop GAGAL pada "nggak perlu nunggu admin" mulai episode 09.
+5t. **Satu kotak kuning pada satu waktu** (temuan QA ep9, 23 Des 2026): kotak baru muncul sesudah kotak sebelumnya hilang dan
+   halaman selesai bergulir. Pop-up yang menutupi elemen yang sedang dijelaskan ditutup lewat koreksi bingkai. Cek 4k di cek-sop.
+5x. **Akun seller Shopee/TikTok Shop hanya untuk direkam** (pemilik 23 Des 2026, ep11): akun itu toko sungguhan. Boleh membuka
    halaman, tab, dan menu; jangan unggah, simpan, ubah, tampilkan, atau hapus apa pun. Klik tombol akhir (Upload, Buat, Tampilkan)
    dibuat sebagai animasi di atas potret layar. Nama toko, jumlah pesanan, penjualan, dan produk asli ditutup di video.
 5u. **Jual lewat Shopee/TikTok Shop wajib menyebut alamat pickup** (pemilik 23 Des 2026, ep11): video yang mengajarkan jualan di
@@ -198,6 +203,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5w. **Dua klik berdekatan (< 1,2 dtk)** (ep11, 23 Des 2026): kotak berikutnya sempat melayang di layar lama dan tombol sudah keluar layar saat
    diklik. Kini kotak, titik, dan kamera menunggu klik sebelumnya (`bebasSejak` di `LayarRekaman.tsx`, `dari`/`sampai` di `rekaman.ts`). Tetap
    potret −0,7 s.d. +0,4 dtk pada tiap klik yang berjarak < 1,2 dtk dari klik sebelumnya di PRATINJAU jadi, bukan hanya di rekaman.
+5y. **Kedipan 1-3 bingkai saat halaman berganti** (ep11, 23 Des 2026): lolos dari OCR 0,5 dtk, cek klik, dan pratinjau yang sudah di-OK. Sesudah `--gabung`
+   pindai SEMUA bingkai (kerapatan tepi gambar mendekati nol = layar kosong), ganti dengan bingkai halaman berikutnya, dan beri `tampilSejak`
+   pada kotak yang muncul saat halaman masih bergeser. Contoh: `11-koreksi-bingkai.py` (`--cek` = periksa saja).
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
