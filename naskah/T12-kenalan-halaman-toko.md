@@ -32,3 +32,6 @@ Dilihat 23 Des 2026 di contoh.kelolify.com (akun demo Rima) dan dibaca di Keloli
 ## Tidak dibahas
 - Label Gagal Produksi dan Barang Datang (jarang), label promo, voucher, bundling, hadiah.
 - Cara mencari produk (ep10), order (ep1), bayar (ep2, ep4), kirim (ep3), alamat (ep7).
+
+## Teks WA pengantar
+Halo Kak, ini video singkat buat kenalan sama halaman toko kami. Isinya cara lihat Keranjang, arti label di menu Keep, dan cara cek tagihan yang belum lunas. Kalau masih bingung, tinggal chat admin ya.
