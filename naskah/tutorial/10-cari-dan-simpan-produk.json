@@ -1,0 +1,265 @@
+{
+  "id": "10-cari-dan-simpan-produk",
+  "status": "draf",
+  "catatan": "Episode 10 serial tutorial pembeli: cari produk, saring, lalu simpan. Topik dipilih pemilik 23 Des 2026. Waktu masih perkiraan (huruf : 14,5) sampai suara dan rekaman ada. Fakta dan rencana rekam: naskah/T10-cari-dan-simpan-produk.md.",
+  "label": "Tutorial belanja · Episode 10",
+  "judul": "Cari cepat, simpan dulu",
+  "sorotJudul": "simpan dulu",
+  "ilustrasi": null,
+  "rekaman": "rekaman/10-cari-dan-simpan-produk",
+  "potong": {
+    "mulai": 0,
+    "selesai": 113.1
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Cari produk di Beranda",
+      "mulai": 0.7
+    },
+    {
+      "nomor": 2,
+      "judul": "Pilih Ready dan Ukuran",
+      "mulai": 27.195
+    },
+    {
+      "nomor": 3,
+      "judul": "Ganti urutan Paling Relevan",
+      "mulai": 52.104
+    },
+    {
+      "nomor": 4,
+      "judul": "Klik Simpan",
+      "mulai": 59.517
+    },
+    {
+      "nomor": 5,
+      "judul": "Simpan dari Jelajah",
+      "mulai": 74.134
+    },
+    {
+      "nomor": 6,
+      "judul": "Buka Produk Disimpan",
+      "mulai": 88.803
+    }
+  ],
+  "kalimat": [
+    {
+      "teks": "Halo! Lagi nyari produk tapi belum ketemu? Yuk, kita cari bareng.",
+      "mulai": 0.7,
+      "selesai": 5.183,
+      "narasiDari": "[cheerfully] Halo! Lagi nyari produk tapi belum ketemu? Yuk, kita cari bareng. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Misalnya, kamu lagi butuh baju warna army.",
+      "mulai": 5.303,
+      "selesai": 8.199,
+      "narasiDari": "[friendly] Misalnya, kamu lagi butuh baju warna armi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Di Beranda, klik kolom pencarian di paling atas.",
+      "mulai": 8.319,
+      "selesai": 11.63,
+      "narasiDari": "[friendly] Di Beranda, klik kolom pencarian di paling atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ketik army, lalu klik ikon kaca pembesar di sebelahnya.",
+      "mulai": 11.75,
+      "selesai": 15.543,
+      "narasiDari": "[friendly] Ketik armi, lalu klik ikon kaca pembesar di sebelahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Semua produk yang ada warna army-nya langsung muncul.",
+      "mulai": 15.663,
+      "selesai": 19.318,
+      "narasiDari": "[friendly] Semua produk yang ada warna arminya langsung muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Warnanya tertulis di sini, di bawah nama produknya.",
+      "mulai": 19.438,
+      "selesai": 22.955,
+      "narasiDari": "[friendly] Warnanya tertulis di sini, di bawah nama produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Selain warna, kamu juga bisa ketik nama produk atau merek.",
+      "mulai": 23.075,
+      "selesai": 27.075,
+      "narasiDari": "[friendly] Selain warna, kamu juga bisa ketik nama produk atau merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sekarang kita cari baju anak. Klik tanda silang, lalu ketik anak.",
+      "mulai": 27.195,
+      "selesai": 31.678,
+      "narasiDari": "[friendly] Sekarang kita cari baju anak. Klik tanda silang, lalu ketik anak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Hasilnya masih campur antara Pre-Order dan Ready.",
+      "mulai": 31.798,
+      "selesai": 35.177,
+      "sorot": "Pre-Order",
+      "narasiDari": "[friendly] Hasilnya masih campur antara pri-order dan redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau butuh yang barangnya sudah ada, klik Ready.",
+      "mulai": 35.297,
+      "selesai": 38.677,
+      "sorot": "Ready",
+      "narasiDari": "[friendly] Kalau butuh yang barangnya sudah ada, klik redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lalu pilih ukurannya, misalnya 10.",
+      "mulai": 38.797,
+      "selesai": 41.141,
+      "narasiDari": "[friendly] Lalu pilih ukurannya, misalnya sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Yang muncul sekarang cuma produk yang punya ukuran 10.",
+      "mulai": 41.261,
+      "selesai": 44.986,
+      "narasiDari": "[friendly] Yang muncul sekarang cuma produk yang punya ukuran sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kategori dan Merek juga bisa dipilih seperti ini.",
+      "mulai": 45.106,
+      "selesai": 48.485,
+      "sorot": "Kategori",
+      "narasiDari": "[friendly] Kategori dan Merek juga bisa dipilih seperti ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau nggak jadi, klik tanda silang di Ukuran 10.",
+      "mulai": 48.605,
+      "selesai": 51.984,
+      "sorot": "Ukuran 10",
+      "narasiDari": "[friendly] Kalau nggak jadi, klik tanda silang di Ukuran sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Urutannya juga bisa diganti. Klik Paling Relevan.",
+      "mulai": 52.104,
+      "selesai": 55.483,
+      "sorot": "Paling Relevan",
+      "narasiDari": "[friendly] Urutannya juga bisa diganti. Klik Paling Relevan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih Terbaru, supaya produk paling baru tampil duluan.",
+      "mulai": 55.603,
+      "selesai": 59.397,
+      "sorot": "Terbaru",
+      "narasiDari": "[friendly] Pilih Terbaru, supaya produk paling baru tampil duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ada yang kamu suka? Klik produknya.",
+      "mulai": 59.517,
+      "selesai": 61.93,
+      "narasiDari": "[friendly] Ada yang kamu suka? Klik produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Simpan dulu kalau belum mau order sekarang.",
+      "mulai": 62.05,
+      "selesai": 65.361,
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Klik Simpan dulu kalau belum mau order sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Tulisannya berubah jadi Disimpan. Berarti sudah tersimpan.",
+      "mulai": 65.481,
+      "selesai": 69.481,
+      "sorot": "Disimpan",
+      "narasiDari": "[friendly] Tulisannya berubah jadi Disimpan. Berarti sudah tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Tapi ingat, menyimpan itu belum order. Stoknya masih bisa habis.",
+      "mulai": 69.601,
+      "selesai": 74.014,
+      "narasiDari": "[friendly] Tapi ingat, menyimpan itu belum order. Stoknya masih bisa habis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau mau lihat-lihat dulu, klik Jelajah di menu bawah.",
+      "mulai": 74.134,
+      "selesai": 77.928,
+      "sorot": "Jelajah",
+      "narasiDari": "[friendly] Kalau mau lihat-lihat dulu, klik Jelajah di menu bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih Ready Stock di kanan atas.",
+      "mulai": 78.048,
+      "selesai": 80.254,
+      "sorot": "Ready Stock",
+      "narasiDari": "[friendly] Pilih redi stok di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Geser ke atas untuk lihat produk berikutnya.",
+      "mulai": 80.374,
+      "selesai": 83.409,
+      "narasiDari": "[friendly] Geser ke atas untuk lihat produk berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ketemu yang cocok? Klik tanda hatinya.",
+      "mulai": 83.529,
+      "selesai": 86.15,
+      "narasiDari": "[friendly] Ketemu yang cocok? Klik tanda hatinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Bisa juga klik dua kali di fotonya.",
+      "mulai": 86.27,
+      "selesai": 88.683,
+      "narasiDari": "[friendly] Bisa juga klik dua kali di fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Semua yang kamu simpan ada di Akun Saya.",
+      "mulai": 88.803,
+      "selesai": 91.562,
+      "sorot": "Akun Saya",
+      "narasiDari": "[friendly] Semua yang kamu simpan ada di Akun Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Produk Disimpan.",
+      "mulai": 91.682,
+      "selesai": 93.282,
+      "sorot": "Produk Disimpan",
+      "narasiDari": "[friendly] Klik Produk Disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Nah, produk yang tadi kamu simpan ada di sini.",
+      "mulai": 93.402,
+      "selesai": 96.574,
+      "narasiDari": "[friendly] Nah, produk yang tadi kamu simpan ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Nanti waktu mau order, tinggal klik produknya.",
+      "mulai": 96.694,
+      "selesai": 99.867,
+      "narasiDari": "[friendly] Nanti waktu mau order, tinggal klik produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau sudah nggak perlu, klik lagi tanda hatinya.",
+      "mulai": 99.987,
+      "selesai": 103.366,
+      "narasiDari": "[friendly] Kalau sudah nggak perlu, klik lagi tanda hatinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Selama kamu masuk ke akunmu, simpanannya tetap ada walau ganti HP.",
+      "mulai": 103.486,
+      "selesai": 108.038,
+      "narasiDari": "[friendly] Selama kamu masuk ke akunmu, simpanannya tetap ada walau ganti hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sekarang cari produk jadi lebih gampang, kan? Selamat belanja!",
+      "mulai": 108.158,
+      "selesai": 112.434,
+      "narasiDari": "[cheerfully] Sekarang cari produk jadi lebih gampang, kan? Selamat belanja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    }
+  ],
+  "ringkasan": [
+    "Ketik nama produk, merek, atau warna",
+    "Saring dengan Ready dan Ukuran",
+    "Klik Simpan, buka lagi di Akun Saya"
+  ],
+  "caption": {
+    "pembuka": "Nyari produk di toko tapi belum ketemu? Begini cara cari dan simpannya, langsung dari HP:",
+    "tagar": [
+      "#tutorialbelanja",
+      "#belanjaonline",
+      "#fashionmuslim"
+    ]
+  }
+}
