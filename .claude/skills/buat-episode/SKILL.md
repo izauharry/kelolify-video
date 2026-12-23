@@ -195,6 +195,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    rekaman (`LayarLaptop`). Potret Seller Center disensor di luar repo (`11-tutup-data.py`), yang masuk repo hanya hasil sensornya. Sesudah
    `--gabung`, OCR seluruh rekaman tiap 1 dtk untuk nomor HP (`08…`): hanya nomor contoh yang boleh ada. Mengganti teks di DOM tidak cukup karena
    layar merender ulang nomor aslinya (pola penutupnya: `11-tutup-nomor.py`).
+5w. **Dua klik berdekatan (< 1,2 dtk)** (ep11, 23 Des 2026): kotak berikutnya sempat melayang di layar lama dan tombol sudah keluar layar saat
+   diklik. Kini kotak, titik, dan kamera menunggu klik sebelumnya (`bebasSejak` di `LayarRekaman.tsx`, `dari`/`sampai` di `rekaman.ts`). Tetap
+   potret −0,7 s.d. +0,4 dtk pada tiap klik yang berjarak < 1,2 dtk dari klik sebelumnya di PRATINJAU jadi, bukan hanya di rekaman.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
