@@ -1,6 +1,6 @@
 # T08 · Order tanpa akun (serial tutorial pembeli)
 
-- **Status:** draf, menunggu persetujuan pemilik. Data episode: `naskah/tutorial/08-order-tanpa-akun.json`.
+- **Status:** narasi disetujui pemilik 23 Des 2026 18.40 WIB; suara menunggu ACC. Data episode: `naskah/tutorial/08-order-tanpa-akun.json`.
 - **Diminta pemilik 23 Des 2026:** order tanpa akun / tanpa login untuk pembeli umum. Nomor 8 karena 7 dipakai
   episode alamat utama dan dropship.
 - **Sudut pandang (pemilik 23 Des 2026):** video dikirim toko langsung ke pembeli umum, jadi langsung cara order. Tidak
