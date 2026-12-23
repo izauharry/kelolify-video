@@ -17,6 +17,7 @@ Kelolify, wajib dilihat lagi saat gladi.
 - [kode] Sisa pcs varian yang sama bisa ditagih lagi saat tagihan pertama belum lunas: "bisa ditagihkan 1 pcs · 2 pcs di tagihan lain"
   (`itemFreePcs`, `tagihanKirimRole`, `CustomerShipActionClient.tsx`).
 - [kode] Kedua tagihan dicek admin dulu (Menunggu ACC), lalu "Bayar Semua (2)" membuka satu halaman bayar (`TagihanClient.tsx`, `PayClient.tsx`).
+- [kode] Kode unik di halaman bayar dua tagihan sekaligus: pastikan benar tampil saat gladi (kalimat 34).
 - [kode] Tiap tagihan membuat paket dan ongkirnya sendiri; ganti alamat sesudahnya lewat WhatsApp admin, sebelum paket dikirim.
 
 ## Persiapan toko contoh (sesudah naskah dan suara disetujui)
