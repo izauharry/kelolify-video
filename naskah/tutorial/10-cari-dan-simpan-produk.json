@@ -9,274 +9,274 @@
   "rekaman": "rekaman/10-cari-dan-simpan-produk",
   "potong": {
     "mulai": 0,
-    "selesai": 119.3
+    "selesai": 120.93
   },
   "langkah": [
     {
       "nomor": 1,
       "judul": "Cari produk di Beranda",
-      "mulai": 0.7
+      "mulai": 0.689
     },
     {
       "nomor": 2,
       "judul": "Pilih Ready dan Ukuran",
-      "mulai": 28.322
+      "mulai": 28.672
     },
     {
       "nomor": 3,
       "judul": "Ganti urutan Paling Relevan",
-      "mulai": 55.238
+      "mulai": 55.962
     },
     {
       "nomor": 4,
       "judul": "Klik Simpan",
-      "mulai": 63.022
+      "mulai": 63.855
     },
     {
       "nomor": 5,
       "judul": "Simpan dari Jelajah",
-      "mulai": 78.772
+      "mulai": 79.828
     },
     {
       "nomor": 6,
       "judul": "Buka Produk Disimpan",
-      "mulai": 93.411
+      "mulai": 94.746
     }
   ],
   "kalimat": [
     {
       "teks": "Halo! Lagi nyari produk tapi belum ketemu? Yuk, kita cari bareng.",
-      "mulai": 0.7,
-      "selesai": 5.219,
+      "mulai": 0.689,
+      "selesai": 5.458,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/01.mp3",
       "narasiDari": "[cheerfully] Halo! Lagi nyari produk tapi belum ketemu? Yuk, kita cari bareng. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Misalnya, kamu lagi butuh baju warna army.",
-      "mulai": 5.519,
-      "selesai": 8.837,
+      "mulai": 5.559,
+      "selesai": 9.127,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/02.mp3",
       "narasiDari": "[friendly] Misalnya, kamu lagi butuh baju warna armi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Di Beranda, klik kolom pencarian di paling atas.",
-      "mulai": 9.137,
-      "selesai": 12.454,
+      "mulai": 9.228,
+      "selesai": 12.796,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/03.mp3",
       "narasiDari": "[friendly] Di Beranda, klik kolom pencarian di paling atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ketik army, lalu klik ikon kaca pembesar di sebelahnya.",
-      "mulai": 12.754,
-      "selesai": 16.542,
+      "mulai": 12.896,
+      "selesai": 16.934,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/04.mp3",
       "narasiDari": "[friendly] Ketik armi, lalu klik ikon kaca pembesar di sebelahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Semua produk yang ada warna army-nya langsung muncul.",
-      "mulai": 16.842,
-      "selesai": 20.238,
+      "mulai": 17.037,
+      "selesai": 20.683,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/05.mp3",
       "narasiDari": "[friendly] Semua produk yang ada warna arminya langsung muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Warnanya tertulis di sini, di bawah nama produknya.",
-      "mulai": 20.538,
-      "selesai": 23.856,
+      "mulai": 20.783,
+      "selesai": 24.351,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/06.mp3",
       "narasiDari": "[friendly] Warnanya tertulis di sini, di bawah nama produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Selain warna, kamu juga bisa ketik nama produk atau merek.",
-      "mulai": 24.156,
-      "selesai": 28.022,
+      "mulai": 24.454,
+      "selesai": 28.57,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/07.mp3",
       "narasiDari": "[friendly] Selain warna, kamu juga bisa ketik nama produk atau merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sekarang kita cari baju anak. Klik tanda silang, lalu ketik anak.",
-      "mulai": 28.322,
-      "selesai": 33.154,
+      "mulai": 28.672,
+      "selesai": 33.755,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/08.mp3",
       "narasiDari": "[friendly] Sekarang kita cari baju anak. Klik tanda silang, lalu ketik anak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Hasilnya masih campur antara Pre-Order dan Ready.",
-      "mulai": 33.454,
-      "selesai": 37.085,
+      "mulai": 33.845,
+      "selesai": 37.726,
       "sorot": "Pre-Order",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/09.mp3",
       "narasiDari": "[friendly] Hasilnya masih campur antara pri-order dan redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau butuh yang barangnya sudah ada, klik Ready.",
-      "mulai": 37.385,
-      "selesai": 40.546,
+      "mulai": 37.828,
+      "selesai": 41.239,
       "sorot": "Ready",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/10.mp3",
       "narasiDari": "[friendly] Kalau butuh yang barangnya sudah ada, klik redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Lalu pilih ukurannya, misalnya 10.",
-      "mulai": 40.846,
-      "selesai": 44.007,
+      "mulai": 41.355,
+      "selesai": 44.766,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/11.mp3",
       "narasiDari": "[friendly] Lalu pilih ukurannya, misalnya sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Yang muncul sekarang cuma produk yang punya ukuran 10.",
-      "mulai": 44.307,
-      "selesai": 47.938,
+      "mulai": 44.871,
+      "selesai": 48.752,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/12.mp3",
       "narasiDari": "[friendly] Yang muncul sekarang cuma produk yang punya ukuran sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kategori dan Merek juga bisa dipilih seperti ini.",
-      "mulai": 48.238,
-      "selesai": 51.399,
+      "mulai": 48.854,
+      "selesai": 52.265,
       "sorot": "Kategori",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/13.mp3",
       "narasiDari": "[friendly] Kategori dan Merek juga bisa dipilih seperti ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau nggak jadi, klik tanda silang di Ukuran 10.",
-      "mulai": 51.699,
-      "selesai": 54.938,
+      "mulai": 52.366,
+      "selesai": 55.855,
       "sorot": "Ukuran 10",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/14.mp3",
       "narasiDari": "[friendly] Kalau nggak jadi, klik tanda silang di Ukuran sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Urutannya juga bisa diganti. Klik Paling Relevan.",
-      "mulai": 55.238,
-      "selesai": 58.791,
+      "mulai": 55.962,
+      "selesai": 59.765,
       "sorot": "Paling Relevan",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/15.mp3",
       "narasiDari": "[friendly] Urutannya juga bisa diganti. Klik Paling Relevan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih Terbaru, supaya produk paling baru tampil duluan.",
-      "mulai": 59.091,
-      "selesai": 62.722,
+      "mulai": 59.865,
+      "selesai": 63.746,
       "sorot": "Terbaru",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/16.mp3",
       "narasiDari": "[friendly] Pilih Terbaru, supaya produk paling baru tampil duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ada yang kamu suka? Klik produknya.",
-      "mulai": 63.022,
-      "selesai": 65.451,
+      "mulai": 63.855,
+      "selesai": 66.534,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/17.mp3",
       "narasiDari": "[friendly] Ada yang kamu suka? Klik produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Simpan dulu kalau belum mau order sekarang.",
-      "mulai": 65.751,
-      "selesai": 68.755,
+      "mulai": 66.653,
+      "selesai": 69.907,
       "sorot": "Simpan",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/18.mp3",
       "narasiDari": "[friendly] Klik Simpan dulu kalau belum mau order sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tulisannya berubah jadi Disimpan. Berarti sudah tersimpan.",
-      "mulai": 69.055,
-      "selesai": 73.182,
+      "mulai": 70.009,
+      "selesai": 74.386,
       "sorot": "Disimpan",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/19.mp3",
       "narasiDari": "[friendly] Tulisannya berubah jadi Disimpan. Berarti sudah tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tapi ingat, menyimpan itu belum order. Stoknya masih bisa habis.",
-      "mulai": 73.482,
-      "selesai": 78.472,
+      "mulai": 74.49,
+      "selesai": 79.729,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/20.mp3",
       "narasiDari": "[friendly] Tapi ingat, menyimpan itu belum order. Stoknya masih bisa habis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau mau lihat-lihat dulu, klik Jelajah di menu bawah.",
-      "mulai": 78.772,
-      "selesai": 82.246,
+      "mulai": 79.828,
+      "selesai": 83.552,
       "sorot": "Jelajah",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/21.mp3",
       "narasiDari": "[friendly] Kalau mau lihat-lihat dulu, klik Jelajah di menu bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih Ready Stock di kanan atas.",
-      "mulai": 82.546,
-      "selesai": 84.584,
+      "mulai": 83.672,
+      "selesai": 85.96,
       "sorot": "Ready Stock",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/22.mp3",
       "narasiDari": "[friendly] Pilih redi stok di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Geser ke atas untuk lihat produk berikutnya.",
-      "mulai": 84.884,
-      "selesai": 87.653,
+      "mulai": 86.066,
+      "selesai": 89.085,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/23.mp3",
       "narasiDari": "[friendly] Geser ke atas untuk lihat produk berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ketemu yang cocok? Klik tanda hatinya.",
-      "mulai": 87.953,
-      "selesai": 90.46,
+      "mulai": 89.185,
+      "selesai": 91.943,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/24.mp3",
       "narasiDari": "[friendly] Ketemu yang cocok? Klik tanda hatinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Bisa juga klik dua kali di fotonya.",
-      "mulai": 90.76,
-      "selesai": 93.111,
+      "mulai": 92.043,
+      "selesai": 94.644,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/25.mp3",
       "narasiDari": "[friendly] Bisa juga klik dua kali di fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Semua yang kamu simpan ada di Akun Saya.",
-      "mulai": 93.411,
-      "selesai": 96.259,
+      "mulai": 94.746,
+      "selesai": 97.843,
       "sorot": "Akun Saya",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/26.mp3",
       "narasiDari": "[friendly] Semua yang kamu simpan ada di Akun Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Produk Disimpan.",
-      "mulai": 96.559,
-      "selesai": 98.361,
+      "mulai": 97.935,
+      "selesai": 99.987,
       "sorot": "Produk Disimpan",
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/27.mp3",
       "narasiDari": "[friendly] Klik Produk Disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Nah, produk yang tadi kamu simpan ada di sini.",
-      "mulai": 98.661,
-      "selesai": 102.057,
+      "mulai": 100.092,
+      "selesai": 103.738,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/28.mp3",
       "narasiDari": "[friendly] Nah, produk yang tadi kamu simpan ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Nanti waktu mau order, tinggal klik produknya.",
-      "mulai": 102.357,
-      "selesai": 105.44,
+      "mulai": 103.84,
+      "selesai": 107.172,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/29.mp3",
       "narasiDari": "[friendly] Nanti waktu mau order, tinggal klik produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau sudah nggak perlu, klik lagi tanda hatinya.",
-      "mulai": 105.74,
-      "selesai": 108.9,
+      "mulai": 107.272,
+      "selesai": 110.683,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/30.mp3",
       "narasiDari": "[friendly] Kalau sudah nggak perlu, klik lagi tanda hatinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Selama kamu masuk ke akunmu, simpanannya tetap ada walau ganti HP.",
-      "mulai": 109.2,
-      "selesai": 113.955,
+      "mulai": 110.786,
+      "selesai": 115.79,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/31.mp3",
       "narasiDari": "[friendly] Selama kamu masuk ke akunmu, simpanannya tetap ada walau ganti hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sekarang cari produk jadi lebih gampang, kan? Selamat belanja!",
-      "mulai": 114.255,
-      "selesai": 118.539,
+      "mulai": 115.892,
+      "selesai": 120.426,
       "narasi": "suara/tutorial/10-cari-dan-simpan-produk/32.mp3",
       "narasiDari": "[cheerfully] Sekarang cari produk jadi lebih gampang, kan? Selamat belanja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     }
