@@ -24,8 +24,9 @@ export const Stabilo: React.FC<{
         style={{
           position: "absolute",
           left: gelap ? "-0.1em" : "-0.04em",
-          top: gelap ? "6%" : "52%",
-          height: gelap ? "96%" : "40%",
+          // 11%: ekor huruf baris di atasnya ("g") tidak tertutup blok.
+          top: gelap ? "11%" : "52%",
+          height: gelap ? "91%" : "40%",
           borderRadius: gelap ? 6 : 0,
           // Sebelum `mulai` lebarnya benar-benar 0 (tanpa sisa 0,12em yang mengintip).
           width: `calc(${k * 100}% + ${k * (gelap ? 0.2 : 0.12)}em)`,

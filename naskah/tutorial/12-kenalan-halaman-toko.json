@@ -1,0 +1,465 @@
+{
+  "id": "12-kenalan-halaman-toko",
+  "status": "disetujui",
+  "catatan": "Episode 12: kenalan dengan halaman toko. Dipilih pemilik 23 Des 2026. Waktu masih perkiraan (huruf : 14,5) sampai suara dan rekaman ada. Fakta dan rencana rekam: naskah/T12-kenalan-halaman-toko.md.",
+  "label": "Tutorial belanja · Episode 12",
+  "judul": "Kenalan dengan halaman toko",
+  "sorotJudul": "halaman toko",
+  "ilustrasi": null,
+  "rekaman": "rekaman/12-kenalan-halaman-toko",
+  "potong": {
+    "mulai": 0,
+    "selesai": 201.7
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenalan dengan Beranda",
+      "mulai": 0.7
+    },
+    {
+      "nomor": 2,
+      "judul": "Keranjang, lalu Keep Produk",
+      "mulai": 28.37
+    },
+    {
+      "nomor": 3,
+      "judul": "Arti label di Belum Ready",
+      "mulai": 48.09
+    },
+    {
+      "nomor": 4,
+      "judul": "Label dan tagihan di Sudah Ready",
+      "mulai": 92.66
+    },
+    {
+      "nomor": 5,
+      "judul": "Cek Tagihan yang belum lunas",
+      "mulai": 136.08
+    },
+    {
+      "nomor": 6,
+      "judul": "Cek paket di Pengiriman",
+      "mulai": 161.71
+    },
+    {
+      "nomor": 7,
+      "judul": "Lonceng dan Akun Saya",
+      "mulai": 178.02
+    }
+  ],
+  "kalimat": [
+    {
+      "teks": "Halo! Baru buka toko ini dan masih bingung mulai dari mana?",
+      "mulai": 0.7,
+      "selesai": 5.06,
+      "narasiDari": "[cheerfully] Halo! Baru buka toko ini dan masih bingung mulai dari mana? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/01.mp3"
+    },
+    {
+      "teks": "Yuk, kita kenalan dulu sama halaman-halamannya.",
+      "mulai": 5.11,
+      "selesai": 8.02,
+      "narasiDari": "[friendly] Yuk, kita kenalan dulu sama halaman-halamannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/02.mp3"
+    },
+    {
+      "teks": "Halaman pertama ini namanya Beranda. Di sini kamu pilih produknya.",
+      "sorot": "Beranda",
+      "mulai": 8.07,
+      "selesai": 12.69,
+      "narasiDari": "[friendly] Halaman pertama ini namanya Beranda. Di sini kamu pilih produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/03.mp3"
+    },
+    {
+      "teks": "Di Pre-Order, barangnya dipesan dulu, datangnya nanti.",
+      "sorot": "Pre-Order",
+      "mulai": 12.74,
+      "selesai": 16.64,
+      "narasiDari": "[friendly] Di pri-order, barangnya dipesan dulu, datangnya nanti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/04.mp3"
+    },
+    {
+      "teks": "Kalau di Ready Stock, barangnya sudah ada.",
+      "sorot": "Ready Stock",
+      "mulai": 16.69,
+      "selesai": 19.45,
+      "narasiDari": "[friendly] Kalau di redi stok, barangnya sudah ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/05.mp3"
+    },
+    {
+      "teks": "Di bawah ada menu Jelajah, Keep, Tagihan, dan Akun Saya.",
+      "mulai": 19.5,
+      "selesai": 24.05,
+      "narasiDari": "[friendly] Di bawah ada menu Jelajah, kip, Tagihan, dan Akun Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/06.mp3"
+    },
+    {
+      "teks": "Jelajah isinya produk juga, tapi tampil satu per satu.",
+      "sorot": "Jelajah",
+      "mulai": 24.1,
+      "selesai": 28.17,
+      "narasiDari": "[friendly] Jelajah isinya produk juga, tapi tampil satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/07.mp3"
+    },
+    {
+      "teks": "Barang yang baru kamu pilih masuk ke Keranjang dulu.",
+      "mulai": 28.37,
+      "selesai": 31.5,
+      "narasiDari": "[friendly] Barang yang baru kamu pilih masuk ke Keranjang dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/08.mp3"
+    },
+    {
+      "teks": "Klik ikon tas di kanan atas untuk melihat isinya.",
+      "mulai": 31.55,
+      "selesai": 34.68,
+      "narasiDari": "[friendly] Klik ikon tas di kanan atas untuk melihat isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/09.mp3"
+    },
+    {
+      "teks": "Ingat, barang yang masih di sini belum terpesan, ya.",
+      "mulai": 34.73,
+      "selesai": 38.27,
+      "narasiDari": "[warmly] Ingat, barang yang masih di sini belum terpesan, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/10.mp3"
+    },
+    {
+      "teks": "Supaya terpesan, klik Keep Produk di bawah ini.",
+      "sorot": "Keep Produk",
+      "mulai": 38.32,
+      "selesai": 41.59,
+      "narasiDari": "[friendly] Supaya terpesan, klik kip Produk di bawah ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/11.mp3"
+    },
+    {
+      "teks": "Barang yang sudah terpesan bisa kamu lihat di menu Keep.",
+      "sorot": "Keep",
+      "mulai": 41.64,
+      "selesai": 44.75,
+      "narasiDari": "[friendly] Barang yang sudah terpesan bisa kamu lihat di menu kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/12.mp3"
+    },
+    {
+      "teks": "Isinya dibagi dua. Coba klik Belum Ready dulu.",
+      "sorot": "Belum Ready",
+      "mulai": 44.8,
+      "selesai": 47.89,
+      "narasiDari": "[friendly] Isinya dibagi dua. Coba klik Belum Ready dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/13.mp3"
+    },
+    {
+      "teks": "Ini barang PO yang masih kamu tunggu.",
+      "mulai": 48.09,
+      "selesai": 50.56,
+      "narasiDari": "[friendly] Ini barang p.o. yang masih kamu tunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/14.mp3"
+    },
+    {
+      "teks": "Label di kanan atas ini menunjukkan PO-nya sudah sampai mana.",
+      "mulai": 50.61,
+      "selesai": 54.66,
+      "narasiDari": "[friendly] Label di kanan atas ini menunjukkan p.o.-nya sudah sampai mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/15.mp3"
+    },
+    {
+      "teks": "Open PO artinya pesananmu masih bisa diubah.",
+      "sorot": "Open PO",
+      "mulai": 54.71,
+      "selesai": 58.61,
+      "narasiDari": "[friendly] Open p.o. artinya pesananmu masih bisa diubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/16.mp3"
+    },
+    {
+      "teks": "PO Ditutup artinya pesananmu sudah dikunci.",
+      "sorot": "PO Ditutup",
+      "mulai": 58.66,
+      "selesai": 62.64,
+      "narasiDari": "[friendly] p.o. Ditutup artinya pesananmu sudah dikunci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/17.mp3"
+    },
+    {
+      "teks": "Setelah itu Persiapan Produksi, lalu Sedang Produksi.",
+      "sorot": "Persiapan Produksi",
+      "mulai": 62.69,
+      "selesai": 66.79,
+      "narasiDari": "[friendly] Setelah itu Persiapan Produksi, lalu Sedang Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/18.mp3"
+    },
+    {
+      "teks": "Datang Bertahap artinya sebagian barang sudah datang, punyamu menyusul.",
+      "sorot": "Datang Bertahap",
+      "mulai": 66.84,
+      "selesai": 71.88,
+      "narasiDari": "[friendly] Datang Bertahap artinya sebagian barang sudah datang, punyamu menyusul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/19.mp3"
+    },
+    {
+      "teks": "Perkiraan datangnya tertulis di bawah nama produk.",
+      "mulai": 71.93,
+      "selesai": 74.97,
+      "narasiDari": "[friendly] Perkiraan datangnya tertulis di bawah nama produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/20.mp3"
+    },
+    {
+      "teks": "Kalau PO-nya pakai DP, lihat label di bawah harganya.",
+      "mulai": 75.02,
+      "selesai": 78.79,
+      "narasiDari": "[friendly] Kalau p.o.-nya pakai d.p., lihat label di bawah harganya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/21.mp3"
+    },
+    {
+      "teks": "DP Belum Ditagih artinya tagihan DP-nya belum ada.",
+      "sorot": "DP Belum Ditagih",
+      "mulai": 78.84,
+      "selesai": 83.45,
+      "narasiDari": "[friendly] d.p. Belum Ditagih artinya tagihan d.p.-nya belum ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/22.mp3"
+    },
+    {
+      "teks": "DP Belum Lunas artinya tagihannya sudah ada, tinggal kamu bayar.",
+      "sorot": "DP Belum Lunas",
+      "mulai": 83.5,
+      "selesai": 88.27,
+      "narasiDari": "[friendly] d.p. Belum Lunas artinya tagihannya sudah ada, tinggal kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/23.mp3"
+    },
+    {
+      "teks": "Setelah dibayar, labelnya berubah jadi DP Lunas.",
+      "sorot": "DP Lunas",
+      "mulai": 88.32,
+      "selesai": 92.46,
+      "narasiDari": "[friendly] Setelah dibayar, labelnya berubah jadi d.p. Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/24.mp3"
+    },
+    {
+      "teks": "Barang yang sudah ada di toko pindah ke Sudah Ready.",
+      "sorot": "Sudah Ready",
+      "mulai": 92.66,
+      "selesai": 96.43,
+      "narasiDari": "[friendly] Barang yang sudah ada di toko pindah ke Sudah Ready. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/25.mp3"
+    },
+    {
+      "teks": "Barang Ready Stock yang kamu pesan juga masuk ke sini.",
+      "mulai": 96.48,
+      "selesai": 99.6,
+      "narasiDari": "[friendly] Barang redi stok yang kamu pesan juga masuk ke sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/26.mp3"
+    },
+    {
+      "teks": "Label Lunas artinya semua pcs-nya sudah kamu bayar.",
+      "sorot": "Lunas",
+      "mulai": 99.65,
+      "selesai": 103.52,
+      "narasiDari": "[friendly] Label Lunas artinya semua pis-nya sudah kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/27.mp3"
+    },
+    {
+      "teks": "Kalau tulisannya 2/5 Lunas, baru 2 dari 5 pcs yang dibayar.",
+      "sorot": "2/5 Lunas",
+      "mulai": 103.57,
+      "selesai": 108.51,
+      "narasiDari": "[friendly] Kalau tulisannya dua per lima Lunas, baru 2 dari 5 pis yang dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/28.mp3"
+    },
+    {
+      "teks": "Belum Lunas artinya belum ada yang kamu bayar.",
+      "sorot": "Belum Lunas",
+      "mulai": 108.56,
+      "selesai": 111.94,
+      "narasiDari": "[friendly] Belum Lunas artinya belum ada yang kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/29.mp3"
+    },
+    {
+      "teks": "Kalau ada batas keep, buat tagihannya sebelum waktunya habis.",
+      "mulai": 111.99,
+      "selesai": 116.15,
+      "narasiDari": "[warmly] Kalau ada batas kip, buat tagihannya sebelum waktunya habis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/30.mp3"
+    },
+    {
+      "teks": "Kalau lewat batas dan belum ada tagihannya, barangnya kembali ke toko.",
+      "mulai": 116.2,
+      "selesai": 120.61,
+      "narasiDari": "[warmly] Kalau lewat batas dan belum ada tagihannya, barangnya kembali ke toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/31.mp3"
+    },
+    {
+      "teks": "Nah, kalau ada tulisan Tagihan dan nomornya, tagihannya sudah dibuat.",
+      "mulai": 120.66,
+      "selesai": 125.23,
+      "narasiDari": "[friendly] Nah, kalau ada tulisan Tagihan dan nomornya, tagihannya sudah dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/32.mp3"
+    },
+    {
+      "teks": "Nomornya bisa diklik. Coba klik yang ini.",
+      "mulai": 125.28,
+      "selesai": 127.93,
+      "narasiDari": "[friendly] Nomornya bisa diklik. Coba klik yang ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/33.mp3"
+    },
+    {
+      "teks": "Rincian tagihannya langsung kelihatan, termasuk sisa yang belum dibayar.",
+      "mulai": 127.98,
+      "selesai": 132.4,
+      "narasiDari": "[friendly] Rincian tagihannya langsung kelihatan, termasuk sisa yang belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/34.mp3"
+    },
+    {
+      "teks": "Kamu juga bisa bayar dari sini lewat Bayar Sekarang.",
+      "sorot": "Bayar Sekarang",
+      "mulai": 132.45,
+      "selesai": 135.88,
+      "narasiDari": "[friendly] Kamu juga bisa bayar dari sini lewat Bayar Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/35.mp3"
+    },
+    {
+      "teks": "Semua tagihanmu juga terkumpul di menu Tagihan.",
+      "sorot": "Tagihan",
+      "mulai": 136.08,
+      "selesai": 139.26,
+      "narasiDari": "[friendly] Semua tagihanmu juga terkumpul di menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/36.mp3"
+    },
+    {
+      "teks": "Yang masih harus kamu bayar ada di Belum Lunas.",
+      "mulai": 139.31,
+      "selesai": 142.54,
+      "narasiDari": "[friendly] Yang masih harus kamu bayar ada di Belum Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/37.mp3"
+    },
+    {
+      "teks": "Klik Semua, supaya semua jenis tagihannya kelihatan.",
+      "sorot": "Semua",
+      "mulai": 142.59,
+      "selesai": 146.3,
+      "narasiDari": "[friendly] Klik Semua, supaya semua jenis tagihannya kelihatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/38.mp3"
+    },
+    {
+      "teks": "Tagihan Barang itu harga produknya.",
+      "mulai": 146.35,
+      "selesai": 149.1,
+      "narasiDari": "[friendly] Tagihan Barang itu harga produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/39.mp3"
+    },
+    {
+      "teks": "Tagihan DP itu uang muka untuk barang PO.",
+      "sorot": "Tagihan DP",
+      "mulai": 149.15,
+      "selesai": 152.71,
+      "narasiDari": "[friendly] Tagihan d.p. itu uang muka untuk barang p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/40.mp3"
+    },
+    {
+      "teks": "Tagihan Ongkir itu biaya kirimnya. Kadang sudah digabung di Tagihan Barang.",
+      "mulai": 152.76,
+      "selesai": 157.85,
+      "narasiDari": "[friendly] Tagihan Ongkir itu biaya kirimnya. Kadang sudah digabung di Tagihan Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/41.mp3"
+    },
+    {
+      "teks": "Tagihan yang selesai dibayar pindah ke Sudah Lunas.",
+      "mulai": 157.9,
+      "selesai": 161.51,
+      "narasiDari": "[friendly] Tagihan yang selesai dibayar pindah ke Sudah Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/42.mp3"
+    },
+    {
+      "teks": "Mau tahu paketmu sampai mana? Buka Keep lagi, lalu klik Pengiriman.",
+      "sorot": "Pengiriman",
+      "mulai": 161.71,
+      "selesai": 166.15,
+      "narasiDari": "[friendly] Mau tahu paketmu sampai mana? Buka kip lagi, lalu klik Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/43.mp3"
+    },
+    {
+      "teks": "Di Dikemas, paketmu masih disiapkan toko.",
+      "sorot": "Dikemas",
+      "mulai": 166.2,
+      "selesai": 169.26,
+      "narasiDari": "[friendly] Di Dikemas, paketmu masih disiapkan toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/44.mp3"
+    },
+    {
+      "teks": "Kalau sudah jalan, paketnya ada di Dikirim.",
+      "sorot": "Dikirim",
+      "mulai": 169.31,
+      "selesai": 172.28,
+      "narasiDari": "[friendly] Kalau sudah jalan, paketnya ada di Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/45.mp3"
+    },
+    {
+      "teks": "Nomor resinya ada di kartu ini.",
+      "mulai": 172.33,
+      "selesai": 174.51,
+      "narasiDari": "[friendly] Nomor resinya ada di kartu ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/46.mp3"
+    },
+    {
+      "teks": "Setelah paketnya sampai, klik Pesanan Diterima.",
+      "sorot": "Pesanan Diterima",
+      "mulai": 174.56,
+      "selesai": 177.82,
+      "narasiDari": "[friendly] Setelah paketnya sampai, klik Pesanan Diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/47.mp3"
+    },
+    {
+      "teks": "Supaya nggak ketinggalan kabar, klik ikon lonceng di Beranda.",
+      "mulai": 178.02,
+      "selesai": 181.73,
+      "narasiDari": "[friendly] Supaya nggak ketinggalan kabar, klik ikon lonceng di Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/48.mp3"
+    },
+    {
+      "teks": "Kabar PO ditutup, barang siap, dan tagihan baru masuk ke sini.",
+      "mulai": 181.78,
+      "selesai": 186.41,
+      "narasiDari": "[friendly] Kabar p.o. ditutup, barang siap, dan tagihan baru, masuk ke sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/49.mp3"
+    },
+    {
+      "teks": "Terakhir, klik Akun Saya.",
+      "sorot": "Akun Saya",
+      "mulai": 186.46,
+      "selesai": 188.81,
+      "narasiDari": "[friendly] Terakhir, klik Akun Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/50.mp3"
+    },
+    {
+      "teks": "Alamat Pengiriman, Saldo Saya, dan Riwayat Pembayaran ada di sini.",
+      "mulai": 188.86,
+      "selesai": 193.45,
+      "narasiDari": "[friendly] Alamat Pengiriman, Saldo Saya, dan Riwayat Pembayaran ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/51.mp3"
+    },
+    {
+      "teks": "Kalau masih bingung, klik Hubungi Admin di bagian bawah.",
+      "sorot": "Hubungi Admin",
+      "mulai": 193.5,
+      "selesai": 197.1,
+      "narasiDari": "[warmly] Kalau masih bingung, klik Hubungi Admin di bagian bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/52.mp3"
+    },
+    {
+      "teks": "Sekarang sudah tahu harus buka yang mana, kan? Selamat belanja!",
+      "mulai": 197.15,
+      "selesai": 201.12,
+      "narasiDari": "[cheerfully] Sekarang sudah tahu harus buka yang mana, kan? Selamat belanja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/12-kenalan-halaman-toko/53.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Klik Keep Produk supaya terpesan",
+    "Baca label barangmu di menu Keep",
+    "Klik nomor tagihan untuk lihat rincian"
+  ],
+  "caption": {
+    "pembuka": "Masih bingung bedanya Keranjang, Keep, dan Tagihan? Kenalan dulu sama halaman tokonya:",
+    "tagar": [
+      "#tutorialbelanja",
+      "#belanjaonline",
+      "#fashionmuslim"
+    ]
+  }
+}
