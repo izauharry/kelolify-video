@@ -1,15 +1,15 @@
 {
-  "id": "09-daftar-jadi-reseller",
+  "id": "09-daftar-jadi-mitra",
   "status": "draf",
-  "catatan": "Episode 9 serial tutorial pembeli: cara daftar sendiri jadi reseller sampai harga reseller muncul. Topik dipilih pemilik 23 Des 2026. Waktu masih perkiraan (huruf : 14,5) sampai suara dan rekaman ada; field narasi diisi sesudah suara dibuat. Fakta dan rencana rekam: naskah/T09-daftar-jadi-reseller.md.",
+  "catatan": "Episode 9 serial tutorial pembeli: cara daftar sendiri jadi mitra sampai harga mitra muncul. Topik dipilih pemilik 23 Des 2026. Waktu masih perkiraan (huruf : 14,5) sampai suara dan rekaman ada; field narasi diisi sesudah suara dibuat. Fakta dan rencana rekam: naskah/T09-daftar-jadi-mitra.md.",
   "label": "Tutorial belanja · Episode 9",
-  "judul": "Daftar reseller, harga lebih murah",
+  "judul": "Daftar mitra, harga lebih murah",
   "sorotJudul": "harga lebih murah",
   "ilustrasi": null,
-  "rekaman": "rekaman/09-daftar-jadi-reseller",
+  "rekaman": "rekaman/09-daftar-jadi-mitra",
   "potong": {
     "mulai": 0,
-    "selesai": 121.3
+    "selesai": 123.5
   },
   "langkah": [
     {
@@ -19,250 +19,255 @@
     },
     {
       "nomor": 2,
-      "judul": "Pilih Reseller",
-      "mulai": 18.762
+      "judul": "Pilih level mitra",
+      "mulai": 18.348
     },
     {
       "nomor": 3,
       "judul": "Isi data akun",
-      "mulai": 37.5
+      "mulai": 41.068
     },
     {
       "nomor": 4,
       "judul": "Isi alamat",
-      "mulai": 65.15
+      "mulai": 68.718
     },
     {
       "nomor": 5,
       "judul": "Daftar dan cek harganya",
-      "mulai": 83.474
+      "mulai": 87.042
     },
     {
       "nomor": 6,
       "judul": "Kalau sudah punya akun",
-      "mulai": 105.021
+      "mulai": 108.176
     }
   ],
   "kalimat": [
     {
-      "teks": "Halo! Mau belanja dengan harga lebih murah? Yuk, jadi reseller.",
+      "teks": "Halo! Mau belanja dengan harga lebih murah? Yuk, jadi mitra.",
       "mulai": 0.7,
-      "selesai": 5.045,
-      "narasiDari": "[cheerfully] Halo! Mau belanja dengan harga lebih murah? Yuk, jadi reseller. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "selesai": 4.838,
+      "narasiDari": "[cheerfully] Halo! Mau belanja dengan harga lebih murah? Yuk, jadi mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Lihat Tunik Alnaira ini. Harga normalnya 65 ribu.",
-      "mulai": 5.165,
-      "selesai": 8.544,
+      "mulai": 4.958,
+      "selesai": 8.337,
       "narasiDari": "[friendly] Lihat Tunik Alnaira ini. Harga normalnya enam puluh lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Kalau kamu sudah jadi reseller, harganya otomatis lebih murah.",
-      "mulai": 8.664,
-      "selesai": 12.94,
-      "narasiDari": "[friendly] Kalau kamu sudah jadi reseller, harganya otomatis lebih murah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Kalau kamu sudah jadi mitra, harganya otomatis lebih murah.",
+      "mulai": 8.457,
+      "selesai": 12.526,
+      "narasiDari": "[friendly] Kalau kamu sudah jadi mitra, harganya otomatis lebih murah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sekarang kita daftar dulu. Klik Akun Saya di menu bawah.",
-      "mulai": 13.06,
-      "selesai": 16.922,
+      "mulai": 12.646,
+      "selesai": 16.508,
       "sorot": "Akun Saya",
       "narasiDari": "[friendly] Sekarang kita daftar dulu. Klik Akun Saya di menu bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Lalu klik Daftar.",
-      "mulai": 17.042,
-      "selesai": 18.642,
+      "mulai": 16.628,
+      "selesai": 18.228,
       "sorot": "Daftar",
       "narasiDari": "[friendly] Lalu klik Daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Di sini, pilih dulu kamu mau daftar sebagai apa.",
-      "mulai": 18.762,
-      "selesai": 22.072,
-      "narasiDari": "[friendly] Di sini, pilih dulu kamu mau daftar sebagai apa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Di sini, pilih level mitra yang kamu mau.",
+      "mulai": 18.348,
+      "selesai": 21.176,
+      "narasiDari": "[friendly] Di sini, pilih level mitra yang kamu mau. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Yang ini Reseller. Daftarnya gratis, diskonnya 10 persen.",
-      "mulai": 22.192,
-      "selesai": 26.123,
-      "narasiDari": "[friendly] Yang ini Reseller. Daftarnya gratis, diskonnya sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Nama level dan diskonnya mengikuti toko tempat kamu belanja.",
+      "mulai": 21.296,
+      "selesai": 25.434,
+      "narasiDari": "[friendly] Nama level dan diskonnya mengikuti toko tempat kamu belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Kalau Agen, diskonnya lebih besar, tapi harus top-up saldo dulu.",
-      "mulai": 26.243,
-      "selesai": 30.657,
-      "narasiDari": "[friendly] Kalau Agen, diskonnya lebih besar, tapi harus top-ap saldo dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Contohnya yang ini. Daftarnya gratis, diskonnya 10 persen.",
+      "mulai": 25.554,
+      "selesai": 29.554,
+      "narasiDari": "[friendly] Contohnya yang ini. Daftarnya gratis, diskonnya sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ada juga yang diskonnya lebih besar, tapi harus top-up saldo dulu.",
+      "mulai": 29.674,
+      "selesai": 34.226,
+      "narasiDari": "[friendly] Ada juga yang diskonnya lebih besar, tapi harus top-ap saldo dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Uangnya nggak hilang, nanti jadi saldo buat belanja.",
-      "mulai": 30.777,
-      "selesai": 34.363,
+      "mulai": 34.346,
+      "selesai": 37.932,
       "narasiDari": "[warmly] Uangnya nggak hilang, nanti jadi saldo buat belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Kita coba yang gratis dulu. Klik Reseller.",
-      "mulai": 34.483,
-      "selesai": 37.38,
-      "sorot": "Reseller",
-      "narasiDari": "[friendly] Kita coba yang gratis dulu. Klik Reseller. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Kita coba yang gratis dulu. Klik levelnya.",
+      "mulai": 38.052,
+      "selesai": 40.948,
+      "narasiDari": "[friendly] Kita coba yang gratis dulu. Klik levelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Isi nama lengkap dan nama tokomu.",
-      "mulai": 37.5,
-      "selesai": 39.776,
+      "mulai": 41.068,
+      "selesai": 43.344,
       "narasiDari": "[friendly] Isi nama lengkap dan nama tokomu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Belum punya nama toko? Pakai namamu sendiri juga boleh.",
-      "mulai": 39.896,
-      "selesai": 43.689,
+      "mulai": 43.464,
+      "selesai": 47.257,
       "narasiDari": "[warmly] Belum punya nama toko? Pakai namamu sendiri juga boleh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Masukkan nomor WhatsApp yang aktif, nanti dipakai buat masuk.",
-      "mulai": 43.809,
-      "selesai": 48.016,
+      "mulai": 47.377,
+      "selesai": 51.584,
       "narasiDari": "[friendly] Masukkan nomor WhatsApp yang aktif, nanti dipakai buat masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Nomornya pernah dipakai order tanpa akun? Chat admin dulu, ya.",
-      "mulai": 48.136,
-      "selesai": 52.412,
+      "mulai": 51.704,
+      "selesai": 55.98,
       "narasiDari": "[warmly] Nomornya pernah dipakai order tanpa akun? Chat admin dulu, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Emailnya boleh dikosongkan.",
-      "mulai": 52.532,
-      "selesai": 54.394,
+      "mulai": 56.1,
+      "selesai": 57.962,
       "narasiDari": "[friendly] Emailnya boleh dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Buat password minimal 8 karakter, lalu ketik sekali lagi di bawahnya.",
-      "mulai": 54.514,
-      "selesai": 59.272,
+      "mulai": 58.082,
+      "selesai": 62.841,
       "narasiDari": "[friendly] Buat password minimal delapan karakter, lalu ketik sekali lagi di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Catat password-nya, biar nggak lupa.",
-      "mulai": 59.392,
-      "selesai": 61.875,
+      "mulai": 62.961,
+      "selesai": 65.443,
       "narasiDari": "[warmly] Catat password-nya, biar nggak lupa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sudah terisi semua? Klik Lanjut: Isi Alamat.",
-      "mulai": 61.995,
-      "selesai": 65.03,
+      "mulai": 65.563,
+      "selesai": 68.598,
       "sorot": "Lanjut: Isi Alamat",
       "narasiDari": "[friendly] Sudah terisi semua? Klik Lanjut, Isi Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Akunmu sudah jadi! Sekarang tinggal isi alamatnya.",
-      "mulai": 65.15,
-      "selesai": 68.598,
+      "mulai": 68.718,
+      "selesai": 72.166,
       "narasiDari": "[cheerfully] Akunmu sudah jadi! Sekarang tinggal isi alamatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Isi Alamat Sekarang.",
-      "mulai": 68.718,
-      "selesai": 70.442,
+      "mulai": 72.286,
+      "selesai": 74.01,
       "sorot": "Isi Alamat Sekarang",
       "narasiDari": "[friendly] Klik Isi Alamat Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kasih label, misalnya Rumah. Lalu isi nama penerima dan nomor HP.",
-      "mulai": 70.562,
-      "selesai": 75.045,
+      "mulai": 74.13,
+      "selesai": 78.613,
       "narasiDari": "[friendly] Kasih label, misalnya Rumah. Lalu isi nama penerima dan nomor hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tulis alamat lengkapnya, lalu pilih kecamatanmu dari daftar.",
-      "mulai": 75.165,
-      "selesai": 79.303,
+      "mulai": 78.733,
+      "selesai": 82.871,
       "narasiDari": "[friendly] Tulis alamat lengkapnya, lalu pilih kecamatanmu dari daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kota dan kode posnya langsung terisi. Klik Tambah Alamat.",
-      "mulai": 79.423,
-      "selesai": 83.354,
+      "mulai": 82.991,
+      "selesai": 86.922,
       "sorot": "Tambah Alamat",
       "narasiDari": "[friendly] Kota dan kode posnya langsung terisi. Klik Tambah Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Alamatnya sudah masuk. Terakhir, klik Daftar Sekarang.",
-      "mulai": 83.474,
-      "selesai": 87.198,
+      "mulai": 87.042,
+      "selesai": 90.766,
       "sorot": "Daftar Sekarang",
       "narasiDari": "[friendly] Alamatnya sudah masuk. Terakhir, klik Daftar Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Selamat, kamu sudah jadi reseller! Nggak perlu nunggu admin.",
-      "mulai": 87.318,
-      "selesai": 91.456,
-      "narasiDari": "[cheerfully] Selamat, kamu sudah jadi reseller! Nggak perlu nunggu admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Selamat, kamu sudah jadi mitra! Nggak perlu nunggu admin.",
+      "mulai": 90.886,
+      "selesai": 94.817,
+      "narasiDari": "[cheerfully] Selamat, kamu sudah jadi mitra! Nggak perlu nunggu admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Mulai Belanja dengan Harga Khusus.",
-      "mulai": 91.576,
-      "selesai": 94.266,
+      "mulai": 94.937,
+      "selesai": 97.627,
       "sorot": "Mulai Belanja dengan Harga Khusus",
       "narasiDari": "[friendly] Klik Mulai Belanja dengan Harga Khusus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sekarang buka lagi Tunik Alnaira yang tadi.",
-      "mulai": 94.386,
-      "selesai": 97.351,
+      "mulai": 97.747,
+      "selesai": 100.712,
       "narasiDari": "[friendly] Sekarang buka lagi Tunik Alnaira yang tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Harganya turun, dari 65 ribu jadi 58.500.",
-      "mulai": 97.471,
-      "selesai": 100.299,
+      "mulai": 100.832,
+      "selesai": 103.66,
       "narasiDari": "[cheerfully] Harganya turun, dari enam puluh lima ribu jadi lima puluh delapan ribu lima ratus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Setiap kamu masuk pakai akun ini, harga reseller langsung muncul.",
-      "mulai": 100.419,
-      "selesai": 104.901,
-      "narasiDari": "[friendly] Setiap kamu masuk pakai akun ini, harga reseller langsung muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Setiap kamu masuk pakai akun ini, harga mitra langsung muncul.",
+      "mulai": 103.78,
+      "selesai": 108.056,
+      "narasiDari": "[friendly] Setiap kamu masuk pakai akun ini, harga mitra langsung muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau kamu sudah punya akun, nggak perlu daftar ulang.",
-      "mulai": 105.021,
-      "selesai": 108.746,
+      "mulai": 108.176,
+      "selesai": 111.9,
       "narasiDari": "[friendly] Kalau kamu sudah punya akun, nggak perlu daftar ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Buka Akun Saya, lalu klik Daftar Mitra / Reseller.",
-      "mulai": 108.866,
-      "selesai": 112.314,
-      "sorot": "Daftar Mitra / Reseller",
-      "narasiDari": "[friendly] Buka Akun Saya, lalu klik Daftar Mitra Reseller. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Buka Akun Saya, lalu klik Daftar Mitra.",
+      "mulai": 112.02,
+      "selesai": 114.71,
+      "sorot": "Daftar Mitra",
+      "narasiDari": "[friendly] Buka Akun Saya, lalu klik Daftar Mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih levelnya, isi alamat, lalu klik Daftar Sekarang.",
-      "mulai": 112.434,
-      "selesai": 116.158,
+      "mulai": 114.83,
+      "selesai": 118.554,
       "sorot": "Daftar Sekarang",
       "narasiDari": "[friendly] Pilih levelnya, isi alamat, lalu klik Daftar Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Sekarang kamu bisa order dengan harga reseller. Selamat belanja!",
-      "mulai": 116.278,
-      "selesai": 120.692,
-      "narasiDari": "[cheerfully] Sekarang kamu bisa order dengan harga reseller. Selamat belanja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Sekarang kamu bisa order dengan harga mitra. Selamat belanja!",
+      "mulai": 118.674,
+      "selesai": 122.881,
+      "narasiDari": "[cheerfully] Sekarang kamu bisa order dengan harga mitra. Selamat belanja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     }
   ],
   "ringkasan": [
-    "Klik Daftar, lalu pilih Reseller",
+    "Klik Daftar, lalu pilih level mitra",
     "Isi data akun dan alamat",
-    "Harga reseller langsung muncul"
+    "Harga mitra langsung muncul"
   ],
   "caption": {
-    "pembuka": "Mau harga lebih murah? Begini cara daftar jadi reseller, langsung dari HP:",
+    "pembuka": "Mau harga lebih murah? Begini cara daftar jadi mitra, langsung dari HP:",
     "tagar": [
       "#tutorialbelanja",
-      "#daftarreseller",
+      "#daftarmitra",
       "#fashionmuslim"
     ]
   }

@@ -1,7 +1,9 @@
-# T09 · Daftar jadi reseller (serial tutorial pembeli)
+# T09 · Daftar jadi mitra (serial tutorial pembeli)
 
-- **Status:** draf, menunggu persetujuan pemilik. Data episode: `naskah/tutorial/09-daftar-jadi-reseller.json`.
-- **Topik dipilih pemilik 23 Des 2026** (kartu pilihan). Lanjutan episode 8: pembeli umum yang mau harga reseller.
+- **Status:** draf, menunggu persetujuan pemilik. Data episode: `naskah/tutorial/09-daftar-jadi-mitra.json`.
+- **Topik dipilih pemilik 23 Des 2026** (kartu pilihan). Lanjutan episode 8: pembeli umum yang mau harga khusus.
+- **Sebutan "mitra", bukan "reseller"** (pemilik 23 Des 2026): nama level (Reseller, Agen, Marketer, …) tergantung kebijakan toko.
+  Di layar toko contoh nama level tetap Reseller dan Agen, karena itu narasi menyebut "yang ini", bukan nama levelnya.
 - **Penerima video:** pembeli toko, dikirim langsung oleh tokonya. Hanya cocok untuk toko yang membuka pendaftaran sendiri.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat).
 
@@ -17,7 +19,7 @@ Dari Kelolify `src/components/auth/RegisterForm.tsx`, `src/components/MitraClien
 - Nomor yang tercatat sebagai pembeli tanpa akun ditolak saat daftar, lalu tampil tombol Chat Admin.
 - Tombol langkah 1: "Lanjut: Isi Alamat" (gratis) / "Lanjut: Alamat & Top-up". Sesudahnya otomatis masuk, level tetap terpilih.
 - Alamat: label, nama penerima, nomor HP, alamat, kecamatan, kode pos wajib. Tombol simpan "Tambah Alamat".
-- Akun lama: kartu **Daftar Mitra / Reseller** di Akun Saya membuka halaman yang sama.
+- Akun lama: kartu **Daftar Mitra / Reseller** di Akun Saya membuka halaman yang sama; narasi menyebutnya "Daftar Mitra".
 - Tunik Alnaira Rp65.000 tanpa login; diskon 10% = Rp58.500 (hitungan, dicocokkan lagi saat gladi rekam).
 - Toko yang levelnya terbuka per 23 Des 2026: Galea (Reseller gratis, Agen top-up), Natasya Shop (sama), Lealova (Marketer
   gratis), zzhomey (Distributor, top-up saja), toko contoh (Reseller top-up Rp100.000).

@@ -66,6 +66,18 @@ const KAKU = [
 ];
 const teksBahasa = nas.kalimat.map((k) => ({ k, s: [k.teks, (k.narasiDari ?? "").replace(/\{.*$/, "")].join(" ") }));
 for (const { k, s } of teksBahasa) for (const [re, pesan] of KAKU) if (re.test(s)) GAGAL(`${komp(k.mulai)} dtk "${k.teks}": ${pesan}`);
+// Ep9 (pemilik 23 Des, SOP 5r): sebutan umum "mitra"; nama level (Reseller, Agen, …) tergantung kebijakan toko.
+if (id >= "09") {
+  const semuaTeks = [
+    ...teksBahasa.map(({ s }) => s),
+    nas.judul,
+    ...nas.langkah.map((l) => l.judul),
+    ...(nas.ringkasan ?? []),
+    nas.caption?.pembuka ?? "",
+    ...(nas.caption?.tagar ?? []),
+  ];
+  for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
+}
 const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
 if (nBegitu > 2) GAGAL(`"Begitu …" dipakai ${nBegitu} kali (maks 2): ganti dengan "Setelah …"/"Kalau …"`);
 
