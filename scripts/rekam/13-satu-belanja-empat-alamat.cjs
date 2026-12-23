@@ -11,7 +11,8 @@
  *   …                                                   --gabung
  *
  * `--gladi` berhenti SEBELUM tombol yang menyimpan. Tanpa `--gladi` tiap bagian membuat tagihan/paket sungguhan di
- * toko contoh, jadi satu bagian hanya direkam sekali. Sesi Rima dan data awal: 13-siapkan.cjs.
+ * toko contoh, jadi satu bagian hanya direkam sekali. Sesi Rima (storageState) disiapkan di SESI;
+ * data awal: daftar persiapan di naskah/T13-satu-belanja-empat-alamat.md.
  * Bukti transfer dan galeri foto digambar sendiri (tanpa logo) sebagai lapisan di atas halaman toko.
  */
 const { chromium } = require('playwright');
@@ -59,6 +60,20 @@ async function utama() {
     timezoneId: "Asia/Jakarta", // tanpa ini jam di layar ikut UTC
     viewport: VIEW, deviceScaleFactor: 2, isMobile: true, hasTouch: true, storageState: SESI,
     recordVideo: { dir: KELUAR, size: { width: 780, height: 1688 } },
+  });
+  // Produk uji admin tidak ikut terekam.
+  await context.addInitScript(() => {
+    const sembunyi = () => document.querySelectorAll('a[href*="/product/uji-"]').forEach((a) => { (a.closest('li, article') || a).style.display = 'none'; });
+    new MutationObserver(sembunyi).observe(document, { childList: true, subtree: true });
+  });
+  // Layar Konfirmasi Kelolify memanggil preview_my_invoice tanpa qty yang dipilih (bug tampilan, 23 Des 2026: pcs sebagian
+  // tetap dihitung penuh + peringatan "Keep berubah"). Tagihan yang terbit benar. Qty disertakan di sini supaya layar
+  // menampilkan angka yang memang akan terbit. Hapus bila sudah diperbaiki di Kelolify.
+  let qtySebagian = null;
+  await context.route('**/rest/v1/rpc/preview_my_invoice', async (route) => {
+    const isi = route.request().postDataJSON();
+    if (!qtySebagian || isi.p_qty_by_item) return route.continue();
+    await route.continue({ postData: JSON.stringify({ ...isi, p_qty_by_item: { [isi.p_order_item_ids[qtySebagian.ke]]: qtySebagian.qty } }) });
   });
   const page = await context.newPage();
   const jeda = (ms) => page.waitForTimeout(ms);
@@ -166,9 +181,9 @@ async function utama() {
     await kartu(TUNIK).or(kartu(SCARF)).first().waitFor();
   });
   // ---- Halaman Buat Tagihan + Kirim / Request Kirim ----
-  const barisItem = (produk) => page.locator('div.rounded-xl:visible').filter({ has: page.getByLabel(new RegExp(`^Pilih ${produk}`)) }).last();
+  const barisItem = (produk, ujung = 'last') => page.locator('div.rounded-xl:visible').filter({ has: page.getByLabel(new RegExp(`^Pilih ${produk}`)) })[ujung]();
   const lanjut = () => tombol('Lanjut').last();
-  const keAlamat = () => muat(async () => { await page.getByText('Alamat tujuan', { exact: true }).waitFor({ timeout: 20000 }); await page.getByText('Pilih ekspedisi', { exact: true }).waitFor({ timeout: 20000 }); await tombolTeks(/^J&T · EZ/).waitFor({ timeout: 25000 }).catch(() => {}); await page.evaluate(() => scrollTo(0, 0)); }, { ekor: 0.1 });
+  const keAlamat = () => muat(async () => { await page.getByText('Alamat Tersimpan').first().waitFor({ timeout: 20000 }); await page.getByText('Pilih ekspedisi', { exact: true }).waitFor({ timeout: 20000 }); await tombolTeks(/^J&T · EZ/).waitFor({ timeout: 25000 }).catch(() => {}); await page.evaluate(() => scrollTo(0, 0)); }, { ekor: 0.1 });
   const keKonfirmasi = () => muat(async () => { await page.getByText('Hitungan akhir').first().waitFor({ timeout: 25000 }); await page.evaluate(() => scrollTo(0, 0)); }, { ekor: 0.1 });
   const pilihAlamat = async (nama, v, v2) => {
     const ganti = page.getByRole('button', { name: /^Ganti Alamat/ }).first();
@@ -197,11 +212,11 @@ async function utama() {
       await bukaKeep();
       await kalimat(3);
       await sorot(kartu(HOMEDRESS), 'Homedress', pada('homedress', -0.4), pada('homedress', 0.7), { tepi: 0 });
-      await sorot(varian(TUNIK, 'Army / XL'), 'Tunik army', pada('tunik', 0.1), akhir, { tepi: 0 });
+      await sorot(varian(TUNIK, 'Army / XL'), 'Tunik army', pada('tunik', 0.1), akhir, { tepi: 8 });
       await kalimat(4);
       await sorot(kartu(HOMEDRESS), 'Homedress untuk rumah', pada('homedress', 0), akhir, { tepi: 0 });
       await kalimat(5);
-      await sorot(varian(TUNIK, 'Army / XL'), 'Tunik army untuk Bu Sinta', pada('tunik', -0.2), akhir, { tepi: 0 });
+      await sorot(varian(TUNIK, 'Army / XL'), 'Tunik army untuk Bu Sinta', pada('tunik', -0.2), akhir, { tepi: 8 });
       await kalimat(6);
       await sorot(kartu(SCARF), 'Scarf lunas', pada('scarf', -0.4), akhir, { tepi: 0 });
       await kalimat(7);
@@ -211,23 +226,24 @@ async function utama() {
       await kalimat(9);
 
       await kalimat(10);
-      await ketuk(centangProduk(HOMEDRESS), 'Centang homedress', pada('homedress', 0));
-      await ketuk(centangProduk(LEGGING), 'Centang legging', pada('legging', 0));
-      await ketuk(centangProduk(SCARF), 'Centang scarf', pada('scarf', 0));
+      await ketuk(centangProduk(HOMEDRESS), 'Centang homedress', pada('homedress', -0.4));
+      await ketuk(centangProduk(LEGGING), 'Centang legging', pada('legging', 0.1));
+      await ketuk(centangProduk(SCARF), 'Centang scarf', pada('scarf', 0.35));
       await kalimat(11);
-      await sorot(varian(TUNIK, 'Army / XL'), 'Tunik army tidak dicentang', pada('armi', 0), akhir, { tepi: 0 });
+      await sorot(varian(TUNIK, 'Army / XL'), 'Tunik army tidak dicentang', pada('armi', 0), akhir, { tepi: 8 });
       await kalimat(12);
       await ketuk(tombolTeks(/^Buat Tagihan \+ Kirim Barang/), 'Buat Tagihan + Kirim Barang', pada('barang', 0), G);
       await muat(async () => { await barisItem(HOMEDRESS).waitFor({ timeout: 25000 }); await naikkan(barisItem(HOMEDRESS), 170); });
 
       await kalimat(13);
       await ketuk(page.getByRole('button', { name: new RegExp(`^Kurangi qty ${HOMEDRESS}`) }).first(), 'Tanda kurang', pada('kurang', 0), G);
+      qtySebagian = { ke: 0, qty: 2 }; // homedress = baris pertama
       await kalimat(14);
       await sorot(barisItem(HOMEDRESS), 'Homedress jadi dua', mulai + 0.3, akhir, { ...G, tepi: 0 });
       await kalimat(15);
       await sorot(barisItem(LEGGING), 'Legging dua', pada('leggingnya', 0), akhir, { tepi: 0 });
       await kalimat(16);
-      await sorot(barisItem(SCARF), 'Scarf sudah lunas', pada('lunas', -0.4), akhir, { tepi: 0 });
+      await sorot([barisItem(SCARF, 'first'), barisItem(SCARF)], 'Scarf sudah lunas', pada('lunas', -0.4), akhir, { tepi: 0 });
       await kalimat(17);
       await ketuk(lanjut(), 'Lanjut', pada('lanjut', 0), G);
       await keAlamat();
@@ -248,7 +264,7 @@ async function utama() {
     } else if (BAGIAN === 2) {
       await bukaKeep();
       await kalimat(33);
-      await sorot(varian(TUNIK, 'Baby Blue / L'), 'Tunik biru', pada('lima', -0.2), akhir, { tepi: 0 });
+      await sorot(varian(TUNIK, 'Baby Blue / L'), 'Tunik biru', pada('lima', -0.2), akhir, { tepi: 8 });
       await kalimat(34);
       await sorot(varian(TUNIK, 'Baby Blue / L').getByText(/lunas/i).first(), 'Sudah lunas', pada('lunas', -0.3), akhir, { ...G, tepi: 5 });
       await kalimat(35);
@@ -266,15 +282,13 @@ async function utama() {
       await gulirKe(resi);
       await kalimat(38);
       await ketuk(resi, 'Punya Resi Sendiri', pada('sendiri', 0), G);
-      const kurir = page.getByPlaceholder('Pilih / ketik nama kurir…'), no = page.getByLabel('Nomor resi', { exact: true });
-      await muat(() => no.waitFor(), { ekor: 0.15 });
+      const kurir = tombolTeks(/^Pilih \/ ketik nama kurir/), no = page.getByLabel('Nomor resi', { exact: true });
+      await muat(async () => { await no.waitFor(); await naikkan(kurir, 210); }, { ekor: 0.15 });
       await kalimat(39);
-      await sampai(mulai + 0.2);
-      await gulirKe(no);
-      await ketuk(kurir, 'Nama kurir', pada('kurirnya', 0), G);
-      await ketik(kurir, 'J&T', 60);
-      const pilihan = page.getByRole('option').or(page.locator('li button:visible')).filter({ hasText: /J&T/ }).first();
-      if (await pilihan.isVisible().catch(() => false)) await ketuk(pilihan, 'Pilih J&T', pada('lalu', 0), G);
+      await ketuk(kurir, 'Nama kurir', pada('pilih', -0.1), G);
+      const pilihan = page.getByRole('option').filter({ hasText: /^\s*J&T/ }).first();
+      await muat(async () => { await pilihan.waitFor(); await pilihan.evaluate((e) => e.scrollIntoView({ block: 'nearest' })); }, { ekor: 0.3, reda: 300 });
+      await ketuk(pilihan, 'Pilih J&T', pada('kurirnya', 0.3), G);
       await ketuk(no, 'Nomor resi', pada('resi', 0), G);
       await no.fill(RESI_WATI);
       await kalimat(40);
@@ -321,7 +335,7 @@ async function utama() {
       await gulirKe(simpan);
       await simpanAkhir(simpan, 'Simpan', pada('simpan', 0));
       await muat(async () => { await modal.waitFor({ state: 'hidden', timeout: 40000 }); await jeda(1500); }, { ekor: 0.15 });
-      const tersimpan = page.locator('article:visible').filter({ hasText: /Mbak Dewi/ }).first();
+      const tersimpan = page.locator('article:visible').filter({ hasText: /Dewi/ }).first();
       await sorot(tersimpan, 'Kiriman tas tersimpan', pada('tagihannya', 0), akhir, { tepi: 0 });
       await kalimat(49);
       await sampai(akhir + 0.3);
@@ -356,7 +370,7 @@ async function utama() {
       console.log('nominal:', nominal);
       await sorot(tepat, 'Nominal transfer', pada('nominal', -0.3), akhir, { tepi: 3 });
       await kalimat(55);
-      await sorot(tepat, 'Kode unik', pada('kode', -0.2), akhir, { ...G, tepi: 3 });
+      await sorot(page.getByText('Kode unik', { exact: true }).first().locator('xpath=..'), 'Kode unik', pada('kode', -0.2), akhir, { ...G, tepi: 5 });
       await kalimat(56);
       const unggah = page.getByRole('button', { name: /Pilih foto \/ file bukti transfer/ }).first();
       await muat(async () => { await lapis(bukti(nominal)); await jeda(300); await page.screenshot({ path: BUKTI }); await lapis(null); await gulirKe(unggah); }, { ekor: 0, reda: 100 });
@@ -407,6 +421,7 @@ async function utama() {
     }
     /** Paket kedua direkam menyambung di bagian 1, karena layar berhasilnya hilang bila halaman dibuka ulang. */
     async function bagianSinta({ lewati = false } = {}) {
+      qtySebagian = null; // paket ini menagih semua pcs yang tersisa
       if (!lewati) {
         await kalimat(22);
         await kalimat(23);
@@ -414,7 +429,7 @@ async function utama() {
       }
       await bukaKeep();
       await kalimat(24);
-      await ketuk(centangProduk(HOMEDRESS), 'Centang homedress', pada('homedress', 0));
+      await ketuk(centangProduk(HOMEDRESS), 'Centang homedress', pada('homedress', -0.4));
       await ketuk(centangVarian(TUNIK, 'Army / XL'), 'Centang tunik army', pada('tunik', 0));
       await kalimat(25);
       await ketuk(tombolTeks(/^Buat Tagihan \+ Kirim Barang/), 'Buat Tagihan + Kirim Barang', pada('barang', 0), G);
@@ -451,7 +466,7 @@ async function utama() {
   } catch (e) {
     if (e === SELESAI) data.akhirVideo = jam(); // gladi
     else gagal = e;
-    await page.screenshot({ path: path.join(os.tmpdir(), 'kelolify-video-T13-gagal.png') }).catch(() => {});
+    await page.screenshot({ path: path.join(os.tmpdir(), `kelolify-video-T13-gagal-b${BAGIAN}.png`) }).catch(() => {});
   }
   await context.close();
   const webm = await page.video().path();
