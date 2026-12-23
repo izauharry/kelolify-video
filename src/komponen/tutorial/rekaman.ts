@@ -29,6 +29,8 @@ export type Ketukan = {
    * sentuh tampil mulai saat ketukan, tanpa ancang-ancang, supaya tidak melayang di posisi yang salah.
    */
   segera?: boolean;
+  /** Kotak dan titik baru tampil mulai detik ini (halaman masih bergeser sebelumnya). */
+  tampilSejak?: number;
   /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
   lama?: number;
 };
@@ -47,6 +49,12 @@ export type DataRekaman = {
   ketukan: Ketukan[];
   /** Detik sambungan antar bagian rekaman (gabung-rekaman); kamera menjauh di sini. */
   sambungan?: number[];
+  /** Bingkai layar: bawaan HP; "laptop" = jendela browser lebar (ep11, halaman Seller Center dibuka di laptop). */
+  bingkai?: "hp" | "laptop";
+  /** Khusus laptop: nama situs di bilah alamat mulai detik `t`. */
+  situs?: { t: number; nama: string }[];
+  /** Warna bilah status HP mengikuti layar (mis. layar utama berwarna). Mulai `t`, melebur 0,28 dtk. Kosong = putih. */
+  bilahStatus?: { t: number; latar: string; teks: string }[];
 };
 
 /** Kalimat narasi/subtitle. `mulai`/`selesai` dalam detik rekaman. */
@@ -98,7 +106,10 @@ export const JEDA_GABUNG_KAMERA = 7;
 /** Perbesaran tetap selama satu kelompok kamera (pemilik 18 Des: zoom sekali, lalu geser). */
 export const ZOOM_DASAR = 1.3;
 
-type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number; w: number };
+type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number; w: number; sorot?: boolean; dari: number; sampai: number };
+
+/** Dua klik berdekatan (ep11, 23 Des 2026: tombol sudah keluar layar saat diklik): kamera baru bergeser sesudah klik sebelumnya. */
+const GESER_MIN = 0.5;
 
 /** Kelompokkan ketukan berurutan yang berdekatan; satu kelompok = satu kali mendekat dan menjauh. */
 export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
@@ -112,6 +123,9 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
       x: kt.x + kt.w / 2,
       y: kt.y + kt.h / 2,
       w: kt.w,
+      sorot: kt.sorot,
+      dari: kt.t - sebelum - mendekat,
+      sampai: kt.t - sebelum,
     }));
   const hasil: TitikKamera[][] = [];
   for (const p of titik) {
@@ -129,6 +143,14 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
   for (const g of hasil) {
     const dasar = Math.min(ZOOM_DASAR, Math.max(...g.map((p) => p.z)));
     for (const p of g) p.z = Math.max(1.1, Math.min(dasar, (1.08 * data.lebar) / Math.max(p.w, 1)));
+    for (let i = 1; i < g.length; i++) {
+      // Kamera tidak meloncat: geseran berikutnya menunggu geseran sebelumnya selesai.
+      g[i].dari = Math.max(g[i].dari, g[i - 1].sampai);
+      g[i].sampai = Math.max(g[i].sampai, g[i].dari + GESER_MIN);
+      if (g[i - 1].sorot) continue;
+      g[i].dari = Math.max(g[i].dari, g[i - 1].t + 0.05, g[i - 1].sampai);
+      g[i].sampai = Math.max(g[i].sampai, g[i].dari + GESER_MIN);
+    }
   }
   return hasil;
 };
@@ -162,10 +184,9 @@ export const kameraPada = (detik: number, data: DataRekaman): Kamera => {
     let p = awal;
     for (let i = 1; i < g.length; i++) {
       const q = g[i];
-      const geserMulai = q.t - sebelum - mendekat;
-      if (detik <= geserMulai) break;
-      const u = kurva(Math.min(1, (detik - geserMulai) / mendekat));
-      p = { t: q.t, tahan: q.tahan, w: q.w, z: g[i - 1].z + (q.z - g[i - 1].z) * u, x: g[i - 1].x + (q.x - g[i - 1].x) * u, y: g[i - 1].y + (q.y - g[i - 1].y) * u };
+      if (detik <= q.dari) break;
+      const u = kurva(Math.min(1, (detik - q.dari) / (q.sampai - q.dari)));
+      p = { ...q, z: g[i - 1].z + (q.z - g[i - 1].z) * u, x: g[i - 1].x + (q.x - g[i - 1].x) * u, y: g[i - 1].y + (q.y - g[i - 1].y) * u };
       if (u < 1) break;
     }
     return { skala: 1 + (p.z - 1) * k, fokusX: p.x, fokusY: p.y, k };

@@ -1,0 +1,345 @@
+{
+  "id": "07-alamat-utama-dropship",
+  "status": "disetujui",
+  "catatan": "Episode 7 serial tutorial pembeli: atur Alamat Utama, simpan Alamat Dropship, ganti alamat utama, pakai waktu Request Kirim. Topik dipilih pemilik 23 Des 2026. Waktu kalimat sementara (dari panjang suara), dirapikan sesudah rekaman. Layar dicek di contoh.kelolify.com 23 Des (hanya melihat). Tidak diajarkan: kolom Catatan untuk Kurir (di kode, catatan alamat tersimpan tidak ikut ke Request Kirim).",
+  "label": "Tutorial belanja · Episode 7",
+  "judul": "Simpan alamat sekali, tinggal pilih",
+  "sorotJudul": "tinggal pilih",
+  "salam": "Selamat jualan!",
+  "ilustrasi": null,
+  "rekaman": "rekaman/07-alamat-utama-dropship",
+  "potong": {
+    "mulai": 0,
+    "selesai": 151.93
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Buka Alamat Pengiriman",
+      "mulai": 5.499
+    },
+    {
+      "nomor": 2,
+      "judul": "Isi Alamat Utama",
+      "mulai": 10.818
+    },
+    {
+      "nomor": 3,
+      "judul": "Pilih kecamatan",
+      "mulai": 31.405
+    },
+    {
+      "nomor": 4,
+      "judul": "Tambah Alamat Dropship",
+      "mulai": 56.133
+    },
+    {
+      "nomor": 5,
+      "judul": "Jadikan Alamat Utama",
+      "mulai": 85.319
+    },
+    {
+      "nomor": 6,
+      "judul": "Klik Request Kirim",
+      "mulai": 102.706
+    },
+    {
+      "nomor": 7,
+      "judul": "Klik Ganti Alamat",
+      "mulai": 111.541
+    },
+    {
+      "nomor": 8,
+      "judul": "Centang Kirim sebagai dropship",
+      "mulai": 121.92
+    }
+  ],
+  "kalimat": [
+    {
+      "teks": "Capek ngetik alamat terus? Simpan sekali, nanti tinggal pilih.",
+      "mulai": 0.711,
+      "selesai": 5.402,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/01.mp3",
+      "narasiDari": "[cheerfully] Capek ngetik alamat terus? Simpan sekali, nanti tinggal pilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Akun Saya di menu bawah.",
+      "mulai": 5.499,
+      "selesai": 8.178,
+      "sorot": "Akun Saya",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/02.mp3",
+      "narasiDari": "[friendly] Klik Akun Saya di menu bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lalu klik Alamat Pengiriman.",
+      "mulai": 8.265,
+      "selesai": 10.709,
+      "sorot": "Alamat Pengiriman",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/03.mp3",
+      "narasiDari": "[friendly] Lalu klik Alamat Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Alamatnya masih kosong. Klik Isi Alamat Utama.",
+      "mulai": 10.818,
+      "selesai": 14.699,
+      "sorot": "Isi Alamat Utama",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/04.mp3",
+      "narasiDari": "[friendly] Alamatnya masih kosong. Klik Isi Alamat Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Alamat utama itu alamat kamu sendiri, tempat paketmu biasa dikirim.",
+      "mulai": 14.8,
+      "selesai": 19.569,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/05.mp3",
+      "narasiDari": "[friendly] Alamat utama itu alamat kamu sendiri, tempat paketmu biasa dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kasih label dulu, misalnya Rumah.",
+      "mulai": 19.683,
+      "selesai": 23.015,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/06.mp3",
+      "narasiDari": "[friendly] Kasih label dulu, misalnya Rumah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Isi nama penerima dan nomor HP yang aktif.",
+      "mulai": 23.103,
+      "selesai": 26.435,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/07.mp3",
+      "narasiDari": "[friendly] Isi nama penerima dan nomor hapé yang aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Tulis alamat lengkapnya, sampai nomor rumah, RT, dan RW.",
+      "mulai": 26.555,
+      "selesai": 31.324,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/08.mp3",
+      "narasiDari": "[friendly] Tulis alamat lengkapnya, sampai nomor rumah, RT, dan RW. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ketik nama kecamatan, lalu pilih dari daftar yang muncul.",
+      "mulai": 31.405,
+      "selesai": 35.626,
+      "sorot": "kecamatan",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/09.mp3",
+      "narasiDari": "[friendly] Ketik nama kecamatan, lalu pilih dari daftar yang muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kota, provinsi, dan kode posnya langsung terisi.",
+      "mulai": 35.726,
+      "selesai": 39.947,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/10.mp3",
+      "narasiDari": "[cheerfully] Kota, provinsi, dan kode posnya langsung terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kode posmu beda? Ganti saja di sini.",
+      "mulai": 40.05,
+      "selesai": 43.226,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/11.mp3",
+      "narasiDari": "[friendly] Kode posmu beda? Ganti saja di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sudah lengkap? Klik Tambah Alamat.",
+      "mulai": 43.322,
+      "selesai": 46.001,
+      "sorot": "Tambah Alamat",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/12.mp3",
+      "narasiDari": "[friendly] Sudah lengkap? Klik Tambah Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Beres! Nanti waktu Request Kirim, alamat ini otomatis terpilih.",
+      "mulai": 46.152,
+      "selesai": 51.313,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/13.mp3",
+      "narasiDari": "[cheerfully] Beres! Nanti waktu Request Kirim, alamat ini otomatis terpilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kamu jualan dropship? Alamat pelangganmu bisa disimpan di sini juga.",
+      "mulai": 51.41,
+      "selesai": 56.022,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/14.mp3",
+      "narasiDari": "[cheerfully] Kamu jualan dropship? Alamat pelangganmu bisa disimpan di sini juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Tambah Alamat Dropship.",
+      "mulai": 56.133,
+      "selesai": 58.421,
+      "sorot": "Tambah Alamat Dropship",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/15.mp3",
+      "narasiDari": "[friendly] Klik Tambah Alamat Dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Misalnya pelangganmu Bu Sinta. Kasih label namanya, biar gampang dicari.",
+      "mulai": 58.523,
+      "selesai": 63.684,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/16.mp3",
+      "narasiDari": "[friendly] Misalnya pelangganmu Bu Sinta. Kasih label namanya, biar gampang dicari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lalu isi nama, nomor HP, dan alamat Bu Sinta.",
+      "mulai": 63.78,
+      "selesai": 68.001,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/17.mp3",
+      "narasiDari": "[friendly] Lalu isi nama, nomor hapé, dan alamat Bu Sinta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kecamatannya pilih dari daftar juga, supaya ongkirnya bisa dihitung.",
+      "mulai": 68.487,
+      "selesai": 72.943,
+      "sorot": "Kecamatan",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/18.mp3",
+      "narasiDari": "[friendly] Kecamatannya pilih dari daftar juga, supaya ongkirnya bisa dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau sudah, klik Tambah Alamat.",
+      "mulai": 73.062,
+      "selesai": 75.741,
+      "sorot": "Tambah Alamat",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/19.mp3",
+      "narasiDari": "[friendly] Kalau sudah, klik Tambah Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Alamat Bu Sinta sudah tersimpan. Buat pelanggan lain, caranya sama.",
+      "mulai": 75.891,
+      "selesai": 80.817,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/20.mp3",
+      "narasiDari": "[cheerfully] Alamat Bu Sinta sudah tersimpan. Buat pelanggan lain, caranya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau mau ganti alamat utama, tambahkan dulu alamat barunya.",
+      "mulai": 81.267,
+      "selesai": 85.226,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/21.mp3",
+      "narasiDari": "[friendly] Kalau mau ganti alamat utama, tambahkan dulu alamat barunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Setelah itu, klik Jadikan Alamat Utama.",
+      "mulai": 85.319,
+      "selesai": 88.808,
+      "sorot": "Jadikan Alamat Utama",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/22.mp3",
+      "narasiDari": "[friendly] Setelah itu, klik Jadikan Alamat Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Alamat utamamu sudah berganti. Yang lama tetap tersimpan di bawahnya.",
+      "mulai": 88.924,
+      "selesai": 93.928,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/23.mp3",
+      "narasiDari": "[cheerfully] Alamat utamamu sudah berganti. Yang lama tetap tersimpan di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ada yang salah ketik? Klik ikon pensil, lalu betulkan.",
+      "mulai": 94.016,
+      "selesai": 98.393,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/24.mp3",
+      "narasiDari": "[friendly] Ada yang salah ketik? Klik ikon pensil, lalu betulkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Tapi paket yang sudah di-request tetap dikirim ke alamat lama.",
+      "mulai": 98.487,
+      "selesai": 102.603,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/25.mp3",
+      "narasiDari": "[friendly] Tapi paket yang sudah di-request tetap dikirim ke alamat lama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sekarang kita coba pakai alamatnya. Buka Keep, centang barang yang sudah lunas.",
+      "mulai": 102.705,
+      "selesai": 108.284,
+      "sorot": "Keep",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/26.mp3",
+      "narasiDari": "[cheerfully] Sekarang kita coba pakai alamatnya. Buka kip, centang barang yang sudah lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Request Kirim, lalu Lanjut.",
+      "mulai": 108.388,
+      "selesai": 111.407,
+      "sorot": "Request Kirim",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/27.mp3",
+      "narasiDari": "[friendly] Klik Request Kirim, lalu Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lihat, alamat utamamu sudah terpilih.",
+      "mulai": 111.541,
+      "selesai": 114.873,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/28.mp3",
+      "narasiDari": "[cheerfully] Lihat, alamat utamamu sudah terpilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Mau kirim ke Bu Sinta? Klik Ganti Alamat.",
+      "mulai": 114.963,
+      "selesai": 118.217,
+      "sorot": "Ganti Alamat",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/29.mp3",
+      "narasiDari": "[friendly] Mau kirim ke Bu Sinta? Klik Ganti Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih Bu Sinta. Nggak perlu ketik apa-apa lagi.",
+      "mulai": 118.328,
+      "selesai": 121.817,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/30.mp3",
+      "narasiDari": "[cheerfully] Pilih Bu Sinta. Nggak perlu ketik apa-apa lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Jangan lupa, centang Kirim sebagai dropship.",
+      "mulai": 121.92,
+      "selesai": 125.252,
+      "sorot": "Kirim sebagai dropship",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/31.mp3",
+      "narasiDari": "[friendly] Jangan lupa, centang Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Isi nama toko dan nomor HP kamu.",
+      "mulai": 125.35,
+      "selesai": 128.186,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/32.mp3",
+      "narasiDari": "[friendly] Isi nama toko dan nomor hapé kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Jadi yang tertulis di paketnya nanti nama tokomu.",
+      "mulai": 128.281,
+      "selesai": 132.502,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/33.mp3",
+      "narasiDari": "[cheerfully] Jadi yang tertulis di paketnya nanti nama tokomu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Habis itu pilih kurirnya, lalu lanjutkan seperti biasa.",
+      "mulai": 132.613,
+      "selesai": 136.834,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/34.mp3",
+      "narasiDari": "[friendly] Habis itu pilih kurirnya, lalu lanjutkan seperti biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Oh iya, kalau pelanggannya baru, langsung isi saja di Alamat Baru.",
+      "mulai": 136.926,
+      "selesai": 141.46,
+      "sorot": "Alamat Baru",
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/35.mp3",
+      "narasiDari": "[cheerfully] Oh iya, kalau pelanggannya baru, langsung isi saja di Alamat Baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Asal kecamatannya dipilih, alamat itu otomatis tersimpan setelah Request Kirim.",
+      "mulai": 141.568,
+      "selesai": 146.807,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/36.mp3",
+      "narasiDari": "[friendly] Asal kecamatannya dipilih, alamat itu otomatis tersimpan setelah Request Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sekarang tiap mau kirim, tinggal pilih alamat. Selamat jualan!",
+      "mulai": 146.904,
+      "selesai": 151.438,
+      "narasi": "suara/tutorial/07-alamat-utama-dropship/37.mp3",
+      "narasiDari": "[cheerfully] Sekarang tiap mau kirim, tinggal pilih alamat. Selamat jualan! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    }
+  ],
+  "ringkasan": [
+    "Isi Alamat Utama",
+    "Simpan alamat pelanggan di Alamat Dropship",
+    "Centang Kirim sebagai dropship"
+  ],
+  "caption": {
+    "pembuka": "Capek ketik alamat tiap minta kirim? Simpan sekali, berikutnya tinggal pilih. Begini caranya:",
+    "tagar": [
+      "#tutorialbelanja",
+      "#dropship",
+      "#resellerfashion"
+    ]
+  }
+}

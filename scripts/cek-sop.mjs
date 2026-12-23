@@ -62,7 +62,9 @@ const KAKU = [
   [/\b(masih|jadi|sudah)\s+mati\b|\btombol\w*\s+(sudah\s+)?(nyala|mati)\b|\bsudah\s+nyala\b/i, 'tombol "mati/nyala": tulis "belum/sudah bisa diklik"'],
   [/\bterbit\b/i, '"terbit" kaku: "sudah jadi"/"sudah dibuat"'],
   [/\b\w+\s+pun\b/i, '"…pun" kaku untuk narasi'],
+  [/\bkios(nya|mu)?\b/i, 'kata "kios" tidak dipakai (pemilik 23 Des, ep7): "rumah"/"alamat baru"'],
   [/\bternyata\b/i, '"Ternyata" kaku: "Oh, …"'],
+  [/\bikonnya\b|\bikon toko(nya)?\b/i, '"ikonnya/ikon toko" kaku: tulis "aplikasinya" (pemilik 23 Des, ep6)'],
 ];
 const teksBahasa = nas.kalimat.map((k) => ({ k, s: [k.teks, (k.narasiDari ?? "").replace(/\{.*$/, "")].join(" ") }));
 for (const { k, s } of teksBahasa) for (const [re, pesan] of KAKU) if (re.test(s)) GAGAL(`${komp(k.mulai)} dtk "${k.teks}": ${pesan}`);
@@ -80,6 +82,10 @@ if (id >= "09") {
   for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
 }
 const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
+// Ep11 (pemilik 23 Des, SOP 5u): jualan lewat marketplace wajib mengingatkan alamat pickup = alamat toko supplier.
+const subtitleSemua = nas.kalimat.map((k) => k.teks).join(" ");
+if (/seller cent(er|re)/i.test(subtitleSemua) && !/alamat pickup/i.test(subtitleSemua))
+  GAGAL('naskah menyebut Seller Center tanpa peringatan "alamat pickup" (SOP 5u)');
 if (nBegitu > 2) GAGAL(`"Begitu …" dipakai ${nBegitu} kali (maks 2): ganti dengan "Setelah …"/"Kalau …"`);
 
 // 2. Narasi tidak tumpang tindih, muat dalam potongan, dan sela antar narasi rapat/nyambung.
@@ -220,11 +226,14 @@ const zoomKetukan = new Map();
 }
 
 // 4k. Dua kotak kuning tidak boleh tampil bersamaan (ep9 23 Des 2026: kotak alamat muncul sebelum tombol sebelumnya
-// diklik). Rentang tampil meniru KotakSorot di LayarRekaman.tsx: sorot mulai 1,0 dtk sebelum t, pudar 0,4 dtk.
+// diklik). Rentang tampil meniru KotakSorot di LayarRekaman.tsx: sorot mulai 1,0 dtk sebelum t, selesai sebelum kotak berikutnya.
 if (id >= "09") {
-  const tampil = rek.ketukan
-    .map((k) => ({ k, a: k.t - (k.sorot ? 1.0 : k.segera ? 0 : 0.5), b: k.t + (k.sorot ? (k.lama ?? 2) + 0.4 : (k.segera ? 0.3 : 0.05) + 0.12) }))
-    .sort((x, y) => x.a - y.a);
+  const awal = (k, seb) => k.t + (k.segera ? 0 : Math.min(-0.13, Math.max((k.tampilSejak ?? -Infinity) - k.t, seb && !seb.sorot ? seb.t + 0.12 - k.t : -Infinity, k.sorot ? -1.0 : -0.5)));
+  const kt = rek.ketukan;
+  const tampil = kt.map((k, i) => {
+    const batas = k.sorot && kt[i + 1] ? awal(kt[i + 1], k) : Infinity;
+    return { k, a: awal(k, kt[i - 1]), b: k.sorot ? Math.min(k.t + (k.lama ?? 2) + 0.4, batas) : k.t + (k.segera ? 0.42 : 0.06) };
+  });
   for (let i = 1; i < tampil.length; i++) {
     const lebih = tampil[i - 1].b - tampil[i].a;
     if (lebih > 0.25) GAGAL(`${komp(tampil[i].k.t)} dtk: kotak "${tampil[i - 1].k.label}" dan "${tampil[i].k.label}" tampil bersamaan ${lebih.toFixed(2)} dtk`);
@@ -240,7 +249,7 @@ if (id >= "09") {
   const batasBawah = angka("BATAS_FOKUS_BAWAH"), batasAtas = angka("BATAS_FOKUS_ATAS");
   if (!batasBawah || !batasAtas) GAGAL("LayarRekaman.tsx tanpa BATAS_FOKUS_BAWAH/ATAS: kamera bisa mendorong tombol ke bawah subtitle/bar langkah");
   else {
-    const W = 1080, H = 1920, lebarHP = 700, atas = 330, bezel = 18, bilah = 70, pusatY = 880;
+    const W = 1080, H = 1920, lebarHP = rek.bingkai === "laptop" ? 1000 : 700, atas = 330, bezel = 18, bilah = 70, pusatY = 880;
     const ZONA_SUB = 1290, ZONA_BAR = 345; // subtitle mulai ±1290 px; bar langkah berakhir ±345 px
     const sk = (lebarHP - bezel * 2) / rek.lebar;
     const tinggiHP = rek.tinggi * sk + bilah + bezel * 2;

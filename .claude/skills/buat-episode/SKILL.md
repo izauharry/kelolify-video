@@ -187,6 +187,17 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    GAGAL pada "ha-pe"/"HP".
 5o. **Salam penutup sama di suara dan layar** (23 Des 2026): isi `salam` di naskah bila narasi terakhir bukan "Selamat belanja".
    cek-sop GAGAL bila beda.
+5z. **Revisi naskah ep7** (pemilik 23 Des 2026): jangan pakai kata "kios" untuk contoh tempat pembeli; pakai "rumah"/"alamat baru".
+   Sebut langsung tujuannya ("Kalau mau ganti alamat utama, …"), jangan mengarang cerita pengantar seperti pindah kios/rumah.
+   Orang atau tempat contoh dikenalkan dulu sebelum disebut ("Misalnya buat Bu Sinta."). cek-sop GAGAL pada "kios".
+5p. **Toko yang di-install disebut "aplikasi"** (pemilik 23 Des 2026, ep6: "aplikasi saja, jangan ikonnya, kaku"): tulis "aplikasinya",
+   bukan "ikonnya"/"ikon toko"; "install aja", bukan "pasang tokonya". Nama tombol di layar tetap persis (Pasang sekarang, Instal).
+   Pembuka memakai masalah pembeli apa adanya ("Masih cari link order tiap mau order produk?"). cek-sop GAGAL pada "ikonnya".
+   Kata baku juga dihindari: "tawaran" → "popup"; "Kalau ditanya lagi" → sebut yang benar-benar tampil ("Di kotak yang muncul, …").
+5q. **Layar di luar toko (Chrome, Safari, layar utama HP) = mockup** (cara ep6, 23 Des 2026): contoh `scripts/rekam/06-pasang-di-hp.cjs`
+   + `06-mockup.html/js`. Halaman toko tetap potret asli dari contoh.kelolify.com; tanpa logo/merek ponsel. Waktu klik dari waktu kata
+   narasi, kotak klik diukur dari mockup, warna bilah status lewat `bilahStatus` di JSON rekaman. Bagian mockup yang belum dicocokkan
+   dengan HP sungguhan disebut di laporan.
 5r. **Sebutan umum = "mitra", bukan "reseller"** (pemilik 23 Des 2026, ep9): nama level (Reseller, Agen, …) tergantung kebijakan tiap
    toko. Narasi, judul, ringkasan, dan caption memakai "mitra"; level di layar disebut "yang ini"/"levelnya". cek-sop GAGAL
    pada "reseller" mulai episode 09.
@@ -195,6 +206,22 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    teks WA pengantar yang diisi toko (simpan di naskah .md). cek-sop GAGAL pada "nggak perlu nunggu admin" mulai episode 09.
 5t. **Satu kotak kuning pada satu waktu** (temuan QA ep9, 23 Des 2026): kotak baru muncul sesudah kotak sebelumnya hilang dan
    halaman selesai bergulir. Pop-up yang menutupi elemen yang sedang dijelaskan ditutup lewat koreksi bingkai. Cek 4k di cek-sop.
+5x. **Akun seller Shopee/TikTok Shop hanya untuk direkam** (pemilik 23 Des 2026, ep11): akun itu toko sungguhan. Boleh membuka
+   halaman, tab, dan menu; jangan unggah, simpan, ubah, tampilkan, atau hapus apa pun. Klik tombol akhir (Upload, Buat, Tampilkan)
+   dibuat sebagai animasi di atas potret layar. Nama toko, jumlah pesanan, penjualan, dan produk asli ditutup di video.
+5u. **Jual lewat Shopee/TikTok Shop wajib menyebut alamat pickup** (pemilik 23 Des 2026, ep11): video yang mengajarkan jualan di
+   marketplace memuat peringatan untuk mengganti alamat pickup/alamat toko ke alamat toko supplier, supaya kurir tidak salah alamat.
+   Ada di narasi, ringkasan, caption, dan teks WA pengantar. cek-sop GAGAL bila naskah menyebut Seller Center tanpa "alamat pickup".
+5v. **Layar komputer dan nomor asli** (ep11, 23 Des 2026): halaman yang dipakai di komputer (Seller Center) memakai `bingkai: "laptop"` di JSON
+   rekaman (`LayarLaptop`). Potret Seller Center disensor di luar repo (`11-tutup-data.py`), yang masuk repo hanya hasil sensornya. Sesudah
+   `--gabung`, OCR seluruh rekaman tiap 1 dtk untuk nomor HP (`08…`): hanya nomor contoh yang boleh ada. Mengganti teks di DOM tidak cukup karena
+   layar merender ulang nomor aslinya (pola penutupnya: `11-tutup-nomor.py`).
+5w. **Dua klik berdekatan (< 1,2 dtk)** (ep11, 23 Des 2026): kotak berikutnya sempat melayang di layar lama dan tombol sudah keluar layar saat
+   diklik. Kini kotak, titik, dan kamera menunggu klik sebelumnya (`bebasSejak` di `LayarRekaman.tsx`, `dari`/`sampai` di `rekaman.ts`). Tetap
+   potret −0,7 s.d. +0,4 dtk pada tiap klik yang berjarak < 1,2 dtk dari klik sebelumnya di PRATINJAU jadi, bukan hanya di rekaman.
+5y. **Kedipan 1-3 bingkai saat halaman berganti** (ep11, 23 Des 2026): lolos dari OCR 0,5 dtk, cek klik, dan pratinjau yang sudah di-OK. Sesudah `--gabung`
+   pindai SEMUA bingkai (kerapatan tepi gambar mendekati nol = layar kosong), ganti dengan bingkai halaman berikutnya, dan beri `tampilSejak`
+   pada kotak yang muncul saat halaman masih bergeser. Contoh: `11-koreksi-bingkai.py` (`--cek` = periksa saja).
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
