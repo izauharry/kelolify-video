@@ -171,6 +171,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    bukan "ikonnya"/"ikon toko"; "install aja", bukan "pasang tokonya". Nama tombol di layar tetap persis (Pasang sekarang, Instal).
    Pembuka memakai masalah pembeli apa adanya ("Masih cari link order tiap mau order produk?"). cek-sop GAGAL pada "ikonnya".
    Kata baku juga dihindari: "tawaran" → "popup"; "Kalau ditanya lagi" → sebut yang benar-benar tampil ("Di kotak yang muncul, …").
+5q. **Layar di luar toko (Chrome, Safari, layar utama HP) = mockup** (cara ep6, 23 Des 2026): contoh `scripts/rekam/06-pasang-di-hp.cjs`
+   + `06-mockup.html/js`. Halaman toko tetap potret asli dari contoh.kelolify.com; tanpa logo/merek ponsel. Waktu klik dari waktu kata
+   narasi, kotak klik diukur dari mockup, warna bilah status lewat `bilahStatus` di JSON rekaman. Bagian mockup yang belum dicocokkan
+   dengan HP sungguhan disebut di laporan.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.

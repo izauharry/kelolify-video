@@ -47,6 +47,8 @@ export type DataRekaman = {
   ketukan: Ketukan[];
   /** Detik sambungan antar bagian rekaman (gabung-rekaman); kamera menjauh di sini. */
   sambungan?: number[];
+  /** Warna bilah status HP mengikuti layar (mis. layar utama berwarna). Mulai `t`, melebur 0,28 dtk. Kosong = putih. */
+  bilahStatus?: { t: number; latar: string; teks: string }[];
 };
 
 /** Kalimat narasi/subtitle. `mulai`/`selesai` dalam detik rekaman. */

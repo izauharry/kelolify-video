@@ -1,5 +1,5 @@
 import { CameraMotionBlur } from "@remotion/motion-blur";
-import { AbsoluteFill, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, interpolateColors, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { tintaPudar, warna } from "../../brand";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { BEZEL_HP, LayarHP } from "../LayarHP";
@@ -13,6 +13,17 @@ export const ukuranLayarRekaman = (data: DataRekaman, lebarHP = 700) => {
   const skala = lebarLayar / data.lebar; // piksel CSS rekaman → piksel video
   const tinggiVideo = data.tinggi * skala;
   return { bezel, bilahStatus, lebarLayar, skala, tinggiVideo, tinggiHP: tinggiVideo + bilahStatus + bezel * 2 };
+};
+
+/** Warna bilah status pada detik tertentu (`data.bilahStatus`); bawaan kertas + tinta. */
+const statusPada = (detik: number, data: DataRekaman) => {
+  const d = data.bilahStatus ?? [];
+  let i = -1;
+  while (i + 1 < d.length && d[i + 1].t <= detik) i++;
+  if (i < 0) return { latar: warna.kertas as string, teks: warna.tinta as string };
+  if (i === 0) return d[0];
+  const u = [d[i].t, d[i].t + 0.28];
+  return { latar: interpolateColors(detik, u, [d[i - 1].latar, d[i].latar]), teks: interpolateColors(detik, u, [d[i - 1].teks, d[i].teks]) };
 };
 
 /** Titik fokus kamera (pusat elemen yang diketuk/disorot) tidak boleh lebih rendah dari ini saat zoom:
@@ -151,6 +162,7 @@ export const LayarRekaman: React.FC<{
   const ox = kiriHP + g.bezel;
   const oy = atas + g.bezel + g.bilahStatus;
 
+  const status = statusPada(detik, data);
   const masuk = pegasDetik(frame, fps, 0);
   const kam = kameraPada(detik, data);
   const px = ox + kam.fokusX * g.skala;
@@ -186,7 +198,7 @@ export const LayarRekaman: React.FC<{
           transformOrigin: "50% 40%",
         }}
       >
-        <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={warna.kertas}>
+        <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={status.latar} warnaStatus={status.teks}>
           <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
             <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />
             {data.ketukan.map((kt) => (
