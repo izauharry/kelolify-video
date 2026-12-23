@@ -35,6 +35,11 @@ kuota ElevenLabs dan waktu render. Rincian komponen: `.claude/skills/kelolify-vi
   - Kata rujukan harus jelas: "sisanya" sisa apa, "nomor langkah" di mana ("di atas").
   - Hindari kata kaku/kantor: "terbit", "…pun", "konfirmasi" sebagai nama langkah, "Ternyata"; jangan membuka
     banyak kalimat dengan "Begitu …" (pakai "Setelah …", "Kalau …").
+  - **Baca berurutan sebelum dikirim** (pemilik 23 Des 2026, menanyakan "masih ada yang belum nyambung dan kaku?" di ep6,
+    ep7, dan ep8): lakukan sendiri sebelum diminta. Cek: tiap kalimat menyambung ke layar sebelumnya; dua pilihan ditulis
+    berpasangan ("Kalau sudah punya akun, … Kalau belum, …"), bukan penggalan ("Tombol Masuk untuk …"); urutan kalimat =
+    urutan mata di layar, info tidak menyela di antara dua klik; kata yang bisa salah arti diganti ("pesanan terkirim" bisa
+    dikira paketnya dikirim → "pesananmu sudah masuk"); waktu yang meloncat disebut ("Besoknya …").
   - Penjelasan uang ditulis dari sisi pembeli ("Tagihanmu otomatis dipotong DP yang sudah kamu bayar.").
   `cek-sop.mjs` GAGAL pada pola kaku yang bisa dikenali mesin (lihat §7b butir 5i).
 - `node scripts/cek-naskah.mjs naskah/tutorial/<id>.json` sampai tanpa GAGAL.
