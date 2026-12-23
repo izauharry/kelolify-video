@@ -185,6 +185,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5r. **Sebutan umum = "mitra", bukan "reseller"** (pemilik 23 Des 2026, ep9): nama level (Reseller, Agen, …) tergantung kebijakan tiap
    toko. Narasi, judul, ringkasan, dan caption memakai "mitra"; level di layar disebut "yang ini"/"levelnya". cek-sop GAGAL
    pada "reseller" mulai episode 09.
+5t. **Akun seller Shopee/TikTok Shop hanya untuk direkam** (pemilik 23 Des 2026, ep11): akun itu toko sungguhan. Boleh membuka
+   halaman, tab, dan menu; jangan unggah, simpan, ubah, tampilkan, atau hapus apa pun. Klik tombol akhir (Upload, Buat, Tampilkan)
+   dibuat sebagai animasi di atas potret layar. Nama toko, jumlah pesanan, penjualan, dan produk asli ditutup di video.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
