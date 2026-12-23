@@ -5,256 +5,254 @@
   "label": "Tutorial belanja · Episode 7",
   "judul": "Simpan alamat sekali, tinggal pilih",
   "sorotJudul": "tinggal pilih",
+  "salam": "Selamat jualan!",
   "ilustrasi": null,
   "rekaman": "rekaman/07-alamat-utama-dropship",
   "potong": {
     "mulai": 0,
-    "selesai": 173.35
+    "selesai": 175.94
   },
   "langkah": [
     {
       "nomor": 1,
       "judul": "Buka Alamat Pengiriman",
-      "mulai": 5.86
+      "mulai": 6.29
     },
     {
       "nomor": 2,
       "judul": "Isi Alamat Utama",
-      "mulai": 12.33
+      "mulai": 12.76
     },
     {
       "nomor": 3,
       "judul": "Pilih kecamatan",
-      "mulai": 34.62
+      "mulai": 35.05
     },
     {
       "nomor": 4,
       "judul": "Tambah Alamat Dropship",
-      "mulai": 62.39
+      "mulai": 63.32
     },
     {
       "nomor": 5,
       "judul": "Jadikan Alamat Utama",
-      "mulai": 95.5
+      "mulai": 97.44
     },
     {
       "nomor": 6,
       "judul": "Klik Request Kirim",
-      "mulai": 115.87
+      "mulai": 118.61
     },
     {
       "nomor": 7,
       "judul": "Klik Ganti Alamat",
-      "mulai": 124.99
+      "mulai": 128.09
     },
     {
       "nomor": 8,
       "judul": "Centang Kirim sebagai dropship",
-      "mulai": 137.52
+      "mulai": 140.62
     }
   ],
   "kalimat": [
     {
-      "teks": "Tiap minta kirim masih ketik alamat? Simpan sekali saja, yuk.",
+      "teks": "Tiap minta kirim, masih ketik alamat lagi? Simpan sekali saja, yuk.",
       "mulai": 0.3,
-      "selesai": 5.16
+      "selesai": 5.59
     },
     {
       "teks": "Klik Akun Saya di menu bawah.",
-      "mulai": 5.86,
-      "selesai": 8.43,
+      "mulai": 6.29,
+      "selesai": 8.86,
       "sorot": "Akun Saya"
     },
     {
       "teks": "Lalu klik Alamat Pengiriman.",
-      "mulai": 9.13,
-      "selesai": 11.63,
+      "mulai": 9.56,
+      "selesai": 12.06,
       "sorot": "Alamat Pengiriman"
     },
     {
       "teks": "Alamatnya masih kosong. Klik Isi Alamat Utama.",
-      "mulai": 12.33,
-      "selesai": 16.12,
+      "mulai": 12.76,
+      "selesai": 16.55,
       "sorot": "Isi Alamat Utama"
     },
     {
       "teks": "Alamat utama itu alamatmu sendiri, jadi cukup satu.",
-      "mulai": 16.82,
-      "selesai": 20.96
+      "mulai": 17.25,
+      "selesai": 21.39
     },
     {
       "teks": "Kasih label dulu, misalnya Rumah.",
-      "mulai": 21.66,
-      "selesai": 24.52
+      "mulai": 22.09,
+      "selesai": 24.95
     },
     {
       "teks": "Isi nama penerima dan nomor HP yang aktif.",
-      "mulai": 25.22,
-      "selesai": 28.72
+      "mulai": 25.65,
+      "selesai": 29.15
     },
     {
       "teks": "Tulis alamat lengkapnya, sampai nomor rumah, RT, dan RW.",
-      "mulai": 29.42,
-      "selesai": 33.92
+      "mulai": 29.85,
+      "selesai": 34.35
     },
     {
       "teks": "Ketik nama kecamatan, lalu pilih dari daftar yang muncul.",
-      "mulai": 34.62,
-      "selesai": 39.19,
+      "mulai": 35.05,
+      "selesai": 39.62,
       "sorot": "kecamatan"
     },
     {
       "teks": "Kota, provinsi, dan kode posnya langsung terisi.",
-      "mulai": 39.89,
-      "selesai": 43.82
+      "mulai": 40.32,
+      "selesai": 44.25
     },
     {
       "teks": "Kode posmu beda? Ganti saja di sini.",
-      "mulai": 44.52,
-      "selesai": 47.59
+      "mulai": 44.95,
+      "selesai": 48.02
     },
     {
       "teks": "Sudah lengkap? Klik Tambah Alamat.",
-      "mulai": 48.29,
-      "selesai": 51.22,
+      "mulai": 48.72,
+      "selesai": 51.65,
       "sorot": "Tambah Alamat"
     },
     {
       "teks": "Beres! Alamat ini otomatis terpilih tiap kamu minta kirim.",
-      "mulai": 51.92,
-      "selesai": 56.56
+      "mulai": 52.35,
+      "selesai": 56.99
     },
     {
-      "teks": "Kalau alamat pelangganmu, simpannya di Alamat Dropship.",
-      "mulai": 57.26,
-      "selesai": 61.69,
-      "sorot": "Alamat Dropship"
+      "teks": "Sering kirim langsung ke pelanggan? Simpan juga alamat mereka.",
+      "mulai": 57.69,
+      "selesai": 62.62
     },
     {
       "teks": "Klik Tambah Alamat Dropship.",
-      "mulai": 62.39,
-      "selesai": 64.89,
+      "mulai": 63.32,
+      "selesai": 65.82,
       "sorot": "Tambah Alamat Dropship"
     },
     {
-      "teks": "Labelnya pakai nama pelanggan, biar gampang dicari.",
-      "mulai": 65.59,
-      "selesai": 69.73
+      "teks": "Misalnya buat Bu Sinta. Labelnya pakai namanya, biar gampang dicari.",
+      "mulai": 66.52,
+      "selesai": 71.88
     },
     {
-      "teks": "Isi nama, nomor HP, dan alamat Bu Sinta, bukan punyamu.",
-      "mulai": 70.43,
-      "selesai": 74.86
+      "teks": "Lalu isi nama, nomor HP, dan alamat Bu Sinta.",
+      "mulai": 72.58,
+      "selesai": 76.29
     },
     {
-      "teks": "Pilih juga kecamatannya, supaya ongkirnya bisa dihitung.",
-      "mulai": 75.56,
-      "selesai": 80.06,
-      "sorot": "kecamatan"
+      "teks": "Kecamatannya dipilih juga, supaya ongkirnya bisa dihitung.",
+      "mulai": 76.99,
+      "selesai": 81.63,
+      "sorot": "Kecamatan"
     },
     {
-      "teks": "Lalu klik Tambah Alamat.",
-      "mulai": 80.76,
-      "selesai": 82.97,
+      "teks": "Kalau sudah, klik Tambah Alamat.",
+      "mulai": 82.33,
+      "selesai": 85.12,
       "sorot": "Tambah Alamat"
     },
     {
-      "teks": "Alamat Bu Sinta tersimpan. Pelanggan lain tinggal kamu tambahkan juga.",
-      "mulai": 83.67,
-      "selesai": 89.17
+      "teks": "Alamat Bu Sinta sudah tersimpan. Buat pelanggan lain, caranya sama.",
+      "mulai": 85.82,
+      "selesai": 91.11
     },
     {
-      "teks": "Misalnya kamu pindah ke kios, dan alamatnya sudah ditambahkan.",
-      "mulai": 89.87,
-      "selesai": 94.8
+      "teks": "Nah, kalau kamu pindah ke kios, tambahkan dulu alamat kiosnya.",
+      "mulai": 91.81,
+      "selesai": 96.74
     },
     {
-      "teks": "Di alamat kiosnya, klik Jadikan Alamat Utama.",
-      "mulai": 95.5,
-      "selesai": 99.21,
+      "teks": "Setelah itu, klik Jadikan Alamat Utama.",
+      "mulai": 97.44,
+      "selesai": 100.73,
       "sorot": "Jadikan Alamat Utama"
     },
     {
-      "teks": "Sekarang kios yang utama. Alamat rumah pindah ke Alamat Dropship.",
-      "mulai": 99.91,
-      "selesai": 105.05,
-      "sorot": "Alamat Dropship"
+      "teks": "Sekarang kios jadi alamat utama. Alamat rumahmu tetap tersimpan di bawahnya.",
+      "mulai": 101.43,
+      "selesai": 107.36
     },
     {
       "teks": "Ada yang salah ketik? Klik ikon pensil, lalu betulkan.",
-      "mulai": 105.75,
-      "selesai": 110.11
+      "mulai": 108.06,
+      "selesai": 112.42
     },
     {
-      "teks": "Kiriman yang sudah kamu minta tetap pakai alamat lama.",
-      "mulai": 110.81,
-      "selesai": 115.17
+      "teks": "Tapi paket yang sudah kamu minta kirim tetap ke alamat lama.",
+      "mulai": 113.12,
+      "selesai": 117.91
     },
     {
-      "teks": "Sekarang kita pakai. Di Keep, centang barang yang sudah lunas.",
-      "mulai": 115.87,
-      "selesai": 120.8,
+      "teks": "Sekarang kita coba minta kirim. Di Keep, centang barang yang lunas.",
+      "mulai": 118.61,
+      "selesai": 123.9,
       "sorot": "Keep"
     },
     {
       "teks": "Klik Request Kirim, lalu Lanjut.",
-      "mulai": 121.5,
-      "selesai": 124.29,
+      "mulai": 124.6,
+      "selesai": 127.39,
       "sorot": "Request Kirim"
     },
     {
       "teks": "Lihat, alamat utamamu sudah terpilih.",
-      "mulai": 124.99,
-      "selesai": 128.13
+      "mulai": 128.09,
+      "selesai": 131.23
     },
     {
       "teks": "Mau kirim ke Bu Sinta? Klik Ganti Alamat.",
-      "mulai": 128.83,
-      "selesai": 132.26,
+      "mulai": 131.93,
+      "selesai": 135.36,
       "sorot": "Ganti Alamat"
     },
     {
       "teks": "Pilih Bu Sinta. Nggak perlu ketik apa-apa lagi.",
-      "mulai": 132.96,
-      "selesai": 136.82
+      "mulai": 136.06,
+      "selesai": 139.92
     },
     {
-      "teks": "Ini yang sering lupa: centang Kirim sebagai dropship.",
-      "mulai": 137.52,
-      "selesai": 141.81,
+      "teks": "Jangan lupa, centang Kirim sebagai dropship.",
+      "mulai": 140.62,
+      "selesai": 144.26,
       "sorot": "Kirim sebagai dropship"
     },
     {
-      "teks": "Isi nama toko dan nomor HP-mu sebagai pengirim.",
-      "mulai": 142.51,
-      "selesai": 146.37
+      "teks": "Isi nama toko dan nomor HP kamu.",
+      "mulai": 144.96,
+      "selesai": 147.75
     },
     {
-      "teks": "Jadi di paketnya tertulis nama tokomu.",
-      "mulai": 147.07,
-      "selesai": 150.28
+      "teks": "Jadi, nama pengirim di paketnya itu nama tokomu.",
+      "mulai": 148.45,
+      "selesai": 152.38
     },
     {
-      "teks": "Alamatnya belum disimpan? Bisa langsung isi di Alamat Baru.",
-      "mulai": 150.98,
-      "selesai": 155.69,
+      "teks": "Habis itu tinggal pilih kurir, lalu lanjutkan seperti biasanya.",
+      "mulai": 153.08,
+      "selesai": 158.08
+    },
+    {
+      "teks": "Oh iya, ada pelanggan baru? Isi saja di Alamat Baru.",
+      "mulai": 158.78,
+      "selesai": 162.99,
       "sorot": "Alamat Baru"
     },
     {
-      "teks": "Isi sampai kecamatan, biar alamatnya otomatis tersimpan.",
-      "mulai": 156.39,
-      "selesai": 160.89
+      "teks": "Pilih kecamatannya, nanti alamatnya otomatis tersimpan setelah kamu minta kirim.",
+      "mulai": 163.69,
+      "selesai": 169.9
     },
     {
-      "teks": "Terakhir, pilih kurir dan lanjutkan seperti biasanya.",
-      "mulai": 161.59,
-      "selesai": 165.88
-    },
-    {
-      "teks": "Alamatmu di Alamat Utama, alamat pelanggan di Alamat Dropship. Selamat jualan!",
-      "mulai": 166.58,
-      "selesai": 172.65,
-      "sorot": "Alamat Dropship"
+      "teks": "Sekarang minta kirim tinggal pilih alamat. Selamat jualan!",
+      "mulai": 170.6,
+      "selesai": 175.24
     }
   ],
   "ringkasan": [
