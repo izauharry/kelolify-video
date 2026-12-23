@@ -1,0 +1,275 @@
+{
+  "id": "08-order-tanpa-akun",
+  "status": "draf",
+  "catatan": "Episode 8 serial tutorial pembeli: order ready stock tanpa akun (pembeli umum), sampai cek status dan resi. Diminta pemilik 23 Des 2026. Waktu kalimat masih perkiraan sebelum rekaman. Fakta dan rencana rekam: naskah/T08-order-tanpa-akun.md.",
+  "label": "Tutorial belanja · Episode 8",
+  "judul": "Order tanpa akun, bisa langsung beli",
+  "sorotJudul": "tanpa akun",
+  "ilustrasi": null,
+  "rekaman": "rekaman/08-order-tanpa-akun",
+  "potong": {
+    "mulai": 0,
+    "selesai": 165.22
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Pilih produk ready stock",
+      "mulai": 0.7
+    },
+    {
+      "nomor": 2,
+      "judul": "Klik Beli tanpa akun",
+      "mulai": 25.35
+    },
+    {
+      "nomor": 3,
+      "judul": "Isi Data Kirim",
+      "mulai": 36.63
+    },
+    {
+      "nomor": 4,
+      "judul": "Cek Ringkasan",
+      "mulai": 62.91
+    },
+    {
+      "nomor": 5,
+      "judul": "Transfer dan Kirim Pesanan",
+      "mulai": 78.66
+    },
+    {
+      "nomor": 6,
+      "judul": "Simpan link pesanan",
+      "mulai": 105.21
+    },
+    {
+      "nomor": 7,
+      "judul": "Cek status pesanan",
+      "mulai": 122.08
+    },
+    {
+      "nomor": 8,
+      "judul": "Cara lain: Order via WhatsApp",
+      "mulai": 145.34
+    }
+  ],
+  "kalimat": [
+    {
+      "teks": "Mau order tapi belum punya akun? Bisa langsung beli, kok.",
+      "mulai": 0.7,
+      "selesai": 5.06
+    },
+    {
+      "teks": "Nggak perlu daftar. Cukup isi alamat, transfer, lalu kirim buktinya.",
+      "mulai": 5.18,
+      "selesai": 10.32
+    },
+    {
+      "teks": "Buka link tokonya, lalu klik Ready Stock.",
+      "mulai": 10.44,
+      "selesai": 13.68,
+      "sorot": "Ready Stock"
+    },
+    {
+      "teks": "Pilih produk yang kamu suka. Misalnya, Syahreena Homedress.",
+      "mulai": 13.8,
+      "selesai": 18.3
+    },
+    {
+      "teks": "Tentukan dulu warna, ukuran, dan jumlahnya.",
+      "mulai": 18.42,
+      "selesai": 21.8
+    },
+    {
+      "teks": "Kalau sudah pas, klik Tambah ke Keranjang.",
+      "mulai": 21.92,
+      "selesai": 25.23,
+      "sorot": "Tambah ke Keranjang"
+    },
+    {
+      "teks": "Produknya sudah masuk keranjang. Di bawahnya ada dua tombol.",
+      "mulai": 25.35,
+      "selesai": 29.93
+    },
+    {
+      "teks": "Tombol Masuk untuk yang sudah punya akun.",
+      "mulai": 30.05,
+      "selesai": 33.29,
+      "sorot": "Masuk"
+    },
+    {
+      "teks": "Kamu belum punya? Klik Beli tanpa akun.",
+      "mulai": 33.41,
+      "selesai": 36.51,
+      "sorot": "Beli tanpa akun"
+    },
+    {
+      "teks": "Sekarang isi nama penerima dan nomor WhatsApp kamu.",
+      "mulai": 36.63,
+      "selesai": 40.57
+    },
+    {
+      "teks": "Pastikan nomornya aktif, karena dipakai untuk cek status pesanan.",
+      "mulai": 40.69,
+      "selesai": 45.62
+    },
+    {
+      "teks": "Ketik nama kecamatanmu, lalu pilih yang sesuai.",
+      "mulai": 45.74,
+      "selesai": 49.4
+    },
+    {
+      "teks": "Tulis juga alamat lengkapnya. Kasih patokan biar kurir gampang cari.",
+      "mulai": 49.52,
+      "selesai": 54.66
+    },
+    {
+      "teks": "Ongkirnya langsung kelihatan. Tinggal pilih kurir yang kamu mau.",
+      "mulai": 54.78,
+      "selesai": 59.64
+    },
+    {
+      "teks": "Kalau semua sudah terisi, klik Lanjut.",
+      "mulai": 59.76,
+      "selesai": 62.79,
+      "sorot": "Lanjut"
+    },
+    {
+      "teks": "Sebelum bayar, cek dulu alamat, barang, dan totalnya.",
+      "mulai": 62.91,
+      "selesai": 66.99
+    },
+    {
+      "teks": "Totalnya sudah termasuk ongkir, jadi nggak ada tagihan ongkir lagi.",
+      "mulai": 67.11,
+      "selesai": 72.18
+    },
+    {
+      "teks": "Ada yang salah ketik? Klik Ubah.",
+      "mulai": 72.3,
+      "selesai": 74.9,
+      "sorot": "Ubah"
+    },
+    {
+      "teks": "Kalau sudah benar, klik Lanjut ke Pembayaran.",
+      "mulai": 75.02,
+      "selesai": 78.54,
+      "sorot": "Lanjut ke Pembayaran"
+    },
+    {
+      "teks": "Transfernya harus pas. Klik Salin Nominal biar nggak salah ketik.",
+      "mulai": 78.66,
+      "selesai": 83.59,
+      "sorot": "Salin Nominal"
+    },
+    {
+      "teks": "Lihat jamnya juga. Harga dan ongkir ini berlaku satu jam.",
+      "mulai": 83.71,
+      "selesai": 88.07
+    },
+    {
+      "teks": "Pilih rekening tujuan, lalu klik Salin Nomor Rekening.",
+      "mulai": 88.19,
+      "selesai": 92.34,
+      "sorot": "Salin Nomor Rekening"
+    },
+    {
+      "teks": "Transfer lewat m-Banking seperti biasa, dan simpan buktinya.",
+      "mulai": 92.46,
+      "selesai": 97.04
+    },
+    {
+      "teks": "Balik ke halaman tadi, lalu klik Pilih Foto atau PDF.",
+      "mulai": 97.16,
+      "selesai": 101.24,
+      "sorot": "Pilih Foto atau PDF"
+    },
+    {
+      "teks": "Pilih bukti transfermu, lalu klik Kirim Pesanan.",
+      "mulai": 101.36,
+      "selesai": 105.09,
+      "sorot": "Kirim Pesanan"
+    },
+    {
+      "teks": "Pesananmu sudah terkirim! Ini kode pesananmu.",
+      "mulai": 105.21,
+      "selesai": 108.73
+    },
+    {
+      "teks": "Jangan ditutup dulu. Kamu perlu link ini untuk cek status.",
+      "mulai": 108.85,
+      "selesai": 113.28
+    },
+    {
+      "teks": "Klik Kirim ke WhatsApp Saya, lalu kirim ke nomormu sendiri.",
+      "mulai": 113.4,
+      "selesai": 117.9,
+      "sorot": "Kirim ke WhatsApp Saya"
+    },
+    {
+      "teks": "Jadi link-nya tersimpan di chat dan gampang dicari.",
+      "mulai": 118.02,
+      "selesai": 121.96
+    },
+    {
+      "teks": "Mau tahu pesananmu sampai mana? Buka link tadi.",
+      "mulai": 122.08,
+      "selesai": 125.74
+    },
+    {
+      "teks": "Di awal, tulisannya Menunggu konfirmasi toko. Admin masih cek transfermu.",
+      "mulai": 125.86,
+      "selesai": 131.35
+    },
+    {
+      "teks": "Setelah transfermu dicek, pesananmu langsung disiapkan.",
+      "mulai": 131.47,
+      "selesai": 135.69
+    },
+    {
+      "teks": "Kalau paketnya sudah dikirim, nomor resinya muncul di sini.",
+      "mulai": 135.81,
+      "selesai": 140.31
+    },
+    {
+      "teks": "Link-nya hilang? Chat admin toko, lalu sebutkan kode pesananmu.",
+      "mulai": 140.43,
+      "selesai": 145.22
+    },
+    {
+      "teks": "Oh iya, belum semua toko punya tombol Beli tanpa akun.",
+      "mulai": 145.34,
+      "selesai": 149.49,
+      "sorot": "Beli tanpa akun"
+    },
+    {
+      "teks": "Kalau nggak ada, klik Order via WhatsApp di halaman produknya.",
+      "mulai": 149.61,
+      "selesai": 154.33,
+      "sorot": "Order via WhatsApp"
+    },
+    {
+      "teks": "Pesananmu masuk ke chat admin, dan kamu tetap nggak perlu daftar.",
+      "mulai": 154.45,
+      "selesai": 159.38
+    },
+    {
+      "teks": "Jadi, pilih produknya, isi alamat, lalu transfer. Selamat belanja!",
+      "mulai": 159.5,
+      "selesai": 164.5
+    }
+  ],
+  "ringkasan": [
+    "Klik Beli tanpa akun",
+    "Isi alamat, transfer, kirim bukti",
+    "Simpan link untuk cek status"
+  ],
+  "caption": {
+    "pembuka": "Belum punya akun? Kamu tetap bisa order. Begini caranya, dari pilih produk sampai cek resi:",
+    "tagar": [
+      "#tutorialbelanja",
+      "#ordertanpaakun",
+      "#fashionmuslim"
+    ]
+  }
+}
