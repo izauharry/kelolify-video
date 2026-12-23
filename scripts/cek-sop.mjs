@@ -122,6 +122,9 @@ if (id >= "12") {
   }
 }
 
+// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): muat ±34 huruf.
+if (id >= "13") for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
+
 // 3. Subtitle: tiap kalimat tampil ≥ 1,5 dtk dan berurutan.
 nas.kalimat.forEach((k, i) => {
   if (k.selesai - k.mulai < 1.5) GAGAL(`"${k.teks}" tampil ${(k.selesai - k.mulai).toFixed(2)} dtk < 1,5`);

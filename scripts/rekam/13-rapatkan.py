@@ -54,15 +54,23 @@ interp = lambda J: (lambda t: float(np.interp(t, *zip(*J))))
 M = interp(dasar)
 
 # Klik maju 0,3 dtk supaya jatuh di dalam nama tombolnya, kecuali sesudah klik lain yang rapat.
+# Dua klik pertama kalimatnya: jangan mendahului narasi (nilai menutup majunya AWAL_KLIK).
+LAMBAT = {'Nama kurir': .6, 'Pilih foto bukti transfer': .45}
 klik = {}; seb = -9
 for i, k in enumerate(kt):
     if k.get('sorot'): continue
-    tn = M(k['t']); klik[i] = max(min(tn, tn - min(AWAL_KLIK, max(0, tn - seb - 1.25))), seb + .3); seb = klik[i]
+    tn = M(k['t']) + LAMBAT.get(k['label'], 0); klik[i] = max(min(tn, tn - min(AWAL_KLIK, max(0, tn - seb - 1.25))), seb + .3); seb = klik[i]
 jangkar = [j for j in dasar if not any(-.75 < j[0] - kt[i]['t'] < .6 for i in klik)]
 for i, tn in klik.items(): jangkar += [(kt[i]['t'] - .1, tn - .1), (kt[i]['t'] + .13, tn + .13)]
 # Tahan layar tunik army selama disebut (semula hanya 0,4 dtk lalu bergulir balik).
-TAHAN = [(14.92, 13.05), (15.75, 13.65), (16.1, 14.85), (16.9, 15.4)]
-jangkar = [j for j in jangkar if not TAHAN[0][0] - .5 < j[0] < TAHAN[-1][0] + .3] + TAHAN
+def di(i, x): # detik di berkas suara kalimat i -> detik baru
+    return next((S[i - 1] + o + max(0, x - s) for s, u, o in P[i - 1] if x <= u), akhir[i - 1])
+p59 = S0[58]
+TAHAN = [[(14.92, 13.05), (15.75, 13.65), (16.1, 14.85), (16.9, 15.4)],
+         # Kalimat 59: layar sudah berpindah sebelum nama paket berikutnya disebut.
+         [(p59 + 2.7, di(59, 2.0)), (p59 + 3.2, di(59, 2.42)), (p59 + 3.85, di(59, 3.1)), (p59 + 4.4, di(59, 3.5))]]
+for h in TAHAN: jangkar = [j for j in jangkar if not h[0][0] - .5 < j[0] < h[-1][0] + .3] + h
+PAKET = {'Paket Rima': (1.3, 2.0), 'Paket Bu Sinta': (2.45, 3.1), 'Paket Bu Wati': (3.52, 4.2), 'Paket Mbak Dewi': (4.24, 5.0)}
 jangkar.sort()
 for a, b in zip(jangkar, jangkar[1:]):
     if b[1] <= a[1] or b[0] <= a[0]: sys.exit(f'jangkar mundur {a} {b}')
@@ -81,8 +89,8 @@ def kata(i, pola, ujung=1):
         if x <= u: return S[i - 1] + o + max(0, x - s)
     return akhir[i - 1]
 def salin(label): return {q: next(k for k in kt if k['label'] == label)[q] for q in 'xywh'}
-TAMBAH = [(9, 'scarf', None, salin('Legging PO'), 'Scarf dan legging ikut paket rumah'), (22, None, 'jadi', dict(x=34, y=142, w=322, h=92), 'Tagihan rumah jadi'),
-          (43, None, None, salin('Tagihan tas'), 'Tagihan tas tanpa pengiriman'), (44, 'tasnya', 'sekalian', dict(x=22, y=613, w=262, h=26), 'Tas Mbak Dewi'),
+TAMBAH = [(9, 'scarf', None, salin('Legging PO'), 'Scarf dan legging ikut paket rumah'), (22, None, 'jadi', dict(x=34, y=142, w=322, h=112), 'Tagihan rumah jadi'),
+          (43, None, None, salin('Tagihan tas'), 'Tagihan tas tanpa pengiriman'), (44, 'tasnya', 'sekalian', dict(x=22, y=633, w=262, h=26), 'Tas Mbak Dewi'),
           (49, None, None, salin('Kiriman tas tersimpan'), 'Atur sebelum dibayar'), (51, 'setelah', None, dict(x=22, y=290, w=98, h=26), 'Siap dibayar'),
           (61, 'kabari', None, salin('Paket Mbak Dewi'), 'Cek alamat')]
 baru = []
@@ -92,6 +100,7 @@ for i, k in enumerate(kt):
     if k['label'] == 'Tunik army': k['lama'] = 16.08 - k['t']
     if i in klik: k['t'] = r3(klik[i])
     else: a = peta(k['t']); k.update(t=r3(a), lama=r3(max(.35, peta(k['t'] + k['lama']) - a)))
+    if k['label'] in PAKET: x, y = (di(59, v) for v in PAKET[k['label']]); k.update(t=r3(x + .2), lama=r3(y - x - .2), mulaiKotak=x)
     baru.append(k)
 for i, a, b, kotak, label in TAMBAH:
     x, y = kata(i, a), kata(i, b, 2); baru.append({**kotak, 't': r3(x + .35), 'sorot': True, 'lama': r3(max(.6, y - x - .35)), 'label': label})
@@ -109,6 +118,7 @@ for i, k in enumerate(baru):
     siap = j / FPS + .03; seb = baru[i - 1] if i else None
     if seb and not seb.get('sorot'): siap = max(siap, seb['t'] + (.47 if k.get('sorot') else .13))
     elif seb and k.get('sorot'): siap = max(siap, min(seb['t'] + seb['lama'], k['t'] - .15)) # kotak sebelumnya selesai dulu
+    if 'mulaiKotak' in k: k['tampilSejak'] = r3(k.pop('mulaiKotak')); continue
     if k.get('sorot'):
         lambat = siap + .2 - k['t']
         if lambat > 0: k['t'] = r3(k['t'] + lambat); k['lama'] = r3(max(.35, k['lama'] - lambat))
