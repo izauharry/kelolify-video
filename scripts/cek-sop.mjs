@@ -219,7 +219,7 @@ const zoomKetukan = new Map();
   }
 }
 
-// 4e. Dua kotak kuning tidak boleh tampil bersamaan (ep9 23 Des 2026: kotak alamat muncul sebelum tombol sebelumnya
+// 4k. Dua kotak kuning tidak boleh tampil bersamaan (ep9 23 Des 2026: kotak alamat muncul sebelum tombol sebelumnya
 // diklik). Rentang tampil meniru KotakSorot di LayarRekaman.tsx: sorot mulai 1,0 dtk sebelum t, pudar 0,4 dtk.
 if (id >= "09") {
   const tampil = rek.ketukan
