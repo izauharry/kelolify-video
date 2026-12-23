@@ -55,3 +55,6 @@ Kelolify; semuanya sudah dilihat di layar saat rekam 23 Des 2026.
 
 ## Tidak dibahas
 - Cara order (ep1), Kombinasi dan Saldo (ep4), menambah alamat (ep7), menggabungkan tagihan dengan barang susulan.
+
+## Teks WA pengantar
+Halo Kak, ini cara kirim satu belanjaan ke beberapa alamat. Barang buat sendiri ke rumah, sisanya langsung ke pelanggan atas nama toko Kakak, dan bayarnya tetap sekali. Kalau masih bingung, tinggal chat admin ya.

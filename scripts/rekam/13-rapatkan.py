@@ -70,6 +70,7 @@ TAHAN = [[(14.92, 13.05), (15.75, 13.65), (16.1, 14.85), (16.9, 15.4)],
          # Kalimat 59: layar sudah berpindah sebelum nama paket berikutnya disebut.
          [(p59 + 2.7, di(59, 2.0)), (p59 + 3.2, di(59, 2.42)), (p59 + 3.85, di(59, 3.1)), (p59 + 4.4, di(59, 3.5))]]
 for h in TAHAN: jangkar = [j for j in jangkar if not h[0][0] - .5 < j[0] < h[-1][0] + .3] + h
+RAPAT = {'Kredit DP': (414.5, 15.5), 'Total tiga tagihan': (413, 28.5), 'Kode unik': (456.5, 14.5)}
 PAKET = {'Paket Rima': (1.3, 2.0), 'Paket Bu Sinta': (2.45, 3.1), 'Paket Bu Wati': (3.52, 4.2), 'Paket Mbak Dewi': (4.49, 5.0)}
 jangkar.sort()
 for a, b in zip(jangkar, jangkar[1:]):
@@ -90,13 +91,14 @@ def kata(i, pola, ujung=1):
     return akhir[i - 1]
 def salin(label): return {q: next(k for k in kt if k['label'] == label)[q] for q in 'xywh'}
 TAMBAH = [(9, 'scarf', None, salin('Legging PO'), 'Scarf dan legging ikut paket rumah'), (22, None, 'jadi', dict(x=34, y=142, w=322, h=112), 'Tagihan rumah jadi'),
-          (43, None, None, salin('Tagihan tas'), 'Tagihan tas tanpa pengiriman'), (44, 'tasnya', 'sekalian', dict(x=22, y=633, w=262, h=26), 'Tas Mbak Dewi'),
+          (43, None, None, salin('Tagihan tas'), 'Tagihan tas tanpa pengiriman'), (44, 'tasnya', 'sekalian', dict(x=22, y=639.5, w=262, h=15.5), 'Tas Mbak Dewi'),
           (49, None, None, salin('Kiriman tas tersimpan'), 'Atur sebelum dibayar'), (51, 'setelah', None, dict(x=22, y=290, w=98, h=26), 'Siap dibayar'),
           (61, 'kabari', None, salin('Paket Mbak Dewi'), 'Cek alamat')]
 baru = []
 for i, k in enumerate(kt):
     k = dict(k)
-    if k['label'] == 'Tiga tagihan lunas': k.update(y=221, h=370) # baris DP di bawahnya tertutup subtitle
+    if k['label'] in RAPAT: k['y'], k['h'] = RAPAT[k['label']] # garis kotak tidak memotong baris sebelahnya (SOP 5j)
+    if k['label'] == 'Tiga tagihan lunas': k.update(x=8, w=374, y=221, h=377) # baris DP di bawahnya tertutup subtitle
     if k['label'] == 'Tunik army': k['lama'] = 16.08 - k['t']
     if i in klik: k['t'] = r3(klik[i])
     else: a = peta(k['t']); k.update(t=r3(a), lama=r3(max(.35, peta(k['t'] + k['lama']) - a)))
