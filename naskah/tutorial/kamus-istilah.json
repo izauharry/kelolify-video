@@ -312,6 +312,14 @@
     {
       "istilah": "Kecamatan",
       "tempat": "kolom form alamat (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Isi Alamat Utama",
+      "tempat": "tombol Alamat Pengiriman saat belum ada alamat (dilihat 23 Des 2026)"
+    },
+    {
+      "istilah": "Alamat Baru",
+      "tempat": "tombol Alamat tujuan di Request Kirim (dilihat 23 Des 2026)"
     }
   ],
   "kosakata": [
