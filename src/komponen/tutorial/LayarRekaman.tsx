@@ -121,7 +121,7 @@ const bebasSejak = (kt: Ketukan, sebelum?: Ketukan) =>
 /** Detik (relatif terhadap ketukan) kotak mulai tampil. Sorot sesudah klik menunggu 0,35 dtk lagi: kamera masih
  * bergeser, kotak sempat menimpa bar langkah/subtitle (ep12). */
 const awalKotak = (kt: Ketukan, sebelum?: Ketukan) =>
-  kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(kt, sebelum) + (kt.sorot && sebelum && !sebelum.sorot ? 0.35 : 0) - kt.t, kt.sorot ? -1.0 : -0.5));
+  kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(kt, sebelum) + (kt.sorot && sebelum && !sebelum.sorot ? 0.35 : 0) - kt.t, kt.sorot ? -1.0 : -(kt.dahulu ?? 0.5)));
 
 /** Kotak sorot stabilo di sekeliling elemen yang akan diketuk; satu sorotan pada satu waktu. */
 const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; sesudah?: Ketukan; detik: number; skala: number }> = ({ kt, sebelum, sesudah, detik, skala }) => {

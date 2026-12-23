@@ -1,6 +1,6 @@
 # T12 · Kenalan dengan halaman toko (serial tutorial pembeli)
 
-- **Status:** naskah 53 kalimat dan satu order contoh untuk Rima disetujui pemilik 23 Des 2026 22.15 WIB. Suara Laras lengkap (flow ElevenLabs `pLquzLuORgH35KbHv2A2`, jangan dibuat ulang), disetujui pemilik 22.24 WIB. Direkam 23 Des malam (`scripts/rekam/12-kenalan-halaman-toko.cjs`), pratinjau menunggu ACC. Data episode: `naskah/tutorial/12-kenalan-halaman-toko.json`.
+- **Status:** naskah 53 kalimat dan satu order contoh untuk Rima disetujui pemilik 23 Des 2026 22.15 WIB. Suara Laras lengkap (flow ElevenLabs `pLquzLuORgH35KbHv2A2`, jangan dibuat ulang), disetujui pemilik 22.24 WIB. Direkam 23 Des malam (`scripts/rekam/12-kenalan-halaman-toko.cjs`), pratinjau 1 direvisi pemilik 23.34 WIB (ucapan PO, jeda, animasi terlambat): 7 kalimat PO dibuat ulang dengan "p.o.", waktu dirapatkan `12-rapatkan.py`; pratinjau 2 menunggu ACC. Data episode: `naskah/tutorial/12-kenalan-halaman-toko.json`.
 - **Topik dipilih pemilik 23 Des 2026.** Penerima video: pembeli dan mitra toko yang sudah punya akun.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat).
 
