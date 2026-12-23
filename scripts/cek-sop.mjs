@@ -76,6 +76,7 @@ if (id >= "09") {
     nas.caption?.pembuka ?? "",
     ...(nas.caption?.tagar ?? []),
   ];
+  for (const s of semuaTeks) if (/(nggak|tidak|tanpa) (perlu |usah )?(nunggu|menunggu|tunggu) admin/i.test(s)) GAGAL(`"${s}": tidak berlaku di semua toko (SOP 5s)`);
   for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
 }
 const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
