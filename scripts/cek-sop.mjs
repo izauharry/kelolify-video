@@ -239,6 +239,10 @@ if (/<Stabilo/.test(sub)) GAGAL("caption memakai sapuan stabilo kuning (dilarang
 const ep = readFileSync("src/video/tutorial/EpisodeTutorial.tsx", "utf8");
 if (!/saatNarasi=\{VOLUME_MUSIK_TUTORIAL\}/.test(ep)) GAGAL("musik latar tidak rata (saatNarasi harus = VOLUME_MUSIK_TUTORIAL)");
 if (!/potongLagu=/.test(ep)) GAGAL("musik latar diulang tanpa potongLagu: ada lubang hening di titik ulang");
+// Salam di narasi terakhir = salam di layar penutup (ep5, 23 Des 2026: suara "jualan", layar "belanja").
+const salamSuara = narasi.at(-1)?.teks.match(/Selamat \p{L}+/iu)?.[0].toLowerCase();
+const salamLayar = (nas.salam ?? "Selamat belanja!").toLowerCase();
+if (salamSuara && !salamLayar.startsWith(salamSuara)) GAGAL(`salam penutup beda: suara "${salamSuara}", layar "${salamLayar}"`);
 const render = readFileSync("scripts/render-tutorial.mjs", "utf8");
 if (/tanpa-narasi`\]\]/.test(render) || /Tutorial-\$\{ep\.id\}-tanpa-narasi`, `\$\{ep\.id\}-tanpa-narasi`\]/.test(render))
   GAGAL("render-tutorial merender versi tanpa narasi (SOP: satu versi bernarasi)");
