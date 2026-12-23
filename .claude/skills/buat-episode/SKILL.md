@@ -116,6 +116,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    (cek RMS per detik versi audio).
 5c. **Waktu narasi vs klik**: kalimat yang mengonfirmasi hasil klik ("Sudah masuk keranjang", "Perubahan
    tersimpan", "Berhasil masuk") mulai SESUDAH klik itu, bukan sebelumnya. Kurang ruang → `atempo` ≤ 1,10.
+   **Klik tidak boleh terlambat** (pemilik 22 Des, ep4 1:13: "animasinya terlambat"): kotak sorot muncul saat nama
+   tombol disebut dan kliknya ≤ 1,0 dtk sesudah nama itu selesai diucapkan, terutama bila namanya di AWAL kalimat
+   ("Pilih Semua, supaya …"). Isi `sorot` kalimat dengan nama tombolnya supaya cek-sop 4e bisa memeriksa. Perbaiki
+   dengan `scripts/geser-klik.mjs` (jeda diam dipindah ke sesudah klik; narasi dan durasi tetap).
 5d. **Tombol yang tergulir saat ditekan** (koordinat baru benar tepat saat tap): tandai ketukan `segera: true`
    di JSON rekaman dan samakan `t` dengan frame tombol berubah (cek YAVG area tombol dengan ffmpeg).
 5e. **Kotak sorot** (pelajaran ep2, 18 Des): kotak tidak boleh berada di bawah subtitle atau bar langkah
@@ -134,7 +138,12 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Sorot di dalam bingkai diam: `PINDAH` `{ t, lewat }`.
 5j. **Revisi pratinjau 3 ep3** (pemilik 18 Des): (a) **layar error/belum terisi** ("0 dari 4 item dipilih",
    "Pilih minimal satu item", "error", "gagal") tidak boleh tampil, sekejap pun: buang bingkainya (`BUANG`); cek-sop 4d
-   meng-OCR rekaman tiap 0,5 dtk (butuh tesseract, jalan di cloud). (b) **Kotak sorot pas dengan elemennya**: tepi
+   meng-OCR rekaman tiap 0,5 dtk (butuh tesseract + bahasa `ind`/paket tesseract-ocr-ind; tanpa itu cek-sop AWAS).
+   Termasuk "Memuat…", kerangka abu-abu, halaman kosong, dan ekor kotak klik di atas halaman baru (pelajaran ep4 19 Des):
+   ganti dengan bingkai termuat (overlay still, pola `scripts/rekam/04-koreksi-bingkai.sh`), lalu tinjau ulang tiap
+   0,05 dtk di sekitar setiap pindah halaman, karena OCR 0,5 dtk melewatkan kedipan pendek.
+   Tutup berdasarkan NOMOR bingkai, bukan detik (22 Des: tambalan berbasis detik meleset 3-6 bingkai, "Memuat" tetap
+   berkedip; pola `04-koreksi-bingkai-2.sh`). Daftar lama yang belum lunas sesudah klik Bayar juga dihitung kedipan. (b) **Kotak sorot pas dengan elemennya**: tepi
    kotak tidak memotong teks dan elemennya benar-benar tampil di layar saat itu (bukan sudah tergulir keluar);
    cek-sop 4c memeriksa tepi kotak di bingkai rekaman. Kotak kartu = seluruh kartu, bukan mulai dari judulnya.
    (c) **Zoom in/out jarang**: kamera tidak lagi menjauh di sambungan bagian, satu kelompok satu perbesaran

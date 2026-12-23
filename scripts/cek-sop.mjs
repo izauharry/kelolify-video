@@ -92,6 +92,18 @@ for (const t of rek.ketukan) {
   if (!dibahas) AWAS(`klik "${t.label}" di ${komp(t.t)} dtk tanpa kalimat di dekatnya: perlu dijelaskan atau pakai ketuk {diam:true}`);
 }
 
+// 4e. Klik tidak terlambat dari narasinya (pemilik 22 Des, ep4 1:13: "animasinya terlambat"): tombol yang disebut
+// di kalimat (`sorot` = nama tombolnya) diklik paling lambat 1,0 dtk sesudah namanya selesai diucapkan. Saat
+// ucapan diperkirakan dari letak nama di kalimat (meleset ±0,1 dtk terhadap hening di audio ep4).
+for (const { k, akhir } of urut) {
+  if (!k.sorot || !k.teks.includes(k.sorot)) continue;
+  const lama = akhir - k.mulai;
+  const ucap = k.mulai + 0.1 + ((lama - 0.35) * (k.teks.indexOf(k.sorot) + k.sorot.length)) / k.teks.length;
+  const klik = rek.ketukan.find((t) => !t.sorot && t.t >= k.mulai - 0.2 && t.t <= akhir + 1.5 && t.label.toLowerCase().includes(k.sorot.toLowerCase()));
+  if (klik && klik.t - ucap > 1.0)
+    GAGAL(`${komp(klik.t)} dtk "${klik.label}": klik ${(klik.t - ucap).toFixed(1)} dtk sesudah namanya disebut (maks 1,0): majukan dengan geser-klik.mjs`);
+}
+
 // 4a. Kamera (pemilik 18 Des, pratinjau 3 ep3: "di akhir masih terlalu sering zoom in zoom out"). Meniru
 // kelompokKamera di rekaman.ts (konstanta dibaca dari kodenya): kamera menjauh hanya bila jeda
 // > JEDA_GABUNG_KAMERA (sambungan bagian tidak lagi); satu kelompok satu perbesaran (ZOOM_DASAR, mundur hanya untuk kotak lebar).
@@ -160,15 +172,16 @@ const zoomKetukan = new Map();
   }
 }
 
-// 4d. Layar error/kosong-sementara di rekaman (pemilik 18 Des, pratinjau 3 ep3: "1:13 tampilan error"): OCR
+// 4d. Layar error/kosong-sementara/"Memuat…" (ep4 19 Des) di rekaman (pemilik 18 Des, pratinjau 3 ep3: "1:13 tampilan error"): OCR
 // bingkai tiap 0,5 dtk dalam potongan. Butuh tesseract (cloud); tanpa itu AWAS dan cek di cloud.
 {
   const mp4 = `public/rekaman/${id}.mp4`;
   let ada = false;
-  try { execFileSync("tesseract", ["--version"], { stdio: "ignore" }); ada = true; } catch {}
-  if (!ada) AWAS("tesseract tidak ada: cek layar error (4d) dilewati, jalankan cek-sop di cloud");
+  // Bahasa "ind" wajib: tanpa itu tesseract diam-diam tak membaca apa pun (19 Des, ep4: 4d sempat lolos kosong).
+  try { ada = /\bind\b/.test(execFileSync("tesseract", ["--list-langs"], { stdio: ["ignore", "pipe", "pipe"] }).toString()); } catch {}
+  if (!ada) AWAS("tesseract + bahasa ind (apt tesseract-ocr-ind) tidak ada: cek layar error (4d) dilewati, jalankan cek-sop di cloud");
   else if (existsSync(mp4)) {
-    const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|[0O] dari \d+ item dipilih)\b/i;
+    const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b/i;
     const dir = execFileSync("mktemp", ["-d"]).toString().trim();
     const a = Math.max(0, nas.potong.mulai), b = nas.potong.selesai;
     execFileSync("ffmpeg", ["-v", "error", "-ss", String(a), "-to", String(b), "-i", mp4, "-vf", "fps=2,format=gray", `${dir}/b%04d.png`]);
