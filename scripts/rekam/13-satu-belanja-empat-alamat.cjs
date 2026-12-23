@@ -118,6 +118,16 @@ async function utama() {
     await el.evaluate((e, block) => e.scrollIntoView({ block, behavior: 'smooth' }), block);
     await jeda(650);
   }
+  /** Gulir 0,35 dtk ke elemen di `posisi` layar (0 = atas), selesai pasti sebelum kotaknya diukur. */
+  const gulirCepat = (el, posisi = 0.5) => el.evaluate((e, posisi) => new Promise((ok) => {
+    const b = e.getBoundingClientRect(), dari = scrollY, maks = document.documentElement.scrollHeight - innerHeight;
+    const ke = Math.max(0, Math.min(maks, dari + b.top + b.height / 2 - innerHeight * posisi)), t0 = performance.now();
+    (function maju(t) {
+      const p = Math.min(1, Math.max(0, (t - t0) / 350)), q = p < 0.5 ? 2 * p * p : 1 - 2 * (1 - p) ** 2;
+      scrollTo({ top: dari + (ke - dari) * q, behavior: 'instant' });
+      if (p < 1) requestAnimationFrame(maju); else ok();
+    })(t0);
+  }), posisi);
   async function kotak(el, label) {
     await el.waitFor({ state: 'visible', timeout: 10000 });
     let b = await el.boundingBox();
@@ -386,19 +396,28 @@ async function utama() {
       await buka(`${URL_TOKO}/tagihan`, async () => { const t = tombolTeks(/^Sudah Lunas/); await t.waitFor({ timeout: 25000 }); await t.tap(); await jeda(2000); });
       await kalimat(57);
       const lunas = page.locator('article:visible');
+      await gulirCepat(lunas.nth(1));
       await sorot([lunas.nth(0), lunas.nth(2)], 'Tiga tagihan lunas', pada('tiga', -0.2), akhir, { ...G, tepi: 0 });
       await kalimat(58);
       await ketuk(page.locator('nav a:visible, nav button:visible').filter({ hasText: /^Keep/ }).last(), 'Keep', pada('kip', 0), G);
       const pengiriman = tombolTeks(/^Pengiriman/);
-      await bukaKeep();
+      await muat(async () => { await page.waitForURL((u) => u.pathname === '/orders', { timeout: 25000 }); await pengiriman.waitFor({ timeout: 25000 }); await page.locator('article:visible').first().waitFor({ timeout: 15000 }).catch(() => {}); await jeda(800); }, { ekor: 0.1 });
       await ketuk(pengiriman, 'Pengiriman', pada('pengiriman', 0), G);
       const paket = (n) => page.locator('article:visible').filter({ hasText: n }).first();
-      await muat(async () => { const d = tombolTeks(/^Dikirim/); await d.waitFor({ timeout: 20000 }); await d.tap(); await paket('Mbak Dewi').or(page.locator('article:visible').first()).first().waitFor({ timeout: 20000 }); }, { ekor: 0.1 });
+      await muat(async () => { const d = tombolTeks(/^Dikirim/); await d.waitFor({ timeout: 20000 }); await d.tap(); await page.locator('article:visible').first().waitFor({ timeout: 20000 }); }, { ekor: 0.1 });
       console.log((await page.innerText('main')).replace(/\n+/g, ' | ').slice(0, 1800));
       await kalimat(59);
-      for (const [w, n] of [['rumahmu', 'Rima'], ['sinta', 'Sinta'], ['wati', 'Wati'], ['dewi', 'Dewi']]) await sorot(paket(n), `Paket ${n}`, pada(w, -0.35), w === 'dewi' ? akhir : pada(w, 0.35), { tepi: 0 });
+      // Kotak di baris penerima, layar digulir di sela kata (0,35 dtk) supaya kotak tidak diukur saat masih bergerak.
+      const penerima = (n) => paket(n).getByText(new RegExp(`^${n}`)).last().locator('xpath=ancestor-or-self::*[contains(.,"Jl.")][1]');
+      const P = { gulir: false, tepi: 3 };
+      await sorot(penerima('Rima'), 'Paket Rima', pada('rumahmu', -0.35), pada('rumahmu', 0.4), P);
+      await gulirCepat(penerima('Sinta'));
+      await sorot(penerima('Sinta'), 'Paket Bu Sinta', pada('sinta', -0.1), pada('sinta', 0.62), P);
+      await gulirCepat(penerima('Dewi'), 0.36);
+      await sorot(penerima('Wati'), 'Paket Bu Wati', pada('wati', -0.05), pada('wati', 0.62), P);
+      await sorot(penerima('Dewi'), 'Paket Mbak Dewi', pada('mbak', -0.05), akhir, P);
       await kalimat(60);
-      await sorot(paket('Dewi').getByText(/^J[A-Z]\d{8,}/).first().locator('xpath=..'), 'Nomor resi', pada('resi', -0.4), akhir, { tepi: 5 });
+      await sorot(paket('Dewi').getByText(/^J[A-Z]\d{8,}/).first().locator('xpath=..'), 'Nomor resi', pada('resi', -0.4), akhir, { ...P, tepi: 5 });
       await kalimat(61);
       await sampai(akhir);
       await buka(`${URL_TOKO}/orders`, async () => { await tombolTeks(/^(Belum|Sudah) Ready/).waitFor({ timeout: 20000 }); await tombolTeks(/^Belum Ready/).tap(); await kartu(LEGGING).waitFor({ timeout: 15000 }); });
