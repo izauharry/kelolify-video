@@ -23,6 +23,7 @@
       return `${BUKAN_NAMA.test(kata) ? DEPAN[h % DEPAN.length] : kata} ${BELAKANG[(h >>> 4) % BELAKANG.length]}`;
     })
     .replace(/Jl\. Uji Coba No\. \d+[^·]*?\([^)]*\)/g, 'Jl. Melati No. 12')
+    .replace(/Jl\. Uji Coba/g, 'Jl. Melati')
     .replace(/ ?\((?:data )?uji[^)]*\)/gi, '')
     .replace(/\bUJI\b ?/g, '')
     .replace(/Gamis Menyusul/g, 'Gamis Naura')

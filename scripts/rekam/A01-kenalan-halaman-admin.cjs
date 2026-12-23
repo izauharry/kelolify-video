@@ -30,7 +30,7 @@ const rapi = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 async function rekam(bab) {
   const browser = await chromium.launch({ args: ['--force-device-scale-factor=2', '--lang=id-ID'], env: { ...process.env, LANG: 'id_ID.UTF-8', LANGUAGE: 'id' } });
   const context = await browser.newContext({ viewport: VIEW, deviceScaleFactor: 2, isMobile: true, hasTouch: true, storageState: SESI,
-    locale: 'id-ID', timezoneId: 'Asia/Jakarta', recordVideo: { dir: KELUAR, size: { width: 780, height: 1688 } } });
+    locale: 'id-ID', timezoneId: "Asia/Jakarta", recordVideo: { dir: KELUAR, size: { width: 780, height: 1688 } } });
   await context.addInitScript({ path: path.join(__dirname, 'A01-samarkan.js') });
   // Foto bukti transfer uji di toko contoh memuat tulisan "UJI": tampilkan gambar polos (hanya di browser perekam).
   await context.route(/payment-proofs|topup-proofs/, (r) => (r.request().resourceType() === 'image'
@@ -237,6 +237,10 @@ function gabung() {
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', daftar, '-c', 'copy', '-bsf:v', 'h264_metadata=matrix_coefficients=5:video_full_range_flag=0', mp4]);
   bagian.forEach((f) => fs.unlinkSync(f));
   data.durasi = durasi(mp4);
+  // Kotak (termasuk pudarnya 0,4 dtk) harus hilang sebelum layar berpindah di sambungan.
+  for (const k of data.ketukan) if (k.sorot) for (const b of data.potongan) {
+    const p = b / FPS; if (p > k.t + 0.05 && p < k.t + k.lama + 0.4) k.lama = r3(Math.max(0.3, p - k.t - 0.4));
+  }
   fs.writeFileSync(path.join(KELUAR, `${NAMA}.json`), JSON.stringify(data, null, 1));
   naskah.kalimat.forEach((k, i) => { const t = data.tanda[i], nx = data.tanda[i + 1]; if (t.i !== i + 1) throw new Error(`tanda ${i + 1}`); k.mulai = t.t; k.selesai = r3(Math.min(t.t + t.lama + 0.25, nx ? nx.t : 1e9)); });
   naskah.langkah = naskah.langkah.map((l) => ({ ...l, mulai: data.langkah.find((x) => x.nomor === l.nomor).mulai }));
@@ -249,7 +253,7 @@ function gabung() {
 /** Masuk sebagai admin toko contoh (akun uji, dari env), di luar kamera. */
 async function masuk() {
   if (!process.env.ADMIN_EMAIL || !process.env.ADMIN_PASS) throw new Error('Isi env ADMIN_EMAIL dan ADMIN_PASS');
-  const b = await chromium.launch(), c = await b.newContext({ viewport: VIEW, isMobile: true, hasTouch: true, timezoneId: 'Asia/Jakarta' }), p = await c.newPage();
+  const b = await chromium.launch(), c = await b.newContext({ viewport: VIEW, isMobile: true, hasTouch: true, timezoneId: "Asia/Jakarta" }), p = await c.newPage();
   await p.goto(`${B}/admin/login`, { waitUntil: 'networkidle' });
   await p.getByPlaceholder('08xx... atau admin@email.com').fill(process.env.ADMIN_EMAIL);
   await p.locator('input[type=password]').first().fill(process.env.ADMIN_PASS);

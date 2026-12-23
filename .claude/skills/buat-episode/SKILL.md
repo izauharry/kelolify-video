@@ -227,6 +227,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5y. **Kedipan 1-3 bingkai saat halaman berganti** (ep11, 23 Des 2026): lolos dari OCR 0,5 dtk, cek klik, dan pratinjau yang sudah di-OK. Sesudah `--gabung`
    pindai SEMUA bingkai (kerapatan tepi gambar mendekati nol = layar kosong), ganti dengan bingkai halaman berikutnya, dan beri `tampilSejak`
    pada kotak yang muncul saat halaman masih bergeser. Contoh: `11-koreksi-bingkai.py` (`--cek` = periksa saja).
+   Ep13: kedipan juga bisa berisi teks ("Menghitung ulang...", formulir kosong) selama 2-4 bingkai: lihat potret tiap keadaan layar yang
+   umurnya < 10 bingkai, bukan hanya layar kosong. Contoh: daftar bingkai di `13-rapatkan.py`.
 5aa. **PO ditulis "p.o." di teks ucapan** (pemilik 23 Des 2026, ep12: "revisi pengucapan PO"): "P,O" dibaca "P… O" dengan jeda sampai 0,7 dtk; "p.o."
    dibaca menyatu "pe-o" seperti "d.p." (contohnya disetujui pemilik 24 Des 00.00 WIB). Cek panjang katanya di `media[].words` ElevenLabs (≤ 0,4 dtk). cek-sop GAGAL pada "P,O" mulai episode 12.
 5ab. **Hening dan kotak sorot diukur dari hasilnya, bukan dari data** (pemilik 23 Des 2026, ep12: "masih ada jeda atau animasi terlambat"):
@@ -235,7 +237,14 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    bergulir (cek-sop 4l). (c) klik jatuh di tengah nama tombolnya dan kotaknya tampil 0,9 dtk sebelumnya (`dahulu`). (d) layar tidak diam > 3 dtk saat narasi
    menunjuk sesuatu: beri sorot. Tanpa rekam ulang: `scripts/rekam/12-rapatkan.py` menyusun ulang waktu rekaman, klik, sorot, dan suara.
    Video yang lewat rawvideo kehilangan penanda warna (merah toko jadi jingga): pakai `-bsf:v h264_metadata=…`, diperiksa cek-sop 4m.
+5ac. **Kotak sorot hilang sebelum halaman bergeser** (ep13, 24 Des 2026): sesudah `--gabung`/perapatan jalankan `python3 scripts/rekam/tampil-sampai.py <id>`; tanpa itu kotak
+   tersisa 0,1-0,3 dtk di atas isi yang sudah berganti atau terseret ke bawah subtitle. Diperiksa cek-sop mulai episode 13. Menyambung potongan render ulang: `trim`+`concat` per bingkai, jangan `overlay` (bingkai lama terselip).
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
+8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
+   PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
+   **Antre:** satu render sekaligus di PC, untuk semua thread (serial pembeli dan admin). Sebelum mulai, cek proses Remotion/Chrome Headless yang berjalan dan
+   thread video lain; ada yang merender → tunggu selesai. Jangan berganti cabang git, `git pull`, atau menghapus aset di folder itu saat thread lain merender.
+   Cek SOP, cek klik per bingkai, dan `qa-visual` tetap dijalankan pada hasilnya sebelum dikirim.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
