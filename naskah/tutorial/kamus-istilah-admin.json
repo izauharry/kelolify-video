@@ -6,6 +6,10 @@
       "tempat": "admin, Kenalan dengan menu admin"
     },
     {
+      "istilah": "Notifikasi HP (Push)",
+      "tempat": "admin, Kenalan dengan menu admin"
+    },
+    {
       "istilah": "Dashboard",
       "tempat": "admin, Dashboard"
     },
@@ -26,7 +30,23 @@
       "tempat": "admin, Dashboard"
     },
     {
+      "istilah": "Total Deposit Pelanggan",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Operasional",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Rincian",
+      "tempat": "admin, Dashboard"
+    },
+    {
       "istilah": "Produk Terlaris",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Laporan",
       "tempat": "admin, Dashboard"
     },
     {
@@ -46,6 +66,30 @@
       "tempat": "admin, Pusat Tindakan"
     },
     {
+      "istilah": "Keep Sudah Ready",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Siap Packing",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Alamat Belum Ada",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Paket Belum Diterima",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Perlu ACC",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Chat WA",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
       "istilah": "Produk",
       "tempat": "admin, Produk"
     },
@@ -54,11 +98,11 @@
       "tempat": "admin, Produk"
     },
     {
-      "istilah": "Buat Produk Cepat",
+      "istilah": "Pre-order",
       "tempat": "admin, Produk"
     },
     {
-      "istilah": "Pre-order",
+      "istilah": "Buat Produk Cepat",
       "tempat": "admin, Produk"
     },
     {
@@ -86,19 +130,19 @@
       "tempat": "admin, Produk"
     },
     {
+      "istilah": "Publikasi",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Buka PO Lagi",
+      "tempat": "admin, Produk"
+    },
+    {
       "istilah": "Hapus",
       "tempat": "admin, Produk"
     },
     {
       "istilah": "PreOrder",
-      "tempat": "admin, PreOrder"
-    },
-    {
-      "istilah": "Open PO",
-      "tempat": "admin, PreOrder"
-    },
-    {
-      "istilah": "Closed PO",
       "tempat": "admin, PreOrder"
     },
     {
@@ -110,48 +154,124 @@
       "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Produksi",
+      "istilah": "Open PO",
       "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Rekap Per Varian",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Rekap Per Pelanggan",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Tambah Pesanan Manual",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Tutup PO",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Closed PO",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Salin & Kirim WA",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Submit ke Produksi",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Buka Kembali",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Produksi",
+      "tempat": "admin, Produksi"
     },
     {
       "istilah": "Dalam Produksi",
-      "tempat": "admin, PreOrder"
+      "tempat": "admin, Produksi"
     },
     {
       "istilah": "Belum Ready",
-      "tempat": "admin, PreOrder"
+      "tempat": "admin, Produksi"
     },
     {
       "istilah": "Ready",
-      "tempat": "admin, PreOrder"
+      "tempat": "admin, Produksi"
     },
     {
       "istilah": "Selesai",
-      "tempat": "admin, PreOrder"
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Belum Lunas",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "HPP Belum Diisi",
+      "tempat": "admin, Produksi"
     },
     {
       "istilah": "Keep & Kirim",
-      "tempat": "admin, Keep & Kirim"
+      "tempat": "admin, Keep"
     },
     {
       "istilah": "Keep",
-      "tempat": "admin, Keep & Kirim"
+      "tempat": "admin, Keep"
     },
     {
       "istilah": "Sudah Ready",
-      "tempat": "admin, Keep & Kirim"
+      "tempat": "admin, Keep"
     },
     {
       "istilah": "Lunas",
-      "tempat": "admin, Keep & Kirim"
+      "tempat": "admin, Keep"
     },
     {
       "istilah": "Belum ditagihkan",
-      "tempat": "admin, Keep & Kirim"
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Filter",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Lunas, belum dikirim",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "WA",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Buat Tagihan + Kirim",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Buat Tagihan Saja",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Request Kirim",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Cancel Produk",
+      "tempat": "admin, Keep"
     },
     {
       "istilah": "Pesanan",
-      "tempat": "admin, Keep & Kirim"
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Riwayat",
+      "tempat": "admin, Keep"
     },
     {
       "istilah": "Pengiriman",
@@ -163,6 +283,18 @@
     },
     {
       "istilah": "Ready Lengkap",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Menunggu Bayar Ongkir",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Detail",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Tandai Siap Kirim",
       "tempat": "admin, Pengiriman"
     },
     {
@@ -186,10 +318,6 @@
       "tempat": "admin, Tagihan"
     },
     {
-      "istilah": "Perlu ACC",
-      "tempat": "admin, Tagihan"
-    },
-    {
       "istilah": "Pembayaran Perlu Dikonfirmasi",
       "tempat": "admin, Tagihan"
     },
@@ -206,11 +334,23 @@
       "tempat": "admin, Tagihan"
     },
     {
-      "istilah": "Riwayat",
+      "istilah": "Lihat detail & aksi",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "ACC",
       "tempat": "admin, Tagihan"
     },
     {
       "istilah": "Buat Tagihan",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Scan SKU",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Aktivitas",
       "tempat": "admin, Tagihan"
     },
     {
@@ -226,11 +366,19 @@
       "tempat": "admin, Saldo"
     },
     {
+      "istilah": "Tolak",
+      "tempat": "admin, Saldo"
+    },
+    {
       "istilah": "Saldo Pelanggan",
       "tempat": "admin, Saldo"
     },
     {
       "istilah": "Riwayat Top-up",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Top-up Saldo",
       "tempat": "admin, Saldo"
     },
     {

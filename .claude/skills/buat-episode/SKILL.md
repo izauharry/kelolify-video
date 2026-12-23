@@ -237,5 +237,7 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Folder hasil sendiri** (permintaan pemilik): `out/tutorial-admin/<id>/` di PC, `/mnt/project-files/video/tutorial-admin/<id>/` di project.
 - **Layar HP tegak 9:16** (pilihan pemilik 24 Des 2026). Fitur khusus laptop (Kasir) memakai `bingkai: "laptop"`.
 - **Durasi boleh lebih dari 5 menit**; tiap tab dijelaskan satu per satu. Salam penutup "Selamat bekerja!".
+- **Rinci sampai ke dalam** (revisi pemilik 24 Des 2026, "apa bisa di detailkan lagi"): episode pengenalan tidak berhenti di nama tab. Buka
+  satu kartu di tiap menu, lalu jelaskan label di kartunya, isi halaman detailnya, dan guna tiap tombol utamanya.
 - **Rekam sebagai admin di contoh.kelolify.com, hanya melihat.** Jangan menekan ACC, Setujui, Tolak, Hapus, Arsipkan, atau Simpan; tombol itu
   hanya disorot. Nama data uji berawalan "UJI …" dan nomor HP diganti nama fiktif di layar rekaman, lalu dicek dengan OCR (pola 5v).

@@ -1,6 +1,6 @@
 # A01 · Kenalan dengan halaman admin (serial tutorial admin)
 
-- **Status:** naskah draf 98 kalimat, ±7 menit, menunggu persetujuan pemilik. Data: `naskah/tutorial/A01-kenalan-halaman-admin.json`.
+- **Status:** naskah draf 169 kalimat, ±12 menit (dirinci lagi atas permintaan pemilik 24 Des 2026), menunggu persetujuan pemilik. Data: `naskah/tutorial/A01-kenalan-halaman-admin.json`.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda. Layar HP tegak 9:16 (pilihan pemilik 24 Des 2026).
 - SOP: `.claude/skills/buat-episode/SKILL.md` §9 dan §7b.
 
@@ -14,6 +14,12 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP) dan kode Kelolify (`
 - Produksi: Dalam Produksi, Belum Ready, Ready, Selesai (otomatis sesudah semua terkirim, mig 7180).
 - Pengiriman: Dikemas (Ready Lengkap / Belum Ready), Siap Kirim, Sedang Dikirim, Terkirim, Tertinggal (sudah dibayar, belum masuk paket).
 - Tagihan per pelanggan: Perlu Tindakan, Terbuka, Riwayat. Saldo: Perlu Dicek, Saldo Pelanggan, Riwayat Top-up, Penyesuaian.
+- Pusat Tindakan: Paket Belum Diterima = dikirim 14 hari atau lebih; kartu dibuka → Chat WA, Sudah Dihubungi, pilihan tunda.
+- Arsip: Publikasi menayangkan lagi; PO yang sudah tutup memakai Buka PO Lagi.
+- Detail PO: Rekap Per Varian / Per Pelanggan, Tambah Pesanan Manual; Closed PO: Salin & Kirim WA, Submit ke Produksi, Buka Kembali. Tagihan DP dibuat otomatis saat PO ber-DP ditutup.
+- Produksi: Lunas/Belum Lunas = biaya produksi ke supplier, bukan pembayaran pelanggan.
+- Detail Keep: tombol bawah muncul sesudah barang dicentang (Buat Tagihan + Kirim, Buat Tagihan Saja, Request Kirim, Cancel Produk). Request Kirim atas barang belum lunas otomatis membuat tagihan, jadi jangan disebut "tanpa tagihan".
+- Aktivitas di Tagihan = tagihan yang dibuat pelanggan.
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Akun admin toko contoh, hanya melihat; tidak ada ACC, Setujui, Hapus, atau Simpan.
