@@ -170,6 +170,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5p. **Toko yang di-install disebut "aplikasi"** (pemilik 23 Des 2026, ep6: "aplikasi saja, jangan ikonnya, kaku"): tulis "aplikasinya",
    bukan "ikonnya"/"ikon toko"; "install aja", bukan "pasang tokonya". Nama tombol di layar tetap persis (Pasang sekarang, Instal).
    Pembuka memakai masalah pembeli apa adanya ("Masih cari link order tiap mau order produk?"). cek-sop GAGAL pada "ikonnya".
+   Kata baku juga dihindari: "tawaran" → "popup"; "Kalau ditanya lagi" → sebut yang benar-benar tampil ("Di kotak yang muncul, …").
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
