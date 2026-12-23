@@ -112,7 +112,8 @@ const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; skal
   const t = PRESET_GERAK.transisi;
   // Kotak hanya tampil saat koordinatnya benar: ketukan diukur 0,9 dtk sebelum ditekan (sorot 1,2 dtk) dan
   // halaman bisa berganti begitu ditekan. Ketukan: hilang cepat sesudah ditekan. Sorot: ditahan selama kamera.
-  const awal = kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(sebelum) - kt.t, kt.sorot ? -1.0 : -0.5)); // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
+  // Sorot tepat sesudah klik menunggu 0,35 dtk lagi: kamera masih bergeser, kotak sempat menimpa bar langkah/subtitle (ep12).
+  const awal = kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(sebelum) + (kt.sorot ? 0.35 : 0) - kt.t, kt.sorot ? -1.0 : -0.5)); // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
   const ekor = kt.sorot ? lamaTahan(kt) : kt.segera ? 0.3 : 0;
   const pudar = kt.sorot ? t : kt.segera ? 0.12 : 0.06; // layar berganti ±0,07 dtk sesudah klik
   if (d < awal || d > ekor + pudar) return null;
