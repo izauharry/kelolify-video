@@ -88,9 +88,6 @@ if (/seller cent(er|re)/i.test(subtitleSemua) && !/alamat pickup/i.test(subtitle
   GAGAL('naskah menyebut Seller Center tanpa peringatan "alamat pickup" (SOP 5u)');
 if (nBegitu > 2) GAGAL(`"Begitu …" dipakai ${nBegitu} kali (maks 2): ganti dengan "Setelah …"/"Kalau …"`);
 
-// 1c. Judul langkah muat di bar (A01 24 Des 2026: "Pengiriman: dari dikemas sampai …" terpotong). Terpanjang yang muat: 33 huruf.
-for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
-
 // 2. Narasi tidak tumpang tindih, muat dalam potongan, dan sela antar narasi rapat/nyambung.
 const urut = narasi.map((k) => ({ k, akhir: k.mulai + (existsSync(`public/${k.narasi}`) ? durasi(`public/${k.narasi}`) : 0) }));
 urut.sort((a, b) => a.k.mulai - b.k.mulai);
@@ -124,6 +121,9 @@ if (id >= "12") {
     if (nyata > 0.7) GAGAL(`${komp(urut[i].k.mulai)} dtk "${urut[i].k.teks}": hening nyata ${nyata.toFixed(2)} dtk sebelum kalimat ini (maks 0,7)`);
   }
 }
+
+// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): muat ±34 huruf.
+if (id >= "13") for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
 
 // 3. Subtitle: tiap kalimat tampil ≥ 1,5 dtk dan berurutan.
 nas.kalimat.forEach((k, i) => {
@@ -281,6 +281,25 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
     let beda = 0, n = 0;
     for (let y = Math.max(0, Math.round(k.y)); y < Math.min(T, k.y + k.h); y++) for (let x = Math.max(0, Math.round(k.x)); x < Math.min(L, k.x + k.w); x++) { beda += Math.abs(stdout[f0 * B + y * L + x] - stdout[f1 * B + y * L + x]); n++; }
     if (f1 > f0 && beda / n > 4) GAGAL(`${komp(awal)} dtk "${k.label}": kotak tampil sebelum isinya siap (beri tampilSejak)`);
+    // 5j(b). Garis atas/bawah kotak tidak boleh memotong tulisan di baris sebelahnya (ep13: "Ongkir" di atas Kredit DP). Tulisan = banyak
+    // pergantian terang-gelap pada baris piksel yang ditempati garis; garis tepi kartu hanya memberi 2-4.
+    if (id >= "13") for (const [nama, dari, sampai] of [["atas", k.y - 3.5, k.y - 0.5], ["bawah", k.y + k.h + 0.5, k.y + k.h + 3.5]]) {
+      let paling = 0;
+      for (let y = Math.max(0, Math.round(dari)); y < Math.min(T, Math.round(sampai)); y++) {
+        let ganti = 0;
+        for (let x = Math.max(1, Math.round(k.x)); x < Math.min(L, k.x + k.w); x++) if (Math.abs(stdout[f1 * B + y * L + x] - stdout[f1 * B + y * L + x - 1]) > 25) ganti++;
+        paling = Math.max(paling, ganti);
+      }
+      if (paling >= 8) GAGAL(`${komp(k.t)} dtk "${k.label}": garis ${nama} kotak memotong tulisan (${paling} pergantian), kecilkan atau geser kotaknya`);
+    }
+    // 5ac. Kotak sorot juga tidak boleh tersisa sesudah isinya berganti atau halamannya bergeser (ep13).
+    if (id >= "13" && k.sorot) {
+      const kotakBerikut = kt[i + 1] ? Math.max(kt[i + 1].tampilSejak ?? -1, kt[i + 1].t - (kt[i + 1].sorot ? 1 : (kt[i + 1].dahulu ?? 0.5))) : Infinity;
+      const f2 = Math.floor((Math.min(k.t + (k.lama ?? 2) + 0.4, kotakBerikut, k.tampilSampai ?? Infinity) - 0.05) * 10), fa = Math.ceil(k.t * 10);
+      let b2 = 0;
+      for (let y = Math.max(0, Math.round(k.y)); y < Math.min(T, k.y + k.h); y++) for (let x = Math.max(0, Math.round(k.x)); x < Math.min(L, k.x + k.w); x++) b2 += Math.abs(stdout[f2 * B + y * L + x] - stdout[fa * B + y * L + x]);
+      if (f2 > fa && b2 / n > 4) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak tersisa sesudah isinya berganti (jalankan scripts/rekam/tampil-sampai.py ${id})`);
+    }
   });
 }
 
