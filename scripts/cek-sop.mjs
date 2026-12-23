@@ -88,6 +88,9 @@ if (/seller cent(er|re)/i.test(subtitleSemua) && !/alamat pickup/i.test(subtitle
   GAGAL('naskah menyebut Seller Center tanpa peringatan "alamat pickup" (SOP 5u)');
 if (nBegitu > 2) GAGAL(`"Begitu …" dipakai ${nBegitu} kali (maks 2): ganti dengan "Setelah …"/"Kalau …"`);
 
+// 1c. Judul langkah muat di bar (A01 24 Des 2026: "Pengiriman: dari dikemas sampai …" terpotong). Terpanjang yang muat: 33 huruf.
+for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
+
 // 2. Narasi tidak tumpang tindih, muat dalam potongan, dan sela antar narasi rapat/nyambung.
 const urut = narasi.map((k) => ({ k, akhir: k.mulai + (existsSync(`public/${k.narasi}`) ? durasi(`public/${k.narasi}`) : 0) }));
 urut.sort((a, b) => a.k.mulai - b.k.mulai);
