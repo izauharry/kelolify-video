@@ -50,7 +50,8 @@ seperti di layar. Jenis komponen setara referensi (ChicSpace), tampilan tetap ga
 **SOP lengkap: skill `buat-episode`.** Episode = data, bukan kode: `naskah/tutorial/<id>.json` +
 rekaman, dirangkai template `src/video/tutorial/EpisodeTutorial.tsx` (60 fps):
 kartu judul (3 dtk) → rekaman di bingkai HP → ringkasan (4 dtk) → penutup "Selamat belanja!" + Kelolify (3,5 dtk).
-Komposisi per episode: `Tutorial-<id>`, `Tutorial-<id>-tanpa-narasi` (subtitle saja), `Sampul-<id>` (gambar diam).
+Komposisi per episode: `Tutorial-<id>` (yang dirender, selalu bernarasi), `Tutorial-<id>-tanpa-narasi` (hanya
+untuk pratinjau, TIDAK dirender: pemilik 18 Des 2026), `Sampul-<id>` (gambar diam).
 Skrip: `scripts/rekam/`, `cek-naskah.mjs`, `narasi-elevenlabs.mjs`, `render-tutorial.mjs` (render sekaligus +
 sampul + caption unggahan + QA).
 

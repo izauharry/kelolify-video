@@ -1,4 +1,4 @@
-import { Audio, Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { Audio, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { gayaBadan, gayaSemiPadat, warna } from "../../brand";
 import { AreaAman } from "../AreaAman";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
@@ -138,15 +138,37 @@ export const MusikLatar: React.FC<{
   rentangNarasi: { mulai: number; selesai: number }[];
   dasar?: number;
   saatNarasi?: number;
-}> = ({ src, rentangNarasi, dasar, saatNarasi }) => {
+  /** Bagian lagu yang diulang (detik berkas): membuang hening di awal dan ekor pudar di akhir lagu. */
+  potongLagu?: { mulai: number; selesai: number };
+}> = ({ src, rentangNarasi, dasar, saatNarasi, potongLagu }) => {
   const { fps, durationInFrames } = useVideoConfig();
   // Memudar 1,5 detik di akhir video supaya lagu tidak terpotong mendadak.
   const pudar = (f: number) => Math.min(1, Math.max(0, (durationInFrames - f) / (1.5 * fps)));
+  const volume = (f: number) => volumeMusik(f / fps, rentangNarasi, { dasar, saatNarasi }) * pudar(f);
+  if (!potongLagu) return <Audio src={staticFile(src)} loop volume={volume} />;
+  // Ulang manual hanya bagian berbunyi, supaya tidak ada lubang hening ±3 dtk di titik ulang
+  // (pemilik 18 Des 2026: musik harus selalu ada, kecil dan rata). Sambungan diberi pudar 0,1 dtk.
+  const awal = Math.round(potongLagu.mulai * fps);
+  const akhir = Math.round(potongLagu.selesai * fps);
+  const panjang = akhir - awal;
+  const sambung = Math.round(0.1 * fps);
+  const jumlah = Math.ceil(durationInFrames / panjang);
   return (
-    <Audio
-      src={staticFile(src)}
-      loop
-      volume={(f) => volumeMusik(f / fps, rentangNarasi, { dasar, saatNarasi }) * pudar(f)}
-    />
+    <>
+      {Array.from({ length: jumlah }, (_, n) => (
+        <Sequence key={n} from={n * panjang} durationInFrames={panjang} name={`Musik ${n + 1}`}>
+          <Audio
+            src={staticFile(src)}
+            trimBefore={awal}
+            trimAfter={akhir}
+            volume={(f) => {
+              const tepi = n === 0 ? 1 : Math.min(1, f / sambung);
+              const ekor = Math.min(1, (panjang - f) / sambung);
+              return volume(n * panjang + f) * Math.max(0, Math.min(tepi, ekor));
+            }}
+          />
+        </Sequence>
+      ))}
+    </>
   );
 };

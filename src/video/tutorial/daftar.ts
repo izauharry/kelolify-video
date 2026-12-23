@@ -3,6 +3,8 @@
  * Id komposisi: `Tutorial-<id>`, `Tutorial-<id>-tanpa-narasi`, `Sampul-<id>`.
  */
 import contoh from "../../../naskah/tutorial/00-contoh.json";
+import ep01 from "../../../naskah/tutorial/01-order-po-pertama.json";
+import ep02 from "../../../naskah/tutorial/02-bayar-tagihan-dp.json";
 import type { DataEpisode } from "./episode";
 
-export const EPISODE: DataEpisode[] = [contoh as DataEpisode];
+export const EPISODE: DataEpisode[] = [contoh as DataEpisode, ep01 as DataEpisode, ep02 as DataEpisode];
