@@ -1,6 +1,6 @@
 # T13 · Satu belanja, empat alamat (serial tutorial pembeli)
 
-- **Status:** naskah disetujui pemilik 23 Des 2026 22.25 WIB; suara Laras dibuat (flow ElevenLabs `5ieygi8jnVrZ70EklEBh`, jangan dibuat ulang), menunggu ACC suara. Rekam sesudah ep12 selesai direkam. Data episode: `naskah/tutorial/13-satu-belanja-empat-alamat.json`.
+- **Status:** naskah disetujui pemilik 23 Des 2026 22.25 WIB; suara Laras dibuat (flow ElevenLabs `5ieygi8jnVrZ70EklEBh`, jangan dibuat ulang), disetujui 22.32 WIB. Skrip rekam: `scripts/rekam/13-satu-belanja-empat-alamat.cjs` (belum digladi). Rekam sesudah ep12 selesai direkam. Data episode: `naskah/tutorial/13-satu-belanja-empat-alamat.json`.
 - **Diminta pemilik 23 Des 2026** ("simulasi order rumit"). Versi dua alamat (42 kalimat) disetujui 22.13 WIB, sekaligus diminta
   ditambah skenario PO, paket ketiga dengan resi sendiri, dan tagihan barang saja yang pengirimannya diatur belakangan.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat).
