@@ -3,6 +3,8 @@
 - **Status:** draf, menunggu persetujuan pemilik. Data episode: `naskah/tutorial/08-order-tanpa-akun.json`.
 - **Diminta pemilik 23 Des 2026:** order tanpa akun / tanpa login untuk pembeli umum. Nomor 8 karena 7 dipakai
   episode alamat utama dan dropship.
+- **Sudut pandang (pemilik 23 Des 2026):** video dikirim toko langsung ke pembeli umum, jadi langsung cara order. Tidak
+  membahas punya/belum punya akun, tombol Masuk, atau toko yang belum menyalakan Beli tanpa akun.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat).
 
 ## Fakta yang dipegang naskah
@@ -15,8 +17,7 @@ dan tampilan toko contoh tanpa login, dicek 23 Des 2026.
 - Bukti transfer wajib dilampirkan sebelum **Kirim Pesanan** bisa diklik.
 - Hasilnya kode `PU-…` dan link status. Status: Menunggu konfirmasi toko › Pesanan dikonfirmasi / Dikemas › Dikirim (resi).
 - Tidak ada menu Cek Pesanan di toko, jadi menyimpan link itu penting.
-- **Order via WhatsApp** di halaman produk punya saklar sendiri (`guest_wa_order_enabled`).
-- Tidak dibahas: produk PO tanpa akun (saklar terpisah, bayar penuh tanpa DP), nomor yang sudah punya akun (diminta
+- Tidak dibahas: **Order via WhatsApp** (saklar sendiri, `guest_wa_order_enabled`), produk PO tanpa akun (saklar terpisah, bayar penuh tanpa DP), nomor yang sudah punya akun (diminta
   Masuk), catatan per varian (tidak ikut terkirim), bundling (wajib masuk).
 
 ## Rencana rekam
