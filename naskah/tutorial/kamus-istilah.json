@@ -356,7 +356,14 @@
     {
       "istilah": "Daftar Mitra",
       "tempat": "banner di Akun Saya (di layar: Daftar Mitra / Reseller)"
-    }
+    },
+    { "istilah": "Ready", "tempat": "tab halaman pencarian" },
+    { "istilah": "Ukuran", "tempat": "saringan halaman pencarian" },
+    { "istilah": "Ukuran 10", "tempat": "saringan terpilih di halaman pencarian" },
+    { "istilah": "Paling Relevan", "tempat": "tombol urutan halaman pencarian" },
+    { "istilah": "Terbaru", "tempat": "pilihan urutan halaman pencarian" },
+    { "istilah": "Disimpan", "tempat": "tombol Simpan di halaman produk sesudah diklik" },
+    { "istilah": "Produk Disimpan", "tempat": "menu Akun Saya" }
   ],
   "kosakata": [
     "tagihan",
