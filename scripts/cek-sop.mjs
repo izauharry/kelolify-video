@@ -258,6 +258,12 @@ if (id >= "09") {
   }
 }
 
+// 4m. Rekaman tanpa penanda warna membuat merah toko tampil jingga di render (ep12, sesudah video disusun ulang lewat rawvideo).
+if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
+  const warna = execFileSync("ffprobe", ["-v", "error", "-select_streams", "v", "-show_entries", "stream=color_space", "-of", "csv=p=0", `public/${nas.rekaman}.mp4`]).toString().trim();
+  if (!warna || warna.startsWith("unknown")) GAGAL("rekaman tanpa penanda warna (color_space): warna bergeser. Tambahkan -bsf:v h264_metadata=matrix_coefficients=5:video_full_range_flag=0");
+}
+
 // 4l. Kotak tidak boleh tampil sebelum layar yang ditunjuknya siap (ep12 23 Des, "animasi terlambat": kotak sudah menyala saat labelnya
 // belum berganti atau halamannya masih bergulir). Isi kotak saat ditunjuk dibandingkan dengan isinya saat kotak mulai tampil.
 if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {

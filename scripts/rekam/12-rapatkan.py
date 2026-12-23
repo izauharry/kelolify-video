@@ -103,7 +103,8 @@ sumber = np.maximum.accumulate(sumber)
 W, H = map(int, subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f'{A}/{N}.mp4']).decode().strip().split(',')[:2])
 O = f'public/rekaman/{N}.mp4'
 masuk = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', f'{A}/{N}.mp4', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-'], stdout=subprocess.PIPE)
-keluar = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', O], stdin=subprocess.PIPE)
+keluar = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p',
+                           '-bsf:v', 'h264_metadata=matrix_coefficients=5:video_full_range_flag=0', O], stdin=subprocess.PIPE)
 j = -1; b = None
 for s in sumber:
     while j < s: b = masuk.stdout.read(W * H * 3 // 2); j += 1
