@@ -254,3 +254,7 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   satu kartu di tiap menu, lalu jelaskan label di kartunya, isi halaman detailnya, dan guna tiap tombol utamanya.
 - **Rekam sebagai admin di contoh.kelolify.com, hanya melihat.** Jangan menekan ACC, Setujui, Tolak, Hapus, Arsipkan, atau Simpan; tombol itu
   hanya disorot. Nama data uji berawalan "UJI …" dan nomor HP diganti nama fiktif di layar rekaman, lalu dicek dengan OCR (pola 5v).
+- **Suara episode panjang (>60 kalimat) lewat list node** (24 Des 2026, A01 169 kalimat): isi `creative_add_flow_list_node` maks 20 kalimat per
+  list (53 ditolak 429 "too many content generations queued"), sambungkan ke satu node tts mode `each`, jalankan satu node per ±28 dtk. Jangan
+  baca hasilnya lewat `creative_get_flow_run_status` (±3 rb token per kalimat): ambil mp3-nya dari `GET /v1/history` +
+  `/v1/history/<id>/audio` (kunci dummy, `dialogue[0].text` = prompt). Pangkas hening, lalu cocokkan ucapan tiap bab dengan speech-to-text.
