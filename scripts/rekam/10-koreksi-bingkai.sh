@@ -19,7 +19,7 @@ mv "$R.baru.mp4" "$R"
 # Kotak sorot tampil 1 dtk sebelum `t`: digeser supaya tidak muncul di layar sebelumnya (jarak ke klik >= 1,35 dtk).
 node -e '
 const f="public/rekaman/10-cari-dan-simpan-produk.json",fs=require("fs"),d=JSON.parse(fs.readFileSync(f));
-if(!d.dipaskan){const K={"Pre-Order dan Ready":[8,445,374,187],"Klik produknya":[12,270,181,130]}; // kotak = foto kedua kartu; nama dan harga produk
+if(!d.dipaskan){const K={"Pre-Order dan Ready":[8,445,374,187],"Produk yang disimpan":[8,86,374,318],"Klik produknya":[8,408,187,318]}; // Pre-Order dan Ready = foto kedua kartu; Produk Disimpan = kartu utuh (SOP 5j)
 let klik=0;for(const k of d.ketukan){if(!k.sorot){klik=k.t;continue}const b=K[k.label];if(b)[k.x,k.y,k.w,k.h]=b;const akhir=k.t+k.lama;k.t=Math.max(k.t,klik+1.35);k.lama=Math.round(Math.max(akhir-k.t,0.8)*1000)/1000}
 // Satu kotak pada satu waktu (SOP 5t): Kategori lalu Merek, tidak tumpang tindih.
 const P={"Produk yang punya ukuran 10":[46.357,1.9],"Kategori":[49.6,0.1],"Merek":[51,0.7]};for(const k of d.ketukan)if(P[k.label])[k.t,k.lama]=P[k.label];
