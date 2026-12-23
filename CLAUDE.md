@@ -48,6 +48,8 @@ lewat percakapan/berkas project.
   **SOP episode MENGIKAT** (pemilik 18 Des 2026): baca `.claude/skills/buat-episode/SKILL.md` (terutama §7b daftar
   cek revisi) SEBELUM naskah/narasi/rekam/render; `node scripts/cek-sop.mjs <id>` wajib 0 GAGAL sebelum pratinjau
   atau render; laporkan hasil tiap butir §7b ke pemilik. Revisi baru pemilik masuk §7b + cek-sop.mjs saat itu juga.
+  **Serial tutorial admin** (pemilik 24 Des 2026): id `A01-…`, `"seri": "admin"`, sapaan **Anda**, layar HP 9:16, durasi boleh di atas
+  5 menit, hasil di `out/tutorial-admin/`; bedanya di skill `buat-episode` §9.
   Penutup tutorial **sengaja memperlihatkan Kelolify** (putusan pemilik 17 Des 2026: pembeli toko penyewa perlu
   kenal Kelolify); tidak ada versi bermerek penyewa.
 - **Hook di 3 detik pertama**, ≤ 6 kata, berupa masalah yang dikenali pemilik toko dari mejanya sendiri

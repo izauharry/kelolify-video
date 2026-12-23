@@ -10,6 +10,7 @@
  *   <id>-sampul.png        sampul 1080 × 1920
  *   <id>-caption.txt       teks unggahan WhatsApp/Instagram
  *   qa/                    bahan qa-visual (laporan + lembar kontak)
+ * Serial ADMIN (id `A01-…`): keluar di out/tutorial-admin/<id>/ (pemilik 24 Des 2026: folder sendiri).
  * Container cloud: set REMOTION_BROWSER_EXECUTABLE (lihat skill qa-visual).
  */
 import { execFileSync } from "node:child_process";
@@ -17,7 +18,7 @@ import { mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync
 
 const pilih = process.argv[2];
 const semua = readdirSync("naskah/tutorial")
-  .filter((f) => /^\d{2}-.+\.json$/.test(f))
+  .filter((f) => /^A?\d{2}-.+\.json$/.test(f))
   .map((f) => JSON.parse(readFileSync(`naskah/tutorial/${f}`, "utf8")));
 const daftar = pilih ? semua.filter((e) => e.id === pilih) : semua.filter((e) => e.status === "disetujui");
 if (!daftar.length) {
@@ -44,7 +45,7 @@ const captionUnggahan = (ep) =>
   ].join("\n");
 
 for (const ep of daftar) {
-  const folder = `out/tutorial/${ep.id}`;
+  const folder = `out/${ep.seri === "admin" ? "tutorial-admin" : "tutorial"}/${ep.id}`;
   mkdirSync(folder, { recursive: true });
   jalankan("node", ["scripts/cek-naskah.mjs", `naskah/tutorial/${ep.id}.json`, "--rekaman"]);
   // Gerbang SOP (pemilik 18 Des 2026): GAGAL = berhenti, jangan render.

@@ -8,6 +8,8 @@ export type DataEpisode = {
   id: string;
   /** "draf" sampai pemilik menyetujui naskahnya. Narasi ElevenLabs hanya dibuat bila "disetujui". */
   status: "draf" | "disetujui";
+  /** "admin" = serial tutorial admin toko (sapaan Anda, keluar di out/tutorial-admin/). Kosong = serial pembeli. */
+  seri?: "admin";
   catatan?: string;
   label: string;
   judul: string;
