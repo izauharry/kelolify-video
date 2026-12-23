@@ -174,6 +174,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    setiap klik, tutup skeleton/isian kosong/"Memeriksa harga"/keranjang kosong lewat `05-koreksi-bingkai.sh`.
    Ep8: kilat magenta perlu titik bergerak + 2,5 dtk (halaman diam tidak direkam); ukur jarak efek klik di video dan isi
    `MENDAHULUI`. Layar WhatsApp/m-Banking/galeri = lapisan `#lapis` di atas halaman, jadi isian toko tidak hilang.
+   Pergantian layar (pemilik 23 Des, "rapihkan"): (a) isi yang baru muncul sesudah klik langsung terlihat tanpa menunggu
+   kamera, jadi pesan chat terkirim ditaruh tepat di atas isian, bukan di atas layar; (b) kotak dan subtitle lama hilang
+   dulu, baru status/halaman berikutnya muncul (tahan bingkai lama ±0,3–0,7 dtk); (c) kamera sudah di elemen yang disebut
+   saat halaman baru terbuka. Potret 10 bingkai/dtk di tiap pergantian SEBELUM pratinjau dikirim.
    Jam di layar = zona waktu browser: `newContext` wajib `timezoneId: "Asia/Jakarta"` (cek-sop). Kartu judul dilihat di
    pratinjau: teks tidak boleh melewati zona aman kanan (sorotan di atas 17 huruf otomatis dikecilkan).
 5m. **Promosi produk = Katalog Saya, bukan Bagikan ke WA** (pemilik 23 Des 2026): link Bagikan ke WA mengarah ke website toko,

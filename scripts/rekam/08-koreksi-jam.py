@@ -4,13 +4,16 @@ sama (08-jam/). Rekam ulang memakai timezoneId Asia/Jakarta, jadi skrip ini tida
 Pakai: python3 scripts/rekam/08-koreksi-jam.py masuk.mp4 keluar.mp4   (butuh opencv-python-headless)"""
 import subprocess, sys
 import cv2, numpy as np
-W, H, AWAL, AKHIR = 780, 1688, 52 * 30, 110 * 30
+W, H, AWAL, AKHIR = 780, 1688, 52 * 30, 115 * 30
 def baca(f): return cv2.imread(f"scripts/rekam/08-jam/{f}.png")[26:54].astype(np.float32)
 lama, baru = baca("lama"), baca("baru")
 tinta = np.where((lama.min(2) < 200).any(0))[0]
 kiri = tinta[0]
 lama, baru = lama[:, kiri - 2:kiri + 142], baru[:, kiri - 2:kiri + 142]
 cari = lama[:, :130].mean(2).astype(np.uint8)  # "pukul 13.06."
+# Chat "Rina (kamu)": pesan terkirim dipindah ke atas isian, seperti WhatsApp. Dulu di atas layar, jadi sesudah klik Kirim
+# chat tampak kosong ±0,9 dtk sampai kamera naik (pemilik 23 Des, "rapihkan"). Bingkai 3256–3446, turun 816 px.
+CHAT, TURUN = range(3256, 3447), 816
 def kode(*a): return subprocess.Popen(["ffmpeg", "-v", "error", "-y", *a[0]], stdin=a[1], stdout=a[2])
 masuk = kode(["-i", sys.argv[1], "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], None, subprocess.PIPE)
 keluar = kode(["-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-c:v", "libx264", "-preset",
@@ -33,6 +36,9 @@ while True:
             g[y:y + 28, x:x + 144] = np.clip(a * (1 - tutup) + (latar - (255 - baru) * k) * tutup, 0, 255).astype(np.uint8)
             kena.append((n, x, y, round(s, 2), round(k, 2)))
         elif s > 0.6: print("ragu", n, x + 200, y, round(s, 2))
+        if n in CHAT:
+            pesan = g[376:724, 110:770].copy(); g[376:724, 110:770] = g[800:1148, 110:770]
+            g[376 + TURUN:724 + TURUN, 110:770] = pesan
         data = g.tobytes()
     keluar.stdin.write(data); n += 1
 keluar.stdin.close(); keluar.wait()
