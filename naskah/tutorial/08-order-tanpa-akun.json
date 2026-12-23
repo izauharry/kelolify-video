@@ -1,7 +1,7 @@
 {
   "id": "08-order-tanpa-akun",
   "status": "disetujui",
-  "catatan": "Episode 8 serial tutorial pembeli: cara order ready stock tanpa akun, dikirim toko langsung ke pembeli umum, sampai cek status dan resi. Diminta pemilik 23 Des 2026. Waktu kalimat masih perkiraan sebelum rekaman. Fakta dan rencana rekam: naskah/T08-order-tanpa-akun.md.",
+  "catatan": "Episode 8 serial tutorial pembeli: cara order ready stock tanpa akun, dikirim toko langsung ke pembeli umum, sampai cek status dan resi. Diminta pemilik 23 Des 2026. Waktu kalimat dari rekaman 23 Des. Fakta dan rencana rekam: naskah/T08-order-tanpa-akun.md.",
   "label": "Tutorial belanja · Episode 8",
   "judul": "Cara order, nggak perlu daftar",
   "sorotJudul": "nggak perlu daftar",
@@ -9,285 +9,285 @@
   "rekaman": "rekaman/08-order-tanpa-akun",
   "potong": {
     "mulai": 0,
-    "selesai": 141.69
+    "selesai": 142.1
   },
   "langkah": [
     {
       "nomor": 1,
       "judul": "Pilih produk ready stock",
-      "mulai": 0.65
+      "mulai": 0.698
     },
     {
       "nomor": 2,
       "judul": "Klik Beli tanpa akun",
-      "mulai": 25.14
+      "mulai": 25.264
     },
     {
       "nomor": 3,
       "judul": "Isi Data Kirim",
-      "mulai": 29.85
+      "mulai": 29.954
     },
     {
       "nomor": 4,
       "judul": "Cek Ringkasan",
-      "mulai": 54.44
+      "mulai": 54.481
     },
     {
       "nomor": 5,
       "judul": "Transfer dan Kirim Pesanan",
-      "mulai": 69.5
+      "mulai": 69.565
     },
     {
       "nomor": 6,
       "judul": "Simpan link pesanan",
-      "mulai": 95.84
+      "mulai": 95.877
     },
     {
       "nomor": 7,
       "judul": "Cek status pesanan",
-      "mulai": 112.45
+      "mulai": 112.489
     }
   ],
   "kalimat": [
     {
       "teks": "Halo! Mau order tapi masih bingung caranya? Yuk, ikuti video ini.",
-      "mulai": 0.65,
-      "selesai": 5.68,
+      "mulai": 0.698,
+      "selesai": 5.781,
       "narasi": "suara/tutorial/08-order-tanpa-akun/01.mp3",
       "narasiDari": "[cheerfully] Halo! Mau order tapi masih bingung caranya? Yuk, ikuti video ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Cukup dari HP, dan kamu nggak perlu daftar dulu.",
-      "mulai": 5.83,
-      "selesai": 9.74,
+      "mulai": 5.868,
+      "selesai": 9.827,
       "narasi": "suara/tutorial/08-order-tanpa-akun/02.mp3",
       "narasiDari": "[friendly] Cukup dari hapé, dan kamu nggak perlu daftar dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Buka link toko dari admin, lalu klik Ready Stock.",
-      "mulai": 9.89,
-      "selesai": 13.41,
+      "mulai": 9.948,
+      "selesai": 13.516,
       "sorot": "Ready Stock",
       "narasi": "suara/tutorial/08-order-tanpa-akun/03.mp3",
       "narasiDari": "[friendly] Buka link toko dari admin, lalu klik redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih produk yang kamu mau. Contohnya, Syahreena Homedress.",
-      "mulai": 13.56,
-      "selesai": 17.73,
+      "mulai": 13.649,
+      "selesai": 17.87,
       "narasi": "suara/tutorial/08-order-tanpa-akun/04.mp3",
       "narasiDari": "[friendly] Pilih produk yang kamu mau. Contohnya, Syahreena Homedress. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih warna dan ukurannya, lalu atur jumlahnya.",
-      "mulai": 17.88,
-      "selesai": 21.71,
+      "mulai": 17.97,
+      "selesai": 21.851,
       "narasi": "suara/tutorial/08-order-tanpa-akun/05.mp3",
       "narasiDari": "[friendly] Pilih warna dan ukurannya, lalu atur jumlahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau sudah pas, klik Tambah ke Keranjang.",
-      "mulai": 21.86,
-      "selesai": 24.99,
+      "mulai": 21.951,
+      "selesai": 25.127,
       "sorot": "Tambah ke Keranjang",
       "narasi": "suara/tutorial/08-order-tanpa-akun/06.mp3",
       "narasiDari": "[friendly] Kalau sudah pas, klik Tambah ke Keranjang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Produknya sudah masuk keranjang. Sekarang, klik Beli tanpa akun.",
-      "mulai": 25.14,
-      "selesai": 29.7,
+      "mulai": 25.264,
+      "selesai": 29.876,
       "sorot": "Beli tanpa akun",
       "narasi": "suara/tutorial/08-order-tanpa-akun/07.mp3",
       "narasiDari": "[cheerfully] Produknya sudah masuk keranjang. Sekarang, klik Beli tanpa akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Isi data kirimnya, mulai dari nama dan nomor WhatsApp.",
-      "mulai": 29.85,
-      "selesai": 33.6,
+      "mulai": 29.954,
+      "selesai": 33.757,
       "narasi": "suara/tutorial/08-order-tanpa-akun/08.mp3",
       "narasiDari": "[friendly] Isi data kirimnya, mulai dari nama dan nomor WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pakai nomor yang aktif, ya. Nanti dipakai buat cek pesanan.",
-      "mulai": 33.75,
-      "selesai": 37.92,
+      "mulai": 33.857,
+      "selesai": 38.078,
       "narasi": "suara/tutorial/08-order-tanpa-akun/09.mp3",
       "narasiDari": "[warmly] Pakai nomor yang aktif, ya. Nanti dipakai buat cek pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Ketik nama kecamatanmu, lalu pilih dari daftar yang muncul.",
-      "mulai": 38.07,
-      "selesai": 42.24,
+      "mulai": 38.182,
+      "selesai": 42.403,
       "narasi": "suara/tutorial/08-order-tanpa-akun/10.mp3",
       "narasiDari": "[friendly] Ketik nama kecamatanmu, lalu pilih dari daftar yang muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tulis alamat lengkapnya. Tambahkan patokan, biar kurirnya nggak nyasar.",
-      "mulai": 42.39,
-      "selesai": 47.11,
+      "mulai": 42.479,
+      "selesai": 47.248,
       "narasi": "suara/tutorial/08-order-tanpa-akun/11.mp3",
       "narasiDari": "[friendly] Tulis alamat lengkapnya. Tambahkan patokan, biar kurirnya nggak nyasar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Di bawahnya langsung muncul ongkir tiap kurir. Pilih salah satu.",
-      "mulai": 47.26,
-      "selesai": 51.43,
+      "mulai": 47.324,
+      "selesai": 51.545,
       "narasi": "suara/tutorial/08-order-tanpa-akun/12.mp3",
       "narasiDari": "[friendly] Di bawahnya langsung muncul ongkir tiap kurir. Pilih salah satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Semua sudah terisi? Klik Lanjut.",
-      "mulai": 51.58,
-      "selesai": 54.29,
+      "mulai": 51.647,
+      "selesai": 54.405,
       "sorot": "Lanjut",
       "narasi": "suara/tutorial/08-order-tanpa-akun/13.mp3",
       "narasiDari": "[cheerfully] Semua sudah terisi? Klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sebelum bayar, cek dulu alamat, barang, dan totalnya.",
-      "mulai": 54.44,
-      "selesai": 59.08,
+      "mulai": 54.481,
+      "selesai": 59.172,
       "narasi": "suara/tutorial/08-order-tanpa-akun/14.mp3",
       "narasiDari": "[warmly] Sebelum bayar, cek dulu alamat, barang, dan totalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Totalnya sudah sama ongkir, jadi cukup transfer sekali.",
-      "mulai": 59.23,
-      "selesai": 63.22,
+      "mulai": 59.266,
+      "selesai": 63.304,
       "narasi": "suara/tutorial/08-order-tanpa-akun/15.mp3",
       "narasiDari": "[friendly] Totalnya sudah sama ongkir, jadi cukup transfer sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Alamatnya salah? Klik Ubah.",
-      "mulai": 63.37,
-      "selesai": 65.92,
+      "mulai": 63.408,
+      "selesai": 66.009,
       "sorot": "Ubah",
       "narasi": "suara/tutorial/08-order-tanpa-akun/16.mp3",
       "narasiDari": "[friendly] Alamatnya salah? Klik Ubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau sudah benar, klik Lanjut ke Pembayaran.",
-      "mulai": 66.07,
-      "selesai": 69.35,
+      "mulai": 66.109,
+      "selesai": 69.441,
       "sorot": "Lanjut ke Pembayaran",
       "narasi": "suara/tutorial/08-order-tanpa-akun/17.mp3",
       "narasiDari": "[friendly] Kalau sudah benar, klik Lanjut ke Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Harga dan ongkirnya berlaku satu jam, jadi langsung transfer, ya.",
-      "mulai": 69.5,
-      "selesai": 74.07,
+      "mulai": 69.565,
+      "selesai": 74.177,
       "narasi": "suara/tutorial/08-order-tanpa-akun/18.mp3",
       "narasiDari": "[warmly] Harga dan ongkirnya berlaku satu jam, jadi langsung transfer, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Transfernya harus pas. Klik Salin Nominal biar nggak salah ketik.",
-      "mulai": 74.22,
-      "selesai": 78.62,
+      "mulai": 74.279,
+      "selesai": 78.735,
       "sorot": "Salin Nominal",
       "narasi": "suara/tutorial/08-order-tanpa-akun/19.mp3",
       "narasiDari": "[friendly] Transfernya harus pas. Klik Salin Nominal biar nggak salah ketik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih rekeningnya, lalu klik Salin Nomor Rekening.",
-      "mulai": 78.77,
-      "selesai": 82.37,
+      "mulai": 78.832,
+      "selesai": 82.478,
       "sorot": "Salin Nomor Rekening",
       "narasi": "suara/tutorial/08-order-tanpa-akun/20.mp3",
       "narasiDari": "[friendly] Pilih rekeningnya, lalu klik Salin Nomor Rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Transfer lewat m-Banking seperti biasa, lalu screenshot buktinya.",
-      "mulai": 82.52,
-      "selesai": 86.92,
+      "mulai": 82.574,
+      "selesai": 87.03,
       "narasi": "suara/tutorial/08-order-tanpa-akun/21.mp3",
       "narasiDari": "[friendly] Transfer lewat em-banking seperti biasa, lalu screenshot buktinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Balik lagi ke toko, lalu klik Pilih Foto atau PDF.",
-      "mulai": 87.07,
-      "selesai": 92.03,
+      "mulai": 87.141,
+      "selesai": 92.145,
       "sorot": "Pilih Foto atau PDF",
       "narasi": "suara/tutorial/08-order-tanpa-akun/22.mp3",
       "narasiDari": "[friendly] Balik lagi ke toko, lalu klik Pilih Foto atau pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih foto buktinya, terus klik Kirim Pesanan.",
-      "mulai": 92.18,
-      "selesai": 95.69,
+      "mulai": 92.237,
+      "selesai": 95.805,
       "sorot": "Kirim Pesanan",
       "narasi": "suara/tutorial/08-order-tanpa-akun/23.mp3",
       "narasiDari": "[friendly] Pilih foto buktinya, terus klik Kirim Pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Beres, pesananmu sudah masuk! Ini kodenya, catat dulu, ya.",
-      "mulai": 95.84,
-      "selesai": 100.56,
+      "mulai": 95.877,
+      "selesai": 100.646,
       "narasi": "suara/tutorial/08-order-tanpa-akun/24.mp3",
       "narasiDari": "[cheerfully] Beres, pesananmu sudah masuk! Ini kodenya, catat dulu, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Jangan ditutup dulu. Link ini buat cek pesananmu nanti.",
-      "mulai": 100.71,
-      "selesai": 104.96,
+      "mulai": 100.746,
+      "selesai": 105.045,
       "narasi": "suara/tutorial/08-order-tanpa-akun/25.mp3",
       "narasiDari": "[friendly] Jangan ditutup dulu. Link ini buat cek pesananmu nanti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Kirim ke WhatsApp Saya, lalu kirim pesannya.",
-      "mulai": 105.11,
-      "selesai": 108.71,
+      "mulai": 105.161,
+      "selesai": 108.807,
       "sorot": "Kirim ke WhatsApp Saya",
       "narasi": "suara/tutorial/08-order-tanpa-akun/26.mp3",
       "narasiDari": "[friendly] Klik Kirim ke WhatsApp Saya, lalu kirim pesannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Link-nya jadi tersimpan di chat WhatsApp kamu sendiri.",
-      "mulai": 108.86,
-      "selesai": 112.3,
+      "mulai": 108.903,
+      "selesai": 112.392,
       "narasi": "suara/tutorial/08-order-tanpa-akun/27.mp3",
       "narasiDari": "[friendly] Link-nya jadi tersimpan di chat WhatsApp kamu sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Besoknya mau cek pesanan? Buka link itu dari WhatsApp.",
-      "mulai": 112.45,
-      "selesai": 116.2,
+      "mulai": 112.489,
+      "selesai": 116.292,
       "narasi": "suara/tutorial/08-order-tanpa-akun/28.mp3",
       "narasiDari": "[cheerfully] Besoknya mau cek pesanan? Buka link itu dari WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Awalnya Menunggu konfirmasi toko, artinya admin masih cek transfermu.",
-      "mulai": 116.35,
-      "selesai": 121.54,
+      "mulai": 116.377,
+      "selesai": 121.616,
       "narasi": "suara/tutorial/08-order-tanpa-akun/29.mp3",
       "narasiDari": "[friendly] Awalnya Menunggu konfirmasi toko, artinya admin masih cek transfermu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Lalu berubah jadi Dikemas, artinya transfermu sudah diterima.",
-      "mulai": 121.69,
-      "selesai": 126.33,
+      "mulai": 122.027,
+      "selesai": 126.718,
       "narasi": "suara/tutorial/08-order-tanpa-akun/30.mp3",
       "narasiDari": "[friendly] Lalu berubah jadi Dikemas, artinya transfermu sudah diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Setelah dikirim, nomor resinya muncul di sini.",
-      "mulai": 126.48,
-      "selesai": 129.84,
+      "mulai": 127.129,
+      "selesai": 130.54,
       "narasi": "suara/tutorial/08-order-tanpa-akun/31.mp3",
       "narasiDari": "[friendly] Setelah dikirim, nomor resinya muncul di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Link-nya hilang? Chat admin tokonya, sebutkan kode yang tadi dicatat.",
-      "mulai": 129.99,
-      "selesai": 134.87,
+      "mulai": 130.643,
+      "selesai": 135.569,
       "narasi": "suara/tutorial/08-order-tanpa-akun/32.mp3",
       "narasiDari": "[warmly] Link-nya hilang? Chat admin tokonya, sebutkan kode yang tadi dicatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Itu saja caranya. Pilih, isi alamat, lalu transfer. Selamat belanja!",
-      "mulai": 135.02,
-      "selesai": 140.94,
+      "mulai": 135.665,
+      "selesai": 141.636,
       "narasi": "suara/tutorial/08-order-tanpa-akun/33.mp3",
       "narasiDari": "[cheerfully] Itu saja caranya. Pilih, isi alamat, lalu transfer. Selamat belanja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     }

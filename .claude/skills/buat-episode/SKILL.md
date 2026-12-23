@@ -172,6 +172,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    waktu kata ElevenLabs (`05-waktu-kata.json`), layar memuat dibuang dari jam video (`muat`), jam disamakan lewat kilat
    magenta; `hapus-jeda`/`rapatkan-narasi`/`geser-klik` tidak perlu. Sesudah `--gabung`: potret tiap 2 bingkai sesudah
    setiap klik, tutup skeleton/isian kosong/"Memeriksa harga"/keranjang kosong lewat `05-koreksi-bingkai.sh`.
+   Ep8: kilat magenta perlu titik bergerak + 2,5 dtk (halaman diam tidak direkam); ukur jarak efek klik di video dan isi
+   `MENDAHULUI`. Layar WhatsApp/m-Banking/galeri = lapisan `#lapis` di atas halaman, jadi isian toko tidak hilang.
 5m. **Promosi produk = Katalog Saya, bukan Bagikan ke WA** (pemilik 23 Des 2026): link Bagikan ke WA mengarah ke website toko,
    link Katalog Saya ke website reseller sendiri. Episode untuk reseller tidak mengajarkan tombol Bagikan ke WA.
 5n. **Ucapan HP = "hapé"** (pilihan pemilik 23 Des 2026 dari 4 contoh): teks TTS "hapénya", "nomor hapé"; subtitle tetap HP. cek-sop

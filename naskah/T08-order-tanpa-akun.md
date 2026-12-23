@@ -1,6 +1,6 @@
 # T08 · Order tanpa akun (serial tutorial pembeli)
 
-- **Status:** narasi disetujui pemilik 23 Des 2026 18.40 WIB; suara menunggu ACC. Data episode: `naskah/tutorial/08-order-tanpa-akun.json`.
+- **Status:** narasi disetujui pemilik 23 Des 2026 18.40 WIB, pembuka B 18.47 WIB; direkam 19.05–19.12 WIB; pratinjau menunggu OK. Data episode: `naskah/tutorial/08-order-tanpa-akun.json`.
 - **Diminta pemilik 23 Des 2026:** order tanpa akun / tanpa login untuk pembeli umum. Nomor 8 karena 7 dipakai
   episode alamat utama dan dropship.
 - **Sudut pandang (pemilik 23 Des 2026):** video dikirim toko langsung ke pembeli umum, jadi langsung cara order. Tidak
@@ -20,10 +20,9 @@ dan tampilan toko contoh tanpa login, dicek 23 Des 2026.
 - Tidak dibahas: **Order via WhatsApp** (saklar sendiri, `guest_wa_order_enabled`), produk PO tanpa akun (saklar terpisah, bayar penuh tanpa DP), nomor yang sudah punya akun (diminta
   Masuk), catatan per varian (tidak ikut terkirim), bundling (wajib masuk).
 
-## Rencana rekam
-- Hanya `contoh.kelolify.com`, tanpa login. Saklar tanpa akun di toko contoh sedang mati: dinyalakan lewat layar admin
-  sesudah pemilik setuju, dikembalikan mati sesudah rekaman selesai.
-- Syahreena Homedress, Motif 2, ukuran L, 1 pcs (Rp110.000, stok 5 pcs saat dicek). Pembeli fiktif Rina Marlina.
-- Admin toko contoh mengonfirmasi pesanan dan mengisi resi fiktif di luar kamera, lalu link status direkam ulang.
-- Layar WhatsApp dan m-Banking digambar sendiri tanpa logo. Bukti = gambar "CONTOH bukti transfer".
-- Istilah baru masuk `kamus-istilah.json` sesudah terlihat di layar toko contoh.
+## Rekaman (23 Des 2026)
+- `scripts/rekam/08-order-tanpa-akun.cjs` bagian 1–3, `--gabung`, lalu `08-koreksi-bingkai.sh`. Hanya `contoh.kelolify.com`, tanpa login.
+- Saklar "Izinkan pesan tanpa akun" dinyalakan sebelum rekam dan sudah dimatikan lagi sesudahnya. Rekam ulang = nyalakan dulu.
+- Pesanan PU-26MFMN (tagihan #30488): Syahreena Homedress Motif 7 / XL 2 pcs + J&T EZ = Rp252.000. Pembeli fiktif Rina
+  Marlina 089900001288. Dikonfirmasi admin dan diberi resi contoh JX1234567890 di luar kamera.
+- Layar WhatsApp, m-Banking, dan galeri digambar sendiri tanpa logo; bukti bertulisan "CONTOH bukti transfer".
