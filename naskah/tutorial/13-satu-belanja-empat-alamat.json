@@ -1,0 +1,452 @@
+{
+  "id": "13-satu-belanja-empat-alamat",
+  "status": "draf",
+  "catatan": "Episode 13: simulasi order rumit, satu kali belanja dikirim ke empat alamat dan dibayar sekali. Diminta pemilik 23 Des 2026; versi dua alamat disetujui, lalu diminta dibuat lebih rumit. Waktu masih perkiraan (huruf : 14,5). Fakta dan rencana rekam: naskah/T13-satu-belanja-empat-alamat.md.",
+  "label": "Tutorial belanja · Episode 13",
+  "judul": "Satu belanja, empat alamat",
+  "sorotJudul": "empat alamat",
+  "ilustrasi": null,
+  "rekaman": "rekaman/13-satu-belanja-empat-alamat",
+  "potong": {
+    "mulai": 0,
+    "selesai": 257.201
+  },
+  "salam": "Selamat jualan!",
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Bagi dulu barangnya",
+      "mulai": 0.7
+    },
+    {
+      "nomor": 2,
+      "judul": "Buat Tagihan + Kirim ke rumah",
+      "mulai": 38.608
+    },
+    {
+      "nomor": 3,
+      "judul": "Kirim sebagai dropship ke Bu Sinta",
+      "mulai": 83.772
+    },
+    {
+      "nomor": 4,
+      "judul": "Punya Resi Sendiri? Klik Request Kirim",
+      "mulai": 123.826
+    },
+    {
+      "nomor": 5,
+      "judul": "Tagihan sudah ada? Atur Kirim Langsung",
+      "mulai": 159.941
+    },
+    {
+      "nomor": 6,
+      "judul": "Klik Bayar Semua di Tagihan",
+      "mulai": 193.728
+    },
+    {
+      "nomor": 7,
+      "judul": "Cek empat paket di Pengiriman",
+      "mulai": 226.068
+    }
+  ],
+  "kalimat": [
+    {
+      "teks": "Halo! Pernah order sekaligus, tapi barangnya mau dikirim ke banyak alamat?",
+      "mulai": 0.7,
+      "selesai": 5.803,
+      "narasiDari": "[cheerfully] Halo! Pernah order sekaligus, tapi barangnya mau dikirim ke banyak alamat? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kelihatannya ribet, padahal bayarnya cukup sekali. Yuk, kita coba.",
+      "mulai": 5.923,
+      "selesai": 10.475,
+      "narasiDari": "[friendly] Kelihatannya ribet, padahal bayarnya cukup sekali. Yuk, kita coba. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Misalnya, kamu baru saja order tiga homedress dan dua tunik army.",
+      "mulai": 10.595,
+      "selesai": 15.078,
+      "narasiDari": "[friendly] Misalnya, kamu baru saja order tiga homedress dan dua tunik army. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Dua homedress buat kamu sendiri, jadi dikirim ke rumah.",
+      "mulai": 15.198,
+      "selesai": 18.991,
+      "narasiDari": "[friendly] Dua homedress buat kamu sendiri, jadi dikirim ke rumah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Satu homedress dan dua tunik army pesanan pelangganmu, Bu Sinta.",
+      "mulai": 19.111,
+      "selesai": 23.525,
+      "narasiDari": "[friendly] Satu homedress dan dua tunik army pesanan pelangganmu, Bu Sinta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Di Keep juga masih ada scarf yang sudah lunas.",
+      "mulai": 23.645,
+      "selesai": 26.817,
+      "narasiDari": "[friendly] Di kip juga masih ada scarf yang sudah lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ada juga legging PO yang DP-nya sudah kamu bayar.",
+      "mulai": 26.937,
+      "selesai": 30.317,
+      "narasiDari": "[friendly] Ada juga legging P,O yang d.p.-nya sudah kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Leggingnya baru datang dua pcs, sisanya masih menyusul.",
+      "mulai": 30.437,
+      "selesai": 34.23,
+      "narasiDari": "[friendly] Leggingnya baru datang dua pis, sisanya masih menyusul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Scarf dan legging ini sekalian kita masukkan ke paket rumah.",
+      "mulai": 34.35,
+      "selesai": 38.488,
+      "narasiDari": "[friendly] Scarf dan legging ini sekalian kita masukkan ke paket rumah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kita mulai dari paket ke rumah. Centang homedress, legging, dan scarf.",
+      "mulai": 38.608,
+      "selesai": 43.435,
+      "narasiDari": "[friendly] Kita mulai dari paket ke rumah. Centang homedress, legging, dan scarf. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Tunik army jangan dicentang dulu, karena itu buat Bu Sinta.",
+      "mulai": 43.555,
+      "selesai": 47.624,
+      "narasiDari": "[friendly] Tunik army jangan dicentang dulu, karena itu buat Bu Sinta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lalu klik Buat Tagihan + Kirim Barang.",
+      "mulai": 47.744,
+      "selesai": 50.365,
+      "narasiDari": "[friendly] Lalu klik Buat Tagihan + Kirim Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Homedress-nya masih tiga. Klik tanda kurang, jadikan dua.",
+      "mulai": 50.485,
+      "selesai": 54.416,
+      "narasiDari": "[friendly] Homedress-nya masih tiga. Klik tanda kurang, jadikan dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Yang satu lagi tetap ada di Keep, nanti buat Bu Sinta.",
+      "mulai": 54.536,
+      "selesai": 58.26,
+      "narasiDari": "[friendly] Yang satu lagi tetap ada di kip, nanti buat Bu Sinta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Leggingnya dua saja, sesuai yang sudah datang.",
+      "mulai": 58.38,
+      "selesai": 61.552,
+      "narasiDari": "[friendly] Leggingnya dua saja, sesuai yang sudah datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Scarf-nya sudah lunas, jadi ikut dikirim tanpa ditagih lagi.",
+      "mulai": 61.672,
+      "selesai": 65.81,
+      "narasiDari": "[friendly] Scarf-nya sudah lunas, jadi ikut dikirim tanpa ditagih lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau jumlahnya sudah pas, klik Lanjut.",
+      "mulai": 65.93,
+      "selesai": 68.62,
+      "narasiDari": "[friendly] Kalau jumlahnya sudah pas, klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Alamat utamamu sudah terpilih. Tinggal pilih kurir, misalnya J&T EZ.",
+      "mulai": 68.74,
+      "selesai": 73.43,
+      "narasiDari": "[friendly] Alamat utamamu sudah terpilih. Tinggal pilih kurir, misalnya J&T EZ. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Lanjut, lalu cek barang dan ongkirnya.",
+      "mulai": 73.55,
+      "selesai": 76.515,
+      "narasiDari": "[friendly] Klik Lanjut, lalu cek barang dan ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lihat Kredit DP. DP legging tadi otomatis memotong tagihanmu.",
+      "mulai": 76.635,
+      "selesai": 80.842,
+      "narasiDari": "[friendly] Lihat Kredit d.p.. d.p. legging tadi otomatis memotong tagihanmu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sudah benar? Klik Buat Tagihan + Kirim.",
+      "mulai": 80.962,
+      "selesai": 83.652,
+      "narasiDari": "[friendly] Sudah benar? Klik Buat Tagihan + Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Tagihan paket rumah sudah jadi. Sekarang giliran paket Bu Sinta.",
+      "mulai": 83.772,
+      "selesai": 88.186,
+      "narasiDari": "[friendly] Tagihan paket rumah sudah jadi. Sekarang giliran paket Bu Sinta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Kembali ke pesanan.",
+      "mulai": 88.306,
+      "selesai": 90.006,
+      "narasiDari": "[friendly] Klik Kembali ke pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Centang homedress yang tadi, sekalian dua tunik army-nya.",
+      "mulai": 90.126,
+      "selesai": 94.057,
+      "narasiDari": "[friendly] Centang homedress yang tadi, sekalian dua tunik army-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik lagi Buat Tagihan + Kirim Barang.",
+      "mulai": 94.177,
+      "selesai": 96.797,
+      "narasiDari": "[friendly] Klik lagi Buat Tagihan + Kirim Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Lihat, homedress-nya tinggal satu yang bisa ditagih.",
+      "mulai": 96.917,
+      "selesai": 100.503,
+      "narasiDari": "[friendly] Lihat, homedress-nya tinggal satu yang bisa ditagih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Jumlahnya sudah pas, jadi langsung klik Lanjut.",
+      "mulai": 100.623,
+      "selesai": 103.865,
+      "narasiDari": "[friendly] Jumlahnya sudah pas, jadi langsung klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Nah, di sini alamatnya diganti. Klik Ganti Alamat, pilih Bu Sinta.",
+      "mulai": 103.985,
+      "selesai": 108.537,
+      "narasiDari": "[friendly] Nah, di sini alamatnya diganti. Klik Ganti Alamat, pilih Bu Sinta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Centang Kirim sebagai dropship, supaya nama tokomu yang tertulis di paket.",
+      "mulai": 108.657,
+      "selesai": 113.76,
+      "narasiDari": "[friendly] Centang Kirim sebagai dropship, supaya nama tokomu yang tertulis di paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Isi nama toko dan nomor HP kamu.",
+      "mulai": 113.88,
+      "selesai": 116.087,
+      "narasiDari": "[friendly] Isi nama toko dan nomor hapé kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih kurirnya. Pastikan alamatnya Bu Sinta, lalu klik Lanjut.",
+      "mulai": 116.207,
+      "selesai": 120.483,
+      "narasiDari": "[friendly] Pilih kurirnya. Pastikan alamatnya Bu Sinta, lalu klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau sudah benar, klik Buat Tagihan + Kirim.",
+      "mulai": 120.603,
+      "selesai": 123.706,
+      "narasiDari": "[friendly] Kalau sudah benar, klik Buat Tagihan + Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Paket ketiga buat Bu Wati. Dia pesan lima tunik biru.",
+      "mulai": 123.826,
+      "selesai": 127.481,
+      "narasiDari": "[friendly] Paket ketiga buat Bu Wati. Dia pesan lima tunik biru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Tuniknya sudah lunas, jadi nggak perlu dibuatkan tagihan lagi.",
+      "mulai": 127.601,
+      "selesai": 131.877,
+      "narasiDari": "[friendly] Tuniknya sudah lunas, jadi nggak perlu dibuatkan tagihan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Centang tuniknya, klik Request Kirim, lalu klik Lanjut.",
+      "mulai": 131.997,
+      "selesai": 135.79,
+      "narasiDari": "[friendly] Centang tuniknya, klik Request Kirim, lalu klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Ganti alamatnya ke Bu Wati, dan centang Kirim sebagai dropship.",
+      "mulai": 135.91,
+      "selesai": 140.255,
+      "narasiDari": "[friendly] Ganti alamatnya ke Bu Wati, dan centang Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Bu Wati sudah pesan kurir sendiri, ongkirnya juga sudah dia bayar.",
+      "mulai": 140.375,
+      "selesai": 144.927,
+      "narasiDari": "[friendly] Bu Wati sudah pesan kurir sendiri, ongkirnya juga sudah dia bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau begitu, klik Punya Resi Sendiri.",
+      "mulai": 145.047,
+      "selesai": 147.668,
+      "narasiDari": "[friendly] Kalau begitu, klik Punya Resi Sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih nama kurirnya, lalu tempel nomor resi dari Bu Wati.",
+      "mulai": 147.788,
+      "selesai": 151.719,
+      "narasiDari": "[friendly] Pilih nama kurirnya, lalu tempel nomor resi dari Bu Wati. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih Sudah saya bayar, supaya ongkirnya nggak ditagih lagi.",
+      "mulai": 151.839,
+      "selesai": 155.977,
+      "narasiDari": "[friendly] Pilih Sudah saya bayar, supaya ongkirnya nggak ditagih lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Lanjut, cek sekali lagi, lalu klik Kirim Request.",
+      "mulai": 156.097,
+      "selesai": 159.821,
+      "narasiDari": "[friendly] Klik Lanjut, cek sekali lagi, lalu klik Kirim Request. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Satu lagi. Kemarin kamu sudah buat tagihan buat tas Mbak Dewi.",
+      "mulai": 159.941,
+      "selesai": 164.217,
+      "narasiDari": "[friendly] Satu lagi. Kemarin kamu sudah buat tagihan buat tas Mbak Dewi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Waktu itu pilihnya Buat Tagihan Saja, jadi pengirimannya belum diatur.",
+      "mulai": 164.337,
+      "selesai": 169.164,
+      "narasiDari": "[friendly] Waktu itu pilihnya Buat Tagihan Saja, jadi pengirimannya belum diatur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sekarang tasnya mau dikirim sekalian. Nggak perlu bikin tagihan baru.",
+      "mulai": 169.284,
+      "selesai": 174.043,
+      "narasiDari": "[cheerfully] Sekarang tasnya mau dikirim sekalian. Nggak perlu bikin tagihan baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Di tagihan itu, klik Atur Kirim Langsung.",
+      "mulai": 174.163,
+      "selesai": 176.99,
+      "narasiDari": "[friendly] Di tagihan itu, klik Atur Kirim Langsung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih alamat Mbak Dewi, lalu centang Kirim sebagai dropship.",
+      "mulai": 177.11,
+      "selesai": 181.248,
+      "narasiDari": "[friendly] Pilih alamat Mbak Dewi, lalu centang Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih kurirnya juga. Ongkirnya langsung ditambahkan ke tagihan ini.",
+      "mulai": 181.368,
+      "selesai": 185.989,
+      "narasiDari": "[friendly] Pilih kurirnya juga. Ongkirnya langsung ditambahkan ke tagihan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Klik Simpan. Begitu tagihannya lunas, tasnya langsung disiapkan.",
+      "mulai": 186.109,
+      "selesai": 190.523,
+      "narasiDari": "[friendly] Klik Simpan. Begitu tagihannya lunas, tasnya langsung disiapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Aturnya sebelum tagihan ini kamu bayar, ya.",
+      "mulai": 190.643,
+      "selesai": 193.608,
+      "narasiDari": "[friendly] Aturnya sebelum tagihan ini kamu bayar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sekarang ada tiga tagihan: paket rumah, Bu Sinta, dan Mbak Dewi.",
+      "mulai": 193.728,
+      "selesai": 198.142,
+      "narasiDari": "[friendly] Sekarang ada tiga tagihan: paket rumah, Bu Sinta, dan Mbak Dewi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Admin cek dulu tagihannya. Setelah itu, baru bisa kamu bayar.",
+      "mulai": 198.262,
+      "selesai": 202.469,
+      "narasiDari": "[friendly] Admin cek dulu tagihannya. Setelah itu, baru bisa kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Nggak perlu bayar satu-satu. Klik Bayar Semua.",
+      "mulai": 202.589,
+      "selesai": 205.761,
+      "narasiDari": "[friendly] Nggak perlu bayar satu-satu. Klik Bayar Semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Totalnya sudah digabung, termasuk ongkir tiga paket tadi.",
+      "mulai": 205.881,
+      "selesai": 209.812,
+      "narasiDari": "[friendly] Totalnya sudah digabung, termasuk ongkir tiga paket tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Pilih rekening, lalu transfer sesuai nominal yang muncul.",
+      "mulai": 209.932,
+      "selesai": 213.863,
+      "narasiDari": "[friendly] Pilih rekening, lalu transfer sesuai nominal yang muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Di nominal itu sudah ada kode unik, jadi jangan dibulatkan, ya.",
+      "mulai": 213.983,
+      "selesai": 218.328,
+      "narasiDari": "[friendly] Di nominal itu sudah ada kode unik, jadi jangan dibulatkan, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Unggah buktinya, lalu klik Saya Sudah Transfer.",
+      "mulai": 218.448,
+      "selesai": 221.69,
+      "narasiDari": "[friendly] Unggah buktinya, lalu klik Saya Sudah Transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Setelah admin cek transfermu, tiga tagihan itu lunas bareng.",
+      "mulai": 221.81,
+      "selesai": 225.948,
+      "narasiDari": "[friendly] Setelah admin cek transfermu, tiga tagihan itu lunas bareng. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sekarang buka Keep, lalu klik Pengiriman.",
+      "mulai": 226.068,
+      "selesai": 228.895,
+      "narasiDari": "[friendly] Sekarang buka kip, lalu klik Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Paketnya ada empat: ke rumahmu, Bu Sinta, Bu Wati, dan Mbak Dewi.",
+      "mulai": 229.015,
+      "selesai": 233.498,
+      "narasiDari": "[friendly] Paketnya ada empat: ke rumahmu, Bu Sinta, Bu Wati, dan Mbak Dewi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Tiap paket punya nomor resi sendiri, jadi lacaknya juga masing-masing.",
+      "mulai": 233.618,
+      "selesai": 238.446,
+      "narasiDari": "[friendly] Tiap paket punya nomor resi sendiri, jadi lacaknya juga masing-masing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Salah pilih alamat? Kabari admin sebelum paketnya dikirim, ya.",
+      "mulai": 238.566,
+      "selesai": 242.841,
+      "narasiDari": "[friendly] Salah pilih alamat? Kabari admin sebelum paketnya dikirim, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sisa legging PO tadi masih aman di Keep, nunggu barangnya datang.",
+      "mulai": 242.961,
+      "selesai": 247.444,
+      "narasiDari": "[friendly] Sisa legging P,O tadi masih aman di kip, nunggu barangnya datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Jadi, kuncinya satu alamat satu paket. Bayarnya tetap sekali.",
+      "mulai": 247.564,
+      "selesai": 251.771,
+      "narasiDari": "[friendly] Jadi, kuncinya satu alamat satu paket. Bayarnya tetap sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Sekarang order buat banyak alamat jadi gampang, kan? Selamat jualan!",
+      "mulai": 251.891,
+      "selesai": 256.581,
+      "narasiDari": "[cheerfully] Sekarang order buat banyak alamat jadi gampang, kan? Selamat jualan! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    }
+  ],
+  "ringkasan": [
+    "Bagi barangnya per alamat",
+    "Satu alamat, satu paket",
+    "Tagihan lama? Atur Kirim Langsung",
+    "Klik Bayar Semua, cukup sekali"
+  ],
+  "caption": {
+    "pembuka": "Sekali order, tapi sebagian ke rumah dan sisanya ke beberapa pelanggan? Bisa, dan bayarnya tetap sekali. Begini caranya:",
+    "tagar": [
+      "#dropship",
+      "#tutorialorder",
+      "#grosirfashion"
+    ]
+  }
+}
