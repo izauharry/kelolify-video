@@ -10,7 +10,7 @@
  * wajib dicek mata dan dilaporkan per butir ke pemilik.
  */
 import { readFileSync, existsSync } from "node:fs";
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 
 const id = process.argv[2];
 if (!id) {
@@ -37,8 +37,8 @@ if (id >= "08" && existsSync(perekam) && !readFileSync(perekam, "utf8").includes
   GAGAL(`${perekam}: newContext tanpa timezoneId "Asia/Jakarta" (jam di layar ikut UTC)`);
 if (!narasi.length) GAGAL("episode tanpa narasi: tutorial selalu dirender dengan narasi");
 const EJAAN_SALAH = [
-  [/\bpe o\b|\bpe-o\b/i, 'PO harus "P,O"'],
-  [/\bPO\b/, 'PO harus ditulis "P,O" di teks ucapan'],
+  // Ep12 (pemilik 23 Des, "revisi pengucapan PO"): "P,O" dibaca "P… O" dengan jeda; "p.o." dibaca menyatu seperti "d.p.".
+  ...(id >= "12" ? [[/\bP, ?O\b|\bPO\b|\bpe-?o\b/, 'PO harus ditulis "p.o." di teks ucapan (SOP 5aa)']] : [[/\bpe o\b|\bpe-o\b/i, 'PO harus "P,O"'], [/\bPO\b/, 'PO harus ditulis "P,O" di teks ucapan']]),
   [/\bDP\b|\bdepe\b/i, 'DP harus "d.p."'],
   // Ep1–4 dibuat sebelum pilihan ini.
   ...(nas.id >= "05" ? [[/\bha-pe|\bHP\b/, 'HP harus ditulis "hapé" ("hapénya") di teks ucapan (pilihan pemilik 23 Des)']] : []),
@@ -102,6 +102,24 @@ for (let i = 0; i < urut.length; i++) {
   // Pemilik 18 Des (pratinjau ep3: "masih ada beberapa jeda"): sela > 2,0 dtk = GAGAL, berisi klik atau tidak.
   if (sela > 2.0) GAGAL(`${komp(sebelum.akhir)} dtk: sela ${sela.toFixed(1)} dtk (${ketuk} klik). Maks 2,0: rapatkan-narasi, geser kalimat, atau penyambung`);
   else if (sela > 1.5) AWAS(`${komp(sebelum.akhir)} dtk: sela ${sela.toFixed(1)} dtk berisi ${ketuk} klik`);
+}
+
+// 2b. Hening yang benar-benar terdengar (pemilik 23 Des, ep12: "masih ada jeda"): sela di atas dihitung dari panjang berkas,
+// padahal mp3 ElevenLabs membawa 0,3-0,4 dtk hening di ujungnya. Ukur suaranya, juga hening di dalam kalimat.
+if (id >= "12") {
+  const hening = (f, d) => {
+    const { stderr } = spawnSync("ffmpeg", ["-hide_banner", "-i", f, "-af", "silencedetect=n=-42dB:d=0.1", "-f", "null", "-"], { encoding: "utf8" });
+    const a = [...stderr.matchAll(/silence_start: (-?[\d.]+)/g)].map((m) => Math.max(0, Number(m[1]))), b = [...stderr.matchAll(/silence_end: ([\d.]+)/g)].map((m) => Number(m[1]));
+    const h = a.map((x, i) => [x, b[i] ?? d]);
+    return { awal: h[0]?.[0] < 0.03 ? h[0][1] : 0, akhir: h.length && h.at(-1)[1] > d - 0.06 ? d - h.at(-1)[0] : 0, dalam: Math.max(0, ...h.filter(([x, y]) => x >= 0.03 && y <= d - 0.06).map(([x, y]) => y - x)) };
+  };
+  const h = urut.map(({ k, akhir }) => (existsSync(`public/${k.narasi}`) ? hening(`public/${k.narasi}`, akhir - k.mulai) : { awal: 0, akhir: 0, dalam: 0 }));
+  for (let i = 0; i < urut.length; i++) {
+    if (h[i].dalam > 0.5) GAGAL(`${komp(urut[i].k.mulai)} dtk "${urut[i].k.teks}": hening ${h[i].dalam.toFixed(2)} dtk di tengah kalimat (maks 0,5)`);
+    if (!i) continue;
+    const nyata = urut[i].k.mulai + h[i].awal - (urut[i - 1].akhir - h[i - 1].akhir);
+    if (nyata > 0.7) GAGAL(`${komp(urut[i].k.mulai)} dtk "${urut[i].k.teks}": hening nyata ${nyata.toFixed(2)} dtk sebelum kalimat ini (maks 0,7)`);
+  }
 }
 
 // 3. Subtitle: tiap kalimat tampil ≥ 1,5 dtk dan berurutan.
@@ -228,7 +246,7 @@ const zoomKetukan = new Map();
 // 4k. Dua kotak kuning tidak boleh tampil bersamaan (ep9 23 Des 2026: kotak alamat muncul sebelum tombol sebelumnya
 // diklik). Rentang tampil meniru KotakSorot di LayarRekaman.tsx: sorot mulai 1,0 dtk sebelum t, selesai sebelum kotak berikutnya.
 if (id >= "09") {
-  const awal = (k, seb) => k.t + (k.segera ? 0 : Math.min(-0.13, Math.max((k.tampilSejak ?? -Infinity) - k.t, seb && !seb.sorot ? seb.t + 0.12 - k.t : -Infinity, k.sorot ? -1.0 : -0.5)));
+  const awal = (k, seb) => k.t + (k.segera ? 0 : Math.min(-0.13, Math.max((k.tampilSejak ?? -Infinity) - k.t, seb && !seb.sorot ? seb.t + (k.sorot ? 0.47 : 0.12) - k.t : -Infinity, k.sorot ? -1.0 : -(k.dahulu ?? 0.5))));
   const kt = rek.ketukan;
   const tampil = kt.map((k, i) => {
     const batas = k.sorot && kt[i + 1] ? awal(kt[i + 1], k) : Infinity;
@@ -238,6 +256,23 @@ if (id >= "09") {
     const lebih = tampil[i - 1].b - tampil[i].a;
     if (lebih > 0.25) GAGAL(`${komp(tampil[i].k.t)} dtk: kotak "${tampil[i - 1].k.label}" dan "${tampil[i].k.label}" tampil bersamaan ${lebih.toFixed(2)} dtk`);
   }
+}
+
+// 4l. Kotak tidak boleh tampil sebelum layar yang ditunjuknya siap (ep12 23 Des, "animasi terlambat": kotak sudah menyala saat labelnya
+// belum berganti atau halamannya masih bergulir). Isi kotak saat ditunjuk dibandingkan dengan isinya saat kotak mulai tampil.
+if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
+  const L = rek.lebar, T = rek.tinggi, B = L * T;
+  const { stdout } = spawnSync("ffmpeg", ["-v", "error", "-i", `public/${nas.rekaman}.mp4`, "-vf", `fps=10,scale=${L}:${T},format=gray`, "-f", "rawvideo", "-"], { maxBuffer: 4e9 });
+  const kt = rek.ketukan;
+  kt.forEach((k, i) => {
+    const seb = kt[i - 1];
+    const awal = Math.max(k.tampilSejak ?? -1, seb && !seb.sorot ? seb.t + (k.sorot ? 0.47 : 0.12) : -1, k.t - (k.sorot ? 1 : (k.dahulu ?? 0.5)));
+    if (k.segera) return;
+    const f0 = Math.ceil((awal + 0.07) * 10), f1 = Math.round((k.t + (k.sorot ? 0.15 : -0.15)) * 10);
+    let beda = 0, n = 0;
+    for (let y = Math.max(0, Math.round(k.y)); y < Math.min(T, k.y + k.h); y++) for (let x = Math.max(0, Math.round(k.x)); x < Math.min(L, k.x + k.w); x++) { beda += Math.abs(stdout[f0 * B + y * L + x] - stdout[f1 * B + y * L + x]); n++; }
+    if (f1 > f0 && beda / n > 4) GAGAL(`${komp(awal)} dtk "${k.label}": kotak tampil sebelum isinya siap (beri tampilSejak)`);
+  });
 }
 
 // 4b. Zona tertutup (pemilik 18 Des, pratinjau ep3): elemen yang diklik/disorot tidak boleh berada di bawah

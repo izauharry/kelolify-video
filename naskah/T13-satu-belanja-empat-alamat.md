@@ -1,6 +1,6 @@
 # T13 · Satu belanja, empat alamat (serial tutorial pembeli)
 
-- **Status:** naskah disetujui pemilik 23 Des 2026 22.25 WIB; suara Laras dibuat (flow ElevenLabs `5ieygi8jnVrZ70EklEBh`, jangan dibuat ulang), disetujui 22.32 WIB. Skrip rekam: `scripts/rekam/13-satu-belanja-empat-alamat.cjs` (belum digladi). Rekam sesudah ep12 selesai direkam. Data episode: `naskah/tutorial/13-satu-belanja-empat-alamat.json`.
+- **Status:** naskah disetujui pemilik 23 Des 2026 22.25 WIB; suara Laras dibuat (flow ElevenLabs `5ieygi8jnVrZ70EklEBh`, jangan dibuat ulang), disetujui 22.32 WIB. Skrip rekam: `scripts/rekam/13-satu-belanja-empat-alamat.cjs`. DIREKAM 23 Des 2026 (5 bagian), lalu dirapatkan 280,7 → 257 dtk dengan `scripts/rekam/13-rapatkan.py`; kalimat 7 dan 62 dibuat ulang dengan "p.o." (SOP 5aa). Data episode: `naskah/tutorial/13-satu-belanja-empat-alamat.json`.
 - **Diminta pemilik 23 Des 2026** ("simulasi order rumit"). Versi dua alamat (42 kalimat) disetujui 22.13 WIB, sekaligus diminta
   ditambah skenario PO, paket ketiga dengan resi sendiri, dan tagihan barang saja yang pengirimannya diatur belakangan.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat).
@@ -16,8 +16,8 @@
 Tiga tagihan (paket 1, 2, 4) dibayar sekali lewat Bayar Semua.
 
 ## Fakta yang dipegang naskah
-Dicek 23 Des 2026. **[layar]** = dilihat di contoh.kelolify.com (akun Rima, berhenti sebelum tombol akhir). **[kode]** = baru dari kode
-Kelolify, wajib dilihat lagi saat gladi.
+Dicek 23 Des 2026. **[layar]** = dilihat di contoh.kelolify.com (akun Rima, berhenti sebelum tombol akhir). **[kode]** = semula dari kode
+Kelolify; semuanya sudah dilihat di layar saat rekam 23 Des 2026.
 - [layar] Barang belum lunas + barang lunas bisa dicentang bersama; barang lunas bertulisan "Sudah lunas · ikut dikirim tanpa ditagih lagi".
 - [layar] Pilih Item punya pengatur jumlah; Alamat Utama terpilih otomatis; layar Konfirmasi TIDAK menampilkan alamat tujuan, jadi
   naskah menyuruh mengecek alamat sebelum klik Lanjut.
@@ -33,6 +33,15 @@ Kelolify, wajib dilihat lagi saat gladi.
 - [kode] Tagihan dicek admin dulu (Menunggu ACC), lalu "Bayar Semua (3)" membuka satu halaman bayar (`TagihanClient.tsx`, `PayClient.tsx`).
 - [kode] Kode unik di halaman bayar beberapa tagihan sekaligus: pastikan benar tampil saat gladi (kalimat "Di nominal itu ...").
 - [kode] Tiap tagihan membuat paket dan ongkirnya sendiri; ganti alamat sesudahnya lewat admin, sebelum paket dikirim.
+
+## Temuan saat rekam (23 Des 2026)
+- **Bug tampilan Kelolify:** layar Konfirmasi memanggil `fetchMyInvoicePreview` tanpa jumlah yang dipilih (`CustomerShipActionClient.tsx`), jadi
+  bila barang ditagih sebagian, "Hitungan akhir" menghitung semua pcs dan muncul peringatan "Keep berubah" yang keliru. Tagihan yang terbit benar.
+  Di rekaman, permintaan `preview_my_invoice` paket rumah dilengkapi jumlahnya supaya angkanya benar. Sebaiknya diperbaiki sebelum video tayang.
+- Barang yang ditagih sebagian: ongkir pilihan pembeli tidak otomatis masuk tagihan (berat kutipan dihitung ulang dari seluruh pcs), admin
+  menambahkannya saat ACC (tombol tarif J&T EZ). Total: #30507 Rp244.300, #30508 Rp216.000, #30509 Rp92.750, digabung Rp553.050 + kode unik.
+- Data toko contoh sesudah rekam: tiga tagihan itu lunas; empat paket Dikirim (resi contoh JX1300246801, ...802, ...803, ...810). Rekam ulang
+  butuh order baru.
 
 ## Persiapan toko contoh (sesudah naskah dan suara disetujui, dan ep12 selesai direkam)
 - Order di luar kamera untuk Rima: 3 pcs Syahreena satu varian; 1 tas Olla (Ready), lalu Buat Tagihan Saja untuk tas itu.

@@ -31,6 +31,8 @@ export type Ketukan = {
   segera?: boolean;
   /** Kotak dan titik baru tampil mulai detik ini (halaman masih bergeser sebelumnya). */
   tampilSejak?: number;
+  /** Kotak klik tampil sekian detik sebelum ditekan (bawaan 0,5). Kamera ikut tiba lebih awal. */
+  dahulu?: number;
   /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
   lama?: number;
 };
@@ -111,6 +113,8 @@ type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number; 
 /** Dua klik berdekatan (ep11, 23 Des 2026: tombol sudah keluar layar saat diklik): kamera baru bergeser sesudah klik sebelumnya. */
 const GESER_MIN = 0.5;
 
+const lebihAwal = (kt: Ketukan) => (kt.sorot ? 0 : Math.max(0, (kt.dahulu ?? 0.5) - 0.5));
+
 /** Kelompokkan ketukan berurutan yang berdekatan; satu kelompok = satu kali mendekat dan menjauh. */
 export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
   const { mendekat, sebelum, menjauh } = TEMPO_KAMERA;
@@ -124,8 +128,8 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
       y: kt.y + kt.h / 2,
       w: kt.w,
       sorot: kt.sorot,
-      dari: kt.t - sebelum - mendekat,
-      sampai: kt.t - sebelum,
+      dari: kt.t - sebelum - mendekat - lebihAwal(kt),
+      sampai: kt.t - sebelum - lebihAwal(kt),
     }));
   const hasil: TitikKamera[][] = [];
   for (const p of titik) {

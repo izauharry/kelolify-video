@@ -67,7 +67,7 @@ Sesuaikan `potong`, `langkah[].mulai`, dan `kalimat[].mulai/selesai` ke `public/
 Suara final: **Laras (`xmeqfYv3CimyxhI8WGDT`) + `eleven_v4` lewat konektor ElevenLabs MCP**
 (`creative_generate_speech`, generations_count 1), bukan API langsung. Tag arahan di awal kalimat
 (`[cheerfully]`/`[friendly]`/`[warmly]`): narasi harus bersemangat dan ramah. Ucapan dari
-`naskah/tutorial/ejaan-bunyi.json` (PO = "P,O", DP = "d.p.", Keep = "kip" (BUKAN "kiip"; revisi pemilik 18 Des), pcs = "pis"); tulis prompt
+`naskah/tutorial/ejaan-bunyi.json` (PO = "p.o." sejak ep12, DP = "d.p.", Keep = "kip" (BUKAN "kiip"; revisi pemilik 18 Des), pcs = "pis"); tulis prompt
 lengkap di `narasiDari` tiap kalimat. Kirim gabungan semua kalimat ke pemilik dan **tunggu ACC sebelum
 render**. Cek panjang tiap mp3 terhadap jendelanya (mulai kalimat bernarasi berikutnya − mulai); kelebihan
 kecil → `atempo` ≤ 1,10 dan catat di `narasiDari`.
@@ -112,7 +112,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    (`rapatkan-narasi.mjs`; jendela ketukan tidak ikut dipercepat). Lalu cek ulang tiap narasi muat.
    Pemilik 18 Des (pratinjau ep3: "masih ada beberapa jeda"): sela antar narasi > 2,0 dtk = GAGAL cek-sop,
    berisi klik atau tidak. Sela berisi banyak klik → geser kalimat sebelumnya agar bicara selama klik.
-5. **Narasi**: ejaan bunyi sesuai daftar (P,O, d.p., kip, pis; "Keep"/"kiip" di teks ucapan = GAGAL cek-sop), nada bersemangat, tidak tumpang tindih.
+5. **Narasi**: ejaan bunyi sesuai daftar (p.o., d.p., kip, pis; "Keep"/"kiip" di teks ucapan = GAGAL cek-sop), nada bersemangat, tidak tumpang tindih.
 5b. **Narasi harus nyambung** (pemilik 18 Des): buat tabel per kalimat (mulai, sela dari akhir suara
    sebelumnya, ketukan di dalamnya). Setiap sela > 2,0 dtk ATAU layar yang berganti tanpa disebut
    (pindah halaman, kembali ke Beranda, halaman produk dimuat, waktu meloncat ke "PO sudah ditutup")
@@ -212,6 +212,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5u. **Jual lewat Shopee/TikTok Shop wajib menyebut alamat pickup** (pemilik 23 Des 2026, ep11): video yang mengajarkan jualan di
    marketplace memuat peringatan untuk mengganti alamat pickup/alamat toko ke alamat toko supplier, supaya kurir tidak salah alamat.
    Ada di narasi, ringkasan, caption, dan teks WA pengantar. cek-sop GAGAL bila naskah menyebut Seller Center tanpa "alamat pickup".
+5x. **Label status dijelaskan semua, dan yang bisa diklik ditunjukkan** (pemilik 23 Des 2026, ep12): episode yang mengenalkan satu
+   halaman menyebut arti tiap label status di sana (daftar lengkapnya dari kode, bukan hanya yang kebetulan tampil di akun demo),
+   dan label yang bisa diklik (mis. nomor Tagihan di Keep) diklik di video. Dicek dengan membaca naskah.
 5v. **Layar komputer dan nomor asli** (ep11, 23 Des 2026): halaman yang dipakai di komputer (Seller Center) memakai `bingkai: "laptop"` di JSON
    rekaman (`LayarLaptop`). Potret Seller Center disensor di luar repo (`11-tutup-data.py`), yang masuk repo hanya hasil sensornya. Sesudah
    `--gabung`, OCR seluruh rekaman tiap 1 dtk untuk nomor HP (`08…`): hanya nomor contoh yang boleh ada. Mengganti teks di DOM tidak cukup karena
@@ -219,9 +222,20 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5w. **Dua klik berdekatan (< 1,2 dtk)** (ep11, 23 Des 2026): kotak berikutnya sempat melayang di layar lama dan tombol sudah keluar layar saat
    diklik. Kini kotak, titik, dan kamera menunggu klik sebelumnya (`bebasSejak` di `LayarRekaman.tsx`, `dari`/`sampai` di `rekaman.ts`). Tetap
    potret −0,7 s.d. +0,4 dtk pada tiap klik yang berjarak < 1,2 dtk dari klik sebelumnya di PRATINJAU jadi, bukan hanya di rekaman.
+   Ep12: kotak sorot yang menyusul klik juga menunggu kamera selesai bergeser, dan bar langkah baru berganti saat kalimat langkah itu mulai
+   (cek `langkah[].mulai` = `mulai` kalimat pertamanya, jangan satu kalimat lebih awal).
 5y. **Kedipan 1-3 bingkai saat halaman berganti** (ep11, 23 Des 2026): lolos dari OCR 0,5 dtk, cek klik, dan pratinjau yang sudah di-OK. Sesudah `--gabung`
    pindai SEMUA bingkai (kerapatan tepi gambar mendekati nol = layar kosong), ganti dengan bingkai halaman berikutnya, dan beri `tampilSejak`
    pada kotak yang muncul saat halaman masih bergeser. Contoh: `11-koreksi-bingkai.py` (`--cek` = periksa saja).
+   Ep13: kedipan juga bisa berisi teks ("Menghitung ulang...", formulir kosong) selama 2-4 bingkai: lihat potret tiap keadaan layar yang
+   umurnya < 10 bingkai, bukan hanya layar kosong. Contoh: daftar bingkai di `13-rapatkan.py`.
+5aa. **PO ditulis "p.o." di teks ucapan** (pemilik 23 Des 2026, ep12: "revisi pengucapan PO"): "P,O" dibaca "P… O" dengan jeda sampai 0,7 dtk; "p.o."
+   dibaca menyatu seperti "d.p.". Cek panjang katanya di `media[].words` ElevenLabs (≤ 0,4 dtk). cek-sop GAGAL pada "P,O" mulai episode 12.
+5ab. **Hening dan kotak sorot diukur dari hasilnya, bukan dari data** (pemilik 23 Des 2026, ep12: "masih ada jeda atau animasi terlambat"):
+   (a) mp3 ElevenLabs membawa 0,3-0,4 dtk hening di ujung, jadi sela "0,35" terdengar 0,7-0,9. Buang hening ujung, hening dalam kalimat ≤ 0,3 dtk;
+   cek-sop 2b mengukurnya. (b) kotak sorot muncul 1 dtk sebelum `t`: tanpa `tampilSejak` kotak menyala saat label lama masih tampil atau halaman masih
+   bergulir (cek-sop 4l). (c) klik jatuh di tengah nama tombolnya dan kotaknya tampil 0,9 dtk sebelumnya (`dahulu`). (d) layar tidak diam > 3 dtk saat narasi
+   menunjuk sesuatu: beri sorot. Tanpa rekam ulang: `scripts/rekam/12-rapatkan.py` menyusun ulang waktu rekaman, klik, sorot, dan suara.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
