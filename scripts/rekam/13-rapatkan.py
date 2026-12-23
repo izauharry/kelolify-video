@@ -70,7 +70,7 @@ TAHAN = [[(14.92, 13.05), (15.75, 13.65), (16.1, 14.85), (16.9, 15.4)],
          # Kalimat 59: layar sudah berpindah sebelum nama paket berikutnya disebut.
          [(p59 + 2.7, di(59, 2.0)), (p59 + 3.2, di(59, 2.42)), (p59 + 3.85, di(59, 3.1)), (p59 + 4.4, di(59, 3.5))]]
 for h in TAHAN: jangkar = [j for j in jangkar if not h[0][0] - .5 < j[0] < h[-1][0] + .3] + h
-PAKET = {'Paket Rima': (1.3, 2.0), 'Paket Bu Sinta': (2.45, 3.1), 'Paket Bu Wati': (3.52, 4.2), 'Paket Mbak Dewi': (4.24, 5.0)}
+PAKET = {'Paket Rima': (1.3, 2.0), 'Paket Bu Sinta': (2.45, 3.1), 'Paket Bu Wati': (3.52, 4.2), 'Paket Mbak Dewi': (4.49, 5.0)}
 jangkar.sort()
 for a, b in zip(jangkar, jangkar[1:]):
     if b[1] <= a[1] or b[0] <= a[0]: sys.exit(f'jangkar mundur {a} {b}')

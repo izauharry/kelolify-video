@@ -110,7 +110,7 @@ export const JEDA_GABUNG_KAMERA = 7;
 /** Perbesaran tetap selama satu kelompok kamera (pemilik 18 Des: zoom sekali, lalu geser). */
 export const ZOOM_DASAR = 1.3;
 
-type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number; w: number; sorot?: boolean; dari: number; sampai: number };
+type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number; w: number; sorot?: boolean; hilang?: number; dari: number; sampai: number };
 
 /** Dua klik berdekatan (ep11, 23 Des 2026: tombol sudah keluar layar saat diklik): kamera baru bergeser sesudah klik sebelumnya. */
 const GESER_MIN = 0.5;
@@ -130,6 +130,7 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
       y: kt.y + kt.h / 2,
       w: kt.w,
       sorot: kt.sorot,
+      hilang: kt.tampilSampai,
       dari: kt.t - sebelum - mendekat - lebihAwal(kt),
       sampai: kt.t - sebelum - lebihAwal(kt),
     }));
@@ -152,6 +153,9 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
     for (let i = 1; i < g.length; i++) {
       // Kamera tidak meloncat: geseran berikutnya menunggu geseran sebelumnya selesai.
       g[i].dari = Math.max(g[i].dari, g[i - 1].sampai);
+      // Dua sorot berdekatan (ep13): kamera menunggu kotak sebelumnya hilang supaya kotak tidak terseret ke bawah subtitle.
+      const hilang = g[i - 1].hilang;
+      if (hilang && g[i].t - g[i - 1].t < 1.2) g[i].dari = Math.max(g[i].dari, Math.min(hilang - 0.05, g[i].sampai - GESER_MIN));
       g[i].sampai = Math.max(g[i].sampai, g[i].dari + GESER_MIN);
       if (g[i - 1].sorot) continue;
       g[i].dari = Math.max(g[i].dari, g[i - 1].t + 0.05, g[i - 1].sampai);

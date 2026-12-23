@@ -20,7 +20,7 @@ for i, k in enumerate(kt):
     acuan, t, akhir = isi(k['t'] + .05), k['t'] + .1, k['t'] + k.get('lama', 2) + TRANSISI
     while t < akhir and np.abs(isi(t) - acuan).mean() <= 4: t += 1 / FPS
     batas = t - .05 if t < akhir else None
-    # Dua sorot berdekatan: kamera mulai bergeser 0,5 dtk sebelum sorot berikutnya, kotak lama jangan ikut terseret ke bawah subtitle.
-    if n and n['t'] - k['t'] < 1.2: batas = min(batas or 9e9, n['t'] - .4)
+    # Dua sorot berdekatan dan berjauhan letaknya: kamera berangkat 0,75 dtk sebelum sorot berikutnya, kotak lama jangan terseret ke bawah subtitle.
+    if n and n['t'] - k['t'] < 1.2 and abs(n['y'] - k['y']) > 200: batas = min(batas or 9e9, n['t'] - .65)
     if batas: k['tampilSampai'] = round(batas, 3); print(k['t'], k['label'], k['tampilSampai'])
 json.dump(d, open(f + '.json', 'w'), ensure_ascii=False, indent=2)
