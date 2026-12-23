@@ -58,6 +58,7 @@ const KAKU = [
   [/\b(masih|jadi|sudah)\s+mati\b|\btombol\w*\s+(sudah\s+)?(nyala|mati)\b|\bsudah\s+nyala\b/i, 'tombol "mati/nyala": tulis "belum/sudah bisa diklik"'],
   [/\bterbit\b/i, '"terbit" kaku: "sudah jadi"/"sudah dibuat"'],
   [/\b\w+\s+pun\b/i, '"…pun" kaku untuk narasi'],
+  [/\bkios(nya|mu)?\b/i, 'kata "kios" tidak dipakai (pemilik 23 Des, ep7): "rumah"/"alamat baru"'],
   [/\bternyata\b/i, '"Ternyata" kaku: "Oh, …"'],
 ];
 const teksBahasa = nas.kalimat.map((k) => ({ k, s: [k.teks, (k.narasiDari ?? "").replace(/\{.*$/, "")].join(" ") }));
