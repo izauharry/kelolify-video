@@ -47,6 +47,10 @@ export type DataRekaman = {
   ketukan: Ketukan[];
   /** Detik sambungan antar bagian rekaman (gabung-rekaman); kamera menjauh di sini. */
   sambungan?: number[];
+  /** Bingkai layar: bawaan HP; "laptop" = jendela browser lebar (ep11, halaman Seller Center dibuka di laptop). */
+  bingkai?: "hp" | "laptop";
+  /** Khusus laptop: nama situs di bilah alamat mulai detik `t`. */
+  situs?: { t: number; nama: string }[];
 };
 
 /** Kalimat narasi/subtitle. `mulai`/`selesai` dalam detik rekaman. */

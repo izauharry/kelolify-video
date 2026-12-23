@@ -3,12 +3,17 @@ import { AbsoluteFill, interpolate, OffthreadVideo, staticFile, useCurrentFrame,
 import { tintaPudar, warna } from "../../brand";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { BEZEL_HP, LayarHP } from "../LayarHP";
+import { BEZEL_LAPTOP, BILAH_LAPTOP, LayarLaptop } from "../LayarLaptop";
 import { kameraPada, lamaTahan, type DataRekaman, type Ketukan } from "./rekaman";
 
 /** Geometri bingkai HP untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
-export const ukuranLayarRekaman = (data: DataRekaman, lebarHP = 700) => {
-  const bezel = BEZEL_HP;
-  const bilahStatus = 70;
+/** Lebar bingkai bawaan: HP 700 px, laptop 1000 px (layar 600 px CSS tetap terbaca). Ditiru cek-sop.mjs butir 4b. */
+export const LEBAR_BINGKAI = { hp: 700, laptop: 1000 } as const;
+
+export const ukuranLayarRekaman = (data: DataRekaman, lebarHP: number = LEBAR_BINGKAI[data.bingkai ?? "hp"]) => {
+  const laptop = data.bingkai === "laptop";
+  const bezel = laptop ? BEZEL_LAPTOP : BEZEL_HP;
+  const bilahStatus = laptop ? BILAH_LAPTOP : 70;
   const lebarLayar = lebarHP - bezel * 2;
   const skala = lebarLayar / data.lebar; // piksel CSS rekaman → piksel video
   const tinggiVideo = data.tinggi * skala;
@@ -141,10 +146,12 @@ export const LayarRekaman: React.FC<{
   /** Detik rekaman pada frame 0 komponen ini (bagian awal rekaman dipotong). */
   geser?: number;
   blurGerak?: boolean;
-}> = ({ src, data, atas = 330, lebarHP = 700, pusatKamera = { x: 540, y: 880 }, geser = 0, blurGerak = true }) => {
+}> = ({ src, data, atas = 330, lebarHP: lebarDiminta, pusatKamera = { x: 540, y: 880 }, geser = 0, blurGerak = true }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const detik = frame / fps + geser;
+  const laptop = data.bingkai === "laptop";
+  const lebarHP = lebarDiminta ?? LEBAR_BINGKAI[data.bingkai ?? "hp"];
   const g = ukuranLayarRekaman(data, lebarHP);
   const kiriHP = (width - lebarHP) / 2;
   // Titik asal layar rekaman dalam koordinat komposisi.
@@ -174,6 +181,19 @@ export const LayarRekaman: React.FC<{
   const lewat = Math.max(0, fokusLayar - BATAS_FOKUS_BAWAH) - Math.max(0, BATAS_FOKUS_ATAS - fokusLayar);
   const ty = tyJepit - kam.k * lewat;
 
+  const layar = (
+    <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
+      <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />
+      {data.ketukan.map((kt) => (
+        <KotakSorot key={`s${kt.t}`} kt={kt} detik={detik} skala={g.skala} />
+      ))}
+      {data.ketukan.map((kt, i) =>
+        kt.sorot ? null : (
+          <TitikSentuh key={`k${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} data={data} />
+        ),
+      )}
+    </div>
+  );
   const isi = (
     <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${kam.skala})`, transformOrigin: "0 0" }}>
       <div
@@ -186,19 +206,15 @@ export const LayarRekaman: React.FC<{
           transformOrigin: "50% 40%",
         }}
       >
-        <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={warna.kertas}>
-          <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
-            <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />
-            {data.ketukan.map((kt) => (
-              <KotakSorot key={`s${kt.t}`} kt={kt} detik={detik} skala={g.skala} />
-            ))}
-            {data.ketukan.map((kt, i) =>
-              kt.sorot ? null : (
-                <TitikSentuh key={`k${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} data={data} />
-              ),
-            )}
-          </div>
-        </LayarHP>
+        {laptop ? (
+          <LayarLaptop lebar={lebarHP} tinggi={g.tinggiHP} situs={[...(data.situs ?? [])].reverse().find((x) => detik >= x.t)?.nama ?? ""}>
+            {layar}
+          </LayarLaptop>
+        ) : (
+          <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={warna.kertas}>
+            {layar}
+          </LayarHP>
+        )}
       </div>
     </AbsoluteFill>
   );

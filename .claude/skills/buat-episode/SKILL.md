@@ -191,6 +191,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5u. **Jual lewat Shopee/TikTok Shop wajib menyebut alamat pickup** (pemilik 23 Des 2026, ep11): video yang mengajarkan jualan di
    marketplace memuat peringatan untuk mengganti alamat pickup/alamat toko ke alamat toko supplier, supaya kurir tidak salah alamat.
    Ada di narasi, ringkasan, caption, dan teks WA pengantar. cek-sop GAGAL bila naskah menyebut Seller Center tanpa "alamat pickup".
+5v. **Layar komputer dan nomor asli** (ep11, 23 Des 2026): halaman yang dipakai di komputer (Seller Center) memakai `bingkai: "laptop"` di JSON
+   rekaman (`LayarLaptop`). Potret Seller Center disensor di luar repo (`11-tutup-data.py`), yang masuk repo hanya hasil sensornya. Sesudah
+   `--gabung`, OCR seluruh rekaman tiap 1 dtk untuk nomor HP (`08…`): hanya nomor contoh yang boleh ada. Mengganti teks di DOM tidak cukup karena
+   layar merender ulang nomor aslinya (pola penutupnya: `11-tutup-nomor.py`).
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
