@@ -10,6 +10,9 @@ Dilihat 23 Des 2026 di contoh.kelolify.com (akun demo Rima) dan dibaca di Keloli
 - Keranjang belum memesan dan tidak menahan stok; pesanan tercatat sesudah Keep Produk.
 - Keep terbuka di Sudah Ready. Belum Ready = barang PO; Sudah Ready = PO yang sudah datang + ready stock.
 - Batas keep hanya untuk ready stock belum dibayar. Lewat batas tanpa tagihan/pembayaran = stok kembali ke toko.
+- Label tahap PO (`poStageLabel`): Open PO, PO Ditutup, Persiapan Produksi, Sedang Produksi, Datang Bertahap, Barang Datang,
+  Gagal Produksi. Label bayar (`deriveCartBadge`): Belum Lunas, X/Y Lunas, Lunas, DP Belum Ditagih, DP Belum Lunas, DP Lunas.
+- Label ungu "Tagihan #…" = tagihan sudah dibuat; diklik membuka Detail Tagihan. "DP Lunas" juga bisa diklik. Diuji 23 Des 2026.
 - Tagihan terbuka di Belum Lunas dengan saringan Tagihan Barang; Semua ada di paling kanan. Ongkir bisa tergabung
   ("Tagihan Barang + Ongkir").
 - Pengiriman: Dikemas, Dikirim (resi + tombol Pesanan Diterima), Selesai.
@@ -19,8 +22,12 @@ Dilihat 23 Des 2026 di contoh.kelolify.com (akun demo Rima) dan dibaca di Keloli
 - Di luar kamera: order Scarf Samastha 1 pcs, Buat Tagihan Saja, ACC admin, biarkan belum lunas (isi tab Belum Lunas dan
   angka merah menu Tagihan). Jangan menagihkan Tunik Army: batas keep-nya dipakai kalimat 19. Lalu isi Keranjang 1 produk.
 - Hanya disorot, tidak diklik: Keep Produk, Pesanan Diterima, Hubungi Admin.
+- Label yang tidak dimiliki Rima (Open PO, Persiapan Produksi, Sedang Produksi, Datang Bertahap, DP Belum Ditagih, DP Belum Lunas,
+  2/5 Lunas) ditampilkan dengan mengganti teks dan warna label di rekaman saja, sesuai kode (`getStatusTone`, `cartBadgeColor`).
+- Klik nomor tagihan memakai tagihan Scarf yang belum lunas. Bayar Sekarang hanya disorot.
 - Nomor WA dan slug akun demo ditulis ulang di rekaman (pola ep5/ep7). Rossa Legging tidak punya foto.
 - Belum Ready: "PO Ditutup". Sampai rekaman jadi, jangan ada yang mengubah Keep dan Pengiriman Rima.
 
 ## Tidak dibahas
+- Label Gagal Produksi dan Barang Datang (jarang), label promo, voucher, bundling, hadiah.
 - Cara mencari produk (ep10), order (ep1), bayar (ep2, ep4), kirim (ep3), alamat (ep7).

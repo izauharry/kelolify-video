@@ -191,6 +191,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5u. **Jual lewat Shopee/TikTok Shop wajib menyebut alamat pickup** (pemilik 23 Des 2026, ep11): video yang mengajarkan jualan di
    marketplace memuat peringatan untuk mengganti alamat pickup/alamat toko ke alamat toko supplier, supaya kurir tidak salah alamat.
    Ada di narasi, ringkasan, caption, dan teks WA pengantar. cek-sop GAGAL bila naskah menyebut Seller Center tanpa "alamat pickup".
+5x. **Label status dijelaskan semua, dan yang bisa diklik ditunjukkan** (pemilik 23 Des 2026, ep12): episode yang mengenalkan satu
+   halaman menyebut arti tiap label status di sana (daftar lengkapnya dari kode, bukan hanya yang kebetulan tampil di akun demo),
+   dan label yang bisa diklik (mis. nomor Tagihan di Keep) diklik di video. Dicek dengan membaca naskah.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.

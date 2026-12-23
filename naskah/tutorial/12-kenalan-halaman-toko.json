@@ -9,7 +9,7 @@
   "rekaman": "rekaman/12-kenalan-halaman-toko",
   "potong": {
     "mulai": 0,
-    "selesai": 147.534
+    "selesai": 212.233
   },
   "langkah": [
     {
@@ -24,23 +24,28 @@
     },
     {
       "nomor": 3,
-      "judul": "Belum Ready dan Sudah Ready",
+      "judul": "Arti label di Belum Ready",
       "mulai": 48.624
     },
     {
       "nomor": 4,
-      "judul": "Cek Tagihan yang belum lunas",
-      "mulai": 79.217
+      "judul": "Label dan tagihan di Sudah Ready",
+      "mulai": 95.583
     },
     {
       "nomor": 5,
-      "judul": "Cek paket di Pengiriman",
-      "mulai": 104.426
+      "judul": "Cek Tagihan yang belum lunas",
+      "mulai": 142.674
     },
     {
       "nomor": 6,
+      "judul": "Cek paket di Pengiriman",
+      "mulai": 169.124
+    },
+    {
+      "nomor": 7,
       "judul": "Lonceng dan Akun Saya",
-      "mulai": 121.969
+      "mulai": 186.667
     }
   ],
   "kalimat": [
@@ -136,165 +141,265 @@
       "narasiDari": "[friendly] Ini barang P,O yang masih kamu tunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Perkiraan datangnya tertulis di bawah nama produk.",
+      "teks": "Label di kanan atas ini menunjukkan PO-nya sudah sampai mana.",
       "mulai": 55.048,
-      "selesai": 58.497,
+      "selesai": 59.255,
+      "narasiDari": "[friendly] Label di kanan atas ini menunjukkan P,O-nya sudah sampai mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Open PO artinya pesananmu masih bisa diubah.",
+      "sorot": "Open PO",
+      "mulai": 59.605,
+      "selesai": 62.64,
+      "narasiDari": "[friendly] Open P,O artinya pesananmu masih bisa diubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "PO Ditutup artinya pesananmu sudah dikunci.",
+      "sorot": "PO Ditutup",
+      "mulai": 62.99,
+      "selesai": 65.955,
+      "narasiDari": "[friendly] P,O Ditutup artinya pesananmu sudah dikunci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Setelah itu Persiapan Produksi, lalu Sedang Produksi.",
+      "sorot": "Persiapan Produksi",
+      "mulai": 66.305,
+      "selesai": 69.96,
+      "narasiDari": "[friendly] Setelah itu Persiapan Produksi, lalu Sedang Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Datang Bertahap artinya sebagian barang sudah datang, punyamu menyusul.",
+      "sorot": "Datang Bertahap",
+      "mulai": 70.31,
+      "selesai": 75.207,
+      "narasiDari": "[friendly] Datang Bertahap artinya sebagian barang sudah datang, punyamu menyusul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Perkiraan datangnya tertulis di bawah nama produk.",
+      "mulai": 75.557,
+      "selesai": 79.005,
       "narasiDari": "[friendly] Perkiraan datangnya tertulis di bawah nama produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau PO-nya pakai DP, lihat label di bawah harganya.",
+      "mulai": 79.355,
+      "selesai": 83.01,
+      "narasiDari": "[friendly] Kalau P,O-nya pakai d.p., lihat label di bawah harganya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "DP Belum Ditagih artinya tagihan DP-nya belum ada.",
+      "sorot": "DP Belum Ditagih",
+      "mulai": 83.36,
+      "selesai": 86.809,
+      "narasiDari": "[friendly] d.p. Belum Ditagih artinya tagihan d.p.-nya belum ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "DP Belum Lunas artinya tagihannya sudah ada, tinggal kamu bayar.",
+      "sorot": "DP Belum Lunas",
+      "mulai": 87.159,
+      "selesai": 91.572,
+      "narasiDari": "[friendly] d.p. Belum Lunas artinya tagihannya sudah ada, tinggal kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Setelah dibayar, labelnya berubah jadi DP Lunas.",
+      "sorot": "DP Lunas",
+      "mulai": 91.922,
+      "selesai": 95.233,
+      "narasiDari": "[friendly] Setelah dibayar, labelnya berubah jadi d.p. Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Barang yang sudah ada di toko pindah ke Sudah Ready.",
       "sorot": "Sudah Ready",
-      "mulai": 58.847,
-      "selesai": 62.433,
+      "mulai": 95.583,
+      "selesai": 99.169,
       "narasiDari": "[friendly] Barang yang sudah ada di toko pindah ke Sudah Ready. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Barang Ready Stock yang kamu pesan juga masuk ke sini.",
-      "mulai": 62.783,
-      "selesai": 66.507,
+      "mulai": 99.519,
+      "selesai": 103.243,
       "narasiDari": "[friendly] Barang redi stok yang kamu pesan juga masuk ke sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Tulisan Lunas artinya barang itu sudah kamu bayar.",
+      "teks": "Label Lunas artinya semua pcs-nya sudah kamu bayar.",
       "sorot": "Lunas",
-      "mulai": 66.857,
-      "selesai": 70.305,
-      "narasiDari": "[friendly] Tulisan Lunas artinya barang itu sudah kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "mulai": 103.593,
+      "selesai": 107.11,
+      "narasiDari": "[friendly] Label Lunas artinya semua pis-nya sudah kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Kalau masih Belum Lunas, cek batas keep-nya.",
-      "mulai": 70.655,
-      "selesai": 73.69,
-      "narasiDari": "[warmly] Kalau masih Belum Lunas, cek batas kip-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Kalau tulisannya 2/5 Lunas, baru 2 dari 5 pcs yang dibayar.",
+      "sorot": "2/5 Lunas",
+      "mulai": 107.46,
+      "selesai": 111.529,
+      "narasiDari": "[friendly] Kalau tulisannya dua per lima Lunas, baru 2 dari 5 pis yang dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Belum Lunas artinya belum ada yang kamu bayar.",
+      "sorot": "Belum Lunas",
+      "mulai": 111.879,
+      "selesai": 115.052,
+      "narasiDari": "[friendly] Belum Lunas artinya belum ada yang kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kalau ada batas keep, buat tagihannya sebelum waktunya habis.",
+      "mulai": 115.402,
+      "selesai": 119.609,
+      "narasiDari": "[warmly] Kalau ada batas kip, buat tagihannya sebelum waktunya habis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau lewat batas dan belum ada tagihannya, barangnya kembali ke toko.",
-      "mulai": 74.04,
-      "selesai": 78.867,
+      "mulai": 119.959,
+      "selesai": 124.786,
       "narasiDari": "[warmly] Kalau lewat batas dan belum ada tagihannya, barangnya kembali ke toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Mau bayar? Klik menu Tagihan.",
+      "teks": "Nah, kalau ada tulisan Tagihan dan nomornya, tagihannya sudah dibuat.",
+      "mulai": 125.136,
+      "selesai": 129.895,
+      "narasiDari": "[friendly] Nah, kalau ada tulisan Tagihan dan nomornya, tagihannya sudah dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Nomornya bisa diklik. Coba klik yang ini.",
+      "mulai": 130.245,
+      "selesai": 133.072,
+      "narasiDari": "[friendly] Nomornya bisa diklik. Coba klik yang ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Rincian tagihannya langsung kelihatan, termasuk sisa yang belum dibayar.",
+      "mulai": 133.422,
+      "selesai": 138.388,
+      "narasiDari": "[friendly] Rincian tagihannya langsung kelihatan, termasuk sisa yang belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Kamu juga bisa bayar dari sini lewat Bayar Sekarang.",
+      "sorot": "Bayar Sekarang",
+      "mulai": 138.738,
+      "selesai": 142.324,
+      "narasiDari": "[friendly] Kamu juga bisa bayar dari sini lewat Bayar Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Semua tagihanmu juga terkumpul di menu Tagihan.",
       "sorot": "Tagihan",
-      "mulai": 79.217,
-      "selesai": 81.217,
-      "narasiDari": "[friendly] Mau bayar? Klik menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "mulai": 142.674,
+      "selesai": 145.916,
+      "narasiDari": "[friendly] Semua tagihanmu juga terkumpul di menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Yang masih harus kamu bayar ada di Belum Lunas.",
-      "mulai": 81.567,
-      "selesai": 84.809,
+      "mulai": 146.266,
+      "selesai": 149.507,
       "narasiDari": "[friendly] Yang masih harus kamu bayar ada di Belum Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Semua, supaya semua jenis tagihannya kelihatan.",
       "sorot": "Semua",
-      "mulai": 85.159,
-      "selesai": 88.745,
+      "mulai": 149.857,
+      "selesai": 153.443,
       "narasiDari": "[friendly] Klik Semua, supaya semua jenis tagihannya kelihatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tagihan Barang itu harga produknya.",
-      "mulai": 89.095,
-      "selesai": 91.509,
+      "mulai": 153.793,
+      "selesai": 156.207,
       "narasiDari": "[friendly] Tagihan Barang itu harga produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tagihan DP itu uang muka untuk barang PO.",
       "sorot": "Tagihan DP",
-      "mulai": 91.859,
-      "selesai": 94.686,
+      "mulai": 156.557,
+      "selesai": 159.384,
       "narasiDari": "[friendly] Tagihan d.p. itu uang muka untuk barang P,O. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tagihan Ongkir itu biaya kirimnya. Kadang sudah digabung di Tagihan Barang.",
-      "mulai": 95.036,
-      "selesai": 100.209,
+      "mulai": 159.734,
+      "selesai": 164.907,
       "narasiDari": "[friendly] Tagihan Ongkir itu biaya kirimnya. Kadang sudah digabung di Tagihan Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tagihan yang selesai dibayar pindah ke Sudah Lunas.",
-      "mulai": 100.559,
-      "selesai": 104.076,
+      "mulai": 165.257,
+      "selesai": 168.774,
       "narasiDari": "[friendly] Tagihan yang selesai dibayar pindah ke Sudah Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Mau tahu paketmu sampai mana? Buka Keep lagi, lalu klik Pengiriman.",
       "sorot": "Pengiriman",
-      "mulai": 104.426,
-      "selesai": 109.047,
+      "mulai": 169.124,
+      "selesai": 173.745,
       "narasiDari": "[friendly] Mau tahu paketmu sampai mana? Buka kip lagi, lalu klik Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Di Dikemas, paketmu masih disiapkan toko.",
       "sorot": "Dikemas",
-      "mulai": 109.397,
-      "selesai": 112.224,
+      "mulai": 174.095,
+      "selesai": 176.922,
       "narasiDari": "[friendly] Di Dikemas, paketmu masih disiapkan toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau sudah jalan, paketnya ada di Dikirim.",
       "sorot": "Dikirim",
-      "mulai": 112.574,
-      "selesai": 115.54,
+      "mulai": 177.272,
+      "selesai": 180.238,
       "narasiDari": "[friendly] Kalau sudah jalan, paketnya ada di Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Nomor resinya ada di kartu ini.",
-      "mulai": 115.89,
-      "selesai": 118.028,
+      "mulai": 180.588,
+      "selesai": 182.726,
       "narasiDari": "[friendly] Nomor resinya ada di kartu ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Setelah paketnya sampai, klik Pesanan Diterima.",
       "sorot": "Pesanan Diterima",
-      "mulai": 118.378,
-      "selesai": 121.619,
+      "mulai": 183.076,
+      "selesai": 186.317,
       "narasiDari": "[friendly] Setelah paketnya sampai, klik Pesanan Diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Supaya nggak ketinggalan kabar, klik ikon lonceng di Beranda.",
-      "mulai": 121.969,
-      "selesai": 126.176,
+      "mulai": 186.667,
+      "selesai": 190.874,
       "narasiDari": "[friendly] Supaya nggak ketinggalan kabar, klik ikon lonceng di Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kabar PO ditutup, barang siap, dan tagihan baru masuk ke sini.",
-      "mulai": 126.526,
-      "selesai": 130.802,
+      "mulai": 191.224,
+      "selesai": 195.5,
       "narasiDari": "[friendly] Kabar P,O ditutup, barang siap, dan tagihan baru masuk ke sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Terakhir, klik Akun Saya.",
       "sorot": "Akun Saya",
-      "mulai": 131.152,
-      "selesai": 132.876,
+      "mulai": 195.85,
+      "selesai": 197.574,
       "narasiDari": "[friendly] Terakhir, klik Akun Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Alamat Pengiriman, Saldo Saya, dan Riwayat Pembayaran ada di sini.",
-      "mulai": 133.226,
-      "selesai": 137.778,
+      "mulai": 197.924,
+      "selesai": 202.476,
       "narasiDari": "[friendly] Alamat Pengiriman, Saldo Saya, dan Riwayat Pembayaran ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau masih bingung, klik Hubungi Admin di bagian bawah.",
       "sorot": "Hubungi Admin",
-      "mulai": 138.128,
-      "selesai": 141.99,
+      "mulai": 202.826,
+      "selesai": 206.688,
       "narasiDari": "[warmly] Kalau masih bingung, klik Hubungi Admin di bagian bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sekarang sudah tahu harus buka yang mana, kan? Selamat belanja!",
-      "mulai": 142.34,
-      "selesai": 146.684,
+      "mulai": 207.038,
+      "selesai": 211.383,
       "narasiDari": "[cheerfully] Sekarang sudah tahu harus buka yang mana, kan? Selamat belanja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     }
   ],
   "ringkasan": [
     "Klik Keep Produk supaya terpesan",
-    "Cek barang dan paket di menu Keep",
-    "Yang belum dibayar ada di Tagihan"
+    "Baca label barangmu di menu Keep",
+    "Klik nomor tagihan untuk lihat rincian"
   ],
   "caption": {
     "pembuka": "Masih bingung bedanya Keranjang, Keep, dan Tagihan? Kenalan dulu sama halaman tokonya:",
