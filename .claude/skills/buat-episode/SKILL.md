@@ -161,6 +161,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    waktu kata ElevenLabs (`05-waktu-kata.json`), layar memuat dibuang dari jam video (`muat`), jam disamakan lewat kilat
    magenta; `hapus-jeda`/`rapatkan-narasi`/`geser-klik` tidak perlu. Sesudah `--gabung`: potret tiap 2 bingkai sesudah
    setiap klik, tutup skeleton/isian kosong/"Memeriksa harga"/keranjang kosong lewat `05-koreksi-bingkai.sh`.
+5m. **Promosi produk = Katalog Saya, bukan Bagikan ke WA** (pemilik 23 Des 2026): link Bagikan ke WA mengarah ke website toko,
+   link Katalog Saya ke website reseller sendiri. Episode untuk reseller tidak mengajarkan tombol Bagikan ke WA.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
