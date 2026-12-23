@@ -177,13 +177,14 @@ async function rekam(bab) {
     await luar(pas, t + 0.05);
   }
   const gulir = (y, ms = 1800) => page.evaluate(([y, ms]) => window.__ke(y, ms), [y, ms]);
+  const geserKe = async (d, y, ms) => { const h = await el(d); await h.evaluate((e, [y, ms]) => window.__geser(e, y, ms), [y, ms]); };
   const nav = (t) => ({ css: 'nav a, nav button', t: new RegExp(`(^| )${t}$`), n: -1 });
   const btn = (t, n = 0) => ({ t, n, naik: 'tombol' });
   const kartu = (t, n = 0) => ({ t, n, naik: 'kartu' });
   const klikLuar = async (d) => { const h = await el(d); await h.evaluate((e) => e.scrollIntoView({ block: 'center', inline: 'center' })); await h.tap(); };
   const atas = () => page.evaluate(() => window.scrollTo(0, 0));
   const aman = (f) => (CEPAT ? async (...a) => { try { await f(...a); } catch (e) { console.log(`  GAGAL ${e.message.slice(0, 170)}`); } } : f);
-  const alat = { page, K, S: aman(S), X: aman(X), W, el, luar, buka, gulir, nav, btn, kartu, klikLuar, atas, jeda, sampai, tenang, B, akhir: () => akhir };
+  const alat = { page, K, S: aman(S), X: aman(X), W, el, luar, buka, gulir, geserKe, nav, btn, kartu, klikLuar, atas, jeda, sampai, tenang, B, akhir: () => akhir };
   let gagal;
   try { await BAB[bab](alat); await sampai(akhir + 0.02); if (bab === 11) await sampai(akhir + 0.6); } catch (e) { gagal = e; await page.screenshot({ path: path.join(os.tmpdir(), `${KODE}-gagal-${bab}.png`) }).catch(() => {}); }
   data.akhirVideo = jam(); data.buang = buang;

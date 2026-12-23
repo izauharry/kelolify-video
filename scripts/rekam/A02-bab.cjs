@@ -50,13 +50,13 @@ module.exports = {
     await K(14); await S({ t: /^UTAMA$/i, dalam: isi }, 'Utama', undefined, { nama: 'Utama', tepi: 6 });
     await K(15); await S([baris('Pusat Tindakan'), baris('Dashboard')], 'Pusat', 'jadi', { ...pas, nama: 'Pusat Tindakan dan Dashboard' }); await X(baris('Pelanggan'), 'Pelanggan', /^Menampilkan \d/, { nama: 'Pelanggan' });
     await K(16); await gulir(360, 1500); await gulir(0, 1300);
-    await K(17); await S([tab('Reseller'), tab('Agen')], 'level', 'statusnya', { ...pas, nama: 'Tab level' }); await S(tab('Nonaktif'), 'statusnya', -0.75, { ...pas, nama: 'Nonaktif' });
-    await K(18); await S(tab('Pending'), 'Pending', undefined, { ...pas, nama: 'Pending' });
+    await K(17); await S([tab('Reseller'), tab('Agen')], 'level', 'dan', { ...pas, nama: 'Tab level' }); await S(tab('Nonaktif'), 'dan', -0.9, { ...pas, nama: 'Nonaktif' });
+    await K(18); await S(tab('Pending'), 'isinya', undefined, { ...pas, nama: 'Pending' });
     const nama = await page.evaluate(() => window.__ganti('UJI T5 1209 Rina'));
     const kartu = { t: nama, naik: 'kartu', dalam: isi };
     await K(19); await S({ t: 'Customer', dalam: kartu }, 'level', 'total', { nama: 'Level' }); await S({ t: /belanja$/, dalam: kartu }, 'total', 'order', { nama: 'Total belanja' }); await S({ t: /^Order terakhir/, dalam: kartu }, 'order', undefined, { nama: 'Order terakhir' });
     await K(20); await S(btn('Tambah Pelanggan'), 'Tambah', undefined, { ...pas, nama: 'Tambah Pelanggan' });
-    await K(21); await S({ t: 'Buat Pesanan', naik: 'tombol', dalam: kartu }, 'Buat', undefined, { ...pas, nama: 'Buat Pesanan' });
+    await K(21); await S({ t: 'Buat Pesanan', naik: 'tombol', dalam: kartu }, 'mencatat', undefined, { ...pas, nama: 'Buat Pesanan' });
     await K(22); await X({ t: 'Edit', naik: 'tombol', dalam: kartu }, 'Edit', 'Admin Handler', { nama: 'Edit' });
     await K(23); await S(label('NAMA$'), 'nama', 'nomor', { nama: 'Nama' }); await S(label('NO HP / WHATSAPP$'), 'nomor', 'levelnya', { nama: 'Nomor WA' }); await S(label('LEVEL PELANGGAN$'), 'levelnya', undefined, { nama: 'Level' });
     await K(24); await S(/^Menentukan diskon harga/, 'menentukan', undefined, { nama: 'Penjelasan level' });
@@ -75,13 +75,20 @@ module.exports = {
     await K(32); await S(tab('Ready Stock'), 'Stok', undefined, { ...pas, paksa: true, y: 200, nama: 'Ready Stock' });
     await K(33); await X(tab('PO Datang'), 'Datang', undefined, { nama: 'PO Datang' });
     await luar(async () => { await klikLuar(tab('Ready Stock')); await m.el(/^dipesan \d+$/); });
+    await page.addStyleTag({ content: 'html,body{overflow-x:clip!important}' });
     const n = await page.evaluate(() => { const q = [...document.querySelectorAll('main *')].filter((e) => !e.children.length || /^dipesan \d+$/.test(e.innerText)).filter((e) => /^dipesan \d+$/.test((e.innerText || '').trim()) && e.getBoundingClientRect().height && ![...e.children].some((c) => /^dipesan/.test(c.innerText))); return Math.max(0, q.findIndex((e) => /^dipesan [1-9]/.test(e.innerText.trim()))); });
-    console.log('  varian ke-', n);
-    await K(34); await S({ t: /^\d+ ?pcs bebas$/, n, dalam: isi }, 'bebas', undefined, { nama: 'Bebas', paksa: true, y: 330 });
+    await luar(async () => { const h = await m.el({ t: /^dipesan \d+$/, n, dalam: isi }); await h.evaluate((e) => window.scrollTo(0, scrollY + e.getBoundingClientRect().top - 330)); });
+    await K(34); await S({ t: /^\d+ ?pcs bebas$/, n, dalam: isi }, 'bebas', undefined, { nama: 'Bebas' });
     await K(35); await S({ t: /^dipesan \d+$/, n, dalam: isi }, 'dipesan', undefined, { nama: 'Dipesan' });
     await K(36); await S({ ...btn('Tambah'), n }, 'Tambah', 'Kurangi', { ...pas, nama: 'Tambah' }); await S({ ...btn('Kurangi'), n }, 'Kurangi', undefined, { ...pas, nama: 'Kurangi' });
-    await K(37); await X({ ...btn('Kartu'), n }, 'Kartu', 'Kartu Stok', { nama: 'Kartu' });
-    await K(38); await S({ t: 'Penjualan', naik: 'tombol' }, 'barang', 'lengkap', { ...pas, nama: 'Barang keluar' }); await S({ t: /^\d+ Nov 2026, \d/, n: 2 }, 'tanggalnya', undefined, { nama: 'Tanggal' });
+    // Halaman stok sangat berat (651 varian): lembar Kartu Stok sudah terisi di DOM tetapi gambarnya tertinggal di rekaman.
+    // Kartu produk di luar layar disembunyikan dari pelukis, lalu lembarnya dipaksa tergambar ulang.
+    const kartuTerisi = async () => {
+      await m.el(/^\d+ (Nov|Des) 2026, \d/, 25000); await m.jeda(1200);
+      await page.evaluate(async () => { const r = () => new Promise((ok) => requestAnimationFrame(ok)); document.body.style.opacity = '0.99'; await r(); await r(); document.body.style.opacity = ''; await r(); }); await m.jeda(1500);
+    };
+    await K(37); await X({ ...btn('Kartu'), n }, 'Kartu', kartuTerisi, { nama: 'Kartu' });
+    await K(38); await S({ t: /^(Penjualan|Retur\/Batal|Saldo Awal)$/, naik: 'tombol', n: 0 }, 'barang', 'lengkap', { ...pas, nama: 'Barang keluar' }); await S({ t: /^\d+ (Nov|Des) 2026, \d/, n: 0 }, 'tanggalnya', undefined, { nama: 'Tanggal' });
   },
   // 4. Promo & Diskon
   4: async (m) => {
@@ -93,7 +100,7 @@ module.exports = {
     await K(41); await S(label('Berakhir$'), 'Tanggal', 'jadi', { nama: 'Berakhir' }); await S(/^Kosongkan salah satunya/, 'promonya', undefined, { nama: 'Promo berhenti sendiri' });
     await daftar();
     await K(42); await X(baris('Voucher'), 'Voucher', 'Buat Voucher', { nama: 'Voucher' });
-    await K(43); await S({ ...btn('Produk'), dalam: isi }, 'produk', 'ada#2', { ...pas, nama: 'Voucher produk' }); await S(btn('Ongkir'), 'ongkir', undefined, { ...pas, nama: 'Voucher ongkir' });
+    await K(43); await S({ css: 'main button:not(nav *)', t: 'Produk' }, 'produk', 'ada#2', { ...pas, nama: 'Voucher produk' }); await S(btn('Ongkir'), 'ongkir', undefined, { ...pas, nama: 'Voucher ongkir' });
     await K(44); await S(/^Voucher memiliki dua metode/, 'tampil', 'bisa#2', { nama: 'Tampil di Daftar' }); await S({ css: 'main button', t: 'Pakai Kode' }, 'kode', undefined, { ...pas, nama: 'Pakai Kode' });
     await daftar();
     await K(45); await X(baris('Bundling'), 'Bundling', 'Buat Bundling', { nama: 'Bundling' });
@@ -112,7 +119,7 @@ module.exports = {
     const { K, S, X, gulir, btn, luar, klikLuar, el, page } = m, menu = keMenu(m), buka = ke(m);
     await menu('Laporan');
     await K(53); await X(baris('Laporan'), 'Laporan', 'Laporan Laba Rugi', { nama: 'Laporan' });
-    await K(54); await S({ t: 'Keuangan', naik: 1, dalam: isi }, 'Keuangan', 'Penjualan', { nama: 'Keuangan' }); await S({ t: 'Penjualan', naik: 1, dalam: isi }, 'Penjualan', 'sampai', { nama: 'Penjualan', y: 300, ms: 380 }); await S({ t: 'Operasional', naik: 1, dalam: isi }, 'Operasional', undefined, { nama: 'Operasional', y: 300, ms: 380 });
+    await K(54); await S({ t: 'Keuangan', naik: 1, dalam: isi }, 'Keuangan', 'Penjualan', { nama: 'Keuangan' }); await m.geserKe({ t: 'Penjualan', naik: 1, dalam: isi }, 300, 700); await m.sampai(m.W('sampai', 1)); await m.geserKe({ t: 'Operasional', naik: 1, dalam: isi }, 300, 700); await m.sampai(m.akhir());
     await luar(async () => { await page.evaluate(() => window.scrollTo(0, 0)); });
     await K(55); await X(baris('Laporan Laba Rugi'), 'Rugi#2', 'Export PDF', { nama: 'Laporan Laba Rugi' });
     await buka('laporan', 'Laporan Laba Rugi', async () => { const h = await el(baris('Piutang per Pelanggan')); await h.evaluate((e) => e.scrollIntoView({ block: 'center' })); });
@@ -131,7 +138,7 @@ module.exports = {
     await K(65); await X(baris('Saldo Bank / Kas'), 'Kas', 'Total Saldo Tercatat', { nama: 'Saldo Bank / Kas' });
     await K(66); await S({ t: /^BCA 1234567890/, naik: 'tombol', dalam: isi }, 'rekening', 'uang#2', { ...pas, nama: 'Rekening BCA' }); await S({ t: 'Tunai / Kas Toko', naik: 'tombol', dalam: isi }, 'tunai', undefined, { ...pas, nama: 'Tunai' });
     await K(67); await X(btn('Riwayat Semua'), 'otomatis', undefined, { nama: 'Riwayat Semua' });
-    await luar(async () => { await klikLuar({ ...btn('Saldo'), dalam: isi }); await el({ ...btn('Mutasi'), dalam: isi }); });
+    await buka('saldo-bank', 'Total Saldo Tercatat');
     await K(68); await X(btn('Mutasi'), 'Mutasi', 'Mutasi Antar Rekening', { nama: 'Mutasi' });
     await buka('saldo-bank', 'Total Saldo Tercatat');
     await K(69); await S(['Total Saldo Tercatat', /^\d+ rekening & kas/], 'catatan', undefined, { nama: 'Total Saldo Tercatat' });
@@ -141,7 +148,7 @@ module.exports = {
     await menu('Terminal Cek Transfer Otomatis');
     await K(72); await X(baris('Terminal Cek Transfer Otomatis'), 'Otomatis', 'HP pembaca notifikasi', { nama: 'Terminal Cek Transfer Otomatis' });
     await K(73); await gulir(160, 1800);
-    await K(74); await S('HP pembaca notifikasi', 'HP', 'dari', { nama: 'HP pembaca notifikasi', tepi: 6 }); await S({ t: /Sobat BRI!/, n: 0 }, 'transfer', undefined, { nama: 'Isi notifikasi bank', y: 420 });
+    await K(74); await S('HP pembaca notifikasi', 'membaca', 'dari', { nama: 'HP pembaca notifikasi', tepi: 6 }); await S({ t: /Sobat BRI!/, n: 0 }, 'transfer', undefined, { nama: 'Isi notifikasi bank', y: 420 });
     await K(75); await S({ t: /^Tagihan #\d+/, n: 0, dalam: isi }, 'dicocokkan', undefined, { nama: 'Tagihan yang cocok' });
     await K(76); await X(tab('Perlu tindakan'), 'tindakan', undefined, { nama: 'Perlu tindakan' });
   },
@@ -184,7 +191,7 @@ module.exports = {
     await K(98); await S({ t: 'Siska', n: 1, dalam: isi }, 'admin', undefined, { nama: 'Admin pemegang merek', tepi: 5 });
     await menu('Kategori & Segmen');
     await K(99); await X(baris('Kategori & Segmen'), 'Segmen', 'Gamis', { nama: 'Kategori & Segmen' });
-    await K(100); await S({ t: 'Gamis', n: 0, dalam: isi }, 'Gamis', 'atau', { nama: 'Gamis', tepi: 8 }); await S({ t: 'Tunik', n: 0, dalam: isi }, 'Tunik', 'Segmen', { nama: 'Tunik', tepi: 8 }); await S({ t: 'Anak', n: 0, dalam: isi }, 'Anak', 'atau#2', { nama: 'Anak', tepi: 8, y: 330 }); await S({ t: 'Dewasa', n: 0, dalam: isi }, 'Dewasa', undefined, { nama: 'Dewasa', tepi: 8 });
+    await K(100); await S({ t: 'Gamis', n: 0, dalam: isi }, 'Gamis', 1.95, { nama: 'Gamis', tepi: 8 }); await S({ t: 'Tunik', n: 0, dalam: isi }, 'Tunik', 'misalnya#2', { nama: 'Tunik', tepi: 8 }); await S({ t: 'Anak', n: 0, dalam: isi }, 'Anak', 'atau#2', { nama: 'Anak', tepi: 8, y: 330 }); await S({ t: 'Dewasa', n: 0, dalam: isi }, 'Dewasa', undefined, { nama: 'Dewasa', tepi: 8 });
     await K(101); await gulir(420, 1700);
     await menu('Rail Custom Beranda');
     await K(102); await X(baris('Rail Custom Beranda'), 'Beranda', 'Buat Rail Baru', { nama: 'Rail Custom Beranda' });
@@ -229,11 +236,11 @@ module.exports = {
     const setel = (t) => ({ t, dalam: isi, naik: 1 });
     await menu(/^PENGATURAN$/i, 250);
     await K(124); await S({ t: /^PENGATURAN$/i, dalam: isi }, 'Pengaturan', 'Kita', { nama: 'Pengaturan', tepi: 6 }); await X(baris('Pengaturan Website'), 'Website', 'Nama Toko & Logo', { nama: 'Pengaturan Website' });
-    await K(125); await S([{ t: 'Nama toko', dalam: isi }, { css: 'main input', n: 0 }], 'Nama', 'logo', { nama: 'Nama toko' }); await S({ t: 'Ganti Logo', naik: 'tombol' }, 'logo', 'nomor', { ...pas, nama: 'Logo' }); await S([{ t: 'Nomor WhatsApp', dalam: isi }, { css: 'input', n: 0, dalam: { t: 'WhatsApp Admin', naik: 'kartu' } }], 'nomor', undefined, { nama: 'Nomor WhatsApp' });
+    await K(125); await S([{ t: 'Nama toko', dalam: isi }, { css: 'main input', n: 0 }], 'Nama', 'logo', { nama: 'Nama toko' }); await S({ t: 'Ganti Logo', naik: 'tombol' }, 'logo', 'nomor', { ...pas, nama: 'Logo' }); await S([{ t: 'Nomor WhatsApp', dalam: isi }, { css: 'input', n: 0, dalam: { t: 'WhatsApp Admin', naik: 'kartu' } }], 'admin', undefined, { nama: 'Nomor WhatsApp' });
     await K(126); await S({ t: 'Pembeli', dalam: isi, n: 0 }, 'aturan', undefined, { nama: 'Pembeli', tepi: 6 });
     await K(127); await S(setel('Pendaftaran Pelanggan Baru'), 'Pendaftaran', undefined, { nama: 'Pendaftaran Pelanggan Baru' });
-    await K(128); await S(setel('Pembeli Tanpa Akun'), 'Pembeli', undefined, { nama: 'Pembeli Tanpa Akun' });
-    await K(129); await S(setel('Batas Keep Ready Stock'), 'Batas', undefined, { nama: 'Batas Keep Ready Stock' });
+    await K(128); await S(setel('Pembeli Tanpa Akun'), 'Pembeli', -0.8, { nama: 'Pembeli Tanpa Akun' });
+    await K(129); await S(setel('Batas Keep Ready Stock'), 'mengatur', undefined, { nama: 'Batas Keep Ready Stock' });
     await K(130); await S(/^Keep ready stock yang belum dibayar hangus/, 'lewat', undefined, { nama: 'Hangus otomatis' });
     await K(131); await S(setel('Tempo Bayar Tagihan'), 'Tempo', undefined, { nama: 'Tempo Bayar Tagihan' });
     await K(132); await S({ t: 'Simpan Setelan', naik: 'tombol' }, 'Simpan', undefined, { ...pas, nama: 'Simpan Setelan' });
@@ -245,7 +252,7 @@ module.exports = {
     await K(136); await S(baris('Link Bio'), 'Link', undefined, { ...pas, nama: 'Link Bio' });
     await K(137); await S(baris('Posting Otomatis'), 'Posting', 'dan', { ...pas, nama: 'Posting Otomatis' }); await S(baris('Pixel Iklan'), 'Pixel', undefined, { ...pas, nama: 'Pixel Iklan' });
     await menu('Shopee');
-    await K(138); await S(baris('TikTok Shop'), 'TikTok', 'untuk', { ...pas, nama: 'TikTok Shop' }); await X(baris('Shopee'), 'menghubungkan', 'Koneksi & Status', { nama: 'Shopee' });
+    await K(138); await S([baris('Shopee'), baris('TikTok Shop')], 'Shopee', 'menghubungkan', { ...pas, nama: 'Shopee dan TikTok Shop' }); await X(baris('Shopee'), 'marketplace', 'Koneksi & Status', { nama: 'toko marketplace' });
     await K(139); await S(baris('Koneksi & Status'), 'terhubung', undefined, { ...pas, nama: 'Koneksi & Status' });
     await K(140); await S(baris('Ekspor ke Shopee (file Excel)'), 'Produknya', undefined, { ...pas, nama: 'Ekspor lewat file Excel' });
   },
@@ -255,7 +262,7 @@ module.exports = {
     await menu('Pengaturan Website', 300);
     await K(141); await gulir(await m.page.evaluate(() => scrollY + 380), 1500);
     await menu('Pengaturan Print');
-    await K(142); await X(baris('Pengaturan Print'), 'Print', 'Cetak Contoh', { nama: 'Pengaturan Print' }); await S(btn('Label Resi'), 'label', 'surat', { ...pas, nama: 'Label Resi' }); await S(btn('Surat Jalan'), 'surat', 'struk', { ...pas, nama: 'Surat Jalan' }); await S(btn('Struk Kasir'), 'struk', 'dan', { ...pas, nama: 'Struk Kasir' }); await S(btn('Detail Tagihan'), 'tagihan', undefined, { ...pas, nama: 'Detail Tagihan' });
+    await K(142); await X(baris('Pengaturan Print'), 'Print', 'Cetak Contoh', { nama: 'Pengaturan Print' }); await S([btn('Label Resi'), btn('Surat Jalan'), btn('Struk Kasir'), btn('Detail Tagihan')], 'label', undefined, { ...pas, nama: 'Label, surat jalan, struk, tagihan' });
     await K(143); await S(btn('Cetak Contoh'), 'Cetak', undefined, { ...pas, nama: 'Cetak Contoh' });
     await menu('Template WhatsApp');
     await K(144); await X(baris('Template WhatsApp'), 'WhatsApp', 'Bagikan Tagihan ke WhatsApp', { nama: 'Template WhatsApp' });
@@ -297,7 +304,7 @@ module.exports = {
     await K(168); await S({ css: 'main button, main a', t: 'Template', n: 0 }, 'Template', 'isi', { ...pas, nama: 'Template' }); await S({ t: /^Pilih File Excel/, naik: 'tombol', n: 0 }, 'unggah', undefined, { ...pas, nama: 'Unggah file' });
     await menu('Stok Opname');
     await K(169); await X(baris('Stok Opname'), 'Opname', 'Scan Stok Opname', { nama: 'Stok Opname' });
-    await K(170); await S('Stok Opname via Excel', 'Excel', 'atau', { nama: 'Lewat Excel', tepi: 6 }); await S({ t: 'Scan Stok Opname', naik: 'tombol' }, 'scan', undefined, { ...pas, nama: 'Scan Stok Opname' });
+    await K(170); await S({ t: 'Import & Export Stok Opname', naik: 'tombol' }, 'Excel', 'atau', { ...pas, nama: 'Lewat Excel' }); await S({ t: 'Scan Stok Opname', naik: 'tombol' }, 'scan', undefined, { ...pas, nama: 'Scan Stok Opname' });
     await menu('Backup & Restore Toko');
     await K(171); await S(baris('Backup & Restore Toko'), 'Backup', undefined, { ...pas, nama: 'Backup & Restore Toko' });
     await K(172); await S({ t: /^Cadangkan \/ pulihkan/, dalam: isi }, 'Restore', undefined, { nama: 'Cadangkan dan pulihkan' });
@@ -305,7 +312,7 @@ module.exports = {
     await K(174); await S({ t: /^Hapus massal data/, dalam: isi }, 'dibuka', undefined, { nama: 'Hapus massal data toko' });
     await K(175); await S({ t: 'Logout', naik: 'tombol' }, 'Log', undefined, { ...pas, nama: 'Logout' });
     await K(176); await gulir(0, 1700);
-    await K(177); await S(baris('Pengaturan Website'), 'Website', 'Rekening', { ...pas, nama: 'Pengaturan Website', ms: 600 }); await S(baris('Pengaturan Rekening'), 'Rekening', 'dan', { ...pas, nama: 'Pengaturan Rekening' }); await S(baris('Pengaturan Ekspedisi'), 'Ekspedisi', undefined, { ...pas, nama: 'Pengaturan Ekspedisi' });
+    await K(177); await S(baris('Pengaturan Website'), 'Website', 'Rekening', { ...pas, nama: 'Pengaturan Website', ms: 600 }); await S([baris('Pengaturan Ekspedisi'), baris('Pengaturan Rekening')], 'Rekening', undefined, { ...pas, nama: 'Pengaturan Rekening dan Ekspedisi' });
     await K(178); await gulir(0, 1500); await S(nav('Akun'), 'berikutnya', undefined, { tepi: -2, nama: 'Akun' });
   },
 };
