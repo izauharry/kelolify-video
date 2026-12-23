@@ -240,6 +240,11 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5ac. **Kotak sorot hilang sebelum halaman bergeser** (ep13, 24 Des 2026): sesudah `--gabung`/perapatan jalankan `python3 scripts/rekam/tampil-sampai.py <id>`; tanpa itu kotak
    tersisa 0,1-0,3 dtk di atas isi yang sudah berganti atau terseret ke bawah subtitle. Diperiksa cek-sop mulai episode 13. Menyambung potongan render ulang: `trim`+`concat` per bingkai, jangan `overlay` (bingkai lama terselip).
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
+8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
+   PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
+   **Antre:** satu render sekaligus di PC, untuk semua thread (serial pembeli dan admin). Sebelum mulai, cek proses Remotion/Chrome Headless yang berjalan dan
+   thread video lain; ada yang merender → tunggu selesai. Jangan berganti cabang git, `git pull`, atau menghapus aset di folder itu saat thread lain merender.
+   Cek SOP, cek klik per bingkai, dan `qa-visual` tetap dijalankan pada hasilnya sebelum dikirim.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
