@@ -29,6 +29,8 @@ export type Ketukan = {
    * sentuh tampil mulai saat ketukan, tanpa ancang-ancang, supaya tidak melayang di posisi yang salah.
    */
   segera?: boolean;
+  /** Kotak dan titik baru tampil mulai detik ini (halaman masih bergeser sebelumnya). */
+  tampilSejak?: number;
   /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
   lama?: number;
 };
@@ -51,6 +53,8 @@ export type DataRekaman = {
   bingkai?: "hp" | "laptop";
   /** Khusus laptop: nama situs di bilah alamat mulai detik `t`. */
   situs?: { t: number; nama: string }[];
+  /** Warna bilah status HP mengikuti layar (mis. layar utama berwarna). Mulai `t`, melebur 0,28 dtk. Kosong = putih. */
+  bilahStatus?: { t: number; latar: string; teks: string }[];
 };
 
 /** Kalimat narasi/subtitle. `mulai`/`selesai` dalam detik rekaman. */
@@ -140,6 +144,9 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
     const dasar = Math.min(ZOOM_DASAR, Math.max(...g.map((p) => p.z)));
     for (const p of g) p.z = Math.max(1.1, Math.min(dasar, (1.08 * data.lebar) / Math.max(p.w, 1)));
     for (let i = 1; i < g.length; i++) {
+      // Kamera tidak meloncat: geseran berikutnya menunggu geseran sebelumnya selesai.
+      g[i].dari = Math.max(g[i].dari, g[i - 1].sampai);
+      g[i].sampai = Math.max(g[i].sampai, g[i].dari + GESER_MIN);
       if (g[i - 1].sorot) continue;
       g[i].dari = Math.max(g[i].dari, g[i - 1].t + 0.05, g[i - 1].sampai);
       g[i].sampai = Math.max(g[i].sampai, g[i].dari + GESER_MIN);

@@ -62,7 +62,9 @@ const KAKU = [
   [/\b(masih|jadi|sudah)\s+mati\b|\btombol\w*\s+(sudah\s+)?(nyala|mati)\b|\bsudah\s+nyala\b/i, 'tombol "mati/nyala": tulis "belum/sudah bisa diklik"'],
   [/\bterbit\b/i, '"terbit" kaku: "sudah jadi"/"sudah dibuat"'],
   [/\b\w+\s+pun\b/i, '"…pun" kaku untuk narasi'],
+  [/\bkios(nya|mu)?\b/i, 'kata "kios" tidak dipakai (pemilik 23 Des, ep7): "rumah"/"alamat baru"'],
   [/\bternyata\b/i, '"Ternyata" kaku: "Oh, …"'],
+  [/\bikonnya\b|\bikon toko(nya)?\b/i, '"ikonnya/ikon toko" kaku: tulis "aplikasinya" (pemilik 23 Des, ep6)'],
 ];
 const teksBahasa = nas.kalimat.map((k) => ({ k, s: [k.teks, (k.narasiDari ?? "").replace(/\{.*$/, "")].join(" ") }));
 for (const { k, s } of teksBahasa) for (const [re, pesan] of KAKU) if (re.test(s)) GAGAL(`${komp(k.mulai)} dtk "${k.teks}": ${pesan}`);
@@ -76,6 +78,7 @@ if (id >= "09") {
     nas.caption?.pembuka ?? "",
     ...(nas.caption?.tagar ?? []),
   ];
+  for (const s of semuaTeks) if (/(nggak|tidak|tanpa) (perlu |usah )?(nunggu|menunggu|tunggu) admin/i.test(s)) GAGAL(`"${s}": tidak berlaku di semua toko (SOP 5s)`);
   for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
 }
 const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
@@ -219,6 +222,21 @@ const zoomKetukan = new Map();
       GAGAL(`${komp(t)} dtk: layar memuat "${kata}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
     execFileSync("rm", ["-rf", dir]);
+  }
+}
+
+// 4k. Dua kotak kuning tidak boleh tampil bersamaan (ep9 23 Des 2026: kotak alamat muncul sebelum tombol sebelumnya
+// diklik). Rentang tampil meniru KotakSorot di LayarRekaman.tsx: sorot mulai 1,0 dtk sebelum t, selesai sebelum kotak berikutnya.
+if (id >= "09") {
+  const awal = (k, seb) => k.t + (k.segera ? 0 : Math.min(-0.13, Math.max((k.tampilSejak ?? -Infinity) - k.t, seb && !seb.sorot ? seb.t + 0.12 - k.t : -Infinity, k.sorot ? -1.0 : -0.5)));
+  const kt = rek.ketukan;
+  const tampil = kt.map((k, i) => {
+    const batas = k.sorot && kt[i + 1] ? awal(kt[i + 1], k) : Infinity;
+    return { k, a: awal(k, kt[i - 1]), b: k.sorot ? Math.min(k.t + (k.lama ?? 2) + 0.4, batas) : k.t + (k.segera ? 0.42 : 0.06) };
+  });
+  for (let i = 1; i < tampil.length; i++) {
+    const lebih = tampil[i - 1].b - tampil[i].a;
+    if (lebih > 0.25) GAGAL(`${komp(tampil[i].k.t)} dtk: kotak "${tampil[i - 1].k.label}" dan "${tampil[i].k.label}" tampil bersamaan ${lebih.toFixed(2)} dtk`);
   }
 }
 

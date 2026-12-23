@@ -1,6 +1,6 @@
 # T10 · Cari dan simpan produk (serial tutorial pembeli)
 
-- **Status:** draf, menunggu persetujuan pemilik. Data episode: `naskah/tutorial/10-cari-dan-simpan-produk.json`.
+- **Status:** naskah disetujui pemilik 23 Des 2026 20.25 WIB. Data episode: `naskah/tutorial/10-cari-dan-simpan-produk.json`.
 - **Topik dipilih pemilik 23 Des 2026.** Penerima video: pembeli dan mitra toko yang sudah punya akun.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat).
 
