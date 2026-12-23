@@ -231,7 +231,7 @@ const zoomKetukan = new Map();
   const batasBawah = angka("BATAS_FOKUS_BAWAH"), batasAtas = angka("BATAS_FOKUS_ATAS");
   if (!batasBawah || !batasAtas) GAGAL("LayarRekaman.tsx tanpa BATAS_FOKUS_BAWAH/ATAS: kamera bisa mendorong tombol ke bawah subtitle/bar langkah");
   else {
-    const W = 1080, H = 1920, lebarHP = 700, atas = 330, bezel = 18, bilah = 70, pusatY = 880;
+    const W = 1080, H = 1920, lebarHP = rek.bingkai === "laptop" ? 1000 : 700, atas = 330, bezel = 18, bilah = 70, pusatY = 880;
     const ZONA_SUB = 1290, ZONA_BAR = 345; // subtitle mulai ±1290 px; bar langkah berakhir ±345 px
     const sk = (lebarHP - bezel * 2) / rek.lebar;
     const tinggiHP = rek.tinggi * sk + bilah + bezel * 2;
