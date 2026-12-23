@@ -73,8 +73,11 @@ for (const [m, s] of buang) {
   a = s;
 }
 simpan.push([a, rek.durasi + 1]);
+// Satu masukan per potongan (-ss/-to): trim bercabang dari satu masukan menyangga seluruh video di memori
+// dan dibunuh OOM pada rekaman ±5 menit (episode 3, 18 Des 2026).
+const masukan = simpan.flatMap(([m, s]) => ["-ss", String(m), "-to", String(s), "-i", pVid]);
 const filter =
-  simpan.map(([m, s], i) => `[0:v]trim=start=${m}:end=${s},setpts=PTS-STARTPTS[v${i}]`).join(";") +
+  simpan.map(([m, s], i) => `[${i}:v]setpts=PTS-STARTPTS[v${i}]`).join(";") +
   ";" +
   simpan.map((_, i) => `[v${i}]`).join("") +
   `concat=n=${simpan.length}:v=1:a=0,fps=30[v]`;
@@ -82,7 +85,7 @@ copyFileSync(pVid, `public/rekaman/${id}.sebelum-hapus-jeda.mp4`);
 copyFileSync(pRek, `public/rekaman/${id}.sebelum-hapus-jeda.json`);
 copyFileSync(pNas, `${pNas}.bak`);
 const tmp = `public/rekaman/${id}.tmp.mp4`;
-execFileSync("ffmpeg", ["-v", "error", "-y", "-i", pVid, "-filter_complex", filter, "-map", "[v]", "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", tmp], { stdio: "inherit" });
+execFileSync("ffmpeg", ["-v", "error", "-y", ...masukan, "-filter_complex", filter, "-map", "[v]", "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", tmp], { stdio: "inherit" });
 renameSync(tmp, pVid);
 
 rek.ketukan = rek.ketukan.map((k) => ({ ...k, t: geser(k.t) }));
