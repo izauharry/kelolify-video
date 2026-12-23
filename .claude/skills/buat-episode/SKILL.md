@@ -185,6 +185,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5r. **Sebutan umum = "mitra", bukan "reseller"** (pemilik 23 Des 2026, ep9): nama level (Reseller, Agen, …) tergantung kebijakan tiap
    toko. Narasi, judul, ringkasan, dan caption memakai "mitra"; level di layar disebut "yang ini"/"levelnya". cek-sop GAGAL
    pada "reseller" mulai episode 09.
+5s. **Syarat yang berbeda tiap toko tidak dijanjikan di video** (pemilik 23 Des 2026, ep9): satu video umum mengajarkan langkahnya;
+   angka/syarat disebut sebagai contoh ("Contohnya di toko ini, …") dan jalur lain disinggung singkat. Syarat tiap toko ditulis di
+   teks WA pengantar yang diisi toko (simpan di naskah .md). cek-sop GAGAL pada "nggak perlu nunggu admin" mulai episode 09.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.

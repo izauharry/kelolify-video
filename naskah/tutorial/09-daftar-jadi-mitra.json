@@ -1,6 +1,6 @@
 {
   "id": "09-daftar-jadi-mitra",
-  "status": "draf",
+  "status": "disetujui",
   "catatan": "Episode 9 serial tutorial pembeli: cara daftar sendiri jadi mitra sampai harga mitra muncul. Topik dipilih pemilik 23 Des 2026. Waktu masih perkiraan (huruf : 14,5) sampai suara dan rekaman ada; field narasi diisi sesudah suara dibuat. Fakta dan rencana rekam: naskah/T09-daftar-jadi-mitra.md.",
   "label": "Tutorial belanja · Episode 9",
   "judul": "Daftar mitra, harga lebih murah",
@@ -9,7 +9,7 @@
   "rekaman": "rekaman/09-daftar-jadi-mitra",
   "potong": {
     "mulai": 0,
-    "selesai": 123.5
+    "selesai": 128.8
   },
   "langkah": [
     {
@@ -25,22 +25,22 @@
     {
       "nomor": 3,
       "judul": "Isi data akun",
-      "mulai": 41.068
+      "mulai": 39.482
     },
     {
       "nomor": 4,
       "judul": "Isi alamat",
-      "mulai": 68.718
+      "mulai": 67.132
     },
     {
       "nomor": 5,
       "judul": "Daftar dan cek harganya",
-      "mulai": 87.042
+      "mulai": 85.456
     },
     {
       "nomor": 6,
       "judul": "Kalau sudah punya akun",
-      "mulai": 108.176
+      "mulai": 113.45
     }
   ],
   "kalimat": [
@@ -48,18 +48,21 @@
       "teks": "Halo! Mau belanja dengan harga lebih murah? Yuk, jadi mitra.",
       "mulai": 0.7,
       "selesai": 4.838,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/01.mp3",
       "narasiDari": "[cheerfully] Halo! Mau belanja dengan harga lebih murah? Yuk, jadi mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Lihat Tunik Alnaira ini. Harga normalnya 65 ribu.",
       "mulai": 4.958,
       "selesai": 8.337,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/02.mp3",
       "narasiDari": "[friendly] Lihat Tunik Alnaira ini. Harga normalnya enam puluh lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kalau kamu sudah jadi mitra, harganya otomatis lebih murah.",
       "mulai": 8.457,
       "selesai": 12.526,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/03.mp3",
       "narasiDari": "[friendly] Kalau kamu sudah jadi mitra, harganya otomatis lebih murah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
@@ -67,6 +70,7 @@
       "mulai": 12.646,
       "selesai": 16.508,
       "sorot": "Akun Saya",
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/04.mp3",
       "narasiDari": "[friendly] Sekarang kita daftar dulu. Klik Akun Saya di menu bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
@@ -74,187 +78,231 @@
       "mulai": 16.628,
       "selesai": 18.228,
       "sorot": "Daftar",
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/05.mp3",
       "narasiDari": "[friendly] Lalu klik Daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Di sini, pilih level mitra yang kamu mau.",
       "mulai": 18.348,
       "selesai": 21.176,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/06.mp3",
       "narasiDari": "[friendly] Di sini, pilih level mitra yang kamu mau. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Nama level dan diskonnya mengikuti toko tempat kamu belanja.",
       "mulai": 21.296,
       "selesai": 25.434,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/07.mp3",
       "narasiDari": "[friendly] Nama level dan diskonnya mengikuti toko tempat kamu belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Contohnya yang ini. Daftarnya gratis, diskonnya 10 persen.",
+      "teks": "Contohnya di toko ini, ada yang gratis dengan diskon 10 persen.",
       "mulai": 25.554,
-      "selesai": 29.554,
-      "narasiDari": "[friendly] Contohnya yang ini. Daftarnya gratis, diskonnya sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "selesai": 29.899,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/08.mp3",
+      "narasiDari": "[friendly] Contohnya di toko ini, ada yang gratis dengan diskon sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Ada juga yang diskonnya lebih besar, tapi harus top-up saldo dulu.",
-      "mulai": 29.674,
-      "selesai": 34.226,
-      "narasiDari": "[friendly] Ada juga yang diskonnya lebih besar, tapi harus top-ap saldo dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Ada juga yang perlu top-up saldo dulu.",
+      "mulai": 30.019,
+      "selesai": 32.639,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/09.mp3",
+      "narasiDari": "[friendly] Ada juga yang perlu top-ap saldo dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Uangnya nggak hilang, nanti jadi saldo buat belanja.",
-      "mulai": 34.346,
-      "selesai": 37.932,
+      "mulai": 32.759,
+      "selesai": 36.346,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/10.mp3",
       "narasiDari": "[warmly] Uangnya nggak hilang, nanti jadi saldo buat belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kita coba yang gratis dulu. Klik levelnya.",
-      "mulai": 38.052,
-      "selesai": 40.948,
+      "mulai": 36.466,
+      "selesai": 39.362,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/11.mp3",
       "narasiDari": "[friendly] Kita coba yang gratis dulu. Klik levelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Isi nama lengkap dan nama tokomu.",
-      "mulai": 41.068,
-      "selesai": 43.344,
+      "mulai": 39.482,
+      "selesai": 41.758,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/12.mp3",
       "narasiDari": "[friendly] Isi nama lengkap dan nama tokomu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Belum punya nama toko? Pakai namamu sendiri juga boleh.",
-      "mulai": 43.464,
-      "selesai": 47.257,
+      "mulai": 41.878,
+      "selesai": 45.671,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/13.mp3",
       "narasiDari": "[warmly] Belum punya nama toko? Pakai namamu sendiri juga boleh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Masukkan nomor WhatsApp yang aktif, nanti dipakai buat masuk.",
-      "mulai": 47.377,
-      "selesai": 51.584,
+      "mulai": 45.791,
+      "selesai": 49.998,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/14.mp3",
       "narasiDari": "[friendly] Masukkan nomor WhatsApp yang aktif, nanti dipakai buat masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Nomornya pernah dipakai order tanpa akun? Chat admin dulu, ya.",
-      "mulai": 51.704,
-      "selesai": 55.98,
+      "mulai": 50.118,
+      "selesai": 54.394,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/15.mp3",
       "narasiDari": "[warmly] Nomornya pernah dipakai order tanpa akun? Chat admin dulu, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Emailnya boleh dikosongkan.",
-      "mulai": 56.1,
-      "selesai": 57.962,
+      "mulai": 54.514,
+      "selesai": 56.376,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/16.mp3",
       "narasiDari": "[friendly] Emailnya boleh dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Buat password minimal 8 karakter, lalu ketik sekali lagi di bawahnya.",
-      "mulai": 58.082,
-      "selesai": 62.841,
+      "mulai": 56.496,
+      "selesai": 61.254,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/17.mp3",
       "narasiDari": "[friendly] Buat password minimal delapan karakter, lalu ketik sekali lagi di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Catat password-nya, biar nggak lupa.",
-      "mulai": 62.961,
-      "selesai": 65.443,
+      "mulai": 61.374,
+      "selesai": 63.857,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/18.mp3",
       "narasiDari": "[warmly] Catat password-nya, biar nggak lupa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sudah terisi semua? Klik Lanjut: Isi Alamat.",
-      "mulai": 65.563,
-      "selesai": 68.598,
+      "mulai": 63.977,
+      "selesai": 67.012,
       "sorot": "Lanjut: Isi Alamat",
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/19.mp3",
       "narasiDari": "[friendly] Sudah terisi semua? Klik Lanjut, Isi Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Akunmu sudah jadi! Sekarang tinggal isi alamatnya.",
-      "mulai": 68.718,
-      "selesai": 72.166,
+      "mulai": 67.132,
+      "selesai": 70.58,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/20.mp3",
       "narasiDari": "[cheerfully] Akunmu sudah jadi! Sekarang tinggal isi alamatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Isi Alamat Sekarang.",
-      "mulai": 72.286,
-      "selesai": 74.01,
+      "mulai": 70.7,
+      "selesai": 72.424,
       "sorot": "Isi Alamat Sekarang",
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/21.mp3",
       "narasiDari": "[friendly] Klik Isi Alamat Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kasih label, misalnya Rumah. Lalu isi nama penerima dan nomor HP.",
-      "mulai": 74.13,
-      "selesai": 78.613,
+      "mulai": 72.544,
+      "selesai": 77.027,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/22.mp3",
       "narasiDari": "[friendly] Kasih label, misalnya Rumah. Lalu isi nama penerima dan nomor hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Tulis alamat lengkapnya, lalu pilih kecamatanmu dari daftar.",
-      "mulai": 78.733,
-      "selesai": 82.871,
+      "mulai": 77.147,
+      "selesai": 81.285,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/23.mp3",
       "narasiDari": "[friendly] Tulis alamat lengkapnya, lalu pilih kecamatanmu dari daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Kota dan kode posnya langsung terisi. Klik Tambah Alamat.",
-      "mulai": 82.991,
-      "selesai": 86.922,
+      "mulai": 81.405,
+      "selesai": 85.336,
       "sorot": "Tambah Alamat",
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/24.mp3",
       "narasiDari": "[friendly] Kota dan kode posnya langsung terisi. Klik Tambah Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Alamatnya sudah masuk. Terakhir, klik Daftar Sekarang.",
-      "mulai": 87.042,
-      "selesai": 90.766,
+      "mulai": 85.456,
+      "selesai": 89.18,
       "sorot": "Daftar Sekarang",
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/25.mp3",
       "narasiDari": "[friendly] Alamatnya sudah masuk. Terakhir, klik Daftar Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "teks": "Selamat, kamu sudah jadi mitra! Nggak perlu nunggu admin.",
-      "mulai": 90.886,
-      "selesai": 94.817,
-      "narasiDari": "[cheerfully] Selamat, kamu sudah jadi mitra! Nggak perlu nunggu admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Selamat, kamu sudah jadi mitra!",
+      "mulai": 89.3,
+      "selesai": 91.438,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/26.mp3",
+      "narasiDari": "[cheerfully] Selamat, kamu sudah jadi mitra! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Klik Mulai Belanja dengan Harga Khusus.",
-      "mulai": 94.937,
-      "selesai": 97.627,
+      "mulai": 91.558,
+      "selesai": 94.248,
       "sorot": "Mulai Belanja dengan Harga Khusus",
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/27.mp3",
       "narasiDari": "[friendly] Klik Mulai Belanja dengan Harga Khusus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sekarang buka lagi Tunik Alnaira yang tadi.",
-      "mulai": 97.747,
-      "selesai": 100.712,
+      "mulai": 94.368,
+      "selesai": 97.333,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/28.mp3",
       "narasiDari": "[friendly] Sekarang buka lagi Tunik Alnaira yang tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Harganya turun, dari 65 ribu jadi 58.500.",
-      "mulai": 100.832,
-      "selesai": 103.66,
+      "mulai": 97.453,
+      "selesai": 100.281,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/29.mp3",
       "narasiDari": "[cheerfully] Harganya turun, dari enam puluh lima ribu jadi lima puluh delapan ribu lima ratus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Setiap kamu masuk pakai akun ini, harga mitra langsung muncul.",
-      "mulai": 103.78,
-      "selesai": 108.056,
+      "mulai": 100.401,
+      "selesai": 104.677,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/30.mp3",
       "narasiDari": "[friendly] Setiap kamu masuk pakai akun ini, harga mitra langsung muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
+      "teks": "Kalau levelmu perlu top-up, transfer dulu sesuai petunjuk di layar.",
+      "mulai": 104.797,
+      "selesai": 109.417,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/31.mp3",
+      "narasiDari": "[friendly] Kalau levelmu perlu top-ap, transfer dulu sesuai petunjuk di layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "teks": "Setelah admin konfirmasi, harga mitramu langsung aktif.",
+      "mulai": 109.537,
+      "selesai": 113.33,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/32.mp3",
+      "narasiDari": "[warmly] Setelah admin konfirmasi, harga mitramu langsung aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
       "teks": "Kalau kamu sudah punya akun, nggak perlu daftar ulang.",
-      "mulai": 108.176,
-      "selesai": 111.9,
+      "mulai": 113.45,
+      "selesai": 117.174,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/33.mp3",
       "narasiDari": "[friendly] Kalau kamu sudah punya akun, nggak perlu daftar ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Buka Akun Saya, lalu klik Daftar Mitra.",
-      "mulai": 112.02,
-      "selesai": 114.71,
+      "mulai": 117.294,
+      "selesai": 119.984,
       "sorot": "Daftar Mitra",
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/34.mp3",
       "narasiDari": "[friendly] Buka Akun Saya, lalu klik Daftar Mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Pilih levelnya, isi alamat, lalu klik Daftar Sekarang.",
-      "mulai": 114.83,
-      "selesai": 118.554,
+      "mulai": 120.104,
+      "selesai": 123.828,
       "sorot": "Daftar Sekarang",
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/35.mp3",
       "narasiDari": "[friendly] Pilih levelnya, isi alamat, lalu klik Daftar Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "teks": "Sekarang kamu bisa order dengan harga mitra. Selamat belanja!",
-      "mulai": 118.674,
-      "selesai": 122.881,
+      "mulai": 123.948,
+      "selesai": 128.155,
+      "narasi": "suara/tutorial/09-daftar-jadi-mitra/36.mp3",
       "narasiDari": "[cheerfully] Sekarang kamu bisa order dengan harga mitra. Selamat belanja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     }
   ],
