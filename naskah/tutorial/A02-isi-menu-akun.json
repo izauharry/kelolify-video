@@ -1,0 +1,1079 @@
+{
+  "id": "A02-isi-menu-akun",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan (14,5 huruf/dtk), dirapikan sesudah rekaman.",
+  "label": "Tutorial admin · Episode 2",
+  "judul": "Isi menu Akun",
+  "sorotJudul": "menu Akun",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A02-isi-menu-akun",
+  "potong": {
+    "mulai": 0,
+    "selesai": 701.44
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Mengenal menu Akun",
+      "mulai": 0.7
+    },
+    {
+      "nomor": 2,
+      "judul": "Pelanggan: data dan levelnya",
+      "mulai": 49.97
+    },
+    {
+      "nomor": 3,
+      "judul": "Stok: jumlah barang dan riwayatnya",
+      "mulai": 110.15
+    },
+    {
+      "nomor": 4,
+      "judul": "Promo & Diskon: lima cara memberi potongan",
+      "mulai": 149.23
+    },
+    {
+      "nomor": 5,
+      "judul": "Laporan dan catatan uang toko",
+      "mulai": 204.3
+    },
+    {
+      "nomor": 6,
+      "judul": "Penjualan & Pembelian",
+      "mulai": 298.53
+    },
+    {
+      "nomor": 7,
+      "judul": "Katalog: merapikan barang jualan",
+      "mulai": 371.65
+    },
+    {
+      "nomor": 8,
+      "judul": "Pelanggan & Admin: level, poin, dan tim",
+      "mulai": 420.44
+    },
+    {
+      "nomor": 9,
+      "judul": "Pengaturan: tampilan dan aturan toko",
+      "mulai": 478.07
+    },
+    {
+      "nomor": 10,
+      "judul": "Pengaturan: rekening, ongkir, dan cetak",
+      "mulai": 551.24
+    },
+    {
+      "nomor": 11,
+      "judul": "Komunikasi, langganan, dan data toko",
+      "mulai": 619.58
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.7,
+      "selesai": 4.63,
+      "teks": "Halo! Bingung mencari menu yang tidak ada di bawah layar?"
+    },
+    {
+      "mulai": 4.78,
+      "selesai": 9.13,
+      "teks": "Hampir semuanya ada di menu Akun. Yuk, kita buka satu per satu.",
+      "sorot": "Akun"
+    },
+    {
+      "mulai": 9.28,
+      "selesai": 13.48,
+      "teks": "Di video sebelumnya, kita sudah kenalan dengan menu utamanya."
+    },
+    {
+      "mulai": 13.63,
+      "selesai": 17.77,
+      "teks": "Sekarang kita bahas sisanya, lengkap dengan isi dan gunanya."
+    },
+    {
+      "mulai": 17.92,
+      "selesai": 20.06,
+      "teks": "Klik Akun di kanan bawah layar.",
+      "sorot": "Akun"
+    },
+    {
+      "mulai": 20.21,
+      "selesai": 24.21,
+      "teks": "Paling atas ada nama, email, dan nomor WA akun admin Anda."
+    },
+    {
+      "mulai": 24.36,
+      "selesai": 27.46,
+      "teks": "Di bawahnya, menu dibagi jadi tujuh kelompok."
+    },
+    {
+      "mulai": 27.61,
+      "selesai": 31.47,
+      "teks": "Tidak perlu dihafal, karena ada kotak pencarian di atas."
+    },
+    {
+      "mulai": 31.62,
+      "selesai": 33.42,
+      "teks": "Misalnya, ketik kode unik."
+    },
+    {
+      "mulai": 33.57,
+      "selesai": 37.92,
+      "teks": "Menu yang cocok langsung muncul, lengkap dengan nama bagiannya."
+    },
+    {
+      "mulai": 38.07,
+      "selesai": 42.21,
+      "teks": "Klik nama bagian itu, dan Anda langsung sampai di tempatnya."
+    },
+    {
+      "mulai": 42.36,
+      "selesai": 45.81,
+      "teks": "Ada menu yang tidak muncul atau tidak bisa dibuka?"
+    },
+    {
+      "mulai": 45.96,
+      "selesai": 49.82,
+      "teks": "Bisa jadi akun Anda belum diberi izin oleh pemilik toko."
+    },
+    {
+      "mulai": 49.97,
+      "selesai": 53.0,
+      "teks": "Kita mulai dari kelompok paling atas, Utama."
+    },
+    {
+      "mulai": 53.15,
+      "selesai": 58.39,
+      "teks": "Pusat Tindakan dan Dashboard sudah dibahas, jadi kita langsung ke Pelanggan.",
+      "sorot": "Pelanggan"
+    },
+    {
+      "mulai": 58.54,
+      "selesai": 62.27,
+      "teks": "Semua orang yang pernah daftar atau pesan ada di sini."
+    },
+    {
+      "mulai": 62.42,
+      "selesai": 66.62,
+      "teks": "Tab di atas memisahkan pelanggan menurut level dan statusnya."
+    },
+    {
+      "mulai": 66.77,
+      "selesai": 70.98,
+      "teks": "Pending isinya pendaftar baru yang menunggu persetujuan Anda.",
+      "sorot": "Pending"
+    },
+    {
+      "mulai": 71.13,
+      "selesai": 75.61,
+      "teks": "Di kartunya terlihat level, total belanja, dan order terakhirnya."
+    },
+    {
+      "mulai": 75.76,
+      "selesai": 79.35,
+      "teks": "Ada pelanggan baru dari chat? Klik Tambah Pelanggan.",
+      "sorot": "Tambah Pelanggan"
+    },
+    {
+      "mulai": 79.5,
+      "selesai": 83.64,
+      "teks": "Buat Pesanan untuk mencatat pesanan atas nama pelanggan itu.",
+      "sorot": "Buat Pesanan"
+    },
+    {
+      "mulai": 83.79,
+      "selesai": 86.41,
+      "teks": "Kalau datanya perlu diubah, klik Edit.",
+      "sorot": "Edit"
+    },
+    {
+      "mulai": 86.56,
+      "selesai": 90.49,
+      "teks": "Di sini Anda bisa mengganti nama, nomor WA, dan levelnya."
+    },
+    {
+      "mulai": 90.64,
+      "selesai": 93.88,
+      "teks": "Level menentukan diskon yang didapat pelanggan."
+    },
+    {
+      "mulai": 94.03,
+      "selesai": 98.38,
+      "teks": "Isi juga Alamat Utama, supaya ongkirnya bisa dihitung otomatis.",
+      "sorot": "Alamat Utama"
+    },
+    {
+      "mulai": 98.53,
+      "selesai": 102.32,
+      "teks": "Admin Handler adalah admin yang melayani pelanggan ini.",
+      "sorot": "Admin Handler"
+    },
+    {
+      "mulai": 102.47,
+      "selesai": 106.12,
+      "teks": "Pelanggan lupa password? Pakai tombol Reset Password.",
+      "sorot": "Reset Password"
+    },
+    {
+      "mulai": 106.27,
+      "selesai": 110.0,
+      "teks": "Password barunya bisa langsung dikirim lewat WhatsApp."
+    },
+    {
+      "mulai": 110.15,
+      "selesai": 114.01,
+      "teks": "Berikutnya, Stok. Jumlah barang tiap varian ada di sini.",
+      "sorot": "Stok"
+    },
+    {
+      "mulai": 114.16,
+      "selesai": 118.16,
+      "teks": "Kotak paling atas menunjukkan nilai semua stok milik toko."
+    },
+    {
+      "mulai": 118.31,
+      "selesai": 122.52,
+      "teks": "Angkanya dihitung dari HPP, jadi HPP sebaiknya diisi lengkap."
+    },
+    {
+      "mulai": 122.67,
+      "selesai": 126.53,
+      "teks": "Ready Stock isinya barang yang memang dijual siap kirim.",
+      "sorot": "Ready Stock"
+    },
+    {
+      "mulai": 126.68,
+      "selesai": 130.33,
+      "teks": "PO Datang isinya barang PO yang sudah sampai di toko.",
+      "sorot": "PO Datang"
+    },
+    {
+      "mulai": 130.48,
+      "selesai": 134.21,
+      "teks": "Di tiap varian, angka bebas artinya masih bisa dijual."
+    },
+    {
+      "mulai": 134.36,
+      "selesai": 137.32,
+      "teks": "Angka dipesan artinya sudah ada yang pesan."
+    },
+    {
+      "mulai": 137.47,
+      "selesai": 140.65,
+      "teks": "Stoknya tidak cocok? Klik Tambah atau Kurangi.",
+      "sorot": "Tambah"
+    },
+    {
+      "mulai": 140.8,
+      "selesai": 143.83,
+      "teks": "Mau tahu kenapa stoknya berubah? Klik Kartu.",
+      "sorot": "Kartu"
+    },
+    {
+      "mulai": 143.98,
+      "selesai": 149.08,
+      "teks": "Semua barang masuk dan keluar tercatat di situ, lengkap dengan tanggalnya."
+    },
+    {
+      "mulai": 149.23,
+      "selesai": 152.13,
+      "teks": "Lanjut ke Promo & Diskon. Isinya ada lima.",
+      "sorot": "Promo & Diskon"
+    },
+    {
+      "mulai": 152.28,
+      "selesai": 156.76,
+      "teks": "Promo / Cuci Gudang untuk memotong harga banyak produk sekaligus.",
+      "sorot": "Promo / Cuci Gudang"
+    },
+    {
+      "mulai": 156.91,
+      "selesai": 161.26,
+      "teks": "Tanggal berakhirnya bisa diisi, jadi promonya berhenti sendiri."
+    },
+    {
+      "mulai": 161.41,
+      "selesai": 165.55,
+      "teks": "Voucher adalah potongan yang dipilih pelanggan saat belanja.",
+      "sorot": "Voucher"
+    },
+    {
+      "mulai": 165.7,
+      "selesai": 169.01,
+      "teks": "Ada voucher untuk produk, ada juga untuk ongkir."
+    },
+    {
+      "mulai": 169.16,
+      "selesai": 172.61,
+      "teks": "Bisa tampil di daftar, bisa juga harus pakai kode."
+    },
+    {
+      "mulai": 172.76,
+      "selesai": 176.82,
+      "teks": "Bundling untuk menjual beberapa barang dengan harga khusus.",
+      "sorot": "Bundling"
+    },
+    {
+      "mulai": 176.97,
+      "selesai": 181.53,
+      "teks": "Misalnya gamis ibu dan koko ayah, lebih murah kalau dibeli bareng."
+    },
+    {
+      "mulai": 181.68,
+      "selesai": 185.68,
+      "teks": "Hadiah Pembelian untuk promo seperti beli dua gratis satu.",
+      "sorot": "Hadiah Pembelian"
+    },
+    {
+      "mulai": 185.83,
+      "selesai": 189.14,
+      "teks": "Hadiahnya otomatis masuk ke keranjang pelanggan."
+    },
+    {
+      "mulai": 189.29,
+      "selesai": 193.29,
+      "teks": "Diskon Grosir memotong harga per pcs kalau belinya banyak.",
+      "sorot": "Diskon Grosir"
+    },
+    {
+      "mulai": 193.44,
+      "selesai": 196.68,
+      "teks": "Misalnya beli 12 pcs, tiap pcs dipotong 5 ribu."
+    },
+    {
+      "mulai": 196.83,
+      "selesai": 200.48,
+      "teks": "Warna dan ukurannya boleh campur, asal modelnya sama."
+    },
+    {
+      "mulai": 200.63,
+      "selesai": 204.15,
+      "teks": "Diskon ini khusus pelanggan yang sudah punya level."
+    },
+    {
+      "mulai": 204.3,
+      "selesai": 207.75,
+      "teks": "Sekarang menu untuk urusan uang. Pertama, Laporan.",
+      "sorot": "Laporan"
+    },
+    {
+      "mulai": 207.9,
+      "selesai": 212.79,
+      "teks": "Laporannya dikelompokkan, dari Keuangan, Penjualan, sampai Operasional."
+    },
+    {
+      "mulai": 212.94,
+      "selesai": 216.74,
+      "teks": "Mau tahu toko untung atau rugi? Buka Laporan Laba Rugi.",
+      "sorot": "Laporan Laba Rugi"
+    },
+    {
+      "mulai": 216.89,
+      "selesai": 221.03,
+      "teks": "Mau tahu siapa yang belum bayar? Buka Piutang per Pelanggan.",
+      "sorot": "Piutang per Pelanggan"
+    },
+    {
+      "mulai": 221.18,
+      "selesai": 224.42,
+      "teks": "Barang yang paling laku ada di Produk Terlaris.",
+      "sorot": "Produk Terlaris"
+    },
+    {
+      "mulai": 224.57,
+      "selesai": 228.57,
+      "teks": "Pilih tanggalnya, lalu klik Export PDF kalau mau disimpan.",
+      "sorot": "Export PDF"
+    },
+    {
+      "mulai": 228.72,
+      "selesai": 230.79,
+      "teks": "Berikutnya, Biaya Operasional.",
+      "sorot": "Biaya Operasional"
+    },
+    {
+      "mulai": 230.94,
+      "selesai": 234.87,
+      "teks": "Gaji, listrik, sewa, dan iklan dicatat lewat Catat Biaya.",
+      "sorot": "Catat Biaya"
+    },
+    {
+      "mulai": 235.02,
+      "selesai": 239.43,
+      "teks": "Biaya yang rutin tiap bulan bisa dibuat otomatis di Biaya Rutin.",
+      "sorot": "Biaya Rutin"
+    },
+    {
+      "mulai": 239.58,
+      "selesai": 243.58,
+      "teks": "Barang untuk sampel atau endorse dicatat di Barang Keluar.",
+      "sorot": "Barang Keluar"
+    },
+    {
+      "mulai": 243.73,
+      "selesai": 248.01,
+      "teks": "Uang yang Anda ambil sendiri dicatat di Prive / Ambil Pemilik.",
+      "sorot": "Prive / Ambil Pemilik"
+    },
+    {
+      "mulai": 248.16,
+      "selesai": 251.47,
+      "teks": "Jadi uang pribadi dan uang toko tidak tercampur."
+    },
+    {
+      "mulai": 251.62,
+      "selesai": 253.42,
+      "teks": "Lalu ada Saldo Bank / Kas.",
+      "sorot": "Saldo Bank / Kas"
+    },
+    {
+      "mulai": 253.57,
+      "selesai": 257.15,
+      "teks": "Isinya catatan uang di tiap rekening dan uang tunai."
+    },
+    {
+      "mulai": 257.3,
+      "selesai": 261.51,
+      "teks": "Pembayaran yang sudah dikonfirmasi otomatis tercatat di sini."
+    },
+    {
+      "mulai": 261.66,
+      "selesai": 264.9,
+      "teks": "Pindah uang antar rekening? Catat lewat Mutasi.",
+      "sorot": "Mutasi"
+    },
+    {
+      "mulai": 265.05,
+      "selesai": 268.43,
+      "teks": "Ini catatan toko, bukan saldo langsung dari bank."
+    },
+    {
+      "mulai": 268.58,
+      "selesai": 271.82,
+      "teks": "Jadi sesekali cocokkan dengan mutasi bank Anda."
+    },
+    {
+      "mulai": 271.97,
+      "selesai": 276.46,
+      "teks": "Klik rekeningnya, isi saldo sebenarnya, lalu klik Cocokkan Saldo.",
+      "sorot": "Cocokkan Saldo"
+    },
+    {
+      "mulai": 276.61,
+      "selesai": 280.54,
+      "teks": "Terakhir di kelompok ini, Terminal Cek Transfer Otomatis.",
+      "sorot": "Terminal Cek Transfer Otomatis"
+    },
+    {
+      "mulai": 280.69,
+      "selesai": 285.31,
+      "teks": "Menu ini muncul kalau fitur Cek Transfer Otomatis sudah diaktifkan."
+    },
+    {
+      "mulai": 285.46,
+      "selesai": 290.42,
+      "teks": "HP Android toko membaca notifikasi transfer dari BRI, Mandiri, atau BCA."
+    },
+    {
+      "mulai": 290.57,
+      "selesai": 294.23,
+      "teks": "Transfernya lalu dicocokkan dengan tagihan pelanggan."
+    },
+    {
+      "mulai": 294.38,
+      "selesai": 298.38,
+      "teks": "Yang belum cocok ada di Perlu tindakan, menunggu Anda cek.",
+      "sorot": "Perlu tindakan"
+    },
+    {
+      "mulai": 298.53,
+      "selesai": 301.29,
+      "teks": "Sekarang kelompok Penjualan & Pembelian.",
+      "sorot": "Penjualan & Pembelian"
+    },
+    {
+      "mulai": 301.44,
+      "selesai": 305.57,
+      "teks": "Kasir (POS) untuk melayani orang yang beli langsung di toko.",
+      "sorot": "Kasir (POS)"
+    },
+    {
+      "mulai": 305.72,
+      "selesai": 309.24,
+      "teks": "Halaman kasirnya dibuka lewat laptop atau komputer."
+    },
+    {
+      "mulai": 309.39,
+      "selesai": 312.63,
+      "teks": "Kalau dari HP, Anda bisa melihat Riwayat Kasir.",
+      "sorot": "Riwayat Kasir"
+    },
+    {
+      "mulai": 312.78,
+      "selesai": 316.92,
+      "teks": "Kasir Marketplace untuk pesanan dari Shopee dan TikTok Shop.",
+      "sorot": "Kasir Marketplace"
+    },
+    {
+      "mulai": 317.07,
+      "selesai": 321.76,
+      "teks": "Scan nomor pesanan dan label barangnya, dan stok langsung terpotong."
+    },
+    {
+      "mulai": 321.91,
+      "selesai": 326.46,
+      "teks": "Berapa uang yang diterima dari marketplace dicatat di Input Biaya.",
+      "sorot": "Input Biaya"
+    },
+    {
+      "mulai": 326.61,
+      "selesai": 330.82,
+      "teks": "Scan Packing membantu mengecek isi paket sebelum dus ditutup.",
+      "sorot": "Scan Packing"
+    },
+    {
+      "mulai": 330.97,
+      "selesai": 334.35,
+      "teks": "Scan surat jalannya, lalu scan label tiap barang."
+    },
+    {
+      "mulai": 334.5,
+      "selesai": 337.46,
+      "teks": "Jadi ketahuan kalau ada barang yang kurang."
+    },
+    {
+      "mulai": 337.61,
+      "selesai": 340.44,
+      "teks": "Ada barang yang dikembalikan? Buka Retur.",
+      "sorot": "Retur"
+    },
+    {
+      "mulai": 340.59,
+      "selesai": 344.52,
+      "teks": "Retur Pelanggan untuk barang yang dikembalikan pelanggan.",
+      "sorot": "Retur Pelanggan"
+    },
+    {
+      "mulai": 344.67,
+      "selesai": 348.4,
+      "teks": "Kalau sudah dibayar, uangnya masuk ke saldo pelanggan."
+    },
+    {
+      "mulai": 348.55,
+      "selesai": 352.75,
+      "teks": "Retur Produksi untuk barang yang Anda kembalikan ke supplier.",
+      "sorot": "Retur Produksi"
+    },
+    {
+      "mulai": 352.9,
+      "selesai": 354.97,
+      "teks": "Nilainya masuk ke Saldo Merek.",
+      "sorot": "Saldo Merek"
+    },
+    {
+      "mulai": 355.12,
+      "selesai": 359.47,
+      "teks": "Biaya Produksi menunjukkan uang yang sudah dibayar ke supplier.",
+      "sorot": "Biaya Produksi"
+    },
+    {
+      "mulai": 359.62,
+      "selesai": 363.69,
+      "teks": "Di sini kelihatan produk mana yang belum lunas ke supplier."
+    },
+    {
+      "mulai": 363.84,
+      "selesai": 367.77,
+      "teks": "Pembelian Stok untuk mencatat belanja barang ready stock.",
+      "sorot": "Pembelian Stok"
+    },
+    {
+      "mulai": 367.92,
+      "selesai": 371.5,
+      "teks": "Stoknya bertambah, dan uang keluarnya ikut tercatat."
+    },
+    {
+      "mulai": 371.65,
+      "selesai": 373.45,
+      "teks": "Kelompok ketiga, Katalog.",
+      "sorot": "Katalog"
+    },
+    {
+      "mulai": 373.6,
+      "selesai": 376.43,
+      "teks": "Daftar Merek berisi merek yang Anda jual.",
+      "sorot": "Daftar Merek"
+    },
+    {
+      "mulai": 376.58,
+      "selesai": 380.58,
+      "teks": "Di sini juga terlihat admin mana yang memegang tiap merek."
+    },
+    {
+      "mulai": 380.73,
+      "selesai": 383.9,
+      "teks": "Kategori & Segmen untuk mengelompokkan barang.",
+      "sorot": "Kategori & Segmen"
+    },
+    {
+      "mulai": 384.05,
+      "selesai": 388.81,
+      "teks": "Kategori misalnya Gamis atau Tunik. Segmen misalnya Anak atau Dewasa."
+    },
+    {
+      "mulai": 388.96,
+      "selesai": 392.2,
+      "teks": "Pelanggan jadi lebih cepat menemukan barangnya."
+    },
+    {
+      "mulai": 392.35,
+      "selesai": 396.84,
+      "teks": "Rail Custom Beranda adalah baris produk pilihan di halaman depan.",
+      "sorot": "Rail Custom Beranda"
+    },
+    {
+      "mulai": 396.99,
+      "selesai": 400.57,
+      "teks": "Misalnya Koleksi Lebaran. Isinya Anda pilih sendiri."
+    },
+    {
+      "mulai": 400.72,
+      "selesai": 405.62,
+      "teks": "Template Variasi menyimpan daftar warna dan ukuran yang sering dipakai.",
+      "sorot": "Template Variasi"
+    },
+    {
+      "mulai": 405.77,
+      "selesai": 410.18,
+      "teks": "Saat menambah produk, tinggal pilih, tidak perlu mengetik ulang."
+    },
+    {
+      "mulai": 410.33,
+      "selesai": 413.16,
+      "teks": "Cetak Barcode untuk membuat label barang.",
+      "sorot": "Cetak Barcode"
+    },
+    {
+      "mulai": 413.31,
+      "selesai": 416.28,
+      "teks": "Pilih variannya, isi jumlahnya, lalu cetak."
+    },
+    {
+      "mulai": 416.43,
+      "selesai": 420.29,
+      "teks": "Label ini yang nanti di-scan saat packing atau di kasir."
+    },
+    {
+      "mulai": 420.44,
+      "selesai": 422.37,
+      "teks": "Lanjut ke Pelanggan & Admin.",
+      "sorot": "Pelanggan & Admin"
+    },
+    {
+      "mulai": 422.52,
+      "selesai": 425.97,
+      "teks": "Grup Pelanggan untuk mengatur level dan diskonnya.",
+      "sorot": "Grup Pelanggan"
+    },
+    {
+      "mulai": 426.12,
+      "selesai": 429.43,
+      "teks": "Nama levelnya bebas, sesuai kebiasaan toko Anda."
+    },
+    {
+      "mulai": 429.58,
+      "selesai": 434.27,
+      "teks": "Anda juga bisa mengatur syarat supaya pelanggan naik level otomatis."
+    },
+    {
+      "mulai": 434.42,
+      "selesai": 438.76,
+      "teks": "Diskon untuk merek tertentu bisa dibedakan di Diskon per Merek.",
+      "sorot": "Diskon per Merek"
+    },
+    {
+      "mulai": 438.91,
+      "selesai": 442.71,
+      "teks": "Di sini juga diatur admin yang memegang pelanggan baru."
+    },
+    {
+      "mulai": 442.86,
+      "selesai": 446.72,
+      "teks": "Program Poin memberi poin setiap kali pelanggan belanja.",
+      "sorot": "Program Poin"
+    },
+    {
+      "mulai": 446.87,
+      "selesai": 449.9,
+      "teks": "Poinnya bisa ditukar jadi saldo atau hadiah."
+    },
+    {
+      "mulai": 450.05,
+      "selesai": 452.6,
+      "teks": "Punya karyawan? Buka Manajemen Admin.",
+      "sorot": "Manajemen Admin"
+    },
+    {
+      "mulai": 452.75,
+      "selesai": 456.27,
+      "teks": "Klik Tambah Admin Baru untuk membuat akun karyawan.",
+      "sorot": "Tambah Admin Baru"
+    },
+    {
+      "mulai": 456.42,
+      "selesai": 461.04,
+      "teks": "Jangan pakai satu akun bersama, supaya jelas siapa mengerjakan apa."
+    },
+    {
+      "mulai": 461.19,
+      "selesai": 465.19,
+      "teks": "Di Perizinan Admin, pilih menu apa saja yang boleh dibuka.",
+      "sorot": "Perizinan Admin"
+    },
+    {
+      "mulai": 465.34,
+      "selesai": 469.41,
+      "teks": "Misalnya admin gudang tidak perlu melihat laporan keuangan."
+    },
+    {
+      "mulai": 469.56,
+      "selesai": 473.63,
+      "teks": "Log Aktivitas mencatat siapa melakukan apa, dan jam berapa.",
+      "sorot": "Log Aktivitas"
+    },
+    {
+      "mulai": 473.78,
+      "selesai": 477.92,
+      "teks": "Komisi Admin menghitung komisi tiap admin dari penjualannya.",
+      "sorot": "Komisi Admin"
+    },
+    {
+      "mulai": 478.07,
+      "selesai": 482.55,
+      "teks": "Sekarang kelompok Pengaturan. Kita mulai dari Pengaturan Website.",
+      "sorot": "Pengaturan Website"
+    },
+    {
+      "mulai": 482.7,
+      "selesai": 486.56,
+      "teks": "Nama toko, logo, dan nomor WhatsApp admin diisi di sini."
+    },
+    {
+      "mulai": 486.71,
+      "selesai": 489.75,
+      "teks": "Di bawahnya ada aturan belanja di toko Anda."
+    },
+    {
+      "mulai": 489.9,
+      "selesai": 494.86,
+      "teks": "Pendaftaran Pelanggan Baru mengatur akun baru langsung aktif atau tidak.",
+      "sorot": "Pendaftaran Pelanggan Baru"
+    },
+    {
+      "mulai": 495.01,
+      "selesai": 499.22,
+      "teks": "Pembeli Tanpa Akun mengizinkan orang pesan tanpa daftar dulu.",
+      "sorot": "Pembeli Tanpa Akun"
+    },
+    {
+      "mulai": 499.37,
+      "selesai": 503.85,
+      "teks": "Batas Keep Ready Stock mengatur berapa lama barang boleh di-keep.",
+      "sorot": "Batas Keep Ready Stock"
+    },
+    {
+      "mulai": 504.0,
+      "selesai": 508.28,
+      "teks": "Kalau lewat batas dan belum dibayar, keep-nya hangus otomatis."
+    },
+    {
+      "mulai": 508.43,
+      "selesai": 513.05,
+      "teks": "Tempo Bayar Tagihan membatalkan tagihan yang tidak kunjung dibayar.",
+      "sorot": "Tempo Bayar Tagihan"
+    },
+    {
+      "mulai": 513.2,
+      "selesai": 516.65,
+      "teks": "Selesai mengubah, jangan lupa klik Simpan Setelan.",
+      "sorot": "Simpan Setelan"
+    },
+    {
+      "mulai": 516.8,
+      "selesai": 520.11,
+      "teks": "Tampilan Website untuk mengatur wajah toko Anda.",
+      "sorot": "Tampilan Website"
+    },
+    {
+      "mulai": 520.26,
+      "selesai": 524.46,
+      "teks": "Pilih warna, pasang banner, dan atur urutan halaman depannya."
+    },
+    {
+      "mulai": 524.61,
+      "selesai": 529.99,
+      "teks": "Media Sosial & Marketplace untuk memasang link Instagram, TikTok, dan lainnya.",
+      "sorot": "Media Sosial & Marketplace"
+    },
+    {
+      "mulai": 530.14,
+      "selesai": 534.42,
+      "teks": "Di dalamnya ada Link Bio, satu halaman berisi semua link toko.",
+      "sorot": "Link Bio"
+    },
+    {
+      "mulai": 534.57,
+      "selesai": 537.47,
+      "teks": "Ada juga Posting Otomatis dan Pixel Iklan.",
+      "sorot": "Posting Otomatis"
+    },
+    {
+      "mulai": 537.62,
+      "selesai": 542.44,
+      "teks": "Menu Shopee dan TikTok Shop untuk menghubungkan toko marketplace Anda.",
+      "sorot": "Shopee"
+    },
+    {
+      "mulai": 542.59,
+      "selesai": 546.52,
+      "teks": "Setelah terhubung, stok dan pesanannya bisa ikut sinkron."
+    },
+    {
+      "mulai": 546.67,
+      "selesai": 551.09,
+      "teks": "Belum terhubung? Produknya tetap bisa dipindah lewat file Excel."
+    },
+    {
+      "mulai": 551.24,
+      "selesai": 554.07,
+      "teks": "Masih di Pengaturan, kita geser ke bawah."
+    },
+    {
+      "mulai": 554.22,
+      "selesai": 558.49,
+      "teks": "Pengaturan Print untuk label, surat jalan, struk, dan tagihan.",
+      "sorot": "Pengaturan Print"
+    },
+    {
+      "mulai": 558.64,
+      "selesai": 562.23,
+      "teks": "Klik Cetak Contoh dulu, supaya ukuran kertasnya pas.",
+      "sorot": "Cetak Contoh"
+    },
+    {
+      "mulai": 562.38,
+      "selesai": 567.07,
+      "teks": "Template WhatsApp berisi kalimat pesan yang dikirim lewat tombol WA.",
+      "sorot": "Template WhatsApp"
+    },
+    {
+      "mulai": 567.22,
+      "selesai": 570.8,
+      "teks": "Kalimatnya bisa diubah sesuai gaya bicara toko Anda."
+    },
+    {
+      "mulai": 570.95,
+      "selesai": 574.13,
+      "teks": "Tapi tulisan dalam kurung siku dibiarkan saja."
+    },
+    {
+      "mulai": 574.28,
+      "selesai": 577.93,
+      "teks": "Bagian itu nanti otomatis diisi nama atau nominalnya."
+    },
+    {
+      "mulai": 578.08,
+      "selesai": 582.01,
+      "teks": "Pengaturan Ekspedisi untuk memilih kurir dan lokasi toko.",
+      "sorot": "Pengaturan Ekspedisi"
+    },
+    {
+      "mulai": 582.16,
+      "selesai": 586.16,
+      "teks": "Lokasi toko harus benar, karena ongkir dihitung dari sana."
+    },
+    {
+      "mulai": 586.31,
+      "selesai": 591.07,
+      "teks": "Pengaturan Rekening adalah tempat rekening untuk menerima pembayaran.",
+      "sorot": "Pengaturan Rekening"
+    },
+    {
+      "mulai": 591.22,
+      "selesai": 595.08,
+      "teks": "Klik Tambahkan Rekening untuk bank, QRIS, atau e-wallet.",
+      "sorot": "Tambahkan Rekening"
+    },
+    {
+      "mulai": 595.23,
+      "selesai": 598.89,
+      "teks": "Cek lagi nomornya, karena pelanggan transfer ke situ."
+    },
+    {
+      "mulai": 599.04,
+      "selesai": 603.24,
+      "teks": "Di bawahnya ada Kode Unik Transfer dan Cek Transfer Otomatis.",
+      "sorot": "Kode Unik Transfer"
+    },
+    {
+      "mulai": 603.39,
+      "selesai": 607.74,
+      "teks": "Penomoran Dokumen mengatur bentuk nomor tagihan dan pengiriman.",
+      "sorot": "Penomoran Dokumen"
+    },
+    {
+      "mulai": 607.89,
+      "selesai": 612.17,
+      "teks": "Halaman Tutorial untuk mengubah panduan yang dibaca pelanggan.",
+      "sorot": "Halaman Tutorial"
+    },
+    {
+      "mulai": 612.32,
+      "selesai": 616.38,
+      "teks": "Integrasi AI menghubungkan toko dengan Claude atau ChatGPT.",
+      "sorot": "Integrasi AI"
+    },
+    {
+      "mulai": 616.53,
+      "selesai": 619.43,
+      "teks": "Jadi Anda bisa tanya data toko lewat chat."
+    },
+    {
+      "mulai": 619.58,
+      "selesai": 622.82,
+      "teks": "Tinggal dua kelompok lagi. Yang ini Komunikasi.",
+      "sorot": "Komunikasi"
+    },
+    {
+      "mulai": 622.97,
+      "selesai": 627.04,
+      "teks": "Broadcast & Popup untuk mengirim kabar ke banyak pelanggan.",
+      "sorot": "Broadcast & Popup"
+    },
+    {
+      "mulai": 627.19,
+      "selesai": 630.71,
+      "teks": "Broadcast masuk ke notifikasi pelanggan di website.",
+      "sorot": "Broadcast"
+    },
+    {
+      "mulai": 630.86,
+      "selesai": 634.38,
+      "teks": "Popup Toko muncul saat pelanggan membuka toko Anda.",
+      "sorot": "Popup Toko"
+    },
+    {
+      "mulai": 634.53,
+      "selesai": 638.18,
+      "teks": "Masukan dari pelanggan bisa dibaca di Kritik & Saran.",
+      "sorot": "Kritik & Saran"
+    },
+    {
+      "mulai": 638.33,
+      "selesai": 640.81,
+      "teks": "Terakhir, kelompok Langganan & Data.",
+      "sorot": "Langganan & Data"
+    },
+    {
+      "mulai": 640.96,
+      "selesai": 645.1,
+      "teks": "Langganan Toko menunjukkan masa aktif Kelolify di toko Anda.",
+      "sorot": "Langganan Toko"
+    },
+    {
+      "mulai": 645.25,
+      "selesai": 649.11,
+      "teks": "Ada kendala? Nomor WhatsApp Tim Teknis juga ada di sana."
+    },
+    {
+      "mulai": 649.26,
+      "selesai": 653.75,
+      "teks": "Riwayat Update Website berisi kabar fitur baru dan cara pakainya.",
+      "sorot": "Riwayat Update Website"
+    },
+    {
+      "mulai": 653.9,
+      "selesai": 658.17,
+      "teks": "Import & Export Data untuk memasukkan banyak data lewat Excel.",
+      "sorot": "Import & Export Data"
+    },
+    {
+      "mulai": 658.32,
+      "selesai": 661.84,
+      "teks": "Unduh Template dulu, isi datanya, baru unggah lagi.",
+      "sorot": "Template"
+    },
+    {
+      "mulai": 661.99,
+      "selesai": 665.85,
+      "teks": "Stok Opname untuk mencocokkan stok dengan barang di rak.",
+      "sorot": "Stok Opname"
+    },
+    {
+      "mulai": 666.0,
+      "selesai": 669.38,
+      "teks": "Bisa lewat Excel, atau scan barang satu per satu."
+    },
+    {
+      "mulai": 669.53,
+      "selesai": 673.39,
+      "teks": "Backup & Restore Toko untuk menyimpan salinan data toko.",
+      "sorot": "Backup & Restore Toko"
+    },
+    {
+      "mulai": 673.54,
+      "selesai": 678.23,
+      "teks": "Hati-hati, Restore mengganti data sekarang dengan data dari salinan."
+    },
+    {
+      "mulai": 678.38,
+      "selesai": 682.31,
+      "teks": "Yang merah ini Reset Data. Fungsinya menghapus data toko.",
+      "sorot": "Reset Data"
+    },
+    {
+      "mulai": 682.46,
+      "selesai": 685.77,
+      "teks": "Jangan dibuka kalau tidak benar-benar perlu, ya."
+    },
+    {
+      "mulai": 685.92,
+      "selesai": 689.65,
+      "teks": "Selesai pakai HP bersama? Klik Logout di paling bawah.",
+      "sorot": "Logout"
+    },
+    {
+      "mulai": 689.8,
+      "selesai": 691.8,
+      "teks": "Nah, itu semua isi menu Akun.",
+      "sorot": "Akun"
+    },
+    {
+      "mulai": 691.95,
+      "selesai": 696.78,
+      "teks": "Untuk toko baru, isi dulu Pengaturan Website, Rekening, dan Ekspedisi."
+    },
+    {
+      "mulai": 696.93,
+      "selesai": 700.79,
+      "teks": "Caranya kita bahas di video berikutnya. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Cari menu lewat kotak pencarian di Akun",
+    "Data pelanggan dan stok ada di Utama",
+    "Uang toko dicatat di Biaya dan Saldo Bank",
+    "Izin karyawan ada di Manajemen Admin",
+    "Aturan toko ada di Pengaturan"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Menu Akun isinya banyak. Ini guna setiap menunya, dijelaskan satu per satu.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
