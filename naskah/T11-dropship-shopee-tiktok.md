@@ -1,6 +1,6 @@
 # T11 · Jual di Shopee dan TikTok Shop (serial tutorial pembeli)
 
-- **Status:** naskah, 6 kalimat alamat pickup, dan suara 50 kalimat disetujui pemilik 23 Des 2026 (terakhir 20.52 WIB). Suara lengkap 56 kalimat (flow ElevenLabs `Tq0zeiPJF70YZzxRaFzs`, jangan dibuat ulang). Kalimat 27 ditambah "pilih Tanpa brand" saat rekam karena TikTok Shop mewajibkannya. Rekaman selesai (243 dtk). Pratinjau 1 di-OK pemilik 23 Des 22.31 WIB. Data episode: `naskah/tutorial/11-dropship-shopee-tiktok.json`.
+- **Status:** naskah, 6 kalimat alamat pickup, dan suara 50 kalimat disetujui pemilik 23 Des 2026 (terakhir 20.52 WIB). Suara lengkap 56 kalimat (flow ElevenLabs `Tq0zeiPJF70YZzxRaFzs`, jangan dibuat ulang). Kalimat 27 ditambah "pilih Tanpa brand" saat rekam karena TikTok Shop mewajibkannya. Rekaman selesai (243 dtk). Pratinjau 1 di-OK pemilik 23 Des 22.31 WIB. Render penuh selesai di PC (4:14, 59,6 MB, qa-visual lolos). Data episode: `naskah/tutorial/11-dropship-shopee-tiktok.json`.
 - **Topik diminta pemilik 23 Des 2026.** Penerima video: mitra toko yang punya toko Shopee atau TikTok Shop.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat; 5x khusus akun seller).
 
