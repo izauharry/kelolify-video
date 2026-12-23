@@ -101,6 +101,7 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
 Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya format.
 1. **Data akun demo**: nama profil di Akun Saya benar ("Rima"), tidak ada salah ketik. Login: nomor
    WhatsApp TIDAK diburamkan (kolom password tetap titik-titik).
+   Kecuali episode yang menunjukkan pendaftaran akun baru (ep9): pakai nama fiktif lain (Nina Kartika, Dewi Anggraini).
 2. **Kamera**: zoom sekali lalu bergeser antar tombol; zoom out hanya bila jeda > 7 dtk (bukan di sambungan, 5j). Kamera
    tidak mengarah ke elemen yang tidak dibahas (ketukan pendukung pakai `ketuk(..., { diam: true })`).
 3. **Animasi klik**: potret per frame −0,6/−0,3/0/+0,2 dtk tiap ketukan (`cek-ketukan.mjs` + still).
