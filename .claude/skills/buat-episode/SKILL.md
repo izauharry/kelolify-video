@@ -35,6 +35,17 @@ kuota ElevenLabs dan waktu render. Rincian komponen: `.claude/skills/kelolify-vi
   - Kata rujukan harus jelas: "sisanya" sisa apa, "nomor langkah" di mana ("di atas").
   - Hindari kata kaku/kantor: "terbit", "…pun", "konfirmasi" sebagai nama langkah, "Ternyata"; jangan membuka
     banyak kalimat dengan "Begitu …" (pakai "Setelah …", "Kalau …").
+  - **Baca berurutan sebelum dikirim** (pemilik 23 Des 2026, menanyakan "masih ada yang belum nyambung dan kaku?" di ep6,
+    ep7, dan ep8): lakukan sendiri sebelum diminta. Cek: tiap kalimat menyambung ke layar sebelumnya; dua pilihan ditulis
+    berpasangan ("Kalau sudah punya akun, … Kalau belum, …"), bukan penggalan ("Tombol Masuk untuk …"); urutan kalimat =
+    urutan mata di layar, info tidak menyela di antara dua klik; kata yang bisa salah arti diganti ("pesanan terkirim" bisa
+    dikira paketnya dikirim → "pesananmu sudah masuk"); waktu yang meloncat disebut ("Besoknya …").
+  - **Tentukan dulu siapa yang menerima videonya** (pemilik 23 Des 2026, ep8): video untuk pembeli umum dikirim toko langsung
+    ke pembelinya, jadi mulai dari cara ordernya. Jangan membuka dengan keadaan akun mereka ("belum punya akun?"), menjelaskan
+    tombol yang tidak mereka pakai, atau kemungkinan di toko lain ("belum semua toko punya …").
+  - **Pembuka menyapa dulu, baru masuk ke cara** (pemilik 23 Des 2026, ep8: "tiba-tiba begini cara ordernya"): kalimat pertama
+    berisi sapaan + keadaan penonton + ajakan ("Halo! Sudah dapat link toko dari admin? Yuk, kita order bareng."), bukan
+    langsung "Begini caranya".
   - Penjelasan uang ditulis dari sisi pembeli ("Tagihanmu otomatis dipotong DP yang sudah kamu bayar.").
   `cek-sop.mjs` GAGAL pada pola kaku yang bisa dikenali mesin (lihat §7b butir 5i).
 - `node scripts/cek-naskah.mjs naskah/tutorial/<id>.json` sampai tanpa GAGAL.
@@ -161,6 +172,14 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    waktu kata ElevenLabs (`05-waktu-kata.json`), layar memuat dibuang dari jam video (`muat`), jam disamakan lewat kilat
    magenta; `hapus-jeda`/`rapatkan-narasi`/`geser-klik` tidak perlu. Sesudah `--gabung`: potret tiap 2 bingkai sesudah
    setiap klik, tutup skeleton/isian kosong/"Memeriksa harga"/keranjang kosong lewat `05-koreksi-bingkai.sh`.
+   Ep8: kilat magenta perlu titik bergerak + 2,5 dtk (halaman diam tidak direkam); ukur jarak efek klik di video dan isi
+   `MENDAHULUI`. Layar WhatsApp/m-Banking/galeri = lapisan `#lapis` di atas halaman, jadi isian toko tidak hilang.
+   Pergantian layar (pemilik 23 Des, "rapihkan"): (a) isi yang baru muncul sesudah klik langsung terlihat tanpa menunggu
+   kamera, jadi pesan chat terkirim ditaruh tepat di atas isian, bukan di atas layar; (b) kotak dan subtitle lama hilang
+   dulu, baru status/halaman berikutnya muncul (tahan bingkai lama ±0,3–0,7 dtk); (c) kamera sudah di elemen yang disebut
+   saat halaman baru terbuka. Potret 10 bingkai/dtk di tiap pergantian SEBELUM pratinjau dikirim.
+   Jam di layar = zona waktu browser: `newContext` wajib `timezoneId: "Asia/Jakarta"` (cek-sop). Kartu judul dilihat di
+   pratinjau: teks tidak boleh melewati zona aman kanan (sorotan di atas 17 huruf otomatis dikecilkan).
 5m. **Promosi produk = Katalog Saya, bukan Bagikan ke WA** (pemilik 23 Des 2026): link Bagikan ke WA mengarah ke website toko,
    link Katalog Saya ke website reseller sendiri. Episode untuk reseller tidak mengajarkan tombol Bagikan ke WA.
 5n. **Ucapan HP = "hapé"** (pilihan pemilik 23 Des 2026 dari 4 contoh): teks TTS "hapénya", "nomor hapé"; subtitle tetap HP. cek-sop

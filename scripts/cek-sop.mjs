@@ -31,6 +31,10 @@ const komp = (t) => (3 + t - nas.potong.mulai).toFixed(1); // detik di video jad
 
 // 1. Narasi: wajib ada, suara Laras v4, ejaan bunyi.
 const narasi = nas.kalimat.filter((k) => k.narasi);
+// Ep8: jam di layar toko mengikuti zona waktu browser perekam. Episode sebelum 08 sudah selesai, jadi tidak diperiksa.
+const perekam = `scripts/rekam/${id}.cjs`;
+if (id >= "08" && existsSync(perekam) && !readFileSync(perekam, "utf8").includes('timezoneId: "Asia/Jakarta"'))
+  GAGAL(`${perekam}: newContext tanpa timezoneId "Asia/Jakarta" (jam di layar ikut UTC)`);
 if (!narasi.length) GAGAL("episode tanpa narasi: tutorial selalu dirender dengan narasi");
 const EJAAN_SALAH = [
   [/\bpe o\b|\bpe-o\b/i, 'PO harus "P,O"'],
