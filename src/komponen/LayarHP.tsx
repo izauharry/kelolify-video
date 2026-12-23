@@ -36,10 +36,12 @@ export const LayarHP: React.FC<{
   tinggi?: number;
   jam?: string;
   latarLayar?: string;
+  /** Warna jam & ikon di bilah status (putih di atas layar gelap). */
+  warnaStatus?: string;
   /** Matikan pantulan kaca (mis. saat layar perlu terbaca persis untuk potret). */
   pantulan?: boolean;
   style?: React.CSSProperties;
-}> = ({ children, lebar = 660, tinggi = 1360, jam = "09.41", latarLayar = "#F3F4F7", pantulan = true, style }) => {
+}> = ({ children, lebar = 660, tinggi = 1360, jam = "09.41", latarLayar = "#F3F4F7", warnaStatus = warna.tinta, pantulan = true, style }) => {
   const radius = 84;
   return (
     <div
@@ -92,20 +94,20 @@ export const LayarHP: React.FC<{
               padding: "0 48px",
               ...gayaSemiPadat,
               fontSize: 30,
-              color: warna.tinta,
+              color: warnaStatus,
             }}
           >
             <span>{jam}</span>
             <span style={{ display: "flex", gap: 10, alignItems: "center" }}>
               <svg width="34" height="24" viewBox="0 0 34 24" aria-hidden>
                 {[0, 1, 2, 3].map((i) => (
-                  <rect key={i} x={i * 9} y={18 - i * 6} width="6" height={6 + i * 6} rx="1.5" fill={warna.tinta} />
+                  <rect key={i} x={i * 9} y={18 - i * 6} width="6" height={6 + i * 6} rx="1.5" fill={warnaStatus} />
                 ))}
               </svg>
               <svg width="44" height="24" viewBox="0 0 44 24" aria-hidden>
-                <rect x="1" y="2" width="36" height="20" rx="5" fill="none" stroke={warna.tinta} strokeWidth="2.5" />
-                <rect x="5" y="6" width="24" height="12" rx="2" fill={warna.tinta} />
-                <rect x="39" y="8" width="4" height="8" rx="1.5" fill={warna.tinta} />
+                <rect x="1" y="2" width="36" height="20" rx="5" fill="none" stroke={warnaStatus} strokeWidth="2.5" />
+                <rect x="5" y="6" width="24" height="12" rx="2" fill={warnaStatus} />
+                <rect x="39" y="8" width="4" height="8" rx="1.5" fill={warnaStatus} />
               </svg>
             </span>
           </div>

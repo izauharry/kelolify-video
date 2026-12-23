@@ -63,6 +63,7 @@ const KAKU = [
   [/\bterbit\b/i, '"terbit" kaku: "sudah jadi"/"sudah dibuat"'],
   [/\b\w+\s+pun\b/i, '"…pun" kaku untuk narasi'],
   [/\bternyata\b/i, '"Ternyata" kaku: "Oh, …"'],
+  [/\bikonnya\b|\bikon toko(nya)?\b/i, '"ikonnya/ikon toko" kaku: tulis "aplikasinya" (pemilik 23 Des, ep6)'],
 ];
 const teksBahasa = nas.kalimat.map((k) => ({ k, s: [k.teks, (k.narasiDari ?? "").replace(/\{.*$/, "")].join(" ") }));
 for (const { k, s } of teksBahasa) for (const [re, pesan] of KAKU) if (re.test(s)) GAGAL(`${komp(k.mulai)} dtk "${k.teks}": ${pesan}`);

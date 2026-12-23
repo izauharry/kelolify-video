@@ -53,6 +53,8 @@ export type DataRekaman = {
   bingkai?: "hp" | "laptop";
   /** Khusus laptop: nama situs di bilah alamat mulai detik `t`. */
   situs?: { t: number; nama: string }[];
+  /** Warna bilah status HP mengikuti layar (mis. layar utama berwarna). Mulai `t`, melebur 0,28 dtk. Kosong = putih. */
+  bilahStatus?: { t: number; latar: string; teks: string }[];
 };
 
 /** Kalimat narasi/subtitle. `mulai`/`selesai` dalam detik rekaman. */

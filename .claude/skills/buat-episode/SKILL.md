@@ -182,6 +182,14 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    GAGAL pada "ha-pe"/"HP".
 5o. **Salam penutup sama di suara dan layar** (23 Des 2026): isi `salam` di naskah bila narasi terakhir bukan "Selamat belanja".
    cek-sop GAGAL bila beda.
+5p. **Toko yang di-install disebut "aplikasi"** (pemilik 23 Des 2026, ep6: "aplikasi saja, jangan ikonnya, kaku"): tulis "aplikasinya",
+   bukan "ikonnya"/"ikon toko"; "install aja", bukan "pasang tokonya". Nama tombol di layar tetap persis (Pasang sekarang, Instal).
+   Pembuka memakai masalah pembeli apa adanya ("Masih cari link order tiap mau order produk?"). cek-sop GAGAL pada "ikonnya".
+   Kata baku juga dihindari: "tawaran" → "popup"; "Kalau ditanya lagi" → sebut yang benar-benar tampil ("Di kotak yang muncul, …").
+5q. **Layar di luar toko (Chrome, Safari, layar utama HP) = mockup** (cara ep6, 23 Des 2026): contoh `scripts/rekam/06-pasang-di-hp.cjs`
+   + `06-mockup.html/js`. Halaman toko tetap potret asli dari contoh.kelolify.com; tanpa logo/merek ponsel. Waktu klik dari waktu kata
+   narasi, kotak klik diukur dari mockup, warna bilah status lewat `bilahStatus` di JSON rekaman. Bagian mockup yang belum dicocokkan
+   dengan HP sungguhan disebut di laporan.
 5r. **Sebutan umum = "mitra", bukan "reseller"** (pemilik 23 Des 2026, ep9): nama level (Reseller, Agen, …) tergantung kebijakan tiap
    toko. Narasi, judul, ringkasan, dan caption memakai "mitra"; level di layar disebut "yang ini"/"levelnya". cek-sop GAGAL
    pada "reseller" mulai episode 09.
