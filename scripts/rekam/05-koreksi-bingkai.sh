@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Koreksi rekaman ep5 SESUDAH `05-website-toko-saya.cjs --gabung` (rekaman 23 Des 2026): bingkai memuat
+# Koreksi rekaman ep5 SESUDAH `05-website-toko-saya.cjs --gabung` (rekaman 23 Des 2026, dengan bagian 4 hasil revisi 1): bingkai memuat
 # (skeleton, isian kosong, "Memeriksa harga…", keranjang kosong sesudah Keep) diganti bingkai diam terdekat yang
 # sudah utuh. Durasi dan waktu ketukan tidak berubah. Rekam ulang = cek ulang nomor bingkainya.
 set -euo pipefail
 R=public/rekaman/05-website-toko-saya.mp4
 # awal:akhir:pengganti (nomor bingkai 30 fps)
-DAFTAR="186:191:184 192:211:214 561:566:559 567:580:584 1338:1346:1336 1458:1475:1456 1476:1503:1508 4549:4583:4547 4626:4664:4670"
+DAFTAR="186:191:184 192:211:214 561:566:559 567:580:584 1338:1346:1336 1458:1475:1456 1476:1503:1508 4460:4494:4458 4536:4576:4582"
 [ -f "$R.asli" ] || cp "$R" "$R.asli"
 masuk=(-i "$R.asli"); saring=""; lalu="0:v"; n=0
 for d in $DAFTAR; do

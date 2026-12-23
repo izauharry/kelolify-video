@@ -2,12 +2,15 @@
 /**
  * Rekaman episode T05 "Punya website toko sendiri" (skill `ui-demo`, catatan lokal Kelolify).
  *
- *   ADMIN_EMAIL=… ADMIN_PASS=… node scripts/rekam/05-website-toko-saya.cjs --bagian=1|2|3 [--gladi]
+ *   ADMIN_EMAIL=… ADMIN_PASS=… node scripts/rekam/05-website-toko-saya.cjs --bagian=1|4|2|3|5 [--gladi]
  *   node scripts/rekam/05-website-toko-saya.cjs --gabung
  *
- * Bagian 1 (HP Rima)     : isi Nama Toko + rekening, lihat website, bagikan link, Bagikan ke WA, Katalog Saya.
+ * Bagian 1 (HP Rima)     : isi Nama Toko + rekening, lihat website, bagikan link.
+ * Bagian 4 (HP Rima)     : promosi satu produk lewat Bagikan Katalog Saya (disisipkan sesudah bagian 1).
  * Bagian 2 (HP Bu Sinta) : buka link, pilih produk, isi alamat, Cek Ongkir, Pesan via WhatsApp (tanpa akun).
  * Bagian 3 (HP Rima)     : pesanan masuk, pesankan di toko, Keep Produk, dropship, Statistik Website.
+ * Bagian 5              : ulangan awal bagian 3 sampai sebelum Keep Produk (tanpa order baru), untuk revisi tampilan;
+ *                         stok Army/XL ditulis 20 seperti sebelum order Bu Sinta.
  * `--gladi`: tetap merekam, tetapi TIDAK menyimpan profil/rekening dan berhenti sebelum Keep Produk.
  *
  * Beda dengan ep1–4: tiap ketukan dijadwalkan ke saat namanya diucapkan (05-waktu-kata.json, waktu kata dari
@@ -42,6 +45,7 @@ const BAGIAN = Number((arg('bagian') || '--bagian=1').split('=')[1]);
 const VIEW = { width: 390, height: 844 };
 const FPS = 30;
 const SELA = 0.35; // diam antar narasi
+const SELESAI = Symbol('selesai');
 
 const naskah = JSON.parse(fs.readFileSync(path.join(AKAR, 'naskah', 'tutorial', `${NAMA}.json`), 'utf8'));
 const kata = JSON.parse(fs.readFileSync(path.join(__dirname, '05-waktu-kata.json'), 'utf8'));
@@ -67,9 +71,9 @@ async function utama() {
     ...(BAGIAN === 2 ? {} : { storageState: SESI }),
     recordVideo: { dir: KELUAR, size: { width: 780, height: 1688 } },
   });
-  await context.addInitScript(({ SLUG, SLUG_TAMPIL, HP_TAMPIL }) => {
+  await context.addInitScript(({ SLUG, SLUG_TAMPIL, HP_TAMPIL, ULANG }) => {
     window.open = (u) => { window.__buka = String(u); return { closed: false, focus() {}, close() {}, location: {} }; };
-    const ganti = (s) => s.replaceAll(SLUG, SLUG_TAMPIL).replace(/0851\d{8,9}/g, HP_TAMPIL);
+    const ganti = (s) => (ULANG ? s.replace(/Stok tersedia: 18 pcs/, 'Stok tersedia: 20 pcs') : s).replaceAll(SLUG, SLUG_TAMPIL).replace(/0851\d{8,9}/g, HP_TAMPIL);
     const sapu = (akar) => {
       const w = document.createTreeWalker(akar, NodeFilter.SHOW_TEXT);
       while (w.nextNode()) { const v = w.currentNode.nodeValue, g = ganti(v); if (g !== v && !/^(SCRIPT|STYLE)$/.test(w.currentNode.parentNode?.nodeName)) w.currentNode.nodeValue = g; }
@@ -81,7 +85,7 @@ async function utama() {
       sapu(document.body);
       new MutationObserver(() => sapu(document.body)).observe(document.body, { childList: true, subtree: true, characterData: true });
     });
-  }, { SLUG, SLUG_TAMPIL, HP_TAMPIL });
+  }, { SLUG, SLUG_TAMPIL, HP_TAMPIL, ULANG: BAGIAN === 5 });
   const page = await context.newPage();
   const jeda = (ms) => page.waitForTimeout(ms);
 
@@ -111,6 +115,7 @@ async function utama() {
   async function kalimat(i) {
     nomor = i;
     await sampai(akhir + SELA);
+    if (BAGIAN === 5 && i === 38) throw SELESAI; // lanjutannya (Keep Produk) memakai rekaman bagian 3
     mulai = maya();
     const k = naskah.kalimat[i - 1];
     const lama = durasi(path.join(AKAR, 'public', k.narasi));
@@ -252,22 +257,29 @@ async function utama() {
       await muat(async () => { linkToko = await tangkap(); await page.setContent(halamanKontak()); }, { reda: 350 });
       await ketuk(page.locator('#sinta'), 'Bu Sinta', pada('kontaknya', 0.15), { gulir: false });
       await chat({ judul: 'Bu Sinta', pesan: [{ aku: true, teks: linkToko, jam: jamKini() }] });
-      await kalimat(17);
-      await sampai(pada('juga', 0.1));
+      // Teks pesan produk untuk bagian 2 dan 4.
+      await muat(async () => { await page.goto(`${URL_TOKO}${PRODUK}`, { waitUntil: 'networkidle' }); await page.getByRole('button', { name: /^Bagikan Katalog Saya/ }).tap(); simpanan.katalog = await tangkap(); }, { ekor: 0 });
+    } else if (BAGIAN === 4) {
+      // Isi pesan = teks asli dari tombol Katalog Saya yang ditangkap di bagian 1 (jam & stok sebelum order Bu Sinta).
+      const jam1 = simpanan.katalog.match(/, (\d\d:\d\d) WIB/)[1];
+      const keKatalog = page.getByRole('button', { name: /^Bagikan Katalog Saya/ });
+      const kartuTunik = page.locator('a:visible').filter({ hasText: 'Tunik Alnaira' }).last();
+      const tekanBagikan = async (label, siap) => {
+        await ketuk(keKatalog, label, pada(nomor === 18 ? 'saya' : 'bagikan', 0.05), { gulir: false });
+        await muat(async () => { if (!/Stok per/.test(await tangkap())) throw new Error('Pesan katalog tanpa stok'); await siap(); }, { reda: 350 });
+      };
+      const produk = () => page.waitForFunction(() => /Harga Agen/.test(document.body.innerText));
       await buka(URL_TOKO, async () => {
         await page.waitForLoadState('networkidle').catch(() => {});
         await tombolTeks(/^Ready Stock/).tap();
         await jeda(1500);
-        await page.locator('a:visible').filter({ hasText: 'Tunik Alnaira' }).last().evaluate((e) => e.scrollIntoView({ block: 'center' }));
+        await kartuTunik.evaluate((e) => e.scrollIntoView({ block: 'center' }));
       });
-      await ketuk(page.locator('a:visible').filter({ hasText: 'Tunik Alnaira' }).last(), 'Tunik Alnaira', pada('produknya', 0.1), { gulir: false });
-      await muat(async () => { await page.waitForURL(/\/product\//, { waitUntil: 'commit' }); await page.getByText('Harga Agen').first().waitFor(); });
-      const keWA = page.getByRole('button', { name: 'Bagikan produk ke WhatsApp', exact: true });
+      await kalimat(17);
+      await ketuk(kartuTunik, 'Tunik Alnaira', pada('produknya', 0.1), { gulir: false });
+      await muat(async () => { await page.waitForURL(/\/product\//, { waitUntil: 'commit' }); await produk(); }, { ekor: 0.1, reda: 1200 });
       await kalimat(18);
-      await ketuk(keWA, 'Bagikan ke WA', pada('we', 0.05), { gulir: false });
-      let pesanProduk;
-      const chatStok = async (teks) => { await page.setContent(halamanChat({ judul: 'Pelanggan Rima', grup: true, tulis: teks })); };
-      await muat(async () => { pesanProduk = await tangkap(); await chatStok(pesanProduk); }, { reda: 350 });
+      await tekanBagikan('Bagikan Katalog Saya', () => page.setContent(halamanChat({ judul: 'Pelanggan Rima', grup: true, tulis: simpanan.katalog, jam: jam1 })));
       await ketuk(page.locator('#kirim'), 'Kirim', pada('kirim', 0), { gulir: false });
       await jeda(200);
       await kalimat(19);
@@ -280,35 +292,31 @@ async function utama() {
       await kalimat(21);
       await page.locator('#ujung').evaluate((e) => { const w = document.querySelector('#isi'); const a = w.scrollTop, b = w.scrollHeight - w.clientHeight, t0 = performance.now(); const g = (t) => { const u = Math.min(1, (t - t0) / 2400); w.scrollTop = a + (b - a) * (u * u * (3 - 2 * u)); if (u < 1) requestAnimationFrame(g); }; requestAnimationFrame(g); });
       await sampai(akhir + 0.1);
-      await buka(`${URL_TOKO}${PRODUK}`, () => page.getByText('Harga Agen').first().waitFor());
+      await buka(`${URL_TOKO}${PRODUK}`, produk);
       await kalimat(22);
-      await ketuk(keWA, 'Bagikan ke WA lagi', pada('bagikan', 0.1), { gulir: false });
-      await muat(async () => { pesanProduk = await tangkap(); await page.setContent(halamanChat({ judul: 'Pelanggan Rima', grup: true, pesan: [{ aku: true, teks: pesanProduk, jam: jamKini() }] })); await page.locator('#stok').evaluate((e) => e.scrollIntoView({ block: 'center' })); }, { reda: 350 });
+      await tekanBagikan('Bagikan Katalog Saya lagi', async () => {
+        await page.setContent(halamanChat({ judul: 'Bu Sinta', pesan: [{ aku: true, teks: simpanan.katalog, jam: jam1 }] }));
+        await page.evaluate(() => document.querySelector('#isi').scrollTo(0, 0));
+      });
       await kalimat(23);
       await sorot([page.locator('#stok'), page.locator('.warna').nth(0)], 'Stok terbaru', pada('stok', 0.5), akhir, { gulir: false });
-      await buka(`${URL_TOKO}${PRODUK}`, () => page.getByText('Harga Agen').first().waitFor());
       await kalimat(24);
-      await ketuk(page.getByRole('button', { name: 'Bagikan produk versi Katalog Saya' }), 'Katalog Saya', pada('saya', 0.05), { gulir: false });
-      let pesanKatalog;
-      await muat(async () => { pesanKatalog = await tangkap(); await page.setContent(halamanChat({ judul: 'Bu Sinta', pesan: [{ aku: true, teks: pesanKatalog, jam: jamKini() }] })); }, { reda: 350 });
-      await kalimat(25);
       await page.evaluate(() => document.querySelector('#isi').scrollTo({ top: 1e6, behavior: 'smooth' }));
-      await sorot(page.locator('.link').last(), 'Link websitemu', pada('link', -0.1), akhir, { gulir: false });
-      simpanan.katalog = pesanKatalog;
+      await sorot(page.locator('.link').last(), 'Link websitemu', pada('link', 0.4), akhir, { gulir: false });
     } else if (BAGIAN === 2) {
       await buka('about:blank', async () => { await page.setContent(halamanChat({ judul: TOKO, pesan: [{ teks: simpanan.katalog, jam: jamKini() }] })); await page.evaluate(() => document.querySelector('#isi').scrollTo(0, 1e6)); });
-      await kalimat(26);
+      await kalimat(25);
       await ketuk(page.locator('.link').last(), 'Link website', pada('link', 0.1), { gulir: false });
       await buka(`${URL_TOKO}/toko/${SLUG}${PRODUK}`, async () => {
         await page.waitForLoadState('networkidle').catch(() => {});
         await page.getByText(/Pasang Kelolify/i).first().waitFor({ timeout: 2500 }).then(() => page.getByRole('button', { name: /Tutup|Nanti/ }).last().tap()).catch(() => {});
         await tombol(WARNA).evaluate((e) => e.scrollIntoView({ block: 'center' }));
       });
-      await kalimat(27);
+      await kalimat(26);
       await ketuk(tombol(WARNA), 'Warna', pada('warna', 0), { gulir: false });
       await ketuk(tombol(UKURAN), 'Ukuran', pada('ukuran', 0), { gulir: false });
       await ketuk(tombol('Tambah qty'), 'Jumlah', pada('jumlah', 0), { gulir: false });
-      await kalimat(28);
+      await kalimat(27);
       await ketuk(tombol('Tambah ke Keranjang'), 'Tambah ke Keranjang', pada('keranjang', 0), { gulir: false });
       const nama = page.getByLabel('Nama penerima');
       await sampai(akhir - 0.5);
@@ -318,7 +326,7 @@ async function utama() {
         await nama.evaluate((e) => e.scrollIntoView({ block: 'start' }));
         await page.getByLabel('Alamat lengkap').evaluate((e) => e.scrollIntoView({ block: 'center' }));
       }, { ekor: 0 });
-      await kalimat(29);
+      await kalimat(28);
       const hp = page.getByLabel('Nomor WhatsApp'), alamat = page.getByLabel('Alamat lengkap'), kec = page.locator('#toko-kecamatan');
       await ketuk(nama, 'Nama penerima', pada('sinta', 0), { gulir: false });
       await ketik(nama, 'Bu Sinta', 40);
@@ -332,16 +340,16 @@ async function utama() {
         await kec.evaluate((e) => e.blur()).catch(() => {});
         await tombol('Cek Ongkir').evaluate((e) => e.scrollIntoView({ block: 'center' }));
       }, { ekor: 0.1 });
-      await kalimat(30);
+      await kalimat(29);
       await ketuk(tombol('Cek Ongkir'), 'Cek Ongkir', pada('ongkir', 0), { gulir: false });
       const kurir = page.locator('button:visible, label:visible').filter({ hasText: /J&T EZ/ }).first();
       await muat(async () => { await kurir.waitFor({ timeout: 20000 }); await kurir.evaluate((e) => e.scrollIntoView({ block: 'center' })); });
       await ketuk(kurir, 'J&T EZ', pada('kurir', 0), { gulir: false });
-      await kalimat(31);
+      await kalimat(30);
       const rek = page.getByText('1234567890').first().locator('xpath=ancestor::*[contains(.,"BCA") and .//button][1]');
       if (await page.getByText('1234567890').count()) await sorot(rek, 'Rekening Pembayaran', pada('rekening', 0.5), akhir, { tepi: 1 });
       else console.log('  (rekening belum diisi: gladi)');
-      await kalimat(32);
+      await kalimat(31);
       const pesanWA = tombolTeks(/Pesan via WhatsApp/);
       await gulirKe(pesanWA, 'end');
       await sorot(page.getByText(/^Total/).last().locator('xpath=..'), 'Total', mulai + 0.9, pada('ongkir', 0.3), { gulir: false });
@@ -355,28 +363,28 @@ async function utama() {
       const balas = [masuk, { aku: true, teks: 'Stoknya masih ada, Bu. Silakan transfer ya, Bu.', jam: jamKini() }];
       const chatSinta = (pesan) => page.setContent(halamanChat({ judul: 'Bu Sinta', pesan }));
       await buka('about:blank', async () => { await chatSinta([masuk]); });
-      await kalimat(33);
+      await kalimat(32);
       await page.evaluate(() => document.querySelector('#isi').scrollTo({ top: 1e6, behavior: 'smooth' }));
       await sorot(page.locator('.gelembung').first().locator('.ekor'), 'Alamat dan total', pada('dengan', 0), akhir, { gulir: false });
-      await kalimat(34);
+      await kalimat(33);
       await sampai(pada('ada', 0.2));
       await tambahPesan(page, balas[1]);
       await sorot(page.locator('.gelembung').last(), 'Balasan ke Bu Sinta', pada('minta', 0), akhir, { gulir: false });
-      await kalimat(35);
+      await kalimat(34);
       await tambahPesan(page, { teks: 'Sudah saya transfer ya.', jam: jamKini() });
       await sampai(pada('dibayar', 0.15));
       await buka(`${URL_TOKO}${PRODUK}`, () => page.getByText('Harga Agen').first().waitFor());
-      await kalimat(36);
+      await kalimat(35);
       await sorot(page.getByText('Rp 55.250', { exact: true }).first(), 'Harga khusus', mulai + 0.6, akhir, { gulir: false });
-      await kalimat(37);
+      await kalimat(36);
       // Tombol Tambah ke Keranjang berhenti di atas menu bawah.
       await tombol('Tambah ke Keranjang').evaluate((e) => { e.style.scrollMarginBottom = '120px'; e.scrollIntoView({ block: 'end', behavior: 'smooth' }); });
       await ketuk(tombol(WARNA), 'Warna', pada('warna', 0.2), { gulir: false });
       await ketuk(tombol(UKURAN), 'Ukuran', pada('ukuran', 0.2), { gulir: false });
       await ketuk(tombol('Tambah qty'), 'Jumlah', pada('jumlah', 0.2), { gulir: false });
-      await kalimat(38);
+      await kalimat(37);
       await ketuk(tombol('Tambah ke Keranjang'), 'Tambah ke Keranjang', pada('keranjang', 0), { gulir: false });
-      await kalimat(39);
+      await kalimat(38);
       const keep = tombol('Keep Produk');
       if (GLADI) await sorot(keep, 'Keep Produk', pada('produk'), akhir);
       else {
@@ -391,7 +399,7 @@ async function utama() {
         if (await batas.count()) await batas.evaluate((e) => e.scrollIntoView({ block: 'center' }));
         await page.screenshot({ path: path.join(os.tmpdir(), 'T05-keep.png') });
       });
-      await kalimat(40);
+      await kalimat(39);
       const batas = page.getByText(/Batas keep/i).first();
       if (await batas.count()) await sorot(batas, 'Batas keep', pada('ada', 0), akhir, { gulir: false });
       else console.log('  AWAS: "Batas keep" tidak tampil');
@@ -409,30 +417,31 @@ async function utama() {
         await page.getByRole('button', { name: /^Bu Sinta — Sinta/ }).tap();
         await jeda(1200);
       }, { ekor: 0 });
-      await kalimat(41);
+      await kalimat(40);
       const drop = page.getByText('Kirim sebagai dropship', { exact: true }).first();
       await ketuk(drop, 'Kirim sebagai dropship', pada('dropship', 0), { gulir: false, bingkai: drop.locator('xpath=ancestor::*[.//input[@type="checkbox"]][1]') });
-      await kalimat(42);
+      await kalimat(41);
       const pengirim = page.getByLabel('Nama pengirim dropship');
       await ketuk(pengirim, 'Nama pengirim', mulai + 0.8, { gulir: false });
       if (!(await pengirim.inputValue())) await ketik(pengirim, TOKO, 50);
-      await kalimat(43);
+      await kalimat(42);
       await sampai(akhir);
       await muat(akunKartu, { ekor: 0 });
-      await kalimat(44);
+      await kalimat(43);
       const stat = page.getByText(/^Statistik Website/).first().locator('xpath=ancestor::*[contains(.,"Order WA")][1]');
       await sorot(stat, 'Statistik Website', pada('lihat', 0), akhir, { gulir: false, tepi: 0 });
-      await kalimat(45);
+      await kalimat(44);
       const sel = (t) => page.getByText(t, { exact: true }).first().locator('xpath=..');
       await sorot(sel('Dilihat'), 'Dilihat', pada('kali', 0), pada('dilihat', 0.1), { gulir: false });
       await sorot(sel('Order WA'), 'Order WA', pada('tombol', 0.4), akhir, { gulir: false });
-      await kalimat(46);
+      await kalimat(45);
       await sorot([tombol('Salin Link'), tombol('Bagikan')], 'Salin Link dan Bagikan', pada('bagikan', -0.3), pada('link', 0.4), { gulir: false });
     }
     await sampai(akhir + (BAGIAN === 3 ? 0.8 : 0));
     data.akhirVideo = jam();
   } catch (e) {
-    gagal = e;
+    if (e === SELESAI) data.akhirVideo = jam();
+    else gagal = e;
     await page.screenshot({ path: path.join(os.tmpdir(), 'kelolify-video-T05-gagal.png') }).catch(() => {});
   }
   fs.writeFileSync(PESAN, JSON.stringify(simpanan, null, 1));
@@ -465,7 +474,7 @@ function gabung() {
   const data = { lebar: VIEW.width, tinggi: VIEW.height, langkah: [], ketukan: [], tanda: [], sambungan: [] };
   const potongan = [];
   let bingkai = 0; // bingkai keluaran yang sudah tersusun
-  for (const n of [1, 2, 3]) {
+  for (const n of [1, 4, 2, 5, 3]) {
     const f = path.join(KELUAR, `${NAMA}-b${n}`);
     const d = JSON.parse(fs.readFileSync(`${f}.json`, 'utf8'));
     let rentang = [];
@@ -514,7 +523,7 @@ function gabung() {
 }
 
 // ---- Layar chat gambar sendiri -------------------------------------------------------------------------------
-function jamKini() { return new Intl.DateTimeFormat('id-ID', { timeZone: 'Asia/Jakarta', hour: '2-digit', minute: '2-digit' }).format(new Date()).replace('.', ':'); }
+function jamKini() { return BAGIAN === 5 ? '08:01' : new Intl.DateTimeFormat('id-ID', { timeZone: 'Asia/Jakarta', hour: '2-digit', minute: '2-digit' }).format(new Date()).replace('.', ':'); }
 function gayaChat() {
   return `<style>*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}html,body{height:100%}body{font:16px/1.42 Inter,"Noto Sans","Noto Color Emoji",sans-serif;color:#222126;background:#EEF0F6;display:flex;flex-direction:column}
   header{background:#fff;padding:14px 14px 12px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #DDE0EA;flex:none}header b{font-size:17px;display:block}header small{color:#6A6A75;font-size:12.5px}
@@ -542,11 +551,11 @@ function isiPesan(teks) {
   return out.join('\n\n').replace(/\n\n(<span class="warna">)/g, '$1');
 }
 const gelembung = (p) => `<div class="gelembung${p.aku ? ' aku' : ''}">${isiPesan(p.teks)}<time>${p.jam}</time></div>`;
-function halamanChat({ judul, grup, pesan = [], tulis }) {
+function halamanChat({ judul, grup, pesan = [], tulis, jam = jamKini() }) {
   return `<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1">${gayaChat()}<header><div class="av">${judul[0]}</div><div><b>${judul}</b><small>${grup ? 'Grup' : 'Chat'}</small></div></header>
   <div id="isi">${pesan.map(gelembung).join('')}<span id="ujung"></span></div>
   <footer><div id="tulis" class="${tulis ? 'isi' : ''}">${tulis ? isiPesan(tulis).replace(/ id="stok"/, '') : 'Tulis pesan'}</div><button id="kirim" aria-label="Kirim"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></footer>
-  <script>document.querySelector('#kirim').onclick=()=>{const t=document.querySelector('#tulis');if(!t.classList.contains('isi'))return;const g=document.createElement('div');g.className='gelembung aku';g.innerHTML=${JSON.stringify(tulis ? `${isiPesan(tulis)}<time>${jamKini()}</time>` : '').replace(/</g, '\\u003c')};document.querySelector('#isi').insertBefore(g,document.querySelector('#ujung'));t.className='';t.textContent='Tulis pesan'}</script>`;
+  <script>document.querySelector('#kirim').onclick=()=>{const t=document.querySelector('#tulis');if(!t.classList.contains('isi'))return;const g=document.createElement('div');g.className='gelembung aku';g.innerHTML=${JSON.stringify(tulis ? `${isiPesan(tulis)}<time>${jam}</time>` : '').replace(/</g, '\\u003c')};document.querySelector('#isi').insertBefore(g,document.querySelector('#ujung'));t.className='';t.textContent='Tulis pesan'}</script>`;
 }
 function halamanKontak() {
   const k = [['sinta', 'Bu Sinta', 'Pelanggan'], ['grup', 'Pelanggan Rima', 'Grup'], ['tika', 'Tika', 'Tetangga']];
