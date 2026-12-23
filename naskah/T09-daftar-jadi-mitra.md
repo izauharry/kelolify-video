@@ -1,6 +1,6 @@
 # T09 · Daftar jadi mitra (serial tutorial pembeli)
 
-- **Status:** naskah disetujui pemilik 23 Des 2026 20.24 WIB; suara dibuat, menunggu persetujuan suara. Data episode: `naskah/tutorial/09-daftar-jadi-mitra.json`.
+- **Status:** naskah disetujui pemilik 23 Des 2026 20.24 WIB; suara disetujui 20.34 WIB; direkam (`scripts/rekam/09-daftar-jadi-mitra.cjs`, lalu `09-koreksi-bingkai.sh`), level toko contoh sudah dikembalikan. Pratinjau menunggu persetujuan. Data episode: `naskah/tutorial/09-daftar-jadi-mitra.json`.
 - **Topik dipilih pemilik 23 Des 2026** (kartu pilihan). Lanjutan episode 8: pembeli umum yang mau harga khusus.
 - **Sebutan "mitra", bukan "reseller"** (pemilik 23 Des 2026): nama level (Reseller, Agen, Marketer, …) tergantung kebijakan toko.
   Di layar toko contoh nama level tetap Reseller dan Agen, karena itu narasi menyebut "yang ini", bukan nama levelnya.
