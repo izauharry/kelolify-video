@@ -1,6 +1,6 @@
 # T11 · Jual di Shopee dan TikTok Shop (serial tutorial pembeli)
 
-- **Status:** naskah disetujui pemilik 23 Des 2026 20.34 WIB ("lanjut"). Suara Laras 50 kalimat dibuat (flow ElevenLabs `Tq0zeiPJF70YZzxRaFzs`, jangan dibuat ulang), menunggu ACC suara. Revisi pemilik 20.48 WIB: tambah 6 kalimat alamat pickup (45–50, langkah 7), menunggu ACC teks, suaranya belum dibuat. Rekaman dan render belum. Data episode: `naskah/tutorial/11-dropship-shopee-tiktok.json`.
+- **Status:** naskah, 6 kalimat alamat pickup, dan suara 50 kalimat disetujui pemilik 23 Des 2026 (terakhir 20.52 WIB). Suara lengkap 56 kalimat (flow ElevenLabs `Tq0zeiPJF70YZzxRaFzs`, jangan dibuat ulang). Kalimat 27 ditambah "pilih Tanpa brand" saat rekam karena TikTok Shop mewajibkannya. Rekaman selesai (243 dtk). Pratinjau 1 menunggu OK pemilik; render penuh belum. Data episode: `naskah/tutorial/11-dropship-shopee-tiktok.json`.
 - **Topik diminta pemilik 23 Des 2026.** Penerima video: mitra toko yang punya toko Shopee atau TikTok Shop.
 - SOP: `.claude/skills/buat-episode/SKILL.md` (§7b mengikat; 5t khusus akun seller).
 
@@ -22,9 +22,13 @@ Seller Center dilihat langsung 23 Des 2026 (hanya membuka halaman dan menu):
   "Pilih sebagai Alamat Pengembalian"). TikTok Shop: Logistik › Gudang › Semua gudang pick-up › Ubah. Alamat dan nomor asli wajib ditutup.
 - Petunjuk di aplikasi Kelolify menulis "Batch Upload" dan tab "Upload"; di layar aslinya "Unggah sekaligus" dan "Upload File".
 
-## Belum terbukti, dicek saat rekam
-- Apakah brand wajib dipilih sebelum Unduh templat bisa diklik.
-- Tampilan layar Dropship di toko contoh (dua sakelarnya mati per 23 Des 2026).
+## Terbukti saat rekam
+- Brand wajib dipilih sebelum Unduh templat TikTok Shop bisa diklik; pilihannya "Tanpa brand".
+- Dua kategori induk TikTok menghasilkan .zip, sedangkan TikTok Shop hanya menerima .xlsx. Video memilih produk satu kategori induk (Muslim Fashion).
+- Dua sakelar Dropship toko contoh dinyalakan untuk rekam, lalu dimatikan lagi (dicek 23 Des 2026).
+
+## Cara rekam
+- `scripts/rekam/11-siapkan.cjs` (sakelar, sesi Rima), `11-tutup-data.py` (potret Seller Center disensor), `11-buat-file-stok.py` (file contoh), `11-dropship-shopee-tiktok.cjs --bagian=1..5`, `11-tutup-nomor.py`, lalu `--gabung`.
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Toko contoh: nyalakan Dropship Shopee dan Dropship TikTok Shop sementara, matikan lagi sesudah rekam. Akun Rima.

@@ -7,6 +7,7 @@ export * from "./KartuTagihan";
 export * from "./Kertas";
 export * from "./LabelKeterangan";
 export * from "./LayarHP";
+export * from "./LayarLaptop";
 export * from "./Latar";
 export * from "./Logo";
 export * from "./NotifikasiHP";

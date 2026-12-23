@@ -3,12 +3,17 @@ import { AbsoluteFill, interpolate, OffthreadVideo, staticFile, useCurrentFrame,
 import { tintaPudar, warna } from "../../brand";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { BEZEL_HP, LayarHP } from "../LayarHP";
+import { BEZEL_LAPTOP, BILAH_LAPTOP, LayarLaptop } from "../LayarLaptop";
 import { kameraPada, lamaTahan, type DataRekaman, type Ketukan } from "./rekaman";
 
 /** Geometri bingkai HP untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
-export const ukuranLayarRekaman = (data: DataRekaman, lebarHP = 700) => {
-  const bezel = BEZEL_HP;
-  const bilahStatus = 70;
+/** Lebar bingkai bawaan: HP 700 px, laptop 1000 px (layar 600 px CSS tetap terbaca). Ditiru cek-sop.mjs butir 4b. */
+export const LEBAR_BINGKAI = { hp: 700, laptop: 1000 } as const;
+
+export const ukuranLayarRekaman = (data: DataRekaman, lebarHP: number = LEBAR_BINGKAI[data.bingkai ?? "hp"]) => {
+  const laptop = data.bingkai === "laptop";
+  const bezel = laptop ? BEZEL_LAPTOP : BEZEL_HP;
+  const bilahStatus = laptop ? BILAH_LAPTOP : 70;
   const lebarLayar = lebarHP - bezel * 2;
   const skala = lebarLayar / data.lebar; // piksel CSS rekaman → piksel video
   const tinggiVideo = data.tinggi * skala;
@@ -40,18 +45,20 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
   // muncul sesudahnya supaya tidak melayang di atas halaman yang masih bergulir (pemilik 18 Des 2026:
   // "animasi klik berantakan").
   const lamaJalan = 0.2;
-  const muncul = kt.segera ? kt.t : kt.t - jeda - lamaJalan - 0.12;
+  // Klik sebelumnya sangat dekat: titik tidak boleh tampil di atas layar lama.
+  const bebas = bebasSejak(sebelum);
+  const muncul = kt.segera ? kt.t : Math.min(kt.t - 0.14, Math.max(bebas, kt.t - jeda - lamaJalan - 0.12));
+  const pendek = !kt.segera && muncul + 0.12 >= kt.t - jeda - 0.05;
   const tiba = kt.segera ? kt.t : kt.t - jeda;
   const akhir = kt.t + riak;
   if (detik < muncul || detik > akhir) return null;
 
   const tujuan = pusat(kt);
   // Jalan pendek dari sedikit di bawah-kanan tombol (bukan dari ketukan sebelumnya: halaman sudah berganti).
-  const asal = kt.segera ? tujuan : { x: tujuan.x + Math.min(60, data.lebar * 0.12), y: tujuan.y + 70 };
-  void sebelum;
+  const asal = kt.segera || pendek ? tujuan : { x: tujuan.x + Math.min(60, data.lebar * 0.12), y: tujuan.y + 70 };
   // Kurva kuadrat: titik kendali digeser tegak lurus supaya jalurnya melengkung, bukan lurus.
   const kendali = { x: (asal.x + tujuan.x) / 2 + (tujuan.y - asal.y) * 0.25, y: (asal.y + tujuan.y) / 2 - (tujuan.x - asal.x) * 0.25 };
-  const u = kt.segera ? 1 : PRESET_GERAK.kamera(interpolate(detik, [muncul + 0.12, tiba], [0, 1], jepit));
+  const u = kt.segera || pendek ? 1 : PRESET_GERAK.kamera(interpolate(detik, [muncul + 0.12, tiba], [0, 1], jepit));
   const x = (1 - u) ** 2 * asal.x + 2 * (1 - u) * u * kendali.x + u ** 2 * tujuan.x;
   const y = (1 - u) ** 2 * asal.y + 2 * (1 - u) * u * kendali.y + u ** 2 * tujuan.y;
 
@@ -96,15 +103,18 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
   );
 };
 
+/** Layar hasil klik sebelumnya tampil ±0,07 dtk sesudah klik; kotak dan titik berikutnya menunggu itu (ep11, 23 Des 2026). */
+const bebasSejak = (sebelum?: Ketukan) => (sebelum && !sebelum.sorot ? sebelum.t + 0.12 : -Infinity);
+
 /** Kotak sorot stabilo di sekeliling elemen yang akan diketuk; satu sorotan pada satu waktu. */
-const KotakSorot: React.FC<{ kt: Ketukan; detik: number; skala: number }> = ({ kt, detik, skala }) => {
+const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; skala: number }> = ({ kt, sebelum, detik, skala }) => {
   const d = detik - kt.t;
   const t = PRESET_GERAK.transisi;
   // Kotak hanya tampil saat koordinatnya benar: ketukan diukur 0,9 dtk sebelum ditekan (sorot 1,2 dtk) dan
   // halaman bisa berganti begitu ditekan. Ketukan: hilang cepat sesudah ditekan. Sorot: ditahan selama kamera.
-  const awal = kt.sorot ? -1.0 : kt.segera ? 0 : -0.5; // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
-  const ekor = kt.sorot ? lamaTahan(kt) : kt.segera ? 0.3 : 0.05;
-  const pudar = kt.sorot ? t : 0.12;
+  const awal = kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(sebelum) - kt.t, kt.sorot ? -1.0 : -0.5)); // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
+  const ekor = kt.sorot ? lamaTahan(kt) : kt.segera ? 0.3 : 0;
+  const pudar = kt.sorot ? t : kt.segera ? 0.12 : 0.06; // layar berganti ±0,07 dtk sesudah klik
   if (d < awal || d > ekor + pudar) return null;
   const opasitas = interpolate(d, [awal, awal + 0.12, ekor, ekor + pudar], [0, 1, 1, 0], jepit);
   const pad = 6;
@@ -141,10 +151,12 @@ export const LayarRekaman: React.FC<{
   /** Detik rekaman pada frame 0 komponen ini (bagian awal rekaman dipotong). */
   geser?: number;
   blurGerak?: boolean;
-}> = ({ src, data, atas = 330, lebarHP = 700, pusatKamera = { x: 540, y: 880 }, geser = 0, blurGerak = true }) => {
+}> = ({ src, data, atas = 330, lebarHP: lebarDiminta, pusatKamera = { x: 540, y: 880 }, geser = 0, blurGerak = true }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const detik = frame / fps + geser;
+  const laptop = data.bingkai === "laptop";
+  const lebarHP = lebarDiminta ?? LEBAR_BINGKAI[data.bingkai ?? "hp"];
   const g = ukuranLayarRekaman(data, lebarHP);
   const kiriHP = (width - lebarHP) / 2;
   // Titik asal layar rekaman dalam koordinat komposisi.
@@ -174,6 +186,19 @@ export const LayarRekaman: React.FC<{
   const lewat = Math.max(0, fokusLayar - BATAS_FOKUS_BAWAH) - Math.max(0, BATAS_FOKUS_ATAS - fokusLayar);
   const ty = tyJepit - kam.k * lewat;
 
+  const layar = (
+    <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
+      <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />
+      {data.ketukan.map((kt, i) => (
+        <KotakSorot key={`s${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} />
+      ))}
+      {data.ketukan.map((kt, i) =>
+        kt.sorot ? null : (
+          <TitikSentuh key={`k${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} data={data} />
+        ),
+      )}
+    </div>
+  );
   const isi = (
     <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${kam.skala})`, transformOrigin: "0 0" }}>
       <div
@@ -186,19 +211,15 @@ export const LayarRekaman: React.FC<{
           transformOrigin: "50% 40%",
         }}
       >
-        <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={warna.kertas}>
-          <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
-            <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />
-            {data.ketukan.map((kt) => (
-              <KotakSorot key={`s${kt.t}`} kt={kt} detik={detik} skala={g.skala} />
-            ))}
-            {data.ketukan.map((kt, i) =>
-              kt.sorot ? null : (
-                <TitikSentuh key={`k${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} detik={detik} skala={g.skala} data={data} />
-              ),
-            )}
-          </div>
-        </LayarHP>
+        {laptop ? (
+          <LayarLaptop lebar={lebarHP} tinggi={g.tinggiHP} situs={[...(data.situs ?? [])].reverse().find((x) => detik >= x.t)?.nama ?? ""}>
+            {layar}
+          </LayarLaptop>
+        ) : (
+          <LayarHP lebar={lebarHP} tinggi={g.tinggiHP} latarLayar={warna.kertas}>
+            {layar}
+          </LayarHP>
+        )}
       </div>
     </AbsoluteFill>
   );
