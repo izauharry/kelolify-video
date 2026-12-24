@@ -259,6 +259,8 @@ Satu episode = satu PR (naskah + skrip rekam + daftar episode). MP4 dan rekaman 
 Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Penonton:** pemilik dan admin toko penyewa. Sapaan **Anda** (cek-naskah GAGAL pada "kamu"). Orang yang berbelanja disebut **pelanggan**.
 - **Id** `A01-<slug>`, `A02-…`, dengan `"seri": "admin"` di naskahnya. Nama tombol dari `naskah/tutorial/kamus-istilah-admin.json`.
+- **Pelajaran A01** (24 Des 2026): rekam per bab, lalu `--gabung`, lalu geser garis kotak yang memotong tulisan (`A01-rapikan-kotak.py`, sekaligus `tampil-sampai.py`), baru cek-sop.
+  Sisakan sela terukur ≤ 0,55 dtk di cloud: ffmpeg di PC mengukur hening lebih panjang (sampai 0,28 dtk) dan cek-sop di sana bisa GAGAL. Foto bukti transfer toko contoh bertulisan "UJI": ganti di perekam.
 - **Folder hasil sendiri** (permintaan pemilik): `out/tutorial-admin/<id>/` di PC, `/mnt/project-files/video/tutorial-admin/<id>/` di project.
 - **Layar HP tegak 9:16** (pilihan pemilik 24 Des 2026). Fitur khusus laptop (Kasir) memakai `bingkai: "laptop"`.
 - **Durasi boleh lebih dari 5 menit**; tiap tab dijelaskan satu per satu. Salam penutup "Selamat bekerja!".
@@ -275,5 +277,6 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Episode mengisi form harus lengkap pilihannya** (pemilik 24 Des 2026, A04: "apa sudah lengkap skenario diskon HPP harga jualnya dsb?"):
   daftar dulu semua pilihan di tiap tab dari kode dan layar, lalu tiap pilihan disebut kapan dipakai. Yang menghitung uang (harga beda per varian, harga
   tambahan, diskon persen/rupiah, modal) wajib punya contoh angka dan hasilnya, dan hasilnya dibaca dari form sungguhan, bukan dihitung sendiri.
+  Foto per variasi (Gambar per opsi) punya langkah sendiri, dan hasilnya diperlihatkan di halaman toko (pemilik 24 Des 2026).
   Pilihan yang sengaja dilewati ditulis di "Tidak dibahas". Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
   Berlaku juga untuk episode lanjutan yang form-nya sama (A05, pemilik 24 Des 2026): jangan dipotong dengan alasan "sudah di episode sebelumnya".
