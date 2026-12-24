@@ -266,6 +266,12 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   menunggu 3 hari) disebut ke pemilik waktu mengirim naskah.
 - cek-sop 2d GAGAL bila ada kalimat tanpa `tampilan`, langkah tanpa bagian layar, urutannya bukan analogi lalu layar, layarnya tidak menyebut
   satu klik atau pilihan, atau "nota" di kalimat layar. Langkah terakhir (ringkasan) boleh analogi saja.
+- **Ejaan ucapan hasil uji A03** (24 Des 2026): "kresek" ditulis "krésék" (tanpa aksen dibaca pepet, seperti "kelas"), "tempo" ditulis "témpo",
+  "Closed PO" ditulis "Closed pé-o" ("Closed p.o." dibaca "pi-o"). "DP" di awal kalimat atau sesudah kata berakhiran n ditulis "dé-pé" ("d.p." terdengar
+  "di-pe" atau "be-pe"). Kalimat pernyataan yang nadanya naik di akhir dibuat ulang. Speech-to-text tidak menangkap salah vokal: dengarkan kata yang
+  baru pertama kali dipakai, dan sebutkan menitnya ke pemilik waktu mengirim suara.
+- **Waktu kalimat dari suara asli**: sesudah suara jadi, `mulai`/`selesai` diisi dari panjang mp3 yang sudah dipangkas, dengan sela 0,35 dtk antar kalimat,
+  0,5 dtk saat berganti analogi/layar, dan 0,65 dtk di awal langkah. Animasi analogi dan rekaman layar mengikuti waktu itu, bukan sebaliknya.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).

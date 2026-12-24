@@ -1,13 +1,16 @@
 # A03 · Fundamental alur order (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. 119 kalimat, 13 langkah, perkiraan 7,5 menit. Suara, rekaman, dan render belum dibuat.
+- **Status:** naskah disetujui pemilik 24 Des 2026 10.44 WIB. Suara Laras 119 kalimat (8:04) dikirim 10.57 WIB, menunggu persetujuan. Rekaman dan render belum dibuat.
 - **Data:** `naskah/tutorial/A03-fundamental-alur-order.json`. Tiap kalimat bertanda `tampilan` (`analogi` atau `layar`) dan `adegan` (id di `src/video/tutorial/analogi/daftar.ts`).
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda. Layar HP tegak 9:16.
 - **Permintaan pemilik 24 Des 2026:** (08.09) analogi toko fashion tanpa website: buku PO, kresek pesanan, kresek kirim. (08.10) analoginya dianimasikan.
   (09.42) susunannya bergantian tiap langkah: analogi dulu, lalu layar Kelolify. (09.57) layar Kelolify menunjukkan caranya sampai selesai:
   pesanan manual untuk order lewat WhatsApp, Buat Tagihan, Tandai Ready, dan cetak barcode.
-- Penutup A02 menjanjikan pengaturan toko di video berikutnya. Kalimat 2 menyambungnya ("Sebelum masuk ke pengaturan toko, …"); menyiapkan toko jadi A04.
-- SOP: `.claude/skills/buat-episode/SKILL.md` §7b dan §7c, plus §9 (serial admin, PR 17).
+- **Urutan episode** (pilihan pemilik 24 Des 2026 10.48 WIB): A04 buat produk ready stock, A05 buat produk PreOrder, A06 pengaturan toko. Karena itu kalimat 2
+  diganti sesudah naskah disetujui: "Sebelum membuat produk dan mengatur toko, kita pahami dulu alurnya." (kalimat barunya ditunjukkan ke pemilik bersama suaranya).
+- **Suara:** flow ElevenLabs `onWyseWeRvG33qUz3Xdu` ("A03 fundamental alur order - Laras"). Mp3 per kalimat dan gabungannya di
+  `/mnt/project-files/video/tutorial-admin/A03-fundamental-alur-order/` (tidak di-commit). Ejaan ucapannya di SOP §7c.
+- SOP: `.claude/skills/buat-episode/SKILL.md` §7b dan §7c, plus §9 (serial admin).
 
 ## Padanan analogi
 | Toko tanpa website | Kelolify |
@@ -49,7 +52,7 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disim
 - Nomor HP, alamat, dan foto bukti memakai data fiktif. Jangan membuka Langganan Toko, Backup & Restore Toko, dan Reset Data.
 
 ## Tidak dibahas
-Pengaturan toko (A04), dropship dan alamat banyak, voucher dan bundling, retur, kasir, Cek Transfer Otomatis, Sisa PO, gagal produksi.
+Membuat produk (A04, A05), pengaturan toko (A06), dropship dan alamat banyak, voucher dan bundling, retur, kasir, Cek Transfer Otomatis, Sisa PO, gagal produksi.
 
 ## Teks WA pengantar
 Halo Kak, ini video admin berikutnya: alur order dari PO dibuka sampai paket diterima. Dijelaskan pakai contoh buku PO dan kresek, lalu ditunjukkan caranya di Kelolify. Kalau ada yang belum jelas, langsung chat ya.
