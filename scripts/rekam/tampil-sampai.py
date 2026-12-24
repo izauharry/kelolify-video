@@ -9,7 +9,9 @@ import numpy as np
 FPS, L, T = 20, 195, 422
 TRANSISI = 0.4  # PRESET_GERAK.transisi
 f = f'public/rekaman/{sys.argv[1]}'
-d = json.load(open(f + '.json')); kt = d['ketukan']; s = L / d['lebar']
+d = json.load(open(f + '.json')); kt = d['ketukan']
+if d.get('bingkai') == 'laptop': L, T = 560, 320  # A06
+s = L / d['lebar']
 v = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f + '.mp4', '-vf', f'fps={FPS},scale={L}:{T},format=gray', '-f', 'rawvideo', '-'],
                                  capture_output=True, check=True).stdout, np.uint8).reshape(-1, T, L)
 for i, k in enumerate(kt):

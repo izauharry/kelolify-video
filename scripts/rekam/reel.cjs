@@ -10,12 +10,14 @@
  */
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
-const B = 'https://contoh.kelolify.com', PORT = Number(process.env.PORT_CDP || 9333), VIEW = { width: 390, height: 844 }, FPS = 60;
+const B = 'https://contoh.kelolify.com', PORT = Number(process.env.PORT_CDP || 9333), FPS = 60;
+// LAYAR=laptop: halaman laptop 1120 × 640 dengan tetikus (A06). Bawaan: HP 390 × 844 dengan sentuhan.
+const LAPTOP = process.env.LAYAR === 'laptop', VIEW = LAPTOP ? { width: 1120, height: 640 } : { width: 390, height: 844 }, DPR = LAPTOP ? 2 : 3;
 const DILARANG = /\/admin\/(langganan|backup|reset-data)/;
 
 async function bukaPeramban() {
-  const c = await chromium.launchPersistentContext(process.env.PROFIL, { headless: true, args: [`--remote-debugging-port=${PORT}`, '--lang=id-ID', '--force-device-scale-factor=3'],
-    env: { ...process.env, LANG: 'id_ID.UTF-8', LANGUAGE: 'id' }, viewport: VIEW, deviceScaleFactor: 3, isMobile: true, hasTouch: true, locale: 'id-ID', timezoneId: 'Asia/Jakarta' });
+  const c = await chromium.launchPersistentContext(process.env.PROFIL, { headless: true, args: [`--remote-debugging-port=${PORT}`, '--lang=id-ID', `--force-device-scale-factor=${DPR}`],
+    env: { ...process.env, LANG: 'id_ID.UTF-8', LANGUAGE: 'id' }, viewport: VIEW, deviceScaleFactor: DPR, isMobile: !LAPTOP, hasTouch: !LAPTOP, locale: 'id-ID', timezoneId: 'Asia/Jakarta' });
   if (process.env.SESI) await c.addCookies(JSON.parse(fs.readFileSync(process.env.SESI, 'utf8')).cookies);
   const p = c.pages()[0] || (await c.newPage());
   await p.goto(`${B}/admin/preorder`, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch((e) => console.log(e.message));
@@ -25,7 +27,7 @@ async function bukaPeramban() {
 const spek = (d) => (typeof d === 'string' ? { t: d } : d instanceof RegExp ? { re: d.source, f: d.flags } : { ...d, ...(d.t instanceof RegExp ? { re: d.t.source, f: d.t.flags, t: undefined } : {}), ...(d.dalam ? { dalam: spek(d.dalam) } : {}) });
 
 async function alat(page, akar) {
-  const dialog = [];
+  const dialog = [], tekan = (h) => (LAPTOP ? h.click() : h.tap());
   page.on('dialog', async (d) => { const jawab = alatnya.jawabDialog; dialog.push({ jenis: d.type(), teks: d.message(), jawab }); console.log(`DIALOG ${d.type()}: ${d.message()} -> ${jawab ? 'OK' : 'Batal'}`); await (jawab ? d.accept() : d.dismiss()).catch(() => {}); });
   const jeda = (ms) => page.waitForTimeout(ms);
   let map, butir = [], terakhir;
@@ -71,7 +73,7 @@ async function alat(page, akar) {
      * menampilkan tiruan itu; "Oke" menutupnya lalu menjalankan tombol aslinya dengan jawaban OK.
      */
     tiruDialog: async (t, teks) => page.evaluate(([t, teks, host]) => {
-      const b = [...document.querySelectorAll('button')].filter((e) => e.innerText.trim() === t && e.getClientRects().length).at(-1);
+      const b = [...document.querySelectorAll('button,a')].filter((e) => e.innerText.trim() === t && e.getClientRects().length).at(-1);
       const cegat = (ev) => {
         ev.preventDefault(); ev.stopImmediatePropagation();
         const d = document.createElement('div'); d.id = 'tiruan';
@@ -87,15 +89,17 @@ async function alat(page, akar) {
     /** Buka alamat admin tanpa kamera. */
     buka: async (u) => { if (DILARANG.test(u)) throw new Error(`rute dilarang: ${u}`); await page.goto(B + u, { waitUntil: 'domcontentloaded', timeout: 60000 }); await tenang(); },
     /** Ketuk tanpa kamera (menyiapkan data). */
-    ketuk: async (d) => { const h = await el(d); await h.scrollIntoViewIfNeeded(); await h.tap(); await tenang(); },
-    /** Mulai segmen baru (hapus potret lama segmen itu) atau lanjutkan yang sudah ada. */
+    ketuk: async (d) => { const h = await el(d); await h.scrollIntoViewIfNeeded(); await tekan(h); await tenang(); },
+    /** Mulai segmen baru (potret lama segmen itu diganti nama) atau lanjutkan yang sudah ada. */
     segmen: async (n, lanjut) => {
       map = path.join(akar, n);
       if (lanjut && fs.existsSync(berkas('reel.json'))) { butir = JSON.parse(fs.readFileSync(berkas('reel.json'), 'utf8')).butir; return; }
-      fs.rmSync(map, { recursive: true, force: true }); fs.mkdirSync(map, { recursive: true }); butir = [];
+      if (fs.existsSync(map)) fs.renameSync(map, `${map}.lama-${Date.now()}`); // potret lama disimpan, tidak dihapus
+      fs.mkdirSync(map, { recursive: true }); butir = [];
       tambah({ jenis: 'awal', gambar: tulisGambar(await tenang()) });
     },
     /** Buang butir mulai nomor `no` (bagian itu dipotret ulang). */
+    butir: () => butir,
     potong: (no) => { butir = butir.filter((b) => b.no < no); simpan(); },
     /** Layar berganti tanpa klik yang terlihat (mis. pindah halaman di luar kamera, atau pesan yang hilang sendiri). */
     diam: async (o = {}) => tambah({ jenis: 'diam', ...o, gambar: tulisGambar(await tenang()) }),
@@ -103,10 +107,10 @@ async function alat(page, akar) {
     klik: async (d, o) => {
       const h = await el(d); await tenang(); const b = await kotak(d);
       if (o.baca) o.sebelum = await o.baca();
-      await h.tap();
+      if (o.aksi) await o.aksi(h); else await tekan(h);
       if (o.muat) await (typeof o.muat === 'function' ? o.muat() : el(o.muat, 30000));
       else await jeda(120);
-      const { muat, baca, ...sisa } = o;
+      const { muat, baca, aksi, ...sisa } = o;
       tambah({ jenis: 'klik', label: nama(d, o), ...sisa, kotak: b, gambar: tulisGambar(await tenang()) });
     },
     /** Gulir halus sampai pusat elemen (atau angka = posisi gulir halaman) ada di y. */
@@ -121,6 +125,25 @@ async function alat(page, akar) {
         fs.writeFileSync(berkas(f), buf); bingkai.push(f); terakhir = buf;
       }
       const { ms: _, ...sisa } = o; tambah({ jenis: 'gulir', ...sisa, jauh, lama: ms / 1000, bingkai }); return true;
+    },
+    /** Tarik dengan tetikus dari elemen `d` ke tengah elemen `ke` (isi ke bawah di tabel, blok sel). Dipotret per bingkai, dilepas sesudahnya. */
+    seret: async (d, ke, o) => {
+      const a = await kotak(d), b = await kotak(ke), lama = o.lama ?? 1, n = Math.round(lama * 20), no = butir.length + 1, bingkai = [], m = page.mouse;
+      const dr = { x: a.x + a.w / 2, y: a.y + a.h / 2 }, tj = { x: o.lurus === false ? b.x + b.w / 2 : dr.x, y: o.y ?? b.y + b.h * (o.di ?? .5) };
+      await tenang(); await m.move(dr.x, dr.y); await m.down();
+      for (let i = 1; i <= n; i++) {
+        await m.move(dr.x + ((tj.x - dr.x) * i) / n, dr.y + ((tj.y - dr.y) * i) / n); if (o.tiap) await o.tiap(i / n); await jeda(30);
+        const f = `${String(no).padStart(3, '0')}-${String(i).padStart(3, '0')}.png`; fs.writeFileSync(berkas(f), await jepret()); bingkai.push(f);
+      }
+      const { lama: _, di, lurus, y, tiap, ...sisa } = o;
+      tambah({ jenis: 'seret', label: nama(d, o), ...sisa, kotak: a, ke: tj, lama, bingkai });
+      if (!o.tahan) { await m.up(); await jeda(150); }
+    },
+    /** Tetikus diam menahan di tepi, tabel menggulung sendiri: dipotret per bingkai sampai `sudah()` benar. */
+    ikut: async (sudah, o) => {
+      const no = butir.length + 1, bingkai = [];
+      for (let i = 1; i <= 90; i++) { const f = `${String(no).padStart(3, '0')}-${String(i).padStart(3, '0')}.png`; fs.writeFileSync(berkas(f), await jepret()); bingkai.push(f); if (await sudah()) break; await jeda(20); }
+      tambah({ jenis: 'gulir', jauh: 1, ...o, bingkai });
     },
     /** Ketik huruf demi huruf di kolom yang sedang aktif (atau kolom d). */
     ketik: async (teks, o) => {
