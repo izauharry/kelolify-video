@@ -10,1139 +10,1139 @@
   "rekaman": "rekaman/A13-promo-dan-diskon",
   "potong": {
     "mulai": 0,
-    "selesai": 648.39
+    "selesai": 621.11
   },
   "langkah": [
     {
       "nomor": 1,
       "judul": "Buka Promo & Diskon",
-      "mulai": 0.65
+      "mulai": 0.4
     },
     {
       "nomor": 2,
       "judul": "Promo: potong harga barang",
-      "mulai": 41.58
+      "mulai": 42.9
     },
     {
       "nomor": 3,
       "judul": "Promo: harga untuk mitra",
-      "mulai": 88.69
+      "mulai": 90.53
     },
     {
       "nomor": 4,
       "judul": "Promo: pilih produknya",
-      "mulai": 156.32
+      "mulai": 157.68
     },
     {
       "nomor": 5,
       "judul": "Voucher Produk: pakai kode",
-      "mulai": 211.79
+      "mulai": 209.66
     },
     {
       "nomor": 6,
       "judul": "Voucher Produk: hitungan mitra",
-      "mulai": 273.51
+      "mulai": 267.55
     },
     {
       "nomor": 7,
       "judul": "Voucher Ongkir: potong ongkir",
-      "mulai": 314.45
+      "mulai": 306.21
     },
     {
       "nomor": 8,
       "judul": "Bundling: jual satu paket",
-      "mulai": 353.76
+      "mulai": 341.56
     },
     {
       "nomor": 9,
       "judul": "Bundling: tiga cara harga",
-      "mulai": 390.83
+      "mulai": 375.35
     },
     {
       "nomor": 10,
       "judul": "Hadiah Pembelian: beli 2 gratis 1",
-      "mulai": 454.38
+      "mulai": 437.881
     },
     {
       "nomor": 11,
       "judul": "Hadiah Pembelian: total belanja",
-      "mulai": 501.14
+      "mulai": 482.312
     },
     {
       "nomor": 12,
       "judul": "Diskon Grosir: makin banyak makin murah",
-      "mulai": 536.29
+      "mulai": 515.012
     },
     {
       "nomor": 13,
       "judul": "Diskon Grosir: syarat tagihan",
-      "mulai": 582.07
+      "mulai": 562.642
     },
     {
       "nomor": 14,
       "judul": "Pilih yang mana?",
-      "mulai": 610.72
+      "mulai": 588.202
     }
   ],
   "kalimat": [
     {
       "mulai": 0.75,
-      "selesai": 5.37,
+      "selesai": 5.32,
       "teks": "Halo! Stok lama numpuk, atau ingin mitra belanja lebih banyak?",
       "narasiDari": "[cheerfully] Halo! Stok lama numpuk, atau ingin mitra belanja lebih banyak? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/001.mp3"
     },
     {
-      "mulai": 5.67,
-      "selesai": 10.21,
+      "mulai": 5.62,
+      "selesai": 9.66,
       "teks": "Di Kelolify ada lima cara memberi potongan harga atau hadiah.",
       "narasiDari": "[cheerfully] Di Kelolifai ada lima cara memberi potongan harga atau hadiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/002.mp3"
     },
     {
-      "mulai": 10.51,
-      "selesai": 14.99,
+      "mulai": 9.96,
+      "selesai": 13.27,
       "teks": "Kita bahas satu per satu, lengkap dengan contoh hitungannya.",
       "narasiDari": "[friendly] Kita bahas satu per satu, lengkap dengan contoh hitungannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/003.mp3"
     },
     {
-      "mulai": 15.29,
-      "selesai": 18.14,
+      "mulai": 13.57,
+      "selesai": 16.65,
       "teks": "Buka Akun, lalu pilih Promo & Diskon.",
       "sorot": "Promo & Diskon",
       "narasiDari": "[friendly] Buka Akun, lalu pilih Promo dan Diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/004.mp3"
     },
     {
-      "mulai": 18.44,
-      "selesai": 23.55,
+      "mulai": 16.95,
+      "selesai": 22.08,
       "teks": "Isinya Promo, Voucher, Bundling, Hadiah Pembelian, dan Diskon Grosir.",
       "narasiDari": "[friendly] Isinya Promo, Voucher, Bundling, Hadiah Pembelian, dan Diskon Grosir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/005.mp3"
     },
     {
-      "mulai": 23.85,
-      "selesai": 27.9,
+      "mulai": 22.38,
+      "selesai": 27.12,
       "teks": "Contohnya, kita punya Tunik Kirana, harganya 150 ribu.",
       "narasiDari": "[warmly] Contohnya, kita punya Tunik Kirana, harganya seratus lima puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/006.mp3"
     },
     {
-      "mulai": 28.2,
-      "selesai": 31.69,
+      "mulai": 27.42,
+      "selesai": 31.0,
       "teks": "Pasangannya Kerudung Kirana, harganya 50 ribu.",
       "narasiDari": "[friendly] Pasangannya Kerudung Kirana, harganya lima puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/007.mp3"
     },
     {
-      "mulai": 31.99,
-      "selesai": 36.89,
+      "mulai": 31.3,
+      "selesai": 36.16,
       "teks": "Mitra level pertama dapat diskon 10 persen, level kedua 15 persen.",
       "narasiDari": "[friendly] Mitra level pertama dapat diskon sepuluh persen, level kedua lima belas persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/008.mp3"
     },
     {
-      "mulai": 37.19,
-      "selesai": 41.03,
+      "mulai": 36.46,
+      "selesai": 42.8,
       "teks": "Jadi harga tunik untuk mereka 135 ribu dan 127.500.",
       "narasiDari": "[friendly] Jadi harga tunik untuk mereka seratus tiga puluh lima ribu dan seratus dua puluh tujuh ribu lima ratus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/009.mp3"
     },
     {
-      "mulai": 41.68,
-      "selesai": 44.33,
+      "mulai": 43.25,
+      "selesai": 46.38,
       "teks": "Yang pertama, Promo / Cuci Gudang.",
       "sorot": "Promo / Cuci Gudang",
       "narasiDari": "[cheerfully] Yang pertama, Promo atau Cuci Gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/010.mp3"
     },
     {
-      "mulai": 44.63,
-      "selesai": 49.67,
+      "mulai": 46.68,
+      "selesai": 50.9,
       "teks": "Cocok untuk menghabiskan stok lama, atau diskon di tanggal tertentu.",
       "narasiDari": "[friendly] Cocok untuk menghabiskan stok lama, atau diskon di tanggal tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/011.mp3"
     },
     {
-      "mulai": 49.97,
-      "selesai": 54.58,
+      "mulai": 51.2,
+      "selesai": 55.14,
       "teks": "Bedanya dengan diskon di form produk, promo punya batas waktu.",
       "narasiDari": "[friendly] Bedanya dengan diskon di form produk, promo punya batas waktu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/012.mp3"
     },
     {
-      "mulai": 54.88,
-      "selesai": 58.72,
+      "mulai": 55.44,
+      "selesai": 58.8,
       "teks": "Sekali buat juga bisa langsung untuk banyak produk.",
       "narasiDari": "[friendly] Sekali buat juga bisa langsung untuk banyak produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/013.mp3"
     },
     {
-      "mulai": 59.02,
-      "selesai": 64.13,
+      "mulai": 59.1,
+      "selesai": 64.03,
       "teks": "Klik Buat Kampanye Promo. Tulis namanya, misalnya Cuci Gudang Kirana.",
       "sorot": "Buat Kampanye Promo",
       "narasiDari": "[friendly] Klik Buat Kampanye Promo. Tulis namanya, misalnya Cuci Gudang Kirana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/014.mp3"
     },
     {
-      "mulai": 64.43,
-      "selesai": 69.82,
+      "mulai": 64.33,
+      "selesai": 69.39,
       "teks": "Isi Mulai dan Berakhir. Setelah lewat tanggalnya, promo berhenti sendiri.",
       "sorot": "Mulai",
       "narasiDari": "[warmly] Isi Mulai dan Berakhir. Setelah lewat tanggalnya, promo berhenti sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/015.mp3"
     },
     {
-      "mulai": 70.12,
-      "selesai": 73.68,
+      "mulai": 69.69,
+      "selesai": 73.94,
       "teks": "Di Besar Potongan, pilih Diskon %, lalu isi 20.",
       "sorot": "Diskon %",
       "narasiDari": "[friendly] Di Besar Potongan, pilih Diskon persen, lalu isi dua puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/016.mp3"
     },
     {
-      "mulai": 73.98,
-      "selesai": 77.05,
+      "mulai": 74.24,
+      "selesai": 78.28,
       "teks": "Harga tunik dari 150 ribu jadi 120 ribu.",
       "narasiDari": "[friendly] Harga tunik dari seratus lima puluh ribu jadi seratus dua puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/017.mp3"
     },
     {
-      "mulai": 77.35,
-      "selesai": 80.77,
+      "mulai": 78.58,
+      "selesai": 81.63,
       "teks": "Kalau mau potongan rupiah, pilih Potongan Rp.",
       "sorot": "Potongan Rp",
       "narasiDari": "[friendly] Kalau mau potongan rupiah, pilih Potongan rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/018.mp3"
     },
     {
-      "mulai": 81.07,
-      "selesai": 84.49,
+      "mulai": 81.93,
+      "selesai": 86.89,
       "teks": "Misalnya isi 25 ribu, harganya jadi 125 ribu.",
       "narasiDari": "[friendly] Misalnya isi dua puluh lima ribu, harganya jadi seratus dua puluh lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/019.mp3"
     },
     {
-      "mulai": 84.79,
-      "selesai": 88.14,
+      "mulai": 87.19,
+      "selesai": 90.43,
       "teks": "Untuk contoh ini, kita pakai yang 20 persen.",
       "narasiDari": "[friendly] Untuk contoh ini, kita pakai yang dua puluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/020.mp3"
     },
     {
-      "mulai": 88.79,
-      "selesai": 93.26,
+      "mulai": 90.88,
+      "selesai": 94.96,
       "teks": "Di bawahnya, tentukan harga promo untuk mitra. Ada dua cara.",
       "narasiDari": "[cheerfully] Di bawahnya, tentukan harga promo untuk mitra. Ada dua cara. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/021.mp3"
     },
     {
-      "mulai": 93.56,
-      "selesai": 98.25,
+      "mulai": 95.26,
+      "selesai": 100.39,
       "teks": "Cara pertama, Harga promo final. Semua orang membayar 120 ribu.",
       "sorot": "Harga promo final",
       "narasiDari": "[friendly] Cara pertama, Harga promo final. Semua orang membayar seratus dua puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/022.mp3"
     },
     {
-      "mulai": 98.55,
-      "selesai": 102.46,
+      "mulai": 100.69,
+      "selesai": 103.77,
       "teks": "Diskon level mitra tidak dihitung lagi selama promo.",
       "narasiDari": "[friendly] Diskon level mitra tidak dihitung lagi selama promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/023.mp3"
     },
     {
-      "mulai": 102.76,
-      "selesai": 108.22,
+      "mulai": 104.07,
+      "selesai": 109.65,
       "teks": "Cara kedua, Diskon harga coret. Dipotong promo dulu, baru diskon levelnya.",
       "sorot": "Diskon harga coret",
       "narasiDari": "[warmly] Cara kedua, Diskon harga coret. Dipotong promo dulu, baru diskon levelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/024.mp3"
     },
     {
-      "mulai": 108.52,
-      "selesai": 112.93,
+      "mulai": 109.95,
+      "selesai": 114.77,
       "teks": "Dari 120 ribu, mitra level pertama dipotong lagi 10 persen.",
       "narasiDari": "[friendly] Dari seratus dua puluh ribu, mitra level pertama dipotong lagi sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/025.mp3"
     },
     {
-      "mulai": 113.23,
-      "selesai": 116.72,
+      "mulai": 115.07,
+      "selesai": 119.6,
       "teks": "Jadinya 108 ribu. Untuk level kedua, 102 ribu.",
       "narasiDari": "[friendly] Jadinya seratus delapan ribu. Untuk level kedua, seratus dua ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/026.mp3"
     },
     {
-      "mulai": 117.02,
-      "selesai": 121.21,
+      "mulai": 119.9,
+      "selesai": 123.79,
       "teks": "Modal tuniknya 100 ribu, jadi untungnya tinggal sedikit.",
       "narasiDari": "[friendly] Modal tuniknya seratus ribu, jadi untungnya tinggal sedikit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/027.mp3"
     },
     {
-      "mulai": 121.51,
-      "selesai": 125.07,
+      "mulai": 124.09,
+      "selesai": 127.2,
       "teks": "Untuk contoh ini, kita pilih Harga promo final.",
       "sorot": "Harga promo final",
       "narasiDari": "[friendly] Untuk contoh ini, kita pilih Harga promo final. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/028.mp3"
     },
     {
-      "mulai": 125.37,
-      "selesai": 130.62,
+      "mulai": 127.5,
+      "selesai": 132.04,
       "teks": "Di bawahnya ada centang Promo tidak boleh lebih mahal dari harga level.",
       "sorot": "Promo tidak boleh lebih mahal dari harga level",
       "narasiDari": "[friendly] Di bawahnya ada centang Promo tidak boleh lebih mahal dari harga level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/029.mp3"
     },
     {
-      "mulai": 130.92,
-      "selesai": 136.17,
+      "mulai": 132.34,
+      "selesai": 136.7,
       "teks": "Biarkan tercentang, supaya mitra tidak membayar lebih mahal saat promo.",
       "narasiDari": "[friendly] Biarkan tercentang, supaya mitra tidak membayar lebih mahal saat promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/030.mp3"
     },
     {
-      "mulai": 136.47,
-      "selesai": 140.95,
+      "mulai": 137.0,
+      "selesai": 142.16,
       "teks": "Misalnya promonya cuma 10 persen, harga tunik jadi 135 ribu.",
       "narasiDari": "[friendly] Misalnya promonya cuma sepuluh persen, harga tunik jadi seratus tiga puluh lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/031.mp3"
     },
     {
-      "mulai": 141.25,
-      "selesai": 145.86,
+      "mulai": 142.46,
+      "selesai": 147.9,
       "teks": "Mitra level kedua tetap bayar 127.500, karena itu lebih murah.",
       "narasiDari": "[friendly] Mitra level kedua tetap bayar seratus dua puluh tujuh ribu lima ratus, karena itu lebih murah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/032.mp3"
     },
     {
-      "mulai": 146.16,
-      "selesai": 150.22,
+      "mulai": 148.2,
+      "selesai": 152.1,
       "teks": "Punya toko fisik? Centang Berlaku juga di Kasir (POS).",
       "sorot": "Berlaku juga di Kasir (POS)",
       "narasiDari": "[warmly] Punya toko fisik? Centang Berlaku juga di Kasir pos. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/033.mp3"
     },
     {
-      "mulai": 150.52,
-      "selesai": 155.77,
+      "mulai": 152.4,
+      "selesai": 157.58,
       "teks": "Kuota boleh dikosongkan. Kalau diisi 50, promo berhenti setelah 50 pcs.",
       "narasiDari": "[friendly] Kuota boleh dikosongkan. Kalau diisi lima puluh, promo berhenti setelah lima puluh pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/034.mp3"
     },
     {
-      "mulai": 156.42,
-      "selesai": 161.74,
+      "mulai": 158.03,
+      "selesai": 163.41,
       "teks": "Sekarang Produk yang Kena. Bisa semua, per produk, kategori, atau merek.",
       "sorot": "Produk yang Kena",
       "narasiDari": "[cheerfully] Sekarang Produk yang Kena. Bisa semua, per produk, kategori, atau merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/035.mp3"
     },
     {
-      "mulai": 162.04,
-      "selesai": 166.09,
+      "mulai": 163.71,
+      "selesai": 167.71,
       "teks": "Pilih Produk, centang Tunik Kirana, lalu klik Selesai.",
       "sorot": "Produk",
       "narasiDari": "[friendly] Pilih Produk, centang Tunik Kirana, lalu klik Selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/036.mp3"
     },
     {
-      "mulai": 166.39,
-      "selesai": 170.58,
+      "mulai": 168.01,
+      "selesai": 171.61,
       "teks": "Barang yang tidak boleh ikut promo, masukkan ke Kecuali.",
       "sorot": "Kecuali",
       "narasiDari": "[friendly] Barang yang tidak boleh ikut promo, masukkan ke Kecuali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/037.mp3"
     },
     {
-      "mulai": 170.88,
-      "selesai": 175.64,
+      "mulai": 171.91,
+      "selesai": 175.98,
       "teks": "Siapa yang Dapat Promo dikosongkan saja kalau untuk semua orang.",
       "sorot": "Siapa yang Dapat Promo",
       "narasiDari": "[friendly] Siapa yang Dapat Promo dikosongkan saja kalau untuk semua orang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/038.mp3"
     },
     {
-      "mulai": 175.94,
-      "selesai": 180.49,
+      "mulai": 176.28,
+      "selesai": 179.93,
       "teks": "Kalau ukuran besar masih banyak, potongannya boleh dibedakan.",
       "narasiDari": "[friendly] Kalau ukuran besar masih banyak, potongannya boleh dibedakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/039.mp3"
     },
     {
-      "mulai": 180.79,
-      "selesai": 185.05,
+      "mulai": 180.23,
+      "selesai": 186.64,
       "teks": "Misalnya XL diisi 30 persen. Dari 160 ribu jadi 112 ribu.",
       "narasiDari": "[friendly] Misalnya XL diisi tiga puluh persen. Dari seratus enam puluh ribu jadi seratus dua belas ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/040.mp3"
     },
     {
-      "mulai": 185.35,
-      "selesai": 189.9,
+      "mulai": 186.94,
+      "selesai": 191.11,
       "teks": "Lalu cek Pratinjau Dampak. Ada harga lama dan harga promonya.",
       "sorot": "Pratinjau Dampak",
       "narasiDari": "[friendly] Lalu cek Pratinjau Dampak. Ada harga lama dan harga promonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/041.mp3"
     },
     {
-      "mulai": 190.2,
-      "selesai": 194.67,
+      "mulai": 191.41,
+      "selesai": 195.13,
       "teks": "Kalau harganya di bawah modal, peringatannya muncul di sini.",
       "narasiDari": "[warmly] Kalau harganya di bawah modal, peringatannya muncul di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/042.mp3"
     },
     {
-      "mulai": 194.97,
-      "selesai": 197.47,
+      "mulai": 195.43,
+      "selesai": 197.84,
       "teks": "Sudah pas? Klik Simpan Kampanye.",
       "sorot": "Simpan Kampanye",
       "narasiDari": "[friendly] Sudah pas? Klik Simpan Kampanye. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/043.mp3"
     },
     {
-      "mulai": 197.77,
-      "selesai": 202.11,
+      "mulai": 198.14,
+      "selesai": 202.22,
       "teks": "Di toko, harga lamanya dicoret, dan harga promonya tampil.",
       "narasiDari": "[friendly] Di toko, harga lamanya dicoret, dan harga promonya tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/044.mp3"
     },
     {
-      "mulai": 202.41,
-      "selesai": 207.1,
+      "mulai": 202.52,
+      "selesai": 206.22,
       "teks": "Kalau mau berhenti lebih cepat, klik Matikan di kartu promonya.",
       "sorot": "Matikan",
       "narasiDari": "[friendly] Kalau mau berhenti lebih cepat, klik Matikan di kartu promonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/045.mp3"
     },
     {
-      "mulai": 207.4,
-      "selesai": 211.24,
+      "mulai": 206.52,
+      "selesai": 209.56,
       "teks": "Pesanan yang sudah masuk tetap memakai harga promo.",
       "narasiDari": "[friendly] Pesanan yang sudah masuk tetap memakai harga promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/046.mp3"
     },
     {
-      "mulai": 211.89,
-      "selesai": 217.63,
+      "mulai": 210.01,
+      "selesai": 215.24,
       "teks": "Yang kedua, Voucher. Harga barangnya tetap, potongannya didapat lewat voucher.",
       "sorot": "Voucher",
       "narasiDari": "[cheerfully] Yang kedua, Voucher. Harga barangnya tetap, potongannya didapat lewat voucher. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/047.mp3"
     },
     {
-      "mulai": 217.93,
-      "selesai": 222.76,
+      "mulai": 215.54,
+      "selesai": 219.59,
       "teks": "Cocok untuk pelanggan baru, atau belanja di atas jumlah tertentu.",
       "narasiDari": "[friendly] Cocok untuk pelanggan baru, atau belanja di atas jumlah tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/048.mp3"
     },
     {
-      "mulai": 223.06,
-      "selesai": 228.03,
+      "mulai": 219.89,
+      "selesai": 224.38,
       "teks": "Klik Buat Voucher. Jenisnya ada dua, untuk produk dan untuk ongkir.",
       "sorot": "Buat Voucher",
       "narasiDari": "[friendly] Klik Buat Voucher. Jenisnya ada dua, untuk produk dan untuk ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/049.mp3"
     },
     {
-      "mulai": 228.33,
-      "selesai": 232.52,
+      "mulai": 224.68,
+      "selesai": 228.81,
       "teks": "Kita mulai dari Voucher Produk. Namanya Hemat 10 Persen.",
       "sorot": "Voucher Produk",
       "narasiDari": "[friendly] Kita mulai dari Voucher Produk. Namanya Hemat sepuluh Persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/050.mp3"
     },
     {
-      "mulai": 232.82,
-      "selesai": 237.36,
+      "mulai": 229.11,
+      "selesai": 232.65,
       "teks": "Kalau Tampil di Daftar, pelanggan tinggal memilih vouchernya.",
       "sorot": "Tampil di Daftar",
       "narasiDari": "[warmly] Kalau Tampil di Daftar, pelanggan tinggal memilih vouchernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/051.mp3"
     },
     {
-      "mulai": 237.66,
-      "selesai": 241.51,
+      "mulai": 232.95,
+      "selesai": 235.99,
       "teks": "Kalau Pakai Kode, pelanggan harus mengetik kodenya.",
       "sorot": "Pakai Kode",
       "narasiDari": "[friendly] Kalau Pakai Kode, pelanggan harus mengetik kodenya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/052.mp3"
     },
     {
-      "mulai": 241.81,
-      "selesai": 245.65,
+      "mulai": 236.29,
+      "selesai": 240.36,
       "teks": "Kode cocok dibagikan di grup WA. Misalnya, HEMAT10.",
       "narasiDari": "[friendly] Kode cocok dibagikan di grup w.a. Misalnya, hemat sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/053.mp3"
     },
     {
-      "mulai": 245.95,
-      "selesai": 251.06,
+      "mulai": 240.66,
+      "selesai": 245.46,
       "teks": "Status awalnya Draft. Ganti ke Aktif, supaya vouchernya bisa dipakai.",
       "sorot": "Aktif",
       "narasiDari": "[friendly] Status awalnya Draft. Ganti ke Aktif, supaya vouchernya bisa dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/054.mp3"
     },
     {
-      "mulai": 251.36,
-      "selesai": 255.62,
+      "mulai": 245.76,
+      "selesai": 249.99,
       "teks": "Isi potongannya 10 persen, dan Maksimal potongan 20 ribu.",
       "sorot": "Maksimal potongan",
       "narasiDari": "[friendly] Isi potongannya sepuluh persen, dan Maksimal potongan dua puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/055.mp3"
     },
     {
-      "mulai": 255.92,
-      "selesai": 258.57,
+      "mulai": 250.29,
+      "selesai": 253.03,
       "teks": "Belanja 100 ribu dipotong 10 ribu.",
       "narasiDari": "[friendly] Belanja seratus ribu dipotong sepuluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/056.mp3"
     },
     {
-      "mulai": 258.87,
-      "selesai": 262.57,
+      "mulai": 253.33,
+      "selesai": 257.67,
       "teks": "Belanja 500 ribu dipotong 20 ribu, bukan 50 ribu.",
       "narasiDari": "[friendly] Belanja lima ratus ribu dipotong dua puluh ribu, bukan lima puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/057.mp3"
     },
     {
-      "mulai": 262.87,
-      "selesai": 268.47,
+      "mulai": 257.97,
+      "selesai": 263.08,
       "teks": "Isi Minimum pembelian 100 ribu. Di bawah itu, vouchernya belum bisa dipakai.",
       "sorot": "Minimum pembelian",
       "narasiDari": "[friendly] Isi Minimum pembelian seratus ribu. Di bawah itu, vouchernya belum bisa dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/058.mp3"
     },
     {
-      "mulai": 268.77,
-      "selesai": 272.96,
+      "mulai": 263.38,
+      "selesai": 267.45,
       "teks": "Total kuota 50, dan Batas per pelanggan cukup satu kali.",
       "sorot": "Total kuota",
       "narasiDari": "[friendly] Total kuota lima puluh, dan Batas per pelanggan cukup satu kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/059.mp3"
     },
     {
-      "mulai": 273.61,
-      "selesai": 278.58,
+      "mulai": 267.9,
+      "selesai": 272.09,
       "teks": "Sekarang contoh untuk mitra, karena mereka juga punya diskon level.",
       "narasiDari": "[cheerfully] Sekarang contoh untuk mitra, karena mereka juga punya diskon level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/060.mp3"
     },
     {
-      "mulai": 278.88,
-      "selesai": 283.5,
+      "mulai": 272.39,
+      "selesai": 277.0,
       "teks": "Mitra level pertama membeli dua tunik. Harga umumnya 300 ribu.",
       "narasiDari": "[friendly] Mitra level pertama membeli dua tunik. Harga umumnya tiga ratus ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/061.mp3"
     },
     {
-      "mulai": 283.8,
-      "selesai": 287.22,
+      "mulai": 277.3,
+      "selesai": 281.55,
       "teks": "Dipotong voucher dulu 20 ribu, jadi 280 ribu.",
       "narasiDari": "[friendly] Dipotong voucher dulu dua puluh ribu, jadi dua ratus delapan puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/062.mp3"
     },
     {
-      "mulai": 287.52,
-      "selesai": 291.99,
+      "mulai": 281.85,
+      "selesai": 287.21,
       "teks": "Lalu dipotong diskon level 10 persen. Yang dibayar 252 ribu.",
       "narasiDari": "[friendly] Lalu dipotong diskon level sepuluh persen. Yang dibayar dua ratus lima puluh dua ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/063.mp3"
     },
     {
-      "mulai": 292.29,
-      "selesai": 295.57,
+      "mulai": 287.51,
+      "selesai": 291.15,
       "teks": "Kalau tanpa voucher, dia membayar 270 ribu.",
       "narasiDari": "[friendly] Kalau tanpa voucher, dia membayar dua ratus tujuh puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/064.mp3"
     },
     {
-      "mulai": 295.87,
-      "selesai": 300.34,
+      "mulai": 291.45,
+      "selesai": 294.81,
       "teks": "Voucher ini juga Boleh digabung dengan harga promo kampanye.",
       "sorot": "Boleh digabung dengan harga promo kampanye",
       "narasiDari": "[friendly] Voucher ini juga Boleh digabung dengan harga promo kampanye. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/065.mp3"
     },
     {
-      "mulai": 300.64,
-      "selesai": 304.84,
+      "mulai": 295.11,
+      "selesai": 298.21,
       "teks": "Kalau tidak mau potongannya dobel, hilangkan centangnya.",
       "narasiDari": "[friendly] Kalau tidak mau potongannya dobel, hilangkan centangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/066.mp3"
     },
     {
-      "mulai": 305.14,
-      "selesai": 309.33,
+      "mulai": 298.51,
+      "selesai": 302.35,
       "teks": "Klik Simpan Voucher. Di daftar, kodenya tinggal disalin.",
       "sorot": "Simpan Voucher",
       "narasiDari": "[friendly] Klik Simpan Voucher. Di daftar, kodenya tinggal disalin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/067.mp3"
     },
     {
-      "mulai": 309.63,
-      "selesai": 313.9,
+      "mulai": 302.65,
+      "selesai": 306.11,
       "teks": "Pelanggan login dulu, lalu mengetik kodenya di keranjang.",
       "narasiDari": "[friendly] Pelanggan login dulu, lalu mengetik kodenya di keranjang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/068.mp3"
     },
     {
-      "mulai": 314.55,
-      "selesai": 318.95,
+      "mulai": 306.56,
+      "selesai": 310.84,
       "teks": "Voucher Ongkir caranya mirip, tapi yang dipotong ongkirnya.",
       "narasiDari": "[cheerfully] Voucher Ongkir caranya mirip, tapi yang dipotong ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/069.mp3"
     },
     {
-      "mulai": 319.25,
-      "selesai": 322.67,
+      "mulai": 311.14,
+      "selesai": 314.05,
       "teks": "Buat voucher baru, lalu pilih Voucher Ongkir.",
       "sorot": "Voucher Ongkir",
       "narasiDari": "[friendly] Buat voucher baru, lalu pilih Voucher Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/070.mp3"
     },
     {
-      "mulai": 322.97,
-      "selesai": 325.68,
+      "mulai": 314.35,
+      "selesai": 317.7,
       "teks": "Pilih Nominal Rp, lalu isi 10 ribu.",
       "sorot": "Nominal Rp",
       "narasiDari": "[friendly] Pilih Nominal rupiah, lalu isi sepuluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/071.mp3"
     },
     {
-      "mulai": 325.98,
-      "selesai": 330.32,
+      "mulai": 318.0,
+      "selesai": 322.09,
       "teks": "Kalau ongkirnya 30 ribu, pelanggan cukup membayar 20 ribu.",
       "narasiDari": "[friendly] Kalau ongkirnya tiga puluh ribu, pelanggan cukup membayar dua puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/072.mp3"
     },
     {
-      "mulai": 330.62,
-      "selesai": 334.04,
+      "mulai": 322.39,
+      "selesai": 325.06,
       "teks": "Lalu pilih siapa yang menanggung potongannya.",
       "narasiDari": "[friendly] Lalu pilih siapa yang menanggung potongannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/073.mp3"
     },
     {
-      "mulai": 334.34,
-      "selesai": 338.18,
+      "mulai": 325.36,
+      "selesai": 328.55,
       "teks": "Pilih Toko kalau potongannya keluar dari uang Anda.",
       "sorot": "Toko",
       "narasiDari": "[friendly] Pilih Toko kalau potongannya keluar dari uang Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/074.mp3"
     },
     {
-      "mulai": 338.48,
-      "selesai": 342.67,
+      "mulai": 328.85,
+      "selesai": 332.42,
       "teks": "Pilih Ekspedisi kalau kurirnya menagih Anda lebih murah.",
       "sorot": "Ekspedisi",
       "narasiDari": "[friendly] Pilih Ekspedisi kalau kurirnya menagih Anda lebih murah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/075.mp3"
     },
     {
-      "mulai": 342.97,
-      "selesai": 347.66,
+      "mulai": 332.72,
+      "selesai": 336.96,
       "teks": "Vouchernya bisa untuk semua ekspedisi, atau yang tertentu saja.",
       "narasiDari": "[friendly] Vouchernya bisa untuk semua ekspedisi, atau yang tertentu saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/076.mp3"
     },
     {
-      "mulai": 347.96,
-      "selesai": 353.21,
+      "mulai": 337.26,
+      "selesai": 341.46,
       "teks": "Pelanggan memakainya saat Request Kirim, satu voucher untuk satu paket.",
       "sorot": "Request Kirim",
       "narasiDari": "[friendly] Pelanggan memakainya saat Request Kirim, satu voucher untuk satu paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/077.mp3"
     },
     {
-      "mulai": 353.86,
-      "selesai": 359.53,
+      "mulai": 341.91,
+      "selesai": 347.26,
       "teks": "Yang ketiga, Bundling. Beberapa barang dijual satu paket dengan harga khusus.",
       "sorot": "Bundling",
       "narasiDari": "[cheerfully] Yang ketiga, Bundling. Beberapa barang dijual satu paket dengan harga khusus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/078.mp3"
     },
     {
-      "mulai": 359.83,
-      "selesai": 365.08,
+      "mulai": 347.56,
+      "selesai": 352.96,
       "teks": "Contohnya, tunik dan kerudung Kirana. Beli terpisah, totalnya 200 ribu.",
       "narasiDari": "[friendly] Contohnya, tunik dan kerudung Kirana. Beli terpisah, totalnya dua ratus ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/079.mp3"
     },
     {
-      "mulai": 365.38,
-      "selesai": 369.36,
+      "mulai": 353.26,
+      "selesai": 357.13,
       "teks": "Klik Buat Bundling, lalu tulis namanya, Paket Kirana.",
       "sorot": "Buat Bundling",
       "narasiDari": "[friendly] Klik Buat Bundling, lalu tulis namanya, Paket Kirana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/080.mp3"
     },
     {
-      "mulai": 369.66,
-      "selesai": 372.31,
+      "mulai": 357.43,
+      "selesai": 359.74,
       "teks": "Di Tipe Produk, pilih Ready Stock.",
       "sorot": "Ready Stock",
       "narasiDari": "[friendly] Di Tipe Produk, pilih redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/081.mp3"
     },
     {
-      "mulai": 372.61,
-      "selesai": 377.37,
+      "mulai": 360.04,
+      "selesai": 364.1,
       "teks": "Barang ready dan barang PO tidak bisa dicampur dalam satu paket.",
       "narasiDari": "[friendly] Barang redi dan barang p.o. tidak bisa dicampur dalam satu paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/082.mp3"
     },
     {
-      "mulai": 377.67,
-      "selesai": 381.72,
+      "mulai": 364.4,
+      "selesai": 367.82,
       "teks": "Klik Pilih Produk, lalu centang tunik dan kerudungnya.",
       "sorot": "Pilih Produk",
       "narasiDari": "[friendly] Klik Pilih Produk, lalu centang tunik dan kerudungnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/083.mp3"
     },
     {
-      "mulai": 382.02,
-      "selesai": 385.72,
+      "mulai": 368.12,
+      "selesai": 371.5,
       "teks": "Satu paket bisa berisi dua sampai sepuluh barang.",
       "narasiDari": "[friendly] Satu paket bisa berisi dua sampai sepuluh barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/084.mp3"
     },
     {
-      "mulai": 386.02,
-      "selesai": 390.28,
+      "mulai": 371.8,
+      "selesai": 375.25,
       "teks": "Kalau kerudungnya mau dua, klik Duplikat di kerudung itu.",
       "sorot": "Duplikat",
       "narasiDari": "[friendly] Kalau kerudungnya mau dua, klik Duplikat di kerudung itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/085.mp3"
     },
     {
-      "mulai": 390.93,
-      "selesai": 394.28,
+      "mulai": 375.7,
+      "selesai": 379.1,
       "teks": "Sekarang harganya. Ada tiga cara mengisinya.",
       "narasiDari": "[cheerfully] Sekarang harganya. Ada tiga cara mengisinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/086.mp3"
     },
     {
-      "mulai": 394.58,
-      "selesai": 399.41,
+      "mulai": 379.4,
+      "selesai": 385.16,
       "teks": "Cara pertama, Harga Tetap. Isi 180 ribu, pelanggan hemat 20 ribu.",
       "sorot": "Harga Tetap",
       "narasiDari": "[warmly] Cara pertama, Harga Tetap. Isi seratus delapan puluh ribu, pelanggan hemat dua puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/087.mp3"
     },
     {
-      "mulai": 399.71,
-      "selesai": 404.26,
+      "mulai": 385.46,
+      "selesai": 390.42,
       "teks": "Harga mitra dihitung otomatis. Untuk level pertama, 162 ribu.",
       "narasiDari": "[friendly] Harga mitra dihitung otomatis. Untuk level pertama, seratus enam puluh dua ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/088.mp3"
     },
     {
-      "mulai": 404.56,
-      "selesai": 408.82,
+      "mulai": 390.72,
+      "selesai": 394.24,
       "teks": "Kalau mau menentukan sendiri, isi Harga khusus per level.",
       "sorot": "Harga khusus per level",
       "narasiDari": "[friendly] Kalau mau menentukan sendiri, isi Harga khusus per level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/089.mp3"
     },
     {
-      "mulai": 409.12,
-      "selesai": 412.33,
+      "mulai": 394.54,
+      "selesai": 398.41,
       "teks": "Cara kedua, Potongan %. Misalnya diisi 10.",
       "sorot": "Potongan %",
       "narasiDari": "[friendly] Cara kedua, Potongan persen. Misalnya diisi sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/090.mp3"
     },
     {
-      "mulai": 412.63,
-      "selesai": 416.54,
+      "mulai": 398.71,
+      "selesai": 401.47,
       "teks": "Potongannya mengikuti harga masing-masing pelanggan.",
       "narasiDari": "[friendly] Potongannya mengikuti harga masing-masing pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/091.mp3"
     },
     {
-      "mulai": 416.84,
-      "selesai": 421.24,
+      "mulai": 401.77,
+      "selesai": 407.68,
       "teks": "Mitra level pertama biasanya 180 ribu, jadi bayar 162 ribu.",
       "narasiDari": "[friendly] Mitra level pertama biasanya seratus delapan puluh ribu, jadi bayar seratus enam puluh dua ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/092.mp3"
     },
     {
-      "mulai": 421.54,
-      "selesai": 426.51,
+      "mulai": 407.98,
+      "selesai": 413.72,
       "teks": "Cara ketiga, Potongan Rp. Diisi 20 ribu, semua orang hemat 20 ribu.",
       "sorot": "Potongan Rp",
       "narasiDari": "[friendly] Cara ketiga, Potongan rupiah. Diisi dua puluh ribu, semua orang hemat dua puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/093.mp3"
     },
     {
-      "mulai": 426.81,
-      "selesai": 430.09,
+      "mulai": 414.02,
+      "selesai": 417.9,
       "teks": "Jadi mitra level pertama membayar 160 ribu.",
       "narasiDari": "[friendly] Jadi mitra level pertama membayar seratus enam puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/094.mp3"
     },
     {
-      "mulai": 430.39,
-      "selesai": 434.44,
+      "mulai": 418.2,
+      "selesai": 421.58,
       "teks": "Harga untuk tiap level bisa dicek di Pratinjau Dampak.",
       "sorot": "Pratinjau Dampak",
       "narasiDari": "[friendly] Harga untuk tiap level bisa dicek di Pratinjau Dampak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/095.mp3"
     },
     {
-      "mulai": 434.74,
-      "selesai": 439.64,
+      "mulai": 421.88,
+      "selesai": 426.16,
       "teks": "Kalau paketnya tidak lebih murah, yang berlaku tetap harga satuan.",
       "narasiDari": "[warmly] Kalau paketnya tidak lebih murah, yang berlaku tetap harga satuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/096.mp3"
     },
     {
-      "mulai": 439.94,
-      "selesai": 444.63,
+      "mulai": 426.46,
+      "selesai": 430.641,
       "teks": "Untuk contoh ini, pakai Harga Tetap, lalu klik Simpan Bundling.",
       "sorot": "Simpan Bundling",
       "narasiDari": "[friendly] Untuk contoh ini, pakai Harga Tetap, lalu klik Simpan Bundling. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/097.mp3"
     },
     {
-      "mulai": 444.93,
-      "selesai": 449.4,
+      "mulai": 430.941,
+      "selesai": 434.481,
       "teks": "Di halaman tuniknya sekarang ada Lebih hemat dalam bundling.",
       "sorot": "Lebih hemat dalam bundling",
       "narasiDari": "[friendly] Di halaman tuniknya sekarang ada Lebih hemat dalam bundling. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/098.mp3"
     },
     {
-      "mulai": 449.7,
-      "selesai": 453.83,
+      "mulai": 434.781,
+      "selesai": 437.781,
       "teks": "Pelanggan tinggal memilih warna dan ukuran tiap barang.",
       "narasiDari": "[friendly] Pelanggan tinggal memilih warna dan ukuran tiap barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/099.mp3"
     },
     {
-      "mulai": 454.48,
-      "selesai": 459.94,
+      "mulai": 438.231,
+      "selesai": 443.611,
       "teks": "Yang keempat, Hadiah Pembelian. Harganya tetap, tapi ada barang gratisnya.",
       "sorot": "Hadiah Pembelian",
       "narasiDari": "[cheerfully] Yang keempat, Hadiah Pembelian. Harganya tetap, tapi ada barang gratisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/100.mp3"
     },
     {
-      "mulai": 460.24,
-      "selesai": 463.87,
+      "mulai": 443.911,
+      "selesai": 447.331,
       "teks": "Contohnya, beli dua tunik, gratis satu kerudung.",
       "narasiDari": "[friendly] Contohnya, beli dua tunik, gratis satu kerudung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/101.mp3"
     },
     {
-      "mulai": 464.17,
-      "selesai": 468.01,
+      "mulai": 447.631,
+      "selesai": 451.221,
       "teks": "Klik Buat Aturan Hadiah, lalu tulis nama aturannya.",
       "sorot": "Buat Aturan Hadiah",
       "narasiDari": "[friendly] Klik Buat Aturan Hadiah, lalu tulis nama aturannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/102.mp3"
     },
     {
-      "mulai": 468.31,
-      "selesai": 472.86,
+      "mulai": 451.521,
+      "selesai": 455.702,
       "teks": "Di bagian Syarat, klik Pilih Produk, lalu pilih Tunik Kirana.",
       "sorot": "Pilih Produk",
       "narasiDari": "[friendly] Di bagian Syarat, klik Pilih Produk, lalu pilih Tunik Kirana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/103.mp3"
     },
     {
-      "mulai": 473.16,
-      "selesai": 477.42,
+      "mulai": 456.002,
+      "selesai": 459.962,
       "teks": "Minimal beli diisi dua. Warna dan ukurannya boleh campur.",
       "sorot": "Minimal beli",
       "narasiDari": "[friendly] Minimal beli diisi dua. Warna dan ukurannya boleh campur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/104.mp3"
     },
     {
-      "mulai": 477.72,
-      "selesai": 481.91,
+      "mulai": 460.262,
+      "selesai": 464.492,
       "teks": "Di bagian Hadiah, pilih Kerudung Kirana, jumlahnya satu.",
       "narasiDari": "[warmly] Di bagian Hadiah, pilih Kerudung Kirana, jumlahnya satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/105.mp3"
     },
     {
-      "mulai": 482.21,
-      "selesai": 485.42,
+      "mulai": 464.792,
+      "selesai": 467.332,
       "teks": "Warna kerudungnya nanti dipilih pelanggan.",
       "narasiDari": "[friendly] Warna kerudungnya nanti dipilih pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/106.mp3"
     },
     {
-      "mulai": 485.72,
-      "selesai": 490.9,
+      "mulai": 467.632,
+      "selesai": 472.272,
       "teks": "Kalau mau Anda yang menentukan, klik Batasi varian, lalu sisakan satu.",
       "sorot": "Batasi varian",
       "narasiDari": "[friendly] Kalau mau Anda yang menentukan, klik Batasi varian, lalu sisakan satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/107.mp3"
     },
     {
-      "mulai": 491.2,
-      "selesai": 496.17,
+      "mulai": 472.572,
+      "selesai": 477.582,
       "teks": "Pilih Berlaku kelipatan. Beli dua dapat satu, beli empat dapat dua.",
       "sorot": "Berlaku kelipatan",
       "narasiDari": "[friendly] Pilih Berlaku kelipatan. Beli dua dapat satu, beli empat dapat dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/108.mp3"
     },
     {
-      "mulai": 496.47,
-      "selesai": 500.59,
+      "mulai": 477.882,
+      "selesai": 482.212,
       "teks": "Supaya stoknya aman, isi Kuota hadiah, misalnya 20 pcs.",
       "sorot": "Kuota hadiah",
       "narasiDari": "[friendly] Supaya stoknya aman, isi Kuota hadiah, misalnya dua puluh pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/109.mp3"
     },
     {
-      "mulai": 501.24,
-      "selesai": 506.0,
+      "mulai": 482.662,
+      "selesai": 486.662,
       "teks": "Syaratnya juga bisa dari total belanja, tidak harus satu barang.",
       "narasiDari": "[cheerfully] Syaratnya juga bisa dari total belanja, tidak harus satu barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/110.mp3"
     },
     {
-      "mulai": 506.3,
-      "selesai": 510.28,
+      "mulai": 486.962,
+      "selesai": 491.312,
       "teks": "Pilih Semua produk, lalu Nilai belanja. Isi 500 ribu.",
       "sorot": "Semua produk",
       "narasiDari": "[friendly] Pilih Semua produk, lalu Nilai belanja. Isi lima ratus ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/111.mp3"
     },
     {
-      "mulai": 510.58,
-      "selesai": 515.41,
+      "mulai": 491.612,
+      "selesai": 497.252,
       "teks": "Belanja 450 ribu belum dapat hadiah. Belanja 500 ribu dapat satu.",
       "narasiDari": "[friendly] Belanja empat ratus lima puluh ribu belum dapat hadiah. Belanja lima ratus ribu dapat satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/112.mp3"
     },
     {
-      "mulai": 515.71,
-      "selesai": 520.54,
+      "mulai": 497.552,
+      "selesai": 501.572,
       "teks": "Yang dihitung harga setelah diskon level dan promo, tanpa ongkir.",
       "narasiDari": "[friendly] Yang dihitung harga setelah diskon level dan promo, tanpa ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/113.mp3"
     },
     {
-      "mulai": 520.84,
-      "selesai": 524.54,
+      "mulai": 501.872,
+      "selesai": 505.162,
       "teks": "Untuk contoh ini, kita pakai yang beli dua tunik.",
       "narasiDari": "[warmly] Untuk contoh ini, kita pakai yang beli dua tunik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/114.mp3"
     },
     {
-      "mulai": 524.84,
-      "selesai": 526.54,
+      "mulai": 505.462,
+      "selesai": 506.982,
       "teks": "Klik Simpan Aturan.",
       "sorot": "Simpan Aturan",
       "narasiDari": "[friendly] Klik Simpan Aturan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/115.mp3"
     },
     {
-      "mulai": 526.84,
-      "selesai": 531.66,
+      "mulai": 507.242,
+      "selesai": 510.762,
       "teks": "Di keranjang pelanggan, kerudungnya masuk sendiri sebagai hadiah.",
       "narasiDari": "[friendly] Di keranjang pelanggan, kerudungnya masuk sendiri sebagai hadiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/116.mp3"
     },
     {
-      "mulai": 531.96,
-      "selesai": 535.74,
+      "mulai": 511.062,
+      "selesai": 514.912,
       "teks": "Harganya nol rupiah, tapi stoknya tetap berkurang.",
       "narasiDari": "[friendly] Harganya nol rupiah, tapi stoknya tetap berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/117.mp3"
     },
     {
-      "mulai": 536.39,
-      "selesai": 541.64,
+      "mulai": 515.362,
+      "selesai": 520.502,
       "teks": "Yang kelima, Diskon Grosir. Makin banyak ambil satu model, makin murah.",
       "sorot": "Diskon Grosir",
       "narasiDari": "[cheerfully] Yang kelima, Diskon Grosir. Makin banyak ambil satu model, makin murah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/118.mp3"
     },
     {
-      "mulai": 541.94,
-      "selesai": 546.55,
+      "mulai": 520.802,
+      "selesai": 524.602,
       "teks": "Ini khusus mitra yang punya level. Pelanggan umum tidak dapat.",
       "narasiDari": "[friendly] Ini khusus mitra yang punya level. Pelanggan umum tidak dapat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/119.mp3"
     },
     {
-      "mulai": 546.85,
-      "selesai": 550.69,
+      "mulai": 524.902,
+      "selesai": 528.482,
       "teks": "Klik Buat Aturan Diskon Grosir, lalu tulis namanya.",
       "sorot": "Buat Aturan Diskon Grosir",
       "narasiDari": "[friendly] Klik Buat Aturan Diskon Grosir, lalu tulis namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/120.mp3"
     },
     {
-      "mulai": 550.99,
-      "selesai": 555.68,
+      "mulai": 528.782,
+      "selesai": 533.532,
       "teks": "Di Tingkat Diskon, baris pertama 12 pcs, potongannya lima ribu.",
       "sorot": "Tingkat Diskon",
       "narasiDari": "[friendly] Di Tingkat Diskon, baris pertama dua belas pis, potongannya lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/121.mp3"
     },
     {
-      "mulai": 555.98,
-      "selesai": 560.95,
+      "mulai": 533.832,
+      "selesai": 539.002,
       "teks": "Baris kedua 25 pcs, potongannya sepuluh ribu. Ini potongan per pcs.",
       "narasiDari": "[friendly] Baris kedua dua puluh lima pis, potongannya sepuluh ribu. Ini potongan per pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/122.mp3"
     },
     {
-      "mulai": 561.25,
-      "selesai": 565.72,
+      "mulai": 539.302,
+      "selesai": 545.732,
       "teks": "Harga mitra level pertama 135 ribu. Ambil 12, jadi 130 ribu.",
       "narasiDari": "[warmly] Harga mitra level pertama seratus tiga puluh lima ribu. Ambil dua belas, jadi seratus tiga puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/123.mp3"
     },
     {
-      "mulai": 566.02,
-      "selesai": 567.89,
+      "mulai": 546.032,
+      "selesai": 548.212,
       "teks": "Total hematnya 60 ribu.",
       "narasiDari": "[friendly] Total hematnya enam puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/124.mp3"
     },
     {
-      "mulai": 568.19,
-      "selesai": 572.53,
+      "mulai": 548.512,
+      "selesai": 554.692,
       "teks": "Kalau ambil 25, harganya jadi 125 ribu. Hematnya 250 ribu.",
       "narasiDari": "[friendly] Kalau ambil dua puluh lima, harganya jadi seratus dua puluh lima ribu. Hematnya dua ratus lima puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/125.mp3"
     },
     {
-      "mulai": 572.83,
-      "selesai": 576.81,
+      "mulai": 554.992,
+      "selesai": 558.702,
       "teks": "Warna dan ukurannya boleh campur, asal modelnya sama.",
       "narasiDari": "[friendly] Warna dan ukurannya boleh campur, asal modelnya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/126.mp3"
     },
     {
-      "mulai": 577.11,
-      "selesai": 581.52,
+      "mulai": 559.002,
+      "selesai": 562.542,
       "teks": "Delapan tunik ditambah empat kerudung belum dapat potongan.",
       "narasiDari": "[friendly] Delapan tunik ditambah empat kerudung belum dapat potongan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/127.mp3"
     },
     {
-      "mulai": 582.17,
-      "selesai": 586.43,
+      "mulai": 562.992,
+      "selesai": 567.012,
       "teks": "Di Barang yang Dihitung, pilih Produk, lalu Tunik Kirana.",
       "sorot": "Barang yang Dihitung",
       "narasiDari": "[cheerfully] Di Barang yang Dihitung, pilih Produk, lalu Tunik Kirana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/128.mp3"
     },
     {
-      "mulai": 586.73,
-      "selesai": 589.73,
+      "mulai": 567.312,
+      "selesai": 570.132,
       "teks": "Di Syarat Tagihan, pilih Semua tagihan.",
       "sorot": "Semua tagihan",
       "narasiDari": "[friendly] Di Syarat Tagihan, pilih Semua tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/129.mp3"
     },
     {
-      "mulai": 590.03,
-      "selesai": 595.7,
+      "mulai": 570.432,
+      "selesai": 574.892,
       "teks": "Kalau Hanya Tagihan + Kirim, barangnya harus langsung dikirim ke satu alamat.",
       "sorot": "Hanya Tagihan + Kirim",
       "narasiDari": "[friendly] Kalau Hanya Tagihan plus Kirim, barangnya harus langsung dikirim ke satu alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/130.mp3"
     },
     {
-      "mulai": 596.0,
-      "selesai": 600.69,
+      "mulai": 575.192,
+      "selesai": 579.162,
       "teks": "Klik Simpan. Potongannya nanti muncul sendiri di tagihan mitra.",
       "sorot": "Simpan",
       "narasiDari": "[friendly] Klik Simpan. Potongannya nanti muncul sendiri di tagihan mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/131.mp3"
     },
     {
-      "mulai": 600.99,
-      "selesai": 605.74,
+      "mulai": 579.462,
+      "selesai": 584.152,
       "teks": "Yang dihitung isi satu tagihan, jadi 12 pcs itu ditagih bersama.",
       "narasiDari": "[warmly] Yang dihitung isi satu tagihan, jadi dua belas pis itu ditagih bersama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/132.mp3"
     },
     {
-      "mulai": 606.04,
-      "selesai": 610.17,
+      "mulai": 584.452,
+      "selesai": 588.102,
       "teks": "Barang promo, bundling, dan hadiah tidak ikut dihitung.",
       "narasiDari": "[friendly] Barang promo, bundling, dan hadiah tidak ikut dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/133.mp3"
     },
     {
-      "mulai": 610.82,
-      "selesai": 614.73,
+      "mulai": 588.552,
+      "selesai": 592.042,
       "teks": "Jadi, pilih yang mana? Sesuaikan dengan tujuan Anda.",
       "narasiDari": "[cheerfully] Jadi, pilih yang mana? Sesuaikan dengan tujuan Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/134.mp3"
     },
     {
-      "mulai": 615.03,
-      "selesai": 618.24,
+      "mulai": 592.342,
+      "selesai": 594.982,
       "teks": "Untuk menghabiskan stok lama, pakai Promo.",
       "sorot": "Promo",
       "narasiDari": "[friendly] Untuk menghabiskan stok lama, pakai Promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/135.mp3"
     },
     {
-      "mulai": 618.54,
-      "selesai": 622.59,
+      "mulai": 595.282,
+      "selesai": 598.452,
       "teks": "Untuk potongan dengan syarat atau kode, pakai Voucher.",
       "sorot": "Voucher",
       "narasiDari": "[friendly] Untuk potongan dengan syarat atau kode, pakai Voucher. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/136.mp3"
     },
     {
-      "mulai": 622.89,
-      "selesai": 626.03,
+      "mulai": 598.752,
+      "selesai": 601.302,
       "teks": "Untuk barang yang serasi, pakai Bundling.",
       "sorot": "Bundling",
       "narasiDari": "[friendly] Untuk barang yang serasi, pakai Bundling. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/137.mp3"
     },
     {
-      "mulai": 626.33,
-      "selesai": 630.66,
+      "mulai": 601.602,
+      "selesai": 605.002,
       "teks": "Supaya orang membeli lebih banyak, pakai Hadiah Pembelian.",
       "sorot": "Hadiah Pembelian",
       "narasiDari": "[friendly] Supaya orang membeli lebih banyak, pakai Hadiah Pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/138.mp3"
     },
     {
-      "mulai": 630.96,
-      "selesai": 635.58,
+      "mulai": 605.302,
+      "selesai": 608.882,
       "teks": "Untuk mitra yang ambil banyak satu model, pakai Diskon Grosir.",
       "sorot": "Diskon Grosir",
       "narasiDari": "[friendly] Untuk mitra yang ambil banyak satu model, pakai Diskon Grosir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/139.mp3"
     },
     {
-      "mulai": 635.88,
-      "selesai": 640.07,
+      "mulai": 609.182,
+      "selesai": 612.852,
       "teks": "Sebelum disimpan, pastikan harganya masih di atas modal.",
       "narasiDari": "[friendly] Sebelum disimpan, pastikan harganya masih di atas modal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/140.mp3"
     },
     {
-      "mulai": 640.37,
-      "selesai": 643.93,
+      "mulai": 613.152,
+      "selesai": 616.612,
       "teks": "Coba satu dulu, lalu lihat hasilnya di Laporan.",
       "sorot": "Laporan",
       "narasiDari": "[cheerfully] Coba satu dulu, lalu lihat hasilnya di Laporan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/141.mp3"
     },
     {
-      "mulai": 644.23,
-      "selesai": 647.79,
+      "mulai": 616.912,
+      "selesai": 620.312,
       "teks": "Sekarang giliran Anda mencoba. Selamat bekerja!",
       "narasiDari": "[cheerfully] Sekarang giliran Anda mencoba. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A13-promo-dan-diskon/142.mp3"
