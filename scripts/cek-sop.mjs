@@ -130,8 +130,13 @@ if (id >= "12") {
   }
 }
 
-// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): muat ±34 huruf.
-if (id >= "13") for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
+// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): lebar hurufnya diukur, bukan jumlahnya (A11, 24 Des 2026:
+// "Tagihan Tanpa ACC dan Mode Tagihan" 34 huruf tetapi terpotong). 17,53 em masih muat, 18,31 em terpotong.
+if (id >= "13") {
+  const ukur = "import sys,json;from PIL import ImageFont;f=ImageFont.truetype('public/font/PlusJakartaSans-variable.ttf',100);f.set_variation_by_axes([800]);print(json.dumps([f.getlength(x)/100 for x in json.loads(sys.argv[1])]))";
+  const lebar = JSON.parse(execFileSync(process.platform === "win32" ? "python" : "python3", ["-c", ukur, JSON.stringify(nas.langkah.map((l) => l.judul))]).toString());
+  nas.langkah.forEach((l, i) => { if (lebar[i] > 17.6) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": lebar ${lebar[i].toFixed(1)} em, terpotong di bar langkah (maks 17,6)`); });
+}
 
 // 2d. Episode beranalogi (A03, pemilik 24 Des 2026: "Layar kelolify ya tunjukkan juga caranya"; SOP 7c): tiap langkah = analogi dulu, lalu
 // layar yang menyebut apa yang diklik. Langkah terakhir (ringkasan) boleh analogi saja.

@@ -327,13 +327,11 @@ module.exports = {
     await R.sorot(st, { k: 153, w: 'muncul', w2: -0.05, nama: 'Setelan tersimpan', tepi: 0 });
     await R.sorot({ css: 'main p', t: /^Logo tersimpan sendiri/ }, { k: 154, w: 'sebelum', w2: -0.05, nama: 'baru berlaku sesudah Simpan Setelan', tepi: 5 });
     await R.buka('/login'); await R.diam({ k: 155, w: 'buka', label: 'toko Anda' });
-    await R.sorot({ t: NAMA }, { k: 156, w: 'nama,', w2: 'nama,', nama: 'nama toko', tepi: 6 });
-    await R.sorot({ css: 'img' }, { k: 156, w: 'logo,', w2: 'dan', nama: 'logo toko', tepi: 5 });
+    await R.sorot([{ css: 'img' }, { t: NAMA }], { k: 156, w: 'nama,', w2: 'dan', nama: 'nama dan logo toko', tepi: 5 });
     await produk(R, 420); await R.diam({ k: 156, w: 'tombol', label: 'halaman produk' });
     await R.sorot(tombolWa, { k: 156, w: 'WhatsApp-nya', w2: -0.02, nama: 'Order via WhatsApp' });
     await web(R, null); await R.diam({ k: 157, w: 0.1, label: 'Pengaturan Website' });
-    await R.sorot({ css: '#store-name' }, { k: 158, w: 'Nama', w2: 'toko,', nama: 'Nama toko' });
-    await R.sorot({ css: 'img[alt="Logo toko"]' }, { k: 158, w: 'logo,', w2: 'dan', nama: 'logo toko' });
+    await R.sorot([{ css: '#store-name' }, { css: 'img[alt="Logo toko"]' }], { k: 158, w: 'Nama', w2: 'dan', nama: 'nama toko dan logo' });
     await R.sorot({ css: '#wa-number' }, { k: 158, w: 'nomor', w2: -0.02, nama: 'nomor WhatsApp admin' });
     await R.gulir(3600, 0, { k: 159, w: 0.2, ms: 3400 });
     await R.gulir(0, 0, { k: 160, w: 0.0, ms: 700 });

@@ -25,8 +25,6 @@
     else if (l === '/admin/customers') for (const e of document.querySelectorAll('main article, main li, main a, main div')) if (!e.dataset.tutup && e.getBoundingClientRect().width >= 320 && /belanja/.test(e.innerText) && !/Tambah Pelanggan|Pending/.test(e.innerText)) { e.dataset.tutup = '1'; e.style.setProperty('visibility', 'hidden', 'important'); }
     // Tujuan pengiriman toko contoh diganti kecamatan contoh.
     if (l === '/admin/settings/expeditions') for (const i of document.querySelectorAll('input')) if (/\. \d{5}$/.test(i.value) && !/^Coblong/.test(i.value)) i.value = 'Coblong, Bandung, Jawa Barat. 40132';
-    // Isian nomor WhatsApp toko tidak pernah tampil dengan nomor aslinya.
-    const no = document.getElementById('wa-number'); if (no && no.value.length > 9 && no.value !== '081200001111') no.value = '081200001111';
     // Halaman toko memakai nama toko contoh di naskah.
     if (!l.startsWith('/admin')) { const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); while (w.nextNode()) { const n = w.currentNode; if (n.parentNode?.nodeName !== 'SCRIPT' && /\bContoh\b/.test(n.nodeValue) && !/Contoh:/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/\bContoh\b/g, 'Rumah Naura'); } }
     const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -35,6 +33,10 @@
   // Tautan WhatsApp tidak benar-benar dibuka: alamatnya dicatat, chat-nya digambar sebagai lapisan.
   window.open = (u) => { window.__buka = String(u); return null; };
   document.addEventListener('click', (e) => { const a = e.target.closest?.('a[href*="wa.me"]'); if (a) { e.preventDefault(); window.__buka = a.href; } }, true);
+  // Isian nomor WhatsApp toko tidak pernah tampil dengan nomor aslinya (nilai isian tidak memicu MutationObserver, jadi disapu berkala).
+  setInterval(() => {
+    const no = document.getElementById('wa-number'); if (no && no.value.length > 9 && no.value !== '081200001111') no.value = '081200001111';
+  }, 40);
   const pasang = () => { sapu(); new MutationObserver(sapu).observe(document.body, { childList: true, subtree: true, characterData: true }); };
   if (document.body) pasang(); else document.addEventListener('DOMContentLoaded', pasang);
 })();
