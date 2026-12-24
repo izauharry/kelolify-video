@@ -1,0 +1,761 @@
+{
+  "catatan": "Nama tombol/tab/menu persis seperti di halaman admin (contoh.kelolify.com/admin, dicek 24 Des 2026, layar HP). Dipakai hanya untuk naskah ber-seri admin, digabung dengan kamus-istilah.json.",
+  "layar": [
+    {
+      "istilah": "Pengaturan",
+      "tempat": "admin, Kenalan dengan menu admin"
+    },
+    {
+      "istilah": "Notifikasi HP (Push)",
+      "tempat": "admin, Kenalan dengan menu admin"
+    },
+    {
+      "istilah": "Dashboard",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Butuh Tindakan",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Omset",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Uang Masuk",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Tagihan Belum Lunas",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Total Deposit Pelanggan",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Operasional",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Rincian",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Produk Terlaris",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Laporan",
+      "tempat": "admin, Dashboard"
+    },
+    {
+      "istilah": "Pusat Tindakan",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Orderan Saya",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Semua",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Kerjakan Dulu",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Keep Sudah Ready",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Siap Packing",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Alamat Belum Ada",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Paket Belum Diterima",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Perlu ACC",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Chat WA",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Produk",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Tambah Produk",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Pre-order",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Buat Produk Cepat",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Ready Stock",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Arsip",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Edit",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Duplikat",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Order",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Arsipkan",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Publikasi",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Buka PO Lagi",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "Hapus",
+      "tempat": "admin, Produk"
+    },
+    {
+      "istilah": "PreOrder",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Merek Saya",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Semua Merek",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Open PO",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Rekap Per Varian",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Rekap Per Pelanggan",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Tambah Pesanan Manual",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Tutup PO",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Closed PO",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Salin & Kirim WA",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Submit ke Produksi",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Buka Kembali",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Produksi",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Dalam Produksi",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Belum Ready",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Ready",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Selesai",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Belum Lunas",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "HPP Belum Diisi",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Keep & Kirim",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Keep",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Sudah Ready",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Lunas",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Belum ditagihkan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Filter",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Lunas, belum dikirim",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "WA",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Buat Tagihan + Kirim",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Buat Tagihan Saja",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Request Kirim",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Cancel Produk",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Pesanan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Riwayat",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Pengiriman",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Dikemas",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Ready Lengkap",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Menunggu Bayar Ongkir",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Detail",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Tandai Siap Kirim",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Siap Kirim",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Sedang Dikirim",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Terkirim",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Tertinggal",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Tagihan",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Pembayaran Perlu Dikonfirmasi",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Lewat tempo",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Perlu Tindakan",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Terbuka",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Lihat detail & aksi",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "ACC",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Buat Tagihan",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Scan SKU",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Aktivitas",
+      "tempat": "admin, Tagihan"
+    },
+    {
+      "istilah": "Saldo",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Perlu Dicek",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Cek & Setujui",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Tolak",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Saldo Pelanggan",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Riwayat Top-up",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Top-up Saldo",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Penyesuaian",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Akun",
+      "tempat": "admin, Akun"
+    },
+    {
+      "istilah": "Pelanggan",
+      "tempat": "admin, menu Akun: Pelanggan: data dan levelnya"
+    },
+    {
+      "istilah": "Pending",
+      "tempat": "admin, menu Akun: Pelanggan: data dan levelnya"
+    },
+    {
+      "istilah": "Tambah Pelanggan",
+      "tempat": "admin, menu Akun: Pelanggan: data dan levelnya"
+    },
+    {
+      "istilah": "Buat Pesanan",
+      "tempat": "admin, menu Akun: Pelanggan: data dan levelnya"
+    },
+    {
+      "istilah": "Alamat Utama",
+      "tempat": "admin, menu Akun: Pelanggan: data dan levelnya"
+    },
+    {
+      "istilah": "Admin Handler",
+      "tempat": "admin, menu Akun: Pelanggan: data dan levelnya"
+    },
+    {
+      "istilah": "Reset Password",
+      "tempat": "admin, menu Akun: Pelanggan: data dan levelnya"
+    },
+    {
+      "istilah": "Stok",
+      "tempat": "admin, menu Akun: Stok: jumlah barang dan riwayatnya"
+    },
+    {
+      "istilah": "PO Datang",
+      "tempat": "admin, menu Akun: Stok: jumlah barang dan riwayatnya"
+    },
+    {
+      "istilah": "Tambah",
+      "tempat": "admin, menu Akun: Stok: jumlah barang dan riwayatnya"
+    },
+    {
+      "istilah": "Kartu",
+      "tempat": "admin, menu Akun: Stok: jumlah barang dan riwayatnya"
+    },
+    {
+      "istilah": "Promo & Diskon",
+      "tempat": "admin, menu Akun: Promo & Diskon: lima cara memberi potongan"
+    },
+    {
+      "istilah": "Promo / Cuci Gudang",
+      "tempat": "admin, menu Akun: Promo & Diskon: lima cara memberi potongan"
+    },
+    {
+      "istilah": "Voucher",
+      "tempat": "admin, menu Akun: Promo & Diskon: lima cara memberi potongan"
+    },
+    {
+      "istilah": "Bundling",
+      "tempat": "admin, menu Akun: Promo & Diskon: lima cara memberi potongan"
+    },
+    {
+      "istilah": "Hadiah Pembelian",
+      "tempat": "admin, menu Akun: Promo & Diskon: lima cara memberi potongan"
+    },
+    {
+      "istilah": "Diskon Grosir",
+      "tempat": "admin, menu Akun: Promo & Diskon: lima cara memberi potongan"
+    },
+    {
+      "istilah": "Laporan Laba Rugi",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Piutang per Pelanggan",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Export PDF",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Biaya Operasional",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Catat Biaya",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Biaya Rutin",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Barang Keluar",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Prive / Ambil Pemilik",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Saldo Bank / Kas",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Mutasi",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Cocokkan Saldo",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Terminal Cek Transfer Otomatis",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Perlu tindakan",
+      "tempat": "admin, menu Akun: Laporan dan catatan uang toko"
+    },
+    {
+      "istilah": "Penjualan & Pembelian",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Kasir (POS)",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Riwayat Kasir",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Kasir Marketplace",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Input Biaya",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Scan Packing",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Retur",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Retur Pelanggan",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Retur Produksi",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Saldo Merek",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Biaya Produksi",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Pembelian Stok",
+      "tempat": "admin, menu Akun: Penjualan & Pembelian"
+    },
+    {
+      "istilah": "Katalog",
+      "tempat": "admin, menu Akun: Katalog: merapikan barang jualan"
+    },
+    {
+      "istilah": "Daftar Merek",
+      "tempat": "admin, menu Akun: Katalog: merapikan barang jualan"
+    },
+    {
+      "istilah": "Kategori & Segmen",
+      "tempat": "admin, menu Akun: Katalog: merapikan barang jualan"
+    },
+    {
+      "istilah": "Rail Custom Beranda",
+      "tempat": "admin, menu Akun: Katalog: merapikan barang jualan"
+    },
+    {
+      "istilah": "Template Variasi",
+      "tempat": "admin, menu Akun: Katalog: merapikan barang jualan"
+    },
+    {
+      "istilah": "Cetak Barcode",
+      "tempat": "admin, menu Akun: Katalog: merapikan barang jualan"
+    },
+    {
+      "istilah": "Pelanggan & Admin",
+      "tempat": "admin, menu Akun: Pelanggan & Admin: level, poin, dan tim"
+    },
+    {
+      "istilah": "Grup Pelanggan",
+      "tempat": "admin, menu Akun: Pelanggan & Admin: level, poin, dan tim"
+    },
+    {
+      "istilah": "Diskon per Merek",
+      "tempat": "admin, menu Akun: Pelanggan & Admin: level, poin, dan tim"
+    },
+    {
+      "istilah": "Program Poin",
+      "tempat": "admin, menu Akun: Pelanggan & Admin: level, poin, dan tim"
+    },
+    {
+      "istilah": "Manajemen Admin",
+      "tempat": "admin, menu Akun: Pelanggan & Admin: level, poin, dan tim"
+    },
+    {
+      "istilah": "Tambah Admin Baru",
+      "tempat": "admin, menu Akun: Pelanggan & Admin: level, poin, dan tim"
+    },
+    {
+      "istilah": "Perizinan Admin",
+      "tempat": "admin, menu Akun: Pelanggan & Admin: level, poin, dan tim"
+    },
+    {
+      "istilah": "Log Aktivitas",
+      "tempat": "admin, menu Akun: Pelanggan & Admin: level, poin, dan tim"
+    },
+    {
+      "istilah": "Komisi Admin",
+      "tempat": "admin, menu Akun: Pelanggan & Admin: level, poin, dan tim"
+    },
+    {
+      "istilah": "Pengaturan Website",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Pendaftaran Pelanggan Baru",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Pembeli Tanpa Akun",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Batas Keep Ready Stock",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Tempo Bayar Tagihan",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Simpan Setelan",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Tampilan Website",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Media Sosial & Marketplace",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Link Bio",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Posting Otomatis",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Shopee",
+      "tempat": "admin, menu Akun: Pengaturan: tampilan dan aturan toko"
+    },
+    {
+      "istilah": "Pengaturan Print",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Cetak Contoh",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Template WhatsApp",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Pengaturan Ekspedisi",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Pengaturan Rekening",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Tambahkan Rekening",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Kode Unik Transfer",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Penomoran Dokumen",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Halaman Tutorial",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Integrasi AI",
+      "tempat": "admin, menu Akun: Pengaturan: rekening, ongkir, dan cetak"
+    },
+    {
+      "istilah": "Komunikasi",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Broadcast & Popup",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Broadcast",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Popup Toko",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Kritik & Saran",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Langganan & Data",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Langganan Toko",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Riwayat Update Website",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Import & Export Data",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Template",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Stok Opname",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Backup & Restore Toko",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Reset Data",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Logout",
+      "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    }
+  ]
+}
