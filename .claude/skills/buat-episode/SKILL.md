@@ -146,7 +146,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5g. **Tombol di tepi atas/bawah layar** (pemilik 18 Des, pratinjau ep3: "bagian bawah tertutup subtitle", "bagian
    atas juga tertutup"): saat zoom, kamera membawa tombol ke tengah, HP boleh terangkat/turun (latar terlihat).
    `BATAS_FOKUS_BAWAH`/`ATAS` di `LayarRekaman.tsx`; cek-sop GAGAL bila kotak klik/sorot masuk zona subtitle
-   (≥ 1290 px) atau bar langkah (≤ 345 px). Judul bar langkah tidak boleh terpotong (ekor p/g/j).
+   (≥ 1290 px) atau bar langkah (≤ 345 px). Judul bar langkah tidak boleh terpotong (ekor p/g/j). Judul yang terlalu lebar jadi "…": cek-sop 2c mengukur lebar hurufnya (A11, 24 Des 2026), bukan jumlah hurufnya.
 5h. **Waktu rekaman vs ketukan** (ep3): video Playwright bisa mendahului jam peristiwa ±1 dtk per bagian
    (bingkai pertama telat). Ukur per bagian (efek ketukan/gulir di video vs `t`) dan koreksi di `--gabung`
    (`MENDAHULUI`). Layar yang membeku kosong saat memuat dibuang; bila tak ada bingkai bersih, bingkai diam
@@ -303,6 +303,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   langkah di `scripts/rekam/<kode>-langkah.cjs`, lalu `susun-reel.py` menatanya ke waktu kata di suara jadi. Klik dan sorot disebut dengan kata yang
   diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
   Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
+- `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
+- **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
+  Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
+  MutationObserver: disapu berkala, lalu tiap potret dibaca OCR. Awal langkah harus sama dengan akhir langkah sebelumnya (saklar dan isian yang sudah diubah).
 - **Jumlah bingkai hasil gabungan harus sama** dengan yang dicetak `susun-reel.py` ("seharusnya N"). Butir terakhir yang melewati ujung langkah
   membuat semua langkah sesudahnya terlambat dari suara (A04: 0,2 dtk); skripnya memberi AWAS, majukan butir itu lewat `-geser.json`.
 - **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar

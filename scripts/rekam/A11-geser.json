@@ -1,0 +1,154 @@
+{
+ "01": {
+  "3": {
+   "w": "hampir"
+  }
+ },
+ "02": {
+  "tambah": [
+   {
+    "no": 13.1,
+    "jenis": "sorot",
+    "k": 21,
+    "w": "install",
+    "w2": -0.05,
+    "label": "dipakai juga sebagai ikon aplikasi di HP.",
+    "kotak": {
+     "x": 29,
+     "y": 456.125,
+     "w": 310.10418701171875,
+     "h": 37.208343505859375
+    }
+   }
+  ]
+ },
+ "04": {
+  "tambah": [
+   {
+    "no": 18.1,
+    "jenis": "sorot",
+    "k": 46,
+    "w": "wajib,",
+    "w2": -0.05,
+    "label": "Kode verifikasi",
+    "kotak": {
+     "x": 29,
+     "y": 354.04,
+     "w": 332,
+     "h": 52
+    }
+   }
+  ]
+ },
+ "07": {
+  "tambah": [
+   {
+    "no": 4.1,
+    "jenis": "sorot",
+    "k": 68,
+    "w": "tertahan,",
+    "w2": -0.05,
+    "label": "Keep ready stock",
+    "kotak": {
+     "x": 75,
+     "y": 326.2083435058594,
+     "w": 108.78125,
+     "h": 20.666656494140625
+    }
+   },
+   {
+    "no": 10.1,
+    "jenis": "sorot",
+    "k": 74,
+    "w": "bisa",
+    "w2": -0.05,
+    "label": "Hangus otomatis",
+    "kotak": {
+     "x": 33,
+     "y": 377.9,
+     "w": 324,
+     "h": 44
+    }
+   }
+  ]
+ },
+ "09": {
+  "tambah": [
+   {
+    "no": 6.1,
+    "jenis": "sorot",
+    "k": 91,
+    "w": "banyak",
+    "w2": -0.05,
+    "label": "Terbitkan otomatis",
+    "kotak": {
+     "x": 33,
+     "y": 338.0,
+     "w": 324,
+     "h": 44
+    }
+   }
+  ]
+ },
+ "10": {
+  "tambah": [
+   {
+    "no": 8.1,
+    "jenis": "sorot",
+    "k": 109,
+    "w": "tidak",
+    "w2": -0.05,
+    "label": "saat reseller mengirim dengan dropship.",
+    "kotak": {
+     "x": 75,
+     "y": 296.3333435058594,
+     "w": 281.5833435058594,
+     "h": 40.166656494140625
+    }
+   }
+  ]
+ },
+ "11": {
+  "20": {
+   "w2": -0.05
+  },
+  "5": {
+   "w": "link"
+  }
+ },
+ "12": {
+  "14": {
+   "w2": -0.05
+  },
+  "3": {
+   "w": "jualan",
+   "w2": "atau"
+  }
+ },
+ "13": {
+  "16": {
+   "kotak": {
+    "x": 33,
+    "y": 337.5,
+    "w": 324,
+    "h": 87
+   }
+  },
+  "tambah": [
+   {
+    "no": 16.1,
+    "jenis": "sorot",
+    "k": 148,
+    "w": "simpan",
+    "w2": -0.05,
+    "label": "Foto yang terhapus tidak bisa dikembalikan.",
+    "kotak": {
+     "x": 33,
+     "y": 337.5,
+     "w": 324,
+     "h": 87
+    }
+   }
+  ]
+ }
+}

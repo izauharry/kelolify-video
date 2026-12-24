@@ -1,0 +1,1289 @@
+{
+  "id": "A11-pengaturan-website",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda).",
+  "label": "Tutorial admin · Episode 11",
+  "judul": "Isi Pengaturan Website",
+  "sorotJudul": "Website",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A11-pengaturan-website",
+  "potong": {
+    "mulai": 0,
+    "selesai": 625.58
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Buka Pengaturan Website",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Identitas Toko: nama dan logo",
+      "mulai": 38.59
+    },
+    {
+      "nomor": 3,
+      "judul": "Identitas Toko: WhatsApp Admin",
+      "mulai": 89.55
+    },
+    {
+      "nomor": 4,
+      "judul": "Tampil di Google (SEO)",
+      "mulai": 131.22
+    },
+    {
+      "nomor": 5,
+      "judul": "Pendaftaran Pelanggan Baru",
+      "mulai": 187.361
+    },
+    {
+      "nomor": 6,
+      "judul": "Pembeli Tanpa Akun",
+      "mulai": 223.071
+    },
+    {
+      "nomor": 7,
+      "judul": "Batas Keep Ready Stock",
+      "mulai": 253.831
+    },
+    {
+      "nomor": 8,
+      "judul": "Tempo Bayar Tagihan",
+      "mulai": 291.001
+    },
+    {
+      "nomor": 9,
+      "judul": "ACC dan Mode Tagihan",
+      "mulai": 336.731
+    },
+    {
+      "nomor": 10,
+      "judul": "Biaya Dropship/Packing",
+      "mulai": 399.942
+    },
+    {
+      "nomor": 11,
+      "judul": "Untuk mitra: Katalog dan Direktori",
+      "mulai": 425.792
+    },
+    {
+      "nomor": 12,
+      "judul": "Dropship Shopee dan TikTok Shop",
+      "mulai": 474.123
+    },
+    {
+      "nomor": 13,
+      "judul": "Produk & Stok",
+      "mulai": 538.524
+    },
+    {
+      "nomor": 14,
+      "judul": "Simpan Setelan",
+      "mulai": 590.224
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.72,
+      "teks": "Halo! Toko online-nya sudah jadi, tapi aturannya belum Anda atur?",
+      "narasiDari": "[cheerfully] Halo! Toko online-nya sudah jadi, tapi aturannya belum Anda atur? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/001.mp3"
+    },
+    {
+      "mulai": 6.02,
+      "selesai": 10.72,
+      "teks": "Tenang, hampir semuanya ada di satu halaman: Pengaturan Website.",
+      "sorot": "Pengaturan Website",
+      "narasiDari": "[friendly] Tenang, hampir semuanya ada di satu halaman: Pengaturan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/002.mp3"
+    },
+    {
+      "mulai": 11.02,
+      "selesai": 14.27,
+      "teks": "Yuk, kita bahas satu per satu, lengkap dengan contohnya.",
+      "narasiDari": "[friendly] Yuk, kita bahas satu per satu, lengkap dengan contohnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/003.mp3"
+    },
+    {
+      "mulai": 14.57,
+      "selesai": 16.64,
+      "teks": "Klik Akun di kanan bawah layar.",
+      "sorot": "Akun",
+      "narasiDari": "[friendly] Klik Akun di kanan bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/004.mp3"
+    },
+    {
+      "mulai": 16.94,
+      "selesai": 20.55,
+      "teks": "Geser ke kelompok Pengaturan, lalu klik Pengaturan Website.",
+      "sorot": "Pengaturan Website",
+      "narasiDari": "[friendly] Geser ke kelompok Pengaturan, lalu klik Pengaturan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/005.mp3"
+    },
+    {
+      "mulai": 20.85,
+      "selesai": 25.78,
+      "teks": "Isinya lima bagian, mulai dari Identitas Toko sampai Produk & Stok.",
+      "sorot": "Identitas Toko",
+      "narasiDari": "[warmly] Isinya lima bagian, mulai dari Identitas Toko sampai Produk dan Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/006.mp3"
+    },
+    {
+      "mulai": 26.08,
+      "selesai": 30.12,
+      "teks": "Tombol simpannya cuma satu, di paling bawah: Simpan Setelan.",
+      "sorot": "Simpan Setelan",
+      "narasiDari": "[friendly] Tombol simpannya cuma satu, di paling bawah: Simpan Setelan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/007.mp3"
+    },
+    {
+      "mulai": 30.42,
+      "selesai": 34.42,
+      "teks": "Jadi atur semuanya dulu, baru simpan sekali di akhir.",
+      "narasiDari": "[friendly] Jadi atur semuanya dulu, baru simpan sekali di akhir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/008.mp3"
+    },
+    {
+      "mulai": 34.72,
+      "selesai": 38.49,
+      "teks": "Kalau menunya tidak ada, minta izinnya ke pemilik toko dulu.",
+      "narasiDari": "[friendly] Kalau menunya tidak ada, minta izinnya ke pemilik toko dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/009.mp3"
+    },
+    {
+      "mulai": 38.94,
+      "selesai": 40.52,
+      "teks": "Mulai dari Nama toko.",
+      "sorot": "Nama toko",
+      "narasiDari": "[cheerfully] Mulai dari Nama toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/010.mp3"
+    },
+    {
+      "mulai": 40.82,
+      "selesai": 44.51,
+      "teks": "Tulis nama yang dikenal pelanggan, misalnya Rumah Naura.",
+      "narasiDari": "[friendly] Tulis nama yang dikenal pelanggan, misalnya Rumah Naura. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/011.mp3"
+    },
+    {
+      "mulai": 44.81,
+      "selesai": 49.17,
+      "teks": "Nama ini tampil di website, tagihan, struk, dan label kirim.",
+      "narasiDari": "[friendly] Nama ini tampil di website, tagihan, struk, dan label kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/012.mp3"
+    },
+    {
+      "mulai": 49.47,
+      "selesai": 52.18,
+      "teks": "Pesan WhatsApp dari toko juga memakai nama ini.",
+      "narasiDari": "[friendly] Pesan WhatsApp dari toko juga memakai nama ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/013.mp3"
+    },
+    {
+      "mulai": 52.48,
+      "selesai": 55.57,
+      "teks": "Jadi cek lagi ejaannya sebelum disimpan.",
+      "narasiDari": "[friendly] Jadi cek lagi ejaannya sebelum disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/014.mp3"
+    },
+    {
+      "mulai": 55.87,
+      "selesai": 60.19,
+      "teks": "Di bawahnya ada logo. Klik Unggah Logo, lalu pilih gambarnya.",
+      "sorot": "Unggah Logo",
+      "narasiDari": "[warmly] Di bawahnya ada logo. Klik Unggah Logo, lalu pilih gambarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/015.mp3"
+    },
+    {
+      "mulai": 60.49,
+      "selesai": 64.42,
+      "teks": "Kalau sudah ada logonya, tulisan tombolnya jadi Ganti Logo.",
+      "sorot": "Ganti Logo",
+      "narasiDari": "[friendly] Kalau sudah ada logonya, tulisan tombolnya jadi Ganti Logo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/016.mp3"
+    },
+    {
+      "mulai": 64.72,
+      "selesai": 69.88,
+      "teks": "Pakai gambar persegi, minimal 512 kali 512 piksel.",
+      "narasiDari": "[friendly] Pakai gambar persegi, minimal lima ratus dua belas kali lima ratus dua belas piksel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/017.mp3"
+    },
+    {
+      "mulai": 70.18,
+      "selesai": 72.91,
+      "teks": "Ukuran filenya paling besar 2 MB.",
+      "narasiDari": "[friendly] Ukuran filenya paling besar dua megabait. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/018.mp3"
+    },
+    {
+      "mulai": 73.21,
+      "selesai": 76.93,
+      "teks": "Logo ini juga jadi gambar aplikasi toko di HP pelanggan.",
+      "narasiDari": "[friendly] Logo ini juga jadi gambar aplikasi toko di hapé pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/019.mp3"
+    },
+    {
+      "mulai": 77.23,
+      "selesai": 81.8,
+      "teks": "Khusus logo, gambarnya langsung tersimpan, tidak menunggu Simpan Setelan.",
+      "sorot": "Simpan Setelan",
+      "narasiDari": "[friendly] Khusus logo, gambarnya langsung tersimpan, tidak menunggu Simpan Setelan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/020.mp3"
+    },
+    {
+      "mulai": 82.1,
+      "selesai": 85.53,
+      "teks": "Pelanggan yang sudah install aplikasinya perlu install ulang.",
+      "narasiDari": "[friendly] Pelanggan yang sudah install aplikasinya perlu install ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/021.mp3"
+    },
+    {
+      "mulai": 85.83,
+      "selesai": 89.45,
+      "teks": "Setelah itu, baru logo barunya muncul di HP mereka.",
+      "narasiDari": "[friendly] Setelah itu, baru logo barunya muncul di hapé mereka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/022.mp3"
+    },
+    {
+      "mulai": 89.9,
+      "selesai": 91.86,
+      "teks": "Lanjut ke WhatsApp Admin.",
+      "sorot": "WhatsApp Admin",
+      "narasiDari": "[cheerfully] Lanjut ke WhatsApp Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/023.mp3"
+    },
+    {
+      "mulai": 92.16,
+      "selesai": 95.5,
+      "teks": "Isi nomor yang memang dipakai untuk melayani pelanggan.",
+      "narasiDari": "[warmly] Isi nomor yang memang dipakai untuk melayani pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/024.mp3"
+    },
+    {
+      "mulai": 95.8,
+      "selesai": 99.29,
+      "teks": "Tombol Hubungi Admin di website akan membuka chat ke nomor ini.",
+      "sorot": "Hubungi Admin",
+      "narasiDari": "[friendly] Tombol Hubungi Admin di website akan membuka chat ke nomor ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/025.mp3"
+    },
+    {
+      "mulai": 99.59,
+      "selesai": 103.35,
+      "teks": "Sudah diisi? Klik Coba buka, tulisan kecil di bawah nomornya.",
+      "sorot": "Coba buka",
+      "narasiDari": "[friendly] Sudah diisi? Klik Coba buka, tulisan kecil di bawah nomornya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/026.mp3"
+    },
+    {
+      "mulai": 103.65,
+      "selesai": 107.6,
+      "teks": "Kalau yang terbuka chat ke nomor toko Anda, berarti sudah benar.",
+      "narasiDari": "[friendly] Kalau yang terbuka chat ke nomor toko Anda, berarti sudah benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/027.mp3"
+    },
+    {
+      "mulai": 107.9,
+      "selesai": 111.63,
+      "teks": "Lalu ada saklar Tombol Order via WhatsApp di halaman produk.",
+      "sorot": "Order via WhatsApp",
+      "narasiDari": "[friendly] Lalu ada saklar Tombol Order via WhatsApp di halaman produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/028.mp3"
+    },
+    {
+      "mulai": 111.93,
+      "selesai": 115.18,
+      "teks": "Tombol ini tampil untuk pengunjung yang belum login.",
+      "narasiDari": "[friendly] Tombol ini tampil untuk pengunjung yang belum login. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/029.mp3"
+    },
+    {
+      "mulai": 115.48,
+      "selesai": 119.07,
+      "teks": "Mereka klik tombolnya, dan pesanannya masuk ke chat Anda.",
+      "narasiDari": "[friendly] Mereka klik tombolnya, dan pesanannya masuk ke chat Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/030.mp3"
+    },
+    {
+      "mulai": 119.37,
+      "selesai": 123.11,
+      "teks": "Tapi pesanan dari chat tidak otomatis tercatat di Kelolify.",
+      "narasiDari": "[friendly] Tapi pesanan dari chat tidak otomatis tercatat di Kelolifai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/031.mp3"
+    },
+    {
+      "mulai": 123.41,
+      "selesai": 127.16,
+      "teks": "Jadi Anda perlu mencatatnya sendiri sebagai pesanan manual.",
+      "narasiDari": "[friendly] Jadi Anda perlu mencatatnya sendiri sebagai pesanan manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/032.mp3"
+    },
+    {
+      "mulai": 127.46,
+      "selesai": 131.12,
+      "teks": "Kalau maunya semua pelanggan daftar dulu, matikan saklar ini.",
+      "narasiDari": "[warmly] Kalau maunya semua pelanggan daftar dulu, matikan saklar ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/033.mp3"
+    },
+    {
+      "mulai": 131.57,
+      "selesai": 133.74,
+      "teks": "Berikutnya, Tampil di Google.",
+      "sorot": "Tampil di Google",
+      "narasiDari": "[cheerfully] Berikutnya, Tampil di Google. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/034.mp3"
+    },
+    {
+      "mulai": 134.04,
+      "selesai": 137.96,
+      "teks": "Bagian ini mengatur tulisan toko Anda di hasil pencarian Google.",
+      "narasiDari": "[friendly] Bagian ini mengatur tulisan toko Anda di hasil pencarian Google. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/035.mp3"
+    },
+    {
+      "mulai": 138.26,
+      "selesai": 141.24,
+      "teks": "Di Judul di Google, tulis apa yang Anda jual.",
+      "sorot": "Judul di Google",
+      "narasiDari": "[friendly] Di Judul di Google, tulis apa yang Anda jual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/036.mp3"
+    },
+    {
+      "mulai": 141.54,
+      "selesai": 144.911,
+      "teks": "Misalnya, Grosir Gamis dan Hijab Rumah Naura.",
+      "narasiDari": "[friendly] Misalnya, Grosir Gamis dan Hijab Rumah Naura. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/037.mp3"
+    },
+    {
+      "mulai": 145.211,
+      "selesai": 149.231,
+      "teks": "Usahakan tidak lebih dari 60 huruf, supaya tidak terpotong.",
+      "narasiDari": "[friendly] Usahakan tidak lebih dari enam puluh huruf, supaya tidak terpotong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/038.mp3"
+    },
+    {
+      "mulai": 149.531,
+      "selesai": 153.031,
+      "teks": "Di Deskripsi di Google, ceritakan sedikit tentang toko Anda.",
+      "sorot": "Deskripsi di Google",
+      "narasiDari": "[friendly] Di Deskripsi di Google, ceritakan sedikit tentang toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/039.mp3"
+    },
+    {
+      "mulai": 153.331,
+      "selesai": 157.561,
+      "teks": "Misalnya, gamis harian untuk ibu dan anak, bisa beli grosir.",
+      "narasiDari": "[friendly] Misalnya, gamis harian untuk ibu dan anak, bisa beli grosir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/040.mp3"
+    },
+    {
+      "mulai": 157.861,
+      "selesai": 162.241,
+      "teks": "Batasnya 160 huruf, dan hitungannya terlihat di bawah kotak.",
+      "narasiDari": "[friendly] Batasnya seratus enam puluh huruf, dan hitungannya terlihat di bawah kotak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/041.mp3"
+    },
+    {
+      "mulai": 162.541,
+      "selesai": 166.011,
+      "teks": "Hasilnya bisa langsung dilihat di Perkiraan tampil di Google.",
+      "sorot": "Perkiraan tampil di Google",
+      "narasiDari": "[warmly] Hasilnya bisa langsung dilihat di Perkiraan tampil di Google. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/042.mp3"
+    },
+    {
+      "mulai": 166.311,
+      "selesai": 169.461,
+      "teks": "Kalau dikosongkan, yang dipakai nama toko Anda.",
+      "narasiDari": "[friendly] Kalau dikosongkan, yang dipakai nama toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/043.mp3"
+    },
+    {
+      "mulai": 169.761,
+      "selesai": 173.281,
+      "teks": "Paling bawah ada Kode verifikasi Google Search Console.",
+      "sorot": "Google Search Console",
+      "narasiDari": "[friendly] Paling bawah ada Kode verifikasi Google Search Console. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/044.mp3"
+    },
+    {
+      "mulai": 173.581,
+      "selesai": 177.281,
+      "teks": "Ini untuk membuktikan ke Google bahwa website ini milik Anda.",
+      "narasiDari": "[friendly] Ini untuk membuktikan ke Google bahwa website ini milik Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/045.mp3"
+    },
+    {
+      "mulai": 177.581,
+      "selesai": 180.501,
+      "teks": "Tidak wajib, jadi boleh dilewati dulu.",
+      "narasiDari": "[friendly] Tidak wajib, jadi boleh dilewati dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/046.mp3"
+    },
+    {
+      "mulai": 180.801,
+      "selesai": 183.921,
+      "teks": "Kalau mau memakainya, klik Cara mendapatkan kode.",
+      "sorot": "Cara mendapatkan kode",
+      "narasiDari": "[friendly] Kalau mau memakainya, klik Cara mendapatkan kode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/047.mp3"
+    },
+    {
+      "mulai": 184.221,
+      "selesai": 187.261,
+      "teks": "Langkahnya sudah tertulis di situ, tinggal diikuti.",
+      "narasiDari": "[friendly] Langkahnya sudah tertulis di situ, tinggal diikuti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/048.mp3"
+    },
+    {
+      "mulai": 187.711,
+      "selesai": 192.321,
+      "teks": "Sekarang bagian Pembeli. Yang pertama, Pendaftaran Pelanggan Baru.",
+      "sorot": "Pendaftaran Pelanggan Baru",
+      "narasiDari": "[cheerfully] Sekarang bagian Pembeli. Yang pertama, Pendaftaran Pelanggan Baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/049.mp3"
+    },
+    {
+      "mulai": 192.621,
+      "selesai": 196.931,
+      "teks": "Kalau Akun baru langsung aktif dinyalakan, pendaftar bisa langsung belanja.",
+      "sorot": "Akun baru langsung aktif",
+      "narasiDari": "[friendly] Kalau Akun baru langsung aktif dinyalakan, pendaftar bisa langsung belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/050.mp3"
+    },
+    {
+      "mulai": 197.231,
+      "selesai": 200.211,
+      "teks": "Harga yang mereka dapat adalah harga normal.",
+      "narasiDari": "[warmly] Harga yang mereka dapat adalah harga normal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/051.mp3"
+    },
+    {
+      "mulai": 200.511,
+      "selesai": 204.191,
+      "teks": "Mau harga khusus? Mereka memilih levelnya waktu mendaftar.",
+      "narasiDari": "[friendly] Mau harga khusus? Mereka memilih levelnya waktu mendaftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/052.mp3"
+    },
+    {
+      "mulai": 204.491,
+      "selesai": 207.881,
+      "teks": "Syarat tiap level Anda atur sendiri di Grup Pelanggan.",
+      "sorot": "Grup Pelanggan",
+      "narasiDari": "[friendly] Syarat tiap level Anda atur sendiri di Grup Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/053.mp3"
+    },
+    {
+      "mulai": 208.181,
+      "selesai": 212.631,
+      "teks": "Kalau saklarnya dimatikan, pendaftar baru harus menunggu Anda setujui.",
+      "narasiDari": "[friendly] Kalau saklarnya dimatikan, pendaftar baru harus menunggu Anda setujui. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/054.mp3"
+    },
+    {
+      "mulai": 212.931,
+      "selesai": 215.861,
+      "teks": "Mereka ada di menu Pelanggan, di tab Pending.",
+      "sorot": "Pending",
+      "narasiDari": "[friendly] Mereka ada di menu Pelanggan, di tab Pending. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/055.mp3"
+    },
+    {
+      "mulai": 216.161,
+      "selesai": 219.521,
+      "teks": "Jadi kalau toko Anda untuk umum, nyalakan saja.",
+      "narasiDari": "[friendly] Jadi kalau toko Anda untuk umum, nyalakan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/056.mp3"
+    },
+    {
+      "mulai": 219.821,
+      "selesai": 222.971,
+      "teks": "Kalau hanya untuk mitra yang sudah Anda kenal, matikan.",
+      "narasiDari": "[friendly] Kalau hanya untuk mitra yang sudah Anda kenal, matikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/057.mp3"
+    },
+    {
+      "mulai": 223.421,
+      "selesai": 226.121,
+      "teks": "Di bawahnya ada Pembeli Tanpa Akun.",
+      "sorot": "Pembeli Tanpa Akun",
+      "narasiDari": "[cheerfully] Di bawahnya ada Pembeli Tanpa Akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/058.mp3"
+    },
+    {
+      "mulai": 226.421,
+      "selesai": 229.841,
+      "teks": "Kalau dinyalakan, orang bisa pesan tanpa daftar dulu.",
+      "narasiDari": "[friendly] Kalau dinyalakan, orang bisa pesan tanpa daftar dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/059.mp3"
+    },
+    {
+      "mulai": 230.141,
+      "selesai": 233.841,
+      "teks": "Pesanannya masuk ke Kelolify dan menunggu Anda konfirmasi.",
+      "narasiDari": "[warmly] Pesanannya masuk ke Kelolifai dan menunggu Anda konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/060.mp3"
+    },
+    {
+      "mulai": 234.141,
+      "selesai": 237.411,
+      "teks": "Ini beda dengan Order via WhatsApp yang masuknya ke chat.",
+      "sorot": "Order via WhatsApp",
+      "narasiDari": "[friendly] Ini beda dengan Order via WhatsApp yang masuknya ke chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/061.mp3"
+    },
+    {
+      "mulai": 237.711,
+      "selesai": 241.401,
+      "teks": "Untuk memakainya, cek ongkir otomatis harus aktif dulu.",
+      "narasiDari": "[friendly] Untuk memakainya, cek ongkir otomatis harus aktif dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/062.mp3"
+    },
+    {
+      "mulai": 241.701,
+      "selesai": 244.641,
+      "teks": "Cara mengaktifkannya ada di Pengaturan Ekspedisi.",
+      "sorot": "Pengaturan Ekspedisi",
+      "narasiDari": "[friendly] Cara mengaktifkannya ada di Pengaturan Ekspedisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/063.mp3"
+    },
+    {
+      "mulai": 244.941,
+      "selesai": 249.161,
+      "teks": "Setelah dinyalakan, muncul pilihan Boleh pesan produk PO.",
+      "sorot": "Boleh pesan produk PO",
+      "narasiDari": "[friendly] Setelah dinyalakan, muncul pilihan Boleh pesan produk p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/064.mp3"
+    },
+    {
+      "mulai": 249.461,
+      "selesai": 253.731,
+      "teks": "Kalau ini ikut dinyalakan, mereka bayar penuh di awal, bukan DP.",
+      "narasiDari": "[friendly] Kalau ini ikut dinyalakan, mereka bayar penuh di awal, bukan dé-pé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/065.mp3"
+    },
+    {
+      "mulai": 254.181,
+      "selesai": 256.561,
+      "teks": "Masuk ke bagian Keep & Tagihan.",
+      "sorot": "Keep & Tagihan",
+      "narasiDari": "[cheerfully] Masuk ke bagian Kip dan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/066.mp3"
+    },
+    {
+      "mulai": 256.861,
+      "selesai": 260.101,
+      "teks": "Pernah ada yang keep barang, tapi tidak jadi bayar?",
+      "narasiDari": "[friendly] Pernah ada yang kip barang, tapi tidak jadi bayar? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/067.mp3"
+    },
+    {
+      "mulai": 260.401,
+      "selesai": 264.281,
+      "teks": "Barangnya tertahan, padahal ada orang lain yang mau beli.",
+      "narasiDari": "[friendly] Barangnya tertahan, padahal ada orang lain yang mau beli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/068.mp3"
+    },
+    {
+      "mulai": 264.581,
+      "selesai": 267.451,
+      "teks": "Batas Keep Ready Stock gunanya untuk itu.",
+      "sorot": "Batas Keep Ready Stock",
+      "narasiDari": "[warmly] Batas Kip redi stok gunanya untuk itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/069.mp3"
+    },
+    {
+      "mulai": 267.751,
+      "selesai": 270.921,
+      "teks": "Nyalakan Hangus otomatis, lalu pilih Lama keep.",
+      "sorot": "Hangus otomatis",
+      "narasiDari": "[friendly] Nyalakan Hangus otomatis, lalu pilih Lama kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/070.mp3"
+    },
+    {
+      "mulai": 271.221,
+      "selesai": 274.411,
+      "teks": "Pilihannya dari 1 hari sampai 60 hari.",
+      "narasiDari": "[friendly] Pilihannya dari satu hari sampai enam puluh hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/071.mp3"
+    },
+    {
+      "mulai": 274.711,
+      "selesai": 277.001,
+      "teks": "Misalnya Anda pilih 3 hari.",
+      "narasiDari": "[friendly] Misalnya Anda pilih tiga hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/072.mp3"
+    },
+    {
+      "mulai": 277.301,
+      "selesai": 281.031,
+      "teks": "Keep yang belum dibayar sampai lewat 3 hari akan hangus sendiri.",
+      "narasiDari": "[friendly] Kip yang belum dibayar sampai lewat tiga hari akan hangus sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/073.mp3"
+    },
+    {
+      "mulai": 281.331,
+      "selesai": 283.611,
+      "teks": "Barangnya lalu bisa dibeli orang lain.",
+      "narasiDari": "[friendly] Barangnya lalu bisa dibeli orang lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/074.mp3"
+    },
+    {
+      "mulai": 283.911,
+      "selesai": 287.431,
+      "teks": "Aturan ini hanya untuk ready stock, bukan barang PO.",
+      "narasiDari": "[friendly] Aturan ini hanya untuk redi stok, bukan barang p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/075.mp3"
+    },
+    {
+      "mulai": 287.731,
+      "selesai": 290.901,
+      "teks": "Dan berlaku untuk keep baru, bukan yang sudah berjalan.",
+      "narasiDari": "[friendly] Dan berlaku untuk kip baru, bukan yang sudah berjalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/076.mp3"
+    },
+    {
+      "mulai": 291.351,
+      "selesai": 294.041,
+      "teks": "Pasangannya, Tempo Bayar Tagihan.",
+      "sorot": "Tempo Bayar Tagihan",
+      "narasiDari": "[cheerfully] Pasangannya, Témpo Bayar Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/077.mp3"
+    },
+    {
+      "mulai": 294.341,
+      "selesai": 298.371,
+      "teks": "Kalau tadi untuk keep, yang ini untuk tagihan yang sudah dibuat.",
+      "narasiDari": "[warmly] Kalau tadi untuk kip, yang ini untuk tagihan yang sudah dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/078.mp3"
+    },
+    {
+      "mulai": 298.671,
+      "selesai": 302.651,
+      "teks": "Nyalakan Batalkan otomatis, lalu pilih Lama tempo.",
+      "sorot": "Batalkan otomatis",
+      "narasiDari": "[friendly] Nyalakan Batalkan otomatis, lalu pilih Lama témpo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/079.mp3"
+    },
+    {
+      "mulai": 302.951,
+      "selesai": 307.611,
+      "teks": "Awalnya 3 hari, dan bisa diganti dari 1 sampai 14 hari.",
+      "narasiDari": "[friendly] Awalnya tiga hari, dan bisa diganti dari satu sampai empat belas hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/080.mp3"
+    },
+    {
+      "mulai": 307.911,
+      "selesai": 312.221,
+      "teks": "Lewat tempo dan belum dibayar sama sekali? Tagihannya batal sendiri.",
+      "narasiDari": "[friendly] Lewat témpo dan belum dibayar sama sekali? Tagihannya batal sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/081.mp3"
+    },
+    {
+      "mulai": 312.521,
+      "selesai": 316.751,
+      "teks": "Keep ready stock di dalamnya ikut hangus, kalau Hangus otomatis aktif.",
+      "sorot": "Hangus otomatis",
+      "narasiDari": "[friendly] Kip redi stok di dalamnya ikut hangus, kalau Hangus otomatis aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/082.mp3"
+    },
+    {
+      "mulai": 317.051,
+      "selesai": 320.821,
+      "teks": "Barang PO tidak hilang, tapi kembali ke keep pelanggan.",
+      "narasiDari": "[friendly] Barang p.o. tidak hilang, tapi kembali ke \"kip\" pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/083.mp3"
+    },
+    {
+      "mulai": 321.121,
+      "selesai": 324.341,
+      "teks": "Tagihan yang sudah dibayar sebagian tidak ikut batal.",
+      "narasiDari": "[friendly] Tagihan yang sudah dibayar sebagian tidak ikut batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/084.mp3"
+    },
+    {
+      "mulai": 324.641,
+      "selesai": 327.951,
+      "teks": "Tagihan PO yang barangnya belum ready juga aman.",
+      "narasiDari": "[friendly] Tagihan p.o. yang barangnya belum ready juga aman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/085.mp3"
+    },
+    {
+      "mulai": 328.251,
+      "selesai": 332.371,
+      "teks": "Kalau saklarnya dimatikan, tagihan tidak pernah batal sendiri.",
+      "narasiDari": "[warmly] Kalau saklarnya dimatikan, tagihan tidak pernah batal sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/086.mp3"
+    },
+    {
+      "mulai": 332.671,
+      "selesai": 336.631,
+      "teks": "Barangnya tertahan terus sampai dibayar atau Anda batalkan.",
+      "narasiDari": "[warmly] Barangnya tertahan terus sampai dibayar atau Anda batalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/087.mp3"
+    },
+    {
+      "mulai": 337.081,
+      "selesai": 339.661,
+      "teks": "Sekarang Tagihan Tanpa ACC.",
+      "sorot": "Tagihan Tanpa ACC",
+      "narasiDari": "[cheerfully] Sekarang Tagihan Tanpa a.c.c. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/088.mp3"
+    },
+    {
+      "mulai": 339.961,
+      "selesai": 344.101,
+      "teks": "Biasanya tagihan yang diajukan pelanggan menunggu ACC dari Anda.",
+      "narasiDari": "[friendly] Biasanya tagihan yang diajukan pelanggan menunggu a.c.c. dari Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/089.mp3"
+    },
+    {
+      "mulai": 344.401,
+      "selesai": 348.161,
+      "teks": "Kalau Terbitkan otomatis dinyalakan, pelanggan bisa langsung bayar.",
+      "sorot": "Terbitkan otomatis",
+      "narasiDari": "[friendly] Kalau Terbitkan otomatis dinyalakan, pelanggan bisa langsung bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/090.mp3"
+    },
+    {
+      "mulai": 348.461,
+      "selesai": 352.271,
+      "teks": "Cocok kalau pesanannya banyak dan harganya sudah pasti.",
+      "narasiDari": "[friendly] Cocok kalau pesanannya banyak dan harganya sudah pasti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/091.mp3"
+    },
+    {
+      "mulai": 352.571,
+      "selesai": 356.561,
+      "teks": "Barang yang harganya menyusul tetap masuk Perlu ACC.",
+      "sorot": "Perlu ACC",
+      "narasiDari": "[friendly] Barang yang harganya menyusul tetap masuk Perlu a.c.c. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/092.mp3"
+    },
+    {
+      "mulai": 356.861,
+      "selesai": 360.761,
+      "teks": "Begitu juga Tagihan + Kirim yang ongkirnya belum terhitung.",
+      "sorot": "Tagihan + Kirim",
+      "narasiDari": "[friendly] Begitu juga Tagihan plus Kirim yang ongkirnya belum terhitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/093.mp3"
+    },
+    {
+      "mulai": 361.061,
+      "selesai": 364.701,
+      "teks": "Satu hal lagi, tagihan yang sudah dibayar tidak bisa diedit.",
+      "narasiDari": "[friendly] Satu hal lagi, tagihan yang sudah dibayar tidak bisa diedit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/094.mp3"
+    },
+    {
+      "mulai": 365.001,
+      "selesai": 368.961,
+      "teks": "Jadi kalau mau memberi diskon, tambahkan sebelum pelanggan bayar.",
+      "narasiDari": "[friendly] Jadi kalau mau memberi diskon, tambahkan sebelum pelanggan bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/095.mp3"
+    },
+    {
+      "mulai": 369.261,
+      "selesai": 372.951,
+      "teks": "Di bawahnya, Mode Tagihan mengatur cara barang ditagih.",
+      "sorot": "Mode Tagihan",
+      "narasiDari": "[warmly] Di bawahnya, Mode Tagihan mengatur cara barang ditagih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/096.mp3"
+    },
+    {
+      "mulai": 373.251,
+      "selesai": 376.931,
+      "teks": "Dua mode berarti pelanggan memilih sendiri setiap kali.",
+      "sorot": "Dua mode",
+      "narasiDari": "[friendly] Dua mode berarti pelanggan memilih sendiri setiap kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/097.mp3"
+    },
+    {
+      "mulai": 377.231,
+      "selesai": 380.421,
+      "teks": "Mau sekalian dikirim, atau bayar barangnya dulu.",
+      "narasiDari": "[friendly] Mau sekalian dikirim, atau bayar barangnya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/098.mp3"
+    },
+    {
+      "mulai": 380.721,
+      "selesai": 384.681,
+      "teks": "Hanya Tagihan + Kirim, ongkirnya langsung masuk di tagihan.",
+      "sorot": "Hanya Tagihan + Kirim",
+      "narasiDari": "[friendly] Hanya Tagihan plus Kirim, ongkirnya langsung masuk di tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/099.mp3"
+    },
+    {
+      "mulai": 384.981,
+      "selesai": 388.251,
+      "teks": "Setelah lunas, paketnya otomatis masuk Siap Packing.",
+      "sorot": "Siap Packing",
+      "narasiDari": "[friendly] Setelah lunas, paketnya otomatis masuk Siap Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/100.mp3"
+    },
+    {
+      "mulai": 388.551,
+      "selesai": 391.811,
+      "teks": "Hanya Tagihan Saja, yang dibayar barangnya dulu.",
+      "sorot": "Hanya Tagihan Saja",
+      "narasiDari": "[friendly] Hanya Tagihan Saja, yang dibayar barangnya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/101.mp3"
+    },
+    {
+      "mulai": 392.111,
+      "selesai": 396.632,
+      "teks": "Kirimnya nanti lewat Request Kirim, cocok untuk yang suka mengumpulkan barang.",
+      "sorot": "Request Kirim",
+      "narasiDari": "[friendly] Kirimnya nanti lewat Request Kirim, cocok untuk yang suka mengumpulkan barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/102.mp3"
+    },
+    {
+      "mulai": 396.932,
+      "selesai": 399.842,
+      "teks": "Kalau belum yakin, biarkan di Dua mode saja.",
+      "sorot": "Dua mode",
+      "narasiDari": "[friendly] Kalau belum yakin, biarkan di Dua mode saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/103.mp3"
+    },
+    {
+      "mulai": 400.292,
+      "selesai": 404.172,
+      "teks": "Terakhir di bagian ini, Biaya Dropship/Packing.",
+      "sorot": "Biaya Dropship/Packing",
+      "narasiDari": "[cheerfully] Terakhir di bagian ini, Biaya Dropship atau Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/104.mp3"
+    },
+    {
+      "mulai": 404.472,
+      "selesai": 408.112,
+      "teks": "Pakai ini kalau Anda mengenakan biaya untuk kiriman dropship.",
+      "narasiDari": "[warmly] Pakai ini kalau Anda mengenakan biaya untuk kiriman dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/105.mp3"
+    },
+    {
+      "mulai": 408.412,
+      "selesai": 411.852,
+      "teks": "Nyalakan saklarnya, lalu isi Nominal per kiriman.",
+      "sorot": "Nominal per kiriman",
+      "narasiDari": "[friendly] Nyalakan saklarnya, lalu isi Nominal per kiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/106.mp3"
+    },
+    {
+      "mulai": 412.152,
+      "selesai": 415.552,
+      "teks": "Misalnya 2 ribu rupiah untuk plastik dan lakban.",
+      "narasiDari": "[friendly] Misalnya dua ribu rupiah untuk plastik dan lakban. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/107.mp3"
+    },
+    {
+      "mulai": 415.852,
+      "selesai": 419.282,
+      "teks": "Biayanya otomatis masuk ke tagihan ongkir kiriman dropship.",
+      "narasiDari": "[friendly] Biayanya otomatis masuk ke tagihan ongkir kiriman dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/108.mp3"
+    },
+    {
+      "mulai": 419.582,
+      "selesai": 421.862,
+      "teks": "Kiriman biasa tidak kena biaya ini.",
+      "narasiDari": "[friendly] Kiriman biasa tidak kena biaya ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/109.mp3"
+    },
+    {
+      "mulai": 422.162,
+      "selesai": 425.692,
+      "teks": "Tidak ada biaya tambahan? Saklarnya tidak perlu dinyalakan.",
+      "narasiDari": "[friendly] Tidak ada biaya tambahan? Saklarnya tidak perlu dinyalakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/110.mp3"
+    },
+    {
+      "mulai": 426.142,
+      "selesai": 429.972,
+      "teks": "Berikutnya, bagian untuk mitra yang ikut menjual barang Anda.",
+      "narasiDari": "[cheerfully] Berikutnya, bagian untuk mitra yang ikut menjual barang Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/111.mp3"
+    },
+    {
+      "mulai": 430.272,
+      "selesai": 434.152,
+      "teks": "Katalog Pelanggan memberi tiap pelanggan aktif link katalog sendiri.",
+      "sorot": "Katalog Pelanggan",
+      "narasiDari": "[warmly] Katalog Pelanggan memberi tiap pelanggan aktif link katalog sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/112.mp3"
+    },
+    {
+      "mulai": 434.452,
+      "selesai": 438.722,
+      "teks": "Pembeli mereka pesan dari katalog itu, dan chat-nya masuk ke mereka.",
+      "narasiDari": "[friendly] Pembeli mereka pesan dari katalog itu, dan chat-nya masuk ke mereka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/113.mp3"
+    },
+    {
+      "mulai": 439.022,
+      "selesai": 443.772,
+      "teks": "Harga yang tampil hanya harga normal, jadi harga mitra tidak kelihatan.",
+      "narasiDari": "[warmly] Harga yang tampil hanya harga normal, jadi harga mitra tidak kelihatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/114.mp3"
+    },
+    {
+      "mulai": 444.072,
+      "selesai": 447.922,
+      "teks": "Kalau saklarnya dimatikan, semua link katalog tidak bisa dibuka.",
+      "narasiDari": "[friendly] Kalau saklarnya dimatikan, semua link katalog tidak bisa dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/115.mp3"
+    },
+    {
+      "mulai": 448.222,
+      "selesai": 450.682,
+      "teks": "Lalu ada Direktori Mitra Terdekat.",
+      "sorot": "Direktori Mitra Terdekat",
+      "narasiDari": "[friendly] Lalu ada Direktori Mitra Terdekat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/116.mp3"
+    },
+    {
+      "mulai": 450.982,
+      "selesai": 455.162,
+      "teks": "Pengunjung memilih kecamatannya, lalu muncul mitra yang paling dekat.",
+      "narasiDari": "[friendly] Pengunjung memilih kecamatannya, lalu muncul mitra yang paling dekat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/117.mp3"
+    },
+    {
+      "mulai": 455.462,
+      "selesai": 459.072,
+      "teks": "Yang tampil hanya mitra aktif yang sudah mengisi Alamat Utama.",
+      "sorot": "Alamat Utama",
+      "narasiDari": "[friendly] Yang tampil hanya mitra aktif yang sudah mengisi Alamat Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/118.mp3"
+    },
+    {
+      "mulai": 459.372,
+      "selesai": 462.613,
+      "teks": "Alamat jalan dan nomor WhatsApp-nya tidak diperlihatkan.",
+      "narasiDari": "[friendly] Alamat jalan dan nomor WhatsApp-nya tidak diperlihatkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/119.mp3"
+    },
+    {
+      "mulai": 462.913,
+      "selesai": 466.293,
+      "teks": "Tombol Mitra Terdekat juga bisa dipasang di halaman produk.",
+      "sorot": "Mitra Terdekat",
+      "narasiDari": "[friendly] Tombol Mitra Terdekat juga bisa dipasang di halaman produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/120.mp3"
+    },
+    {
+      "mulai": 466.593,
+      "selesai": 470.483,
+      "teks": "Catat statistik menghitung berapa kali mitra dilihat dan diklik.",
+      "sorot": "Catat statistik",
+      "narasiDari": "[friendly] Catat statistik menghitung berapa kali mitra dilihat dan diklik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/121.mp3"
+    },
+    {
+      "mulai": 470.783,
+      "selesai": 474.023,
+      "teks": "Belum punya mitra? Halaman ini boleh dimatikan dulu.",
+      "narasiDari": "[friendly] Belum punya mitra? Halaman ini boleh dimatikan dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/122.mp3"
+    },
+    {
+      "mulai": 474.473,
+      "selesai": 477.333,
+      "teks": "Punya mitra yang jualan di Shopee atau TikTok Shop?",
+      "narasiDari": "[cheerfully] Punya mitra yang jualan di Shopee atau TikTok Shop? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/123.mp3"
+    },
+    {
+      "mulai": 477.633,
+      "selesai": 481.093,
+      "teks": "Aktifkan Dropship Shopee, atau Dropship TikTok Shop.",
+      "sorot": "Dropship Shopee",
+      "narasiDari": "[friendly] Aktifkan Dropship Shopee, atau Dropship TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/124.mp3"
+    },
+    {
+      "mulai": 481.393,
+      "selesai": 484.873,
+      "teks": "Mitra bisa mengunduh produk ready stock Anda sebagai satu file.",
+      "narasiDari": "[friendly] Mitra bisa mengunduh produk redi stok Anda sebagai satu file. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/125.mp3"
+    },
+    {
+      "mulai": 485.173,
+      "selesai": 488.173,
+      "teks": "File itu tinggal mereka unggah ke toko mereka sendiri.",
+      "narasiDari": "[friendly] File itu tinggal mereka unggah ke toko mereka sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/126.mp3"
+    },
+    {
+      "mulai": 488.473,
+      "selesai": 492.633,
+      "teks": "Hanya anggota Grup Pelanggan artinya khusus pelanggan yang punya level.",
+      "sorot": "Hanya anggota Grup Pelanggan",
+      "narasiDari": "[friendly] Hanya anggota Grup Pelanggan artinya khusus pelanggan yang punya level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/127.mp3"
+    },
+    {
+      "mulai": 492.933,
+      "selesai": 496.183,
+      "teks": "Cadangan stok mengurangi jumlah stok yang tertulis di file.",
+      "sorot": "Cadangan stok",
+      "narasiDari": "[friendly] Cadangan stok mengurangi jumlah stok yang tertulis di file. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/128.mp3"
+    },
+    {
+      "mulai": 496.483,
+      "selesai": 501.023,
+      "teks": "Misalnya diisi 2. Stok 10 pcs jadi tertulis 8.",
+      "narasiDari": "[friendly] Misalnya diisi dua. Stok sepuluh pis jadi tertulis delapan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/129.mp3"
+    },
+    {
+      "mulai": 501.323,
+      "selesai": 505.483,
+      "teks": "Jadi kalau barang tinggal sedikit, mitra tidak kelebihan jual.",
+      "narasiDari": "[friendly] Jadi kalau barang tinggal sedikit, mitra tidak kelebihan jual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/130.mp3"
+    },
+    {
+      "mulai": 505.783,
+      "selesai": 509.883,
+      "teks": "Markup minimum menjaga supaya mitra tidak menjual terlalu murah.",
+      "sorot": "Markup minimum",
+      "narasiDari": "[friendly] Markup minimum menjaga supaya mitra tidak menjual terlalu murah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/131.mp3"
+    },
+    {
+      "mulai": 510.183,
+      "selesai": 512.603,
+      "teks": "Misalnya diisi 10 persen.",
+      "narasiDari": "[warmly] Misalnya diisi sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/132.mp3"
+    },
+    {
+      "mulai": 512.903,
+      "selesai": 517.133,
+      "teks": "Berarti mereka menjual paling murah 10 persen di atas harga normal.",
+      "narasiDari": "[friendly] Berarti mereka menjual paling murah sepuluh persen di atas harga normal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/133.mp3"
+    },
+    {
+      "mulai": 517.433,
+      "selesai": 521.323,
+      "teks": "Yang terakhir di bagian ini, Produk Boleh Disalin Toko Lain.",
+      "sorot": "Produk Boleh Disalin Toko Lain",
+      "narasiDari": "[friendly] Yang terakhir di bagian ini, Produk Boleh Disalin Toko Lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/134.mp3"
+    },
+    {
+      "mulai": 521.623,
+      "selesai": 524.994,
+      "teks": "Mitra yang punya toko di Kelolify bisa menyalin produk Anda.",
+      "narasiDari": "[friendly] Mitra yang punya toko di Kelolifai bisa menyalin produk Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/135.mp3"
+    },
+    {
+      "mulai": 525.294,
+      "selesai": 531.024,
+      "teks": "Yang ikut hanya nama, foto, deskripsi, variasi, berat, dan harga normal.",
+      "narasiDari": "[friendly] Yang ikut hanya nama, foto, deskripsi, variasi, berat, dan harga normal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/136.mp3"
+    },
+    {
+      "mulai": 531.324,
+      "selesai": 535.244,
+      "teks": "HPP, diskon, dan stok Anda tidak ikut tersalin.",
+      "narasiDari": "[friendly] H.p.p., diskon, dan stok Anda tidak ikut tersalin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/137.mp3"
+    },
+    {
+      "mulai": 535.544,
+      "selesai": 538.424,
+      "teks": "Tidak mau produknya disalin? Matikan saja.",
+      "narasiDari": "[friendly] Tidak mau produknya disalin? Matikan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/138.mp3"
+    },
+    {
+      "mulai": 538.874,
+      "selesai": 541.504,
+      "teks": "Bagian kelima, Produk & Stok.",
+      "sorot": "Produk & Stok",
+      "narasiDari": "[cheerfully] Bagian kelima, Produk dan Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/139.mp3"
+    },
+    {
+      "mulai": 541.804,
+      "selesai": 545.724,
+      "teks": "Kadang barang PO sudah datang, tapi pemesannya batal.",
+      "narasiDari": "[friendly] Kadang barang p.o. sudah datang, tapi pemesannya batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/140.mp3"
+    },
+    {
+      "mulai": 546.024,
+      "selesai": 550.134,
+      "teks": "Sisa PO Otomatis Jadi Ready Stok mengurus barang seperti ini.",
+      "sorot": "Sisa PO Otomatis Jadi Ready Stok",
+      "narasiDari": "[warmly] Sisa p.o. otomatis jadi redi stok mengurus barang seperti ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/141.mp3"
+    },
+    {
+      "mulai": 550.434,
+      "selesai": 554.714,
+      "teks": "Kalau dinyalakan, barangnya langsung masuk ready stock dan bisa dijual.",
+      "narasiDari": "[friendly] Kalau dinyalakan, barangnya langsung masuk redi stok dan bisa dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/142.mp3"
+    },
+    {
+      "mulai": 555.014,
+      "selesai": 559.324,
+      "teks": "Kalau dimatikan, barangnya menunggu Anda pindahkan dari Detail Produksi.",
+      "sorot": "Detail Produksi",
+      "narasiDari": "[friendly] Kalau dimatikan, barangnya menunggu Anda pindahkan dari Detail Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/143.mp3"
+    },
+    {
+      "mulai": 559.624,
+      "selesai": 564.044,
+      "teks": "Lalu ada Hapus Foto Produk Lama, supaya penyimpanan toko tidak penuh.",
+      "sorot": "Hapus Foto Produk Lama",
+      "narasiDari": "[friendly] Lalu ada Hapus Foto Produk Lama, supaya penyimpanan toko tidak penuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/144.mp3"
+    },
+    {
+      "mulai": 564.344,
+      "selesai": 567.504,
+      "teks": "Yang dihapus hanya foto produk yang sudah tidak dijual.",
+      "narasiDari": "[friendly] Yang dihapus hanya foto produk yang sudah tidak dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/145.mp3"
+    },
+    {
+      "mulai": 567.804,
+      "selesai": 572.454,
+      "teks": "Waktunya bisa dipilih, dari 30 sampai 365 hari.",
+      "narasiDari": "[friendly] Waktunya bisa dipilih, dari tiga puluh sampai tiga ratus enam puluh lima hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/146.mp3"
+    },
+    {
+      "mulai": 572.754,
+      "selesai": 576.504,
+      "teks": "Hati-hati, foto yang sudah terhapus tidak bisa dikembalikan.",
+      "narasiDari": "[friendly] Hati-hati, foto yang sudah terhapus tidak bisa dikembalikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/147.mp3"
+    },
+    {
+      "mulai": 576.804,
+      "selesai": 580.924,
+      "teks": "Kalau fotonya masih mau dipakai, simpan dulu di HP atau laptop.",
+      "narasiDari": "[friendly] Kalau fotonya masih mau dipakai, simpan dulu di hapé atau laptop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/148.mp3"
+    },
+    {
+      "mulai": 581.224,
+      "selesai": 583.934,
+      "teks": "Riwayat pesanan dan tagihannya tetap ada.",
+      "narasiDari": "[friendly] Riwayat pesanan dan tagihannya tetap ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/149.mp3"
+    },
+    {
+      "mulai": 584.234,
+      "selesai": 587.094,
+      "teks": "Tombol merah Hapus Sekarang tidak wajib diklik.",
+      "sorot": "Hapus Sekarang",
+      "narasiDari": "[warmly] Tombol merah Hapus Sekarang tidak wajib diklik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/150.mp3"
+    },
+    {
+      "mulai": 587.394,
+      "selesai": 590.124,
+      "teks": "Biarkan sistem yang menghapus sesuai waktunya.",
+      "narasiDari": "[friendly] Biarkan sistem yang menghapus sesuai waktunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/151.mp3"
+    },
+    {
+      "mulai": 590.574,
+      "selesai": 594.014,
+      "teks": "Semua sudah diatur? Klik Simpan Setelan di paling bawah.",
+      "sorot": "Simpan Setelan",
+      "narasiDari": "[cheerfully] Semua sudah diatur? Klik Simpan Setelan di paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/152.mp3"
+    },
+    {
+      "mulai": 594.314,
+      "selesai": 597.464,
+      "teks": "Tunggu sampai muncul tulisan Setelan tersimpan.",
+      "sorot": "Setelan tersimpan",
+      "narasiDari": "[friendly] Tunggu sampai muncul tulisan Setelan tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/153.mp3"
+    },
+    {
+      "mulai": 597.764,
+      "selesai": 601.464,
+      "teks": "Kalau halamannya ditutup sebelum disimpan, perubahannya hilang.",
+      "narasiDari": "[friendly] Kalau halamannya ditutup sebelum disimpan, perubahannya hilang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/154.mp3"
+    },
+    {
+      "mulai": 601.764,
+      "selesai": 605.174,
+      "teks": "Setelah itu, buka toko Anda dan cek hasilnya.",
+      "narasiDari": "[friendly] Setelah itu, buka toko Anda dan cek hasilnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/155.mp3"
+    },
+    {
+      "mulai": 605.474,
+      "selesai": 609.424,
+      "teks": "Pastikan nama, logo, dan tombol WhatsApp-nya sudah benar.",
+      "narasiDari": "[friendly] Pastikan nama, logo, dan tombol WhatsApp-nya sudah benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/156.mp3"
+    },
+    {
+      "mulai": 609.724,
+      "selesai": 612.424,
+      "teks": "Bingung mulai dari mana? Isi tiga ini dulu.",
+      "narasiDari": "[friendly] Bingung mulai dari mana? Isi tiga ini dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/157.mp3"
+    },
+    {
+      "mulai": 612.724,
+      "selesai": 616.084,
+      "teks": "Nama toko, logo, dan nomor WhatsApp admin.",
+      "narasiDari": "[friendly] Nama toko, logo, dan nomor WhatsApp admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/158.mp3"
+    },
+    {
+      "mulai": 616.384,
+      "selesai": 621.014,
+      "teks": "Aturan lainnya sudah terisi dari awal, dan bisa diganti kapan saja.",
+      "narasiDari": "[cheerfully] Aturan lainnya sudah terisi dari awal, dan bisa diganti kapan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/159.mp3"
+    },
+    {
+      "mulai": 621.314,
+      "selesai": 624.784,
+      "teks": "Itu tadi isi Pengaturan Website. Selamat bekerja!",
+      "sorot": "Pengaturan Website",
+      "narasiDari": "[cheerfully] Itu tadi isi Pengaturan Website. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A11-pengaturan-website/160.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Isi dulu nama, logo, dan nomor WhatsApp",
+    "Pilih pendaftar langsung aktif atau disetujui",
+    "Atur batas keep dan tempo bayar tagihan",
+    "Aktifkan fitur mitra kalau diperlukan",
+    "Selesai mengatur, klik Simpan Setelan"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Isi Pengaturan Website dibahas satu per satu, dari nama toko sampai batas keep dan tempo tagihan.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
