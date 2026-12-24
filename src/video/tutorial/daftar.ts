@@ -24,6 +24,7 @@ import epA05 from "../../../naskah/tutorial/A05-buat-produk-preorder.json";
 import epA06 from "../../../naskah/tutorial/A06-buat-produk-tabel-laptop.json";
 import epA07 from "../../../naskah/tutorial/A07-halaman-preorder.json";
 import epA08 from "../../../naskah/tutorial/A08-halaman-keep.json";
+import epA09 from "../../../naskah/tutorial/A09-halaman-tagihan.json";
 import epA10 from "../../../naskah/tutorial/A10-halaman-saldo.json";
 import epA11 from "../../../naskah/tutorial/A11-pengaturan-website.json";
 import epA12 from "../../../naskah/tutorial/A12-tambah-dan-kelola-pelanggan.json";
@@ -32,4 +33,4 @@ import epA14 from "../../../naskah/tutorial/A14-grup-pelanggan.json";
 import epA15 from "../../../naskah/tutorial/A15-manajemen-admin.json";
 import type { DataEpisode } from "./episode";
 
-export const EPISODE: DataEpisode[] = [contoh as DataEpisode, ep01 as DataEpisode, ep02 as DataEpisode, ep03 as DataEpisode, ep04 as DataEpisode, ep05 as DataEpisode, ep06 as DataEpisode, ep07 as DataEpisode, ep08 as DataEpisode, ep09 as DataEpisode, ep10 as DataEpisode, ep11 as DataEpisode, ep12 as DataEpisode, ep13 as DataEpisode, epA01 as DataEpisode, epA02 as DataEpisode, epA03 as DataEpisode, epA04 as DataEpisode, epA05 as DataEpisode, epA06 as DataEpisode, epA07 as DataEpisode, epA08 as DataEpisode, epA10 as DataEpisode, epA11 as DataEpisode, epA12 as DataEpisode, epA13 as DataEpisode, epA14 as DataEpisode, epA15 as DataEpisode];
+export const EPISODE: DataEpisode[] = [contoh as DataEpisode, ep01 as DataEpisode, ep02 as DataEpisode, ep03 as DataEpisode, ep04 as DataEpisode, ep05 as DataEpisode, ep06 as DataEpisode, ep07 as DataEpisode, ep08 as DataEpisode, ep09 as DataEpisode, ep10 as DataEpisode, ep11 as DataEpisode, ep12 as DataEpisode, ep13 as DataEpisode, epA01 as DataEpisode, epA02 as DataEpisode, epA03 as DataEpisode, epA04 as DataEpisode, epA05 as DataEpisode, epA06 as DataEpisode, epA07 as DataEpisode, epA08 as DataEpisode, epA09 as DataEpisode, epA10 as DataEpisode, epA11 as DataEpisode, epA12 as DataEpisode, epA13 as DataEpisode, epA14 as DataEpisode, epA15 as DataEpisode];
