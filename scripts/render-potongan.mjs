@@ -5,6 +5,7 @@
  *   node scripts/render-potongan.mjs <id> --pratinjau              # semua potongan yang belum ada → out/pratinjau/<id>-pratinjau.mp4
  *   node scripts/render-potongan.mjs <id> --pratinjau --daftar     # hanya cetak nomor, waktu, bingkai awal, dan isi tiap potongan
  *   node scripts/render-potongan.mjs <id> --pratinjau --ulang 3,14 # render ulang potongan itu saja (atau: --ulang layar | analogi | semua)
+ *   … --cache-video 300                                            # batas memori bingkai rekaman (MB), untuk PC yang memorinya sempit
  *   … --serentak 3                                                 # jumlah tab render (bawaan: jumlah inti, di PC paling banyak 8)
  *
  * Potongan = bagian analogi/layar (episode bergantian) atau satu langkah (episode biasa). Gambarnya dirender tanpa suara, suaranya
@@ -24,7 +25,7 @@ const [id, ...arg] = process.argv.slice(2);
 const ada = (n) => arg.includes(`--${n}`);
 const isi = (n) => (ada(n) ? arg[arg.indexOf(`--${n}`) + 1] : undefined);
 if (!id) {
-  console.error("Pakai: node scripts/render-potongan.mjs <id episode> [--pratinjau] [--daftar] [--ulang 3,14|layar|analogi|semua] [--serentak 3]");
+  console.error("Pakai: node scripts/render-potongan.mjs <id episode> [--pratinjau] [--daftar] [--ulang 3,14|layar|analogi|semua] [--serentak 3] [--cache-video 300]");
   process.exit(1);
 }
 const FPS = 60, JUDUL = 3; // TAKARAN.judul (src/video/tutorial/episode.ts)
@@ -34,6 +35,7 @@ const ep = JSON.parse(readFileSync(`naskah/tutorial/${id}.json`, "utf8"));
 const windows = process.platform === "win32";
 const chromiumOptions = windows ? { gl: "angle" } : {};
 const serentak = Number(isi("serentak") ?? (windows ? Math.min(8, cpus().length) : cpus().length));
+const cacheVideo = Number(isi("cache-video") ?? 0); // MB; 0 = bawaan Remotion (sebagian dari RAM)
 const kerja = resolve(`out/.render/${id}-${pratinjau ? "pratinjau" : "penuh"}`);
 const keluar = resolve(pratinjau ? `out/pratinjau/${id}-pratinjau.mp4` : `out/${ep.seri === "admin" ? "tutorial-admin" : "tutorial"}/${id}/${id}.mp4`);
 
@@ -137,7 +139,8 @@ await siapkan();
 const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE || null;
 const browser = await openBrowser("chrome", { browserExecutable, chromiumOptions });
 const inputProps = pratinjau ? { pratinjau: true } : {};
-const umum = { serveUrl, inputProps, puppeteerInstance: browser, browserExecutable, chromiumOptions, logLevel: "error", overwrite: true, timeoutInMilliseconds: 120000 };
+const umum = { serveUrl, inputProps, puppeteerInstance: browser, browserExecutable, chromiumOptions, logLevel: "error", overwrite: true, timeoutInMilliseconds: 120000,
+  ...(cacheVideo ? { offthreadVideoCacheSizeInBytes: cacheVideo * 1024 * 1024 } : {}) };
 const composition = await selectComposition({ ...umum, id: `Tutorial-${id}` });
 const gambar = { codec: "h264", pixelFormat: "yuv420p", colorSpace: "bt709", imageFormat: "jpeg", jpegQuality: 92, crf: pratinjau ? 23 : 18, scale: pratinjau ? 0.5 : 1, muted: true };
 log(`${antre.length} dari ${potongan.length} potongan`);
