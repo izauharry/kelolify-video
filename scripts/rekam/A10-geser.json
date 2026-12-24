@@ -21,15 +21,55 @@
   ]
  },
  "03": {
+  "4": {
+   "w2": -0.02,
+   "label": "nominal, rekening, waktu",
+   "kotak": {
+    "x": 12,
+    "y": 381,
+    "w": 366,
+    "h": 65
+   }
+  },
+  "5": {
+   "buang": true
+  },
+  "6": {
+   "buang": true
+  },
   "11": {
    "w2": -0.05
   }
  },
  "05": {
+  "3": {
+   "w2": "pengajuan",
+   "label": "pengajuan pertama",
+   "kotak": {
+    "x": 14,
+    "y": 127.67,
+    "w": 362,
+    "h": 284
+   }
+  },
   "15": {
    "w": "tadi"
   },
   "tambah": [
+   {
+    "no": 3.1,
+    "jenis": "sorot",
+    "k": 37,
+    "w": "sama-sama",
+    "w2": -0.05,
+    "label": "pengajuan kedua",
+    "kotak": {
+     "x": 14,
+     "y": 418,
+     "w": 362,
+     "h": 284
+    }
+   },
    {
     "no": 14.1,
     "jenis": "sorot",
@@ -50,6 +90,10 @@
   "9": {
    "w": 1.85
   },
+  "17": {
+   "w": "bayarnya",
+   "w2": 2.14
+  },
   "tambah": [
    {
     "no": 14.1,
@@ -68,13 +112,22 @@
   ]
  },
  "07": {
+  "9": {
+   "buang": true
+  },
+  "10": {
+   "buang": true
+  },
+  "11": {
+   "buang": true
+  },
   "tambah": [
    {
     "no": 8.1,
     "jenis": "sorot",
     "k": 67,
     "w": "atas",
-    "w2": "tombol",
+    "w2": -0.02,
     "label": "Tagihan, Keep, Data",
     "kotak": {
      "x": 25,
