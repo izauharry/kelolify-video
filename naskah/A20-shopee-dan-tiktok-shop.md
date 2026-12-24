@@ -1,6 +1,6 @@
 # A20 · Kelola pesanan Shopee dan TikTok Shop (serial tutorial admin)
 
-- **Status:** naskah versi 1 ditambah permintaan pemilik 25 Des 00.33 WIB: arti logo di daftar Produk (langkah 11), plus label yang tertinggal. Kini 254 kalimat, 28 langkah, menunggu persetujuan pemilik. Belum ada suara dan rekaman.
+- **Status:** naskah (28 langkah, 254 kalimat) disetujui pemilik 25 Des 00.35 WIB, satu video. Suara Laras 18:15 dikirim 25 Des, menunggu persetujuan. Belum ada rekaman.
 - **Data:** `naskah/tutorial/A20-shopee-dan-tiktok-shop.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Permintaan pemilik (25 Des 2026 00.12 WIB):** cara pakai dan setelan di Kasir Marketplace serta tab di Edit Produk, beberapa skenario sedetail mungkin, akun dianggap sudah terhubung.
 - **Cakupan:** tab Shopee dan TikTok Shop di Edit Produk; logo dan saringan di daftar Produk; delapan tab Kasir Marketplace (`/admin/marketplace`).
@@ -26,7 +26,7 @@ Dari kode Kelolify (`components/admin/marketplace/`, `lib/marketplace/`, `lib/ti
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Toko contoh tidak punya koneksi Shopee atau TikTok Shop (dicek 25 Des 2026). Layarnya asli, isinya jawaban tiruan di peramban perekam, seperti
   `scripts/rekam/A15-tiruan.cjs`. Semua tulisan diblok, jadi data toko contoh tidak berubah. Cara ini
-  sudah dicoba 25 Des 2026 di halaman Pesanan Shopee dan tampil benar; tab di Edit Produk belum dicoba, uji dulu sebelum merekam semuanya.
+  sudah dicoba 25 Des 2026 di semua layar yang dipakai dan tampil benar (`A20-tiruan.cjs`, `A20-tiruan-kasir.cjs`).
 - Data fiktif: Gamis Aruna (Black, Navy), nomor pesanan karangan, contoh Rp370.000 / Rp318.000 / Rp52.000 dan Tarik Dana Rp2.000.000.
   Angka stok 5 jadi 12 harus sama dengan yang tampil di layar.
 - Laporan ke pemilik menyebut bahwa isi layar marketplace adalah data tiruan.
