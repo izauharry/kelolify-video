@@ -321,3 +321,6 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   tambahan, diskon persen/rupiah, modal) wajib punya contoh angka dan hasilnya, dan hasilnya dibaca dari form sungguhan, bukan dihitung sendiri.
   Foto per variasi (Gambar per opsi) punya langkah sendiri, dan hasilnya diperlihatkan di halaman toko (pemilik 24 Des 2026).
   Pilihan yang sengaja dilewati ditulis di "Tidak dibahas". Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+- **Episode cara cepat mendemokan semua jalan pintasnya** (pemilik 24 Des 2026, A06: tempel Excel, filter, dan tarik ke bawah diminta menyusul satu per
+  satu): fitur yang dijanjikan "seperti Excel" didemokan tiap caranya dengan data yang sama, masing-masing langkah sendiri, lalu ditutup kapan memakai yang
+  mana. Coba tiap cara di toko contoh dulu, termasuk yang gagal (nama tidak cocok). Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).

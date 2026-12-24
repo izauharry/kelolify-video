@@ -1,0 +1,815 @@
+{
+  "id": "A06-buat-produk-tabel-laptop",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN (sapaan Anda). Tambah Produk v2 (tabel) di laptop: Isi otomatis, filter, tarik ke bawah, tempel dari Excel. Waktu masih perkiraan, diganti dari suara jadi.",
+  "label": "Tutorial admin · Episode 6",
+  "judul": "Buat produk seperti Excel",
+  "sorotJudul": "seperti Excel",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A06-buat-produk-tabel-laptop",
+  "potong": {
+    "mulai": 0,
+    "selesai": 562.69
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Buka Tambah Produk v2",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "General: tipe, nama, dan brand",
+      "mulai": 47.39
+    },
+    {
+      "nomor": 3,
+      "judul": "Variasi: warna, ukuran, dan foto",
+      "mulai": 76.14
+    },
+    {
+      "nomor": 4,
+      "judul": "Harga & Stok: centang yang berbeda",
+      "mulai": 102.06
+    },
+    {
+      "nomor": 5,
+      "judul": "Isi otomatis: harga, modal, dan berat",
+      "mulai": 149.32
+    },
+    {
+      "nomor": 6,
+      "judul": "Pakai filter: isi banyak baris sekaligus",
+      "mulai": 204.73
+    },
+    {
+      "nomor": 7,
+      "judul": "Tarik ke bawah: salin seperti Excel",
+      "mulai": 270.29
+    },
+    {
+      "nomor": 8,
+      "judul": "Salin tabel, lalu isi di Excel",
+      "mulai": 326.25
+    },
+    {
+      "nomor": 9,
+      "judul": "Tempel dari Excel ke tabel",
+      "mulai": 358.04
+    },
+    {
+      "nomor": 10,
+      "judul": "Modal pakai persen dan harga tambahan",
+      "mulai": 421.73
+    },
+    {
+      "nomor": 11,
+      "judul": "Periksa sebelum disimpan",
+      "mulai": 454.36
+    },
+    {
+      "nomor": 12,
+      "judul": "Foto, Simpan, lalu cek di toko",
+      "mulai": 493.81
+    },
+    {
+      "nomor": 13,
+      "judul": "Kapan pakai cara yang mana",
+      "mulai": 537.06
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.82,
+      "teks": "Halo! Produk Anda harganya beda-beda, diskonnya juga rumit?"
+    },
+    {
+      "mulai": 5.17,
+      "selesai": 8.41,
+      "teks": "Kalau diisi satu per satu lewat HP, pasti lama."
+    },
+    {
+      "mulai": 8.76,
+      "selesai": 11.93,
+      "teks": "Coba buka laptop, lalu pakai Tambah Produk v2."
+    },
+    {
+      "mulai": 12.28,
+      "selesai": 16.7,
+      "teks": "Isiannya berupa tabel seperti Excel, jadi lebih mudah dan cepat."
+    },
+    {
+      "mulai": 17.05,
+      "selesai": 20.36,
+      "teks": "Contohnya, gamis empat warna dengan lima ukuran."
+    },
+    {
+      "mulai": 20.71,
+      "selesai": 24.16,
+      "teks": "Totalnya 20 varian, dan harganya beda tiap ukuran."
+    },
+    {
+      "mulai": 24.51,
+      "selesai": 28.16,
+      "teks": "Yuk, kita isi bareng sampai produknya tampil di toko."
+    },
+    {
+      "mulai": 28.51,
+      "selesai": 31.75,
+      "teks": "Di laptop, buka halaman admin seperti biasanya."
+    },
+    {
+      "mulai": 32.1,
+      "selesai": 34.38,
+      "teks": "Klik Produk di menu sebelah kiri."
+    },
+    {
+      "mulai": 34.73,
+      "selesai": 38.73,
+      "teks": "Lalu klik Tambah Produk v2, di bawah tombol Tambah Produk."
+    },
+    {
+      "mulai": 39.08,
+      "selesai": 42.73,
+      "teks": "Di sini cuma ada empat tab, dari General sampai Foto."
+    },
+    {
+      "mulai": 43.08,
+      "selesai": 46.74,
+      "teks": "Harga, berat, dan stok jadi satu di tab Harga & Stok."
+    },
+    {
+      "mulai": 47.39,
+      "selesai": 51.46,
+      "teks": "Mulai dari General. Isinya sama dengan Tambah Produk biasa."
+    },
+    {
+      "mulai": 51.81,
+      "selesai": 55.46,
+      "teks": "Barangnya sudah ada di gudang, jadi pilih Ready Stok."
+    },
+    {
+      "mulai": 55.81,
+      "selesai": 58.85,
+      "teks": "Tulis nama produknya, misalnya Gamis Zahira."
+    },
+    {
+      "mulai": 59.2,
+      "selesai": 62.58,
+      "teks": "Di Brand, ketik mereknya, lalu pilih dari daftar."
+    },
+    {
+      "mulai": 62.93,
+      "selesai": 66.31,
+      "teks": "Isi Kategori dengan jenis barangnya, yaitu Gamis."
+    },
+    {
+      "mulai": 66.66,
+      "selesai": 70.59,
+      "teks": "Di Deskripsi, tulis bahan, ukuran, dan cara perawatannya."
+    },
+    {
+      "mulai": 70.94,
+      "selesai": 75.49,
+      "teks": "Produk PreOrder juga bisa dibuat di sini. Tinggal pilih Pre-order."
+    },
+    {
+      "mulai": 76.14,
+      "selesai": 80.69,
+      "teks": "Lanjut ke tab Variasi. Klik Tambah Grup Variasi, lalu tulis Warna."
+    },
+    {
+      "mulai": 81.04,
+      "selesai": 84.21,
+      "teks": "Isi pilihannya: Black, Navy, Olive, dan Mocca."
+    },
+    {
+      "mulai": 84.56,
+      "selesai": 86.98,
+      "teks": "Tambah satu grup lagi untuk Ukuran."
+    },
+    {
+      "mulai": 87.33,
+      "selesai": 89.26,
+      "teks": "Isinya S, M, L, XL, dan XXL."
+    },
+    {
+      "mulai": 89.61,
+      "selesai": 93.47,
+      "teks": "Supaya tiap warna ada fotonya, aktifkan Gambar per opsi."
+    },
+    {
+      "mulai": 93.82,
+      "selesai": 97.47,
+      "teks": "Klik kotak di kiri nama warnanya, lalu pilih fotonya."
+    },
+    {
+      "mulai": 97.82,
+      "selesai": 101.41,
+      "teks": "Empat warna dan lima ukuran otomatis jadi 20 varian."
+    },
+    {
+      "mulai": 102.06,
+      "selesai": 104.2,
+      "teks": "Sekarang buka tab Harga & Stok."
+    },
+    {
+      "mulai": 104.55,
+      "selesai": 108.48,
+      "teks": "Di atas ada daftar harga, modal, diskon, berat, dan stok."
+    },
+    {
+      "mulai": 108.83,
+      "selesai": 113.31,
+      "teks": "Kalau angkanya sama untuk semua varian, isi langsung di barisnya."
+    },
+    {
+      "mulai": 113.66,
+      "selesai": 117.18,
+      "teks": "Kalau angkanya beda-beda, centang kotak di kirinya."
+    },
+    {
+      "mulai": 117.53,
+      "selesai": 120.49,
+      "teks": "Isi dulu Harga jual 185 ribu, lalu centang."
+    },
+    {
+      "mulai": 120.84,
+      "selesai": 125.26,
+      "teks": "Tabelnya langsung muncul di bawah, satu baris untuk satu varian."
+    },
+    {
+      "mulai": 125.61,
+      "selesai": 128.71,
+      "teks": "Kolom Harga Jual sudah terisi 185 ribu semua."
+    },
+    {
+      "mulai": 129.06,
+      "selesai": 132.1,
+      "teks": "Centang juga modal, diskon, berat, dan stok."
+    },
+    {
+      "mulai": 132.45,
+      "selesai": 135.48,
+      "teks": "Setiap centang menambah kolom baru di tabel."
+    },
+    {
+      "mulai": 135.83,
+      "selesai": 140.11,
+      "teks": "Untuk diskon, pilih persen atau rupiah dulu sebelum dicentang."
+    },
+    {
+      "mulai": 140.46,
+      "selesai": 144.8,
+      "teks": "Kita pakai persen, jadi angkanya nanti cukup ditulis 5 atau 10."
+    },
+    {
+      "mulai": 145.15,
+      "selesai": 148.67,
+      "teks": "Kolom diskonnya mengikuti level mitra di toko Anda."
+    },
+    {
+      "mulai": 149.32,
+      "selesai": 153.66,
+      "teks": "Cara cepat pertama, Isi otomatis. Klik tombolnya di atas tabel."
+    },
+    {
+      "mulai": 154.01,
+      "selesai": 157.19,
+      "teks": "Cocok kalau ukuran besar harganya lebih mahal."
+    },
+    {
+      "mulai": 157.54,
+      "selesai": 161.05,
+      "teks": "Harga dasarnya 185 ribu. Di Tambahan, pilih Ukuran."
+    },
+    {
+      "mulai": 161.4,
+      "selesai": 163.54,
+      "teks": "Isi XL 10 ribu dan XXL 20 ribu."
+    },
+    {
+      "mulai": 163.89,
+      "selesai": 167.62,
+      "teks": "Ukuran lain dikosongkan, jadi tetap pakai harga dasar."
+    },
+    {
+      "mulai": 167.97,
+      "selesai": 172.03,
+      "teks": "Lanjut ke modal. Dasarnya 120 ribu, lalu pilih Ukuran lagi."
+    },
+    {
+      "mulai": 172.38,
+      "selesai": 174.87,
+      "teks": "Tambahan XL 6 ribu, dan XXL 12 ribu."
+    },
+    {
+      "mulai": 175.22,
+      "selesai": 178.18,
+      "teks": "Berat juga sama caranya. Dasarnya 500 gram."
+    },
+    {
+      "mulai": 178.53,
+      "selesai": 181.22,
+      "teks": "XL tambah 50 gram, XXL tambah 100 gram."
+    },
+    {
+      "mulai": 181.57,
+      "selesai": 183.92,
+      "teks": "Klik Selesai, lalu lihat tabelnya."
+    },
+    {
+      "mulai": 184.27,
+      "selesai": 188.34,
+      "teks": "Harga, modal, dan berat untuk 20 varian sudah terisi semua."
+    },
+    {
+      "mulai": 188.69,
+      "selesai": 191.86,
+      "teks": "Harga XL jadi 195 ribu, dan XXL jadi 205 ribu."
+    },
+    {
+      "mulai": 192.21,
+      "selesai": 196.28,
+      "teks": "Kalau yang membedakan harga itu warnanya, pilih Warna saja."
+    },
+    {
+      "mulai": 196.63,
+      "selesai": 199.8,
+      "teks": "Punya produk lain dengan pola harga yang sama?"
+    },
+    {
+      "mulai": 200.15,
+      "selesai": 204.08,
+      "teks": "Klik Salin aturan dari produk lain, lalu pilih produknya."
+    },
+    {
+      "mulai": 204.73,
+      "selesai": 208.52,
+      "teks": "Cara cepat kedua, pakai filter. Kita coba untuk diskon."
+    },
+    {
+      "mulai": 208.87,
+      "selesai": 212.25,
+      "teks": "Misalnya, khusus XXL diskon mitranya lebih kecil."
+    },
+    {
+      "mulai": 212.6,
+      "selesai": 217.22,
+      "teks": "Klik XXL di baris Ukuran. Tabelnya tinggal menampilkan empat baris."
+    },
+    {
+      "mulai": 217.57,
+      "selesai": 221.37,
+      "teks": "Di Terapkan ke semua, pilih kolom diskon level pertama."
+    },
+    {
+      "mulai": 221.72,
+      "selesai": 223.99,
+      "teks": "Isi 5, lalu klik Isi yang kosong."
+    },
+    {
+      "mulai": 224.34,
+      "selesai": 227.31,
+      "teks": "Keempat baris XXL langsung terisi 5 persen."
+    },
+    {
+      "mulai": 227.66,
+      "selesai": 231.66,
+      "teks": "Lanjut ke kolom diskon level kedua. Isi 8, lalu klik lagi."
+    },
+    {
+      "mulai": 232.01,
+      "selesai": 235.59,
+      "teks": "Klik Hapus saringan supaya semua varian tampil lagi."
+    },
+    {
+      "mulai": 235.94,
+      "selesai": 240.36,
+      "teks": "Contoh lain, warna Mocca mau dihabiskan dengan diskon 20 persen."
+    },
+    {
+      "mulai": 240.71,
+      "selesai": 244.09,
+      "teks": "Klik Mocca, isi 20 di kolom diskon level pertama."
+    },
+    {
+      "mulai": 244.44,
+      "selesai": 248.3,
+      "teks": "Kali ini tetap klik Isi yang kosong, jangan Timpa semua."
+    },
+    {
+      "mulai": 248.65,
+      "selesai": 252.51,
+      "teks": "Jadi Mocca ukuran XXL tetap 5 persen, seperti yang tadi."
+    },
+    {
+      "mulai": 252.86,
+      "selesai": 256.93,
+      "teks": "Timpa semua dipakai kalau angka lamanya memang mau diganti."
+    },
+    {
+      "mulai": 257.28,
+      "selesai": 261.28,
+      "teks": "Filternya bisa digabung, misalnya Mocca dengan XL dan XXL."
+    },
+    {
+      "mulai": 261.63,
+      "selesai": 265.36,
+      "teks": "Mau cari satu varian saja? Ketik di kolom Cari varian."
+    },
+    {
+      "mulai": 265.71,
+      "selesai": 269.64,
+      "teks": "Sel diskon yang kosong tetap ikut diskon bawaan levelnya."
+    },
+    {
+      "mulai": 270.29,
+      "selesai": 274.36,
+      "teks": "Cara cepat ketiga, tarik ke bawah. Persis seperti di Excel."
+    },
+    {
+      "mulai": 274.71,
+      "selesai": 278.29,
+      "teks": "Kita pakai untuk stok. Klik sel stok Black ukuran S."
+    },
+    {
+      "mulai": 278.64,
+      "selesai": 281.54,
+      "teks": "Ketik 10. Di pojok selnya ada kotak kecil."
+    },
+    {
+      "mulai": 281.89,
+      "selesai": 285.34,
+      "teks": "Tahan kotak kecil itu, lalu tarik sampai ukuran L."
+    },
+    {
+      "mulai": 285.69,
+      "selesai": 289.13,
+      "teks": "Lepas, dan angka 10 langsung tersalin ke bawahnya."
+    },
+    {
+      "mulai": 289.48,
+      "selesai": 291.97,
+      "teks": "Untuk XL, ketik 6, lalu tekan Enter."
+    },
+    {
+      "mulai": 292.32,
+      "selesai": 295.08,
+      "teks": "Kursornya turun sendiri ke XXL. Ketik 4."
+    },
+    {
+      "mulai": 295.43,
+      "selesai": 298.46,
+      "teks": "Stok Black selesai. Warna lain polanya sama?"
+    },
+    {
+      "mulai": 298.81,
+      "selesai": 302.4,
+      "teks": "Klik stok Black S, tahan Shift, lalu klik Black XXL."
+    },
+    {
+      "mulai": 302.75,
+      "selesai": 306.26,
+      "teks": "Lima sel itu sekarang terpilih, warnanya jadi biru."
+    },
+    {
+      "mulai": 306.61,
+      "selesai": 309.86,
+      "teks": "Tarik kotak kecilnya sampai baris paling bawah."
+    },
+    {
+      "mulai": 310.21,
+      "selesai": 314.14,
+      "teks": "Pola stoknya otomatis berulang di Navy, Olive, dan Mocca."
+    },
+    {
+      "mulai": 314.49,
+      "selesai": 317.73,
+      "teks": "Lebih cepat lagi, klik dua kali kotak kecilnya."
+    },
+    {
+      "mulai": 318.08,
+      "selesai": 320.84,
+      "teks": "Semua baris di bawahnya langsung terisi."
+    },
+    {
+      "mulai": 321.19,
+      "selesai": 325.6,
+      "teks": "Cara ini bisa dipakai di semua kolom, termasuk harga dan diskon."
+    },
+    {
+      "mulai": 326.25,
+      "selesai": 329.08,
+      "teks": "Lebih suka mengisi di Excel? Bisa banget."
+    },
+    {
+      "mulai": 329.43,
+      "selesai": 332.81,
+      "teks": "Klik Salin tabel, lalu buka Excel di laptop Anda."
+    },
+    {
+      "mulai": 333.16,
+      "selesai": 336.26,
+      "teks": "Klik sel paling kiri atas, lalu tekan Ctrl V."
+    },
+    {
+      "mulai": 336.61,
+      "selesai": 340.82,
+      "teks": "Judul kolom, warna, ukuran, dan semua angkanya ikut tersalin."
+    },
+    {
+      "mulai": 341.17,
+      "selesai": 345.24,
+      "teks": "Sekarang Anda bebas mengisinya, termasuk pakai rumus Excel."
+    },
+    {
+      "mulai": 345.59,
+      "selesai": 349.38,
+      "teks": "Misalnya, kita ganti stoknya sesuai hitungan di gudang."
+    },
+    {
+      "mulai": 349.73,
+      "selesai": 353.66,
+      "teks": "Baris judul, nama warna, dan ukurannya jangan diubah, ya."
+    },
+    {
+      "mulai": 354.01,
+      "selesai": 357.39,
+      "teks": "Nama itu yang dipakai untuk mencocokkan barisnya."
+    },
+    {
+      "mulai": 358.04,
+      "selesai": 362.18,
+      "teks": "Kalau sudah selesai, blok semua tabelnya sampai baris judul."
+    },
+    {
+      "mulai": 362.53,
+      "selesai": 364.46,
+      "teks": "Tekan Ctrl C untuk menyalin."
+    },
+    {
+      "mulai": 364.81,
+      "selesai": 368.19,
+      "teks": "Kembali ke Kelolify, lalu klik Tempel dari Excel."
+    },
+    {
+      "mulai": 368.54,
+      "selesai": 370.81,
+      "teks": "Klik kotaknya, lalu tekan Ctrl V."
+    },
+    {
+      "mulai": 371.16,
+      "selesai": 374.27,
+      "teks": "Di bawahnya tertulis berapa baris yang cocok."
+    },
+    {
+      "mulai": 374.62,
+      "selesai": 378.55,
+      "teks": "Ada satu baris yang tidak ditemukan, yaitu Moka ukuran S."
+    },
+    {
+      "mulai": 378.9,
+      "selesai": 382.28,
+      "teks": "Di produk ini warnanya ditulis Mocca, bukan Moka."
+    },
+    {
+      "mulai": 382.63,
+      "selesai": 386.83,
+      "teks": "Betulkan namanya di kotak ini. Sekarang 20 baris cocok semua."
+    },
+    {
+      "mulai": 387.18,
+      "selesai": 390.29,
+      "teks": "Klik Terapkan, dan stoknya langsung berganti."
+    },
+    {
+      "mulai": 390.64,
+      "selesai": 394.43,
+      "teks": "Sel yang kosong di Excel tidak menghapus angka di sini."
+    },
+    {
+      "mulai": 394.78,
+      "selesai": 399.26,
+      "teks": "Sudah punya daftar harga sendiri di Excel? Bisa langsung dipakai."
+    },
+    {
+      "mulai": 399.61,
+      "selesai": 404.37,
+      "teks": "Pastikan ada kolom Warna, Ukuran, dan judul angkanya, misalnya Harga."
+    },
+    {
+      "mulai": 404.72,
+      "selesai": 408.65,
+      "teks": "Urutan barisnya boleh beda, karena dicocokkan lewat nama."
+    },
+    {
+      "mulai": 409,
+      "selesai": 412.93,
+      "teks": "Kolom yang ditempel harus sudah dicentang di daftar atas."
+    },
+    {
+      "mulai": 413.28,
+      "selesai": 417.42,
+      "teks": "Cuma mau menempel satu kolom angka? Tidak perlu baris judul."
+    },
+    {
+      "mulai": 417.77,
+      "selesai": 421.08,
+      "teks": "Klik sel pertamanya di tabel, lalu tekan Ctrl V."
+    },
+    {
+      "mulai": 421.73,
+      "selesai": 424.77,
+      "teks": "Ada dua pilihan lagi di daftar centang tadi."
+    },
+    {
+      "mulai": 425.12,
+      "selesai": 429.46,
+      "teks": "Pertama, modal dari potongan supplier. Pilih % dari harga jual."
+    },
+    {
+      "mulai": 429.81,
+      "selesai": 433.47,
+      "teks": "Contohnya, Black XL harganya 195 ribu. Isi 30 persen."
+    },
+    {
+      "mulai": 433.82,
+      "selesai": 435.96,
+      "teks": "Modalnya otomatis jadi 136.500."
+    },
+    {
+      "mulai": 436.31,
+      "selesai": 440.37,
+      "teks": "Untuk gamis ini, kita kembalikan ke Rp dan angka yang tadi."
+    },
+    {
+      "mulai": 440.72,
+      "selesai": 443,
+      "teks": "Kedua, Harga tambahan bervariasi."
+    },
+    {
+      "mulai": 443.35,
+      "selesai": 447.21,
+      "teks": "Tambahan ini dibayar penuh, jadi tidak ikut kena diskon."
+    },
+    {
+      "mulai": 447.56,
+      "selesai": 450.87,
+      "teks": "Kalau dicentang, muncul kolom Tambahan di tabel."
+    },
+    {
+      "mulai": 451.22,
+      "selesai": 453.71,
+      "teks": "Di contoh ini kita tidak memakainya."
+    },
+    {
+      "mulai": 454.36,
+      "selesai": 458.15,
+      "teks": "Sebelum disimpan, cek dulu Status isian di paling atas."
+    },
+    {
+      "mulai": 458.5,
+      "selesai": 462.22,
+      "teks": "Harga, modal, berat, dan stok harus terisi 20 dari 20."
+    },
+    {
+      "mulai": 462.57,
+      "selesai": 466.85,
+      "teks": "Kalau ada yang belum, klik nama kolomnya di Hanya yang kosong."
+    },
+    {
+      "mulai": 467.2,
+      "selesai": 470.58,
+      "teks": "Tabelnya cuma menampilkan baris yang belum diisi."
+    },
+    {
+      "mulai": 470.93,
+      "selesai": 475.13,
+      "teks": "Salah ketik juga ketahuan. Misalnya 185 ribu kurang satu nol."
+    },
+    {
+      "mulai": 475.48,
+      "selesai": 479.97,
+      "teks": "Selnya langsung berwarna, dan muncul peringatan di kotak Periksa."
+    },
+    {
+      "mulai": 480.32,
+      "selesai": 484.25,
+      "teks": "Tekan Ctrl Z, atau klik Urungkan, untuk mengembalikannya."
+    },
+    {
+      "mulai": 484.6,
+      "selesai": 488.74,
+      "teks": "Ada varian yang tidak dijual? Hilangkan centang di barisnya."
+    },
+    {
+      "mulai": 489.09,
+      "selesai": 493.16,
+      "teks": "Tombol Pintasan menampilkan semua tombol cepat di keyboard."
+    },
+    {
+      "mulai": 493.81,
+      "selesai": 498.01,
+      "teks": "Terakhir, tab Foto. Klik Tambah Foto, lalu pilih dari laptop."
+    },
+    {
+      "mulai": 498.36,
+      "selesai": 502.09,
+      "teks": "Foto pertama jadi Cover, yang tampil di daftar produk."
+    },
+    {
+      "mulai": 502.44,
+      "selesai": 506.78,
+      "teks": "Klik Simpan di kanan atas, dan tunggu fotonya selesai diunggah."
+    },
+    {
+      "mulai": 507.13,
+      "selesai": 511.34,
+      "teks": "Kalau sudah muncul tulisan Produk tersimpan, berarti selesai."
+    },
+    {
+      "mulai": 511.69,
+      "selesai": 515,
+      "teks": "Sekarang cek di toko. Gamis Zahira sudah tampil."
+    },
+    {
+      "mulai": 515.35,
+      "selesai": 517.69,
+      "teks": "Pilih ukuran S, harganya 185 ribu."
+    },
+    {
+      "mulai": 518.04,
+      "selesai": 520.59,
+      "teks": "Ganti ke XXL, harganya jadi 205 ribu."
+    },
+    {
+      "mulai": 520.94,
+      "selesai": 523.57,
+      "teks": "Stoknya juga sesuai dengan isian tadi."
+    },
+    {
+      "mulai": 523.92,
+      "selesai": 527.23,
+      "teks": "Produk lama juga bisa diedit dalam bentuk tabel."
+    },
+    {
+      "mulai": 527.58,
+      "selesai": 531.37,
+      "teks": "Klik Edit di produknya, lalu klik Buka Form Tabel (v2)."
+    },
+    {
+      "mulai": 531.72,
+      "selesai": 536.41,
+      "teks": "Simpan dulu perubahan Anda sebelum pindah form, supaya tidak hilang."
+    },
+    {
+      "mulai": 537.06,
+      "selesai": 540.37,
+      "teks": "Jadi, ada empat cara cepat yang bisa Anda pilih."
+    },
+    {
+      "mulai": 540.72,
+      "selesai": 544.99,
+      "teks": "Isi otomatis, kalau harganya punya pola per ukuran atau warna."
+    },
+    {
+      "mulai": 545.34,
+      "selesai": 549.28,
+      "teks": "Filter, kalau yang diisi cuma ukuran atau warna tertentu."
+    },
+    {
+      "mulai": 549.63,
+      "selesai": 553.07,
+      "teks": "Tarik ke bawah, kalau angkanya sama atau berulang."
+    },
+    {
+      "mulai": 553.42,
+      "selesai": 557.01,
+      "teks": "Tempel dari Excel, kalau datanya sudah ada di Excel."
+    },
+    {
+      "mulai": 557.36,
+      "selesai": 561.84,
+      "teks": "Coba satu produk dulu, nanti lama-lama terbiasa. Selamat bekerja!"
+    }
+  ],
+  "salam": "Selamat bekerja!",
+  "ringkasan": [
+    "Buka Tambah Produk v2 di laptop",
+    "Centang yang angkanya beda tiap varian",
+    "Isi otomatis untuk harga per ukuran",
+    "Pakai filter atau tarik ke bawah",
+    "Suka Excel? Salin, isi, lalu tempel lagi"
+  ],
+  "caption": {
+    "pembuka": "Harga dan diskon tiap ukuran beda-beda? Isi lewat laptop pakai tabel seperti Excel: ada filter, tarik ke bawah, dan tempel langsung dari Excel.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
