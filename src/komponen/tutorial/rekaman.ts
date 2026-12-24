@@ -35,6 +35,8 @@ export type Ketukan = {
   tampilSampai?: number;
   /** Kotak klik tampil sekian detik sebelum ditekan (bawaan 0,5). Kamera ikut tiba lebih awal. */
   dahulu?: number;
+  /** Kamera berangkat ke sini mulai detik ini, lebih awal dari biasanya: tempat sebelumnya sudah kosong; diisi scripts/kamera-kosong.mjs. */
+  kameraSejak?: number;
   /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
   lama?: number;
 };
@@ -140,7 +142,9 @@ export const bebasSejak = (kt: Ketukan, sebelum?: Ketukan) =>
 const awalKotak = (kt: Ketukan, sebelum?: Ketukan) =>
   kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(kt, sebelum) + (kt.sorot && sebelum && !sebelum.sorot ? 0.35 : 0) - kt.t, kt.sorot ? -1.0 : -(kt.dahulu ?? 0.5)));
 
-const lebihAwal = (kt: Ketukan) => (kt.sorot ? 0 : Math.max(0, (kt.dahulu ?? 0.5) - 0.5));
+/** Kamera berangkat sekian detik lebih awal dari biasanya: klik dengan `dahulu`, atau tempat sebelumnya sudah kosong (`kameraSejak`). */
+const lebihAwal = (kt: Ketukan) =>
+  Math.max(kt.sorot ? 0 : (kt.dahulu ?? 0.5) - 0.5, kt.t - TEMPO_KAMERA.sebelum - TEMPO_KAMERA.mendekat - (kt.kameraSejak ?? Infinity), 0);
 
 /** Kelompokkan ketukan berurutan yang berdekatan; satu kelompok = satu kali mendekat dan menjauh. */
 export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {

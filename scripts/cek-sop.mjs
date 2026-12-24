@@ -9,8 +9,12 @@
  * Butir yang TIDAK bisa diperiksa mesin (nama "Rima", blur login, kotak klik per frame, nada suara) tetap
  * wajib dicek mata dan dilaporkan per butir ke pemilik.
  */
-import { existsSync, mkdirSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { execFileSync, spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { tmpdir } from "node:os";
+import { layarKosong } from "./kamera-kosong.mjs";
+import { atasSubtitle, BAR_LANGKAH, muatTemplate, potonganLayar } from "./muat-template.mjs";
 
 const id = process.argv[2];
 if (!id) {
@@ -249,54 +253,60 @@ const zoomKetukan = new Map();
   // Bahasa "ind" wajib: tanpa itu tesseract diam-diam tak membaca apa pun (19 Des, ep4: 4d sempat lolos kosong).
   try { ada = /\bind\b/.test(execFileSync("tesseract", ["--list-langs"], { stdio: ["ignore", "pipe", "pipe"] }).toString()); } catch {}
   if (!ada) AWAS("tesseract + bahasa ind (apt tesseract-ocr-ind) tidak ada: cek layar error (4d) dilewati, jalankan cek-sop di cloud");
-  // OCR ±5 menit untuk episode 11 menit. --tanpa-ocr hanya bila mp4 rekamannya tidak berubah sejak OCR terakhir lolos (hanya data kotak yang digeser).
-  else if (process.argv.includes("--tanpa-ocr")) AWAS("cek layar error (4d) dilewati karena --tanpa-ocr: pastikan mp4 rekaman sama dengan yang terakhir lolos OCR");
   else if (existsSync(mp4)) {
-    const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b/i;
-    const dir = execFileSync("mktemp", ["-d"]).toString().trim();
-    const a = Math.max(0, nas.potong.mulai), b = nas.potong.selesai;
-    execFileSync("ffmpeg", ["-v", "error", "-ss", String(a), "-to", String(b), "-i", mp4, "-vf", "fps=2,format=gray", `${dir}/b%04d.png`]);
-    // Layar yang diam cukup dibaca sekali: buang bingkai yang sama dengan bingkai terakhir yang disimpan (rekaman 8 menit: ±970 → ±270 bingkai).
-    // Bagian analogi (A03) tidak memakai rekaman, jadi bingkainya juga dibuang.
-    {
-      const w = 98, h = 212, n = w * h;
-      const kecil = execFileSync("ffmpeg", ["-v", "error", "-ss", String(a), "-to", String(b), "-i", mp4, "-vf", `fps=2,scale=${w}:${h}:flags=area,format=gray`, "-f", "rawvideo", "-"], { maxBuffer: 4e8 });
-      const buang = [];
-      let simpan = -1;
-      for (let i = 0; i * n < kecil.length; i++) {
-        const t = a + i / 2;
-        let beda = Infinity;
-        if (simpan >= 0) {
-          let terbesar = 0;
-          // Tulisan kecil yang berganti tidak terasa di rata-rata satu layar: bandingkan per petak 14 × 15 titik.
-          for (let py = 0; py < h; py += 15) for (let px = 0; px < w; px += 14) {
-            let j = 0, c = 0;
-            for (let y = py; y < Math.min(h, py + 15); y++) for (let x = px; x < Math.min(w, px + 14); x++) { j += Math.abs(kecil[i * n + y * w + x] - kecil[simpan * n + y * w + x]); c++; }
-            terbesar = Math.max(terbesar, j / c);
-          }
-          beda = terbesar;
-        }
-        const layar = !rek.potongan || rek.potongan.some((p) => t >= p.mulai - 0.5 && t <= p.selesai + 0.5);
-        if (layar && beda > 1.5) simpan = i;
-        else buang.push(`b${String(i + 1).padStart(4, "0")}.png`);
-      }
-      if (buang.length) execFileSync("rm", ["-f", ...buang.map((f) => `${dir}/${f}`)]);
-    }
-    const hasil = execFileSync("bash", ["-c", `cd ${dir} && ls b*.png | xargs -P 4 -I{} sh -c 'OMP_THREAD_LIMIT=1 tesseract {} - -l ind 2>/dev/null | tr "\\n" " " | sed "s/^/{}\\t/"; echo'`]).toString();
-    const temuan = new Map();
-    for (const baris of hasil.split("\n")) {
-      const [f, isi] = baris.split("\t");
+    // "Mencari…" di bawah kotak cari, "Menghitung ulang…", dan sejenisnya = keadaan menunggu, sama dengan "Memuat" (A03).
+    const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b|\bme(ncari|nghitung|meriksa|mproses|nyimpan|nyiapkan|ngirim|mbuat|nerbitkan)( \w+)? ?(\.{2,3}|…)/i;
+    for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) {
       // "Gagal (0)" = nama status di papan PreOrder (chip dan tombolnya), bukan pesan error.
       // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
-      const m = isi?.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
-      if (m) temuan.set(f, m[0]);
+      const m = isi.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
+      if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
-    for (const [f, kata] of [...temuan].sort()) {
-      const t = a + (Number(f.match(/\d+/)[0]) - 1) / 2;
-      GAGAL(`${komp(t)} dtk: layar memuat "${kata}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
-    }
-    execFileSync("rm", ["-rf", dir]);
   }
+}
+
+/**
+ * Tulisan di tiap layar yang berbeda, dua bingkai per detik: [[detik, tulisan], …]. Hasilnya disimpan per isi rekaman di out/.cek/, jadi cek
+ * ulang sesudah naskah, letak kotak, atau template berubah tidak membaca layar yang sama lagi (A03: ±3 menit).
+ */
+function bacaLayar(mp4, a, b) {
+  const kunci = createHash("sha1").update(readFileSync(mp4)).update(JSON.stringify([1, a, b, rek.potongan ?? null])).digest("hex");
+  const simpanan = `out/.cek/layar-${kunci}.json`;
+  if (existsSync(simpanan)) return JSON.parse(readFileSync(simpanan, "utf8"));
+  const dir = mkdtempSync(`${tmpdir()}/cek-sop-`);
+  // Layar yang diam cukup dibaca sekali: buang bingkai yang sama dengan bingkai terakhir yang disimpan (rekaman 8 menit: ±970 → ±270 bingkai).
+  // Bagian analogi (A03) tidak memakai rekaman, jadi bingkainya juga dibuang.
+  const w = 98, h = 212, n = w * h;
+  const kecil = execFileSync("ffmpeg", ["-v", "error", "-ss", String(a), "-to", String(b), "-i", mp4,
+    "-filter_complex", `[0:v]fps=2,format=gray,split[besar][x];[x]scale=${w}:${h}:flags=area[kecil]`,
+    "-map", "[besar]", "-compression_level", "1", `${dir}/b%04d.png`, "-map", "[kecil]", "-f", "rawvideo", "-"], { maxBuffer: 4e8 });
+  const baca = [];
+  let simpan = -1;
+  for (let i = 0; (i + 1) * n <= kecil.length; i++) {
+    const t = a + i / 2;
+    let beda = Infinity;
+    if (simpan >= 0) {
+      let terbesar = 0;
+      // Tulisan kecil yang berganti tidak terasa di rata-rata satu layar: bandingkan per petak 14 × 15 titik.
+      for (let py = 0; py < h; py += 15) for (let px = 0; px < w; px += 14) {
+        let j = 0, c = 0;
+        for (let y = py; y < Math.min(h, py + 15); y++) for (let x = px; x < Math.min(w, px + 14); x++) { j += Math.abs(kecil[i * n + y * w + x] - kecil[simpan * n + y * w + x]); c++; }
+        terbesar = Math.max(terbesar, j / c);
+      }
+      beda = terbesar;
+    }
+    const layar = !rek.potongan || rek.potongan.some((p) => t >= p.mulai - 0.5 && t <= p.selesai + 0.5);
+    if (!layar || beda <= 1.5) continue;
+    simpan = i;
+    baca.push([t, `b${String(i + 1).padStart(4, "0")}.png`]);
+  }
+  // Satu berkas tulisan per bingkai (b0001.png.txt); gagal membaca satu bingkai = gagal semuanya, bukan dilewati diam-diam.
+  execFileSync("xargs", ["-P", "4", "-I{}", "tesseract", "{}", "{}", "-l", "ind"], { cwd: dir, input: baca.map(([, f]) => f).join("\n"), env: { ...process.env, OMP_THREAD_LIMIT: "1" }, stdio: ["pipe", "ignore", "ignore"] });
+  const hasil = baca.map(([t, f]) => [t, readFileSync(`${dir}/${f}.txt`, "utf8").replace(/\s+/g, " ").trim()]);
+  rmSync(dir, { recursive: true, force: true });
+  mkdirSync("out/.cek", { recursive: true });
+  writeFileSync(simpanan, JSON.stringify(hasil));
+  return hasil;
 }
 
 // 4k. Dua kotak kuning tidak boleh tampil bersamaan (ep9 23 Des 2026: kotak alamat muncul sebelum tombol sebelumnya
@@ -389,23 +399,8 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
 // 4n. Kotak tidak boleh tertutup bar langkah/subtitle selama ia tampil, termasuk saat kamera sedang bergeser (A03, 24 Des 2026: kotak ikut
 // terseret ke bawah bar langkah di ekor tampilnya; 4b hanya melihat posisi akhirnya). Memakai kode template yang sebenarnya, bukan tiruan.
 {
-  const { build } = await import("esbuild");
-  mkdirSync("out/.cek", { recursive: true });
-  const berkas = `out/.cek/kamera-${process.pid}.mjs`;
-  await build({
-    stdin: { contents: 'export * from "./src/komponen/tutorial/rekaman"; export * from "./src/komponen/tutorial/LayarRekaman";', resolveDir: process.cwd(), loader: "ts" },
-    bundle: true, outfile: berkas, format: "esm", platform: "node", jsx: "automatic", logLevel: "error",
-    banner: { js: 'import { createRequire as buatRequire } from "node:module"; const require = buatRequire(import.meta.url);' },
-    plugins: [{ name: "tanpa-font", setup(b) { // pemuat font hanya jalan di browser
-      b.onResolve({ filter: /^@remotion\/fonts$/ }, (a) => ({ path: a.path, namespace: "kosong" }));
-      b.onLoad({ filter: /.*/, namespace: "kosong" }, () => ({ contents: "export const loadFont = () => Promise.resolve();" }));
-    } }],
-  });
-  const M = await import(new URL(`../${berkas}`, import.meta.url));
-  rmSync(berkas);
-  const potongan = rek.potongan ?? [{ mulai: -Infinity, selesai: Infinity }];
-  for (const p of potongan) {
-    const data = { ...rek, akhir: rek.potongan ? p.selesai : undefined, ketukan: rek.ketukan.filter((k) => k.t >= p.mulai && k.t < p.selesai) };
+  const M = await muatTemplate();
+  for (const data of potonganLayar(rek)) {
     const sk = M.ukuranLayarRekaman(data).skala;
     data.ketukan.forEach((k, i) => {
       const { awal, ekor, pudar } = M.rentangKotak(data, i);
@@ -413,14 +408,17 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
       for (let d = awal + 0.05; d < ekor + pudar * 0.6; d += 1 / 60) {
         const t = k.t + d, { kam, ty, oy } = M.letakKamera(data, t);
         const atas = kam.skala * (oy + k.y * sk) + ty, bawah = kam.skala * (oy + (k.y + k.h) * sk) + ty;
-        const teks = nas.kalimat.find((x) => t >= x.mulai && t < x.selesai)?.teks ?? "";
-        const lebih = Math.max(345 - atas, bawah - (teks.length > 62 ? 1264 : teks ? 1290 : 1920)); // subtitle tiga baris mulai ±1264 px
-        if (lebih > 6) { tertutup += 1 / 60; if (lebih > paling) { paling = lebih; zona = 345 - atas === lebih ? "bar langkah" : "subtitle"; } }
+        const lebih = Math.max(BAR_LANGKAH - atas, bawah - atasSubtitle(nas.kalimat, t));
+        if (lebih > 6) { tertutup += 1 / 60; if (lebih > paling) { paling = lebih; zona = BAR_LANGKAH - atas === lebih ? "bar langkah" : "subtitle"; } }
       }
       if (tertutup > 0.1) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak tertutup ${zona} ${tertutup.toFixed(2)} dtk (sampai ${Math.round(paling)} px) selama tampil`);
       if (k.sorot && ekor + pudar - awal < 0.55) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak sorot hanya tampil ${(ekor + pudar - awal).toFixed(2)} dtk (jalankan panjangkan-sorot.py atau gabungkan)`);
     });
   }
+  // 4o. Kamera tidak menunggu di layar kosong sesudah klik (A03, 24 Des 2026).
+  const mp4 = `public/rekaman/${id}.mp4`;
+  if (existsSync(mp4)) for (const { sebelum, kt, mulai, lama } of layarKosong(nas, rek, M, mp4))
+    if (lama > 0.9) GAGAL(`${komp(mulai)} dtk: layar yang terlihat kosong ${lama.toFixed(1)} dtk sesudah "${sebelum.label}", sebelum "${kt.label}": jalankan scripts/kamera-kosong.mjs`);
 }
 
 // 5. Kode: caption tanpa stabilo, musik rata, render satu versi.
