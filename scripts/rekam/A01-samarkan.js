@@ -1,0 +1,49 @@
+/* Dijalankan di halaman (addInitScript): data uji toko contoh ditampilkan dengan nama yang wajar, nomor HP disamarkan.
+   Hanya teks di browser perekam; data toko tidak berubah. */
+(() => {
+  const DEPAN = ['Rina', 'Dewi', 'Laras', 'Nabila', 'Wulan', 'Tia', 'Maya', 'Ayu', 'Intan', 'Sinta', 'Putri', 'Fitri'];
+  const BELAKANG = ['Amalia', 'Lestari', 'Rahma', 'Safitri', 'Permata', 'Handayani', 'Kartika', 'Anggraini', 'Maharani', 'Puspita', 'Wardani', 'Utami', 'Pratiwi', 'Azzahra', 'Oktavia'];
+  const BUKAN_NAMA = /^(Umum|Reseller|Agen|Pembeli|Dua|Satu|Tiga|Tamu|Perwakilan|Customer|Toko|Pelanggan|Mitra|Grosir|Banyak|Kosong|Baru|Lama)$/;
+  const BARANG = /^(Gamis|Sarimbit|Kaos|Kemeja|Jas|Tunik|Bag|Tas|Pouch|Hijab|Mukena|Scarf|Setelan|Set|Dress|Koko|Rok|Celana|Blouse|Jaket|Produk|Madanapala|Sepatu|Daster|Outer|Cardigan|Piyama|Abaya|Khimar|Pashmina|Bergo|Legging|Varian)$/;
+  const MODEL = ['Gamis Naura', 'Gamis Alesha', 'Sarimbit Kirana', 'Tunik Safa', 'Kemeja Arka'];
+  const cincang = (s) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
+  const ganti = (s) => s
+    .replace(/“\s*UJI[^”]*”/g, '“Titip saldo untuk belanja”')
+    .replace(/UJI [^”]*(?:pending|topup)[^”]*/gi, 'Titip saldo untuk belanja')
+    .replace(/a\.n\. UJI[^·\n]*/g, 'a.n. Toko Contoh')
+    .replace(/UJI (?:[A-Z0-9]+ )*?(BRI|BCA|BNI|Mandiri)(?: \d{5,})/g, '$1 1234567890')
+    .replace(/UJI (?:[A-Z0-9]+ )?(?:Brand|BRAND)\b/g, 'Zameera')
+    .replace(/UJI DUP\d+[A-Z]? /g, '')
+    .replace(/UJI((?: (?:[A-Z]+\d*[A-Z]?|\d+[A-Z]?)(?= |$))+)(?: ([A-Z][a-z]+)(?: ([A-Z][a-z]+)(?= |$))?)?/g, (_, kode, kata, ekor) => {
+      const h = cincang(kode + (kata || ''));
+      if (!kata || (BUKAN_NAMA.test(kata) && /\/(preorder|products)/.test(location.pathname))) return MODEL[h % MODEL.length];
+      if (BARANG.test(kata)) return ekor ? `${kata} ${ekor}` : kata;
+      return `${BUKAN_NAMA.test(kata) ? DEPAN[h % DEPAN.length] : kata} ${BELAKANG[(h >>> 4) % BELAKANG.length]}`;
+    })
+    .replace(/Jl\. Uji Coba No\. \d+[^·]*?\([^)]*\)/g, 'Jl. Melati No. 12')
+    .replace(/Jl\. Uji Coba/g, 'Jl. Melati')
+    .replace(/ ?\((?:data )?uji[^)]*\)/gi, '')
+    .replace(/\bUJI\b ?/g, '')
+    .replace(/Gamis Menyusul/g, 'Gamis Naura')
+    .replace(/admin@kelolify\.com/g, 'admin@tokocontoh.id')
+    .replace(/(?<![\d.#])0\d{9,15}(?!\d)/g, (n) => `08xx-xxxx-${n.slice(-4)}`)
+    .replace(/0\d{3}\*+(\d{4})/g, '08xx****$1');
+  const sapu = (akar) => {
+    if (!akar) return;
+    const w = document.createTreeWalker(akar, NodeFilter.SHOW_TEXT);
+    while (w.nextNode()) {
+      const n = w.currentNode, v = n.nodeValue;
+      if (/^(SCRIPT|STYLE)$/.test(n.parentNode?.nodeName)) continue;
+      const g = ganti(v);
+      if (g !== v) n.nodeValue = g;
+      if (v.trim() === 'U' && n.parentNode.children.length === 0) { // huruf awal di lingkaran profil
+        let p = n.parentNode;
+        for (let i = 0; i < 3 && p.parentElement; i++) { p = p.parentElement; const t = p.textContent.replace(/^\s*U/, '').trim(); if (t) { const a = ganti(t)[0]; if (a !== 'U') n.nodeValue = v.replace('U', a); break; } }
+      }
+    }
+    for (const e of akar.querySelectorAll?.('input,textarea') ?? []) if (/UJI|0899\d/.test(e.value)) e.value = ganti(e.value);
+  };
+  window.__ganti = ganti;
+  const pasang = () => { sapu(document.body); new MutationObserver(() => sapu(document.body)).observe(document.body, { childList: true, subtree: true, characterData: true }); };
+  if (document.body) pasang(); else document.addEventListener('DOMContentLoaded', pasang);
+})();

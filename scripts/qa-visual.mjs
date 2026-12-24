@@ -33,7 +33,8 @@ const LEBAR = 1080;
 const TINGGI = 1920;
 const FPS = jenis === "tutorial" ? 60 : 30; // tutorial 60 fps (FPS_TUTORIAL)
 const AMAN = { atas: 220, bawah: 420, kiri: 60, kanan: 120 };
-const DURASI = jenis === "tutorial" ? [15, 300] : [15, 30]; // detik, termasuk penutup (tutorial 2–5 menit, putusan pemilik 17 Des 2026; contoh boleh pendek)
+const admin = process.argv.some((a) => /(^|[\\/])A\d{2}-/.test(a)); // serial admin boleh di atas 5 menit (pemilik 24 Des 2026)
+const DURASI = jenis === "tutorial" ? [15, admin ? 1200 : 300] : [15, 30]; // detik, termasuk penutup (tutorial 2–5 menit, putusan pemilik 17 Des 2026; contoh boleh pendek)
 
 const probe = JSON.parse(
   execFileSync("ffprobe", ["-v", "error", "-show_streams", "-show_format", "-of", "json", mp4]).toString(),

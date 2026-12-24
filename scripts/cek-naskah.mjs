@@ -19,7 +19,9 @@ if (!berkas) {
 }
 const ep = JSON.parse(readFileSync(berkas, "utf8"));
 const kamus = JSON.parse(readFileSync("naskah/tutorial/kamus-istilah.json", "utf8"));
-const istilah = [...kamus.layar.map((x) => x.istilah), ...kamus.kosakata].map((s) => s.toLowerCase());
+const admin = ep.seri === "admin"; // serial admin: sapaan Anda + istilah layar admin
+const kamusAdmin = admin ? JSON.parse(readFileSync("naskah/tutorial/kamus-istilah-admin.json", "utf8")).layar : [];
+const istilah = [...kamus.layar, ...kamusAdmin].map((x) => x.istilah).concat(kamus.kosakata).map((s) => s.toLowerCase());
 const hasil = [];
 const gagal = (t) => hasil.push(`GAGAL  ${t}`);
 const peringatan = (t) => hasil.push(`AWAS   ${t}`);
@@ -40,7 +42,8 @@ ep.kalimat.forEach((k, i) => {
   if (k.sorot && !k.teks.includes(k.sorot)) gagal(`${n}: sorot "${k.sorot}" tidak ada di teks`);
   if (k.sorot && !istilah.includes(k.sorot.toLowerCase())) peringatan(`${n}: sorot "${k.sorot}" belum ada di kamus istilah`);
   for (const h of kamus.hindari) if (new RegExp(`\\b${h.kata}\\b`, "i").test(k.teks)) gagal(`${n}: "${h.kata}" → pakai "${h.ganti}"`);
-  if (/\b(Anda)\b/.test(k.teks)) gagal(`${n}: sapaan pembeli = "kamu", bukan "Anda"`);
+  if (!admin && /\b(Anda)\b/.test(k.teks)) gagal(`${n}: sapaan pembeli = "kamu", bukan "Anda"`);
+  if (admin && /\b(kamu\w*|\w+mu)\b/i.test(k.teks.replace(/\b(kemu|temu|ilmu|semu|tamu|jamu)\b/gi, ""))) gagal(`${n}: sapaan admin = "Anda", bukan "kamu"`);
   if (/[A-Z]{4,}/.test(k.teks.replace(/\b(PO|DP)\b/g, ""))) peringatan(`${n}: ada HURUF KAPITAL untuk penekanan`);
   if (k.narasi && !existsSync(`public/${k.narasi}`)) gagal(`${n}: berkas narasi public/${k.narasi} tidak ada`);
 });

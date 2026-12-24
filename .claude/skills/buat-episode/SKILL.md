@@ -251,3 +251,21 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).
 Satu episode = satu PR (naskah + skrip rekam + daftar episode). MP4 dan rekaman tidak di-commit.
+
+## 9. Serial tutorial admin (pemilik 24 Des 2026)
+Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
+- **Penonton:** pemilik dan admin toko penyewa. Sapaan **Anda** (cek-naskah GAGAL pada "kamu"). Orang yang berbelanja disebut **pelanggan**.
+- **Id** `A01-<slug>`, `A02-…`, dengan `"seri": "admin"` di naskahnya. Nama tombol dari `naskah/tutorial/kamus-istilah-admin.json`.
+- **Pelajaran A01** (24 Des 2026): rekam per bab, lalu `--gabung`, lalu geser garis kotak yang memotong tulisan (`A01-rapikan-kotak.py`, sekaligus `tampil-sampai.py`), baru cek-sop.
+  Sisakan sela terukur ≤ 0,55 dtk di cloud: ffmpeg di PC mengukur hening lebih panjang (sampai 0,28 dtk) dan cek-sop di sana bisa GAGAL. Foto bukti transfer toko contoh bertulisan "UJI": ganti di perekam.
+- **Folder hasil sendiri** (permintaan pemilik): `out/tutorial-admin/<id>/` di PC, `/mnt/project-files/video/tutorial-admin/<id>/` di project.
+- **Layar HP tegak 9:16** (pilihan pemilik 24 Des 2026). Fitur khusus laptop (Kasir) memakai `bingkai: "laptop"`.
+- **Durasi boleh lebih dari 5 menit**; tiap tab dijelaskan satu per satu. Salam penutup "Selamat bekerja!".
+- **Rinci sampai ke dalam** (revisi pemilik 24 Des 2026, "apa bisa di detailkan lagi"): episode pengenalan tidak berhenti di nama tab. Buka
+  satu kartu di tiap menu, lalu jelaskan label di kartunya, isi halaman detailnya, dan guna tiap tombol utamanya.
+- **Rekam sebagai admin di contoh.kelolify.com, hanya melihat.** Jangan menekan ACC, Setujui, Tolak, Hapus, Arsipkan, atau Simpan; tombol itu
+  hanya disorot. Nama data uji berawalan "UJI …" dan nomor HP diganti nama fiktif di layar rekaman, lalu dicek dengan OCR (pola 5v).
+- **Suara episode panjang (>60 kalimat) lewat list node** (24 Des 2026, A01 169 kalimat): isi `creative_add_flow_list_node` maks 20 kalimat per
+  list (53 ditolak 429 "too many content generations queued"), sambungkan ke satu node tts mode `each`, jalankan satu node per ±28 dtk. Jangan
+  baca hasilnya lewat `creative_get_flow_run_status` (±3 rb token per kalimat): ambil mp3-nya dari `GET /v1/history` +
+  `/v1/history/<id>/audio` (kunci dummy, `dialogue[0].text` = prompt). Pangkas hening, lalu cocokkan ucapan tiap bab dengan speech-to-text.
