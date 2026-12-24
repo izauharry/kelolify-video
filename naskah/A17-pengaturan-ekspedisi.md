@@ -1,6 +1,6 @@
 # A17 · Atur ekspedisi dan ongkir (serial tutorial admin)
 
-- **Status:** naskah versi 1 (136 kalimat, 15 langkah, perkiraan 10,5 menit) menunggu persetujuan pemilik. Belum ada suara atau rekaman.
+- **Status:** naskah versi 1 (136 kalimat, 15 langkah) disetujui pemilik 25 Des 2026 00.18 WIB. Suara Laras selesai (9:57), menunggu persetujuan pemilik. Belum ada rekaman layar.
 - **Data:** `naskah/tutorial/A17-pengaturan-ekspedisi.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Pengaturan Ekspedisi. Putusan pemilik 24 Des 2026: ekspedisi dibuat sendiri; rekening dan Saldo Bank digabung di A18.
 - **Batas dengan episode lain:** mengisi ongkir paket (Set Ongkir), mengemas, dan resi ada di A16. Rekening dan Saldo Bank di A18.
