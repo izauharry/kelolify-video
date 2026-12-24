@@ -10,7 +10,7 @@
  "rekaman": "rekaman/A04-buat-produk-ready-stock",
  "potong": {
   "mulai": 0,
-  "selesai": 671.43
+  "selesai": 688.28
  },
  "langkah": [
   {
@@ -21,72 +21,72 @@
   {
    "nomor": 2,
    "judul": "General: nama dan brand",
-   "mulai": 27.18
+   "mulai": 26.68
   },
   {
    "nomor": 3,
    "judul": "Variasi: isi warna dan ukuran",
-   "mulai": 82.43
+   "mulai": 81.08
   },
   {
    "nomor": 4,
    "judul": "Variasi: foto untuk tiap warna",
-   "mulai": 139.99
+   "mulai": 137.79
   },
   {
    "nomor": 5,
    "judul": "Variasi: pilih yang dijual",
-   "mulai": 187.65
+   "mulai": 184.7
   },
   {
    "nomor": 6,
    "judul": "Harga jual: sama semua",
-   "mulai": 218.29
+   "mulai": 214.79
   },
   {
    "nomor": 7,
    "judul": "Harga jual: beda per varian",
-   "mulai": 260.72
+   "mulai": 256.57
   },
   {
    "nomor": 8,
    "judul": "Harga tambahan untuk ukuran besar",
-   "mulai": 308.48
+   "mulai": 303.68
   },
   {
    "nomor": 9,
    "judul": "Diskon khusus produk ini",
-   "mulai": 349.191
+   "mulai": 343.791
   },
   {
    "nomor": 10,
    "judul": "Harga modal: tiga cara mengisi",
-   "mulai": 411.192
+   "mulai": 404.942
   },
   {
    "nomor": 11,
    "judul": "Harga modal: beda per varian",
-   "mulai": 467.052
+   "mulai": 460.102
   },
   {
    "nomor": 12,
    "judul": "Berat: untuk hitung ongkir",
-   "mulai": 538.442
+   "mulai": 530.492
   },
   {
    "nomor": 13,
    "judul": "Stok: jumlah tiap varian",
-   "mulai": 558.252
+   "mulai": 549.902
   },
   {
    "nomor": 14,
    "judul": "Foto: cover dan panduan ukuran",
-   "mulai": 609.932
+   "mulai": 600.832
   },
   {
    "nomor": 15,
    "judul": "Simpan, lalu cek di toko",
-   "mulai": 638.422
+   "mulai": 628.822
   }
  ],
  "kalimat": [
@@ -98,1207 +98,1208 @@
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/001.mp3"
   },
   {
-   "mulai": 5.17,
-   "selesai": 9.41,
+   "mulai": 5.12,
+   "selesai": 9.36,
    "teks": "Yuk, kita buat produknya bareng, dari nol sampai tampil di toko.",
    "narasiDari": "[cheerfully] Yuk, kita buat produknya bareng, dari nol sampai tampil di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/002.mp3"
   },
   {
-   "mulai": 9.76,
-   "selesai": 14.58,
+   "mulai": 9.66,
+   "selesai": 14.48,
    "teks": "Contohnya, tunik tiga warna dengan ukuran M, L, dan XL.",
    "narasiDari": "[friendly] Contohnya, tunik tiga warna dengan ukuran M, L, dan XL. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/003.mp3"
   },
   {
-   "mulai": 14.93,
-   "selesai": 17.01,
+   "mulai": 14.78,
+   "selesai": 16.86,
    "teks": "Buka menu Produk di bawah layar.",
    "sorot": "Produk",
    "narasiDari": "[friendly] Buka menu Produk di bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/004.mp3"
   },
   {
-   "mulai": 17.36,
-   "selesai": 19.94,
+   "mulai": 17.16,
+   "selesai": 19.74,
    "teks": "Di atas daftarnya, klik Tambah Produk.",
    "sorot": "Tambah Produk",
    "narasiDari": "[friendly] Di atas daftarnya, klik Tambah Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/005.mp3"
   },
   {
-   "mulai": 20.29,
-   "selesai": 23.99,
+   "mulai": 20.04,
+   "selesai": 23.74,
    "teks": "Isiannya dibagi enam tab, dari General sampai Foto.",
    "sorot": "General",
    "narasiDari": "[warmly] Isiannya dibagi enam tab, dari General sampai Foto. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/006.mp3"
   },
   {
-   "mulai": 24.34,
-   "selesai": 26.88,
+   "mulai": 24.04,
+   "selesai": 26.58,
    "teks": "Kita isi berurutan dari kiri ke kanan, ya.",
    "narasiDari": "[friendly] Kita isi berurutan dari kiri ke kanan, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/007.mp3"
   },
   {
-   "mulai": 27.53,
-   "selesai": 30.66,
+   "mulai": 27.03,
+   "selesai": 30.16,
    "teks": "Mulai dari Tipe Produk. Ada dua pilihan di sini.",
    "sorot": "Tipe Produk",
    "narasiDari": "[friendly] Mulai dari Tipe Produk. Ada dua pilihan di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/008.mp3"
   },
   {
-   "mulai": 31.01,
-   "selesai": 34.21,
+   "mulai": 30.46,
+   "selesai": 33.66,
    "teks": "Pre-order untuk barang yang masih harus dipesan ke supplier.",
    "sorot": "Pre-order",
    "narasiDari": "[friendly] Pri-order untuk barang yang masih harus dipesan ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/009.mp3"
   },
   {
-   "mulai": 34.56,
-   "selesai": 37.44,
+   "mulai": 33.96,
+   "selesai": 36.84,
    "teks": "Ready Stok untuk barang yang sudah ada di tangan Anda.",
    "sorot": "Ready Stok",
    "narasiDari": "[friendly] Redi stok untuk barang yang sudah ada di tangan Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/010.mp3"
   },
   {
-   "mulai": 37.79,
-   "selesai": 41.27,
+   "mulai": 37.14,
+   "selesai": 40.62,
    "teks": "Tunik ini sudah ada barangnya, jadi pilih Ready Stok.",
    "sorot": "Ready Stok",
    "narasiDari": "[friendly] Tunik ini sudah ada barangnya, jadi pilih redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/011.mp3"
   },
   {
-   "mulai": 41.62,
-   "selesai": 46.1,
+   "mulai": 40.92,
+   "selesai": 45.4,
    "teks": "Pastikan tipenya benar, karena setelah disimpan tidak bisa diganti.",
    "narasiDari": "[friendly] Pastikan tipenya benar, karena setelah disimpan tidak bisa diganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/012.mp3"
   },
   {
-   "mulai": 46.45,
-   "selesai": 50.18,
+   "mulai": 45.7,
+   "selesai": 49.43,
    "teks": "Lalu tulis nama produknya, misalnya Tunik Alesha.",
    "narasiDari": "[friendly] Lalu tulis nama produknya, misalnya Tunik Alesha. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/013.mp3"
   },
   {
-   "mulai": 50.53,
-   "selesai": 53.73,
+   "mulai": 49.73,
+   "selesai": 52.93,
    "teks": "Di Brand, ketik mereknya dan pilih dari daftar.",
    "sorot": "Brand",
    "narasiDari": "[warmly] Di Brand, ketik mereknya dan pilih dari daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/014.mp3"
   },
   {
-   "mulai": 54.08,
-   "selesai": 57.63,
+   "mulai": 53.23,
+   "selesai": 56.78,
    "teks": "Kalau mereknya belum ada, klik Buat brand di bawahnya.",
    "sorot": "Buat brand",
    "narasiDari": "[warmly] Kalau mereknya belum ada, klik Buat brand di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/015.mp3"
   },
   {
-   "mulai": 57.98,
-   "selesai": 61.89,
+   "mulai": 57.08,
+   "selesai": 60.99,
    "teks": "Kategori diisi jenis barangnya. Untuk contoh ini, Tunik.",
    "sorot": "Kategori",
    "narasiDari": "[friendly] Kategori diisi jenis barangnya. Untuk contoh ini, Tunik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/016.mp3"
   },
   {
-   "mulai": 62.24,
-   "selesai": 67.13,
+   "mulai": 61.29,
+   "selesai": 66.18,
    "teks": "Segmen artinya untuk siapa, misalnya Anak atau Dewasa.",
    "sorot": "Segmen",
    "narasiDari": "[friendly] Segmen artinya untuk siapa, misalnya Anak atau Dewasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/017.mp3"
   },
   {
-   "mulai": 67.48,
-   "selesai": 71.43,
+   "mulai": 66.48,
+   "selesai": 70.43,
    "teks": "Kategori dan Segmen boleh kosong, tapi sebaiknya diisi.",
    "narasiDari": "[friendly] Kategori dan Segmen boleh kosong, tapi sebaiknya diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/018.mp3"
   },
   {
-   "mulai": 71.78,
-   "selesai": 74.41,
+   "mulai": 70.73,
+   "selesai": 73.36,
    "teks": "Pelanggan jadi lebih gampang mencari barangnya.",
    "narasiDari": "[friendly] Pelanggan jadi lebih gampang mencari barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/019.mp3"
   },
   {
-   "mulai": 74.76,
-   "selesai": 78.89,
+   "mulai": 73.66,
+   "selesai": 77.79,
    "teks": "Di Deskripsi, tulis bahan, ukuran, dan cara perawatannya.",
    "sorot": "Deskripsi",
    "narasiDari": "[friendly] Di Deskripsi, tulis bahan, ukuran, dan cara perawatannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/020.mp3"
   },
   {
-   "mulai": 79.24,
-   "selesai": 82.13,
+   "mulai": 78.09,
+   "selesai": 80.98,
    "teks": "Jadi pelanggan tidak perlu tanya lagi lewat chat.",
    "narasiDari": "[friendly] Jadi pelanggan tidak perlu tanya lagi lewat chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/021.mp3"
   },
   {
-   "mulai": 82.78,
-   "selesai": 87.8,
+   "mulai": 81.43,
+   "selesai": 86.45,
    "teks": "Sekarang pindah ke tab Variasi. Isinya pilihan yang bisa dipesan pelanggan.",
    "sorot": "Variasi",
    "narasiDari": "[friendly] Sekarang pindah ke tab Variasi. Isinya pilihan yang bisa dipesan pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/022.mp3"
   },
   {
-   "mulai": 88.15,
-   "selesai": 91.51,
+   "mulai": 86.75,
+   "selesai": 90.11,
    "teks": "Barangnya cuma satu macam? Tab ini dilewati saja.",
    "narasiDari": "[friendly] Barangnya cuma satu macam? Tab ini dilewati saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/023.mp3"
   },
   {
-   "mulai": 91.86,
-   "selesai": 96.08,
+   "mulai": 90.41,
+   "selesai": 94.63,
    "teks": "Cuma beda warna, misalnya kerudung? Cukup buat satu grup.",
    "narasiDari": "[warmly] Cuma beda warna, misalnya kerudung? Cukup buat satu grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/024.mp3"
   },
   {
-   "mulai": 96.43,
-   "selesai": 100.23,
+   "mulai": 94.93,
+   "selesai": 98.73,
    "teks": "Tunik kita punya warna dan ukuran, jadi butuh dua grup.",
    "narasiDari": "[friendly] Tunik kita punya warna dan ukuran, jadi butuh dua grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/025.mp3"
   },
   {
-   "mulai": 100.58,
-   "selesai": 103.41,
+   "mulai": 99.03,
+   "selesai": 101.86,
    "teks": "Satu produk bisa punya paling banyak tiga grup.",
    "narasiDari": "[friendly] Satu produk bisa punya paling banyak tiga grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/026.mp3"
   },
   {
-   "mulai": 103.76,
-   "selesai": 107.69,
+   "mulai": 102.16,
+   "selesai": 106.09,
    "teks": "Klik Tambah Grup Variasi, lalu tulis Warna di Nama Grup.",
    "sorot": "Tambah Grup Variasi",
    "narasiDari": "[friendly] Klik Tambah Grup Variasi, lalu tulis Warna di Nama Grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/027.mp3"
   },
   {
-   "mulai": 108.04,
-   "selesai": 111.02,
+   "mulai": 106.39,
+   "selesai": 109.37,
    "teks": "Isi pilihannya satu per satu, mulai dari Mocca.",
    "narasiDari": "[friendly] Isi pilihannya satu per satu, mulai dari Mocca. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/028.mp3"
   },
   {
-   "mulai": 111.37,
-   "selesai": 114.72,
+   "mulai": 109.67,
+   "selesai": 113.02,
    "teks": "Klik Tambah Opsi untuk menambah Olive, lalu Black.",
    "sorot": "Tambah Opsi",
    "narasiDari": "[friendly] Klik Tambah Opsi untuk menambah Olive, lalu Black. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/029.mp3"
   },
   {
-   "mulai": 115.07,
-   "selesai": 118.57,
+   "mulai": 113.32,
+   "selesai": 116.82,
    "teks": "Urutannya bisa diatur dengan tanda panah di samping namanya.",
    "narasiDari": "[friendly] Urutannya bisa diatur dengan tanda panah di samping namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/030.mp3"
   },
   {
-   "mulai": 118.92,
-   "selesai": 121.97,
+   "mulai": 117.12,
+   "selesai": 120.17,
    "teks": "Salah tambah? Klik tanda silang untuk menghapusnya.",
    "narasiDari": "[friendly] Salah tambah? Klik tanda silang untuk menghapusnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/031.mp3"
   },
   {
-   "mulai": 122.32,
-   "selesai": 126.15,
+   "mulai": 120.47,
+   "selesai": 124.3,
    "teks": "Berikutnya ukuran. Klik Tambah Grup Variasi sekali lagi.",
    "sorot": "Tambah Grup Variasi",
    "narasiDari": "[friendly] Berikutnya ukuran. Klik Tambah Grup Variasi sekali lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/032.mp3"
   },
   {
-   "mulai": 126.5,
-   "selesai": 130.8,
+   "mulai": 124.6,
+   "selesai": 128.9,
    "teks": "Tulis Ukuran, lalu isi M, L, dan XL.",
    "narasiDari": "[warmly] Tulis Ukuran, lalu isi M, L, dan XL. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/033.mp3"
   },
   {
-   "mulai": 131.15,
-   "selesai": 135.07,
+   "mulai": 129.2,
+   "selesai": 133.12,
    "teks": "Sering pakai ukuran yang sama? Simpan dulu di Template Variasi.",
    "sorot": "Template Variasi",
    "narasiDari": "[friendly] Sering pakai ukuran yang sama? Simpan dulu di Template Variasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/034.mp3"
   },
   {
-   "mulai": 135.42,
-   "selesai": 139.69,
+   "mulai": 133.42,
+   "selesai": 137.69,
    "teks": "Menunya ada di Akun. Nanti tombolnya muncul di sini, tinggal klik.",
    "sorot": "Akun",
    "narasiDari": "[friendly] Menunya ada di Akun. Nanti tombolnya muncul di sini, tinggal klik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/035.mp3"
   },
   {
-   "mulai": 140.34,
-   "selesai": 144.23,
+   "mulai": 138.14,
+   "selesai": 142.03,
    "teks": "Sekarang foto untuk tiap warna, supaya pelanggan tidak salah pilih.",
    "narasiDari": "[friendly] Sekarang foto untuk tiap warna, supaya pelanggan tidak salah pilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/036.mp3"
   },
   {
-   "mulai": 144.58,
-   "selesai": 147.49,
+   "mulai": 142.33,
+   "selesai": 145.24,
    "teks": "Di grup Warna, aktifkan Gambar per opsi.",
    "sorot": "Gambar per opsi",
    "narasiDari": "[friendly] Di grup Warna, aktifkan Gambar per opsi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/037.mp3"
   },
   {
-   "mulai": 147.84,
-   "selesai": 151.66,
+   "mulai": 145.54,
+   "selesai": 149.36,
    "teks": "Di kiri Mocca, Olive, dan Black sekarang ada kotak foto.",
    "narasiDari": "[friendly] Di kiri Mocca, Olive, dan Black sekarang ada kotak foto. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/038.mp3"
   },
   {
-   "mulai": 152.01,
-   "selesai": 155.85,
+   "mulai": 149.66,
+   "selesai": 153.5,
    "teks": "Klik kotak di kiri Mocca, lalu pilih foto tunik warna Mocca.",
    "narasiDari": "[friendly] Klik kotak di kiri Mocca, lalu pilih foto tunik warna Mocca. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/039.mp3"
   },
   {
-   "mulai": 156.2,
-   "selesai": 158.17,
+   "mulai": 153.8,
+   "selesai": 155.77,
    "teks": "Lanjutkan untuk Olive dan Black.",
    "narasiDari": "[friendly] Lanjutkan untuk Olive dan Black. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/040.mp3"
   },
   {
-   "mulai": 158.52,
-   "selesai": 162.73,
+   "mulai": 156.07,
+   "selesai": 160.28,
    "teks": "Satu warna cukup satu foto. Pilih yang warnanya paling jelas.",
    "narasiDari": "[friendly] Satu warna cukup satu foto. Pilih yang warnanya paling jelas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/041.mp3"
   },
   {
-   "mulai": 163.08,
-   "selesai": 167.18,
+   "mulai": 160.58,
+   "selesai": 164.68,
    "teks": "Salah foto? Klik silang kecil di fotonya, lalu pilih ulang.",
    "narasiDari": "[warmly] Salah foto? Klik silang kecil di fotonya, lalu pilih ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/042.mp3"
   },
   {
-   "mulai": 167.53,
-   "selesai": 171.17,
+   "mulai": 164.98,
+   "selesai": 168.62,
    "teks": "Grup Ukuran tidak perlu foto, karena modelnya sama saja.",
    "narasiDari": "[friendly] Grup Ukuran tidak perlu foto, karena modelnya sama saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/043.mp3"
   },
   {
-   "mulai": 171.52,
-   "selesai": 175.63,
+   "mulai": 168.92,
+   "selesai": 173.03,
    "teks": "Foto warna ini otomatis masuk ke deretan foto di halaman produk.",
    "narasiDari": "[friendly] Foto warna ini otomatis masuk ke deretan foto di halaman produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/044.mp3"
   },
   {
-   "mulai": 175.98,
-   "selesai": 178.73,
+   "mulai": 173.33,
+   "selesai": 176.08,
    "teks": "Jadi tidak perlu diunggah lagi di tab Foto.",
    "sorot": "Foto",
    "narasiDari": "[friendly] Jadi tidak perlu diunggah lagi di tab Foto. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/045.mp3"
   },
   {
-   "mulai": 179.08,
-   "selesai": 182.92,
+   "mulai": 176.38,
+   "selesai": 180.22,
    "teks": "Waktu pelanggan klik Olive, fotonya langsung pindah ke warna Olive.",
    "narasiDari": "[friendly] Waktu pelanggan klik Olive, fotonya langsung pindah ke warna Olive. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/046.mp3"
   },
   {
-   "mulai": 183.27,
-   "selesai": 187.35,
+   "mulai": 180.52,
+   "selesai": 184.6,
    "teks": "Fotonya belum lengkap? Kosongkan dulu, nanti ditambah lewat Edit.",
    "sorot": "Edit",
    "narasiDari": "[friendly] Fotonya belum lengkap? Kosongkan dulu, nanti ditambah lewat Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/047.mp3"
   },
   {
-   "mulai": 188.0,
-   "selesai": 190.54,
+   "mulai": 185.05,
+   "selesai": 187.59,
    "teks": "Di bawahnya ada Kombinasi yang Dijual.",
    "sorot": "Kombinasi yang Dijual",
    "narasiDari": "[friendly] Di bawahnya ada Kombinasi yang Dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/048.mp3"
   },
   {
-   "mulai": 190.89,
-   "selesai": 195.01,
+   "mulai": 187.89,
+   "selesai": 192.01,
    "teks": "Tiga warna dan tiga ukuran otomatis jadi sembilan varian.",
    "narasiDari": "[friendly] Tiga warna dan tiga ukuran otomatis jadi sembilan varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/049.mp3"
   },
   {
-   "mulai": 195.36,
-   "selesai": 198.9,
+   "mulai": 192.31,
+   "selesai": 195.85,
    "teks": "Misalnya, warna Black tidak ada ukuran XL-nya.",
    "narasiDari": "[friendly] Misalnya, warna Black tidak ada ukuran XL-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/050.mp3"
   },
   {
-   "mulai": 199.25,
-   "selesai": 203.67,
+   "mulai": 196.15,
+   "selesai": 200.57,
    "teks": "Hilangkan centang XL di tabel Black, jadi tinggal delapan varian.",
    "narasiDari": "[warmly] Hilangkan centang XL di tabel Black, jadi tinggal delapan varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/051.mp3"
   },
   {
-   "mulai": 204.02,
-   "selesai": 207.04,
+   "mulai": 200.87,
+   "selesai": 203.89,
    "teks": "Varian tanpa centang tidak akan muncul di toko.",
    "narasiDari": "[friendly] Varian tanpa centang tidak akan muncul di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/052.mp3"
   },
   {
-   "mulai": 207.39,
-   "selesai": 211.46,
+   "mulai": 204.19,
+   "selesai": 208.26,
    "teks": "Kalau satu ukuran kosong di semua warna, hilangkan centangnya di atas.",
    "narasiDari": "[friendly] Kalau satu ukuran kosong di semua warna, hilangkan centangnya di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/053.mp3"
   },
   {
-   "mulai": 211.81,
-   "selesai": 214.59,
+   "mulai": 208.56,
+   "selesai": 211.34,
    "teks": "Sekali klik, semua warna ikut berubah.",
    "narasiDari": "[friendly] Sekali klik, semua warna ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/054.mp3"
   },
   {
-   "mulai": 214.94,
-   "selesai": 217.99,
+   "mulai": 211.64,
+   "selesai": 214.69,
    "teks": "Polanya sama dengan produk lain? Pakai Salin pola.",
    "sorot": "Salin pola",
    "narasiDari": "[warmly] Polanya sama dengan produk lain? Pakai Salin pola. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/055.mp3"
   },
   {
-   "mulai": 218.64,
-   "selesai": 222.02,
+   "mulai": 215.14,
+   "selesai": 218.52,
    "teks": "Lanjut ke tab Harga. Yang pertama, harga jualnya.",
    "sorot": "Harga",
    "narasiDari": "[friendly] Lanjut ke tab Harga. Yang pertama, harga jualnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/056.mp3"
   },
   {
-   "mulai": 222.37,
-   "selesai": 226.17,
+   "mulai": 218.82,
+   "selesai": 222.62,
    "teks": "Kalau semua varian harganya sama, pilih Tidak, sama semua.",
    "sorot": "Tidak, sama semua",
    "narasiDari": "[friendly] Kalau semua varian harganya sama, pilih Tidak, sama semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/057.mp3"
   },
   {
-   "mulai": 226.52,
-   "selesai": 230.74,
+   "mulai": 222.92,
+   "selesai": 227.14,
    "teks": "Isi satu angka di Harga Normal, misalnya 150 ribu.",
    "sorot": "Harga Normal",
    "narasiDari": "[friendly] Isi satu angka di Harga Normal, misalnya seratus lima puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/058.mp3"
   },
   {
-   "mulai": 231.09,
-   "selesai": 234.25,
+   "mulai": 227.44,
+   "selesai": 230.6,
    "teks": "Ini harga untuk pelanggan umum, sebelum dipotong diskon.",
    "narasiDari": "[friendly] Ini harga untuk pelanggan umum, sebelum dipotong diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/059.mp3"
   },
   {
-   "mulai": 234.6,
-   "selesai": 236.59,
+   "mulai": 230.9,
+   "selesai": 232.89,
    "teks": "Lihat kotak Yang dibayar pembeli.",
    "sorot": "Yang dibayar pembeli",
    "narasiDari": "[warmly] Lihat kotak Yang dibayar pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/060.mp3"
   },
   {
-   "mulai": 236.94,
-   "selesai": 241.85,
+   "mulai": 233.19,
+   "selesai": 238.1,
    "teks": "Pelanggan umum bayar 150 ribu. Di bawahnya, harga untuk mitra.",
    "narasiDari": "[friendly] Pelanggan umum bayar seratus lima puluh ribu. Di bawahnya, harga untuk mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/061.mp3"
   },
   {
-   "mulai": 242.2,
-   "selesai": 244.92,
+   "mulai": 238.4,
+   "selesai": 241.12,
    "teks": "Di toko contoh ini ada dua level mitra.",
    "narasiDari": "[friendly] Di toko contoh ini ada dua level mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/062.mp3"
   },
   {
-   "mulai": 245.27,
-   "selesai": 250.17,
+   "mulai": 241.42,
+   "selesai": 246.32,
    "teks": "Level pertama diskon 10 persen, jadi bayar 135 ribu.",
    "narasiDari": "[friendly] Level pertama diskon sepuluh persen, jadi bayar seratus tiga puluh lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/063.mp3"
   },
   {
-   "mulai": 250.52,
-   "selesai": 256.4,
+   "mulai": 246.62,
+   "selesai": 252.5,
    "teks": "Level kedua diskon 15 persen, jadi bayar 127.500.",
    "narasiDari": "[friendly] Level kedua diskon lima belas persen, jadi bayar seratus dua puluh tujuh ribu lima ratus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/064.mp3"
   },
   {
-   "mulai": 256.75,
-   "selesai": 260.42,
+   "mulai": 252.8,
+   "selesai": 256.47,
    "teks": "Nama level dan diskonnya mengikuti Grup Pelanggan di toko Anda.",
    "sorot": "Grup Pelanggan",
    "narasiDari": "[friendly] Nama level dan diskonnya mengikuti Grup Pelanggan di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/065.mp3"
   },
   {
-   "mulai": 261.07,
-   "selesai": 265.46,
+   "mulai": 256.92,
+   "selesai": 261.31,
    "teks": "Sekarang contoh kedua. Ukuran XL lebih mahal sepuluh ribu.",
    "narasiDari": "[friendly] Sekarang contoh kedua. Ukuran XL lebih mahal sepuluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/066.mp3"
   },
   {
-   "mulai": 265.81,
-   "selesai": 270.65,
+   "mulai": 261.61,
+   "selesai": 266.45,
    "teks": "Pilih Ya, beda per varian. Lalu tentukan apa yang membedakan harganya.",
    "sorot": "Ya, beda per varian",
    "narasiDari": "[friendly] Pilih Ya, beda per varian. Lalu tentukan apa yang membedakan harganya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/067.mp3"
   },
   {
-   "mulai": 271.0,
-   "selesai": 274.86,
+   "mulai": 266.75,
+   "selesai": 270.61,
    "teks": "Yang beda cuma ukurannya, jadi hilangkan centang Warna.",
    "narasiDari": "[friendly] Yang beda cuma ukurannya, jadi hilangkan centang Warna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/068.mp3"
   },
   {
-   "mulai": 275.21,
-   "selesai": 280.75,
+   "mulai": 270.91,
+   "selesai": 276.45,
    "teks": "Sekarang Anda cukup mengisi tiga harga, untuk M, L, dan XL.",
    "narasiDari": "[warmly] Sekarang Anda cukup mengisi tiga harga, untuk M, L, dan XL. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/069.mp3"
   },
   {
-   "mulai": 281.1,
-   "selesai": 285.09,
+   "mulai": 276.75,
+   "selesai": 280.74,
    "teks": "Isi M 150 ribu, lalu klik Berikutnya.",
    "sorot": "Berikutnya",
    "narasiDari": "[warmly] Isi M, seratus lima puluh ribu, lalu klik Berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/070.mp3"
   },
   {
-   "mulai": 285.44,
-   "selesai": 290.74,
+   "mulai": 281.04,
+   "selesai": 286.34,
    "teks": "L juga 150 ribu. Setelah itu, XL 160 ribu.",
    "narasiDari": "[friendly] L juga seratus lima puluh ribu. Setelah itu, XL seratus enam puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/071.mp3"
   },
   {
-   "mulai": 291.09,
-   "selesai": 296.7,
+   "mulai": 286.64,
+   "selesai": 292.25,
    "teks": "Diskonnya tetap jalan. Mitra level pertama bayar 144 ribu untuk XL.",
    "narasiDari": "[friendly] Diskonnya tetap jalan. Mitra level pertama bayar seratus empat puluh empat ribu untuk XL. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/072.mp3"
   },
   {
-   "mulai": 297.05,
-   "selesai": 300.65,
+   "mulai": 292.55,
+   "selesai": 296.15,
    "teks": "Kalau yang beda harga itu warnanya, centang Warna saja.",
    "narasiDari": "[friendly] Kalau yang beda harga itu warnanya, centang Warna saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/073.mp3"
   },
   {
-   "mulai": 301.0,
-   "selesai": 304.83,
+   "mulai": 296.45,
+   "selesai": 300.28,
    "teks": "Kalau warna dan ukuran sama-sama berpengaruh, centang dua-duanya.",
    "narasiDari": "[friendly] Kalau warna dan ukuran sama-sama berpengaruh, centang dua-duanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/074.mp3"
   },
   {
-   "mulai": 305.18,
-   "selesai": 308.18,
+   "mulai": 300.58,
+   "selesai": 303.58,
    "teks": "Nanti harganya diisi untuk setiap kombinasi.",
    "narasiDari": "[friendly] Nanti harganya diisi untuk setiap kombinasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/075.mp3"
   },
   {
-   "mulai": 308.83,
-   "selesai": 312.64,
+   "mulai": 304.03,
+   "selesai": 307.84,
    "teks": "Ada cara lain untuk ukuran besar, yaitu Harga tambahan.",
    "sorot": "Harga tambahan",
    "narasiDari": "[friendly] Ada cara lain untuk ukuran besar, yaitu Harga tambahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/076.mp3"
   },
   {
-   "mulai": 312.99,
-   "selesai": 316.4,
+   "mulai": 308.14,
+   "selesai": 311.55,
    "teks": "Bedanya, harga tambahan tidak ikut kena diskon.",
    "narasiDari": "[friendly] Bedanya, harga tambahan tidak ikut kena diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/077.mp3"
   },
   {
-   "mulai": 316.75,
-   "selesai": 322.1,
+   "mulai": 311.85,
+   "selesai": 317.2,
    "teks": "Contohnya, XL kita isi 150 ribu, sama dengan ukuran lain.",
    "narasiDari": "[warmly] Contohnya, XL kita isi seratus lima puluh ribu, sama dengan ukuran lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/078.mp3"
   },
   {
-   "mulai": 322.45,
-   "selesai": 325.821,
+   "mulai": 317.5,
+   "selesai": 320.871,
    "teks": "Centang Harga tambahan, lalu isi 10 ribu.",
    "sorot": "Harga tambahan",
    "narasiDari": "[warmly] Centang Harga tambahan, lalu isi sepuluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/079.mp3"
   },
   {
-   "mulai": 326.171,
-   "selesai": 329.141,
+   "mulai": 321.171,
+   "selesai": 324.141,
    "teks": "Pelanggan umum tetap bayar 160 ribu.",
    "narasiDari": "[friendly] Pelanggan umum tetap bayar seratus enam puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/080.mp3"
   },
   {
-   "mulai": 329.491,
-   "selesai": 335.091,
+   "mulai": 324.441,
+   "selesai": 330.041,
    "teks": "Tapi mitra level pertama bayar 145 ribu, bukan 144 ribu.",
    "narasiDari": "[friendly] Tapi mitra level pertama bayar seratus empat puluh lima ribu, bukan seratus empat puluh empat ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/081.mp3"
   },
   {
-   "mulai": 335.441,
-   "selesai": 340.291,
+   "mulai": 330.341,
+   "selesai": 335.191,
    "teks": "Yang didiskon cuma 150 ribunya. Tambahan 10 ribunya tetap utuh.",
    "narasiDari": "[friendly] Yang didiskon cuma seratus lima puluh ribunya. Tambahan sepuluh ribunya tetap utuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/082.mp3"
   },
   {
-   "mulai": 340.641,
-   "selesai": 343.901,
+   "mulai": 335.491,
+   "selesai": 338.751,
    "teks": "Pilih salah satu saja, sesuai kebiasaan toko Anda.",
    "narasiDari": "[friendly] Pilih salah satu saja, sesuai kebiasaan toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/083.mp3"
   },
   {
-   "mulai": 344.251,
-   "selesai": 348.891,
+   "mulai": 339.051,
+   "selesai": 343.691,
    "teks": "Di contoh ini kita pakai cara pertama, XL 160 ribu.",
    "narasiDari": "[friendly] Di contoh ini kita pakai cara pertama, XL seratus enam puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/084.mp3"
   },
   {
-   "mulai": 349.541,
-   "selesai": 351.961,
+   "mulai": 344.141,
+   "selesai": 346.561,
    "teks": "Turun sedikit, ada Pengaturan Diskon.",
    "sorot": "Pengaturan Diskon",
    "narasiDari": "[friendly] Turun sedikit, ada Pengaturan Diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/085.mp3"
   },
   {
-   "mulai": 352.311,
-   "selesai": 356.091,
+   "mulai": 346.861,
+   "selesai": 350.641,
    "teks": "Kalau dikosongkan, produk ini memakai diskon bawaan levelnya.",
    "narasiDari": "[friendly] Kalau dikosongkan, produk ini memakai diskon bawaan levelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/086.mp3"
   },
   {
-   "mulai": 356.441,
-   "selesai": 359.591,
+   "mulai": 350.941,
+   "selesai": 354.091,
    "teks": "Mau beda khusus untuk produk ini? Isi angkanya di sini.",
    "narasiDari": "[warmly] Mau beda khusus untuk produk ini? Isi angkanya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/087.mp3"
   },
   {
-   "mulai": 359.941,
-   "selesai": 363.771,
+   "mulai": 354.391,
+   "selesai": 358.221,
    "teks": "Pilih Persen, lalu isi 20 untuk level pertama.",
    "narasiDari": "[friendly] Pilih Persen, lalu isi dua puluh untuk level pertama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/088.mp3"
   },
   {
-   "mulai": 364.121,
-   "selesai": 368.651,
+   "mulai": 358.521,
+   "selesai": 363.051,
    "teks": "Dari harga 150 ribu, mereka sekarang bayar 120 ribu.",
    "narasiDari": "[friendly] Dari harga seratus lima puluh ribu, mereka sekarang bayar seratus dua puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/089.mp3"
   },
   {
-   "mulai": 369.001,
-   "selesai": 373.652,
+   "mulai": 363.351,
+   "selesai": 368.002,
    "teks": "Mau potongannya dalam rupiah? Pilih Nominal, lalu isi 20 ribu.",
    "narasiDari": "[friendly] Mau potongannya dalam rupiah? Pilih Nominal, lalu isi dua puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/090.mp3"
   },
   {
-   "mulai": 374.002,
-   "selesai": 376.822,
+   "mulai": 368.302,
+   "selesai": 371.122,
    "teks": "Sekarang mereka bayar 130 ribu.",
    "narasiDari": "[friendly] Sekarang mereka bayar seratus tiga puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/091.mp3"
   },
   {
-   "mulai": 377.172,
-   "selesai": 382.002,
+   "mulai": 371.422,
+   "selesai": 376.252,
    "teks": "Diskonnya beda di tiap varian? Centang Diskon bervariasi per varian.",
    "sorot": "Diskon bervariasi per varian",
    "narasiDari": "[friendly] Diskonnya beda di tiap varian? Centang Diskon bervariasi per varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/092.mp3"
   },
   {
-   "mulai": 382.352,
-   "selesai": 386.262,
+   "mulai": 376.552,
+   "selesai": 380.462,
    "teks": "Contohnya khusus XL. Isi 5 persen untuk level pertama.",
    "narasiDari": "[friendly] Contohnya khusus XL. Isi lima persen untuk level pertama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/093.mp3"
   },
   {
-   "mulai": 386.612,
-   "selesai": 392.142,
+   "mulai": 380.762,
+   "selesai": 386.292,
    "teks": "Untuk XL, mereka bayar 152 ribu, bukan 144 ribu.",
    "narasiDari": "[friendly] Untuk XL, mereka bayar seratus lima puluh dua ribu, bukan seratus empat puluh empat ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/094.mp3"
   },
   {
-   "mulai": 392.492,
-   "selesai": 396.532,
+   "mulai": 386.592,
+   "selesai": 390.632,
    "teks": "M dan L kita kosongkan, jadi tetap ikut Pengaturan Diskon.",
    "sorot": "Pengaturan Diskon",
    "narasiDari": "[friendly] M dan L kita kosongkan, jadi tetap ikut Pengaturan Diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/095.mp3"
   },
   {
-   "mulai": 396.882,
-   "selesai": 402.142,
+   "mulai": 390.932,
+   "selesai": 396.192,
    "teks": "Harganya sama, tapi diskonnya beda? Tetap pilih Ya, beda per varian.",
    "sorot": "Ya, beda per varian",
    "narasiDari": "[warmly] Harganya sama, tapi diskonnya beda? Tetap pilih Ya, beda per varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/096.mp3"
   },
   {
-   "mulai": 402.492,
-   "selesai": 406.382,
+   "mulai": 396.492,
+   "selesai": 400.382,
    "teks": "Kalau mereknya sudah punya diskon di Grup Pelanggan, itu yang dipakai.",
    "sorot": "Grup Pelanggan",
    "narasiDari": "[friendly] Kalau mereknya sudah punya diskon di Grup Pelanggan, itu yang dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/097.mp3"
   },
   {
-   "mulai": 406.732,
-   "selesai": 410.892,
+   "mulai": 400.682,
+   "selesai": 404.842,
    "teks": "Untuk tunik ini kita kosongkan lagi, jadi ikut diskon bawaan.",
    "narasiDari": "[friendly] Untuk tunik ini kita kosongkan lagi, jadi ikut diskon bawaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/098.mp3"
   },
   {
-   "mulai": 411.542,
-   "selesai": 415.902,
+   "mulai": 405.292,
+   "selesai": 409.652,
    "teks": "Masih di tab Harga, turun ke Harga Modal, atau HPP.",
    "sorot": "Harga Modal",
    "narasiDari": "[friendly] Masih di tab Harga, turun ke Harga Modal, atau h.p.p. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/099.mp3"
   },
   {
-   "mulai": 416.252,
-   "selesai": 420.362,
+   "mulai": 409.952,
+   "selesai": 414.062,
    "teks": "Ini harga beli Anda dari supplier. Pelanggan tidak bisa melihatnya.",
    "narasiDari": "[friendly] Ini harga beli Anda dari supplier. Pelanggan tidak bisa melihatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/100.mp3"
   },
   {
-   "mulai": 420.712,
-   "selesai": 424.682,
+   "mulai": 414.362,
+   "selesai": 418.332,
    "teks": "Kalau semua varian modalnya sama, ada tiga cara mengisinya.",
    "narasiDari": "[warmly] Kalau semua varian modalnya sama, ada tiga cara mengisinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/101.mp3"
   },
   {
-   "mulai": 425.032,
-   "selesai": 430.052,
+   "mulai": 418.632,
+   "selesai": 423.652,
    "teks": "Cara pertama, Harga langsung. Tulis modalnya, misalnya 100 ribu.",
    "sorot": "Harga langsung",
    "narasiDari": "[friendly] Cara pertama, Harga langsung. Tulis modalnya, misalnya seratus ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/102.mp3"
   },
   {
-   "mulai": 430.402,
-   "selesai": 435.942,
+   "mulai": 423.952,
+   "selesai": 429.492,
    "teks": "Margin langsung dihitung. Harga 150 ribu, jadi untungnya 50 ribu.",
    "narasiDari": "[friendly] Margin langsung dihitung. Harga seratus lima puluh ribu, jadi untungnya lima puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/103.mp3"
   },
   {
-   "mulai": 436.292,
-   "selesai": 441.182,
+   "mulai": 429.792,
+   "selesai": 434.682,
    "teks": "Cara kedua, Diskon %. Cocok kalau supplier memberi potongan persen.",
    "sorot": "Diskon %",
    "narasiDari": "[friendly] Cara kedua, Diskon persen. Cocok kalau supplier memberi potongan persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/104.mp3"
   },
   {
-   "mulai": 441.532,
-   "selesai": 446.862,
+   "mulai": 434.982,
+   "selesai": 440.312,
    "teks": "Isi 30. Modalnya jadi 105 ribu, untungnya 45 ribu.",
    "narasiDari": "[warmly] Isi tiga puluh. Modalnya jadi seratus lima ribu, untungnya empat puluh lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/105.mp3"
   },
   {
-   "mulai": 447.212,
-   "selesai": 451.202,
+   "mulai": 440.612,
+   "selesai": 444.602,
    "teks": "Cara ketiga, Diskon Rp, untuk potongan dalam rupiah.",
    "sorot": "Diskon Rp",
    "narasiDari": "[friendly] Cara ketiga, Diskon rupiah, untuk potongan dalam rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/106.mp3"
   },
   {
-   "mulai": 451.552,
-   "selesai": 456.872,
+   "mulai": 444.902,
+   "selesai": 450.222,
    "teks": "Isi 40 ribu. Modalnya jadi 110 ribu, untungnya 40 ribu.",
    "narasiDari": "[friendly] Isi empat puluh ribu. Modalnya jadi seratus sepuluh ribu, untungnya empat puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/107.mp3"
   },
   {
-   "mulai": 457.222,
-   "selesai": 462.172,
+   "mulai": 450.522,
+   "selesai": 455.472,
    "teks": "Dua cara ini mengikuti harga jual, jadi modal XL otomatis lebih tinggi.",
    "narasiDari": "[friendly] Dua cara ini mengikuti harga jual, jadi modal XL otomatis lebih tinggi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/108.mp3"
   },
   {
-   "mulai": 462.522,
-   "selesai": 466.752,
+   "mulai": 455.772,
+   "selesai": 460.002,
    "teks": "Diskon ini dari supplier untuk Anda, bukan diskon untuk pelanggan.",
    "narasiDari": "[friendly] Diskon ini dari supplier untuk Anda, bukan diskon untuk pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/109.mp3"
   },
   {
-   "mulai": 467.402,
-   "selesai": 471.042,
+   "mulai": 460.452,
+   "selesai": 464.092,
    "teks": "Kalau modalnya juga beda, pilih Ya, beda per varian.",
    "sorot": "Ya, beda per varian",
    "narasiDari": "[friendly] Kalau modalnya juga beda, pilih Ya, beda per varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/110.mp3"
   },
   {
-   "mulai": 471.392,
-   "selesai": 475.942,
+   "mulai": 464.392,
+   "selesai": 468.942,
    "teks": "Tentukan lagi apa yang membedakan modalnya. Di sini, ukuran saja.",
    "narasiDari": "[friendly] Tentukan lagi apa yang membedakan modalnya. Di sini, ukuran saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/111.mp3"
   },
   {
-   "mulai": 476.292,
-   "selesai": 479.512,
+   "mulai": 469.242,
+   "selesai": 472.462,
    "teks": "Jadi hilangkan centang Warna, sama seperti tadi.",
    "narasiDari": "[friendly] Jadi hilangkan centang Warna, sama seperti tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/112.mp3"
   },
   {
-   "mulai": 479.862,
-   "selesai": 482.752,
+   "mulai": 472.762,
+   "selesai": 475.652,
    "teks": "Untuk Cara isi modal, pilih Harga langsung.",
    "sorot": "Cara isi modal",
    "narasiDari": "[friendly] Untuk Cara isi modal, pilih Harga langsung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/113.mp3"
   },
   {
-   "mulai": 483.102,
-   "selesai": 488.242,
+   "mulai": 475.952,
+   "selesai": 481.092,
    "teks": "M dan L masing-masing 100 ribu. Untuk XL, 108 ribu.",
    "narasiDari": "[warmly] M dan L masing-masing seratus ribu. Untuk XL, seratus delapan ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/114.mp3"
   },
   {
-   "mulai": 488.592,
-   "selesai": 492.742,
+   "mulai": 481.392,
+   "selesai": 485.542,
    "teks": "Potongan supplier tiap ukuran beda? Pakai Diskon % di tiap varian.",
    "sorot": "Diskon %",
    "narasiDari": "[friendly] Potongan supplier tiap ukuran beda? Pakai Diskon persen di tiap varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/115.mp3"
   },
   {
-   "mulai": 493.092,
-   "selesai": 498.122,
+   "mulai": 485.842,
+   "selesai": 490.872,
    "teks": "Misalnya M dan L 30 persen, sedangkan XL 25 persen.",
    "narasiDari": "[friendly] Misalnya M dan L tiga puluh persen, sedangkan XL dua puluh lima persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/116.mp3"
   },
   {
-   "mulai": 498.472,
-   "selesai": 503.712,
+   "mulai": 491.172,
+   "selesai": 496.412,
    "teks": "Modal XL jadi 120 ribu, dari harga jual 160 ribu.",
    "narasiDari": "[cheerfully] Modal XL jadi seratus dua puluh ribu, dari harga jual seratus enam puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/117.mp3"
   },
   {
-   "mulai": 504.062,
-   "selesai": 506.852,
+   "mulai": 496.712,
+   "selesai": 499.502,
    "teks": "Untuk tunik ini kita kembalikan ke angka yang tadi.",
    "narasiDari": "[friendly] Untuk tunik ini kita kembalikan ke angka yang tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/118.mp3"
   },
   {
-   "mulai": 507.202,
-   "selesai": 509.732,
+   "mulai": 499.802,
+   "selesai": 502.332,
    "teks": "Penentunya boleh beda dengan harga jual.",
    "narasiDari": "[friendly] Penentunya boleh beda dengan harga jual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/119.mp3"
   },
   {
-   "mulai": 510.082,
-   "selesai": 514.782,
+   "mulai": 502.632,
+   "selesai": 507.332,
    "teks": "Misalnya harga jualnya sama semua, tapi modal tiap ukuran beda.",
    "narasiDari": "[friendly] Misalnya harga jualnya sama semua, tapi modal tiap ukuran beda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/120.mp3"
   },
   {
-   "mulai": 515.132,
-   "selesai": 517.702,
+   "mulai": 507.632,
+   "selesai": 510.202,
    "teks": "Sekarang cek Ringkasan Harga di paling bawah.",
    "sorot": "Ringkasan Harga",
    "narasiDari": "[friendly] Sekarang cek Ringkasan Harga di paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/121.mp3"
   },
   {
-   "mulai": 518.052,
-   "selesai": 521.852,
+   "mulai": 510.502,
+   "selesai": 514.302,
    "teks": "Ada harga jual, modal, dan margin untuk tiap varian.",
    "narasiDari": "[friendly] Ada harga jual, modal, dan margin untuk tiap varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/122.mp3"
   },
   {
-   "mulai": 522.202,
-   "selesai": 524.852,
+   "mulai": 514.602,
+   "selesai": 517.252,
    "teks": "Margin ini dihitung dari harga umum.",
    "narasiDari": "[warmly] Margin ini dihitung dari harga umum. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/123.mp3"
   },
   {
-   "mulai": 525.202,
-   "selesai": 528.822,
+   "mulai": 517.552,
+   "selesai": 521.172,
    "teks": "Untuk mitra, untungnya lebih kecil karena ada diskon.",
    "narasiDari": "[friendly] Untuk mitra, untungnya lebih kecil karena ada diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/124.mp3"
   },
   {
-   "mulai": 529.172,
-   "selesai": 533.012,
+   "mulai": 521.472,
+   "selesai": 525.312,
    "teks": "Pastikan harga mitra masih di atas modal, supaya tidak rugi.",
    "narasiDari": "[friendly] Pastikan harga mitra masih di atas modal, supaya tidak rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/125.mp3"
   },
   {
-   "mulai": 533.362,
-   "selesai": 538.142,
+   "mulai": 525.612,
+   "selesai": 530.392,
    "teks": "Modal boleh diisi belakangan, tapi laporan untungnya jadi belum lengkap.",
    "narasiDari": "[friendly] Modal boleh diisi belakangan, tapi laporan untungnya jadi belum lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/126.mp3"
   },
   {
-   "mulai": 538.792,
-   "selesai": 542.832,
+   "mulai": 530.842,
+   "selesai": 534.882,
    "teks": "Sekarang tab Berat. Angka ini dipakai untuk menghitung ongkir.",
    "sorot": "Berat",
    "narasiDari": "[friendly] Sekarang tab Berat. Angka ini dipakai untuk menghitung ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/127.mp3"
   },
   {
-   "mulai": 543.182,
-   "selesai": 547.652,
+   "mulai": 535.182,
+   "selesai": 539.652,
    "teks": "Satuannya gram, jadi 300 gram ditulis 300 saja.",
    "narasiDari": "[friendly] Satuannya gram, jadi tiga ratus gram ditulis tiga ratus saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/128.mp3"
   },
   {
-   "mulai": 548.002,
-   "selesai": 551.272,
+   "mulai": 539.952,
+   "selesai": 543.222,
    "teks": "Timbang bersama plastiknya supaya ongkirnya tidak kurang.",
    "narasiDari": "[friendly] Timbang bersama plastiknya supaya ongkirnya tidak kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/129.mp3"
   },
   {
-   "mulai": 551.622,
-   "selesai": 554.462,
+   "mulai": 543.522,
+   "selesai": 546.362,
    "teks": "Kalau beratnya sama semua, cukup isi sekali.",
    "narasiDari": "[friendly] Kalau beratnya sama semua, cukup isi sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/130.mp3"
   },
   {
-   "mulai": 554.812,
-   "selesai": 557.952,
+   "mulai": 546.662,
+   "selesai": 549.802,
    "teks": "Kalau beda jauh, pilih Ya, beda per varian.",
    "sorot": "Ya, beda per varian",
    "narasiDari": "[friendly] Kalau beda jauh, pilih Ya, beda per varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/131.mp3"
   },
   {
-   "mulai": 558.602,
-   "selesai": 563.002,
+   "mulai": 550.252,
+   "selesai": 554.652,
    "teks": "Berikutnya tab Stok. Isi sesuai barang yang benar-benar ada.",
    "sorot": "Stok",
    "narasiDari": "[warmly] Berikutnya tab Stok. Isi sesuai barang yang benar-benar ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/132.mp3"
   },
   {
-   "mulai": 563.352,
-   "selesai": 567.152,
+   "mulai": 554.952,
+   "selesai": 558.752,
    "teks": "Kalau jumlahnya sama, isi satu angka untuk semua varian.",
    "narasiDari": "[friendly] Kalau jumlahnya sama, isi satu angka untuk semua varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/133.mp3"
   },
   {
-   "mulai": 567.502,
-   "selesai": 571.092,
+   "mulai": 559.052,
+   "selesai": 562.642,
    "teks": "Angka itu berlaku per varian, bukan total semua barang.",
    "narasiDari": "[friendly] Angka itu berlaku per varian, bukan total semua barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/134.mp3"
   },
   {
-   "mulai": 571.442,
-   "selesai": 576.142,
+   "mulai": 562.942,
+   "selesai": 567.642,
    "teks": "Isi 10 untuk delapan varian, berarti totalnya 80 pcs.",
    "narasiDari": "[friendly] Isi sepuluh untuk delapan varian, berarti totalnya delapan puluh pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/135.mp3"
   },
   {
-   "mulai": 576.492,
-   "selesai": 580.032,
+   "mulai": 567.942,
+   "selesai": 571.482,
    "teks": "Kalau jumlahnya beda, pilih Ya, beda per varian.",
    "sorot": "Ya, beda per varian",
    "narasiDari": "[friendly] Kalau jumlahnya beda, pilih Ya, beda per varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/136.mp3"
   },
   {
-   "mulai": 580.382,
-   "selesai": 584.882,
+   "mulai": 571.782,
+   "selesai": 576.282,
    "teks": "Mocca ukuran M ada 10 pcs. Isi 10, lalu klik Berikutnya.",
    "sorot": "Berikutnya",
    "narasiDari": "[friendly] Mocca ukuran M ada sepuluh pis. Isi sepuluh, lalu klik Berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/137.mp3"
   },
   {
-   "mulai": 585.232,
-   "selesai": 587.752,
+   "mulai": 576.582,
+   "selesai": 579.102,
    "teks": "Lanjutkan sampai semua varian terisi.",
    "narasiDari": "[friendly] Lanjutkan sampai semua varian terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/138.mp3"
   },
   {
-   "mulai": 588.102,
-   "selesai": 591.462,
+   "mulai": 579.402,
+   "selesai": 582.762,
    "teks": "Daftar di bawahnya menunjukkan varian yang belum diisi.",
    "narasiDari": "[friendly] Daftar di bawahnya menunjukkan varian yang belum diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/139.mp3"
   },
   {
-   "mulai": 591.812,
-   "selesai": 595.532,
+   "mulai": 583.062,
+   "selesai": 586.782,
    "teks": "Setelah dijual, stoknya berkurang sendiri setiap ada yang keep.",
    "narasiDari": "[friendly] Setelah dijual, stoknya berkurang sendiri setiap ada yang kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/140.mp3"
   },
   {
-   "mulai": 595.882,
-   "selesai": 600.702,
+   "mulai": 587.082,
+   "selesai": 591.902,
    "teks": "Kode SKU tidak perlu diisi. Kodenya dibuat otomatis saat disimpan.",
    "sorot": "Kode SKU",
    "narasiDari": "[warmly] Kode s.k.u. tidak perlu diisi. Kodenya dibuat otomatis saat disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/141.mp3"
   },
   {
-   "mulai": 601.052,
-   "selesai": 605.252,
+   "mulai": 592.202,
+   "selesai": 596.402,
    "teks": "Oh ya, kalau semua stoknya kosong, produknya belum tampil di toko.",
    "narasiDari": "[friendly] Oh ya, kalau semua stoknya kosong, produknya belum tampil di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/142.mp3"
   },
   {
-   "mulai": 605.602,
-   "selesai": 609.632,
+   "mulai": 596.702,
+   "selesai": 600.732,
    "teks": "Produknya disimpan dulu di Arsip, dan muncul setelah stoknya diisi.",
    "sorot": "Arsip",
    "narasiDari": "[friendly] Produknya disimpan dulu di Arsip, dan muncul setelah stoknya diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/143.mp3"
   },
   {
-   "mulai": 610.282,
-   "selesai": 614.842,
+   "mulai": 601.182,
+   "selesai": 605.742,
    "teks": "Terakhir, tab Foto. Klik Tambah Foto, lalu pilih dari galeri.",
    "sorot": "Tambah Foto",
    "narasiDari": "[friendly] Terakhir, tab Foto. Klik Tambah Foto, lalu pilih dari galeri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/144.mp3"
   },
   {
-   "mulai": 615.192,
-   "selesai": 618.572,
+   "mulai": 606.042,
+   "selesai": 609.422,
    "teks": "Bisa pilih beberapa sekaligus, maksimal 10 foto.",
    "narasiDari": "[friendly] Bisa pilih beberapa sekaligus, maksimal sepuluh foto. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/145.mp3"
   },
   {
-   "mulai": 618.922,
-   "selesai": 622.222,
+   "mulai": 609.722,
+   "selesai": 613.022,
    "teks": "Foto pertama jadi Cover, yang tampil di daftar produk.",
    "sorot": "Cover",
    "narasiDari": "[friendly] Foto pertama jadi Cover, yang tampil di daftar produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/146.mp3"
   },
   {
-   "mulai": 622.572,
-   "selesai": 626.022,
+   "mulai": 613.322,
+   "selesai": 616.772,
    "teks": "Mau ganti cover? Klik tanda bintang di foto yang Anda pilih.",
    "narasiDari": "[friendly] Mau ganti cover? Klik tanda bintang di foto yang Anda pilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/147.mp3"
   },
   {
-   "mulai": 626.372,
-   "selesai": 630.132,
+   "mulai": 617.072,
+   "selesai": 620.832,
    "teks": "Urutannya bisa digeser. Tahan fotonya, lalu seret.",
    "narasiDari": "[friendly] Urutannya bisa digeser. Tahan fotonya, lalu seret. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/148.mp3"
   },
   {
-   "mulai": 630.482,
-   "selesai": 633.882,
+   "mulai": 621.132,
+   "selesai": 624.532,
    "teks": "Punya foto tabel ukuran? Klik tanda penggaris di foto itu.",
    "narasiDari": "[friendly] Punya foto tabel ukuran? Klik tanda penggaris di foto itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/149.mp3"
   },
   {
-   "mulai": 634.232,
-   "selesai": 638.122,
+   "mulai": 624.832,
+   "selesai": 628.722,
    "teks": "Pelanggan nanti melihat tombol Panduan Ukuran di halaman produknya.",
    "sorot": "Panduan Ukuran",
    "narasiDari": "[warmly] Pelanggan nanti melihat tombol Panduan Ukuran di halaman produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/150.mp3"
   },
   {
-   "mulai": 638.772,
-   "selesai": 642.092,
+   "mulai": 629.172,
+   "selesai": 632.492,
    "teks": "Semua sudah terisi. Klik Simpan di kanan atas.",
    "sorot": "Simpan",
    "narasiDari": "[friendly] Semua sudah terisi. Klik Simpan di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/151.mp3"
   },
   {
-   "mulai": 642.442,
-   "selesai": 646.192,
+   "mulai": 632.792,
+   "selesai": 636.542,
    "teks": "Jangan tutup halamannya dulu, karena fotonya masih diunggah.",
    "narasiDari": "[cheerfully] Jangan tutup halamannya dulu, karena fotonya masih diunggah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/152.mp3"
   },
   {
-   "mulai": 646.542,
-   "selesai": 650.362,
+   "mulai": 636.842,
+   "selesai": 640.662,
    "teks": "Kalau sudah muncul tulisan Produk tersimpan, berarti selesai.",
    "sorot": "Produk tersimpan",
    "narasiDari": "[friendly] Kalau sudah muncul tulisan Produk tersimpan, berarti selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/153.mp3"
   },
   {
-   "mulai": 650.712,
-   "selesai": 655.072,
+   "mulai": 640.962,
+   "selesai": 645.322,
    "teks": "Sekarang kita lihat dari sisi pelanggan. Tunik Alesha sudah tampil.",
    "narasiDari": "[cheerfully] Sekarang kita lihat dari sisi pelanggan. Tunik Alesha sudah tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/154.mp3"
   },
   {
-   "mulai": 655.422,
-   "selesai": 659.722,
+   "mulai": 645.622,
+   "selesai": 649.922,
    "teks": "Warna, ukuran, harga, dan stoknya sesuai isian tadi.",
    "narasiDari": "[friendly] Warna, ukuran, harga, dan stoknya sesuai isian tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/155.mp3"
   },
   {
-   "mulai": 660.072,
-   "selesai": 663.382,
+   "mulai": 650.222,
+   "selesai": 653.532,
    "teks": "Coba klik Olive. Fotonya langsung berganti ke warna Olive.",
    "narasiDari": "[friendly] Coba klik Olive. Fotonya langsung berganti ke warna Olive. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/156.mp3"
   },
   {
-   "mulai": 663.732,
-   "selesai": 667.572,
+   "mulai": 653.832,
+   "selesai": 657.672,
    "teks": "Kembali ke admin. Mau langsung promosi? Klik Bagikan ke WhatsApp.",
    "sorot": "Bagikan ke WhatsApp",
    "narasiDari": "[friendly] Kembali ke admin. Mau langsung promosi? Klik Bagikan ke WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/157.mp3"
   },
   {
-   "mulai": 667.922,
-   "selesai": 671.072,
+   "mulai": 657.972,
+   "selesai": 661.122,
    "teks": "Pesannya sudah dibuatkan, lengkap dengan link produknya.",
    "narasiDari": "[friendly] Pesannya sudah dibuatkan, lengkap dengan link produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/158.mp3"
   },
   {
-   "mulai": 671.422,
-   "selesai": 674.502,
+   "mulai": 661.422,
+   "selesai": 664.502,
    "teks": "Ada yang salah isi? Klik Edit di daftar Produk.",
    "sorot": "Edit",
    "narasiDari": "[warmly] Ada yang salah isi? Klik Edit di daftar Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/159.mp3"
   },
   {
-   "mulai": 674.852,
-   "selesai": 678.932,
+   "mulai": 664.802,
+   "selesai": 668.882,
    "teks": "Mau buat barang yang mirip? Pakai Duplikat, supaya tidak mengulang.",
    "sorot": "Duplikat",
    "narasiDari": "[friendly] Mau buat barang yang mirip? Pakai Duplikat, supaya tidak mengulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/160.mp3"
   },
   {
-   "mulai": 679.282,
-   "selesai": 682.502,
+   "mulai": 669.182,
+   "selesai": 672.402,
    "teks": "Tadi sempat keluar sebelum disimpan? Klik Pulihkan Draf.",
    "sorot": "Pulihkan Draf",
    "narasiDari": "[friendly] Tadi sempat keluar sebelum disimpan? Klik Pulihkan Draf. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/161.mp3"
   },
   {
-   "mulai": 682.852,
-   "selesai": 686.402,
+   "mulai": 672.702,
+   "selesai": 676.252,
    "teks": "Isian Anda kembali lagi, tinggal fotonya yang dipilih ulang.",
    "narasiDari": "[friendly] Isian Anda kembali lagi, tinggal fotonya yang dipilih ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/162.mp3"
   },
   {
-   "mulai": 686.752,
-   "selesai": 693.202,
+   "mulai": 676.552,
+   "selesai": 683.002,
    "teks": "Jadi urutannya: General, Variasi, Harga, Berat, Stok, lalu Foto.",
    "narasiDari": "[cheerfully] Jadi urutannya: General, Variasi, Harga, Berat, Stok, lalu Foto. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/163.mp3"
   },
   {
-   "mulai": 693.552,
-   "selesai": 697.732,
+   "mulai": 683.302,
+   "selesai": 687.482,
    "teks": "Di video berikutnya, kita buat produk PreOrder. Selamat bekerja!",
    "sorot": "PreOrder",
    "narasiDari": "[cheerfully] Di video berikutnya, kita buat produk pri-order. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/164.mp3"
   }
- ]
+ ],
+ "salam": "Selamat bekerja!"
 }

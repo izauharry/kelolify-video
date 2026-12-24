@@ -1,6 +1,6 @@
 # A04 · Buat produk ready stock (serial tutorial admin)
 
-- **Status:** naskah versi 3 DISETUJUI pemilik 24 Des 2026, 11.46 WIB (164 kalimat, 15 langkah). Suara Laras selesai (11:38, flow ElevenLabs 782SXZnG0OzxsRw3BwkH), menunggu ACC. Rekaman dan render belum.
+- **Status:** naskah versi 3 DISETUJUI pemilik 24 Des 2026, 11.46 WIB (164 kalimat, 15 langkah). Suara Laras selesai (11:27, flow ElevenLabs 782SXZnG0OzxsRw3BwkH), menunggu ACC. Rekaman dan render belum.
 - **Data:** `naskah/tutorial/A04-buat-produk-ready-stock.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16.
 - **Putusan pemilik 24 Des 2026:** Buat Produk dipecah dua: A04 ready stock, A05 PreOrder (utas terpisah). Pengaturan toko mundur ke A06.
