@@ -7,8 +7,8 @@
 2. Sambungan potongan (render-potongan.mjs): gambar yang meloncat tepat di bingkai sambungan.
 3. Dua klik berjarak < 1,2 dtk: potret -0,7 s.d. +0,4 dtk untuk dilihat sendiri.
 4. Suara: tiap kalimat narasi terdengar tepat waktu (dicocokkan dengan mp3 aslinya), dan musiknya tidak pernah bolong di sela narasi.
-5. --banding: render penuh harus sama dengan pratinjau yang sudah disetujui (gambar atau huruf yang hilang di mesin lain, warna bergeser). Tiap
-   petak yang diam dibandingkan, 30 bingkai per detik; petak yang bergerak dilewati karena hanya render penuh yang memakai motion blur.
+5. --banding: render penuh harus sama dengan pratinjau yang sudah disetujui (gambar atau huruf yang hilang di mesin lain, warna bergeser, suara
+   lain). Tiap petak yang diam dibandingkan, 30 bingkai per detik; petak yang bergerak dilewati karena hanya render penuh yang memakai motion blur.
 Potretnya di out/qa/<id>-hasil/ (butir 5: out/qa/<id>-banding/). Ada butir 1, 2, 4, atau 5 yang GAGAL = keluar dengan kode 2.
 """
 import json, os, shutil, subprocess, sys
@@ -24,6 +24,12 @@ sys.stdout.reconfigure(encoding='utf-8')  # Windows memakai cp1252
 nas = json.load(open(f'naskah/tutorial/{ID}.json', encoding='utf-8'))
 rek = json.load(open(f"public/{nas['rekaman']}.json", encoding='utf-8'))
 menit = lambda f: f'{int(f // FPS // 60)}:{f / FPS % 60:05.2f}'
+
+R = 16000
+def suara(berkas):
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', berkas, '-vn', '-ac', '1', '-ar', str(R), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    return np.frombuffer(b, np.float32)
+dB = lambda x: 20 * np.log10(max(1e-6, float(np.sqrt(np.mean(np.square(x))))))
 
 def pindai():
     """Rata-rata tiap petak 12 x 12 titik (untuk kedipan) dan beda tiap bingkai dengan bingkai sebelumnya (untuk sambungan)."""
@@ -119,6 +125,18 @@ def banding():
     if np.abs(geser).max() > 2:
         print('  GAGAL warna render penuh tidak sama dengan pratinjau')
         salah.append(None)
+    # Suara: selisih kedua suara tiap setengah detik. Suara yang sama tetapi disandikan ulang tersisa jauh di bawah suaranya sendiri.
+    x, y = suara(MP4), suara(ACUAN)
+    n = min(len(x), len(y)) // (R // 2)
+    sisa = np.array([(dB(x[i:i + R // 2] - y[i:i + R // 2]), dB(y[i:i + R // 2])) for i in range(0, n * (R // 2), R // 2)])
+    lain = [i for i, (d, k) in enumerate(sisa) if d > -60 and d > k - 12]
+    print(f'suara: selisihnya {np.median(sisa[:, 1] - sisa[:, 0]):.0f} dB di bawah suara pratinjau, {len(lain)} dari {n} setengah detik GAGAL (batas 12); panjangnya {len(x) / R:.2f} dan {len(y) / R:.2f} dtk')
+    for i in lain[:10]:
+        print(f'  GAGAL suara di {menit(i * FPS // 2)} tidak sama dengan pratinjau')
+    salah += lain
+    if abs(len(x) - len(y)) > R // 10:
+        print('  GAGAL panjang suaranya beda')
+        salah.append(None)
     # Dilihat sendiri: 12 saat yang paling beda, penuh di kiri dan pratinjau di kanan.
     pilih = []
     for f in np.argsort(-puncak):
@@ -164,12 +182,6 @@ print(f'{len(rapat)} klik menyusul klik lain dalam < 1,2 dtk')
 awal = JUDUL - nas['potong']['mulai']
 for i in range(0, len(rapat), 5):
     lembar(f'klik-{i // 5 + 1}', [(round((awal + k['t'] + d) * FPS), f"{menit((awal + k['t']) * FPS)} {d:+.2f} {k['label'][:9]}") for k in rapat[i:i + 5] for d in (-.7, -.5, -.3, -.15, 0, .07, .2, .4)], 8)
-
-R = 16000
-def suara(berkas):
-    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', berkas, '-vn', '-ac', '1', '-ar', str(R), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
-    return np.frombuffer(b, np.float32)
-dB = lambda x: 20 * np.log10(max(1e-6, float(np.sqrt(np.mean(np.square(x))))))
 
 narasi = [k for k in nas['kalimat'] if k.get('narasi')]
 campur = suara(MP4)
