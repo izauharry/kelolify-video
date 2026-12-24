@@ -273,6 +273,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    punya numpy dan Pillow: bawaan ekstensi Windows-MCP). Pemilik di luar rumah dan perlu menontonnya dari HP → render salinannya di cloud (8 menit video ±55 menit).
    **Zip aset** (A05): ikutkan juga suara jadi `out/.render/<id>-suara-*` (.wav atau .flac; PC tidak membuat ulang, hemat ±9 menit) dan pratinjaunya untuk `--banding`. Komponen bersama
    berubah sesudah pratinjau → render ulang semua potongan yang terkena, supaya `--banding` tidak GAGAL karena baris subtitle berbeda.
+   **Tab render di PC: `--serentak 4`** (A10, 24 Des 2026): dengan 8 tab, render penuh gagal kehabisan memori walaupun RAM bebas 7 GB; dengan 4 tab, episode 8,5 menit
+   selesai ±27 menit. Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
@@ -315,6 +317,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   di bawah 24 px tidak terbaca. Stempel "Lunas" tidak menimpa angka: rinciannya diredupkan dulu. Label dan benda tidak masuk zona tombol TikTok di kanan.
 - **Lihat semua adegan dengan lembar potret**: `node scripts/potret-lembar.mjs Tutorial-<id> out/lembar.png --geser 3 25:34:12` (12 potret ±6 dtk). Lihat tiap adegan analogi
   dan tiap bagian layar sebelum pratinjau dirender.
+
+- **Pelajaran A07** (24 Des 2026): di langkah rekam, tunggu isi halaman sesudah klik (`muat` = teks yang hanya ada di layar tujuan, lalu tunggu angka saringan dan label kartu terisi).
+  Nama produk ada di daftar dan di detail, jadi tidak cukup sebagai tanda. Potret yang meleset ditukar berkasnya di folder reel lalu `--segmen N`. `w2` berupa angka positif dihitung dari
+  awal kalimat, bukan sesudah kata `w`; pakai `-0.05` untuk "sampai kalimatnya habis". `potong(n)` membuang butir nomor n ke atas.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).

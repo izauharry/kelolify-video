@@ -822,164 +822,284 @@
       "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
     },
     {
-      "istilah": "Identitas Toko",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Tutup PO terlama",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Unggah Logo",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Tutup PO terbaru",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Ganti Logo",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Pilih Semua",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "WhatsApp Admin",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Berubah sejak dikonfirmasi",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Coba buka",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Kirim WhatsApp Lagi",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Order via WhatsApp",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "PDF",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Tampil di Google",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Yang akan terjadi",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Judul di Google",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Belum diproses",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Deskripsi di Google",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Sertakan catatan variasi",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Perkiraan tampil di Google",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Edit Catatan",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Google Search Console",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Download PDF",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Cara mendapatkan kode",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Rekap Excel",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Akun baru langsung aktif",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Cetak Tagihan",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Boleh pesan produk PO",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Printer Biasa",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Keep & Tagihan",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Thermal",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Hangus otomatis",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Pilih Semua Varian",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Batalkan otomatis",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Tambahan stok",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Tagihan Tanpa ACC",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Atur",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Terbitkan otomatis",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Estimasi Profit",
+      "tempat": "admin, PreOrder"
     },
     {
-      "istilah": "Tagihan + Kirim",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Harga Belum Ditentukan",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Mode Tagihan",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Pesan ke Supplier",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Dua mode",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Tiba",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Hanya Tagihan + Kirim",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Total Produksi",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Hanya Tagihan Saja",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Kekurangan",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Biaya Dropship/Packing",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "DP 1",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Nominal per kiriman",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Sumber Dana",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Katalog Pelanggan",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Simpan DP 1",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Direktori Mitra Terdekat",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Pelunasan",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Mitra Terdekat",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Ongkir",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Catat statistik",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Bayar",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Hanya anggota Grup Pelanggan",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Hitung HPP",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Cadangan stok",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Rekap Varian",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Markup minimum",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Sebagian",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Produk Boleh Disalin Toko Lain",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Catatan kedatangan",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Produk & Stok",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Pindahkan",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Sisa PO Otomatis Jadi Ready Stok",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Gagal",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Detail Produksi",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Batalkan Gagal",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Hapus Foto Produk Lama",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Batal Submit ke Produksi",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Hapus Sekarang",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Info Ready",
+      "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Setelan tersimpan",
-      "tempat": "admin, Pengaturan Website"
+      "istilah": "Tandai Selesai",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Bulan Ini",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Bulan Lalu",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Belum Terkirim",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Pelanggan Saya",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Semua Pelanggan",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Nominal disetujui",
+      "tempat": "admin, Saldo, Cek Top-up"
+    },
+    {
+      "istilah": "Setujui",
+      "tempat": "admin, Saldo, Cek Top-up"
+    },
+    {
+      "istilah": "Dana belum masuk",
+      "tempat": "admin, Saldo, Tolak Top-up"
+    },
+    {
+      "istilah": "Tolak Top-up",
+      "tempat": "admin, Saldo, Tolak Top-up"
+    },
+    {
+      "istilah": "Pendaftaran Mitra",
+      "tempat": "admin, Saldo, Perlu Dicek"
+    },
+    {
+      "istilah": "Uang masuk ke",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Uang keluar dari",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Pilih foto atau PDF",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Tunai",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Ya, Top-up",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Riwayat Saldo",
+      "tempat": "admin, Saldo, Saldo Pelanggan"
+    },
+    {
+      "istilah": "Bayar Tagihan",
+      "tempat": "admin, Saldo, Riwayat Saldo"
+    },
+    {
+      "istilah": "Pengembalian Dana",
+      "tempat": "admin, Saldo, Riwayat Saldo"
+    },
+    {
+      "istilah": "Bagikan ke WhatsApp",
+      "tempat": "admin, Saldo, Saldo Pelanggan"
+    },
+    {
+      "istilah": "Catat Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Potong Saldo",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Kurangi Saldo",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Tambah Saldo",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Tarik saldo ke rekening",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Ya, Kurangi",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Koreksi top-up ganda",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Refund ongkir",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Dicatat admin",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
+      "istilah": "Bukti",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
+      "istilah": "Ditolak",
+      "tempat": "admin, Saldo, Riwayat Top-up"
     },
     {
       "istilah": "General",
@@ -1192,6 +1312,166 @@
     {
       "istilah": "PO Belum Dibuka",
       "tempat": "toko, beranda dan halaman produk"
+    },
+    {
+      "istilah": "Identitas Toko",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Unggah Logo",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Ganti Logo",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "WhatsApp Admin",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Coba buka",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Order via WhatsApp",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Tampil di Google",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Judul di Google",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Deskripsi di Google",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Perkiraan tampil di Google",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Google Search Console",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Cara mendapatkan kode",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Akun baru langsung aktif",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Boleh pesan produk PO",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Keep & Tagihan",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hangus otomatis",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Batalkan otomatis",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Tagihan Tanpa ACC",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Terbitkan otomatis",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Tagihan + Kirim",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Mode Tagihan",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Dua mode",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hanya Tagihan + Kirim",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hanya Tagihan Saja",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Biaya Dropship/Packing",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Nominal per kiriman",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Katalog Pelanggan",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Direktori Mitra Terdekat",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Mitra Terdekat",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Catat statistik",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hanya anggota Grup Pelanggan",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Cadangan stok",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Markup minimum",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Produk Boleh Disalin Toko Lain",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Produk & Stok",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Sisa PO Otomatis Jadi Ready Stok",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Detail Produksi",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hapus Foto Produk Lama",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hapus Sekarang",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Setelan tersimpan",
+      "tempat": "admin, Pengaturan Website"
     }
   ]
 }

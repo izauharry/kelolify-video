@@ -1,0 +1,934 @@
+{
+  "id": "A07-halaman-preorder",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN (sapaan Anda). Isi menu PreOrder: tab PO (Open/Closed PO) dan tab Produksi (Dalam Produksi, Belum Ready, Ready, Selesai).",
+  "label": "Tutorial admin · Episode 7",
+  "judul": "Kelola pesanan di menu PreOrder",
+  "sorotJudul": "di menu PreOrder",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A07-halaman-preorder",
+  "potong": {
+    "mulai": 0,
+    "selesai": 501.61
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Open PO: pantau pesanan masuk",
+      "mulai": 19.42
+    },
+    {
+      "nomor": 2,
+      "judul": "Konfirmasi pesanan pelanggan",
+      "mulai": 78.74
+    },
+    {
+      "nomor": 3,
+      "judul": "Tutup PO, satu atau sekaligus",
+      "mulai": 112.46
+    },
+    {
+      "nomor": 4,
+      "judul": "Closed PO: pesan ke supplier",
+      "mulai": 137.87
+    },
+    {
+      "nomor": 5,
+      "judul": "Rekap dan tagihan pelanggan",
+      "mulai": 165.79
+    },
+    {
+      "nomor": 6,
+      "judul": "Buka Kembali PO yang ditutup",
+      "mulai": 185.1
+    },
+    {
+      "nomor": 7,
+      "judul": "Submit ke Produksi",
+      "mulai": 204.56
+    },
+    {
+      "nomor": 8,
+      "judul": "Produksi: bagian dan labelnya",
+      "mulai": 240.891
+    },
+    {
+      "nomor": 9,
+      "judul": "Catat bayar supplier",
+      "mulai": 275.261
+    },
+    {
+      "nomor": 10,
+      "judul": "Barang datang sebagian",
+      "mulai": 334.522
+    },
+    {
+      "nomor": 11,
+      "judul": "Atur siapa yang dapat duluan",
+      "mulai": 364.902
+    },
+    {
+      "nomor": 12,
+      "judul": "Barang yang gagal diproduksi",
+      "mulai": 385.942
+    },
+    {
+      "nomor": 13,
+      "judul": "Salah klik? Begini cara mundurnya",
+      "mulai": 414.142
+    },
+    {
+      "nomor": 14,
+      "judul": "Ready: kabari pelanggan",
+      "mulai": 429.832
+    },
+    {
+      "nomor": 15,
+      "judul": "Selesai: arsip PO",
+      "mulai": 457.113
+    },
+    {
+      "nomor": 16,
+      "judul": "Ringkasnya",
+      "mulai": 477.913
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.23,
+      "teks": "Halo! PO sudah jalan, tapi bingung memantau pesanannya?",
+      "narasiDari": "[cheerfully] Halo! p.o. sudah jalan, tapi bingung memantau pesanannya? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/001.mp3"
+    },
+    {
+      "mulai": 5.53,
+      "selesai": 9.91,
+      "teks": "Siapa yang pesan, berapa pcs, dan barangnya sudah datang atau belum.",
+      "narasiDari": "[cheerfully] Siapa yang pesan, berapa pis, dan barangnya sudah datang atau belum. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/002.mp3"
+    },
+    {
+      "mulai": 10.21,
+      "selesai": 14.68,
+      "teks": "Semuanya ada di menu PreOrder. Yuk, kita bahas dari awal sampai selesai.",
+      "narasiDari": "[friendly] Semuanya ada di menu pri-order. Yuk, kita bahas dari awal sampai selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/003.mp3"
+    },
+    {
+      "mulai": 14.98,
+      "selesai": 19.32,
+      "teks": "Contohnya Gamis Safira, produk PO yang sudah dipesan tiga pelanggan.",
+      "narasiDari": "[friendly] Contohnya Gamis Safira, produk p.o. yang sudah dipesan tiga pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/004.mp3"
+    },
+    {
+      "mulai": 19.77,
+      "selesai": 24.61,
+      "teks": "Klik menu PreOrder di bawah. Yang pertama muncul adalah Open PO.",
+      "narasiDari": "[cheerfully] Klik menu pri-order di bawah. Yang pertama muncul adalah Open p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/005.mp3"
+    },
+    {
+      "mulai": 24.91,
+      "selesai": 29.85,
+      "teks": "Setiap kartu menunjukkan jumlah pemesan, jumlah pcs, dan tanggal tutupnya.",
+      "narasiDari": "[warmly] Setiap kartu menunjukkan jumlah pemesan, jumlah pis, dan tanggal tutupnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/006.mp3"
+    },
+    {
+      "mulai": 30.15,
+      "selesai": 34.88,
+      "teks": "Tutup PO terlama menaruh PO yang paling dekat waktu tutupnya di atas.",
+      "narasiDari": "[friendly] Tutup p.o. terlama menaruh p.o. yang paling dekat waktu tutupnya di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/007.mp3"
+    },
+    {
+      "mulai": 35.18,
+      "selesai": 38.47,
+      "teks": "Mau yang tutupnya masih lama? Klik Tutup PO terbaru.",
+      "narasiDari": "[friendly] Mau yang tutupnya masih lama? Klik Tutup p.o. terbaru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/008.mp3"
+    },
+    {
+      "mulai": 38.77,
+      "selesai": 42.93,
+      "teks": "Produknya banyak? Ketik nama produk atau mereknya di kolom pencarian.",
+      "narasiDari": "[friendly] Produknya banyak? Ketik nama produk atau mereknya di kolom pencarian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/009.mp3"
+    },
+    {
+      "mulai": 43.23,
+      "selesai": 45.73,
+      "teks": "Sekarang klik kartu Gamis Safira.",
+      "narasiDari": "[friendly] Sekarang klik kartu Gamis Safira. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/010.mp3"
+    },
+    {
+      "mulai": 46.03,
+      "selesai": 49.65,
+      "teks": "Di atas ada ringkasannya: 6 pcs dari 3 pelanggan.",
+      "narasiDari": "[friendly] Di atas ada ringkasannya: enam pis dari tiga pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/011.mp3"
+    },
+    {
+      "mulai": 49.95,
+      "selesai": 53.82,
+      "teks": "Estimasi Profit baru terhitung kalau HPP-nya sudah diisi.",
+      "narasiDari": "[friendly] Estimasi Profit baru terhitung kalau h.p.p.-nya sudah diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/012.mp3"
+    },
+    {
+      "mulai": 54.12,
+      "selesai": 57.68,
+      "teks": "Rekap Per Varian menghitung jumlah tiap warna dan ukuran.",
+      "narasiDari": "[friendly] Rekap Per Varian menghitung jumlah tiap warna dan ukuran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/013.mp3"
+    },
+    {
+      "mulai": 57.98,
+      "selesai": 62.07,
+      "teks": "Mocca M dipesan 3 pcs, dan Navy L juga 3 pcs.",
+      "narasiDari": "[friendly] Mocca M dipesan tiga pis, dan Navy L juga tiga pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/014.mp3"
+    },
+    {
+      "mulai": 62.37,
+      "selesai": 67.26,
+      "teks": "Pindah ke Rekap Per Pelanggan. Di sini ada Maya, Lina, dan Putri.",
+      "narasiDari": "[warmly] Pindah ke Rekap Per Pelanggan. Di sini ada Maya, Lina, dan Putri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/015.mp3"
+    },
+    {
+      "mulai": 67.56,
+      "selesai": 71.1,
+      "teks": "Di kartu Maya terlihat barang yang dipesan dan jumlahnya.",
+      "narasiDari": "[friendly] Di kartu Maya terlihat barang yang dipesan dan jumlahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/016.mp3"
+    },
+    {
+      "mulai": 71.4,
+      "selesai": 74.73,
+      "teks": "Tab Riwayat mencatat pesanan yang dibuat dan diubah.",
+      "narasiDari": "[friendly] Tab Riwayat mencatat pesanan yang dibuat dan diubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/017.mp3"
+    },
+    {
+      "mulai": 75.03,
+      "selesai": 78.64,
+      "teks": "Waktu dan nama orangnya ikut tercatat, jadi gampang dicek.",
+      "narasiDari": "[friendly] Waktu dan nama orangnya ikut tercatat, jadi gampang dicek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/018.mp3"
+    },
+    {
+      "mulai": 79.09,
+      "selesai": 83.02,
+      "teks": "Sebelum PO ditutup, pastikan dulu pesanannya tidak salah.",
+      "narasiDari": "[cheerfully] Sebelum p.o. ditutup, pastikan dulu pesanannya tidak salah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/019.mp3"
+    },
+    {
+      "mulai": 83.32,
+      "selesai": 85.62,
+      "teks": "Di kartu Maya, klik Konfirmasi.",
+      "narasiDari": "[friendly] Di kartu Maya, klik Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/020.mp3"
+    },
+    {
+      "mulai": 85.92,
+      "selesai": 89.5,
+      "teks": "WhatsApp langsung terbuka, dan isi pesanannya sudah tertulis.",
+      "narasiDari": "[friendly] WhatsApp langsung terbuka, dan isi pesanannya sudah tertulis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/021.mp3"
+    },
+    {
+      "mulai": 89.8,
+      "selesai": 94.46,
+      "teks": "Setelah itu tombolnya bertanda centang, supaya Anda tidak menghubungi dua kali.",
+      "narasiDari": "[friendly] Setelah itu tombolnya bertanda centang, supaya Anda tidak menghubungi dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/022.mp3"
+    },
+    {
+      "mulai": 94.76,
+      "selesai": 99.38,
+      "teks": "Kalau pesanannya berubah lagi, muncul label Berubah sejak dikonfirmasi.",
+      "narasiDari": "[friendly] Kalau pesanannya berubah lagi, muncul label Berubah sejak dikonfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/023.mp3"
+    },
+    {
+      "mulai": 99.68,
+      "selesai": 104.5,
+      "teks": "Tombolnya kembali hijau. Klik Konfirmasi sekali lagi untuk mengabari pelanggannya.",
+      "narasiDari": "[warmly] Tombolnya kembali hijau. Klik Konfirmasi sekali lagi untuk mengabari pelanggannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/024.mp3"
+    },
+    {
+      "mulai": 104.8,
+      "selesai": 108.28,
+      "teks": "Tombol PDF menyimpan rekap pesanan satu pelanggan.",
+      "narasiDari": "[friendly] Tombol pe-de-ef menyimpan rekap pesanan satu pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/025.mp3"
+    },
+    {
+      "mulai": 108.58,
+      "selesai": 112.36,
+      "teks": "Pelanggan minta ganti warna atau ukuran? Klik Edit di kartunya.",
+      "narasiDari": "[friendly] Pelanggan minta ganti warna atau ukuran? Klik Edit di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/026.mp3"
+    },
+    {
+      "mulai": 112.81,
+      "selesai": 116.0,
+      "teks": "Kalau pesanannya sudah benar, PO-nya bisa ditutup.",
+      "narasiDari": "[cheerfully] Kalau pesanannya sudah benar, p.o.-nya bisa ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/027.mp3"
+    },
+    {
+      "mulai": 116.3,
+      "selesai": 119.18,
+      "teks": "Satu produk, klik Tutup PO di kartunya.",
+      "narasiDari": "[friendly] Satu produk, klik Tutup p.o. di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/028.mp3"
+    },
+    {
+      "mulai": 119.48,
+      "selesai": 124.07,
+      "teks": "Kalau banyak, centang produknya satu per satu, atau klik Pilih Semua.",
+      "narasiDari": "[friendly] Kalau banyak, centang produknya satu per satu, atau klik Pilih Semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/029.mp3"
+    },
+    {
+      "mulai": 124.37,
+      "selesai": 128.19,
+      "teks": "Setelah itu klik Tutup PO sekali saja untuk semuanya.",
+      "narasiDari": "[friendly] Setelah itu klik Tutup p.o. sekali saja untuk semuanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/030.mp3"
+    },
+    {
+      "mulai": 128.49,
+      "selesai": 132.55,
+      "teks": "Baca bagian Yang akan terjadi, lalu klik Tutup 2 PO.",
+      "narasiDari": "[friendly] Baca bagian Yang akan terjadi, lalu klik Tutup dua p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/031.mp3"
+    },
+    {
+      "mulai": 132.85,
+      "selesai": 137.77,
+      "teks": "Kalau produknya wajib DP, Tagihan DP langsung dibuat untuk tiap pemesan.",
+      "narasiDari": "[friendly] Kalau produknya wajib d.p., Tagihan dé-pé langsung dibuat untuk tiap pemesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/032.mp3"
+    },
+    {
+      "mulai": 138.22,
+      "selesai": 142.06,
+      "teks": "Gamis Safira sekarang ada di Closed PO. Klik kartunya.",
+      "narasiDari": "[cheerfully] Gamis Safira sekarang ada di Closed pé-o. Klik kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/033.mp3"
+    },
+    {
+      "mulai": 142.36,
+      "selesai": 147.15,
+      "teks": "Label Belum diproses artinya varian itu belum dipesan ke supplier.",
+      "narasiDari": "[friendly] Label Belum diproses artinya varian itu belum dipesan ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/034.mp3"
+    },
+    {
+      "mulai": 147.45,
+      "selesai": 152.46,
+      "teks": "Pelanggan titip catatan? Centang Sertakan catatan variasi sebelum mengirim rekap.",
+      "narasiDari": "[friendly] Pelanggan titip catatan? Centang Sertakan catatan variasi sebelum mengirim rekap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/035.mp3"
+    },
+    {
+      "mulai": 152.76,
+      "selesai": 156.1,
+      "teks": "Catatannya bisa dirapikan lewat Edit Catatan di bawah.",
+      "narasiDari": "[friendly] Catatannya bisa dirapikan lewat Edit Catatan di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/036.mp3"
+    },
+    {
+      "mulai": 156.4,
+      "selesai": 161.6,
+      "teks": "Kirim rekapnya lewat Salin & Kirim WA, atau simpan dengan Download PDF.",
+      "narasiDari": "[friendly] Kirim rekapnya lewat Salin dan Kirim w.a., atau simpan dengan Download pe-de-ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/037.mp3"
+    },
+    {
+      "mulai": 161.9,
+      "selesai": 165.69,
+      "teks": "Rekap ini cuma berisi jumlah barang, tanpa nama pelanggan.",
+      "narasiDari": "[friendly] Rekap ini cuma berisi jumlah barang, tanpa nama pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/038.mp3"
+    },
+    {
+      "mulai": 166.14,
+      "selesai": 168.58,
+      "teks": "Sekarang buka Rekap Per Pelanggan.",
+      "narasiDari": "[cheerfully] Sekarang buka Rekap Per Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/039.mp3"
+    },
+    {
+      "mulai": 168.88,
+      "selesai": 171.92,
+      "teks": "Rekap Excel mengunduh semua pesanan ke satu file.",
+      "narasiDari": "[friendly] Rekap Excel mengunduh semua pesanan ke satu file. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/040.mp3"
+    },
+    {
+      "mulai": 172.22,
+      "selesai": 175.83,
+      "teks": "Mau menagih sebelum barangnya diproduksi? Klik Buat Tagihan.",
+      "narasiDari": "[friendly] Mau menagih sebelum barangnya diproduksi? Klik Buat Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/041.mp3"
+    },
+    {
+      "mulai": 176.13,
+      "selesai": 179.42,
+      "teks": "Kalau tagihannya mau dicetak, klik Cetak Tagihan.",
+      "narasiDari": "[warmly] Kalau tagihannya mau dicetak, klik Cetak Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/042.mp3"
+    },
+    {
+      "mulai": 179.72,
+      "selesai": 185.0,
+      "teks": "Pilih dulu kertasnya: Printer Biasa untuk A4, atau Thermal untuk kertas struk.",
+      "narasiDari": "[friendly] Pilih dulu kertasnya: Printer Biasa untuk a empat, atau Thermal untuk kertas struk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/043.mp3"
+    },
+    {
+      "mulai": 185.45,
+      "selesai": 189.34,
+      "teks": "PO-nya kecepatan ditutup? Klik Buka Kembali di kanan atas.",
+      "narasiDari": "[cheerfully] p.o.-nya kecepatan ditutup? Klik Buka Kembali di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/044.mp3"
+    },
+    {
+      "mulai": 189.64,
+      "selesai": 192.9,
+      "teks": "Isi tanggal tutup yang baru, lalu klik Buka Kembali.",
+      "narasiDari": "[friendly] Isi tanggal tutup yang baru, lalu klik Buka Kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/045.mp3"
+    },
+    {
+      "mulai": 193.2,
+      "selesai": 196.07,
+      "teks": "Pelanggan bisa pesan dan mengubah pesanannya lagi.",
+      "narasiDari": "[friendly] Pelanggan bisa pesan dan mengubah pesanannya lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/046.mp3"
+    },
+    {
+      "mulai": 196.37,
+      "selesai": 199.53,
+      "teks": "Tagihan DP yang belum dibayar ikut dibatalkan.",
+      "narasiDari": "[friendly] Tagihan dé-pé yang belum dibayar ikut dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/047.mp3"
+    },
+    {
+      "mulai": 199.83,
+      "selesai": 204.46,
+      "teks": "Tapi kalau sudah ada DP yang dibayar, PO-nya tidak bisa dibuka lagi.",
+      "narasiDari": "[friendly] Tapi kalau sudah ada d.p. yang dibayar, p.o.-nya tidak bisa dibuka lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/048.mp3"
+    },
+    {
+      "mulai": 204.91,
+      "selesai": 209.28,
+      "teks": "Kalau sudah pesan ke supplier, centang variannya di Rekap Per Varian.",
+      "narasiDari": "[cheerfully] Kalau sudah pesan ke supplier, centang variannya di Rekap Per Varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/049.mp3"
+    },
+    {
+      "mulai": 209.58,
+      "selesai": 212.951,
+      "teks": "Semua varian sekaligus? Klik Pilih Semua Varian.",
+      "narasiDari": "[friendly] Semua varian sekaligus? Klik Pilih Semua Varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/050.mp3"
+    },
+    {
+      "mulai": 213.251,
+      "selesai": 215.241,
+      "teks": "Lalu klik Submit ke Produksi.",
+      "narasiDari": "[warmly] Lalu klik Submit ke Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/051.mp3"
+    },
+    {
+      "mulai": 215.541,
+      "selesai": 218.271,
+      "teks": "Jumlahnya sudah terisi sesuai pesanan pelanggan.",
+      "narasiDari": "[friendly] Jumlahnya sudah terisi sesuai pesanan pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/052.mp3"
+    },
+    {
+      "mulai": 218.571,
+      "selesai": 222.111,
+      "teks": "Mau pesan lebih untuk stok toko? Naikkan saja angkanya.",
+      "narasiDari": "[friendly] Mau pesan lebih untuk stok toko? Naikkan saja angkanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/053.mp3"
+    },
+    {
+      "mulai": 222.411,
+      "selesai": 226.771,
+      "teks": "Misalnya Navy L dipesan 3 pcs, lalu Anda isi 5.",
+      "narasiDari": "[friendly] Misalnya Navy L dipesan tiga pis, lalu Anda isi lima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/054.mp3"
+    },
+    {
+      "mulai": 227.071,
+      "selesai": 231.291,
+      "teks": "Yang 2 pcs dicatat sebagai tambahan stok, bukan pesanan pelanggan.",
+      "narasiDari": "[friendly] Yang dua pis dicatat sebagai tambahan stok, bukan pesanan pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/055.mp3"
+    },
+    {
+      "mulai": 231.591,
+      "selesai": 236.121,
+      "teks": "Tombolnya berubah jadi Submit + 2 Tambahan. Klik kalau sudah sesuai.",
+      "narasiDari": "[friendly] Tombolnya berubah jadi Submit plus dua Tambahan. Klik kalau sudah sesuai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/056.mp3"
+    },
+    {
+      "mulai": 236.421,
+      "selesai": 240.791,
+      "teks": "Lupa menambah? Isi belakangan lewat tombol Atur di baris Tambahan stok.",
+      "narasiDari": "[friendly] Lupa menambah? Isi belakangan lewat tombol Atur di baris Tambahan stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/057.mp3"
+    },
+    {
+      "mulai": 241.241,
+      "selesai": 245.211,
+      "teks": "Produknya pindah ke tab Produksi, bagian Dalam Produksi.",
+      "narasiDari": "[cheerfully] Produknya pindah ke tab Produksi, bagian Dalam Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/058.mp3"
+    },
+    {
+      "mulai": 245.511,
+      "selesai": 249.751,
+      "teks": "Di kartunya ada tanggal submit, estimasi ready, dan jumlah pcs.",
+      "narasiDari": "[friendly] Di kartunya ada tanggal submit, estimasi redi, dan jumlah pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/059.mp3"
+    },
+    {
+      "mulai": 250.051,
+      "selesai": 254.211,
+      "teks": "Belum Lunas artinya Anda belum melunasi pembayaran ke supplier.",
+      "narasiDari": "[warmly] Belum Lunas artinya Anda belum melunasi pembayaran ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/060.mp3"
+    },
+    {
+      "mulai": 254.511,
+      "selesai": 257.961,
+      "teks": "Kalau sudah dibayar semua, labelnya berubah jadi Lunas.",
+      "narasiDari": "[friendly] Kalau sudah dibayar semua, labelnya berubah jadi Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/061.mp3"
+    },
+    {
+      "mulai": 258.261,
+      "selesai": 262.501,
+      "teks": "HPP Belum Diisi artinya harga modalnya masih kosong.",
+      "narasiDari": "[friendly] H.p.p. Belum Diisi artinya harga modalnya masih kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/062.mp3"
+    },
+    {
+      "mulai": 262.801,
+      "selesai": 267.131,
+      "teks": "Harga Belum Ditentukan artinya harga jualnya yang masih kosong.",
+      "narasiDari": "[friendly] Harga Belum Ditentukan artinya harga jualnya yang masih kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/063.mp3"
+    },
+    {
+      "mulai": 267.431,
+      "selesai": 270.731,
+      "teks": "Tombol di atas daftar menyaring produk sesuai label itu.",
+      "narasiDari": "[friendly] Tombol di atas daftar menyaring produk sesuai label itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/064.mp3"
+    },
+    {
+      "mulai": 271.031,
+      "selesai": 275.161,
+      "teks": "Misalnya, klik Belum Lunas untuk melihat supplier yang perlu dibayar.",
+      "narasiDari": "[friendly] Misalnya, klik Belum Lunas untuk melihat supplier yang perlu dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/065.mp3"
+    },
+    {
+      "mulai": 275.611,
+      "selesai": 278.491,
+      "teks": "Klik kartu Gamis Safira untuk melihat detailnya.",
+      "narasiDari": "[cheerfully] Klik kartu Gamis Safira untuk melihat detailnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/066.mp3"
+    },
+    {
+      "mulai": 278.791,
+      "selesai": 282.771,
+      "teks": "Pesan ke Supplier 8 pcs, sudah termasuk 2 pcs Tambahan Stok.",
+      "narasiDari": "[friendly] Pesan ke Supplier delapan pis, sudah termasuk dua pis Tambahan Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/067.mp3"
+    },
+    {
+      "mulai": 283.071,
+      "selesai": 286.061,
+      "teks": "Tiba menunjukkan berapa pcs yang sudah datang.",
+      "narasiDari": "[friendly] \"Tiba\" menunjukkan berapa pis yang sudah datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/068.mp3"
+    },
+    {
+      "mulai": 286.361,
+      "selesai": 290.981,
+      "teks": "Di bawahnya ada Biaya Produksi. Pelanggan tidak bisa melihat bagian ini.",
+      "narasiDari": "[warmly] Di bawahnya ada Biaya Produksi. Pelanggan tidak bisa melihat bagian ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/069.mp3"
+    },
+    {
+      "mulai": 291.281,
+      "selesai": 297.721,
+      "teks": "Total Produksi dihitung dari HPP dikali jumlah pcs, jadi Rp960.000.",
+      "narasiDari": "[friendly] Total Produksi dihitung dari h.p.p. dikali jumlah pis, jadi sembilan ratus enam puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/070.mp3"
+    },
+    {
+      "mulai": 298.021,
+      "selesai": 302.411,
+      "teks": "Sudah bayar DP ke supplier? Klik DP 1, lalu isi nominalnya.",
+      "narasiDari": "[friendly] Sudah bayar d.p. ke supplier? Klik dé-pé satu, lalu isi nominalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/071.mp3"
+    },
+    {
+      "mulai": 302.711,
+      "selesai": 306.551,
+      "teks": "Pilih Sumber Dana, misalnya tunai atau rekening bank.",
+      "narasiDari": "[friendly] Pilih Sumber Dana, misalnya tunai atau rekening bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/072.mp3"
+    },
+    {
+      "mulai": 306.851,
+      "selesai": 311.521,
+      "teks": "Bukti transfernya boleh dilampirkan. Terakhir, klik Simpan DP 1.",
+      "narasiDari": "[friendly] Bukti transfernya boleh dilampirkan. Terakhir, klik Simpan dé-pé satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/073.mp3"
+    },
+    {
+      "mulai": 311.821,
+      "selesai": 316.611,
+      "teks": "Kalau DP-nya Rp400.000, Kekurangan langsung jadi Rp560.000.",
+      "narasiDari": "[friendly] Kalau dé-pé-nya empat ratus ribu, Kekurangan langsung jadi lima ratus enam puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/074.mp3"
+    },
+    {
+      "mulai": 316.911,
+      "selesai": 321.281,
+      "teks": "Pembayaran terakhir dicatat di Pelunasan, dan ongkirnya di Ongkir.",
+      "narasiDari": "[friendly] Pembayaran terakhir dicatat di Pelunasan, dan ongkirnya di Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/075.mp3"
+    },
+    {
+      "mulai": 321.581,
+      "selesai": 325.931,
+      "teks": "Bayar beberapa produk sekaligus? Centang kartunya, lalu klik Bayar.",
+      "narasiDari": "[friendly] Bayar beberapa produk sekaligus? Centang kartunya, lalu klik Bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/076.mp3"
+    },
+    {
+      "mulai": 326.231,
+      "selesai": 330.882,
+      "teks": "HPP belum tahu? Catat dulu biayanya, lalu klik Hitung HPP.",
+      "narasiDari": "[friendly] H.p.p. belum tahu? Catat dulu biayanya, lalu klik Hitung h.p.p. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/077.mp3"
+    },
+    {
+      "mulai": 331.182,
+      "selesai": 334.422,
+      "teks": "Total biayanya otomatis dibagi ke semua varian.",
+      "narasiDari": "[warmly] Total biayanya otomatis dibagi ke semua varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/078.mp3"
+    },
+    {
+      "mulai": 334.872,
+      "selesai": 337.562,
+      "teks": "Barang datang sebagian dulu? Tidak masalah.",
+      "narasiDari": "[cheerfully] Barang datang sebagian dulu? Tidak masalah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/079.mp3"
+    },
+    {
+      "mulai": 337.862,
+      "selesai": 341.572,
+      "teks": "Misalnya Mocca M baru datang 2 dari 3 pcs.",
+      "narasiDari": "[friendly] Misalnya Mocca M baru datang dua dari tiga pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/080.mp3"
+    },
+    {
+      "mulai": 341.872,
+      "selesai": 345.722,
+      "teks": "Centang Mocca M di Rekap Varian, lalu klik Tandai Ready.",
+      "narasiDari": "[friendly] Centang Mocca M di Rekap Varian, lalu klik Tandai redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/081.mp3"
+    },
+    {
+      "mulai": 346.022,
+      "selesai": 351.022,
+      "teks": "Isi angka 2. Nomor paket atau tanggalnya bisa ditulis di Catatan kedatangan.",
+      "narasiDari": "[friendly] Isi angka dua. Nomor paket atau tanggalnya bisa ditulis di Catatan kedatangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/082.mp3"
+    },
+    {
+      "mulai": 351.322,
+      "selesai": 353.322,
+      "teks": "Klik Tandai Ready sekali lagi.",
+      "narasiDari": "[friendly] Klik Tandai redi sekali lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/083.mp3"
+    },
+    {
+      "mulai": 353.622,
+      "selesai": 358.192,
+      "teks": "Label Mocca M sekarang Sebagian, artinya baru datang sebagian.",
+      "narasiDari": "[friendly] Label Mocca M sekarang Sebagian, artinya baru datang sebagian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/084.mp3"
+    },
+    {
+      "mulai": 358.492,
+      "selesai": 361.122,
+      "teks": "Produknya juga pindah ke bagian Belum Ready.",
+      "narasiDari": "[friendly] Produknya juga pindah ke bagian Belum redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/085.mp3"
+    },
+    {
+      "mulai": 361.422,
+      "selesai": 364.802,
+      "teks": "Garis di kartunya bertambah setiap ada barang yang datang.",
+      "narasiDari": "[friendly] Garis di kartunya bertambah setiap ada barang yang datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/086.mp3"
+    },
+    {
+      "mulai": 365.252,
+      "selesai": 369.882,
+      "teks": "Yang pesan duluan otomatis dapat duluan, jadi 2 pcs itu untuk Maya.",
+      "narasiDari": "[cheerfully] Yang pesan duluan otomatis dapat duluan, jadi dua pis itu untuk Maya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/087.mp3"
+    },
+    {
+      "mulai": 370.182,
+      "selesai": 373.032,
+      "teks": "Mau memilih sendiri? Buka Rekap Per Pelanggan.",
+      "narasiDari": "[friendly] Mau memilih sendiri? Buka Rekap Per Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/088.mp3"
+    },
+    {
+      "mulai": 373.332,
+      "selesai": 377.162,
+      "teks": "Centang pelanggan yang barangnya datang, lalu klik Tandai Ready.",
+      "narasiDari": "[friendly] Centang pelanggan yang barangnya datang, lalu klik Tandai redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/089.mp3"
+    },
+    {
+      "mulai": 377.462,
+      "selesai": 380.962,
+      "teks": "Kalau sudah telanjur masuk ke Maya, klik Pindahkan di barangnya.",
+      "narasiDari": "[friendly] Kalau sudah telanjur masuk ke Maya, klik Pindahkan di barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/090.mp3"
+    },
+    {
+      "mulai": 381.262,
+      "selesai": 385.842,
+      "teks": "Pilih pelanggan yang masih menunggu, isi jumlahnya, lalu klik Pindahkan.",
+      "narasiDari": "[friendly] Pilih pelanggan yang masih menunggu, isi jumlahnya, lalu klik Pindahkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/091.mp3"
+    },
+    {
+      "mulai": 386.292,
+      "selesai": 389.722,
+      "teks": "Bagaimana kalau supplier tidak bisa membuat salah satu warna?",
+      "narasiDari": "[cheerfully] Bagaimana kalau supplier tidak bisa membuat salah satu warna? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/092.mp3"
+    },
+    {
+      "mulai": 390.022,
+      "selesai": 393.482,
+      "teks": "Centang variannya, lalu klik Gagal di bawah layar.",
+      "narasiDari": "[friendly] Centang variannya, lalu klik Gagal di bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/093.mp3"
+    },
+    {
+      "mulai": 393.782,
+      "selesai": 398.082,
+      "teks": "Pesanan yang barangnya belum datang dibatalkan, begitu juga tagihannya.",
+      "narasiDari": "[friendly] Pesanan yang barangnya belum datang dibatalkan, begitu juga tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/094.mp3"
+    },
+    {
+      "mulai": 398.382,
+      "selesai": 401.692,
+      "teks": "Uang yang sudah dibayar pelanggan masuk ke Saldo Pelanggan.",
+      "narasiDari": "[friendly] Uang yang sudah dibayar pelanggan masuk ke Saldo Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/095.mp3"
+    },
+    {
+      "mulai": 401.992,
+      "selesai": 405.072,
+      "teks": "Barang yang sudah datang tetap milik pelanggannya.",
+      "narasiDari": "[warmly] Barang yang sudah datang tetap milik pelanggannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/096.mp3"
+    },
+    {
+      "mulai": 405.372,
+      "selesai": 410.222,
+      "teks": "Baca dulu keterangannya sampai habis, karena pesanannya benar-benar dibatalkan.",
+      "narasiDari": "[friendly] Baca dulu keterangannya sampai habis, karena pesanannya benar-benar dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/097.mp3"
+    },
+    {
+      "mulai": 410.522,
+      "selesai": 414.042,
+      "teks": "Salah pilih varian? Masih ada tombol Batalkan Gagal.",
+      "narasiDari": "[friendly] Salah pilih varian? Masih ada tombol Batalkan Gagal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/098.mp3"
+    },
+    {
+      "mulai": 414.492,
+      "selesai": 419.132,
+      "teks": "Salah submit? Selama masih Dalam Produksi, klik Batal Submit ke Produksi.",
+      "narasiDari": "[cheerfully] Salah submit? Selama masih Dalam Produksi, klik Batal Submit ke Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/099.mp3"
+    },
+    {
+      "mulai": 419.432,
+      "selesai": 421.582,
+      "teks": "Produknya kembali ke Closed PO.",
+      "narasiDari": "[friendly] Produknya kembali ke Closed pé-o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/100.mp3"
+    },
+    {
+      "mulai": 421.882,
+      "selesai": 426.612,
+      "teks": "Salah menandai ready? Centang variannya, lalu klik Belum Ready di bawah.",
+      "narasiDari": "[friendly] Salah menandai redi? Centang variannya, lalu klik Belum redi di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/101.mp3"
+    },
+    {
+      "mulai": 426.912,
+      "selesai": 429.732,
+      "teks": "Barangnya kembali ditandai belum datang.",
+      "narasiDari": "[friendly] Barangnya kembali ditandai belum datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/102.mp3"
+    },
+    {
+      "mulai": 430.182,
+      "selesai": 434.032,
+      "teks": "Setelah semua barang datang, produknya pindah ke bagian Ready.",
+      "narasiDari": "[cheerfully] Setelah semua barang datang, produknya pindah ke bagian redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/103.mp3"
+    },
+    {
+      "mulai": 434.332,
+      "selesai": 438.362,
+      "teks": "Yang 2 pcs tambahan tadi jadi stok Anda, dan bisa dijual lagi.",
+      "narasiDari": "[friendly] Yang dua pis tambahan tadi jadi stok Anda, dan bisa dijual lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/104.mp3"
+    },
+    {
+      "mulai": 438.662,
+      "selesai": 443.482,
+      "teks": "Sekarang kabari pelanggannya. Klik produknya, lalu buka Rekap Per Pelanggan.",
+      "narasiDari": "[warmly] Sekarang kabari pelanggannya. Klik produknya, lalu buka Rekap Per Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/105.mp3"
+    },
+    {
+      "mulai": 443.782,
+      "selesai": 447.982,
+      "teks": "Klik Info Ready di kartu Maya. Pesan WhatsApp-nya sudah siap dikirim.",
+      "narasiDari": "[friendly] Klik Info redi di kartu Maya. Pesan WhatsApp-nya sudah siap dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/106.mp3"
+    },
+    {
+      "mulai": 448.282,
+      "selesai": 452.463,
+      "teks": "Yang sudah dikabari bertanda centang, jadi tidak ada yang terlewat.",
+      "narasiDari": "[friendly] Yang sudah dikabari bertanda centang, jadi tidak ada yang terlewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/107.mp3"
+    },
+    {
+      "mulai": 452.763,
+      "selesai": 457.013,
+      "teks": "Lalu lanjutkan tagihan dan pengirimannya di menu Keep & Kirim.",
+      "narasiDari": "[friendly] Lalu lanjutkan tagihan dan pengirimannya di menu kip dan Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/108.mp3"
+    },
+    {
+      "mulai": 457.463,
+      "selesai": 461.623,
+      "teks": "Kalau semua barangnya terkirim, produknya otomatis pindah ke Selesai.",
+      "narasiDari": "[cheerfully] Kalau semua barangnya terkirim, produknya otomatis pindah ke Selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/109.mp3"
+    },
+    {
+      "mulai": 461.923,
+      "selesai": 465.303,
+      "teks": "Mau dipindah lebih cepat? Klik Tandai Selesai di kartunya.",
+      "narasiDari": "[friendly] Mau dipindah lebih cepat? Klik Tandai Selesai di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/110.mp3"
+    },
+    {
+      "mulai": 465.603,
+      "selesai": 470.333,
+      "teks": "Di Selesai, daftarnya bisa disaring: Bulan Ini atau Bulan Lalu.",
+      "narasiDari": "[friendly] Di Selesai, daftarnya bisa disaring: Bulan Ini atau Bulan Lalu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/111.mp3"
+    },
+    {
+      "mulai": 470.633,
+      "selesai": 474.123,
+      "teks": "Klik Belum Terkirim untuk mengecek barang yang masih tertinggal.",
+      "narasiDari": "[friendly] Klik Belum Terkirim untuk mengecek barang yang masih tertinggal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/112.mp3"
+    },
+    {
+      "mulai": 474.423,
+      "selesai": 477.813,
+      "teks": "Terlalu cepat ditandai selesai? Klik Kembalikan ke Ready.",
+      "narasiDari": "[friendly] Terlalu cepat ditandai selesai? Klik Kembalikan ke redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/113.mp3"
+    },
+    {
+      "mulai": 478.263,
+      "selesai": 486.113,
+      "teks": "Jadi urutannya: Open PO, Closed PO, Produksi, Ready, lalu Selesai.",
+      "narasiDari": "[cheerfully] Jadi urutannya: Open p.o., Closed pé-o, Produksi, redi, lalu Selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/114.mp3"
+    },
+    {
+      "mulai": 486.413,
+      "selesai": 490.803,
+      "teks": "Setiap pagi, cek dulu Open PO yang sudah dekat tanggal tutupnya.",
+      "narasiDari": "[friendly] Setiap pagi, cek dulu Open p.o. yang sudah dekat tanggal tutupnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/115.mp3"
+    },
+    {
+      "mulai": 491.103,
+      "selesai": 495.543,
+      "teks": "Setelah itu cek Belum Ready, barangkali ada barang yang baru datang.",
+      "narasiDari": "[cheerfully] Setelah itu cek Belum redi, barangkali ada barang yang baru datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/116.mp3"
+    },
+    {
+      "mulai": 495.843,
+      "selesai": 500.813,
+      "teks": "Kalau bingung posisi produknya, cari namanya di tiap bagian. Selamat bekerja!",
+      "narasiDari": "[warmly] Kalau bingung posisi produknya, cari namanya di tiap bagian. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A07-halaman-preorder/117.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Open PO: pantau dan konfirmasi pesanan",
+    "Closed PO: kirim rekap ke supplier",
+    "Produksi: catat bayar dan barang datang",
+    "Ready: kabari pelanggan lewat Info Ready",
+    "Selesai: semua barang sudah terkirim"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Semua pesanan PO bisa dipantau di satu menu, dari pesanan masuk sampai barangnya terkirim. Ini isi menu PreOrder dan cara pakainya.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
