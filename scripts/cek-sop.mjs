@@ -33,7 +33,9 @@ const komp = (t) => (3 + t - nas.potong.mulai).toFixed(1); // detik di video jad
 const narasi = nas.kalimat.filter((k) => k.narasi);
 // Ep8: jam di layar toko mengikuti zona waktu browser perekam. Episode sebelum 08 sudah selesai, jadi tidak diperiksa.
 const perekam = `scripts/rekam/${id}.cjs`;
-if (id >= "08" && existsSync(perekam) && !readFileSync(perekam, "utf8").includes('timezoneId: "Asia/Jakarta"'))
+// Perekam yang hanya memuat mesin episode lain (A02 → A01) diperiksa di berkas mesinnya.
+const isiPerekam = existsSync(perekam) ? readFileSync(perekam, "utf8") : "", mesin = isiPerekam.match(/^require\(['"]\.\/([\w-]+\.cjs)['"]\)/m)?.[1];
+if (id >= "08" && isiPerekam && !(isiPerekam + (mesin ? readFileSync(`scripts/rekam/${mesin}`, "utf8") : "")).includes('timezoneId: "Asia/Jakarta"'))
   GAGAL(`${perekam}: newContext tanpa timezoneId "Asia/Jakarta" (jam di layar ikut UTC)`);
 if (!narasi.length) GAGAL("episode tanpa narasi: tutorial selalu dirender dengan narasi");
 const EJAAN_SALAH = [

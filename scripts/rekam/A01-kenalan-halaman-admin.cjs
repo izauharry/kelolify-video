@@ -13,20 +13,22 @@ const fs = require('fs'), os = require('os'), path = require('path');
 const { execFileSync } = require('child_process');
 
 const AKAR = path.join(__dirname, '..', '..');
-const NAMA = 'A01-kenalan-halaman-admin';
+// Mesin yang sama dipakai episode admin lain: berkas episodenya mengisi env EPISODE lalu memuat berkas ini (contoh: A02-isi-menu-akun.cjs).
+const NAMA = process.env.EPISODE || 'A01-kenalan-halaman-admin', KODE = NAMA.slice(0, 3);
 const KELUAR = path.join(AKAR, 'public', 'rekaman');
-const SESI = process.env.SESI || path.join(os.tmpdir(), 'A01-sesi.json');
+const SESI = process.env.SESI || path.join(os.tmpdir(), `${KODE}-sesi.json`);
 const B = 'https://contoh.kelolify.com';
 const VIEW = { width: 390, height: 844 }, FPS = 30, SELA = 0.12, SELA_BAB = 0.52, MENDAHULUI = 0.1;
 const arg = (n) => (process.argv.find((a) => a === `--${n}` || a.startsWith(`--${n}=`)) || '').replace(/^--[^=]*=?/, '') || process.argv.includes(`--${n}`);
 const naskah = JSON.parse(fs.readFileSync(path.join(AKAR, 'naskah', 'tutorial', `${NAMA}.json`), 'utf8'));
-const KATA = JSON.parse(fs.readFileSync(path.join(__dirname, 'A01-waktu-kata.json'), 'utf8'));
+const KATA = JSON.parse(fs.readFileSync(path.join(__dirname, `${KODE}-waktu-kata.json`), 'utf8'));
 const durasi = (f) => Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]));
-const AWAL_BAB = [1, 15, 33, 51, 70, 85, 95, 115, 131, 148, 161, 170];
+const BAB = require(`./${KODE}-bab.cjs`);
+const AWAL_BAB = BAB.awal || [1, 15, 33, 51, 70, 85, 95, 115, 131, 148, 161, 170];
 const rapi = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 
 async function rekam(bab) {
-  const browser = await chromium.launch({ args: ['--force-device-scale-factor=2'] });
+  const browser = await chromium.launch({ args: ['--force-device-scale-factor=2', '--lang=id-ID'], env: { ...process.env, LANG: 'id_ID.UTF-8', LANGUAGE: 'id' } });
   const context = await browser.newContext({ viewport: VIEW, deviceScaleFactor: 2, isMobile: true, hasTouch: true, storageState: SESI,
     locale: 'id-ID', timezoneId: "Asia/Jakarta", recordVideo: { dir: KELUAR, size: { width: 780, height: 1688 } } });
   await context.addInitScript({ path: path.join(__dirname, 'A01-samarkan.js') });
@@ -107,7 +109,7 @@ async function rekam(bab) {
   };
   /** Di luar jam video. */
   async function luar(fn, m = jam()) { await fn(); await tenang(); buang.push([m, jam()]); }
-  const buka = (u, siap) => luar(async () => { await page.goto(B + u, { waitUntil: 'load' }); if (siap) await el(siap, 25000); });
+  const buka = (u, siap) => luar(async () => { await page.goto(B + u, { waitUntil: 'domcontentloaded', timeout: 60000 }); if (siap) await el(siap, 25000); });
   let akhir = 0.18, mulai = 0, nomor = 0;
   async function K(i) {
     nomor = i; if (CEPAT) console.log(`  k${i} ${((Date.now() - t0) / 1000).toFixed(0)}s`);
@@ -175,15 +177,16 @@ async function rekam(bab) {
     await luar(pas, t + 0.05);
   }
   const gulir = (y, ms = 1800) => page.evaluate(([y, ms]) => window.__ke(y, ms), [y, ms]);
+  const geserKe = async (d, y, ms) => { const h = await el(d); await h.evaluate((e, [y, ms]) => window.__geser(e, y, ms), [y, ms]); };
   const nav = (t) => ({ css: 'nav a, nav button', t: new RegExp(`(^| )${t}$`), n: -1 });
   const btn = (t, n = 0) => ({ t, n, naik: 'tombol' });
   const kartu = (t, n = 0) => ({ t, n, naik: 'kartu' });
   const klikLuar = async (d) => { const h = await el(d); await h.evaluate((e) => e.scrollIntoView({ block: 'center', inline: 'center' })); await h.tap(); };
   const atas = () => page.evaluate(() => window.scrollTo(0, 0));
   const aman = (f) => (CEPAT ? async (...a) => { try { await f(...a); } catch (e) { console.log(`  GAGAL ${e.message.slice(0, 170)}`); } } : f);
-  const alat = { page, K, S: aman(S), X: aman(X), W, el, luar, buka, gulir, nav, btn, kartu, klikLuar, atas, jeda, sampai, tenang, B, akhir: () => akhir };
+  const alat = { page, K, S: aman(S), X: aman(X), W, el, luar, buka, gulir, geserKe, nav, btn, kartu, klikLuar, atas, jeda, sampai, tenang, B, akhir: () => akhir };
   let gagal;
-  try { await require('./A01-bab.cjs')[bab](alat); await sampai(akhir + 0.02); if (bab === 11) await sampai(akhir + 0.6); } catch (e) { gagal = e; await page.screenshot({ path: path.join(os.tmpdir(), `A01-gagal-${bab}.png`) }).catch(() => {}); }
+  try { await BAB[bab](alat); await sampai(akhir + 0.02); if (bab === 11) await sampai(akhir + 0.6); } catch (e) { gagal = e; await page.screenshot({ path: path.join(os.tmpdir(), `${KODE}-gagal-${bab}.png`) }).catch(() => {}); }
   data.akhirVideo = jam(); data.buang = buang;
   await jeda(500);
   if (CEPAT) { console.log(`bab ${bab}: selesai ${gagal?.message ?? ''}`); await Promise.race([browser.close(), new Promise((r) => setTimeout(r, 4000))]); return !gagal; }
@@ -230,7 +233,7 @@ function gabung() {
     execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', f, '-vf', `select='${pilih}',setpts=N/${FPS}/TB`, '-r', String(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-pix_fmt', 'yuv420p', o]);
     return o;
   });
-  const daftar = path.join(os.tmpdir(), 'A01-gabung.txt'), mp4 = path.join(KELUAR, `${NAMA}.mp4`);
+  const daftar = path.join(os.tmpdir(), `${KODE}-gabung.txt`), mp4 = path.join(KELUAR, `${NAMA}.mp4`);
   fs.writeFileSync(daftar, bagian.map((f) => `file '${f}'`).join('\n'));
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', daftar, '-c', 'copy', '-bsf:v', 'h264_metadata=matrix_coefficients=5:video_full_range_flag=0', mp4]);
   bagian.forEach((f) => fs.unlinkSync(f));

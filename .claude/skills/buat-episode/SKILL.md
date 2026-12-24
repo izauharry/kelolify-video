@@ -239,6 +239,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Video yang lewat rawvideo kehilangan penanda warna (merah toko jadi jingga): pakai `-bsf:v h264_metadata=…`, diperiksa cek-sop 4m.
 5ac. **Kotak sorot hilang sebelum halaman bergeser** (ep13, 24 Des 2026): sesudah `--gabung`/perapatan jalankan `python3 scripts/rekam/tampil-sampai.py <id>`; tanpa itu kotak
    tersisa 0,1-0,3 dtk di atas isi yang sudah berganti atau terseret ke bawah subtitle. Diperiksa cek-sop mulai episode 13. Menyambung potongan render ulang: `trim`+`concat` per bingkai, jangan `overlay` (bingkai lama terselip).
+5ad. **Kotak sorot tampil minimal ±0,6 dtk** (A02, 24 Des 2026): sesudah `rapikan-kotak.py <id>` jalankan `python3 scripts/rekam/panjangkan-sorot.py <id>`; yang tercetak SISA < 0,6 digabung jadi satu
+   kotak atau babnya direkam ulang. Tiga sorot beruntun dalam satu kalimat pendek = satu kotak gabungan. Data asli di layar dicari dengan `python3 scripts/rekam/baca-layar.py <rekaman.mp4>` (OCR tiap layar berbeda).
+   Halaman berat (Stok): isi sudah ada di DOM tetapi gambarnya bisa tertinggal di rekaman; lihat lembar `lihat-sorot.py`, jangan percaya pencarian elemen saja.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
    PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
@@ -269,3 +272,5 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   list (53 ditolak 429 "too many content generations queued"), sambungkan ke satu node tts mode `each`, jalankan satu node per ±28 dtk. Jangan
   baca hasilnya lewat `creative_get_flow_run_status` (±3 rb token per kalimat): ambil mp3-nya dari `GET /v1/history` +
   `/v1/history/<id>/audio` (kunci dummy, `dialogue[0].text` = prompt). Pangkas hening, lalu cocokkan ucapan tiap bab dengan speech-to-text.
+- **Ejaan ucapan hasil uji A02** (24 Des 2026): "AI" dan "ChatGPT" ditulis apa adanya ("ei-ai"/"ji-pi-ti" dibaca berantakan). Huruf sesudah
+  "p.o." ditulis kecil ("p.o. datang"); "p.o. Datang" dibaca seperti kalimat baru dengan jeda 0,4 dtk. Tanda "/" jadi "atau", "&" jadi "dan".
