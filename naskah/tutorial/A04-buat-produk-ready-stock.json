@@ -1,0 +1,587 @@
+{
+ "id": "A04-buat-produk-ready-stock",
+ "status": "draf",
+ "seri": "admin",
+ "catatan": "Serial tutorial ADMIN (sapaan Anda). Form Tambah Produk (v1) untuk ready stock. Waktu masih perkiraan, dirapikan sesudah rekaman.",
+ "label": "Tutorial admin · Episode 4",
+ "judul": "Buat produk ready stock",
+ "sorotJudul": "ready stock",
+ "ilustrasi": null,
+ "rekaman": "rekaman/A04-buat-produk-ready-stock",
+ "potong": {
+  "mulai": 0,
+  "selesai": 382.45
+ },
+ "langkah": [
+  {
+   "nomor": 1,
+   "judul": "Buka Tambah Produk",
+   "mulai": 0.4
+  },
+  {
+   "nomor": 2,
+   "judul": "General: nama dan brand",
+   "mulai": 26.55
+  },
+  {
+   "nomor": 3,
+   "judul": "Variasi: warna dan ukuran",
+   "mulai": 82.85
+  },
+  {
+   "nomor": 4,
+   "judul": "Harga: harga jual",
+   "mulai": 146.83
+  },
+  {
+   "nomor": 5,
+   "judul": "Harga: harga modal",
+   "mulai": 199.67
+  },
+  {
+   "nomor": 6,
+   "judul": "Berat: untuk hitung ongkir",
+   "mulai": 238.77
+  },
+  {
+   "nomor": 7,
+   "judul": "Stok: jumlah tiap varian",
+   "mulai": 255.7
+  },
+  {
+   "nomor": 8,
+   "judul": "Foto: cover dan panduan ukuran",
+   "mulai": 295.42
+  },
+  {
+   "nomor": 9,
+   "judul": "Simpan, lalu cek di toko",
+   "mulai": 325.1
+  }
+ ],
+ "kalimat": [
+  {
+   "mulai": 0.4,
+   "selesai": 4.95,
+   "teks": "Halo! Punya barang ready, tapi belum masuk ke toko online Anda?"
+  },
+  {
+   "mulai": 5.05,
+   "selesai": 9.67,
+   "teks": "Yuk, kita buat produknya bareng, dari nol sampai tampil di toko."
+  },
+  {
+   "mulai": 9.77,
+   "selesai": 13.78,
+   "teks": "Contohnya, tunik tiga warna dengan ukuran M, L, dan XL."
+  },
+  {
+   "mulai": 13.88,
+   "selesai": 16.37,
+   "teks": "Buka menu Produk di bawah layar.",
+   "sorot": "Produk"
+  },
+  {
+   "mulai": 16.47,
+   "selesai": 19.35,
+   "teks": "Di atas daftarnya, klik Tambah Produk.",
+   "sorot": "Tambah Produk"
+  },
+  {
+   "mulai": 19.45,
+   "selesai": 23.2,
+   "teks": "Isiannya dibagi enam tab, dari General sampai Foto.",
+   "sorot": "General"
+  },
+  {
+   "mulai": 23.3,
+   "selesai": 26.45,
+   "teks": "Kita isi berurutan dari kiri ke kanan, ya."
+  },
+  {
+   "mulai": 26.55,
+   "selesai": 30.1,
+   "teks": "Mulai dari Tipe Produk. Ada dua pilihan di sini.",
+   "sorot": "Tipe Produk"
+  },
+  {
+   "mulai": 30.2,
+   "selesai": 34.55,
+   "teks": "Pre-order untuk barang yang masih harus dipesan ke supplier.",
+   "sorot": "Pre-order"
+  },
+  {
+   "mulai": 34.65,
+   "selesai": 38.6,
+   "teks": "Ready Stok untuk barang yang sudah ada di tangan Anda.",
+   "sorot": "Ready Stok"
+  },
+  {
+   "mulai": 38.7,
+   "selesai": 42.58,
+   "teks": "Tunik ini sudah ada barangnya, jadi pilih Ready Stok.",
+   "sorot": "Ready Stok"
+  },
+  {
+   "mulai": 42.68,
+   "selesai": 47.5,
+   "teks": "Pastikan tipenya benar, karena setelah disimpan tidak bisa diganti."
+  },
+  {
+   "mulai": 47.6,
+   "selesai": 51.22,
+   "teks": "Lalu tulis nama produknya, misalnya Tunik Alesha."
+  },
+  {
+   "mulai": 51.32,
+   "selesai": 54.8,
+   "teks": "Di Brand, ketik mereknya dan pilih dari daftar.",
+   "sorot": "Brand"
+  },
+  {
+   "mulai": 54.9,
+   "selesai": 58.85,
+   "teks": "Kalau mereknya belum ada, klik Buat brand di bawahnya.",
+   "sorot": "Buat brand"
+  },
+  {
+   "mulai": 58.95,
+   "selesai": 63.03,
+   "teks": "Kategori diisi jenis barangnya. Untuk contoh ini, Tunik.",
+   "sorot": "Kategori"
+  },
+  {
+   "mulai": 63.13,
+   "selesai": 67.08,
+   "teks": "Segmen artinya untuk siapa, misalnya Anak atau Dewasa.",
+   "sorot": "Segmen"
+  },
+  {
+   "mulai": 67.18,
+   "selesai": 71.2,
+   "teks": "Kategori dan Segmen boleh kosong, tapi sebaiknya diisi."
+  },
+  {
+   "mulai": 71.3,
+   "selesai": 74.78,
+   "teks": "Pelanggan jadi lebih gampang mencari barangnya."
+  },
+  {
+   "mulai": 74.88,
+   "selesai": 79.03,
+   "teks": "Di Deskripsi, tulis bahan, ukuran, dan cara perawatannya.",
+   "sorot": "Deskripsi"
+  },
+  {
+   "mulai": 79.13,
+   "selesai": 82.75,
+   "teks": "Jadi pelanggan tidak perlu tanya lagi lewat chat."
+  },
+  {
+   "mulai": 82.85,
+   "selesai": 85.27,
+   "teks": "Sekarang pindah ke tab Variasi.",
+   "sorot": "Variasi"
+  },
+  {
+   "mulai": 85.37,
+   "selesai": 89.45,
+   "teks": "Kalau barangnya cuma satu macam, tab ini boleh dilewati."
+  },
+  {
+   "mulai": 89.55,
+   "selesai": 94.23,
+   "teks": "Tunik kita punya warna dan ukuran, jadi klik Tambah Grup Variasi.",
+   "sorot": "Tambah Grup Variasi"
+  },
+  {
+   "mulai": 94.33,
+   "selesai": 96.42,
+   "teks": "Di Nama Grup, tulis Warna.",
+   "sorot": "Nama Grup"
+  },
+  {
+   "mulai": 96.52,
+   "selesai": 100.33,
+   "teks": "Lalu isi pilihannya satu per satu, mulai dari Mocca."
+  },
+  {
+   "mulai": 100.43,
+   "selesai": 104.12,
+   "teks": "Klik Tambah Opsi untuk menambah Olive, lalu Black.",
+   "sorot": "Tambah Opsi"
+  },
+  {
+   "mulai": 104.22,
+   "selesai": 108.57,
+   "teks": "Mau tiap warna punya foto sendiri? Aktifkan Gambar per opsi.",
+   "sorot": "Gambar per opsi"
+  },
+  {
+   "mulai": 108.67,
+   "selesai": 112.55,
+   "teks": "Klik kotak kecil di kiri namanya, lalu pilih fotonya."
+  },
+  {
+   "mulai": 112.65,
+   "selesai": 117.33,
+   "teks": "Waktu pelanggan memilih Olive, foto yang muncul juga warna Olive."
+  },
+  {
+   "mulai": 117.43,
+   "selesai": 121.52,
+   "teks": "Berikutnya ukuran. Klik Tambah Grup Variasi sekali lagi.",
+   "sorot": "Tambah Grup Variasi"
+  },
+  {
+   "mulai": 121.62,
+   "selesai": 124.37,
+   "teks": "Tulis Ukuran, lalu isi M, L, dan XL."
+  },
+  {
+   "mulai": 124.47,
+   "selesai": 127.95,
+   "teks": "Satu produk bisa punya paling banyak tiga grup."
+  },
+  {
+   "mulai": 128.05,
+   "selesai": 130.93,
+   "teks": "Di bawahnya ada Kombinasi yang Dijual.",
+   "sorot": "Kombinasi yang Dijual"
+  },
+  {
+   "mulai": 131.03,
+   "selesai": 135.18,
+   "teks": "Tiga warna dan tiga ukuran otomatis jadi sembilan varian."
+  },
+  {
+   "mulai": 135.28,
+   "selesai": 138.7,
+   "teks": "Misalnya, warna Black tidak ada ukuran XL-nya."
+  },
+  {
+   "mulai": 138.8,
+   "selesai": 143.15,
+   "teks": "Hilangkan saja centangnya, jadi tinggal delapan yang dijual."
+  },
+  {
+   "mulai": 143.25,
+   "selesai": 146.73,
+   "teks": "Varian tanpa centang tidak akan muncul di toko."
+  },
+  {
+   "mulai": 146.83,
+   "selesai": 150.45,
+   "teks": "Lanjut ke tab Harga. Yang pertama, harga jualnya.",
+   "sorot": "Harga"
+  },
+  {
+   "mulai": 150.55,
+   "selesai": 154.77,
+   "teks": "Kalau semua varian harganya sama, pilih Tidak, sama semua.",
+   "sorot": "Tidak, sama semua"
+  },
+  {
+   "mulai": 154.87,
+   "selesai": 157.68,
+   "teks": "Cukup isi satu angka di Harga Normal.",
+   "sorot": "Harga Normal"
+  },
+  {
+   "mulai": 157.78,
+   "selesai": 161.8,
+   "teks": "Tapi di contoh ini, ukuran XL lebih mahal sepuluh ribu."
+  },
+  {
+   "mulai": 161.9,
+   "selesai": 164.32,
+   "teks": "Jadi pilih Ya, beda per varian.",
+   "sorot": "Ya, beda per varian"
+  },
+  {
+   "mulai": 164.42,
+   "selesai": 169.23,
+   "teks": "Yang membedakan harganya cuma ukuran, jadi hilangkan centang Warna."
+  },
+  {
+   "mulai": 169.33,
+   "selesai": 173.68,
+   "teks": "Dengan begitu, Anda cukup mengisi tiga harga, bukan delapan."
+  },
+  {
+   "mulai": 173.78,
+   "selesai": 177.07,
+   "teks": "Untuk M, isi 150 ribu, lalu klik Berikutnya.",
+   "sorot": "Berikutnya"
+  },
+  {
+   "mulai": 177.17,
+   "selesai": 180.32,
+   "teks": "L juga 150 ribu. Setelah itu, XL 160 ribu."
+  },
+  {
+   "mulai": 180.42,
+   "selesai": 182.97,
+   "teks": "Lihat kotak Yang dibayar pembeli.",
+   "sorot": "Yang dibayar pembeli"
+  },
+  {
+   "mulai": 183.07,
+   "selesai": 186.75,
+   "teks": "Di situ terlihat harga untuk tiap level pelanggan."
+  },
+  {
+   "mulai": 186.85,
+   "selesai": 190.93,
+   "teks": "Potongannya mengikuti diskon bawaan dari Grup Pelanggan.",
+   "sorot": "Grup Pelanggan"
+  },
+  {
+   "mulai": 191.03,
+   "selesai": 195.45,
+   "teks": "Mau diskon khusus untuk produk ini? Isi di Pengaturan Diskon.",
+   "sorot": "Pengaturan Diskon"
+  },
+  {
+   "mulai": 195.55,
+   "selesai": 199.57,
+   "teks": "Kalau dikosongkan, yang dipakai tetap diskon bawaannya."
+  },
+  {
+   "mulai": 199.67,
+   "selesai": 202.75,
+   "teks": "Masih di tab Harga, turun ke Harga Modal.",
+   "sorot": "Harga Modal"
+  },
+  {
+   "mulai": 202.85,
+   "selesai": 207.67,
+   "teks": "Ini harga beli Anda dari supplier. Pelanggan tidak bisa melihatnya."
+  },
+  {
+   "mulai": 207.77,
+   "selesai": 212.32,
+   "teks": "Kalau tahu nominalnya, pilih Harga langsung, lalu isi angkanya.",
+   "sorot": "Harga langsung"
+  },
+  {
+   "mulai": 212.42,
+   "selesai": 215.17,
+   "teks": "Tunik ini modalnya 100 ribu per pcs."
+  },
+  {
+   "mulai": 215.27,
+   "selesai": 219.28,
+   "teks": "Kalau supplier memberi potongan persen, pakai Diskon %.",
+   "sorot": "Diskon %"
+  },
+  {
+   "mulai": 219.38,
+   "selesai": 222.6,
+   "teks": "Kalau potongannya nominal, pakai Diskon Rp.",
+   "sorot": "Diskon Rp"
+  },
+  {
+   "mulai": 222.7,
+   "selesai": 226.98,
+   "teks": "Harga modal boleh menyusul, tapi lebih baik langsung diisi."
+  },
+  {
+   "mulai": 227.08,
+   "selesai": 230.77,
+   "teks": "Dari angka ini, laporan bisa menghitung untungnya."
+  },
+  {
+   "mulai": 230.87,
+   "selesai": 234.62,
+   "teks": "Cek lagi semuanya di Ringkasan Harga, paling bawah.",
+   "sorot": "Ringkasan Harga"
+  },
+  {
+   "mulai": 234.72,
+   "selesai": 238.67,
+   "teks": "Di situ ada harga jual, modal, dan margin tiap varian."
+  },
+  {
+   "mulai": 238.77,
+   "selesai": 243.25,
+   "teks": "Sekarang tab Berat. Angka ini dipakai untuk menghitung ongkir.",
+   "sorot": "Berat"
+  },
+  {
+   "mulai": 243.35,
+   "selesai": 246.83,
+   "teks": "Satuannya gram, jadi 300 gram ditulis 300 saja."
+  },
+  {
+   "mulai": 246.93,
+   "selesai": 251.08,
+   "teks": "Timbang bersama plastiknya supaya ongkirnya tidak kurang."
+  },
+  {
+   "mulai": 251.18,
+   "selesai": 255.6,
+   "teks": "Kalau ukuran besar jauh lebih berat, beratnya bisa dibedakan."
+  },
+  {
+   "mulai": 255.7,
+   "selesai": 260.05,
+   "teks": "Berikutnya tab Stok. Isi sesuai barang yang benar-benar ada.",
+   "sorot": "Stok"
+  },
+  {
+   "mulai": 260.15,
+   "selesai": 264.83,
+   "teks": "Jumlah tiap varian biasanya beda, jadi pilih Ya, beda per varian.",
+   "sorot": "Ya, beda per varian"
+  },
+  {
+   "mulai": 264.93,
+   "selesai": 269.02,
+   "teks": "Mocca ukuran M ada 10 pcs. Isi 10, lalu klik Berikutnya.",
+   "sorot": "Berikutnya"
+  },
+  {
+   "mulai": 269.12,
+   "selesai": 271.93,
+   "teks": "Lanjutkan sampai semua varian terisi."
+  },
+  {
+   "mulai": 272.03,
+   "selesai": 276.05,
+   "teks": "Daftar di bawahnya menunjukkan varian yang belum diisi."
+  },
+  {
+   "mulai": 276.15,
+   "selesai": 280.7,
+   "teks": "Setelah dijual, stoknya berkurang sendiri setiap ada yang keep."
+  },
+  {
+   "mulai": 280.8,
+   "selesai": 285.55,
+   "teks": "Kode SKU tidak perlu diisi. Kodenya dibuat otomatis saat disimpan.",
+   "sorot": "Kode SKU"
+  },
+  {
+   "mulai": 285.65,
+   "selesai": 290.4,
+   "teks": "Oh ya, kalau semua stoknya kosong, produknya belum tampil di toko."
+  },
+  {
+   "mulai": 290.5,
+   "selesai": 295.32,
+   "teks": "Produknya disimpan dulu di Arsip, dan muncul setelah stoknya diisi.",
+   "sorot": "Arsip"
+  },
+  {
+   "mulai": 295.42,
+   "selesai": 299.83,
+   "teks": "Terakhir, tab Foto. Klik Tambah Foto, lalu pilih dari galeri.",
+   "sorot": "Tambah Foto"
+  },
+  {
+   "mulai": 299.93,
+   "selesai": 303.48,
+   "teks": "Bisa pilih beberapa sekaligus, maksimal 10 foto."
+  },
+  {
+   "mulai": 303.58,
+   "selesai": 307.53,
+   "teks": "Foto pertama jadi Cover, yang tampil di daftar produk.",
+   "sorot": "Cover"
+  },
+  {
+   "mulai": 307.63,
+   "selesai": 311.98,
+   "teks": "Mau ganti cover? Klik tanda bintang di foto yang Anda pilih."
+  },
+  {
+   "mulai": 312.08,
+   "selesai": 315.77,
+   "teks": "Urutannya bisa digeser. Tahan fotonya, lalu seret."
+  },
+  {
+   "mulai": 315.87,
+   "selesai": 320.08,
+   "teks": "Punya foto tabel ukuran? Klik tanda penggaris di foto itu."
+  },
+  {
+   "mulai": 320.18,
+   "selesai": 325.0,
+   "teks": "Pelanggan nanti melihat tombol Panduan Ukuran di halaman produknya.",
+   "sorot": "Panduan Ukuran"
+  },
+  {
+   "mulai": 325.1,
+   "selesai": 328.52,
+   "teks": "Semua sudah terisi. Klik Simpan di kanan atas.",
+   "sorot": "Simpan"
+  },
+  {
+   "mulai": 328.62,
+   "selesai": 332.97,
+   "teks": "Jangan tutup halamannya dulu, karena fotonya masih diunggah."
+  },
+  {
+   "mulai": 333.07,
+   "selesai": 337.48,
+   "teks": "Kalau sudah muncul tulisan Produk tersimpan, berarti selesai.",
+   "sorot": "Produk tersimpan"
+  },
+  {
+   "mulai": 337.58,
+   "selesai": 342.4,
+   "teks": "Sekarang kita lihat dari sisi pelanggan. Tunik Alesha sudah tampil."
+  },
+  {
+   "mulai": 342.5,
+   "selesai": 346.32,
+   "teks": "Warna, ukuran, harga, dan stoknya sesuai isian tadi."
+  },
+  {
+   "mulai": 346.42,
+   "selesai": 351.1,
+   "teks": "Kembali ke admin. Mau langsung promosi? Klik Bagikan ke WhatsApp.",
+   "sorot": "Bagikan ke WhatsApp"
+  },
+  {
+   "mulai": 351.2,
+   "selesai": 355.28,
+   "teks": "Pesannya sudah dibuatkan, lengkap dengan link produknya."
+  },
+  {
+   "mulai": 355.38,
+   "selesai": 358.87,
+   "teks": "Ada yang salah isi? Klik Edit di daftar Produk.",
+   "sorot": "Edit"
+  },
+  {
+   "mulai": 358.97,
+   "selesai": 363.78,
+   "teks": "Mau buat barang yang mirip? Pakai Duplikat, supaya tidak mengulang.",
+   "sorot": "Duplikat"
+  },
+  {
+   "mulai": 363.88,
+   "selesai": 367.97,
+   "teks": "Tadi sempat keluar sebelum disimpan? Klik Pulihkan Draf.",
+   "sorot": "Pulihkan Draf"
+  },
+  {
+   "mulai": 368.07,
+   "selesai": 372.42,
+   "teks": "Isian Anda kembali lagi, tinggal fotonya yang dipilih ulang."
+  },
+  {
+   "mulai": 372.52,
+   "selesai": 377.13,
+   "teks": "Jadi urutannya: General, Variasi, Harga, Berat, Stok, lalu Foto."
+  },
+  {
+   "mulai": 377.23,
+   "selesai": 381.85,
+   "teks": "Di video berikutnya, kita buat produk PreOrder. Selamat bekerja!",
+   "sorot": "PreOrder"
+  }
+ ]
+}

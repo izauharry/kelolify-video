@@ -1,0 +1,33 @@
+# A04 · Buat produk ready stock (serial tutorial admin)
+
+- **Status:** draf, menunggu persetujuan pemilik. 95 kalimat, 9 langkah, perkiraan 6,5 menit. Suara, rekaman, dan render belum dibuat.
+- **Data:** `naskah/tutorial/A04-buat-produk-ready-stock.json`. SOP: skill `buat-episode` §7b dan §9.
+- **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16.
+- **Putusan pemilik 24 Des 2026:** Buat Produk dipecah dua: A04 ready stock, A05 PreOrder (utas terpisah). Pengaturan toko mundur ke A06.
+
+## Fakta yang dipegang naskah
+Dilihat 24 Des 2026 di contoh.kelolify.com/admin/products/new (layar HP, tidak ada yang disimpan) dan kode Kelolify
+(`ProductForm.tsx`, `newProductVisibility.ts`).
+- Enam tab: General, Variasi, Harga, Berat, Stok, Foto. Tipe produk tidak bisa diubah sesudah disimpan.
+- Nama wajib. Brand wajib bila toko sudah punya merek; merek baru dibuat lewat "Buat brand". Kategori, Segmen, Deskripsi opsional.
+- Paling banyak 3 grup variasi. Kombinasi tanpa centang tidak dibuat.
+- "Ya, beda per varian" di Harga awalnya mencentang SEMUA grup: untuk harga per ukuran, hilangkan centang Warna (9 kombinasi jadi 3 harga).
+- Diskon level kosong = diskon bawaan Grup Pelanggan (toko contoh: Reseller 10%, Agen 15%).
+- Harga modal: Harga langsung, Diskon %, Diskon Rp. Bawaannya Diskon %. Tidak tampil ke pembeli.
+- SKU dibuat otomatis saat disimpan. Semua stok kosong = produk masuk Arsip dan tampil sendiri begitu stok diisi.
+- Foto maksimal 10, foto pertama Cover, tanda penggaris = Panduan Ukuran. Draf disimpan di perangkat, fotonya tidak ikut.
+- Sesudah disimpan muncul "Produk tersimpan pukul …" dan tombol Bagikan ke WhatsApp.
+
+## Rencana rekam (sesudah naskah dan suara disetujui)
+- Data baru khusus video: Tunik Alesha, merek baru fiktif "Naura Daily", Mocca/Olive/Black × M/L/XL tanpa Black XL, harga 150.000 (XL 160.000),
+  modal 100.000, berat 300 gram, stok Mocca M 10 pcs. Untuk data ini saja Simpan boleh diklik. Data lama tidak disentuh.
+- Mengetik "Naura Daily" lalu Buat brand langsung menyimpan merek baru: lakukan sekali saja. Daftar merek memuat merek sungguhan dan "UJI …": samarkan.
+- Centang Black XL dihilangkan di papan "Warna · Black". Buang draf lama sebelum merekam supaya kotak kuning tidak tampil di awal.
+- Adegan Pulihkan Draf direkam terpisah (isi sebagian, muat ulang halaman), tidak disimpan. Bagikan ke WhatsApp hanya diperlihatkan, tidak dikirim.
+- Butuh foto produk contoh: tiga warna, satu tabel ukuran.
+
+## Tidak dibahas
+Produk PreOrder (A05), Tambah Produk v2, Tambah Produk dari Link, Template Variasi, Harga tambahan, Katalog Instagram, gudang, tab Shopee dan TikTok Shop.
+
+## Teks WA pengantar
+Halo Kak, ini video cara memasukkan barang ready stock ke toko: dari nama, warna, ukuran, harga, stok, sampai foto. Bisa diikuti sambil praktik langsung. Kalau ada yang belum jelas, langsung chat ya.

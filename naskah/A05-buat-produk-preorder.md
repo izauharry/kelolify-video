@@ -18,7 +18,7 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disim
 - Buka PO Lagi hanya untuk Closed PO (tab Arsip), tanggal barunya harus sesudah hari ini, dan ditolak bila ada DP yang sudah dibayar.
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
-- Buat dua produk baru khusus video di toko contoh (pola SOP §7c): "Gamis Nadira" Rp195.000, DP Rp50.000/pcs, Olive/Mocca, M/L, kuota 20; dan
+- Buat dua produk baru khusus video di toko contoh (pola SOP §7c): "Gamis Nadira" (merek "Naura Daily" dari A04) Rp195.000, DP Rp50.000/pcs, Olive/Mocca, M/L, kuota 20; dan
   "Tunik Salwa" lewat Buat Produk Cepat, harganya diisi belakangan. Data lama tidak disentuh.
 - Sebelum merekam pesanan masuk/harga menyusul: kalimat "pesanan yang sudah masuk ikut" cukup diucapkan, tidak perlu membuat pesanan.
 - Buka PO Lagi: buka lembarnya di PO contoh yang sudah tutup, isi tanggal, jangan ditekan. Perpanjang PO boleh disimpan di Gamis Nadira.
