@@ -1,13 +1,64 @@
 {
+ "01": {
+  "13": {
+   "kotak": {
+    "x": 12,
+    "y": 315,
+    "w": 366,
+    "h": 342
+   },
+   "w2": "Wulan,",
+   "label": "kartu Maya dan Wulan",
+   "nama": "kartu Maya dan Wulan"
+  },
+  "14": {
+   "buang": true
+  }
+ },
+ "03": {
+  "6": {
+   "w": 0.85
+  },
+  "2": {
+   "kotak": {
+    "x": 22,
+    "y": 527.17,
+    "w": 196,
+    "h": 28
+   }
+  }
+ },
+ "04": {
+  "18": {
+   "w": "pilih"
+  }
+ },
  "05": {
   "9": {
-   "w": 0.25
+   "w": 0.25,
+   "kotak": {
+    "x": 90,
+    "y": 288,
+    "w": 210,
+    "h": 46
+   },
+   "label": "nominal transfer",
+   "nama": "nominal transfer",
+   "tepi": 0
   },
   "25": {
    "w2": -0.05
   },
   "13": {
    "w": 0.68
+  },
+  "8": {
+   "kotak": {
+    "x": 29,
+    "y": 630,
+    "w": 332,
+    "h": 28
+   }
   }
  },
  "06": {
@@ -86,7 +137,16 @@
  },
  "08": {
   "4": {
-   "w": 0.4
+   "w": 0.4,
+   "kotak": {
+    "x": 14,
+    "y": 275,
+    "w": 308,
+    "h": 340
+   },
+   "label": "rincian dan link",
+   "nama": "rincian dan link",
+   "tepi": 0
   }
  },
  "09": {
@@ -119,7 +179,17 @@
      "h": 46
     }
    }
-  ]
+  ],
+  "3": {
+   "kotak": {
+    "x": 35.5,
+    "y": 507.5,
+    "w": 342,
+    "h": 148
+   },
+   "label": "tagihan Ratna",
+   "nama": "tagihan Ratna"
+  }
  },
  "10": {
   "4": {
@@ -167,7 +237,15 @@
      "h": 62
     }
    }
-  ]
+  ],
+  "11": {
+   "kotak": {
+    "x": 13,
+    "y": 350,
+    "w": 364,
+    "h": 197
+   }
+  }
  },
  "12": {
   "9": {
@@ -253,42 +331,6 @@
    }
   ]
  },
- "16": {
-  "tambah": [
-   {
-    "no": 31,
-    "jenis": "sorot",
-    "k": 138,
-    "w": "uangnya",
-    "w2": -0.05,
-    "label": "Dana pembeli umum",
-    "kotak": {
-     "x": 12,
-     "y": 147,
-     "w": 366,
-     "h": 50
-    }
-   }
-  ]
- },
- "17": {
-  "tambah": [
-   {
-    "no": 31,
-    "jenis": "sorot",
-    "k": 144,
-    "w": "cocokkan",
-    "w2": "mutasi",
-    "label": "transfer yang diharapkan",
-    "kotak": {
-     "x": 32,
-     "y": 266,
-     "w": 326,
-     "h": 28
-    }
-   }
-  ]
- },
  "15": {
   "7": {
    "w2": -0.05
@@ -310,9 +352,44 @@
    }
   ]
  },
- "03": {
-  "6": {
-   "w": 0.85
+ "16": {
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 138,
+    "w": "uangnya",
+    "w2": -0.05,
+    "label": "Dana pembeli umum",
+    "kotak": {
+     "x": 12,
+     "y": 147,
+     "w": 366,
+     "h": 50
+    }
+   }
+  ],
+  "5": {
+   "w": 0.05,
+   "w2": "bukti"
   }
+ },
+ "17": {
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 144,
+    "w": "cocokkan",
+    "w2": "mutasi",
+    "label": "transfer yang diharapkan",
+    "kotak": {
+     "x": 32,
+     "y": 266,
+     "w": 326,
+     "h": 28
+    }
+   }
+  ]
  }
 }
