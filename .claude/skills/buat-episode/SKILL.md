@@ -280,3 +280,5 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   Foto per variasi (Gambar per opsi) punya langkah sendiri, dan hasilnya diperlihatkan di halaman toko (pemilik 24 Des 2026).
   Pilihan yang sengaja dilewati ditulis di "Tidak dibahas". Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
   Berlaku juga untuk episode lanjutan yang form-nya sama (A05, pemilik 24 Des 2026): jangan dipotong dengan alasan "sudah di episode sebelumnya".
+- **Fitur penghemat waktu dibuka dari masalahnya** (pemilik 24 Des 2026, A05 harga menyusul): ceritakan dulu kerepotan admin (puluhan PO sehari, harga
+  diisi satu per satu), lalu solusinya, lalu tunjukkan caranya sampai tuntas di menu lain bila perlu (Closed PO, Submit ke Produksi, Atur Harga).

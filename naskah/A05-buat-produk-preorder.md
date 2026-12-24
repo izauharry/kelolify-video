@@ -1,6 +1,6 @@
 # A05 · Buat produk PreOrder (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. versi 2: 143 kalimat, 16 langkah, perkiraan 11 menit (versi 1 dinilai kurang lengkap soal variasi, harga jual, diskon, dan HPP). Suara, rekaman, dan render belum dibuat.
+- **Status:** draf, menunggu persetujuan pemilik. Versi 3: 163 kalimat, 17 langkah, perkiraan 13 menit (versi 1 dinilai kurang lengkap soal variasi, harga jual, diskon, dan HPP). Suara, rekaman, dan render belum dibuat.
 - **Data:** `naskah/tutorial/A05-buat-produk-preorder.json`. Lanjutan A04 (produk ready stock, form lengkap); yang sama cukup disebut singkat.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
 - **Susunan (putusan pemilik 24 Des 2026):** A04 ready stock, A05 PreOrder, A06 pengaturan toko.
@@ -17,6 +17,9 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disim
 - Buat Produk Cepat: satu halaman, khusus PO, tanpa harga jual, berat, dan kuota. Harga diisi lewat Edit; pesanan harga menyusul ikut terisi.
 - Buka PO Lagi hanya untuk Closed PO (tab Arsip), tanggal barunya harus sesudah hari ini, dan ditolak bila ada DP yang sudah dibayar.
 - DP persen dihitung dari harga yang dibayar pelanggan (`dp.ts`: jumlah × `unit_price` × persen); barang harga menyusul dihitung 0. Rp52.650 = 30% × Rp175.500 (hitungan rumus).
+- **Harga menyusul untuk banyak PO** (permintaan pemilik 24 Des 2026): Closed PO hanya menampilkan produk yang ada pesanannya (`data.ts` `totalPcs > 0`, `get_closed_po_summary`).
+  Submit ke Produksi massal: centang produk, tombol "Submit N Produk". Tab Produksi punya saringan "Harga Jual Belum Diisi" (dilihat di toko contoh).
+  Detail Produksi, Atur Harga: hanya varian dengan pesanan (`qtyActive > 0`), kolom Harga dasar dan Tambahan; pesanan yang belum berharga ikut terisi dengan diskon level (`backfillUnitPrice.ts`).
 
 ### Skenario harga (dibaca dari form, contoh Olive/Mocca × M/L/XL = 6 varian; level 1 = diskon bawaan 10%, level 2 = 15%)
 | Skenario | Isi | Hasil di form |
@@ -38,7 +41,8 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disim
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Buat dua produk baru khusus video di toko contoh (pola SOP §7c): "Gamis Nadira" (merek "Naura Daily" dari A04) Rp195.000, DP Rp50.000/pcs, Olive/Mocca, M/L/XL (XL Rp210.000, modal 120.000/120.000/130.000), kuota 20 (XL 10); dan
   "Tunik Salwa" lewat Buat Produk Cepat, harganya diisi belakangan. Data lama tidak disentuh.
-- Sebelum merekam pesanan masuk/harga menyusul: kalimat "pesanan yang sudah masuk ikut" cukup diucapkan, tidak perlu membuat pesanan.
+- Sebelum merekam pesanan masuk/harga menyusul: kalimat "pesanan yang sudah masuk ikut" diperlihatkan di Atur Harga (lihat butir berikut).
+- Langkah Atur Harga butuh PO contoh milik video ini yang sudah ditutup dan ada pesanannya: Tunik Salwa dan satu produk cepat lain, masing-masing satu pesanan pelanggan demo, plus satu produk tanpa pesanan. Data UJI tidak disubmit.
 - Buka PO Lagi: buka lembarnya di PO contoh yang sudah tutup, isi tanggal, jangan ditekan. Perpanjang PO boleh disimpan di Gamis Nadira.
 - Tanggal 5 Januari dan Awal Februari 2027 disesuaikan bila perekaman mundur sampai lewat tanggal itu.
 - Jangan membuka Langganan Toko, Backup & Restore Toko, dan Reset Data. Nama "UJI …" di daftar produk ditutup.

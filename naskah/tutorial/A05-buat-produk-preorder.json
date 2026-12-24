@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A05-buat-produk-preorder",
   "potong": {
     "mulai": 0,
-    "selesai": 672.85
+    "selesai": 771.87
   },
   "langkah": [
     {
@@ -85,13 +85,18 @@
     },
     {
       "nomor": 15,
-      "judul": "Buat Produk Cepat",
+      "judul": "Buat Produk Cepat: harga menyusul",
       "mulai": 571.38
     },
     {
       "nomor": 16,
+      "judul": "Atur harga yang ada pesanannya",
+      "mulai": 643.85
+    },
+    {
+      "nomor": 17,
       "judul": "Perpanjang atau buka PO lagi",
-      "mulai": 631.76
+      "mulai": 730.78
     }
   ],
   "kalimat": [
@@ -743,122 +748,227 @@
     },
     {
       "mulai": 571.38,
-      "selesai": 575.63,
-      "teks": "Lalu bagaimana kalau PO mau dibuka, tapi harganya belum ada?"
+      "selesai": 575.83,
+      "teks": "Sekarang, bagaimana kalau tiap hari ada puluhan produk PO baru?"
     },
     {
-      "mulai": 575.98,
-      "selesai": 579.7,
+      "mulai": 576.18,
+      "selesai": 580.96,
+      "teks": "Harganya bermacam-macam, padahal yang dipesan mungkin cuma beberapa."
+    },
+    {
+      "mulai": 581.31,
+      "selesai": 585.49,
+      "teks": "Mengisi harganya satu per satu dari awal pasti makan waktu."
+    },
+    {
+      "mulai": 585.84,
+      "selesai": 590.49,
+      "teks": "Kelolify punya solusinya: Buat Produk Cepat dengan harga menyusul."
+    },
+    {
+      "mulai": 590.84,
+      "selesai": 595.62,
+      "teks": "PO dibuka dulu, lalu harganya diisi hanya untuk yang ada pesanannya."
+    },
+    {
+      "mulai": 595.97,
+      "selesai": 600.75,
+      "teks": "Kerjaan admin lebih ringan. Cocok untuk toko yang tiap hari buka PO."
+    },
+    {
+      "mulai": 601.1,
+      "selesai": 606.22,
+      "teks": "Cara ini juga bisa dipakai kalau harga dari supplier memang belum keluar."
+    },
+    {
+      "mulai": 606.57,
+      "selesai": 610.29,
       "teks": "Kembali ke menu Produk, lalu klik Buat Produk Cepat.",
       "klik": true
     },
     {
-      "mulai": 580.6,
-      "selesai": 584.78,
+      "mulai": 611.19,
+      "selesai": 615.37,
       "teks": "Form-nya cuma satu halaman, dan tidak ada isian harga jual."
     },
     {
-      "mulai": 585.13,
-      "selesai": 588.98,
+      "mulai": 615.72,
+      "selesai": 619.57,
       "teks": "Isi nama, brand, tanggal Tutup PO, dan Estimasi Ready.",
       "klik": true
     },
     {
-      "mulai": 589.88,
-      "selesai": 593.46,
+      "mulai": 620.47,
+      "selesai": 624.05,
       "teks": "Variasi dan foto juga bisa langsung diisi di sini.",
       "klik": true
     },
     {
-      "mulai": 594.36,
-      "selesai": 597.01,
+      "mulai": 624.95,
+      "selesai": 627.6,
       "teks": "Kalau pakai DP, pilih Nominal / Pcs.",
       "klik": true
     },
     {
-      "mulai": 597.91,
-      "selesai": 602.09,
+      "mulai": 628.5,
+      "selesai": 632.68,
       "teks": "DP persen belum bisa dihitung selama harganya masih kosong."
     },
     {
-      "mulai": 602.44,
-      "selesai": 607.09,
+      "mulai": 633.03,
+      "selesai": 637.68,
       "teks": "Diskon dan HPP boleh diisi, tapi angkanya sama untuk semua varian."
     },
     {
-      "mulai": 607.44,
-      "selesai": 612.36,
+      "mulai": 638.03,
+      "selesai": 642.95,
       "teks": "Klik Simpan. Produknya sudah bisa dipesan, walaupun harganya menyusul.",
       "klik": true
     },
     {
-      "mulai": 613.26,
-      "selesai": 617.31,
-      "teks": "Kalau harganya sudah ada, cari produknya, lalu klik Edit.",
+      "mulai": 643.85,
+      "selesai": 648.9,
+      "teks": "Lalu bagaimana cara mengisi harga untuk produk yang ada pesanannya saja?"
+    },
+    {
+      "mulai": 649.25,
+      "selesai": 654.3,
+      "teks": "Tunggu sampai PO-nya ditutup, lalu buka menu PreOrder, bagian Closed PO.",
       "klik": true
     },
     {
-      "mulai": 618.21,
-      "selesai": 622.19,
-      "teks": "Buka tab Harga, isi seperti cara yang tadi, lalu Simpan.",
+      "mulai": 655.2,
+      "selesai": 658.92,
+      "teks": "Yang tampil di sini cuma produk yang ada pesanannya."
+    },
+    {
+      "mulai": 659.27,
+      "selesai": 662.79,
+      "teks": "Jadi puluhan produk tadi sudah tersaring sendiri."
+    },
+    {
+      "mulai": 663.14,
+      "selesai": 666.59,
+      "teks": "Centang produknya, lalu klik Submit ke Produksi.",
       "klik": true
     },
     {
-      "mulai": 623.09,
-      "selesai": 627.14,
-      "teks": "Pesanan yang sudah masuk otomatis ikut memakai harga itu."
+      "mulai": 667.49,
+      "selesai": 671.27,
+      "teks": "Cek jumlah pcs-nya, lalu klik tombol Submit di bawah.",
+      "klik": true
     },
     {
-      "mulai": 627.49,
-      "selesai": 631.41,
-      "teks": "Lengkapi juga beratnya, supaya ongkirnya bisa dihitung."
+      "mulai": 672.17,
+      "selesai": 677.02,
+      "teks": "Setelah itu pindah ke tab Produksi, lalu klik Harga Jual Belum Diisi.",
+      "klik": true
     },
     {
-      "mulai": 631.76,
-      "selesai": 634.68,
+      "mulai": 677.92,
+      "selesai": 682.24,
+      "teks": "Produk yang harganya masih kosong langsung terkumpul di sini."
+    },
+    {
+      "mulai": 682.59,
+      "selesai": 685.31,
+      "teks": "Buka produknya, lalu klik Atur Harga.",
+      "klik": true
+    },
+    {
+      "mulai": 686.21,
+      "selesai": 691.06,
+      "teks": "Yang muncul hanya varian yang dipesan, lengkap dengan jumlah pcs-nya."
+    },
+    {
+      "mulai": 691.41,
+      "selesai": 695.26,
+      "teks": "Isi Harga dasar tiap varian. Angkanya boleh beda-beda.",
+      "klik": true
+    },
+    {
+      "mulai": 696.16,
+      "selesai": 700.28,
+      "teks": "Kalau ukuran besar ada biaya lebih, isi di kolom Tambahan."
+    },
+    {
+      "mulai": 700.63,
+      "selesai": 705.28,
+      "teks": "Klik Simpan. Pesanan yang belum ada harganya langsung ikut terisi.",
+      "klik": true
+    },
+    {
+      "mulai": 706.18,
+      "selesai": 711.56,
+      "teks": "Diskon tiap level tetap dihitung otomatis, jadi tidak perlu dihitung sendiri."
+    },
+    {
+      "mulai": 711.91,
+      "selesai": 715.83,
+      "teks": "Lanjutkan ke produk berikutnya sampai daftarnya kosong."
+    },
+    {
+      "mulai": 716.18,
+      "selesai": 720.43,
+      "teks": "Produk yang tidak ada pesanannya tidak perlu diisi harganya."
+    },
+    {
+      "mulai": 720.78,
+      "selesai": 725.36,
+      "teks": "Kalau harganya sudah ada sebelum PO ditutup, isi saja lewat Edit."
+    },
+    {
+      "mulai": 725.71,
+      "selesai": 730.43,
+      "teks": "Sekalian lengkapi beratnya di Edit, supaya ongkirnya bisa dihitung."
+    },
+    {
+      "mulai": 730.78,
+      "selesai": 733.7,
       "teks": "Sekarang, kalau PO-nya mau diperpanjang."
     },
     {
-      "mulai": 635.03,
-      "selesai": 639.88,
+      "mulai": 734.05,
+      "selesai": 738.9,
       "teks": "Selama belum ditutup, klik Edit, ganti tanggal Tutup PO, lalu Simpan.",
       "klik": true
     },
     {
-      "mulai": 640.78,
-      "selesai": 644.3,
+      "mulai": 739.8,
+      "selesai": 743.32,
       "teks": "Kalau sudah ditutup, cari produknya di tab Arsip.",
       "klik": true
     },
     {
-      "mulai": 645.2,
-      "selesai": 648.92,
+      "mulai": 744.22,
+      "selesai": 747.94,
       "teks": "Klik Buka PO Lagi, lalu isi tanggal tutup yang baru.",
       "klik": true
     },
     {
-      "mulai": 649.82,
-      "selesai": 654.6,
+      "mulai": 748.84,
+      "selesai": 753.62,
       "teks": "Tapi kalau sudah ada DP yang dibayar, PO-nya tidak bisa dibuka lagi."
     },
     {
-      "mulai": 654.95,
-      "selesai": 659.47,
+      "mulai": 753.97,
+      "selesai": 758.49,
       "teks": "Jadi kalau mau diperpanjang, lakukan sebelum PO-nya ditutup, ya."
     },
     {
-      "mulai": 659.82,
-      "selesai": 662.6,
+      "mulai": 758.84,
+      "selesai": 761.62,
       "teks": "Nah, itu cara membuat produk PreOrder."
     },
     {
-      "mulai": 662.95,
-      "selesai": 666.73,
+      "mulai": 761.97,
+      "selesai": 765.75,
       "teks": "Pesanan yang masuk bisa Anda pantau di menu PreOrder."
     },
     {
-      "mulai": 667.08,
-      "selesai": 672.0,
+      "mulai": 766.1,
+      "selesai": 771.02,
       "teks": "Di video berikutnya, kita siapkan pengaturan tokonya. Selamat bekerja!"
     }
   ],
@@ -866,7 +976,7 @@
     "Tutup PO wajib diisi, PO ditutup otomatis",
     "Estimasi Ready tampil di halaman produk",
     "Tagihan DP dibuat waktu PO ditutup",
-    "Kuota PO dihitung per varian",
+    "Harga menyusul: isi yang ada pesanannya saja",
     "Harga, diskon, dan modal bisa beda per varian"
   ],
   "salam": "Selamat bekerja!",
