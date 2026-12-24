@@ -276,7 +276,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    **Tab render di PC: `--serentak 4`** (A10, 24 Des 2026): dengan 8 tab, render penuh gagal kehabisan memori walaupun RAM bebas 7 GB; dengan 4 tab, episode 8,5 menit
    selesai ±27 menit. Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
    **Memori PC tetap bisa habis dengan 4 tab** (A12, 24 Des 2026: kode 0xC000012D, gagal tiga kali karena aplikasi Android/WSA dan Chrome terbuka): cek sisa commit
-   Windows sebelum mulai; di bawah ±4 GB pakai `--serentak 2` dan `offthreadVideoCacheSizeInBytes` 300 MB di `renderMedia` (belum ada opsinya di `render-potongan.mjs`: pakai salinan sementara). Jalankan ulang perintah yang sama: potongan yang jadi dipakai lagi.
+   Windows sebelum mulai; di bawah ±4 GB pakai `--serentak 2` dan `--cache-video 300` (A15: 12 bingkai/dtk, episode 11 menit selesai 54 menit tanpa gagal). Jalankan ulang perintah yang sama: potongan yang jadi dipakai lagi.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
@@ -305,6 +305,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   langkah di `scripts/rekam/<kode>-langkah.cjs`, lalu `susun-reel.py` menatanya ke waktu kata di suara jadi. Klik dan sorot disebut dengan kata yang
   diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
   Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
+- **Sorot menunggu gulirnya selesai** (A15, 24 Des 2026): sorot yang waktunya jatuh saat layar masih bergulir dianggap "isinya berganti" oleh `tampil-sampai.py`, jadi
+  kotaknya cuma tampil 0,1 dtk. Mulai sorot ±0,12 dtk sesudah gulir berhenti (lihat `tampilSejak` di keluaran `--cek`). Sesudah kotaknya rapi, gambar semua kotak di atas
+  rekaman jadi dan lihat satu per satu. Kode internal di layar (mis. "(mig 4330)") dihapus dari potretnya, lalu dilaporkan sebagai temuan aplikasi.
 - `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
