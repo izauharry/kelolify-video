@@ -9,6 +9,7 @@
  * - `lembar-kontak.png`: semua potret dalam satu lembar untuk dilihat sekaligus
  *
  * Garis merah = batas zona aman (src/brand/format.ts). Teks/tombol yang menyentuh area merah = gagal.
+ * Pratinjau ringan (`…-pratinjau….mp4`) dirender separuh ukuran: ukurannya diperiksa 540×960 dan zona amannya ikut diperkecil.
  * Skrip ini hanya menyiapkan bahan; penilaian (teks terpotong, kontras, font, warna) dilakukan dengan
  * MELIHAT potretnya, mengikuti daftar di .claude/skills/qa-visual/SKILL.md.
  */
@@ -29,10 +30,11 @@ const setiap = Number(opsi.setiap ?? 2);
 const jenis = opsi.jenis ?? "promosi";
 
 // Sama dengan src/brand/format.ts (skrip ini JS murni, jadi angkanya disalin; ubah keduanya bersamaan).
-const LEBAR = 1080;
-const TINGGI = 1920;
+const SKALA = /pratinjau/i.test(path.basename(mp4)) ? 0.5 : 1;
+const LEBAR = 1080 * SKALA;
+const TINGGI = 1920 * SKALA;
 const FPS = jenis === "tutorial" ? 60 : 30; // tutorial 60 fps (FPS_TUTORIAL)
-const AMAN = { atas: 220, bawah: 420, kiri: 60, kanan: 120 };
+const AMAN = { atas: 220 * SKALA, bawah: 420 * SKALA, kiri: 60 * SKALA, kanan: 120 * SKALA };
 const admin = process.argv.some((a) => /(^|[\\/])A\d{2}-/.test(a)); // serial admin boleh di atas 5 menit (pemilik 24 Des 2026)
 const DURASI = jenis === "tutorial" ? [15, admin ? 1200 : 300] : [15, 30]; // detik, termasuk penutup (tutorial 2–5 menit, putusan pemilik 17 Des 2026; contoh boleh pendek)
 

@@ -11,12 +11,14 @@ import {
   SubtitleKalimat,
   type DataRekaman,
 } from "../../komponen";
+import { bagianEpisode, LayarBergantian } from "./Bergantian";
 import { durasiEpisode, durasiIsi, MUSIK_BAWAAN, POTONG_MUSIK_BAWAAN, TAKARAN, VOLUME_MUSIK_TUTORIAL, type PropsEpisode } from "./episode";
 
 /**
  * TEMPLATE episode tutorial pembeli: kartu judul → rekaman di bingkai HP (bar langkah, subtitle,
  * kamera, titik sentuh, efek suara) → ringkasan → penutup Kelolify. Episode baru cukup menulis
- * `naskah/tutorial/<id>.json` + rekaman; tidak perlu kode baru.
+ * `naskah/tutorial/<id>.json` + rekaman; tidak perlu kode baru. Naskah yang kalimatnya membawa `tampilan: "analogi"`
+ * (A03) bergantian antara adegan analogi dan layar: lihat `Bergantian.tsx`.
  * `denganNarasi=false` = versi subtitle saja (tanpa suara narasi; musik tetap).
  */
 export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNarasi, dataRekaman, pratinjau }) => {
@@ -31,6 +33,7 @@ export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNar
   const data: DataRekaman = { ...dataRekaman, langkah: ep.langkah };
   const dalamPotongan = (t: number) => t >= ep.potong.mulai && t < ep.potong.selesai;
   const musik = ep.musik === undefined ? MUSIK_BAWAAN : ep.musik;
+  const bagian = bagianEpisode(ep);
   const kalimatNarasi = denganNarasi ? ep.kalimat.filter((k) => k.narasi && dalamPotongan(k.mulai)) : [];
 
   return (
@@ -41,9 +44,16 @@ export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNar
 
       <Sequence from={f(awalIsi)} durationInFrames={f(isi)} name="Rekaman">
         <Latar varian="navy" />
-        <LayarRekaman src={`${ep.rekaman}.mp4`} data={data} geser={geser} blurGerak={!pratinjau} />
+        {bagian.length ? (
+          <LayarBergantian episode={ep} bagian={bagian} data={data} blurGerak={!pratinjau} />
+        ) : (
+          <LayarRekaman src={`${ep.rekaman}.mp4`} data={data} geser={geser} blurGerak={!pratinjau} />
+        )}
         <BarLangkah langkah={ep.langkah} geser={geser} />
-        <SubtitleKalimat kalimat={ep.kalimat} geser={geser} />
+        {/* text-wrap diwariskan: dua baris subtitle seimbang, tidak menyisakan satu kata di baris bawah */}
+        <div style={{ textWrap: bagian.length ? "balance" : undefined }}>
+          <SubtitleKalimat kalimat={ep.kalimat} geser={geser} />
+        </div>
       </Sequence>
 
       <Sequence from={f(awalIsi + isi)} durationInFrames={f(TAKARAN.ringkasan)} name="Ringkasan">
