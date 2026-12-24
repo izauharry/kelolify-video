@@ -1,6 +1,6 @@
 # A12 · Tambah dan kelola pelanggan (serial tutorial admin)
 
-- **Status:** naskah versi 1 (121 kalimat, 13 langkah, ±7,5 menit), menunggu persetujuan pemilik. Suara, rekaman, dan render belum dibuat.
+- **Status:** naskah versi 1 (121 kalimat, 13 langkah, ±7,5 menit) DISETUJUI pemilik 24 Des 2026, 17.52 WIB. Suara sedang dibuat (flow ElevenLabs R8yxWOvomlwSrSgr1jwC).
 - **Data:** `naskah/tutorial/A12-tambah-dan-kelola-pelanggan.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16.
 - **Permintaan pemilik 24 Des 2026:** cara menambahkan pelanggan baru, edit pelanggan, ubah level, ubah handler, dan apa fungsi admin handler.
