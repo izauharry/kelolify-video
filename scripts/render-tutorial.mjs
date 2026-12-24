@@ -16,6 +16,7 @@
  */
 import { execFileSync } from "node:child_process";
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { pastikanLolos } from "./lolos-sop.mjs";
 
 const pilih = process.argv[2];
 const tanpaVideo = process.argv.includes("--tanpa-video");
@@ -52,7 +53,7 @@ for (const ep of daftar) {
   if (!tanpaVideo) {
     jalankan("node", ["scripts/cek-naskah.mjs", `naskah/tutorial/${ep.id}.json`, "--rekaman"]);
     // Gerbang SOP (pemilik 18 Des 2026): GAGAL = berhenti, jangan render.
-    jalankan("node", ["scripts/cek-sop.mjs", ep.id]);
+    pastikanLolos(ep.id);
   }
   const adaNarasi = ep.kalimat.some((k) => k.narasi);
   if (!adaNarasi) {
