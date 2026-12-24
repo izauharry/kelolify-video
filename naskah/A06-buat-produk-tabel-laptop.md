@@ -5,7 +5,7 @@
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda. Pengaturan toko mundur ke A07.
 - **Permintaan pemilik 24 Des 2026 (WIB):** pakai Tambah Produk v2 lewat laptop, pembuka "harga atau diskonnya rumit" dan "seperti Excel", lalu demo sampai
   produknya jadi (15.15); demo tempel Excel (15.19); cara cepat pakai filter (15.20); tarik ke bawah seperti Excel (15.20).
-- **Bentuk video:** menunggu pilihan pemilik, mendatar 16:9 (diusulkan) atau tegak 9:16.
+- **Bentuk video:** dua versi, mendatar 16:9 dan tegak 9:16 (pemilik 24 Des 2026). Suara dan rekaman layarnya sama; layar laptop direkam 1120 × 640 supaya tulisannya lebih besar.
 
 ## Fakta yang dipegang naskah
 Dicoba 24 Des 2026 di contoh.kelolify.com/admin/products/new-v2, layar 1280 × 800, tanpa menyimpan apa pun, dan dicek ke kode Kelolify

@@ -1,5 +1,5 @@
 import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import { gayaBadan, gayaSemiPadat, tintaPudar, warna, zonaAman } from "../../brand";
+import { bentukDari, gayaBadan, gayaSemiPadat, tintaPudar, warna, zonaAman, zonaAmanMendatar } from "../../brand";
 import { PRESET_GERAK } from "../gerak";
 import { Kertas } from "../Kertas";
 import { gayaJudulTutorial } from "./gaya";
@@ -11,7 +11,9 @@ import { langkahPada, type Kalimat, type Langkah } from "./rekaman";
  */
 export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ langkah, geser = 0 }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
+  // Mendatar: satu baris tipis (tepi bawahnya `barLangkah` di `tataLayar`), supaya layar laptop mendapat tempat.
+  const datar = bentukDari(width, height) === "mendatar";
   const detik = frame / fps + geser;
   const aktif = langkahPada(detik, langkah);
   if (!aktif) return null;
@@ -24,13 +26,14 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
     <div
       style={{
         position: "absolute",
-        top: zonaAman.atas,
-        left: zonaAman.kiri,
-        right: zonaAman.kanan,
+        top: datar ? 20 : zonaAman.atas,
+        left: datar ? zonaAmanMendatar.kiri : zonaAman.kiri,
+        right: datar ? zonaAmanMendatar.kanan : zonaAman.kanan,
+        height: datar ? 78 : undefined,
         display: "flex",
         alignItems: "center",
         gap: 20,
-        padding: "14px 22px",
+        padding: datar ? "0 26px 0 14px" : "14px 22px",
         backgroundColor: warna.kertas,
         borderRadius: 4,
         boxShadow: "0 2px 4px rgba(20, 18, 60, 0.12), 0 18px 40px -20px rgba(20, 18, 60, 0.35)",
@@ -40,17 +43,17 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
       {ringkas ? (
         // Banyak langkah: satu lingkaran nomor aktif + "dari N" dan garis kemajuan, supaya judul langkah
         // tetap utuh (12 lingkaran memakan seluruh lebar bar).
-        <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 8, flexShrink: 0 }}>
+        <div style={{ display: "flex", flexDirection: datar ? "row" : "column", alignItems: "center", gap: datar ? 14 : 8, flexShrink: 0 }}>
           <div
             style={{
-              width: 64,
-              height: 64,
+              width: datar ? 52 : 64,
+              height: datar ? 52 : 64,
               borderRadius: 32,
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               ...gayaSemiPadat,
-              fontSize: 34,
+              fontSize: datar ? 30 : 34,
               backgroundColor: warna.navy,
               color: warna.kertas,
             }}
@@ -85,11 +88,11 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
         ))}
       </div>
       )}
-      <div style={{ display: "flex", flexDirection: "column", gap: 14, minWidth: 0, flex: 1 }}>
+      <div style={{ display: "flex", flexDirection: datar ? "row" : "column", alignItems: datar ? "center" : undefined, gap: datar ? 40 : 14, minWidth: 0, flex: 1 }}>
       <div
         style={{
           ...gayaJudulTutorial,
-          fontSize: 46,
+          fontSize: datar ? 38 : 46,
           color: warna.navy,
           opacity: masuk,
           transform: `translateY(${(1 - masuk) * 12}px)`,
@@ -98,13 +101,14 @@ export const BarLangkah: React.FC<{ langkah: Langkah[]; geser?: number }> = ({ l
           textOverflow: "ellipsis",
           // overflow hidden + lineHeight 1,05 memotong ekor huruf p/g/j (pratinjau ep3 18 Des): beri ruang bawah.
           lineHeight: 1.3,
-          marginBottom: -6,
+          marginBottom: datar ? 0 : -6,
+          flexShrink: 0,
         }}
       >
         {aktif.judul}
       </div>
       {ringkas ? (
-        <div style={{ display: "flex", gap: 8 }}>
+        <div style={{ display: "flex", gap: 8, flex: datar ? 1 : undefined }}>
           {langkah.map((l) => (
             <div
               key={l.nomor}
@@ -129,7 +133,8 @@ export const SubtitleKalimat: React.FC<{ kalimat: Kalimat[]; geser?: number; baw
   bawah = 0,
 }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
+  const datar = bentukDari(width, height) === "mendatar";
   const detik = frame / fps + geser;
   const k = kalimat.find((x) => detik >= x.mulai && detik < x.selesai);
   if (!k) return null;
@@ -139,17 +144,17 @@ export const SubtitleKalimat: React.FC<{ kalimat: Kalimat[]; geser?: number; baw
     <div
       style={{
         position: "absolute",
-        left: zonaAman.kiri,
-        right: zonaAman.kanan,
-        bottom: zonaAman.bawah + bawah,
+        left: datar ? 160 : zonaAman.kiri,
+        right: datar ? 160 : zonaAman.kanan,
+        bottom: (datar ? 34 : zonaAman.bawah) + bawah,
         display: "flex",
         justifyContent: "center",
         opacity: masuk,
         transform: `translateY(${(1 - masuk) * 16}px)`,
       }}
     >
-      <Kertas style={{ padding: "22px 30px", maxWidth: "100%" }}>
-        <div style={{ ...gayaBadan, fontWeight: 600, fontSize: 52, lineHeight: 1.22, textAlign: "center" }}>{k.teks}</div>
+      <Kertas style={{ padding: datar ? "16px 30px" : "22px 30px", maxWidth: "100%" }}>
+        <div style={{ ...gayaBadan, fontWeight: 600, fontSize: datar ? 42 : 52, lineHeight: 1.22, textAlign: "center" }}>{k.teks}</div>
       </Kertas>
     </div>
   );

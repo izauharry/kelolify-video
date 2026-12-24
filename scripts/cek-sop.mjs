@@ -14,7 +14,7 @@ import { execFileSync, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { layarKosong } from "./kamera-kosong.mjs";
-import { atasSubtitle, BAR_LANGKAH, muatTemplate, potonganLayar } from "./muat-template.mjs";
+import { atasSubtitle, bentukEpisode, muatTemplate, potonganLayar } from "./muat-template.mjs";
 
 const id = process.argv[2];
 if (!id) {
@@ -370,11 +370,11 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
 // subtitle atau di bawah bar langkah saat kamera zoom. Meniru hitungan kamera di LayarRekaman.tsx (konstanta dibaca
 // dari kodenya supaya tidak menyimpang).
 {
-  const kode = readFileSync("src/komponen/tutorial/LayarRekaman.tsx", "utf8");
+  const kode = readFileSync("src/komponen/tutorial/rekaman.ts", "utf8");
   const angka = (nama) => Number((kode.match(new RegExp(`${nama} = (\\d+)`)) || [])[1]);
   const batasBawah = angka("BATAS_FOKUS_BAWAH"), batasAtas = angka("BATAS_FOKUS_ATAS");
-  if (!batasBawah || !batasAtas) GAGAL("LayarRekaman.tsx tanpa BATAS_FOKUS_BAWAH/ATAS: kamera bisa mendorong tombol ke bawah subtitle/bar langkah");
-  else {
+  if (!batasBawah || !batasAtas) GAGAL("rekaman.ts tanpa BATAS_FOKUS_BAWAH/ATAS: kamera bisa mendorong tombol ke bawah subtitle/bar langkah");
+  else if (!nas.bentuk) { // letak khusus per bentuk (A06) diperiksa 4n dengan kode template yang sebenarnya
     const W = 1080, H = 1920, lebarHP = rek.bingkai === "laptop" ? 1000 : 700, atas = 330, bezel = 18, bilah = 70, pusatY = 880;
     const ZONA_SUB = 1290, ZONA_BAR = 345; // subtitle mulai ±1290 px; bar langkah berakhir ±345 px
     const sk = (lebarHP - bezel * 2) / rek.lebar;
@@ -400,7 +400,8 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
 // terseret ke bawah bar langkah di ekor tampilnya; 4b hanya melihat posisi akhirnya). Memakai kode template yang sebenarnya, bukan tiruan.
 {
   const M = await muatTemplate();
-  for (const data of potonganLayar(rek)) {
+  for (const bentuk of bentukEpisode(nas)) for (const data of potonganLayar(rek, bentuk)) {
+    const barLangkah = M.tataLayar(data).barLangkah, ket = nas.bentuk ? ` (${bentuk})` : "";
     const sk = M.ukuranLayarRekaman(data).skala;
     data.ketukan.forEach((k, i) => {
       const { awal, ekor, pudar } = M.rentangKotak(data, i);
@@ -408,10 +409,15 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
       for (let d = awal + 0.05; d < ekor + pudar * 0.6; d += 1 / 60) {
         const t = k.t + d, { kam, ty, oy } = M.letakKamera(data, t);
         const atas = kam.skala * (oy + k.y * sk) + ty, bawah = kam.skala * (oy + (k.y + k.h) * sk) + ty;
-        const lebih = Math.max(BAR_LANGKAH - atas, bawah - atasSubtitle(nas.kalimat, t));
-        if (lebih > 6) { tertutup += 1 / 60; if (lebih > paling) { paling = lebih; zona = BAR_LANGKAH - atas === lebih ? "bar langkah" : "subtitle"; } }
+        const lebih = Math.max(barLangkah - atas, bawah - atasSubtitle(M, nas.kalimat, t, bentuk));
+        if (lebih > 6) { tertutup += 1 / 60; if (lebih > paling) { paling = lebih; zona = barLangkah - atas === lebih ? "bar langkah" : "subtitle"; } }
       }
-      if (tertutup > 0.1) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak tertutup ${zona} ${tertutup.toFixed(2)} dtk (sampai ${Math.round(paling)} px) selama tampil`);
+      if (tertutup > 0.1) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak tertutup ${zona} ${tertutup.toFixed(2)} dtk (sampai ${Math.round(paling)} px) selama tampil${ket}`);
+      // Layar laptop di video tegak diperbesar jauh (A06): kotaknya juga tidak boleh keluar di kiri atau kanan.
+      if (nas.bentuk) {
+        const { kam, tx, ox } = M.letakKamera(data, k.t), kiri = kam.skala * (ox + k.x * sk) + tx, kanan = kam.skala * (ox + (k.x + k.w) * sk) + tx;
+        if (kiri < -6 || kanan > M.tataLayar(data).lebar + 6) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak keluar dari video di ${kiri < -6 ? "kiri" : "kanan"}${ket}`);
+      }
       if (k.sorot && ekor + pudar - awal < 0.55) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak sorot hanya tampil ${(ekor + pudar - awal).toFixed(2)} dtk (jalankan panjangkan-sorot.py atau gabungkan)`);
     });
   }

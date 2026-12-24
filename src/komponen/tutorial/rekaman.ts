@@ -6,6 +6,7 @@
  * ketukan jatuh pada frame yang sama). Semua posisi dalam piksel CSS viewport HP (390 × 844).
  */
 import { interpolate } from "remotion";
+import { UKURAN_VIDEO, type BentukVideo } from "../../brand/format";
 import { PRESET_GERAK } from "../gerak";
 
 export type Ketukan = {
@@ -39,6 +40,8 @@ export type Ketukan = {
   kameraSejak?: number;
   /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
   lama?: number;
+  /** Tarik (mis. isi ke bawah seperti Excel): kursor menekan di elemen ini saat `t`, lalu bergerak ke titik ini selama `lama` detik. */
+  seret?: { x: number; y: number; lama: number };
 };
 
 /** Lama kamera ditahan sesudah ketukan/sorotan. */
@@ -63,9 +66,51 @@ export type DataRekaman = {
   bilahStatus?: { t: number; latar: string; teks: string }[];
   /** Potongan layar di episode yang bergantian dengan analogi (A03); di luarnya gambar rekaman hanya ditahan. */
   potongan?: { mulai: number; selesai: number }[];
+  /** Penunjuk klik: bawaan titik sentuh (jari di HP); "kursor" = panah tetikus (A06, dikerjakan di laptop). */
+  penunjuk?: "sentuh" | "kursor";
+  /** Penyesuaian letak per bentuk video (A06 dirender mendatar dan tegak dari rekaman yang sama). */
+  tampilan?: Partial<Record<BentukVideo, Partial<TataLayar>>>;
+  /** Bentuk video yang sedang dirender/dicek. Diisi template dan skrip cek, bukan perekam. Kosong = tegak. */
+  bentuk?: BentukVideo;
   /** Detik potongan ini berganti ke bagian lain: kamera tidak menjauh lagi bila sisa waktunya < `SISA_MENJAUH`. */
   akhir?: number;
 };
+
+/** Letak layar rekaman dan batas teks di sekitarnya (piksel video). Satu sumber untuk template, cek-sop, dan kamera-kosong. */
+export type TataLayar = {
+  atas: number;
+  lebarBingkai: number;
+  /** Tinggi bilah status HP atau bilah alamat laptop. */
+  bilah: number;
+  /** Titik di video tempat elemen yang diklik dibawa saat zoom. */
+  pusat: { x: number; y: number };
+  /** Pusat elemen yang diklik dijaga di antara dua garis ini, supaya tidak tertutup bar langkah/subtitle. */
+  fokusAtas: number;
+  fokusBawah: number;
+  /** Tepi bawah bar langkah. */
+  barLangkah: number;
+  /** Perbesaran satu kelompok kamera; kosong = `ZOOM_DASAR` ke bawah. */
+  zoomDasar?: number;
+};
+/** Lebar bingkai bawaan: HP 700 px, laptop 1000 px (layar 600 px CSS tetap terbaca). */
+export const LEBAR_BINGKAI = { hp: 700, laptop: 1000 } as const;
+/** Titik fokus kamera (pusat elemen yang diketuk/disorot) tidak boleh lebih rendah dari ini saat zoom:
+ *  subtitle mulai ±1300 px. Dicek juga oleh scripts/cek-sop.mjs (butir zona subtitle). */
+export const BATAS_FOKUS_BAWAH = 920;
+/** Batas atas titik fokus saat zoom: bar langkah berakhir ±340 px. */
+export const BATAS_FOKUS_ATAS = 520;
+const TATA: Record<BentukVideo, Omit<TataLayar, "lebarBingkai">> = {
+  tegak: { atas: 330, bilah: 70, pusat: { x: 540, y: 880 }, fokusAtas: BATAS_FOKUS_ATAS, fokusBawah: BATAS_FOKUS_BAWAH, barLangkah: 345 },
+  mendatar: { atas: 116, bilah: 48, pusat: { x: 960, y: 520 }, fokusAtas: 300, fokusBawah: 720, barLangkah: 100 },
+};
+export const tataLayar = (data: DataRekaman): TataLayar & { lebar: number; tinggi: number } => {
+  const bentuk = data.bentuk ?? "tegak";
+  const lebarBingkai = bentuk === "mendatar" ? 1320 : LEBAR_BINGKAI[data.bingkai ?? "hp"];
+  return { ...UKURAN_VIDEO[bentuk], ...TATA[bentuk], lebarBingkai, ...data.tampilan?.[bentuk] };
+};
+/** Tepi atas subtitle (piksel video) untuk satu kalimat; kalimat panjang satu baris lebih tinggi. Kosong = tidak ada subtitle. */
+export const atasSubtitleTeks = (teks: string, bentuk: BentukVideo = "tegak") =>
+  bentuk === "mendatar" ? (teks.length > 66 ? 912 : teks ? 962 : 1080) : teks.length > 62 ? 1264 : teks ? 1290 : 1920;
 
 /** Sisa waktu terpendek (detik) sesudah kamera selesai menahan supaya masih pantas menjauh sebelum bagiannya berganti. */
 export const SISA_MENJAUH = 2;
@@ -178,7 +223,7 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
   // memakai SATU perbesaran dasar (ZOOM_DASAR, atau lebih kecil bila semua anggotanya lebar); hanya kotak yang tak muat di perbesaran itu (lebih > 8%)
   // yang membuat kamera sedikit mundur, jadi selebihnya kamera hanya bergeser.
   for (const g of hasil) {
-    const dasar = Math.min(ZOOM_DASAR, Math.max(...g.map((p) => p.z)));
+    const dasar = tataLayar(data).zoomDasar ?? Math.min(ZOOM_DASAR, Math.max(...g.map((p) => p.z)));
     for (const p of g) p.z = Math.max(1.1, Math.min(dasar, (1.08 * data.lebar) / Math.max(p.w, 1)));
     // Kotak baru tampil sesudah kamera melewati tengah geserannya (A03): sebelumnya elemennya bisa masih di bawah subtitle/bar langkah.
     // Klik tetap memberi ancang-ancang paling sedikit 0,13 dtk.

@@ -8,6 +8,7 @@
  * Per episode, di out/tutorial/<id>/:
  *   <id>.mp4               SATU versi saja, selalu dengan narasi (pemilik 18 Des 2026: jangan render
  *                          dua versi; versi tanpa narasi tidak dirender)
+ *   <id>-mendatar.mp4      hanya bila naskahnya "bentuk": ["mendatar", "tegak"] (A06), berikut sampulnya
  *   <id>-sampul.png        sampul 1080 × 1920
  *   <id>-caption.txt       teks unggahan WhatsApp/Instagram
  *   qa/                    bahan qa-visual (laporan + lembar kontak)
@@ -15,7 +16,8 @@
  * Container cloud: set REMOTION_BROWSER_EXECUTABLE (lihat skill qa-visual).
  */
 import { execFileSync } from "node:child_process";
-import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { akhiranBentuk, bentukEpisode } from "./muat-template.mjs";
 
 const pilih = process.argv[2];
 const tanpaVideo = process.argv.includes("--tanpa-video");
@@ -59,7 +61,8 @@ for (const ep of daftar) {
     console.error(`${ep.id}: narasi belum ada. Tutorial selalu dirender DENGAN narasi (pemilik 18 Des 2026); buat narasi + ACC dulu.`);
     process.exit(1);
   }
-  const versi = [[`Tutorial-${ep.id}`, ep.id]];
+  // Satu versi per bentuk (A06: mendatar dan tegak); dengan --tanpa-video hanya yang MP4-nya sudah ada.
+  const versi = bentukEpisode(ep).map((b) => [`Tutorial-${ep.id}${akhiranBentuk(b)}`, `${ep.id}${akhiranBentuk(b)}`]).filter(([, nama]) => !tanpaVideo || existsSync(`${folder}/${nama}.mp4`));
   for (const [komposisi, nama] of versi) {
     if (!tanpaVideo) jalankan("npx", ["remotion", "render", komposisi, `${folder}/${nama}.mp4`, "--log=error"]);
     jalankan("node", ["scripts/qa-visual.mjs", `${folder}/${nama}.mp4`, "--jenis=tutorial", "--setiap=6"]);
@@ -67,7 +70,7 @@ for (const ep of daftar) {
     // Windows kadang menolak memindah folder yang baru ditulis (EPERM, ep13): salin saja.
     cpSync(`out/qa/${nama}`, `${folder}/qa-${nama}`, { recursive: true });
   }
-  jalankan("npx", ["remotion", "still", `Sampul-${ep.id}`, `${folder}/${ep.id}-sampul.png`, "--log=error"]);
+  for (const a of bentukEpisode(ep).map(akhiranBentuk)) jalankan("npx", ["remotion", "still", `Sampul-${ep.id}${a}`, `${folder}/${ep.id}${a}-sampul.png`, "--log=error"]);
   writeFileSync(`${folder}/${ep.id}-caption.txt`, captionUnggahan(ep) + "\n");
   console.log(`Episode ${ep.id} selesai -> ${folder}/`);
 }

@@ -330,3 +330,8 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Episode cara cepat mendemokan semua jalan pintasnya** (pemilik 24 Des 2026, A06: tempel Excel, filter, dan tarik ke bawah diminta menyusul satu per
   satu): fitur yang dijanjikan "seperti Excel" didemokan tiap caranya dengan data yang sama, masing-masing langkah sendiri, lalu ditutup kapan memakai yang
   mana. Coba tiap cara di toko contoh dulu, termasuk yang gagal (nama tidak cocok). Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+- **Episode laptop A06 dirender dua versi, mendatar 16:9 dan tegak 9:16** (pemilik 24 Des 2026), dari suara dan rekaman yang sama. Naskahnya memuat
+  `"bentuk": ["mendatar", "tegak"]`; komposisi mendatar = `Tutorial-<id>-mendatar`, render dengan `render-potongan.mjs <id> --mendatar`. Letak bar langkah,
+  subtitle, dan kamera tiap versi dari `tataLayar` (`rekaman.ts`); JSON rekaman bisa menyesuaikan lewat `tampilan`. Rekam 1120 × 640 (halaman laptop
+  butuh lebar ≥ 1100 px) dengan `penunjuk: "kursor"`. cek-sop 4n memeriksa kedua versi; potret keduanya dilihat sendiri (`cek-ketukan.mjs <id> --mendatar`).
+  Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.

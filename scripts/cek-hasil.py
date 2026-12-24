@@ -14,8 +14,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 ID, MP4 = sys.argv[1:3]
-FPS, JUDUL, W, H = 60, 3, 108, 192
-KELUAR = f'out/qa/{ID}-hasil'
+MENDATAR = '-mendatar' in os.path.basename(MP4)
+FPS, JUDUL, W, H = 60, 3, *((192, 108) if MENDATAR else (108, 192))
+KELUAR = f"out/qa/{ID}{'-mendatar' if MENDATAR else ''}-hasil"
 nas = json.load(open(f'naskah/tutorial/{ID}.json'))
 rek = json.load(open(f"public/{nas['rekaman']}.json"))
 menit = lambda f: f'{int(f // FPS // 60)}:{f / FPS % 60:05.2f}'
@@ -53,7 +54,7 @@ def cari_kedipan(P):
 
 def lembar(nama, daftar, kolom, lebar=220):
     """daftar = [(nomor bingkai, label)]"""
-    tinggi = round(lebar * 16 / 9)
+    tinggi = round(lebar * H / W)
     huruf = ImageFont.load_default(14)
     o = Image.new('RGB', (kolom * (lebar + 4), -(-len(daftar) // kolom) * (tinggi + 22)), 'white')
     g = ImageDraw.Draw(o)
