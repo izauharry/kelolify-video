@@ -1,6 +1,6 @@
 # A08 · Kelola pesanan di halaman Keep (serial tutorial admin)
 
-- **Status:** naskah menunggu persetujuan pemilik (159 kalimat, 15 langkah, ±11 menit 40 detik). Suara, rekaman, dan render belum dibuat.
+- **Status:** naskah disetujui pemilik 24 Des 2026 17.52 WIB (159 kalimat, 15 langkah, ±11 menit 40 detik). Data contoh sudah ada. Suara menunggu batas harian ElevenLabs; rekaman dan render belum dibuat.
 - **Data:** `naskah/tutorial/A08-halaman-keep.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda.
 - **Permintaan pemilik 24 Des 2026 17.21 WIB:** halaman Keep jadi episode 8, urutan mengikuti menu yang dikenalkan di A01, Pengaturan Website belakangan.
@@ -17,16 +17,17 @@ Dilihat 24 Des 2026 di contoh.kelolify.com (tanpa menyimpan apa pun) dan dicek k
 - Buat Tagihan Saja bisa sebagian pcs. Buat Tagihan + Kirim menggabungkan tagihan lama yang belum dibayar; paket dibuat saat lunas.
 - Cancel: ready stock kembali ke stok, barang PO yang sudah datang dialihkan dulu ke pelanggan yang menunggu, uang pcs lunas masuk saldo.
 
-## Harus dicoba saat menyiapkan data, sebelum suara dibuat
-- Potongan DP di Keep sesudah perbaikan "total belum lunas" tayang: DP hanya dipotong untuk pcs yang sudah datang. Layar jangan direkam sebelum itu.
-- Penggabungan tagihan 2 pcs ke tagihan + kirim, dan DP Rp50.000 yang ikut dipotong.
-- Isi kalimat "stok berkurang 1 dan nilai pesanan naik Rp80.000".
+## Sudah dicoba dengan data contoh (24 Des 2026)
+- Cocok dengan layar: stok berkurang 1 dan nilai naik Rp80.000; tagihan 2 pcs ikut digabung ke tagihan + kirim; DP Rp50.000 ikut dipotong (Rp410.000 jadi Rp360.000).
+- Disesuaikan: produk yang baru datang sebagian tetap berlabel "Sedang Produksi" (label "Persiapan Produksi" dan "Datang Bertahap" tidak dipakai lagi oleh aplikasi), dan tombol kirimnya bernama "Bagikan Tagihan ke WhatsApp".
+- Layar jangan direkam sebelum perbaikan "total belum lunas" di Keep tayang.
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
-- Data baru khusus A08, belum dibuat: pelanggan **Tika** dan **Nisa** (jangan pakai Maya, Wulan, Ratna, Lina, Putri: dipakai A07/A09).
+- Data khusus A08, sudah dibuat, jangan dibuat ulang: pelanggan **Tika** dan **Nisa** (jangan pakai Maya, Wulan, Ratna, Lina, Putri: dipakai A07/A09).
 - Khimar Salma ready stock Rp80.000 (Dusty, Black). Gamis Aruna PO Rp200.000, DP Rp50.000/pcs lunas, Olive M sudah datang, Olive L belum. Rok Laila Open PO Rp120.000.
 - Awal: Sudah Ready 3 pcs (Gamis M + 2 Khimar Dusty) = 200 + 160 − 50 = Rp310.000. Belum Ready 2 pcs (Gamis L + Rok Laila M) = 200 + 120 − 50 = Rp270.000. Kartu Rp580.000.
 - Tambah Black 1 pcs, Dusty 2 jadi 3, diskon Rp10.000/pcs, Black di-cancel: Sudah Ready 200 + 210 − 50 = Rp360.000. Tagihan pertama 2 × 70.000 = Rp140.000.
+- Sebelum rekam (paling lambat 31 Des 2026 18.00 WIB, sebelum batas keep habis): isi foto produk, alamat tersimpan Tika, buat barang Nisa lunas, beri Nisa admin pemegang.
 - Label yang tidak ada di data Tika diperlihatkan di potret berlabel yang disiapkan khusus. Nama dan nomor lain di daftar disamarkan.
 - WhatsApp hanya diperlihatkan sampai pesannya siap, tidak dikirim.
 
