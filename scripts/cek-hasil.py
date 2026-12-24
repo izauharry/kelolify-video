@@ -17,9 +17,10 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 ID, MP4 = sys.argv[1:3]
+MENDATAR = '-mendatar' in os.path.basename(MP4)
 ACUAN = sys.argv[sys.argv.index('--banding') + 1] if '--banding' in sys.argv else None
-FPS, JUDUL, W, H = 60, 3, 108, 192
-KELUAR = f"out/qa/{ID}-{'banding' if ACUAN else 'hasil'}"
+FPS, JUDUL, W, H = 60, 3, *((192, 108) if MENDATAR else (108, 192))
+KELUAR = f"out/qa/{ID}{'-mendatar' if MENDATAR else ''}-{'banding' if ACUAN else 'hasil'}"
 sys.stdout.reconfigure(encoding='utf-8')  # Windows memakai cp1252
 nas = json.load(open(f'naskah/tutorial/{ID}.json', encoding='utf-8'))
 rek = json.load(open(f"public/{nas['rekaman']}.json", encoding='utf-8'))
@@ -64,7 +65,7 @@ def cari_kedipan(P):
 
 def lembar(nama, daftar, kolom, lebar=220):
     """daftar = [(nomor bingkai, label)] atau [(nomor bingkai, label, video lain)]"""
-    tinggi = round(lebar * 16 / 9)
+    tinggi = round(lebar * H / W)
     huruf = ImageFont.load_default(14)
     o = Image.new('RGB', (kolom * (lebar + 4), -(-len(daftar) // kolom) * (tinggi + 22)), 'white')
     g = ImageDraw.Draw(o)

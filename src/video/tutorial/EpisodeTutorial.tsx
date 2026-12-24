@@ -1,5 +1,5 @@
 import { AbsoluteFill, Audio, Sequence, staticFile, useVideoConfig, type CalculateMetadataFunction } from "remotion";
-import { FPS_TUTORIAL } from "../../brand";
+import { bentukDari, FPS_TUTORIAL } from "../../brand";
 import {
   BarLangkah,
   KartuJudul,
@@ -22,7 +22,7 @@ import { durasiEpisode, durasiIsi, MUSIK_BAWAAN, POTONG_MUSIK_BAWAAN, TAKARAN, V
  * `denganNarasi=false` = versi subtitle saja (tanpa suara narasi; musik tetap).
  */
 export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNarasi, dataRekaman, pratinjau }) => {
-  const { fps } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
   if (!dataRekaman) return <Latar varian="navy" />;
   const f = (detik: number) => Math.round(detik * fps);
   const awalIsi = TAKARAN.judul;
@@ -30,7 +30,7 @@ export const EpisodeTutorial: React.FC<PropsEpisode> = ({ episode: ep, denganNar
   const geser = ep.potong.mulai;
   // Detik rekaman → detik komposisi.
   const keKomposisi = (t: number) => awalIsi + (t - geser);
-  const data: DataRekaman = { ...dataRekaman, langkah: ep.langkah };
+  const data: DataRekaman = { ...dataRekaman, langkah: ep.langkah, bentuk: bentukDari(width, height) };
   const dalamPotongan = (t: number) => t >= ep.potong.mulai && t < ep.potong.selesai;
   const musik = ep.musik === undefined ? MUSIK_BAWAAN : ep.musik;
   const bagian = bagianEpisode(ep);
