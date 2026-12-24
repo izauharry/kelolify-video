@@ -1,6 +1,6 @@
 # A01 · Kenalan dengan halaman admin (serial tutorial admin)
 
-- **Status:** naskah 169 kalimat DISETUJUI pemilik 24 Des 2026 00.34 WIB, satu video 11 bab. Suara Laras selesai dibuat (10:41, flow ElevenLabs `Fzr91BuHWqHW95GS8kdS`), DI-ACC pemilik 24 Des 2026 00.49 WIB. Layar direkam 24 Des per bab (`scripts/rekam/A01-kenalan-halaman-admin.cjs`), pratinjau 1 di-OK pemilik 24 Des 2026 07.55 WIB, dirender penuh di PC. Data: `naskah/tutorial/A01-kenalan-halaman-admin.json`.
+- **Status:** naskah 169 kalimat DISETUJUI pemilik 24 Des 2026 00.34 WIB, satu video 11 bab. Suara Laras selesai dibuat (10:41, flow ElevenLabs `Fzr91BuHWqHW95GS8kdS`), DI-ACC pemilik 24 Des 2026 00.49 WIB. Layar direkam 24 Des per bab (`scripts/rekam/A01-kenalan-halaman-admin.cjs`), pratinjau 1 di-OK pemilik 24 Des 2026 07.55 WIB, dirender penuh di PC 24 Des 08.35 WIB (11:00, 172 MB, qa-visual lolos). Data: `naskah/tutorial/A01-kenalan-halaman-admin.json`.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda. Layar HP tegak 9:16 (pilihan pemilik 24 Des 2026).
 - SOP: `.claude/skills/buat-episode/SKILL.md` §9 dan §7b.
 
