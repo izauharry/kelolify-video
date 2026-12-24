@@ -1,6 +1,6 @@
 # A06 · Buat produk seperti Excel, di laptop (serial tutorial admin)
 
-- **Status:** naskah versi 1 (143 kalimat, 13 langkah, ±9,5 menit) menunggu persetujuan pemilik. Suara dan rekaman belum dibuat.
+- **Status:** naskah disetujui pemilik 24 Des 2026 16.54 WIB (143 kalimat, 13 langkah). Suara Laras 9:41 selesai, menunggu ACC pemilik. Kalimat 99 disesuaikan karena "Mocca" dan "Moka" terdengar sama. Rekaman belum dibuat.
 - **Data:** `naskah/tutorial/A06-buat-produk-tabel-laptop.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda. Pengaturan toko mundur ke A07.
 - **Permintaan pemilik 24 Des 2026 (WIB):** pakai Tambah Produk v2 lewat laptop, pembuka "harga atau diskonnya rumit" dan "seperti Excel", lalu demo sampai
