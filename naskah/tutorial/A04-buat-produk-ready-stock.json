@@ -1301,5 +1301,20 @@
    "narasi": "suara/tutorial/A04-buat-produk-ready-stock/164.mp3"
   }
  ],
- "salam": "Selamat bekerja!"
+ "salam": "Selamat bekerja!",
+ "ringkasan": [
+  "Pilih Ready Stok, lalu isi nama dan brand",
+  "Buat grup Warna dan Ukuran, beri foto tiap warna",
+  "Isi harga jual, diskon, dan harga modal",
+  "Isi berat, stok, dan foto produk",
+  "Klik Simpan, lalu cek di toko"
+ ],
+ "caption": {
+  "pembuka": "Punya barang ready tapi belum masuk toko online? Ini cara membuat produknya, dari variasi, harga, sampai foto.",
+  "tagar": [
+   "#kelolify",
+   "#tutorialadmin",
+   "#tokoonline"
+  ]
+ }
 }
