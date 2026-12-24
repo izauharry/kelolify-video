@@ -9,7 +9,7 @@
  * Butir yang TIDAK bisa diperiksa mesin (nama "Rima", blur login, kotak klik per frame, nada suara) tetap
  * wajib dicek mata dan dilaporkan per butir ke pemilik.
  */
-import { readFileSync, existsSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync } from "node:fs";
 import { execFileSync, spawnSync } from "node:child_process";
 
 const id = process.argv[2];
@@ -380,6 +380,43 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
       if (bawahKotak > ZONA_SUB) GAGAL(`${komp(t.t)} dtk "${t.label}": kotak sampai ${Math.round(bawahKotak)} px, tertutup subtitle (mulai ${ZONA_SUB})`);
       if (atasKotak < ZONA_BAR) GAGAL(`${komp(t.t)} dtk "${t.label}": kotak mulai ${Math.round(atasKotak)} px, tertutup bar langkah (sampai ${ZONA_BAR})`);
     }
+  }
+}
+
+// 4n. Kotak tidak boleh tertutup bar langkah/subtitle selama ia tampil, termasuk saat kamera sedang bergeser (A03, 24 Des 2026: kotak ikut
+// terseret ke bawah bar langkah di ekor tampilnya; 4b hanya melihat posisi akhirnya). Memakai kode template yang sebenarnya, bukan tiruan.
+{
+  const { build } = await import("esbuild");
+  mkdirSync("out/.cek", { recursive: true });
+  const berkas = `out/.cek/kamera-${process.pid}.mjs`;
+  await build({
+    stdin: { contents: 'export * from "./src/komponen/tutorial/rekaman"; export * from "./src/komponen/tutorial/LayarRekaman";', resolveDir: process.cwd(), loader: "ts" },
+    bundle: true, outfile: berkas, format: "esm", platform: "node", jsx: "automatic", logLevel: "error",
+    banner: { js: 'import { createRequire as buatRequire } from "node:module"; const require = buatRequire(import.meta.url);' },
+    plugins: [{ name: "tanpa-font", setup(b) { // pemuat font hanya jalan di browser
+      b.onResolve({ filter: /^@remotion\/fonts$/ }, (a) => ({ path: a.path, namespace: "kosong" }));
+      b.onLoad({ filter: /.*/, namespace: "kosong" }, () => ({ contents: "export const loadFont = () => Promise.resolve();" }));
+    } }],
+  });
+  const M = await import(new URL(`../${berkas}`, import.meta.url));
+  rmSync(berkas);
+  const potongan = rek.potongan ?? [{ mulai: -Infinity, selesai: Infinity }];
+  for (const p of potongan) {
+    const data = { ...rek, akhir: rek.potongan ? p.selesai : undefined, ketukan: rek.ketukan.filter((k) => k.t >= p.mulai && k.t < p.selesai) };
+    const sk = M.ukuranLayarRekaman(data).skala;
+    data.ketukan.forEach((k, i) => {
+      const { awal, ekor, pudar } = M.rentangKotak(data, i);
+      let tertutup = 0, paling = 0, zona = "";
+      for (let d = awal + 0.05; d < ekor + pudar * 0.6; d += 1 / 60) {
+        const t = k.t + d, { kam, ty, oy } = M.letakKamera(data, t);
+        const atas = kam.skala * (oy + k.y * sk) + ty, bawah = kam.skala * (oy + (k.y + k.h) * sk) + ty;
+        const teks = nas.kalimat.find((x) => t >= x.mulai && t < x.selesai)?.teks ?? "";
+        const lebih = Math.max(345 - atas, bawah - (teks.length > 62 ? 1264 : teks ? 1290 : 1920)); // subtitle tiga baris mulai ±1264 px
+        if (lebih > 6) { tertutup += 1 / 60; if (lebih > paling) { paling = lebih; zona = 345 - atas === lebih ? "bar langkah" : "subtitle"; } }
+      }
+      if (tertutup > 0.1) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak tertutup ${zona} ${tertutup.toFixed(2)} dtk (sampai ${Math.round(paling)} px) selama tampil`);
+      if (k.sorot && ekor + pudar - awal < 0.55) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak sorot hanya tampil ${(ekor + pudar - awal).toFixed(2)} dtk (jalankan panjangkan-sorot.py atau gabungkan)`);
+    });
   }
 }
 

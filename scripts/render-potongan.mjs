@@ -1,0 +1,102 @@
+/**
+ * Render satu episode tutorial per potongan, lalu disambung (A03, 24 Des 2026): episode 8 menit tidak perlu dirender ulang
+ * seluruhnya bila yang berubah hanya satu adegan, dan render yang terputus bisa dilanjutkan.
+ *
+ *   node scripts/render-potongan.mjs <id> --pratinjau              # semua potongan yang belum ada → out/pratinjau/<id>-pratinjau.mp4
+ *   node scripts/render-potongan.mjs <id> --pratinjau --daftar     # hanya cetak nomor, waktu, dan isi tiap potongan
+ *   node scripts/render-potongan.mjs <id> --pratinjau --ulang 3,14 # render ulang potongan itu saja (atau: --ulang layar | analogi | semua)
+ *   … --serentak 3                                                 # jumlah tab render (bawaan: jumlah inti)
+ *
+ * Potongan = bagian analogi/layar (episode bergantian) atau satu langkah (episode biasa). Gambarnya dirender tanpa suara, suaranya
+ * sekali untuk seluruh episode, jadi tidak ada bunyi patah di sambungan. Tanpa --pratinjau = ukuran penuh dengan motion blur.
+ * Gerbang SOP tetap: jalankan cek-sop.mjs dulu (render penuh menolak kalau GAGAL).
+ */
+import { bundle } from "@remotion/bundler";
+import { openBrowser, renderMedia, selectComposition } from "@remotion/renderer";
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { cpus } from "node:os";
+import { resolve } from "node:path";
+
+const [id, ...arg] = process.argv.slice(2);
+const ada = (n) => arg.includes(`--${n}`);
+const isi = (n) => (ada(n) ? arg[arg.indexOf(`--${n}`) + 1] : undefined);
+if (!id) {
+  console.error("Pakai: node scripts/render-potongan.mjs <id episode> [--pratinjau] [--daftar] [--ulang 3,14|layar|analogi|semua] [--serentak 3]");
+  process.exit(1);
+}
+const FPS = 60, JUDUL = 3; // TAKARAN.judul (src/video/tutorial/episode.ts)
+const pratinjau = ada("pratinjau");
+const ep = JSON.parse(readFileSync(`naskah/tutorial/${id}.json`, "utf8"));
+const kerja = resolve(`out/.render/${id}-${pratinjau ? "pratinjau" : "penuh"}`);
+const keluar = resolve(pratinjau ? `out/pratinjau/${id}-pratinjau.mp4` : `out/${ep.seri === "admin" ? "tutorial-admin" : "tutorial"}/${id}/${id}.mp4`);
+
+/** Awal tiap potongan (detik rekaman). Bagian layar melebar 0,6 dtk supaya geseran masuk dan keluarnya ikut potongan layar. */
+function awalPotongan() {
+  const bergantian = ep.kalimat.some((k) => k.tampilan === "analogi");
+  if (!bergantian) return ep.langkah.map((l) => ({ t: l.mulai, jenis: "layar", nama: l.judul }));
+  const hasil = [];
+  for (const k of ep.kalimat) {
+    const jenis = k.tampilan ?? "layar", prev = hasil.at(-1);
+    if (prev?.jenis === jenis && prev.nama === (k.adegan ?? "")) continue;
+    hasil.push({ t: k.mulai + (jenis === "layar" ? -0.6 : prev?.jenis === "layar" ? 0.6 : 0), jenis, nama: k.adegan ?? "" });
+  }
+  return hasil;
+}
+const serveUrl = resolve("out/.render/bundel");
+const siapkan = async () => {
+  rmSync(serveUrl, { recursive: true, force: true });
+  await bundle({ entryPoint: resolve("src/index.ts"), outDir: serveUrl, symlinkPublicDir: true });
+};
+const awal = awalPotongan();
+const potongan = awal.map((p, i) => ({
+  ...p,
+  no: i + 1,
+  dari: i ? Math.round((JUDUL + p.t - ep.potong.mulai) * FPS) : 0,
+  sampai: awal[i + 1] ? Math.round((JUDUL + awal[i + 1].t - ep.potong.mulai) * FPS) - 1 : null,
+  berkas: `${kerja}/${String(i + 1).padStart(2, "0")}.mp4`,
+}));
+const menit = (f) => `${Math.floor(f / FPS / 60)}:${((f / FPS) % 60).toFixed(1).padStart(4, "0")}`;
+if (ada("daftar")) {
+  for (const p of potongan) console.log(`${String(p.no).padStart(2)}  ${menit(p.dari)}  ${p.jenis.padEnd(8)} ${p.nama}${existsSync(p.berkas) ? "  (sudah ada)" : ""}`);
+  process.exit(0);
+}
+if (!pratinjau) execFileSync(process.execPath, ["scripts/cek-sop.mjs", id], { stdio: "inherit" });
+
+mkdirSync(kerja, { recursive: true });
+mkdirSync(resolve(keluar, ".."), { recursive: true });
+const ulang = isi("ulang");
+const kena = (p) => !existsSync(p.berkas) || ulang === "semua" || ulang === p.jenis || (ulang ?? "").split(",").includes(String(p.no));
+const hanya = isi("hanya"); // render sebagian dulu tanpa menyambung (mis. --hanya analogi)
+const antre = potongan.filter((p) => kena(p) && (!hanya || hanya === p.jenis || hanya.split(",").includes(String(p.no))));
+
+const t0 = Date.now();
+const log = (s) => console.log(`${((Date.now() - t0) / 1000).toFixed(0)}s ${s}`);
+await siapkan();
+const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE || null;
+const browser = await openBrowser("chrome", { browserExecutable });
+const inputProps = pratinjau ? { pratinjau: true } : {};
+const umum = { serveUrl, inputProps, puppeteerInstance: browser, browserExecutable, logLevel: "error", overwrite: true, timeoutInMilliseconds: 120000 };
+const composition = await selectComposition({ ...umum, id: `Tutorial-${id}` });
+const gambar = { codec: "h264", pixelFormat: "yuv420p", colorSpace: "bt709", imageFormat: "jpeg", jpegQuality: 92, crf: pratinjau ? 23 : 18, scale: pratinjau ? 0.5 : 1, muted: true };
+log(`${antre.length} dari ${potongan.length} potongan`);
+for (const p of antre) {
+  const sampai = p.sampai ?? composition.durationInFrames - 1;
+  const mulai = Date.now();
+  await renderMedia({ ...umum, ...gambar, composition, frameRange: [p.dari, sampai], concurrency: Number(isi("serentak") ?? cpus().length), outputLocation: `${p.berkas}.tmp.mp4` });
+  renameSync(`${p.berkas}.tmp.mp4`, p.berkas);
+  const lama = (Date.now() - mulai) / 1000;
+  log(`${p.no}/${potongan.length} ${p.jenis} ${p.nama}: ${sampai - p.dari + 1} bingkai, ${lama.toFixed(0)} dtk (${((sampai - p.dari + 1) / lama).toFixed(0)} per dtk)`);
+}
+if (potongan.every((p) => existsSync(p.berkas)) && !hanya) {
+  const suara = `${kerja}/suara.wav`;
+  await renderMedia({ ...umum, composition, codec: "wav", outputLocation: suara });
+  log("suara selesai");
+  writeFileSync(`${kerja}/daftar.txt`, potongan.map((p) => `file '${p.berkas.replaceAll("\\", "/")}'`).join("\n") + "\n");
+  const ff = (...a) => execFileSync("ffmpeg", ["-v", "error", "-y", ...a], { stdio: "inherit" });
+  ff("-f", "concat", "-safe", "0", "-i", `${kerja}/daftar.txt`, "-i", suara, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", keluar);
+  const bingkai = Number(execFileSync("ffprobe", ["-v", "error", "-select_streams", "v", "-show_entries", "stream=nb_frames", "-of", "csv=p=0", keluar]).toString());
+  if (bingkai !== composition.durationInFrames) { console.error(`GAGAL: ${bingkai} bingkai, seharusnya ${composition.durationInFrames}`); process.exitCode = 2; }
+  log(`${keluar} (${bingkai} bingkai)`);
+}
+await browser.close({ silent: true });
