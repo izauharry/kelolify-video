@@ -1,6 +1,6 @@
 {
   "id": "A16-halaman-pengiriman",
-  "status": "draf",
+  "status": "disetujui",
   "seri": "admin",
   "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan. klik = kalimat yang disertai klik atau isian di layar.",
   "label": "Tutorial admin · Episode 16",
@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A16-halaman-pengiriman",
   "potong": {
     "mulai": 0,
-    "selesai": 752.3
+    "selesai": 734.07
   },
   "langkah": [
     {
@@ -21,1084 +21,1422 @@
     {
       "nomor": 2,
       "judul": "Baca kartu di Dikemas",
-      "mulai": 46.53
+      "mulai": 45.121
     },
     {
       "nomor": 3,
       "judul": "Cari dan Filter paket",
-      "mulai": 95.72
+      "mulai": 95.742
     },
     {
       "nomor": 4,
       "judul": "Isi Detail Pengiriman",
-      "mulai": 117.41
+      "mulai": 115.992
     },
     {
       "nomor": 5,
       "judul": "Set Ongkir",
-      "mulai": 148.41
+      "mulai": 146.632
     },
     {
       "nomor": 6,
       "judul": "Catat Pembayaran Ongkir",
-      "mulai": 202.21
+      "mulai": 199.872
     },
     {
       "nomor": 7,
       "judul": "Ganti Alamat sebelum dikirim",
-      "mulai": 230.0
+      "mulai": 225.952
     },
     {
       "nomor": 8,
       "judul": "Revisi Isi paket",
-      "mulai": 268.9
+      "mulai": 264.462
     },
     {
       "nomor": 9,
       "judul": "Gabungkan Kiriman",
-      "mulai": 300.25
+      "mulai": 295.232
     },
     {
       "nomor": 10,
       "judul": "Pilah paket yang benar-benar dikirim",
-      "mulai": 356.02
+      "mulai": 350.863
     },
     {
       "nomor": 11,
       "judul": "Siap Kirim jadi patokan hari ini",
-      "mulai": 408.11
+      "mulai": 401.323
     },
     {
       "nomor": 12,
       "judul": "Scan Packing supaya tidak salah isi",
-      "mulai": 447.41
+      "mulai": 438.193
     },
     {
       "nomor": 13,
       "judul": "Cetak Alamat dan surat jalan",
-      "mulai": 486.25
+      "mulai": 476.013
     },
     {
       "nomor": 14,
       "judul": "Tandai paketnya sudah dikirim",
-      "mulai": 522.6
+      "mulai": 512.333
     },
     {
       "nomor": 15,
       "judul": "Input resi di Sedang Dikirim",
-      "mulai": 553.32
+      "mulai": 541.293
     },
     {
       "nomor": 16,
       "judul": "Paket khusus di Pengiriman",
-      "mulai": 602.39
+      "mulai": 589.983
     },
     {
       "nomor": 17,
       "judul": "Terkirim dan Tertinggal",
-      "mulai": 633.79
+      "mulai": 620.623
     },
     {
       "nomor": 18,
       "judul": "Batalkan Pengiriman",
-      "mulai": 669.74
+      "mulai": 653.673
     },
     {
       "nomor": 19,
       "judul": "Urutan kerja Pengiriman tiap hari",
-      "mulai": 706.22
+      "mulai": 687.374
     }
   ],
   "kalimat": [
     {
       "mulai": 0.75,
-      "selesai": 4.33,
-      "teks": "Halo! Paket hari ini masih dicatat di buku atau chat?"
+      "selesai": 4.54,
+      "teks": "Halo! Paket hari ini masih dicatat di buku atau chat?",
+      "narasiDari": "[cheerfully] Halo! Paket hari ini masih dicatat di buku atau chat? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/001.mp3"
     },
     {
-      "mulai": 4.63,
-      "selesai": 8.81,
+      "mulai": 4.84,
+      "selesai": 8.96,
       "teks": "Yuk, kita urus semua paket dari satu tempat, yaitu Pengiriman.",
-      "sorot": "Pengiriman"
+      "sorot": "Pengiriman",
+      "narasiDari": "[cheerfully] Yuk, kita urus semua paket dari satu tempat, yaitu Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/002.mp3"
     },
     {
-      "mulai": 9.11,
-      "selesai": 13.16,
+      "mulai": 9.26,
+      "selesai": 13.62,
       "teks": "Di menu bawah, klik Keep & Kirim, lalu pilih tab Pengiriman.",
       "sorot": "Keep & Kirim",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Di menu bawah, klik kip dan Kirim, lalu pilih tab Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/003.mp3"
     },
     {
-      "mulai": 13.46,
-      "selesai": 17.71,
-      "teks": "Di atas ada lima bagian, urut dari paket masuk sampai diterima."
+      "mulai": 13.92,
+      "selesai": 18.07,
+      "teks": "Di atas ada lima bagian, urut dari paket masuk sampai diterima.",
+      "narasiDari": "[friendly] Di atas ada lima bagian, urut dari paket masuk sampai diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/004.mp3"
     },
     {
-      "mulai": 18.01,
-      "selesai": 21.66,
+      "mulai": 18.37,
+      "selesai": 21.741,
       "teks": "Dikemas isinya paket yang masih disiapkan dan dipilah.",
-      "sorot": "Dikemas"
+      "sorot": "Dikemas",
+      "narasiDari": "[friendly] Dikemas isinya paket yang masih disiapkan dan dipilah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/005.mp3"
     },
     {
-      "mulai": 21.96,
-      "selesai": 25.54,
+      "mulai": 22.041,
+      "selesai": 25.991,
       "teks": "Siap Kirim isinya paket yang sudah pasti mau dikirim.",
-      "sorot": "Siap Kirim"
+      "sorot": "Siap Kirim",
+      "narasiDari": "[warmly] Siap Kirim isinya paket yang sudah pasti mau dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/006.mp3"
     },
     {
-      "mulai": 25.84,
-      "selesai": 28.89,
+      "mulai": 26.291,
+      "selesai": 29.551,
       "teks": "Sedang Dikirim isinya paket yang sudah jalan.",
-      "sorot": "Sedang Dikirim"
+      "sorot": "Sedang Dikirim",
+      "narasiDari": "[friendly] Sedang Dikirim isinya paket yang sudah jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/007.mp3"
     },
     {
-      "mulai": 29.19,
-      "selesai": 32.71,
+      "mulai": 29.851,
+      "selesai": 33.091,
       "teks": "Terkirim isinya paket yang sudah diterima pelanggan.",
-      "sorot": "Terkirim"
+      "sorot": "Terkirim",
+      "narasiDari": "[friendly] Terkirim isinya paket yang sudah diterima pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/008.mp3"
     },
     {
-      "mulai": 33.01,
-      "selesai": 37.33,
+      "mulai": 33.391,
+      "selesai": 37.311,
       "teks": "Tertinggal isinya barang lunas yang belum masuk paket mana saja.",
-      "sorot": "Tertinggal"
+      "sorot": "Tertinggal",
+      "narasiDari": "[friendly] Tertinggal isinya barang lunas yang belum masuk paket mana saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/009.mp3"
     },
     {
-      "mulai": 37.63,
-      "selesai": 42.28,
+      "mulai": 37.611,
+      "selesai": 41.581,
       "teks": "Orderan Saya hanya menampilkan paket dari pelanggan yang Anda pegang.",
-      "sorot": "Orderan Saya"
+      "sorot": "Orderan Saya",
+      "narasiDari": "[friendly] Orderan Saya hanya menampilkan paket dari pelanggan yang Anda pegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/010.mp3"
     },
     {
-      "mulai": 42.58,
-      "selesai": 45.83,
+      "mulai": 41.881,
+      "selesai": 45.021,
       "teks": "Mau lihat paket semua admin? Klik Semua Orderan.",
       "sorot": "Semua Orderan",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Mau lihat paket semua admin? Klik Semua Orderan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/011.mp3"
     },
     {
-      "mulai": 46.88,
-      "selesai": 50.46,
+      "mulai": 45.471,
+      "selesai": 49.681,
       "teks": "Kita mulai dari Dikemas. Di sini paketnya dibagi dua.",
-      "sorot": "Dikemas"
+      "sorot": "Dikemas",
+      "narasiDari": "[cheerfully] Kita mulai dari Dikemas. Di sini paketnya dibagi dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/012.mp3"
     },
     {
-      "mulai": 50.76,
-      "selesai": 54.68,
+      "mulai": 49.981,
+      "selesai": 54.011,
       "teks": "Ready Lengkap artinya semua barang di paket itu sudah ada.",
-      "sorot": "Ready Lengkap"
+      "sorot": "Ready Lengkap",
+      "narasiDari": "[friendly] Redi Lengkap artinya semua barang di paket itu sudah ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/013.mp3"
     },
     {
-      "mulai": 54.98,
-      "selesai": 58.43,
+      "mulai": 54.311,
+      "selesai": 57.781,
       "teks": "Belum Ready artinya masih ada barang yang ditunggu.",
-      "sorot": "Belum Ready"
+      "sorot": "Belum Ready",
+      "narasiDari": "[friendly] Belum redi artinya masih ada barang yang ditunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/014.mp3"
     },
     {
-      "mulai": 58.73,
-      "selesai": 62.51,
-      "teks": "Satu kartu adalah satu paket. Contohnya paket Salwa ini."
+      "mulai": 58.081,
+      "selesai": 62.021,
+      "teks": "Satu kartu adalah satu paket. Contohnya paket Salwa ini.",
+      "narasiDari": "[warmly] Satu kartu adalah satu paket. Contohnya paket Salwa ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/015.mp3"
     },
     {
-      "mulai": 62.81,
-      "selesai": 67.46,
-      "teks": "Di kartunya ada nomor kirim, isi paket, tujuan, ongkir, dan beratnya."
+      "mulai": 62.321,
+      "selesai": 67.571,
+      "teks": "Di kartunya ada nomor kirim, isi paket, tujuan, ongkir, dan beratnya.",
+      "narasiDari": "[friendly] Di kartunya ada nomor kirim, isi paket, tujuan, ongkir, dan beratnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/016.mp3"
     },
     {
-      "mulai": 67.76,
-      "selesai": 72.14,
-      "teks": "Label di sebelah namanya menunjukkan paket itu sudah sampai mana."
+      "mulai": 67.871,
+      "selesai": 71.681,
+      "teks": "Label di sebelah namanya menunjukkan paket itu sudah sampai mana.",
+      "narasiDari": "[friendly] Label di sebelah namanya menunjukkan paket itu sudah sampai mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/017.mp3"
     },
     {
-      "mulai": 72.44,
-      "selesai": 75.62,
+      "mulai": 71.981,
+      "selesai": 75.692,
       "teks": "Atur Ongkir artinya ongkirnya belum ditentukan.",
-      "sorot": "Atur Ongkir"
+      "sorot": "Atur Ongkir",
+      "narasiDari": "[friendly] Atur Ongkir artinya ongkirnya belum ditentukan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/018.mp3"
     },
     {
-      "mulai": 75.92,
-      "selesai": 81.17,
+      "mulai": 75.992,
+      "selesai": 81.552,
       "teks": "Menunggu Bayar Ongkir artinya tagihan ongkirnya sudah ada, tapi belum dibayar.",
-      "sorot": "Menunggu Bayar Ongkir"
+      "sorot": "Menunggu Bayar Ongkir",
+      "narasiDari": "[friendly] Menunggu Bayar Ongkir artinya tagihan ongkirnya sudah ada, tapi belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/019.mp3"
     },
     {
-      "mulai": 81.47,
-      "selesai": 86.72,
+      "mulai": 81.852,
+      "selesai": 87.562,
       "teks": "Siap Packing artinya ongkirnya sudah beres, tapi belum tentu dikirim hari ini.",
-      "sorot": "Siap Packing"
+      "sorot": "Siap Packing",
+      "narasiDari": "[friendly] Siap Packing artinya ongkirnya sudah beres, tapi belum tentu dikirim hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/020.mp3"
     },
     {
-      "mulai": 87.02,
-      "selesai": 91.6,
+      "mulai": 87.862,
+      "selesai": 92.172,
       "teks": "Kalau ada tulisan Piutang, paketnya boleh dikirim walau belum lunas.",
-      "sorot": "Piutang"
+      "sorot": "Piutang",
+      "narasiDari": "[friendly] Kalau ada tulisan Piutang, paketnya boleh dikirim walau belum lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/021.mp3"
     },
     {
-      "mulai": 91.9,
-      "selesai": 95.02,
+      "mulai": 92.472,
+      "selesai": 95.642,
       "teks": "Di bagian Belum Ready, labelnya Tunggu Barang.",
-      "sorot": "Tunggu Barang"
+      "sorot": "Tunggu Barang",
+      "narasiDari": "[friendly] Di bagian Belum redi, labelnya Tunggu Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/022.mp3"
     },
     {
-      "mulai": 96.07,
-      "selesai": 100.45,
+      "mulai": 96.092,
+      "selesai": 100.892,
       "teks": "Paketnya banyak? Ketik nama, nomor HP, nomor kirim, atau resinya.",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[cheerfully] Paketnya banyak? Ketik nama, nomor hapé, nomor kirim, atau resinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/023.mp3"
     },
     {
-      "mulai": 100.75,
-      "selesai": 104.0,
+      "mulai": 101.192,
+      "selesai": 104.232,
       "teks": "Mau mencari berdasarkan kondisinya? Klik Filter.",
       "sorot": "Filter",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[warmly] Mau mencari berdasarkan kondisinya? Klik Filter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/024.mp3"
     },
     {
-      "mulai": 104.3,
-      "selesai": 109.55,
+      "mulai": 104.532,
+      "selesai": 109.552,
       "teks": "Pilih Status, misalnya Siap Packing, untuk melihat yang ongkirnya sudah beres.",
       "sorot": "Siap Packing",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Pilih Status, misalnya Siap Packing, untuk melihat yang ongkirnya sudah beres. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/025.mp3"
     },
     {
-      "mulai": 109.85,
-      "selesai": 113.23,
+      "mulai": 109.852,
+      "selesai": 112.792,
       "teks": "Pilih Ekspedisi kalau mau melihat paket per kurir.",
-      "sorot": "Ekspedisi"
+      "sorot": "Ekspedisi",
+      "narasiDari": "[friendly] Pilih Ekspedisi kalau mau melihat paket per kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/026.mp3"
     },
     {
-      "mulai": 113.53,
-      "selesai": 116.71,
-      "teks": "Di tiap pilihan sudah tertulis jumlah paketnya."
+      "mulai": 113.092,
+      "selesai": 115.892,
+      "teks": "Di tiap pilihan sudah tertulis jumlah paketnya.",
+      "narasiDari": "[friendly] Di tiap pilihan sudah tertulis jumlah paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/027.mp3"
     },
     {
-      "mulai": 117.76,
-      "selesai": 120.21,
+      "mulai": 116.342,
+      "selesai": 119.012,
       "teks": "Sekarang klik Detail di paket Salwa.",
       "sorot": "Detail",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[cheerfully] Sekarang klik Detail di paket Salwa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/028.mp3"
     },
     {
-      "mulai": 120.51,
-      "selesai": 124.63,
-      "teks": "Paling atas ada status paket dan petunjuk langkah berikutnya."
+      "mulai": 119.312,
+      "selesai": 122.872,
+      "teks": "Paling atas ada status paket dan petunjuk langkah berikutnya.",
+      "narasiDari": "[friendly] Paling atas ada status paket dan petunjuk langkah berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/029.mp3"
     },
     {
-      "mulai": 124.93,
-      "selesai": 129.51,
-      "teks": "Di bawahnya ada alamat tujuan, isi paket, dan rincian pembayarannya."
+      "mulai": 123.172,
+      "selesai": 127.552,
+      "teks": "Di bawahnya ada alamat tujuan, isi paket, dan rincian pembayarannya.",
+      "narasiDari": "[friendly] Di bawahnya ada alamat tujuan, isi paket, dan rincian pembayarannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/030.mp3"
     },
     {
-      "mulai": 129.81,
-      "selesai": 133.73,
+      "mulai": 127.852,
+      "selesai": 132.132,
       "teks": "Lalu ada Foto Isi Paket. Boleh diisi, boleh juga dilewati.",
-      "sorot": "Foto Isi Paket"
+      "sorot": "Foto Isi Paket",
+      "narasiDari": "[friendly] Lalu ada Foto Isi Paket. Boleh diisi, boleh juga dilewati. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/031.mp3"
     },
     {
-      "mulai": 134.03,
-      "selesai": 138.28,
-      "teks": "Fotonya bisa dilihat Salwa, jadi isi paketnya jelas sejak awal."
+      "mulai": 132.432,
+      "selesai": 136.762,
+      "teks": "Fotonya bisa dilihat Salwa, jadi isi paketnya jelas sejak awal.",
+      "narasiDari": "[friendly] Fotonya bisa dilihat Salwa, jadi isi paketnya jelas sejak awal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/032.mp3"
     },
     {
-      "mulai": 138.58,
-      "selesai": 142.43,
-      "teks": "Di bawahnya ada ongkir, berat, ekspedisi, dan nomor resi."
+      "mulai": 137.062,
+      "selesai": 141.522,
+      "teks": "Di bawahnya ada ongkir, berat, ekspedisi, dan nomor resi.",
+      "narasiDari": "[warmly] Di bawahnya ada ongkir, berat, ekspedisi, dan nomor resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/033.mp3"
     },
     {
-      "mulai": 142.73,
-      "selesai": 147.71,
-      "teks": "Terakhir, bagian untuk mencetak label dan tombol untuk memproses paketnya."
+      "mulai": 141.822,
+      "selesai": 146.532,
+      "teks": "Terakhir, bagian untuk mencetak label dan tombol untuk memproses paketnya.",
+      "narasiDari": "[friendly] Terakhir, bagian untuk mencetak label dan tombol untuk memproses paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/034.mp3"
     },
     {
-      "mulai": 148.76,
-      "selesai": 152.01,
+      "mulai": 146.982,
+      "selesai": 150.232,
       "teks": "Paket Salwa belum punya ongkir. Klik Set Ongkir.",
       "sorot": "Set Ongkir",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[cheerfully] Paket Salwa belum punya ongkir. Klik Set Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/035.mp3"
     },
     {
-      "mulai": 152.31,
-      "selesai": 157.09,
+      "mulai": 150.532,
+      "selesai": 155.572,
       "teks": "Berat Kiriman sudah terisi otomatis. Tiga khimar ini totalnya 600 gram.",
-      "sorot": "Berat Kiriman"
+      "sorot": "Berat Kiriman",
+      "narasiDari": "[friendly] Berat Kiriman sudah terisi otomatis. Tiga khimar ini totalnya enam ratus gram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/036.mp3"
     },
     {
-      "mulai": 157.39,
-      "selesai": 161.44,
+      "mulai": 155.872,
+      "selesai": 161.222,
       "teks": "Klik Cek ongkir, lalu pilih kurirnya. Di sini J&T, Rp12.000.",
       "sorot": "Cek ongkir",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Klik Cek ongkir, lalu pilih kurirnya. Di sini je en te, dua belas ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/037.mp3"
     },
     {
-      "mulai": 161.74,
-      "selesai": 165.59,
-      "teks": "Tarifnya tidak muncul? Ongkirnya bisa Anda ketik sendiri."
+      "mulai": 161.522,
+      "selesai": 165.032,
+      "teks": "Tarifnya tidak muncul? Ongkirnya bisa Anda ketik sendiri.",
+      "narasiDari": "[friendly] Tarifnya tidak muncul? Ongkirnya bisa Anda ketik sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/038.mp3"
     },
     {
-      "mulai": 165.89,
-      "selesai": 170.34,
-      "teks": "Berikutnya, pilih siapa yang membayar ongkirnya. Ada tiga pilihan."
+      "mulai": 165.332,
+      "selesai": 169.532,
+      "teks": "Berikutnya, pilih siapa yang membayar ongkirnya. Ada tiga pilihan.",
+      "narasiDari": "[friendly] Berikutnya, pilih siapa yang membayar ongkirnya. Ada tiga pilihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/039.mp3"
     },
     {
-      "mulai": 170.64,
-      "selesai": 175.02,
+      "mulai": 169.832,
+      "selesai": 173.652,
       "teks": "Terbitkan Tagihan Ongkir, kalau Salwa membayar ongkirnya ke toko.",
-      "sorot": "Terbitkan Tagihan Ongkir"
+      "sorot": "Terbitkan Tagihan Ongkir",
+      "narasiDari": "[friendly] Terbitkan Tagihan Ongkir, kalau Salwa membayar ongkirnya ke toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/040.mp3"
     },
     {
-      "mulai": 175.32,
-      "selesai": 179.5,
+      "mulai": 173.952,
+      "selesai": 177.712,
       "teks": "Dibayarkan Pembeli, kalau Salwa membayar langsung ke kurirnya.",
-      "sorot": "Dibayarkan Pembeli"
+      "sorot": "Dibayarkan Pembeli",
+      "narasiDari": "[friendly] Dibayarkan Pembeli, kalau Salwa membayar langsung ke kurirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/041.mp3"
     },
     {
-      "mulai": 179.8,
-      "selesai": 183.58,
+      "mulai": 178.012,
+      "selesai": 181.942,
       "teks": "Gratis / Tanpa Tagihan, kalau ongkirnya ditanggung toko.",
-      "sorot": "Gratis / Tanpa Tagihan"
+      "sorot": "Gratis / Tanpa Tagihan",
+      "narasiDari": "[warmly] Gratis atau Tanpa Tagihan, kalau ongkirnya ditanggung toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/042.mp3"
     },
     {
-      "mulai": 183.88,
-      "selesai": 188.4,
+      "mulai": 182.242,
+      "selesai": 186.432,
       "teks": "Untuk yang gratis, isi biaya kurirnya supaya tercatat di Laba Rugi.",
-      "sorot": "Laba Rugi"
+      "sorot": "Laba Rugi",
+      "narasiDari": "[friendly] Untuk yang gratis, isi biaya kurirnya supaya tercatat di Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/043.mp3"
     },
     {
-      "mulai": 188.7,
-      "selesai": 193.95,
+      "mulai": 186.732,
+      "selesai": 192.272,
       "teks": "Kali ini pilih Terbitkan Tagihan Ongkir, lalu klik Simpan & Terbitkan Tagihan.",
       "sorot": "Simpan & Terbitkan Tagihan",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Kali ini pilih Terbitkan Tagihan Ongkir, lalu klik Simpan dan Terbitkan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/044.mp3"
     },
     {
-      "mulai": 194.25,
-      "selesai": 198.23,
+      "mulai": 192.572,
+      "selesai": 196.482,
       "teks": "Label paketnya sekarang berubah jadi Menunggu Bayar Ongkir.",
-      "sorot": "Menunggu Bayar Ongkir"
+      "sorot": "Menunggu Bayar Ongkir",
+      "narasiDari": "[friendly] Label paketnya sekarang berubah jadi Menunggu Bayar Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/045.mp3"
     },
     {
-      "mulai": 198.53,
-      "selesai": 201.51,
+      "mulai": 196.782,
+      "selesai": 199.772,
       "teks": "Kalau salah isi, perbaiki lewat Edit Ongkir.",
-      "sorot": "Edit Ongkir"
+      "sorot": "Edit Ongkir",
+      "narasiDari": "[friendly] Kalau salah isi, perbaiki lewat Edit Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/046.mp3"
     },
     {
-      "mulai": 202.56,
-      "selesai": 206.68,
+      "mulai": 200.222,
+      "selesai": 203.932,
       "teks": "Salwa sudah membayar ongkirnya? Klik Catat Pembayaran Ongkir.",
       "sorot": "Catat Pembayaran Ongkir",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[cheerfully] Salwa sudah membayar ongkirnya? Klik Catat Pembayaran Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/047.mp3"
     },
     {
-      "mulai": 206.98,
-      "selesai": 211.3,
+      "mulai": 204.232,
+      "selesai": 208.792,
       "teks": "Pilih cara bayarnya, cek nominalnya, lalu klik Catat Pembayaran.",
       "sorot": "Catat Pembayaran",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Pilih cara bayarnya, cek nominalnya, lalu klik Catat Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/048.mp3"
     },
     {
-      "mulai": 211.6,
-      "selesai": 215.25,
+      "mulai": 209.092,
+      "selesai": 212.712,
       "teks": "Ongkirnya lunas, dan label paketnya jadi Siap Packing.",
-      "sorot": "Siap Packing"
+      "sorot": "Siap Packing",
+      "narasiDari": "[friendly] Ongkirnya lunas, dan label paketnya jadi Siap Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/049.mp3"
     },
     {
-      "mulai": 215.55,
-      "selesai": 219.8,
+      "mulai": 213.012,
+      "selesai": 216.862,
       "teks": "Kalau Salwa mau bayar belakangan, ada tombol Kirim Tanpa Lunas.",
-      "sorot": "Kirim Tanpa Lunas"
+      "sorot": "Kirim Tanpa Lunas",
+      "narasiDari": "[friendly] Kalau Salwa mau bayar belakangan, ada tombol Kirim Tanpa Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/050.mp3"
     },
     {
-      "mulai": 220.1,
-      "selesai": 225.15,
+      "mulai": 217.162,
+      "selesai": 222.002,
       "teks": "Paketnya langsung Siap Packing, tapi tagihan ongkirnya tetap harus dibayar.",
-      "sorot": "Siap Packing"
+      "sorot": "Siap Packing",
+      "narasiDari": "[warmly] Paketnya langsung Siap Packing, tapi tagihan ongkirnya tetap harus dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/051.mp3"
     },
     {
-      "mulai": 225.45,
-      "selesai": 229.3,
-      "teks": "Pakai ini hanya untuk pelanggan yang memang Anda izinkan."
+      "mulai": 222.302,
+      "selesai": 225.852,
+      "teks": "Pakai ini hanya untuk pelanggan yang memang Anda izinkan.",
+      "narasiDari": "[friendly] Pakai ini hanya untuk pelanggan yang memang Anda izinkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/052.mp3"
     },
     {
-      "mulai": 230.35,
-      "selesai": 233.8,
-      "teks": "Salwa chat, paketnya minta dikirim ke rumah ibunya."
+      "mulai": 226.302,
+      "selesai": 229.642,
+      "teks": "Salwa chat, paketnya minta dikirim ke rumah ibunya.",
+      "narasiDari": "[cheerfully] Salwa chat, paketnya minta dikirim ke rumah ibunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/053.mp3"
     },
     {
-      "mulai": 234.1,
-      "selesai": 238.15,
-      "teks": "Selama paketnya belum dikirim, alamatnya masih bisa diganti."
+      "mulai": 229.942,
+      "selesai": 233.532,
+      "teks": "Selama paketnya belum dikirim, alamatnya masih bisa diganti.",
+      "narasiDari": "[friendly] Selama paketnya belum dikirim, alamatnya masih bisa diganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/054.mp3"
     },
     {
-      "mulai": 238.45,
-      "selesai": 241.63,
+      "mulai": 233.832,
+      "selesai": 236.892,
       "teks": "Di bagian Tujuan Pengiriman, klik Ganti Alamat.",
       "sorot": "Ganti Alamat",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Di bagian Tujuan Pengiriman, klik Ganti Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/055.mp3"
     },
     {
-      "mulai": 241.93,
-      "selesai": 246.18,
+      "mulai": 237.192,
+      "selesai": 241.172,
       "teks": "Pilih alamat yang tersimpan, atau tempel alamat baru dari chat.",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Pilih alamat yang tersimpan, atau tempel alamat baru dari chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/056.mp3"
     },
     {
-      "mulai": 246.48,
-      "selesai": 251.0,
-      "teks": "Ongkirnya dihitung ulang. Di sini naik dari Rp12.000 jadi Rp18.000."
+      "mulai": 241.472,
+      "selesai": 247.292,
+      "teks": "Ongkirnya dihitung ulang. Di sini naik dari Rp12.000 jadi Rp18.000.",
+      "narasiDari": "[friendly] Ongkirnya dihitung ulang. Di sini naik dari dua belas ribu rupiah jadi delapan belas ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/057.mp3"
     },
     {
-      "mulai": 251.3,
-      "selesai": 256.02,
-      "teks": "Selisih Rp6.000 otomatis ditagihkan, dan paketnya tetap boleh dikirim."
+      "mulai": 247.592,
+      "selesai": 252.622,
+      "teks": "Selisih Rp6.000 otomatis ditagihkan, dan paketnya tetap boleh dikirim.",
+      "narasiDari": "[friendly] Selisih enam ribu rupiah otomatis ditagihkan, dan paketnya tetap boleh dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/058.mp3"
     },
     {
-      "mulai": 256.32,
-      "selesai": 260.17,
-      "teks": "Kalau ongkirnya turun, kelebihannya masuk ke saldo Salwa."
+      "mulai": 252.922,
+      "selesai": 256.422,
+      "teks": "Kalau ongkirnya turun, kelebihannya masuk ke saldo Salwa.",
+      "narasiDari": "[friendly] Kalau ongkirnya turun, kelebihannya masuk ke saldo Salwa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/059.mp3"
     },
     {
-      "mulai": 260.47,
-      "selesai": 263.12,
+      "mulai": 256.722,
+      "selesai": 259.702,
       "teks": "Isi alasannya, lalu klik Simpan Alamat.",
       "sorot": "Simpan Alamat",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[warmly] Isi alasannya, lalu klik Simpan Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/060.mp3"
     },
     {
-      "mulai": 263.42,
-      "selesai": 268.2,
-      "teks": "Kalau labelnya sudah dicetak, cetak ulang supaya alamatnya tidak salah."
+      "mulai": 260.002,
+      "selesai": 264.362,
+      "teks": "Kalau labelnya sudah dicetak, cetak ulang supaya alamatnya tidak salah.",
+      "narasiDari": "[friendly] Kalau labelnya sudah dicetak, cetak ulang supaya alamatnya tidak salah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/061.mp3"
     },
     {
-      "mulai": 269.25,
-      "selesai": 272.77,
-      "teks": "Salwa chat lagi. Khimar yang Black mau dititip dulu."
+      "mulai": 264.812,
+      "selesai": 268.272,
+      "teks": "Salwa chat lagi. Khimar yang Black mau dititip dulu.",
+      "narasiDari": "[cheerfully] Salwa chat lagi. Khimar yang Black mau dititip dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/062.mp3"
     },
     {
-      "mulai": 273.07,
-      "selesai": 275.59,
+      "mulai": 268.572,
+      "selesai": 271.432,
       "teks": "Di bagian Isi Paket, klik Revisi Isi.",
       "sorot": "Revisi Isi",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Di bagian Isi Paket, klik Revisi Isi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/063.mp3"
     },
     {
-      "mulai": 275.89,
-      "selesai": 280.01,
+      "mulai": 271.732,
+      "selesai": 276.182,
       "teks": "Kurangi Black dari 1 jadi 0. Barangnya kembali ke Keep Salwa.",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Kurangi Black dari satu jadi nol. Barangnya kembali ke kip Salwa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/064.mp3"
     },
     {
-      "mulai": 280.31,
-      "selesai": 284.56,
+      "mulai": 276.482,
+      "selesai": 279.912,
       "teks": "Mau menambah barang? Pilih dari pesanan Salwa yang ada di Keep.",
-      "sorot": "Keep"
+      "sorot": "Keep",
+      "narasiDari": "[friendly] Mau menambah barang? Pilih dari pesanan Salwa yang ada di kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/065.mp3"
     },
     {
-      "mulai": 284.86,
-      "selesai": 289.71,
+      "mulai": 280.212,
+      "selesai": 285.392,
       "teks": "Kalau sudah pas, klik Simpan Revisi. Salwa otomatis dapat pemberitahuan.",
       "sorot": "Simpan Revisi",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Kalau sudah pas, klik Simpan Revisi. Salwa otomatis dapat pemberitahuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/066.mp3"
     },
     {
-      "mulai": 290.01,
-      "selesai": 294.33,
-      "teks": "Beratnya turun jadi 400 gram, tapi ongkirnya tidak ikut berubah."
+      "mulai": 285.692,
+      "selesai": 290.332,
+      "teks": "Beratnya turun jadi 400 gram, tapi ongkirnya tidak ikut berubah.",
+      "narasiDari": "[friendly] Beratnya turun jadi empat ratus gram, tapi ongkirnya tidak ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/067.mp3"
     },
     {
-      "mulai": 294.63,
-      "selesai": 299.55,
+      "mulai": 290.632,
+      "selesai": 295.132,
       "teks": "Kalau perlu dihitung lagi, klik Hitung Ulang Ongkir, lalu cek selisihnya.",
-      "sorot": "Hitung Ulang Ongkir"
+      "sorot": "Hitung Ulang Ongkir",
+      "narasiDari": "[friendly] Kalau perlu dihitung lagi, klik Hitung Ulang Ongkir, lalu cek selisihnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/068.mp3"
     },
     {
-      "mulai": 300.6,
-      "selesai": 304.65,
-      "teks": "Sekarang paket Intan. Ada dua paket, padahal alamatnya sama."
+      "mulai": 295.582,
+      "selesai": 300.372,
+      "teks": "Sekarang paket Intan. Ada dua paket, padahal alamatnya sama.",
+      "narasiDari": "[cheerfully] Sekarang paket Intan. Ada dua paket, padahal alamatnya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/069.mp3"
     },
     {
-      "mulai": 304.95,
-      "selesai": 308.0,
-      "teks": "Digabung saja, supaya ongkirnya cukup sekali."
+      "mulai": 300.672,
+      "selesai": 303.672,
+      "teks": "Digabung saja, supaya ongkirnya cukup sekali.",
+      "narasiDari": "[friendly] Digabung saja, supaya ongkirnya cukup sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/070.mp3"
     },
     {
-      "mulai": 308.3,
-      "selesai": 311.82,
+      "mulai": 303.972,
+      "selesai": 307.512,
       "teks": "Centang kedua paketnya, lalu klik Gabungkan Kiriman.",
       "sorot": "Gabungkan Kiriman",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Centang kedua paketnya, lalu klik Gabungkan Kiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/071.mp3"
     },
     {
-      "mulai": 312.12,
-      "selesai": 315.44,
+      "mulai": 307.812,
+      "selesai": 311.282,
       "teks": "Pilih alamatnya, lalu cek berat dan ekspedisinya.",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Pilih alamatnya, lalu cek berat dan ekspedisinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/072.mp3"
     },
     {
-      "mulai": 315.74,
-      "selesai": 320.46,
-      "teks": "Tadinya dua kali Rp12.000. Setelah digabung, ongkirnya cukup Rp12.000."
+      "mulai": 311.582,
+      "selesai": 317.602,
+      "teks": "Tadinya dua kali Rp12.000. Setelah digabung, ongkirnya cukup Rp12.000.",
+      "narasiDari": "[friendly] Tadinya dua kali dua belas ribu rupiah. Setelah digabung, ongkirnya cukup dua belas ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/073.mp3"
     },
     {
-      "mulai": 320.76,
-      "selesai": 325.14,
+      "mulai": 317.902,
+      "selesai": 322.502,
       "teks": "Kelebihan Rp12.000 masuk ke saldo Intan. Centang tanda setujunya.",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Kelebihan dua belas ribu rupiah masuk ke saldo Intan. Centang tanda setujunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/074.mp3"
     },
     {
-      "mulai": 325.44,
-      "selesai": 330.96,
-      "teks": "Kalau ongkir gabungannya lebih mahal, kekurangannya dibuatkan tagihan ongkir baru."
+      "mulai": 322.802,
+      "selesai": 327.622,
+      "teks": "Kalau ongkir gabungannya lebih mahal, kekurangannya dibuatkan tagihan ongkir baru.",
+      "narasiDari": "[friendly] Kalau ongkir gabungannya lebih mahal, kekurangannya dibuatkan tagihan ongkir baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/075.mp3"
     },
     {
-      "mulai": 331.26,
-      "selesai": 335.31,
+      "mulai": 327.922,
+      "selesai": 331.932,
       "teks": "Intan minta dikirim tanggal 28. Tulis di Catatan pengiriman.",
       "sorot": "Catatan pengiriman",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Intan minta dikirim tanggal dua puluh delapan. Tulis di Catatan pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/076.mp3"
     },
     {
-      "mulai": 335.61,
-      "selesai": 338.46,
+      "mulai": 332.232,
+      "selesai": 335.432,
       "teks": "Kalau sudah pas, klik Gabungkan 2 Kiriman.",
       "sorot": "Gabungkan 2 Kiriman",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Kalau sudah pas, klik Gabungkan dua Kiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/077.mp3"
     },
     {
-      "mulai": 338.76,
-      "selesai": 342.48,
-      "teks": "Dua paket tadi jadi satu paket dengan nomor kirim baru."
+      "mulai": 335.732,
+      "selesai": 339.022,
+      "teks": "Dua paket tadi jadi satu paket dengan nomor kirim baru.",
+      "narasiDari": "[warmly] Dua paket tadi jadi satu paket dengan nomor kirim baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/078.mp3"
     },
     {
-      "mulai": 342.78,
-      "selesai": 347.16,
-      "teks": "Paket yang sudah digabung tidak bisa dipisah lagi, jadi cek dulu."
+      "mulai": 339.322,
+      "selesai": 343.672,
+      "teks": "Paket yang sudah digabung tidak bisa dipisah lagi, jadi cek dulu.",
+      "narasiDari": "[friendly] Paket yang sudah digabung tidak bisa dipisah lagi, jadi cek dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/079.mp3"
     },
     {
-      "mulai": 347.46,
-      "selesai": 351.84,
-      "teks": "Yang bisa digabung hanya paket satu pelanggan yang belum dikirim."
+      "mulai": 343.972,
+      "selesai": 347.562,
+      "teks": "Yang bisa digabung hanya paket satu pelanggan yang belum dikirim.",
+      "narasiDari": "[friendly] Yang bisa digabung hanya paket satu pelanggan yang belum dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/080.mp3"
     },
     {
-      "mulai": 352.14,
-      "selesai": 355.32,
+      "mulai": 347.862,
+      "selesai": 350.763,
       "teks": "Catatannya bisa dilihat lagi di Riwayat Gabung.",
-      "sorot": "Riwayat Gabung"
+      "sorot": "Riwayat Gabung",
+      "narasiDari": "[friendly] Catatannya bisa dilihat lagi di Riwayat Gabung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/081.mp3"
     },
     {
-      "mulai": 356.37,
-      "selesai": 360.75,
+      "mulai": 351.213,
+      "selesai": 355.363,
       "teks": "Label Siap Packing belum tentu artinya paketnya dikirim sekarang.",
-      "sorot": "Siap Packing"
+      "sorot": "Siap Packing",
+      "narasiDari": "[cheerfully] Label Siap Packing belum tentu artinya paketnya dikirim sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/082.mp3"
     },
     {
-      "mulai": 361.05,
-      "selesai": 364.3,
-      "teks": "Kadang pelanggan minta dikirim tanggal tertentu."
+      "mulai": 355.663,
+      "selesai": 358.523,
+      "teks": "Kadang pelanggan minta dikirim tanggal tertentu.",
+      "narasiDari": "[friendly] Kadang pelanggan minta dikirim tanggal tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/083.mp3"
     },
     {
-      "mulai": 364.6,
-      "selesai": 369.32,
-      "teks": "Ada juga yang mau menunggu barang lain ready, supaya dikirim sekalian."
+      "mulai": 358.823,
+      "selesai": 362.783,
+      "teks": "Ada juga yang mau menunggu barang lain ready, supaya dikirim sekalian.",
+      "narasiDari": "[friendly] Ada juga yang mau menunggu barang lain redi, supaya dikirim sekalian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/084.mp3"
     },
     {
-      "mulai": 369.62,
-      "selesai": 373.34,
-      "teks": "Jadi sebelum dikemas, paketnya dipilah dulu di Dikemas.",
-      "sorot": "Dikemas"
+      "mulai": 363.083,
+      "selesai": 367.163,
+      "teks": "Jadi sebelum dikemas, pilah dulu paketnya di bagian Dikemas.",
+      "sorot": "Dikemas",
+      "narasiDari": "[friendly] Jadi sebelum dikemas, pilah dulu paketnya di bagian Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/085.mp3"
     },
     {
-      "mulai": 373.64,
-      "selesai": 377.96,
+      "mulai": 367.463,
+      "selesai": 371.873,
       "teks": "Buka Detail, lalu baca Catatan. Cek juga chat dari pelanggannya.",
       "sorot": "Catatan",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Buka Detail, lalu baca Catatan. Cek juga chat dari pelanggannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/086.mp3"
     },
     {
-      "mulai": 378.26,
-      "selesai": 381.51,
+      "mulai": 372.173,
+      "selesai": 376.283,
       "teks": "Di paket Intan ada Catatan, kirimnya tanggal 28.",
-      "sorot": "Catatan"
+      "sorot": "Catatan",
+      "narasiDari": "[warmly] Di paket Intan ada Catatan, kirimnya tanggal dua puluh delapan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/087.mp3"
     },
     {
-      "mulai": 381.81,
-      "selesai": 384.93,
+      "mulai": 376.583,
+      "selesai": 379.793,
       "teks": "Berarti paket Intan dibiarkan dulu di Dikemas.",
-      "sorot": "Dikemas"
+      "sorot": "Dikemas",
+      "narasiDari": "[friendly] Berarti paket Intan dibiarkan dulu di Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/088.mp3"
     },
     {
-      "mulai": 385.23,
-      "selesai": 389.48,
-      "teks": "Paket Salwa tidak menunggu apa-apa, jadi bisa dikirim hari ini."
+      "mulai": 380.093,
+      "selesai": 384.053,
+      "teks": "Paket Salwa tidak menunggu apa-apa, jadi bisa dikirim hari ini.",
+      "narasiDari": "[friendly] Paket Salwa tidak menunggu apa-apa, jadi bisa dikirim hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/089.mp3"
     },
     {
-      "mulai": 389.78,
-      "selesai": 393.1,
+      "mulai": 384.353,
+      "selesai": 388.023,
       "teks": "Centang paket Salwa, lalu klik Tandai Siap Kirim.",
       "sorot": "Tandai Siap Kirim",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Centang paket Salwa, lalu klik Tandai Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/090.mp3"
     },
     {
-      "mulai": 393.4,
-      "selesai": 398.18,
-      "teks": "Kalau banyak yang mau dikirim, centang semuanya, lalu tandai sekaligus."
+      "mulai": 388.323,
+      "selesai": 392.893,
+      "teks": "Kalau banyak yang mau dikirim, centang semuanya, lalu tandai sekaligus.",
+      "narasiDari": "[friendly] Kalau banyak yang mau dikirim, centang semuanya, lalu tandai sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/091.mp3"
     },
     {
-      "mulai": 398.48,
-      "selesai": 403.46,
-      "teks": "Yang bisa ditandai hanya paket yang barangnya lengkap dan ongkirnya beres."
+      "mulai": 393.193,
+      "selesai": 397.423,
+      "teks": "Yang bisa ditandai hanya paket yang barangnya lengkap dan ongkirnya beres.",
+      "narasiDari": "[friendly] Yang bisa ditandai hanya paket yang barangnya lengkap dan ongkirnya beres. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/092.mp3"
     },
     {
-      "mulai": 403.76,
-      "selesai": 407.41,
+      "mulai": 397.723,
+      "selesai": 401.223,
       "teks": "Sekarang yang dikemas hari ini cukup lihat Siap Kirim.",
-      "sorot": "Siap Kirim"
+      "sorot": "Siap Kirim",
+      "narasiDari": "[friendly] Sekarang yang dikemas hari ini cukup lihat Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/093.mp3"
     },
     {
-      "mulai": 408.46,
-      "selesai": 411.84,
+      "mulai": 401.673,
+      "selesai": 405.113,
       "teks": "Buka Siap Kirim. Paket Salwa sudah pindah ke sini.",
       "sorot": "Siap Kirim",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[cheerfully] Buka Siap Kirim. Paket Salwa sudah pindah ke sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/094.mp3"
     },
     {
-      "mulai": 412.14,
-      "selesai": 415.72,
-      "teks": "Paket Intan tidak ada, jadi tidak akan ikut terkirim."
+      "mulai": 405.413,
+      "selesai": 408.973,
+      "teks": "Paket Intan tidak ada, jadi tidak akan ikut terkirim.",
+      "narasiDari": "[friendly] Paket Intan tidak ada, jadi tidak akan ikut terkirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/095.mp3"
     },
     {
-      "mulai": 416.02,
-      "selesai": 419.54,
+      "mulai": 409.273,
+      "selesai": 413.093,
       "teks": "Patokan tim gudang adalah Siap Kirim, bukan Dikemas.",
-      "sorot": "Siap Kirim"
+      "sorot": "Siap Kirim",
+      "narasiDari": "[warmly] Patokan tim gudang adalah Siap Kirim, bukan Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/096.mp3"
     },
     {
-      "mulai": 419.84,
-      "selesai": 423.36,
+      "mulai": 413.393,
+      "selesai": 416.423,
       "teks": "Mau mengambil barangnya dari rak? Klik Rekap Produk.",
       "sorot": "Rekap Produk",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Mau mengambil barangnya dari rak? Klik Rekap Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/097.mp3"
     },
     {
-      "mulai": 423.66,
-      "selesai": 428.31,
+      "mulai": 416.723,
+      "selesai": 420.763,
       "teks": "Isinya jumlah barang yang harus diambil untuk semua paket Siap Kirim.",
-      "sorot": "Siap Kirim"
+      "sorot": "Siap Kirim",
+      "narasiDari": "[friendly] Isinya jumlah barang yang harus diambil untuk semua paket Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/098.mp3"
     },
     {
-      "mulai": 428.61,
-      "selesai": 433.06,
+      "mulai": 421.063,
+      "selesai": 424.693,
       "teks": "Centang barang yang sudah diambil, supaya tidak ada yang terlewat.",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Centang barang yang sudah diambil, supaya tidak ada yang terlewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/099.mp3"
     },
     {
-      "mulai": 433.36,
-      "selesai": 437.74,
-      "teks": "Daftarnya bisa disalin ke WhatsApp atau dicetak untuk tim gudang."
+      "mulai": 424.993,
+      "selesai": 428.793,
+      "teks": "Daftarnya bisa disalin ke WhatsApp atau dicetak untuk tim gudang.",
+      "narasiDari": "[friendly] Daftarnya bisa disalin ke WhatsApp atau dicetak untuk tim gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/100.mp3"
     },
     {
-      "mulai": 438.04,
-      "selesai": 442.96,
+      "mulai": 429.093,
+      "selesai": 433.953,
       "teks": "Ada paket yang belum jadi dikirim? Buka Detail, klik Batalkan Siap Kirim.",
-      "sorot": "Batalkan Siap Kirim"
+      "sorot": "Batalkan Siap Kirim",
+      "narasiDari": "[friendly] Ada paket yang belum jadi dikirim? Buka Detail, klik Batalkan Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/101.mp3"
     },
     {
-      "mulai": 443.26,
-      "selesai": 446.71,
-      "teks": "Paketnya kembali ke Dikemas, dan isinya tetap sama.",
-      "sorot": "Dikemas"
+      "mulai": 434.253,
+      "selesai": 438.093,
+      "teks": "Paketnya kembali ke bagian Dikemas, dan isinya tetap sama.",
+      "sorot": "Dikemas",
+      "narasiDari": "[friendly] Paketnya kembali ke bagian Dikemas, dan isinya tetap sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/102.mp3"
     },
     {
-      "mulai": 447.76,
-      "selesai": 450.61,
-      "teks": "Barangnya sudah diambil, sekarang dikemas."
+      "mulai": 438.543,
+      "selesai": 441.403,
+      "teks": "Barangnya sudah diambil, sekarang dikemas.",
+      "narasiDari": "[cheerfully] Barangnya sudah diambil, sekarang dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/103.mp3"
     },
     {
-      "mulai": 450.91,
-      "selesai": 454.43,
+      "mulai": 441.703,
+      "selesai": 445.053,
       "teks": "Barang Anda sudah pakai label QR? Klik Scan Packing.",
       "sorot": "Scan Packing",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Barang Anda sudah pakai label ki-er? Klik Scan Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/104.mp3"
     },
     {
-      "mulai": 454.73,
-      "selesai": 459.31,
+      "mulai": 445.353,
+      "selesai": 449.903,
       "teks": "Arahkan kamera ke label barangnya. Satu kali scan dihitung satu pcs.",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[warmly] Arahkan kamera ke label barangnya. Satu kali scan dihitung satu pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/105.mp3"
     },
     {
-      "mulai": 459.61,
-      "selesai": 463.46,
-      "teks": "Hitungannya naik dari 0 sampai 2, sesuai isi paket Salwa."
+      "mulai": 450.203,
+      "selesai": 454.453,
+      "teks": "Hitungannya naik dari 0 sampai 2, sesuai isi paket Salwa.",
+      "narasiDari": "[friendly] Hitungannya naik dari nol sampai dua, sesuai isi paket Salwa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/106.mp3"
     },
     {
-      "mulai": 463.76,
-      "selesai": 467.68,
-      "teks": "Kalau barangnya salah, muncul tulisan Bukan isi paket ini."
+      "mulai": 454.753,
+      "selesai": 458.743,
+      "teks": "Kalau barangnya salah, muncul tulisan Bukan isi paket ini.",
+      "narasiDari": "[friendly] Kalau barangnya salah, muncul tulisan Bukan isi paket ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/107.mp3"
     },
     {
-      "mulai": 467.98,
-      "selesai": 472.03,
-      "teks": "Kalau sudah lengkap, di kartu paketnya muncul tanda Packing."
+      "mulai": 459.043,
+      "selesai": 462.573,
+      "teks": "Kalau sudah lengkap, di kartu paketnya muncul tanda Packing.",
+      "narasiDari": "[friendly] Kalau sudah lengkap, di kartu paketnya muncul tanda Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/108.mp3"
     },
     {
-      "mulai": 472.33,
-      "selesai": 476.78,
-      "teks": "Belum pakai label QR? Cocokkan sendiri barangnya dengan isi paket."
+      "mulai": 462.873,
+      "selesai": 466.733,
+      "teks": "Belum pakai label QR? Cocokkan sendiri barangnya dengan isi paket.",
+      "narasiDari": "[friendly] Belum pakai label ki-er? Cocokkan sendiri barangnya dengan isi paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/109.mp3"
     },
     {
-      "mulai": 477.08,
-      "selesai": 482.0,
+      "mulai": 467.033,
+      "selesai": 471.983,
       "teks": "Scan juga bisa dari Dikemas, tapi paketnya otomatis pindah ke Siap Kirim.",
-      "sorot": "Dikemas"
+      "sorot": "Dikemas",
+      "narasiDari": "[friendly] Scan juga bisa dari Dikemas, tapi paketnya otomatis pindah ke Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/110.mp3"
     },
     {
-      "mulai": 482.3,
-      "selesai": 485.55,
-      "teks": "Makanya, pilah dulu paketnya sebelum mulai scan."
+      "mulai": 472.283,
+      "selesai": 475.913,
+      "teks": "Makanya, pilah dulu paketnya sebelum mulai scan.",
+      "narasiDari": "[friendly] Makanya, pilah dulu paketnya sebelum mulai scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/111.mp3"
     },
     {
-      "mulai": 486.6,
-      "selesai": 489.92,
-      "teks": "Paketnya sudah dikemas, sekarang cetak alamatnya."
+      "mulai": 476.363,
+      "selesai": 479.643,
+      "teks": "Paketnya sudah dikemas, sekarang cetak alamatnya.",
+      "narasiDari": "[cheerfully] Paketnya sudah dikemas, sekarang cetak alamatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/112.mp3"
     },
     {
-      "mulai": 490.22,
-      "selesai": 494.87,
+      "mulai": 479.943,
+      "selesai": 485.323,
       "teks": "Buka Detail, lalu klik Cetak Alamat. Ukurannya 10 kali 10 sentimeter.",
       "sorot": "Cetak Alamat",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Buka Detail, lalu klik Cetak Alamat. Ukurannya sepuluh kali sepuluh sentimeter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/113.mp3"
     },
     {
-      "mulai": 495.17,
-      "selesai": 499.15,
+      "mulai": 485.623,
+      "selesai": 490.083,
       "teks": "Tempel di paketnya. Di kartunya muncul tanda Label Dicetak.",
-      "sorot": "Label Dicetak"
+      "sorot": "Label Dicetak",
+      "narasiDari": "[warmly] Tempel di paketnya. Di kartunya muncul tanda Label Dicetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/114.mp3"
     },
     {
-      "mulai": 499.45,
-      "selesai": 503.03,
+      "mulai": 490.383,
+      "selesai": 493.763,
       "teks": "Kalau perlu daftar isi paket, klik Cetak Surat Jalan.",
-      "sorot": "Cetak Surat Jalan"
+      "sorot": "Cetak Surat Jalan",
+      "narasiDari": "[friendly] Kalau perlu daftar isi paket, klik Cetak Surat Jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/115.mp3"
     },
     {
-      "mulai": 503.33,
-      "selesai": 507.45,
-      "teks": "Sebelum mencetak, pilih kertas A5 atau struk thermal 80 mili."
+      "mulai": 494.063,
+      "selesai": 498.593,
+      "teks": "Sebelum mencetak, pilih kertas A5 atau struk thermal 80 mili.",
+      "narasiDari": "[friendly] Sebelum mencetak, pilih kertas A lima atau struk thermal delapan puluh mili. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/116.mp3"
     },
     {
-      "mulai": 507.75,
-      "selesai": 511.8,
-      "teks": "Surat jalannya juga bisa dikirim sebagai PDF lewat WhatsApp."
+      "mulai": 498.893,
+      "selesai": 502.693,
+      "teks": "Surat jalannya juga bisa dikirim sebagai PDF lewat WhatsApp.",
+      "narasiDari": "[friendly] Surat jalannya juga bisa dikirim sebagai pe de ef lewat WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/117.mp3"
     },
     {
-      "mulai": 512.1,
-      "selesai": 517.02,
+      "mulai": 502.993,
+      "selesai": 507.633,
       "teks": "Mau cetak banyak sekaligus? Kembali ke Siap Kirim, lalu centang paketnya.",
       "sorot": "Siap Kirim",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Mau cetak banyak sekaligus? Kembali ke Siap Kirim, lalu centang paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/118.mp3"
     },
     {
-      "mulai": 517.32,
-      "selesai": 521.9,
+      "mulai": 507.933,
+      "selesai": 512.233,
       "teks": "Di bawah muncul tombol Cetak Label Alamat, lengkap dengan jumlahnya.",
-      "sorot": "Cetak Label Alamat"
+      "sorot": "Cetak Label Alamat",
+      "narasiDari": "[friendly] Di bawah muncul tombol Cetak Label Alamat, lengkap dengan jumlahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/119.mp3"
     },
     {
-      "mulai": 522.95,
-      "selesai": 527.67,
-      "teks": "Paket sudah dikemas dan alamatnya sudah ditempel? Baru tandai dikirim."
+      "mulai": 512.683,
+      "selesai": 517.023,
+      "teks": "Paket sudah dikemas dan alamatnya sudah ditempel? Baru tandai dikirim.",
+      "narasiDari": "[cheerfully] Paket sudah dikemas dan alamatnya sudah ditempel? Baru tandai dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/120.mp3"
     },
     {
-      "mulai": 527.97,
-      "selesai": 532.35,
+      "mulai": 517.323,
+      "selesai": 521.193,
       "teks": "Di Siap Kirim, centang semua paket yang sudah ditempel alamatnya.",
       "sorot": "Siap Kirim",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Di Siap Kirim, centang semua paket yang sudah ditempel alamatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/121.mp3"
     },
     {
-      "mulai": 532.65,
-      "selesai": 537.83,
+      "mulai": 521.493,
+      "selesai": 527.083,
       "teks": "Klik Tandai Sedang Dikirim, baca keterangannya, lalu klik Ya, Tandai Dikirim.",
       "sorot": "Tandai Sedang Dikirim",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Klik Tandai Sedang Dikirim, baca keterangannya, lalu klik Ya, Tandai Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/122.mp3"
     },
     {
-      "mulai": 538.13,
-      "selesai": 542.25,
-      "teks": "Nomor resinya tidak harus ada sekarang. Isinya bisa menyusul."
+      "mulai": 527.383,
+      "selesai": 531.403,
+      "teks": "Nomor resinya tidak harus ada sekarang. Bisa diisi belakangan.",
+      "narasiDari": "[warmly] Nomor resinya tidak harus ada sekarang. Bisa diisi belakangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/123.mp3"
     },
     {
-      "mulai": 542.55,
-      "selesai": 547.8,
+      "mulai": 531.703,
+      "selesai": 536.373,
       "teks": "Paketnya pindah ke Sedang Dikirim, dan pelanggan otomatis dapat pemberitahuan.",
-      "sorot": "Sedang Dikirim"
-    },
-    {
-      "mulai": 548.1,
-      "selesai": 552.62,
-      "teks": "Jadi yang masih ada di Siap Kirim berarti belum selesai dikerjakan.",
-      "sorot": "Siap Kirim"
-    },
-    {
-      "mulai": 553.67,
-      "selesai": 557.39,
-      "teks": "Resinya sudah keluar? Isinya di halaman Sedang Dikirim.",
       "sorot": "Sedang Dikirim",
-      "klik": true
+      "narasiDari": "[friendly] Paketnya pindah ke Sedang Dikirim, dan pelanggan otomatis dapat pemberitahuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/124.mp3"
     },
     {
-      "mulai": 557.69,
-      "selesai": 561.94,
+      "mulai": 536.673,
+      "selesai": 541.193,
+      "teks": "Jadi yang masih ada di Siap Kirim berarti belum selesai dikerjakan.",
+      "sorot": "Siap Kirim",
+      "narasiDari": "[friendly] Jadi yang masih ada di Siap Kirim berarti belum selesai dikerjakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/125.mp3"
+    },
+    {
+      "mulai": 541.643,
+      "selesai": 544.873,
+      "teks": "Resinya sudah keluar? Isi di halaman Sedang Dikirim.",
+      "sorot": "Sedang Dikirim",
+      "klik": true,
+      "narasiDari": "[cheerfully] Resinya sudah keluar? Isi di halaman Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/126.mp3"
+    },
+    {
+      "mulai": 545.173,
+      "selesai": 549.513,
       "teks": "Untuk satu paket, buka Detail, lalu klik Input Resi (Menyusul).",
-      "sorot": "Input Resi (Menyusul)"
+      "sorot": "Input Resi (Menyusul)",
+      "narasiDari": "[friendly] Untuk satu paket, buka Detail, lalu klik Input Resi Menyusul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/127.mp3"
     },
     {
-      "mulai": 562.24,
-      "selesai": 566.22,
+      "mulai": 549.813,
+      "selesai": 554.033,
       "teks": "Untuk beberapa paket, centang paketnya, lalu klik Isi Resi.",
       "sorot": "Isi Resi",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Untuk beberapa paket, centang paketnya, lalu klik Isi Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/128.mp3"
     },
     {
-      "mulai": 566.52,
-      "selesai": 571.24,
+      "mulai": 554.333,
+      "selesai": 559.033,
       "teks": "Tempel resinya, tekan Enter untuk pindah baris, lalu klik Simpan Resi.",
       "sorot": "Simpan Resi",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Tempel resinya, tekan Enter untuk pindah baris, lalu klik Simpan Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/129.mp3"
     },
     {
-      "mulai": 571.54,
-      "selesai": 575.79,
-      "teks": "Kalau paketnya puluhan, masukkan resinya sekaligus lewat Excel."
+      "mulai": 559.333,
+      "selesai": 563.063,
+      "teks": "Kalau paketnya puluhan, masukkan resinya sekaligus lewat Excel.",
+      "narasiDari": "[friendly] Kalau paketnya puluhan, masukkan resinya sekaligus lewat Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/130.mp3"
     },
     {
-      "mulai": 576.09,
-      "selesai": 579.74,
+      "mulai": 563.363,
+      "selesai": 567.223,
       "teks": "Klik Ekspor Excel. Isinya paket yang belum punya resi.",
       "sorot": "Ekspor Excel",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Klik Ekspor Excel. Isinya paket yang belum punya resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/131.mp3"
     },
     {
-      "mulai": 580.04,
-      "selesai": 583.29,
+      "mulai": 567.523,
+      "selesai": 571.503,
       "teks": "Buka filenya, isi kolom Nomor Resi, lalu simpan.",
-      "sorot": "Nomor Resi"
+      "sorot": "Nomor Resi",
+      "narasiDari": "[warmly] Buka filenya, isi kolom Nomor Resi, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/132.mp3"
     },
     {
-      "mulai": 583.59,
-      "selesai": 587.97,
+      "mulai": 571.803,
+      "selesai": 576.293,
       "teks": "Kembali ke Sedang Dikirim, klik Impor Resi, lalu pilih file tadi.",
       "sorot": "Impor Resi",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Kembali ke Sedang Dikirim, klik Impor Resi, lalu pilih file tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/133.mp3"
     },
     {
-      "mulai": 588.27,
-      "selesai": 592.52,
+      "mulai": 576.593,
+      "selesai": 581.063,
       "teks": "Semua resinya langsung terisi. Cek dulu, lalu klik Simpan Resi.",
       "sorot": "Simpan Resi",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Semua resinya langsung terisi. Cek dulu, lalu klik Simpan Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/134.mp3"
     },
     {
-      "mulai": 592.82,
-      "selesai": 597.07,
+      "mulai": 581.363,
+      "selesai": 585.423,
       "teks": "Setelah itu, klik Kabari. Pesan resinya sudah siap di WhatsApp.",
       "sorot": "Kabari",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Setelah itu, klik Kabari. Pesan resinya sudah siap di WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/135.mp3"
     },
     {
-      "mulai": 597.37,
-      "selesai": 601.69,
+      "mulai": 585.723,
+      "selesai": 589.883,
       "teks": "Resinya sudah ada dari awal? Pakai Input Resi & Kirim di Detail.",
-      "sorot": "Input Resi & Kirim"
+      "sorot": "Input Resi & Kirim",
+      "narasiDari": "[friendly] Resinya sudah ada dari awal? Pakai Input Resi dan Kirim di Detail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/136.mp3"
     },
     {
-      "mulai": 602.74,
-      "selesai": 605.99,
-      "teks": "Ada beberapa paket yang caranya sedikit berbeda."
+      "mulai": 590.333,
+      "selesai": 593.393,
+      "teks": "Ada beberapa paket yang caranya sedikit berbeda.",
+      "narasiDari": "[cheerfully] Ada beberapa paket yang caranya sedikit berbeda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/137.mp3"
     },
     {
-      "mulai": 606.29,
-      "selesai": 610.47,
+      "mulai": 593.693,
+      "selesai": 597.633,
       "teks": "Resi Sendiri artinya pelanggan sudah memesan kurirnya sendiri.",
-      "sorot": "Resi Sendiri"
+      "sorot": "Resi Sendiri",
+      "narasiDari": "[friendly] Resi Sendiri artinya pelanggan sudah memesan kurirnya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/138.mp3"
     },
     {
-      "mulai": 610.77,
-      "selesai": 615.02,
-      "teks": "Cukup cetak label resi dari pelanggan, lalu tempel di paketnya."
+      "mulai": 597.933,
+      "selesai": 601.753,
+      "teks": "Cukup cetak label resi dari pelanggan, lalu tempel di paketnya.",
+      "narasiDari": "[friendly] Cukup cetak label resi dari pelanggan, lalu tempel di paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/139.mp3"
     },
     {
-      "mulai": 615.32,
-      "selesai": 619.3,
+      "mulai": 602.053,
+      "selesai": 605.773,
       "teks": "Ambil di Tempat artinya barangnya diambil langsung ke toko.",
-      "sorot": "Ambil di Tempat"
+      "sorot": "Ambil di Tempat",
+      "narasiDari": "[friendly] Ambil di Tempat artinya barangnya diambil langsung ke toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/140.mp3"
     },
     {
-      "mulai": 619.6,
-      "selesai": 623.52,
+      "mulai": 606.073,
+      "selesai": 610.353,
       "teks": "Tidak perlu resi. Kalau sudah diambil, klik Sudah Diambil.",
-      "sorot": "Sudah Diambil"
+      "sorot": "Sudah Diambil",
+      "narasiDari": "[warmly] Tidak perlu resi. Kalau sudah diambil, klik Sudah Diambil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/141.mp3"
     },
     {
-      "mulai": 623.82,
-      "selesai": 628.74,
+      "mulai": 610.653,
+      "selesai": 615.443,
       "teks": "Dropship artinya nama pengirim di label memakai nama toko pelanggan Anda.",
-      "sorot": "Dropship"
+      "sorot": "Dropship",
+      "narasiDari": "[friendly] Dropship artinya nama pengirim di label memakai nama toko pelanggan Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/142.mp3"
     },
     {
-      "mulai": 629.04,
-      "selesai": 633.09,
+      "mulai": 615.743,
+      "selesai": 620.523,
       "teks": "COD artinya ongkirnya dibayar ke kurir saat paketnya sampai.",
-      "sorot": "COD"
+      "sorot": "COD",
+      "narasiDari": "[friendly] C.o.d. artinya ongkirnya dibayar ke kurir saat paketnya sampai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/143.mp3"
     },
     {
-      "mulai": 634.14,
-      "selesai": 639.19,
-      "teks": "Paket Salwa sudah sampai? Salwa bisa mengonfirmasinya sendiri dari akunnya."
+      "mulai": 620.973,
+      "selesai": 625.543,
+      "teks": "Paket Salwa sudah sampai? Salwa bisa mengonfirmasinya sendiri dari akunnya.",
+      "narasiDari": "[cheerfully] Paket Salwa sudah sampai? Salwa bisa mengonfirmasinya sendiri dari akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/144.mp3"
     },
     {
-      "mulai": 639.49,
-      "selesai": 643.47,
+      "mulai": 625.843,
+      "selesai": 629.843,
       "teks": "Anda juga bisa membuka paketnya, lalu klik Tandai Diterima.",
       "sorot": "Tandai Diterima",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Anda juga bisa membuka paketnya, lalu klik Tandai Diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/145.mp3"
     },
     {
-      "mulai": 643.77,
-      "selesai": 647.22,
+      "mulai": 630.143,
+      "selesai": 633.503,
       "teks": "Paketnya pindah ke Terkirim, dan urusannya selesai.",
-      "sorot": "Terkirim"
+      "sorot": "Terkirim",
+      "narasiDari": "[friendly] Paketnya pindah ke Terkirim, dan urusannya selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/146.mp3"
     },
     {
-      "mulai": 647.52,
-      "selesai": 652.04,
+      "mulai": 633.803,
+      "selesai": 638.313,
       "teks": "Kalau banyak, centang di Sedang Dikirim, lalu klik Tandai Terkirim.",
-      "sorot": "Tandai Terkirim"
+      "sorot": "Tandai Terkirim",
+      "narasiDari": "[friendly] Kalau banyak, centang di Sedang Dikirim, lalu klik Tandai Terkirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/147.mp3"
     },
     {
-      "mulai": 652.34,
-      "selesai": 656.99,
+      "mulai": 638.613,
+      "selesai": 643.073,
       "teks": "Terakhir, cek Tertinggal. Isinya barang lunas yang belum masuk paket.",
       "sorot": "Tertinggal",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Terakhir, cek Tertinggal. Isinya barang lunas yang belum masuk paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/148.mp3"
     },
     {
-      "mulai": 657.29,
-      "selesai": 660.74,
-      "teks": "Di tiap barang tertulis sudah berapa hari menunggu."
+      "mulai": 643.373,
+      "selesai": 646.323,
+      "teks": "Di tiap barang tertulis sudah berapa hari menunggu.",
+      "narasiDari": "[friendly] Di tiap barang tertulis sudah berapa hari menunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/149.mp3"
     },
     {
-      "mulai": 661.04,
-      "selesai": 664.02,
+      "mulai": 646.623,
+      "selesai": 649.193,
       "teks": "Klik namanya untuk melihat cara mengirimnya.",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[warmly] Klik namanya untuk melihat cara mengirimnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/150.mp3"
     },
     {
-      "mulai": 664.32,
-      "selesai": 669.04,
-      "teks": "Kalau bisa, kosongkan bagian ini supaya tidak ada barang yang terlupa."
+      "mulai": 649.493,
+      "selesai": 653.573,
+      "teks": "Kalau bisa, kosongkan bagian ini supaya tidak ada barang yang terlupa.",
+      "narasiDari": "[friendly] Kalau bisa, kosongkan bagian ini supaya tidak ada barang yang terlupa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/151.mp3"
     },
     {
-      "mulai": 670.09,
-      "selesai": 672.74,
-      "teks": "Bagaimana kalau paketnya batal dikirim?"
+      "mulai": 654.023,
+      "selesai": 656.473,
+      "teks": "Bagaimana kalau paketnya batal dikirim?",
+      "narasiDari": "[cheerfully] Bagaimana kalau paketnya batal dikirim? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/152.mp3"
     },
     {
-      "mulai": 673.04,
-      "selesai": 677.42,
+      "mulai": 656.773,
+      "selesai": 661.203,
       "teks": "Selama belum dikirim, buka Detail, lalu klik Batalkan Pengiriman.",
       "sorot": "Batalkan Pengiriman",
-      "klik": true
+      "klik": true,
+      "narasiDari": "[friendly] Selama belum dikirim, buka Detail, lalu klik Batalkan Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/153.mp3"
     },
     {
-      "mulai": 677.72,
-      "selesai": 681.84,
+      "mulai": 661.503,
+      "selesai": 664.963,
       "teks": "Semua barangnya kembali ke Keep, dan pesanannya tidak hilang.",
-      "sorot": "Keep"
+      "sorot": "Keep",
+      "narasiDari": "[friendly] Semua barangnya kembali ke kip, dan pesanannya tidak hilang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/154.mp3"
     },
     {
-      "mulai": 682.14,
-      "selesai": 685.52,
-      "teks": "Tagihan ongkir yang belum dibayar ikut dibatalkan."
+      "mulai": 665.263,
+      "selesai": 668.333,
+      "teks": "Tagihan ongkir yang belum dibayar ikut dibatalkan.",
+      "narasiDari": "[friendly] Tagihan ongkir yang belum dibayar ikut dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/155.mp3"
     },
     {
-      "mulai": 685.82,
-      "selesai": 691.0,
+      "mulai": 668.633,
+      "selesai": 673.033,
       "teks": "Kalau tagihan ongkirnya sudah dibayar, batalkan dulu pelunasannya di Tagihan.",
-      "sorot": "Tagihan"
+      "sorot": "Tagihan",
+      "narasiDari": "[friendly] Kalau tagihan ongkirnya sudah dibayar, batalkan dulu pelunasannya di Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/156.mp3"
     },
     {
-      "mulai": 691.3,
-      "selesai": 696.08,
+      "mulai": 673.333,
+      "selesai": 677.993,
       "teks": "Sudah ditandai dikirim, padahal belum? Klik Kembalikan ke Siap Packing.",
-      "sorot": "Kembalikan ke Siap Packing"
+      "sorot": "Kembalikan ke Siap Packing",
+      "narasiDari": "[friendly] Sudah ditandai dikirim, padahal belum? Klik Kembalikan ke Siap Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/157.mp3"
     },
     {
-      "mulai": 696.38,
-      "selesai": 700.7,
-      "teks": "Isi paket, tagihan, dan resinya tetap, jadi tinggal dilanjutkan."
+      "mulai": 678.293,
+      "selesai": 682.793,
+      "teks": "Isi paket, tagihan, dan resinya tetap, jadi tinggal dilanjutkan.",
+      "narasiDari": "[friendly] Isi paket, tagihan, dan resinya tetap, jadi tinggal dilanjutkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/158.mp3"
     },
     {
-      "mulai": 701.0,
-      "selesai": 705.52,
+      "mulai": 683.093,
+      "selesai": 687.274,
       "teks": "Kalau barangnya sudah sampai tapi dikembalikan, pakai Retur Barang.",
-      "sorot": "Retur Barang"
+      "sorot": "Retur Barang",
+      "narasiDari": "[warmly] Kalau barangnya sudah sampai tapi dikembalikan, pakai Retur Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/159.mp3"
     },
     {
-      "mulai": 706.57,
-      "selesai": 710.75,
-      "teks": "Supaya tidak ada paket terlewat, ikuti urutan ini setiap hari."
+      "mulai": 687.724,
+      "selesai": 691.924,
+      "teks": "Supaya tidak ada paket terlewat, ikuti urutan ini setiap hari.",
+      "narasiDari": "[cheerfully] Supaya tidak ada paket terlewat, ikuti urutan ini setiap hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/160.mp3"
     },
     {
-      "mulai": 711.05,
-      "selesai": 715.77,
+      "mulai": 692.224,
+      "selesai": 697.374,
       "teks": "Pertama, buka Dikemas. Isi ongkir yang belum ada, lalu pilah paketnya.",
-      "sorot": "Dikemas"
+      "sorot": "Dikemas",
+      "narasiDari": "[friendly] Pertama, buka Dikemas. Isi ongkir yang belum ada, lalu pilah paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/161.mp3"
     },
     {
-      "mulai": 716.07,
-      "selesai": 719.65,
+      "mulai": 697.674,
+      "selesai": 701.124,
       "teks": "Yang benar-benar dikirim hari ini, tandai Siap Kirim.",
-      "sorot": "Siap Kirim"
+      "sorot": "Siap Kirim",
+      "narasiDari": "[friendly] Yang benar-benar dikirim hari ini, tandai Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/162.mp3"
     },
     {
-      "mulai": 719.95,
-      "selesai": 724.13,
+      "mulai": 701.424,
+      "selesai": 705.964,
       "teks": "Dari Siap Kirim, ambil barangnya, kemas, lalu cetak alamatnya.",
-      "sorot": "Siap Kirim"
+      "sorot": "Siap Kirim",
+      "narasiDari": "[friendly] Dari Siap Kirim, ambil barangnya, kemas, lalu cetak alamatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/163.mp3"
     },
     {
-      "mulai": 724.43,
-      "selesai": 728.41,
+      "mulai": 706.264,
+      "selesai": 710.264,
       "teks": "Kalau alamatnya sudah ditempel, baru tandai Sedang Dikirim.",
-      "sorot": "Sedang Dikirim"
+      "sorot": "Sedang Dikirim",
+      "narasiDari": "[friendly] Kalau alamatnya sudah ditempel, baru tandai Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/164.mp3"
     },
     {
-      "mulai": 728.71,
-      "selesai": 731.76,
-      "teks": "Terakhir, isi resinya, lalu kabari pelanggan."
+      "mulai": 710.564,
+      "selesai": 714.004,
+      "teks": "Terakhir, isi resinya, lalu kabari pelanggan.",
+      "narasiDari": "[friendly] Terakhir, isi resinya, lalu kabari pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/165.mp3"
     },
     {
-      "mulai": 732.06,
-      "selesai": 737.18,
+      "mulai": 714.304,
+      "selesai": 718.994,
       "teks": "Seminggu sekali, cek Tertinggal, dan Paket Belum Diterima di Pusat Tindakan.",
-      "sorot": "Paket Belum Diterima"
+      "sorot": "Paket Belum Diterima",
+      "narasiDari": "[friendly] Seminggu sekali, cek Tertinggal, dan Paket Belum Diterima di Pusat Tindakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/166.mp3"
     },
     {
-      "mulai": 737.48,
-      "selesai": 742.0,
+      "mulai": 719.294,
+      "selesai": 723.754,
       "teks": "Paket Belum Diterima isinya paket yang sudah dikirim 14 hari lebih.",
-      "sorot": "Paket Belum Diterima"
+      "sorot": "Paket Belum Diterima",
+      "narasiDari": "[friendly] Paket Belum Diterima isinya paket yang sudah dikirim empat belas hari lebih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/167.mp3"
     },
     {
-      "mulai": 742.3,
-      "selesai": 746.02,
-      "teks": "Nah, sekarang semua paket Anda jelas sudah sampai mana."
+      "mulai": 724.054,
+      "selesai": 727.944,
+      "teks": "Nah, sekarang semua paket Anda jelas sudah sampai mana.",
+      "narasiDari": "[cheerfully] Nah, sekarang semua paket Anda jelas sudah sampai mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/168.mp3"
     },
     {
-      "mulai": 746.32,
-      "selesai": 751.5,
-      "teks": "Rekening dan ekspedisi toko, kita bahas di video berikutnya. Selamat bekerja!"
+      "mulai": 728.244,
+      "selesai": 733.274,
+      "teks": "Rekening dan ekspedisi toko, kita bahas di video berikutnya. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Rekening dan ekspedisi toko, kita bahas di video berikutnya. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A16-halaman-pengiriman/169.mp3"
     }
   ],
   "ringkasan": [

@@ -1,7 +1,7 @@
 # A16 · Kirim paket dari halaman Pengiriman (serial tutorial admin)
 
-- **Status:** naskah versi 2 (24 Des 2026, 23.40 WIB), menunggu persetujuan pemilik. Versi 1 disetujui 23.11 WIB, lalu direvisi pemilik 23.28 WIB. Suara dan rekaman belum dibuat.
-- **Data:** `naskah/tutorial/A16-halaman-pengiriman.json` (19 langkah, 169 kalimat, perkiraan 12 menit). SOP: skill `buat-episode` §7b dan §9.
+- **Status:** naskah versi 2 disetujui pemilik 24 Des 2026 23.38 WIB. Versi 1 disetujui 23.11 WIB, lalu direvisi pemilik 23.28 WIB. Suara Laras 12:14 dikirim 24 Des 2026, menunggu ACC. Rekaman belum dibuat.
+- **Data:** `naskah/tutorial/A16-halaman-pengiriman.json` (19 langkah, 169 kalimat, 12:14). SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda.
 - **Pilihan pemilik 24 Des 2026 22.49 WIB:** topik episode 16 = halaman Pengiriman, naskah lengkap.
 - **Revisi pemilik 24 Des 2026 23.28 WIB:** Siap Packing belum tentu dikirim (pelanggan minta tanggal tertentu atau menunggu barang lain ready),
