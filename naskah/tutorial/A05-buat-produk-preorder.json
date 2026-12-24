@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A05-buat-produk-preorder",
   "potong": {
     "mulai": 0,
-    "selesai": 362.9
+    "selesai": 656.77
   },
   "langkah": [
     {
@@ -40,33 +40,58 @@
     },
     {
       "nomor": 6,
-      "judul": "Variasi, Harga, dan Berat",
-      "mulai": 159.46
+      "judul": "Variasi: warna dan ukuran",
+      "mulai": 164.85
     },
     {
       "nomor": 7,
-      "judul": "Stok: batasi jumlah pesanan",
-      "mulai": 184.52
+      "judul": "Harga jual: sama atau beda",
+      "mulai": 207.63
     },
     {
       "nomor": 8,
-      "judul": "Foto, Simpan, dan bagikan",
-      "mulai": 230.83
+      "judul": "Diskon tiap level pelanggan",
+      "mulai": 259.38
     },
     {
       "nomor": 9,
-      "judul": "Lihat hasilnya di toko",
-      "mulai": 257.94
+      "judul": "Harga tambahan untuk ukuran besar",
+      "mulai": 326.74
     },
     {
       "nomor": 10,
-      "judul": "Buat Produk Cepat",
-      "mulai": 275.1
+      "judul": "Harga modal: sama atau beda",
+      "mulai": 364.58
     },
     {
       "nomor": 11,
+      "judul": "Berat untuk hitung ongkir",
+      "mulai": 450.87
+    },
+    {
+      "nomor": 12,
+      "judul": "Stok: batasi jumlah pesanan",
+      "mulai": 459.49
+    },
+    {
+      "nomor": 13,
+      "judul": "Foto, Simpan, dan bagikan",
+      "mulai": 511.03
+    },
+    {
+      "nomor": 14,
+      "judul": "Lihat hasilnya di toko",
+      "mulai": 538.14
+    },
+    {
+      "nomor": 15,
+      "judul": "Buat Produk Cepat",
+      "mulai": 555.3
+    },
+    {
+      "nomor": 16,
       "judul": "Perpanjang atau buka PO lagi",
-      "mulai": 321.81
+      "mulai": 615.68
     }
   ],
   "kalimat": [
@@ -219,278 +244,605 @@
     },
     {
       "mulai": 128.58,
-      "selesai": 132.76,
-      "teks": "Yang kedua, % dari harga /pcs. DP-nya mengikuti harga jual."
+      "selesai": 133.96,
+      "teks": "Yang kedua, % dari harga /pcs. DP-nya mengikuti harga yang dibayar pelanggan."
     },
     {
-      "mulai": 133.11,
-      "selesai": 137.23,
-      "teks": "Misalnya 30%. Untuk harga Rp195.000, DP-nya jadi Rp58.500."
+      "mulai": 134.31,
+      "selesai": 138.29,
+      "teks": "Misalnya 30%. Kalau harganya Rp195.000, DP-nya Rp58.500."
     },
     {
-      "mulai": 137.58,
-      "selesai": 141.36,
+      "mulai": 138.64,
+      "selesai": 142.62,
+      "teks": "Pelanggan yang harganya Rp175.500, DP-nya jadi Rp52.650."
+    },
+    {
+      "mulai": 142.97,
+      "selesai": 146.75,
       "teks": "Kali ini kita pilih Nominal / Pcs, lalu isi Rp50.000.",
       "klik": true
     },
     {
-      "mulai": 142.26,
-      "selesai": 145.84,
+      "mulai": 147.65,
+      "selesai": 151.23,
       "teks": "Jadi kalau ada yang pesan 2 pcs, DP-nya Rp100.000."
     },
     {
-      "mulai": 146.19,
-      "selesai": 150.71,
+      "mulai": 151.58,
+      "selesai": 156.1,
       "teks": "Tagihan DP dibuat otomatis untuk semua pemesan waktu PO ditutup."
     },
     {
-      "mulai": 151.06,
-      "selesai": 155.31,
+      "mulai": 156.45,
+      "selesai": 160.7,
       "teks": "DP yang sudah dibayar nanti dipotong dari tagihan barangnya."
     },
     {
-      "mulai": 155.66,
-      "selesai": 159.11,
+      "mulai": 161.05,
+      "selesai": 164.5,
       "teks": "Kalau PO-nya tanpa DP, bagian ini dilewati saja."
     },
     {
-      "mulai": 159.46,
-      "selesai": 163.98,
-      "teks": "Sekarang klik tab Variasi. Cara isinya sama seperti ready stock.",
+      "mulai": 164.85,
+      "selesai": 169.1,
+      "teks": "Sekarang klik tab Variasi. Isinya tergantung barang PO Anda.",
       "klik": true
     },
     {
-      "mulai": 164.88,
-      "selesai": 168.86,
-      "teks": "Di contoh ini ada warna Olive dan Mocca, ukuran M dan L.",
+      "mulai": 170.0,
+      "selesai": 173.92,
+      "teks": "Kalau barangnya cuma satu macam, tab ini dilewati saja."
+    },
+    {
+      "mulai": 174.27,
+      "selesai": 178.59,
+      "teks": "Kalau cuma beda warna atau cuma beda ukuran, cukup satu grup."
+    },
+    {
+      "mulai": 178.94,
+      "selesai": 183.52,
+      "teks": "Gamis ini punya dua-duanya, jadi kita buat grup Warna dan Ukuran.",
       "klik": true
     },
     {
-      "mulai": 169.76,
-      "selesai": 173.21,
-      "teks": "Di tab Harga, isi harga jual dan harga modalnya.",
+      "mulai": 184.42,
+      "selesai": 187.94,
+      "teks": "Warnanya Olive dan Mocca, ukurannya M, L, dan XL.",
       "klik": true
     },
     {
-      "mulai": 174.11,
-      "selesai": 179.09,
-      "teks": "Kalau harganya belum ada, ada cara khususnya. Sebentar lagi kita bahas."
+      "mulai": 188.84,
+      "selesai": 193.42,
+      "teks": "Otomatis jadi enam varian. Semuanya ada di Kombinasi yang Dijual."
     },
     {
-      "mulai": 179.44,
-      "selesai": 183.62,
-      "teks": "Lalu di tab Berat, isi berat per pcs untuk hitungan ongkir.",
+      "mulai": 193.77,
+      "selesai": 199.22,
+      "teks": "Kalau ada yang tidak diproduksi, misalnya Mocca XL, hilangkan saja centangnya."
+    },
+    {
+      "mulai": 199.57,
+      "selesai": 204.35,
+      "teks": "Kalau masih ada pembeda lain, misalnya bahan, tambahkan grup ketiga."
+    },
+    {
+      "mulai": 204.7,
+      "selesai": 207.28,
+      "teks": "Satu produk maksimal tiga grup, ya."
+    },
+    {
+      "mulai": 207.63,
+      "selesai": 212.15,
+      "teks": "Lanjut ke tab Harga. Kita bahas satu per satu sesuai keadaannya.",
       "klik": true
     },
     {
-      "mulai": 184.52,
-      "selesai": 187.77,
+      "mulai": 213.05,
+      "selesai": 216.5,
+      "teks": "Yang paling gampang, semua varian harganya sama."
+    },
+    {
+      "mulai": 216.85,
+      "selesai": 221.03,
+      "teks": "Pilih Tidak, sama semua, lalu isi Harga Normal sekali saja.",
+      "klik": true
+    },
+    {
+      "mulai": 221.93,
+      "selesai": 225.65,
+      "teks": "Kalau harganya beda-beda, pilih Ya, beda per varian.",
+      "klik": true
+    },
+    {
+      "mulai": 226.55,
+      "selesai": 231.13,
+      "teks": "Lalu tentukan bedanya karena apa: warna, ukuran, atau dua-duanya."
+    },
+    {
+      "mulai": 231.48,
+      "selesai": 236.0,
+      "teks": "Di gamis ini cuma XL yang lebih mahal, jadi centang Ukuran saja.",
+      "klik": true
+    },
+    {
+      "mulai": 236.9,
+      "selesai": 241.15,
+      "teks": "Isiannya tinggal tiga. M dan L Rp195.000, lalu XL Rp210.000.",
+      "klik": true
+    },
+    {
+      "mulai": 242.05,
+      "selesai": 245.97,
+      "teks": "Kalau yang bikin beda itu warnanya, centang Warna saja."
+    },
+    {
+      "mulai": 246.32,
+      "selesai": 250.7,
+      "teks": "Kalau tiap warna dan ukuran harganya beda, centang dua-duanya."
+    },
+    {
+      "mulai": 251.05,
+      "selesai": 254.1,
+      "teks": "Keenam variannya lalu diisi satu per satu."
+    },
+    {
+      "mulai": 254.45,
+      "selesai": 259.03,
+      "teks": "Kalau harga jualnya belum ada, caranya ada di bagian akhir video."
+    },
+    {
+      "mulai": 259.38,
+      "selesai": 264.5,
+      "teks": "Di kotak Yang dibayar pembeli, terlihat harga untuk tiap level pelanggan."
+    },
+    {
+      "mulai": 264.85,
+      "selesai": 270.37,
+      "teks": "Kalau kolom diskon dikosongkan, yang dipakai diskon bawaan dari Grup Pelanggan."
+    },
+    {
+      "mulai": 270.72,
+      "selesai": 275.37,
+      "teks": "Contohnya untuk ukuran M. Level dengan diskon 10% bayar Rp175.500."
+    },
+    {
+      "mulai": 275.72,
+      "selesai": 279.97,
+      "teks": "Kalau diskon PO ini mau dibedakan, isi di Pengaturan Diskon.",
+      "klik": true
+    },
+    {
+      "mulai": 280.87,
+      "selesai": 284.85,
+      "teks": "Pilih Persen, misalnya 12%. Yang dibayar jadi Rp171.600.",
+      "klik": true
+    },
+    {
+      "mulai": 285.75,
+      "selesai": 290.93,
+      "teks": "Atau pilih Nominal, misalnya potong Rp20.000. Yang dibayar jadi Rp175.000.",
+      "klik": true
+    },
+    {
+      "mulai": 291.83,
+      "selesai": 295.88,
+      "teks": "Tiap level punya kolom sendiri, jadi angkanya boleh beda."
+    },
+    {
+      "mulai": 296.23,
+      "selesai": 301.35,
+      "teks": "Kalau diskon tiap varian juga beda, centang Diskon bervariasi per varian.",
+      "klik": true
+    },
+    {
+      "mulai": 302.25,
+      "selesai": 306.3,
+      "teks": "Misalnya modenya Persen, dan khusus XL diskonnya cuma 5%.",
+      "klik": true
+    },
+    {
+      "mulai": 307.2,
+      "selesai": 311.05,
+      "teks": "Harga XL Rp210.000, jadi level itu membayar Rp199.500."
+    },
+    {
+      "mulai": 311.4,
+      "selesai": 315.92,
+      "teks": "Varian yang kolom diskonnya kosong tetap ikut Pengaturan Diskon."
+    },
+    {
+      "mulai": 316.27,
+      "selesai": 320.52,
+      "teks": "Satu lagi, diskon merek bisa sudah diatur di Grup Pelanggan."
+    },
+    {
+      "mulai": 320.87,
+      "selesai": 326.39,
+      "teks": "Kalau begitu, muncul keterangannya di bawah kolom, dan isian ini tidak dipakai."
+    },
+    {
+      "mulai": 326.74,
+      "selesai": 330.79,
+      "teks": "Untuk XL yang lebih mahal, ada cara lain: Harga tambahan.",
+      "klik": true
+    },
+    {
+      "mulai": 331.69,
+      "selesai": 336.47,
+      "teks": "Harga Normal XL tetap Rp195.000, lalu Harga Tambahan diisi Rp15.000.",
+      "klik": true
+    },
+    {
+      "mulai": 337.37,
+      "selesai": 341.02,
+      "teks": "Bedanya, harga tambahan ini tidak ikut kena diskon."
+    },
+    {
+      "mulai": 341.37,
+      "selesai": 346.55,
+      "teks": "Kalau XL langsung ditulis Rp210.000, diskon 10% membuatnya jadi Rp189.000."
+    },
+    {
+      "mulai": 346.9,
+      "selesai": 350.55,
+      "teks": "Kalau pakai harga tambahan, yang dibayar Rp190.500."
+    },
+    {
+      "mulai": 350.9,
+      "selesai": 355.02,
+      "teks": "Jadi pakai cara ini kalau tambahannya harus dibayar penuh."
+    },
+    {
+      "mulai": 355.37,
+      "selesai": 358.95,
+      "teks": "Untuk M dan L, kolom tambahannya dikosongkan saja."
+    },
+    {
+      "mulai": 359.3,
+      "selesai": 363.68,
+      "teks": "Di contoh ini, kita kembali pakai XL Rp210.000 tanpa tambahan.",
+      "klik": true
+    },
+    {
+      "mulai": 364.58,
+      "selesai": 369.7,
+      "teks": "Sekarang turun ke Harga Modal, atau HPP. Pelanggan tidak bisa melihatnya."
+    },
+    {
+      "mulai": 370.05,
+      "selesai": 374.23,
+      "teks": "Kalau semua varian modalnya sama, ada tiga cara mengisinya."
+    },
+    {
+      "mulai": 374.58,
+      "selesai": 379.43,
+      "teks": "Harga langsung, kalau Anda sudah tahu nominalnya. Misalnya Rp120.000.",
+      "klik": true
+    },
+    {
+      "mulai": 380.33,
+      "selesai": 384.91,
+      "teks": "Diskon %, kalau supplier memberi potongan persen dari harga jual.",
+      "klik": true
+    },
+    {
+      "mulai": 385.81,
+      "selesai": 390.59,
+      "teks": "Harga jual Rp195.000 dipotong 40%, modalnya otomatis jadi Rp117.000."
+    },
+    {
+      "mulai": 390.94,
+      "selesai": 394.12,
+      "teks": "Diskon Rp, kalau potongannya berupa nominal.",
+      "klik": true
+    },
+    {
+      "mulai": 395.02,
+      "selesai": 398.14,
+      "teks": "Dipotong Rp70.000, modalnya jadi Rp125.000."
+    },
+    {
+      "mulai": 398.49,
+      "selesai": 403.87,
+      "teks": "Kalau ada harga tambahan, dua cara potongan ini ikut menambahkannya ke modal."
+    },
+    {
+      "mulai": 404.22,
+      "selesai": 407.94,
+      "teks": "Kalau modalnya beda-beda, pilih Ya, beda per varian.",
+      "klik": true
+    },
+    {
+      "mulai": 408.84,
+      "selesai": 413.69,
+      "teks": "Centang lagi penyebab bedanya. Pilihannya boleh lain dari harga jual."
+    },
+    {
+      "mulai": 414.04,
+      "selesai": 418.69,
+      "teks": "Misalnya harga jual semua warna sama, tapi kain Mocca lebih mahal."
+    },
+    {
+      "mulai": 419.04,
+      "selesai": 422.69,
+      "teks": "Berarti di harga modal, yang dicentang cukup Warna."
+    },
+    {
+      "mulai": 423.04,
+      "selesai": 427.42,
+      "teks": "Di contoh kita, yang beda ukurannya, jadi centang Ukuran saja.",
+      "klik": true
+    },
+    {
+      "mulai": 428.32,
+      "selesai": 431.77,
+      "teks": "Modal M dan L Rp120.000, sedangkan XL Rp130.000.",
+      "klik": true
+    },
+    {
+      "mulai": 432.67,
+      "selesai": 437.72,
+      "teks": "Kalau modalnya belum pasti, boleh dikosongkan dulu dan diisi belakangan."
+    },
+    {
+      "mulai": 438.07,
+      "selesai": 441.39,
+      "teks": "Terakhir, cek Ringkasan Harga di paling bawah."
+    },
+    {
+      "mulai": 441.74,
+      "selesai": 445.59,
+      "teks": "Di situ ada harga jual, modal, dan margin tiap varian."
+    },
+    {
+      "mulai": 445.94,
+      "selesai": 450.52,
+      "teks": "Margin ini dihitung dari harga umum, belum dipotong diskon level."
+    },
+    {
+      "mulai": 450.87,
+      "selesai": 454.12,
+      "teks": "Lalu tab Berat. Isi berat per pcs dalam gram.",
+      "klik": true
+    },
+    {
+      "mulai": 455.02,
+      "selesai": 459.14,
+      "teks": "Kalau ukuran besar lebih berat, pilih Ya, beda per varian."
+    },
+    {
+      "mulai": 459.49,
+      "selesai": 462.74,
       "teks": "Nah, tab Stok ini yang beda dari ready stock.",
       "klik": true
     },
     {
-      "mulai": 188.67,
-      "selesai": 192.85,
+      "mulai": 463.64,
+      "selesai": 467.82,
       "teks": "Tidak ada isian stok, karena barangnya memang belum datang."
     },
     {
-      "mulai": 193.2,
-      "selesai": 198.25,
+      "mulai": 468.17,
+      "selesai": 473.22,
       "teks": "Kalau dibiarkan begini, pelanggan bisa pesan berapa saja selama PO buka."
     },
     {
-      "mulai": 198.6,
-      "selesai": 203.12,
+      "mulai": 473.57,
+      "selesai": 478.09,
       "teks": "Kalau jumlah barangnya terbatas, nyalakan Batasi jumlah pesanan.",
       "klik": true
     },
     {
-      "mulai": 204.02,
-      "selesai": 207.67,
+      "mulai": 478.99,
+      "selesai": 482.64,
       "teks": "Di bawahnya muncul Kuota PO. Misalnya, kita isi 20.",
       "klik": true
     },
     {
-      "mulai": 208.57,
-      "selesai": 212.82,
+      "mulai": 483.54,
+      "selesai": 487.79,
       "teks": "Artinya setiap varian dapat 20 pcs, bukan 20 untuk semuanya."
     },
     {
-      "mulai": 213.17,
-      "selesai": 217.15,
-      "teks": "Kalau jatah tiap varian beda, pilih Ya, beda per varian."
+      "mulai": 488.14,
+      "selesai": 492.12,
+      "teks": "Kalau jatah tiap varian beda, pilih Ya, beda per varian.",
+      "klik": true
     },
     {
-      "mulai": 217.5,
-      "selesai": 221.68,
+      "mulai": 493.02,
+      "selesai": 496.8,
+      "teks": "Contohnya, M dan L masing-masing 20, tapi XL cuma 10.",
+      "klik": true
+    },
+    {
+      "mulai": 497.7,
+      "selesai": 501.88,
       "teks": "Setelah kuotanya habis, varian itu tidak bisa dipesan lagi."
     },
     {
-      "mulai": 222.03,
-      "selesai": 226.15,
+      "mulai": 502.23,
+      "selesai": 506.35,
       "teks": "Angka kuota jangan dikurangi sendiri tiap ada pesanan, ya."
     },
     {
-      "mulai": 226.5,
-      "selesai": 230.48,
+      "mulai": 506.7,
+      "selesai": 510.68,
       "teks": "Sisanya sudah dihitung otomatis dari pesanan yang masuk."
     },
     {
-      "mulai": 230.83,
-      "selesai": 235.15,
+      "mulai": 511.03,
+      "selesai": 515.35,
       "teks": "Terakhir, tab Foto. Foto paling pertama jadi cover produknya.",
       "klik": true
     },
     {
-      "mulai": 236.05,
-      "selesai": 240.43,
+      "mulai": 516.25,
+      "selesai": 520.63,
       "teks": "Cek sekali lagi tanggal Tutup PO dan DP-nya, lalu klik Simpan.",
       "klik": true
     },
     {
-      "mulai": 241.33,
-      "selesai": 245.25,
+      "mulai": 521.53,
+      "selesai": 525.45,
       "teks": "Produknya sudah tersimpan, dan langsung tampil di toko."
     },
     {
-      "mulai": 245.6,
-      "selesai": 249.05,
+      "mulai": 525.8,
+      "selesai": 529.25,
       "teks": "Di atas sekarang ada tombol Bagikan ke WhatsApp."
     },
     {
-      "mulai": 249.4,
-      "selesai": 254.52,
+      "mulai": 529.6,
+      "selesai": 534.72,
       "teks": "Isi pesannya sudah ada tanggal tutup, estimasi ready, dan link produknya."
     },
     {
-      "mulai": 254.87,
-      "selesai": 257.59,
+      "mulai": 535.07,
+      "selesai": 537.79,
       "teks": "Tinggal Anda kirim ke grup pelanggan."
     },
     {
-      "mulai": 257.94,
-      "selesai": 260.72,
+      "mulai": 538.14,
+      "selesai": 540.92,
       "teks": "Sekarang kita lihat dari HP pelanggan."
     },
     {
-      "mulai": 261.07,
-      "selesai": 264.45,
+      "mulai": 541.27,
+      "selesai": 544.65,
       "teks": "Di kartunya ada label Open PO dan sisa harinya."
     },
     {
-      "mulai": 264.8,
-      "selesai": 269.65,
+      "mulai": 545.0,
+      "selesai": 549.85,
       "teks": "Klik produknya. Tanggal tutup, estimasi, dan DP-nya terlihat di sini.",
       "klik": true
     },
     {
-      "mulai": 270.55,
-      "selesai": 274.2,
+      "mulai": 550.75,
+      "selesai": 554.4,
       "teks": "Waktu variannya dipilih, sisa kuotanya juga muncul.",
       "klik": true
     },
     {
-      "mulai": 275.1,
-      "selesai": 279.35,
+      "mulai": 555.3,
+      "selesai": 559.55,
       "teks": "Lalu bagaimana kalau PO mau dibuka, tapi harganya belum ada?"
     },
     {
-      "mulai": 279.7,
-      "selesai": 283.42,
+      "mulai": 559.9,
+      "selesai": 563.62,
       "teks": "Kembali ke menu Produk, lalu klik Buat Produk Cepat.",
       "klik": true
     },
     {
-      "mulai": 284.32,
-      "selesai": 288.5,
+      "mulai": 564.52,
+      "selesai": 568.7,
       "teks": "Form-nya cuma satu halaman, dan tidak ada isian harga jual."
     },
     {
-      "mulai": 288.85,
-      "selesai": 292.7,
+      "mulai": 569.05,
+      "selesai": 572.9,
       "teks": "Isi nama, brand, tanggal Tutup PO, dan Estimasi Ready.",
       "klik": true
     },
     {
-      "mulai": 293.6,
-      "selesai": 297.52,
-      "teks": "DP, variasi, dan foto juga bisa langsung diisi di sini.",
+      "mulai": 573.8,
+      "selesai": 577.38,
+      "teks": "Variasi dan foto juga bisa langsung diisi di sini.",
       "klik": true
     },
     {
-      "mulai": 298.42,
-      "selesai": 303.34,
+      "mulai": 578.28,
+      "selesai": 580.93,
+      "teks": "Kalau pakai DP, pilih Nominal / Pcs.",
+      "klik": true
+    },
+    {
+      "mulai": 581.83,
+      "selesai": 586.01,
+      "teks": "DP persen belum bisa dihitung selama harganya masih kosong."
+    },
+    {
+      "mulai": 586.36,
+      "selesai": 591.01,
+      "teks": "Diskon dan HPP boleh diisi, tapi angkanya sama untuk semua varian."
+    },
+    {
+      "mulai": 591.36,
+      "selesai": 596.28,
       "teks": "Klik Simpan. Produknya sudah bisa dipesan, walaupun harganya menyusul.",
       "klik": true
     },
     {
-      "mulai": 304.24,
-      "selesai": 308.29,
+      "mulai": 597.18,
+      "selesai": 601.23,
       "teks": "Kalau harganya sudah ada, cari produknya, lalu klik Edit.",
       "klik": true
     },
     {
-      "mulai": 309.19,
-      "selesai": 312.24,
-      "teks": "Buka tab Harga, isi harganya, lalu Simpan.",
+      "mulai": 602.13,
+      "selesai": 606.11,
+      "teks": "Buka tab Harga, isi seperti cara yang tadi, lalu Simpan.",
       "klik": true
     },
     {
-      "mulai": 313.14,
-      "selesai": 317.19,
+      "mulai": 607.01,
+      "selesai": 611.06,
       "teks": "Pesanan yang sudah masuk otomatis ikut memakai harga itu."
     },
     {
-      "mulai": 317.54,
-      "selesai": 321.46,
+      "mulai": 611.41,
+      "selesai": 615.33,
       "teks": "Lengkapi juga beratnya, supaya ongkirnya bisa dihitung."
     },
     {
-      "mulai": 321.81,
-      "selesai": 324.73,
+      "mulai": 615.68,
+      "selesai": 618.6,
       "teks": "Sekarang, kalau PO-nya mau diperpanjang."
     },
     {
-      "mulai": 325.08,
-      "selesai": 329.93,
+      "mulai": 618.95,
+      "selesai": 623.8,
       "teks": "Selama belum ditutup, klik Edit, ganti tanggal Tutup PO, lalu Simpan.",
       "klik": true
     },
     {
-      "mulai": 330.83,
-      "selesai": 334.35,
+      "mulai": 624.7,
+      "selesai": 628.22,
       "teks": "Kalau sudah ditutup, cari produknya di tab Arsip.",
       "klik": true
     },
     {
-      "mulai": 335.25,
-      "selesai": 338.97,
+      "mulai": 629.12,
+      "selesai": 632.84,
       "teks": "Klik Buka PO Lagi, lalu isi tanggal tutup yang baru.",
       "klik": true
     },
     {
-      "mulai": 339.87,
-      "selesai": 344.65,
+      "mulai": 633.74,
+      "selesai": 638.52,
       "teks": "Tapi kalau sudah ada DP yang dibayar, PO-nya tidak bisa dibuka lagi."
     },
     {
-      "mulai": 345.0,
-      "selesai": 349.52,
+      "mulai": 638.87,
+      "selesai": 643.39,
       "teks": "Jadi kalau mau diperpanjang, lakukan sebelum PO-nya ditutup, ya."
     },
     {
-      "mulai": 349.87,
-      "selesai": 352.65,
+      "mulai": 643.74,
+      "selesai": 646.52,
       "teks": "Nah, itu cara membuat produk PreOrder."
     },
     {
-      "mulai": 353.0,
-      "selesai": 356.78,
+      "mulai": 646.87,
+      "selesai": 650.65,
       "teks": "Pesanan yang masuk bisa Anda pantau di menu PreOrder."
     },
     {
-      "mulai": 357.13,
-      "selesai": 362.05,
+      "mulai": 651.0,
+      "selesai": 655.92,
       "teks": "Di video berikutnya, kita siapkan pengaturan tokonya. Selamat bekerja!"
     }
   ],
@@ -499,7 +851,7 @@
     "Estimasi Ready tampil di halaman produk",
     "Tagihan DP dibuat waktu PO ditutup",
     "Kuota PO dihitung per varian",
-    "Harga belum ada? Pakai Buat Produk Cepat"
+    "Harga, diskon, dan modal bisa beda per varian"
   ],
   "salam": "Selamat bekerja!",
   "caption": {

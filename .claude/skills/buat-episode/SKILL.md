@@ -272,3 +272,8 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   `/v1/history/<id>/audio` (kunci dummy, `dialogue[0].text` = prompt). Pangkas hening, lalu cocokkan ucapan tiap bab dengan speech-to-text.
 - **Ejaan ucapan hasil uji A02** (24 Des 2026): "AI" dan "ChatGPT" ditulis apa adanya ("ei-ai"/"ji-pi-ti" dibaca berantakan). Huruf sesudah
   "p.o." ditulis kecil ("p.o. datang"); "p.o. Datang" dibaca seperti kalimat baru dengan jeda 0,4 dtk. Tanda "/" jadi "atau", "&" jadi "dan".
+- **Episode mengisi form harus lengkap pilihannya** (pemilik 24 Des 2026, A04: "apa sudah lengkap skenario diskon HPP harga jualnya dsb?"):
+  daftar dulu semua pilihan di tiap tab dari kode dan layar, lalu tiap pilihan disebut kapan dipakai. Yang menghitung uang (harga beda per varian, harga
+  tambahan, diskon persen/rupiah, modal) wajib punya contoh angka dan hasilnya, dan hasilnya dibaca dari form sungguhan, bukan dihitung sendiri.
+  Pilihan yang sengaja dilewati ditulis di "Tidak dibahas". Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+  Berlaku juga untuk episode lanjutan yang form-nya sama (A05, pemilik 24 Des 2026): jangan dipotong dengan alasan "sudah di episode sebelumnya".

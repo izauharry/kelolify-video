@@ -1,6 +1,6 @@
 # A05 · Buat produk PreOrder (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. 79 kalimat, 11 langkah, perkiraan 6 menit. Suara, rekaman, dan render belum dibuat.
+- **Status:** draf, menunggu persetujuan pemilik. versi 2: 140 kalimat, 16 langkah, perkiraan 11 menit (versi 1 dinilai kurang lengkap soal variasi, harga jual, diskon, dan HPP). Suara, rekaman, dan render belum dibuat.
 - **Data:** `naskah/tutorial/A05-buat-produk-preorder.json`. Lanjutan A04 (produk ready stock, form lengkap); yang sama cukup disebut singkat.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
 - **Susunan (putusan pemilik 24 Des 2026):** A04 ready stock, A05 PreOrder, A06 pengaturan toko.
@@ -16,9 +16,27 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disim
 - Tombol Bagikan ke WhatsApp muncul setelah produk tersimpan. Pesannya: nama, tanggal tutup, estimasi ready, diskon level, link. Tanpa harga.
 - Buat Produk Cepat: satu halaman, khusus PO, tanpa harga jual, berat, dan kuota. Harga diisi lewat Edit; pesanan harga menyusul ikut terisi.
 - Buka PO Lagi hanya untuk Closed PO (tab Arsip), tanggal barunya harus sesudah hari ini, dan ditolak bila ada DP yang sudah dibayar.
+- DP persen dihitung dari harga yang dibayar pelanggan (`dp.ts`: jumlah × `unit_price` × persen); barang harga menyusul dihitung 0. Rp52.650 = 30% × Rp175.500 (hitungan rumus).
+
+### Skenario harga (dibaca dari form, contoh Olive/Mocca × M/L/XL = 6 varian; level 1 = diskon bawaan 10%, level 2 = 15%)
+| Skenario | Isi | Hasil di form |
+|---|---|---|
+| Harga sama, diskon kosong | 195.000 | 175.500 / 165.750 |
+| Diskon persen produk | 12% dan 18% | 171.600 / 159.900 |
+| Diskon nominal produk | 20.000 dan 30.000 | 175.000 / 165.000 |
+| Harga beda per ukuran | centang Ukuran saja, 3 isian; XL 210.000 | 189.000 / 178.500 |
+| Diskon khusus varian | XL level 1 = 5% | 199.500 (level 2 tetap 178.500) |
+| Harga tambahan | 195.000 + 15.000 | umum 210.000, level 190.500 / 180.750 |
+| Modal langsung | 120.000 | margin 75.000 (38%) |
+| Modal Diskon % | 40% dari 195.000 | modal 117.000, margin 40% |
+| Modal Diskon Rp | 70.000 dari 195.000 | modal 125.000, margin 36% |
+| Modal potongan + harga tambahan | 40% atau 70.000, tambahan 15.000 | modal 132.000 atau 140.000 (tambahan ikut) |
+| Modal beda per ukuran | M/L 120.000, XL 130.000 | margin 38% semua |
+- Penentu harga jual dan penentu modal dicentang terpisah; awalnya semua grup tercentang, jadi yang tidak berpengaruh dilepas.
+- Diskon merek dari Grup Pelanggan mengalahkan diskon produk. Berat dan Kuota PO juga bisa sama semua atau beda per varian.
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
-- Buat dua produk baru khusus video di toko contoh (pola SOP §7c): "Gamis Nadira" (merek "Naura Daily" dari A04) Rp195.000, DP Rp50.000/pcs, Olive/Mocca, M/L, kuota 20; dan
+- Buat dua produk baru khusus video di toko contoh (pola SOP §7c): "Gamis Nadira" (merek "Naura Daily" dari A04) Rp195.000, DP Rp50.000/pcs, Olive/Mocca, M/L/XL (XL Rp210.000, modal 120.000/120.000/130.000), kuota 20 (XL 10); dan
   "Tunik Salwa" lewat Buat Produk Cepat, harganya diisi belakangan. Data lama tidak disentuh.
 - Sebelum merekam pesanan masuk/harga menyusul: kalimat "pesanan yang sudah masuk ikut" cukup diucapkan, tidak perlu membuat pesanan.
 - Buka PO Lagi: buka lembarnya di PO contoh yang sudah tutup, isi tanggal, jangan ditekan. Perpanjang PO boleh disimpan di Gamis Nadira.
@@ -27,6 +45,7 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disim
 
 ## Tidak dibahas
 Form tabel (v2), Tambah Produk dari Link, Harga Perkiraan dan Katalog Instagram, Gudang, submit ke produksi (sudah di A01 dan A03).
+Template Variasi, Salin pola, dan cara membuat grup sampai tombolnya (sudah di A04). Efek ubah harga ke pesanan yang sudah berharga (aturannya bercabang).
 
 ## Teks WA pengantar
-Halo Kak, ini video cara membuat produk PreOrder: jadwal PO, estimasi ready, DP, kuota, sampai cara buka PO waktu harganya belum ada. Kalau ada yang belum jelas, langsung chat ya.
+Halo Kak, ini video cara membuat produk PreOrder: jadwal PO, estimasi ready, DP, harga dan diskon tiap varian, HPP, kuota, sampai cara buka PO waktu harganya belum ada. Kalau ada yang belum jelas, langsung chat ya.
