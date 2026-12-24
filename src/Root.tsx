@@ -1,5 +1,5 @@
 import { Composition, Still } from "remotion";
-import { FPS, FPS_TUTORIAL, LEBAR, TINGGI } from "./brand";
+import { FPS, FPS_TUTORIAL, LEBAR, TINGGI, UKURAN_VIDEO } from "./brand";
 import { DURASI_OUTRO, OutroMandiri } from "./komponen";
 import { CekTransfer, DURASI_CEK_TRANSFER } from "./video/CekTransfer";
 import { EPISODE } from "./video/tutorial/daftar";
@@ -54,6 +54,23 @@ export const RemotionRoot: React.FC = () => (
         calculateMetadata={metadataEpisode}
       />,
       <Still key={`s-${ep.id}`} id={`Sampul-${ep.id}`} component={SampulTutorial} width={LEBAR} height={TINGGI} defaultProps={{ episode: ep }} />,
+      // Episode yang layarnya laptop (A06) juga dirender mendatar 16:9.
+      ...(ep.bentuk?.includes("mendatar")
+        ? [
+            <Composition
+              key={`tm-${ep.id}`}
+              id={`Tutorial-${ep.id}-mendatar`}
+              component={EpisodeTutorial}
+              durationInFrames={Math.round(durasiEpisode(ep) * FPS_TUTORIAL)}
+              fps={FPS_TUTORIAL}
+              width={UKURAN_VIDEO.mendatar.lebar}
+              height={UKURAN_VIDEO.mendatar.tinggi}
+              defaultProps={{ episode: ep, denganNarasi: true }}
+              calculateMetadata={metadataEpisode}
+            />,
+            <Still key={`sm-${ep.id}`} id={`Sampul-${ep.id}-mendatar`} component={SampulTutorial} width={UKURAN_VIDEO.mendatar.lebar} height={UKURAN_VIDEO.mendatar.tinggi} defaultProps={{ episode: ep }} />,
+          ]
+        : []),
     ])}
   </>
 );

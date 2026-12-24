@@ -31,10 +31,12 @@ const jenis = opsi.jenis ?? "promosi";
 
 // Sama dengan src/brand/format.ts (skrip ini JS murni, jadi angkanya disalin; ubah keduanya bersamaan).
 const SKALA = /pratinjau/i.test(path.basename(mp4)) ? 0.5 : 1;
-const LEBAR = 1080 * SKALA;
-const TINGGI = 1920 * SKALA;
+// Versi mendatar 16:9 (A06): nama berkasnya memuat "-mendatar"; tepinya memuat bar langkah (20 px) dan subtitle (34 px).
+const mendatar = /-mendatar/.test(path.basename(mp4));
+const LEBAR = (mendatar ? 1920 : 1080) * SKALA;
+const TINGGI = (mendatar ? 1080 : 1920) * SKALA;
 const FPS = jenis === "tutorial" ? 60 : 30; // tutorial 60 fps (FPS_TUTORIAL)
-const AMAN = { atas: 220 * SKALA, bawah: 420 * SKALA, kiri: 60 * SKALA, kanan: 120 * SKALA };
+const AMAN = mendatar ? { atas: 20 * SKALA, bawah: 34 * SKALA, kiri: 100 * SKALA, kanan: 100 * SKALA } : { atas: 220 * SKALA, bawah: 420 * SKALA, kiri: 60 * SKALA, kanan: 120 * SKALA };
 const admin = process.argv.some((a) => /(^|[\\/])A\d{2}-/.test(a)); // serial admin boleh di atas 5 menit (pemilik 24 Des 2026)
 const DURASI = jenis === "tutorial" ? [15, admin ? 1200 : 300] : [15, 30]; // detik, termasuk penutup (tutorial 2–5 menit, putusan pemilik 17 Des 2026; contoh boleh pendek)
 
@@ -92,7 +94,7 @@ writeFileSync(daftarPotret, potret.map((f) => `file '${f}'`).join("\n") + "\n");
 execFileSync("ffmpeg", [
   "-v", "error", "-y",
   "-f", "concat", "-safe", "0", "-i", daftarPotret,
-  "-vf", `scale=270:480,tile=${kolom}x${baris}:padding=8:color=white`,
+  "-vf", `scale=${mendatar ? "480:270" : "270:480"},tile=${kolom}x${baris}:padding=8:color=white`,
   "-frames:v", "1", path.join(folder, "lembar-kontak.png"),
 ]);
 
