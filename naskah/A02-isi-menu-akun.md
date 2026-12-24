@@ -1,6 +1,6 @@
 # A02 · Isi menu Akun (serial tutorial admin)
 
-- **Status:** naskah DISETUJUI pemilik 24 Des 2026 (178 kalimat, 11 bab, 11:20). Suara Laras selesai, DI-ACC 24 Des 01.30 WIB; rekaman selesai 24 Des 03.15 WIB, pratinjau 1 disetujui pemilik 24 Des 08.32 WIB, lanjut render penuh.
+- **Status:** naskah DISETUJUI pemilik 24 Des 2026 (178 kalimat, 11 bab, 11:20). Suara Laras selesai, DI-ACC 24 Des 01.30 WIB; rekaman selesai 24 Des 03.15 WIB, pratinjau 1 disetujui pemilik 24 Des 08.32 WIB, render penuh selesai di PC 24 Des 09.06 WIB (1080x1920, 60 fps, 11:02).
 - **Data:** `naskah/tutorial/A02-isi-menu-akun.json`. Lanjutan A01; SOP: skill `buat-episode` §9 dan §7b.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16.
 
