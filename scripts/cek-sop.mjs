@@ -181,7 +181,7 @@ const zoomKetukan = new Map();
 {
   const kode = readFileSync("src/komponen/tutorial/rekaman.ts", "utf8");
   const angka = (nama) => Number((kode.match(new RegExp(`${nama} = ([\\d.]+)`)) || [])[1]);
-  const JEDA = angka("JEDA_GABUNG_KAMERA"), DASAR = angka("ZOOM_DASAR");
+  const JEDA = angka(rek.bingkai === "laptop" ? "JEDA_GABUNG_LAPTOP" : "JEDA_GABUNG_KAMERA"), DASAR = angka("ZOOM_DASAR");
   if (!JEDA || !DASAR) GAGAL("rekaman.ts tanpa JEDA_GABUNG_KAMERA/ZOOM_DASAR: kamera tidak bisa diperiksa");
   else {
     const [mendekat, sebelum, menjauh] = [0.9, 0.25, 0.6];
@@ -260,8 +260,9 @@ const zoomKetukan = new Map();
     const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b|\bme(ncari|nghitung|meriksa|mproses|nyimpan|nyiapkan|ngirim|mbuat|nerbitkan)( \w+)? ?(\.{2,3}|…)/i;
     for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) {
       // "Gagal (0)" = nama status di papan PreOrder (chip dan tombolnya), bukan pesan error.
+      // "1 baris tidak ditemukan: Moka / S" = isi pratinjau tempel yang memang diterangkan narasi (A06).
       // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
-      const m = isi.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
+      const m = isi.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }

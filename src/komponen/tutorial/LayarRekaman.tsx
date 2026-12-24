@@ -4,7 +4,7 @@ import { tintaPudar, warna } from "../../brand";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { BEZEL_HP, LayarHP } from "../LayarHP";
 import { BEZEL_LAPTOP, LayarLaptop } from "../LayarLaptop";
-import { bebasSejak, kameraPada, rentangKotak, tataLayar, type DataRekaman, type Ketukan } from "./rekaman";
+import { bebasSejak, kameraPada, rentangKotak, ruangKotak, tataLayar, type DataRekaman, type Ketukan } from "./rekaman";
 
 /** Geometri bingkai untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
 export const ukuranLayarRekaman = (data: DataRekaman, lebarHP: number = tataLayar(data).lebarBingkai) => {
@@ -57,7 +57,10 @@ export const letakKamera = (data: DataRekaman, detik: number) => {
   // tidak turun melewati fokusBawah, yaitu tetap di atas zona subtitle.
   // Sama untuk bagian atas: bar langkah (±220–340 px) menutupi tombol di puncak layar (pemilik 18 Des).
   const fokusLayar = kam.skala * py + tyJepit;
-  const lewat = Math.max(0, fokusLayar - fokusBawah) - Math.max(0, fokusAtas - fokusLayar);
+  // Layar laptop (A06): seluruh kotak tinggi, bukan hanya titik tengahnya, dijaga di antara bar langkah dan subtitle.
+  const ruang = ruangKotak(data), separuh = data.bingkai === "laptop" ? (kam.skala * kam.tinggi * g.skala) / 2 : 0;
+  const [batasAtas, batasBawah] = separuh ? [Math.max(fokusAtas, ruang.atas + separuh), Math.min(fokusBawah, ruang.bawah - separuh)] : [fokusAtas, fokusBawah];
+  const lewat = Math.max(0, fokusLayar - batasBawah) - Math.max(0, batasAtas - fokusLayar);
   return { kam, tx, ty: tyJepit - kam.k * lewat, ox, oy };
 };
 
