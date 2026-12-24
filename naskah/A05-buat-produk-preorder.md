@@ -1,8 +1,6 @@
 # A05 · Buat produk PreOrder (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. Versi 3: 163 kalimat, 17 langkah, perkiraan 13 menit (versi 1 dinilai kurang lengkap soal variasi, harga jual, diskon, dan HPP). Suara, rekaman, dan render belum dibuat.
-- **Menunggu aplikasi** (pemilik 24 Des 2026): Buka PO akan membuat produk tampil "coming soon" dengan hitung mundur dan rail sendiri. Sesudah tayang, tulis ulang langkah 3
-  dan kalimat "langsung tampil/bisa dipesan" di langkah 13 sampai 15. Jangan buat suara atau rekaman sebelum itu.
+- **Status:** draf, menunggu persetujuan pemilik. Versi 4: 173 kalimat, 17 langkah, perkiraan 14 menit (versi 1 dinilai kurang lengkap soal variasi, harga jual, diskon, dan HPP). Suara, rekaman, dan render belum dibuat.
 - **Data:** `naskah/tutorial/A05-buat-produk-preorder.json`. Lanjutan A04 (produk ready stock, form lengkap); yang sama cukup disebut singkat.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
 - **Susunan (putusan pemilik 24 Des 2026):** A04 ready stock, A05 PreOrder, A06 pengaturan toko.
@@ -11,7 +9,9 @@
 Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disimpan) dan kode Kelolify (`ProductForm.tsx`,
 `QuickProductForm.tsx`, `productList.ts`, `poQuota.ts`, `pricing.ts`, `productShare.ts`, migrasi 5340).
 - Tab form: General, Variasi, Harga, Berat, Stok, Foto. Tipe Produk tidak bisa diubah setelah disimpan.
-- **Tanggal Buka PO hanya tersimpan sebagai catatan.** Tidak ada kode yang menunda tayang: produk PO langsung Open PO dan tampil setelah Simpan.
+- **Coming Soon** (Kelolify PR #2497, tayang 24 Des 2026; dilihat di toko contoh, produk Gamis Nayra). Buka PO + Jam buka (WIB): kosong = langsung buka; tanggal tanpa jam = 00.00 WIB;
+  waktu mendatang = "Tampil sebagai Coming Soon", terbuka sendiri tepat waktunya. Rail Coming Soon paling atas di beranda dengan hitung mundur; halaman produk bisa dibuka, tombolnya "PO Belum Dibuka".
+  Pesan Bagikan ke WhatsApp: judul Coming Soon, "PO dibuka …", tutup, estimasi, diskon, link. Mengosongkan Buka PO di Edit membuat PO langsung buka (`ProductForm.tsx`, `po_open_at` jadi null).
 - Tutup PO wajib, harus sesudah Buka PO. PO ditutup otomatis bila tanggalnya sudah lewat (sehari sesudahnya, waktu WIB).
 - DP: Nominal / Pcs atau % dari harga /pcs. Tagihan DP dibuat untuk tiap pemesan saat PO ditutup.
 - Stok PO Terbatas: kuota berlaku per varian, sisanya dihitung dari pesanan. Angka kuota tidak berkurang sendiri. Sisa kuota tampil di halaman produk.
@@ -45,6 +45,7 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disim
   "Tunik Salwa" lewat Buat Produk Cepat, harganya diisi belakangan. Data lama tidak disentuh.
 - Sebelum merekam pesanan masuk/harga menyusul: kalimat "pesanan yang sudah masuk ikut" diperlihatkan di Atur Harga (lihat butir berikut).
 - Langkah Atur Harga butuh PO contoh milik video ini yang sudah ditutup dan ada pesanannya: Tunik Salwa dan satu produk cepat lain, masing-masing satu pesanan pelanggan demo, plus satu produk tanpa pesanan. Data UJI tidak disubmit.
+- Gamis Nadira disimpan dengan Buka PO besok 10.00 supaya tampil Coming Soon, lalu Buka PO dikosongkan lewat Edit untuk merekam keadaan Open PO.
 - Buka PO Lagi: buka lembarnya di PO contoh yang sudah tutup, isi tanggal, jangan ditekan. Perpanjang PO boleh disimpan di Gamis Nadira.
 - Tanggal 5 Januari dan Awal Februari 2027 disesuaikan bila perekaman mundur sampai lewat tanggal itu.
 - Jangan membuka Langganan Toko, Backup & Restore Toko, dan Reset Data. Nama "UJI …" di daftar produk ditutup.
