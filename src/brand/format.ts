@@ -24,6 +24,16 @@ export const zonaAman = {
   kanan: 120,
 } as const;
 
+/** Bentuk video tutorial. Bawaan tegak 9:16; mendatar 16:9 hanya untuk episode yang layarnya laptop (A06, pemilik 24 Des 2026). */
+export type BentukVideo = "tegak" | "mendatar";
+export const UKURAN_VIDEO = {
+  tegak: { lebar: LEBAR, tinggi: TINGGI },
+  mendatar: { lebar: 1920, tinggi: 1080 },
+} as const;
+/** Video mendatar (YouTube, WhatsApp) tidak tertutup tombol aplikasi: cukup tepi yang lega. */
+export const zonaAmanMendatar = { atas: 60, bawah: 60, kiri: 120, kanan: 120 } as const;
+export const bentukDari = (lebar: number, tinggi: number): BentukVideo => (lebar > tinggi ? "mendatar" : "tegak");
+
 export const lebarAman = LEBAR - zonaAman.kiri - zonaAman.kanan; // 900
 export const tinggiAman = TINGGI - zonaAman.atas - zonaAman.bawah; // 1280
 

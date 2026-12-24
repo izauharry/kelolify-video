@@ -2,6 +2,7 @@
  * Bentuk data satu episode tutorial pembeli. Sumbernya `naskah/tutorial/<id>.json` (naskah yang
  * disetujui pemilik = sumber kebenaran: teks, waktu, sorotan). Semua waktu dalam detik REKAMAN.
  */
+import type { BentukVideo } from "../../brand";
 import type { DataRekaman, Kalimat, Langkah } from "../../komponen";
 
 export type DataEpisode = {
@@ -10,6 +11,8 @@ export type DataEpisode = {
   status: "draf" | "disetujui";
   /** "admin" = serial tutorial admin toko (sapaan Anda, keluar di out/tutorial-admin/). Kosong = serial pembeli. */
   seri?: "admin";
+  /** Bentuk video yang dirender. Kosong = tegak saja. Bentuk mendatar jadi komposisi `Tutorial-<id>-mendatar`. */
+  bentuk?: BentukVideo[];
   catatan?: string;
   label: string;
   judul: string;

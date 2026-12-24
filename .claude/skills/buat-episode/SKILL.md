@@ -146,7 +146,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5g. **Tombol di tepi atas/bawah layar** (pemilik 18 Des, pratinjau ep3: "bagian bawah tertutup subtitle", "bagian
    atas juga tertutup"): saat zoom, kamera membawa tombol ke tengah, HP boleh terangkat/turun (latar terlihat).
    `BATAS_FOKUS_BAWAH`/`ATAS` di `LayarRekaman.tsx`; cek-sop GAGAL bila kotak klik/sorot masuk zona subtitle
-   (≥ 1290 px) atau bar langkah (≤ 345 px). Judul bar langkah tidak boleh terpotong (ekor p/g/j).
+   (≥ 1290 px) atau bar langkah (≤ 345 px). Judul bar langkah tidak boleh terpotong (ekor p/g/j). Judul yang terlalu lebar jadi "…": cek-sop 2c mengukur lebar hurufnya (A11, 24 Des 2026), bukan jumlah hurufnya.
 5h. **Waktu rekaman vs ketukan** (ep3): video Playwright bisa mendahului jam peristiwa ±1 dtk per bagian
    (bingkai pertama telat). Ukur per bagian (efek ketukan/gulir di video vs `t`) dan koreksi di `--gabung`
    (`MENDAHULUI`). Layar yang membeku kosong saat memuat dibuang; bila tak ada bingkai bersih, bingkai diam
@@ -275,6 +275,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    berubah sesudah pratinjau → render ulang semua potongan yang terkena, supaya `--banding` tidak GAGAL karena baris subtitle berbeda.
    **Tab render di PC: `--serentak 4`** (A10, 24 Des 2026): dengan 8 tab, render penuh gagal kehabisan memori walaupun RAM bebas 7 GB; dengan 4 tab, episode 8,5 menit
    selesai ±27 menit. Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
+   **Memori PC tetap bisa habis dengan 4 tab** (A12, 24 Des 2026: kode 0xC000012D, gagal tiga kali karena aplikasi Android/WSA dan Chrome terbuka): cek sisa commit
+   Windows sebelum mulai; di bawah ±4 GB pakai `--serentak 2` dan `--cache-video 300` (A15: 12 bingkai/dtk, episode 11 menit selesai 54 menit tanpa gagal). Jalankan ulang perintah yang sama: potongan yang jadi dipakai lagi.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
@@ -303,6 +305,13 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   langkah di `scripts/rekam/<kode>-langkah.cjs`, lalu `susun-reel.py` menatanya ke waktu kata di suara jadi. Klik dan sorot disebut dengan kata yang
   diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
   Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
+- **Sorot menunggu gulirnya selesai** (A15, 24 Des 2026): sorot yang waktunya jatuh saat layar masih bergulir dianggap "isinya berganti" oleh `tampil-sampai.py`, jadi
+  kotaknya cuma tampil 0,1 dtk. Mulai sorot ±0,12 dtk sesudah gulir berhenti (lihat `tampilSejak` di keluaran `--cek`). Sesudah kotaknya rapi, gambar semua kotak di atas
+  rekaman jadi dan lihat satu per satu. Kode internal di layar (mis. "(mig 4330)") dihapus dari potretnya, lalu dilaporkan sebagai temuan aplikasi.
+- `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
+- **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
+  Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
+  MutationObserver: disapu berkala, lalu tiap potret dibaca OCR. Awal langkah harus sama dengan akhir langkah sebelumnya (saklar dan isian yang sudah diubah).
 - **Jumlah bingkai hasil gabungan harus sama** dengan yang dicetak `susun-reel.py` ("seharusnya N"). Butir terakhir yang melewati ujung langkah
   membuat semua langkah sesudahnya terlambat dari suara (A04: 0,2 dtk); skripnya memberi AWAS, majukan butir itu lewat `-geser.json`.
 - **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar
@@ -353,3 +362,14 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   angka dan baris yang disebut narasinya. (b) Foto atau pesan setinggi layar tidak disorot utuh; sorot nominalnya saja. (c) Waktu klik diatur lewat `<kode>-geser.json`
   dengan `w` positif, karena angka negatif berarti sebelum kalimatnya mulai. (d) Gulir melewati daftar kartu yang mirip ditandai "kedipan" oleh `cek-hasil.py`: lihat
   `kedipan.png` dulu sebelum mengubah apa pun. (e) Nama tombol ikut status: "Batalkan Pembayaran" jadi "Batalkan Pelunasan" sesudah lunas; siapkan tagihan yang baru dibayar sebagian.
+- **Episode cara cepat mendemokan semua jalan pintasnya** (pemilik 24 Des 2026, A06: tempel Excel, filter, dan tarik ke bawah diminta menyusul satu per
+  satu): fitur yang dijanjikan "seperti Excel" didemokan tiap caranya dengan data yang sama, masing-masing langkah sendiri, lalu ditutup kapan memakai yang
+  mana. Coba tiap cara di toko contoh dulu, termasuk yang gagal (nama tidak cocok). Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+- **Episode laptop A06 dirender dua versi, mendatar 16:9 dan tegak 9:16** (pemilik 24 Des 2026), dari suara dan rekaman yang sama. Naskahnya memuat
+  `"bentuk": ["mendatar", "tegak"]`; komposisi mendatar = `Tutorial-<id>-mendatar`, render dengan `render-potongan.mjs <id> --mendatar`. Letak bar langkah,
+  subtitle, dan kamera tiap versi dari `tataLayar` (`rekaman.ts`); JSON rekaman bisa menyesuaikan lewat `tampilan`. Rekam 1120 × 640 (halaman laptop
+  butuh lebar ≥ 1100 px) dengan `penunjuk: "kursor"`. cek-sop 4n memeriksa kedua versi; potret keduanya dilihat sendiri (`cek-ketukan.mjs <id> --mendatar`).
+- **Tabel laptop harus terbaca di HP** (A06, 24 Des 2026): isi `tataLayar` di naskah (`zoomDasar` tegak 1,9, mendatar 1,5). Kotak tinggi (satu kolom tabel)
+  otomatis dijaga di antara bar langkah dan subtitle. Kata yang disebut beruntun (harga, modal, diskon, …) memakai satu kotak gabungan lewat `kotak` + `buang`
+  di `A06-geser.json`, bukan satu kotak per kata. Urutan perapihan: rapikan-kotak, panjangkan-sorot, bersihkan-garis, tampil-sampai, kamera-kosong.
+  Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.

@@ -1,5 +1,5 @@
-import { AbsoluteFill } from "remotion";
-import { zonaAman } from "../brand";
+import { AbsoluteFill, useVideoConfig } from "remotion";
+import { bentukDari, zonaAman, zonaAmanMendatar } from "../brand";
 
 /**
  * Wadah isi adegan yang menjaga teks dan tombol di dalam zona aman TikTok/Reels
@@ -10,15 +10,18 @@ export const AreaAman: React.FC<{
   children: React.ReactNode;
   tampilkanZona?: boolean;
   style?: React.CSSProperties;
-}> = ({ children, tampilkanZona = false, style }) => (
+}> = ({ children, tampilkanZona = false, style }) => {
+  const { width, height } = useVideoConfig();
+  const zona = bentukDari(width, height) === "mendatar" ? zonaAmanMendatar : zonaAman;
+  return (
   <AbsoluteFill>
     <div
       style={{
         position: "absolute",
-        top: zonaAman.atas,
-        bottom: zonaAman.bawah,
-        left: zonaAman.kiri,
-        right: zonaAman.kanan,
+        top: zona.atas,
+        bottom: zona.bawah,
+        left: zona.kiri,
+        right: zona.kanan,
         outline: tampilkanZona ? "4px dashed rgba(255, 0, 128, 0.6)" : undefined,
         ...style,
       }}
@@ -26,4 +29,5 @@ export const AreaAman: React.FC<{
       {children}
     </div>
   </AbsoluteFill>
-);
+  );
+};

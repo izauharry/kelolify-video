@@ -994,8 +994,6 @@
       "tempat": "admin, Produksi"
     },
     {
-      "istilah": "Kembalikan ke Ready",
-      "tempat": "admin, Produksi",
       "istilah": "Pelanggan Saya",
       "tempat": "admin, Saldo"
     },
@@ -1456,6 +1454,78 @@
       "tempat": "admin, Tagihan, Pembeli umum"
     },
     {
+      "istilah": "Tambah Produk v2",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Harga & Stok",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Harga jual bervariasi",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Isi otomatis",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Tempel dari Excel",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Salin tabel",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Terapkan ke semua",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Isi yang kosong",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Timpa semua",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Hapus saringan",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Hanya yang kosong",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Status isian",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Periksa",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Urungkan",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Pintasan",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Salin aturan dari produk lain",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Buka Form Tabel (v2)",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
+      "istilah": "Terapkan",
+      "tempat": "admin, form Tambah Produk v2 (laptop)"
+    },
+    {
       "istilah": "Jadwal PO",
       "tempat": "admin, Tambah Produk"
     },
@@ -1506,6 +1576,598 @@
     {
       "istilah": "PO Belum Dibuka",
       "tempat": "toko, beranda dan halaman produk"
+    },
+    {
+      "istilah": "Identitas Toko",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Unggah Logo",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Ganti Logo",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "WhatsApp Admin",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Coba buka",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Order via WhatsApp",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Tampil di Google",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Judul di Google",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Deskripsi di Google",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Perkiraan tampil di Google",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Google Search Console",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Cara mendapatkan kode",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Akun baru langsung aktif",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Boleh pesan produk PO",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Keep & Tagihan",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hangus otomatis",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Batalkan otomatis",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Tagihan Tanpa ACC",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Terbitkan otomatis",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Tagihan + Kirim",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Mode Tagihan",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Dua mode",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hanya Tagihan + Kirim",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hanya Tagihan Saja",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Biaya Dropship/Packing",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Nominal per kiriman",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Katalog Pelanggan",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Direktori Mitra Terdekat",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Mitra Terdekat",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Catat statistik",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hanya anggota Grup Pelanggan",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Cadangan stok",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Markup minimum",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Produk Boleh Disalin Toko Lain",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Produk & Stok",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Sisa PO Otomatis Jadi Ready Stok",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Detail Produksi",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hapus Foto Produk Lama",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Hapus Sekarang",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Setelan tersimpan",
+      "tempat": "admin, Pengaturan Website"
+    },
+    {
+      "istilah": "Buat otomatis",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Customer Biasa",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Daftar Pelanggan",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Aktif",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "General",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Tambah Alamat Utama",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Simpan Alamat",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Level Pelanggan",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Tidak ada handler",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Super Admin",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Aksi Masal",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Tetapkan Admin Handler",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Tetapkan Grup Pelanggan",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Simpan & Approve",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Buatkan Akun",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Nonaktifkan",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Nonaktif",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Aktifkan Kembali",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Daftar Admin",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Assignment",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Super Admin",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Admin Umum",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Admin Biaya",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Pelanggan di-handle",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Order aktif",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Lihat Pelanggan",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Tutup",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Simpan Admin",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Centang semua",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Kosongkan semua",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Cari izin",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Sensitif",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Pesanan & Pengiriman",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Kelola pengiriman",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Scan packing pengiriman",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Ubah harga & diskon pesanan",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Tagihan & Pembayaran",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Kelola tagihan",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Konfirmasi pembayaran",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Kirim barang belum lunas",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Saldo & Poin",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Verifikasi top-up saldo",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Tambah & kurangi saldo pelanggan",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Lihat halaman stok",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Edit stok & opname",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Katalog Produk",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Pelanggan & Komunikasi",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Kelola pelanggan",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Login sebagai pelanggan",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Batalkan transaksi kasir",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Keuangan & Laporan",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Lihat komisi sendiri",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Pengaturan Toko",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Data & Sistem",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Khusus Super Admin",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Simpan Perizinan",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Akses dibatasi",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Assign",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Ganti Admin",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Edit Akun",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Buat otomatis",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Kirim via WhatsApp",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Nonaktifkan",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Filter admin & jenis aktivitas",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Unduh CSV",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Lihat aktivitas apa saja yang tercatat",
+      "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Terapkan",
+      "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Aktif",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Diskon",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Grup tersimpan",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Tambah Grup",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Nonaktif",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Tambah Merek",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Lihat dampak",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Simpan Diskon per Merek",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Produk Non Web",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Auto Naik ke Grup Ini",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Min. Total Belanja",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Min. Jumlah Order",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Penuhi semua syarat",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Cukup salah satu",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Periode Hitung",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Sepanjang waktu",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Bulan berjalan",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Tahun berjalan",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "N hari terakhir",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Auto Naik",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Terapkan ke Semua Pelanggan",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Terapkan Aturan Sekarang",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Pendaftaran Mandiri",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Mitra",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Syarat Top-up Saldo Minimal",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Masa Aktif Keanggotaan",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Masa Aktif",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Admin Handler Otomatis",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Manual",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Admin tertentu",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Acak (bagi rata)",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Simpan Setelan Handler",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Handler otomatis per grup",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Simpan Aturan",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Ikut default toko",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Pengajuan Mitra Terbaru",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Menunggu dikonfirmasi",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Disetujui",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Ditolak",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Hapus Grup",
+      "tempat": "admin, Grup Pelanggan"
+    },
+    {
+      "istilah": "Kembalikan ke Ready",
+      "tempat": "admin, Produksi"
     }
   ]
 }
