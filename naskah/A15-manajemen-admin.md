@@ -28,7 +28,9 @@ sudah punya admin handler". Langkah 11 baru bisa direkam apa adanya sesudah ini 
   `admin_assign_handler`) diblok di perekam; hasilnya jawaban tiruan, dan disebut di laporan.
 - "Rani" fiktif, disisipkan di jawaban daftar admin. Nama, email, dan nomor admin lain diganti data fiktif, lalu dicek OCR.
 - Nonaktifkan, Hapus Permanen, dan Kirim via WhatsApp hanya disorot. Layar Akses dibatasi direkam dengan izin tiruan.
-- Tab Log Aktivitas memuat nama data uji: samarkan dengan daftar putih.
+- Tab Log Aktivitas diisi catatan tiruan.
+- Direkam 24 Des 2026: langkah 1–10 dan 12–15 (`scripts/rekam/A15-langkah.cjs`, data tiruan `A15-tiruan.cjs`; ulang penuh ±7 menit). Langkah 11 menunggu
+  putusan tab Assignment. Potretnya hanya di container utas ini.
 
 ## Teks WA pengantar
 Halo Kak, ini video cara membuat akun admin untuk karyawan: menambah admin, mengatur izinnya, membagi mitra ke admin, sampai melihat siapa mengerjakan apa. Setelah nonton, coba buat satu akun dulu ya.
