@@ -1,0 +1,912 @@
+{
+  "id": "A10-halaman-saldo",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN (sapaan Anda). Halaman Kelola Saldo. Waktu masih perkiraan, dirapikan dari suara jadi.",
+  "label": "Tutorial admin · Episode 10",
+  "judul": "Mengurus saldo pelanggan",
+  "sorotJudul": "saldo pelanggan",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A10-halaman-saldo",
+  "potong": {
+    "mulai": 0,
+    "selesai": 576.62
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenalan dengan halaman Saldo",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Perlu Dicek: baca pengajuannya",
+      "mulai": 53.53
+    },
+    {
+      "nomor": 3,
+      "judul": "Cek & Setujui: uangnya sudah masuk",
+      "mulai": 93.79
+    },
+    {
+      "nomor": 4,
+      "judul": "Nominal disetujui bisa diubah",
+      "mulai": 132.08
+    },
+    {
+      "nomor": 5,
+      "judul": "Tolak: uangnya belum masuk",
+      "mulai": 162.02
+    },
+    {
+      "nomor": 6,
+      "judul": "Top-up Saldo: catat titipan",
+      "mulai": 227.29
+    },
+    {
+      "nomor": 7,
+      "judul": "Saldo Pelanggan: sisa tiap orang",
+      "mulai": 279.51
+    },
+    {
+      "nomor": 8,
+      "judul": "Riwayat Saldo: masuk dan keluar",
+      "mulai": 313.34
+    },
+    {
+      "nomor": 9,
+      "judul": "Bagikan ke WhatsApp",
+      "mulai": 350.04
+    },
+    {
+      "nomor": 10,
+      "judul": "Saldo dipakai bayar tagihan",
+      "mulai": 367.94
+    },
+    {
+      "nomor": 11,
+      "judul": "Penyesuaian: tarik saldo",
+      "mulai": 395.86
+    },
+    {
+      "nomor": 12,
+      "judul": "Penyesuaian: betulkan salah catat",
+      "mulai": 435.34
+    },
+    {
+      "nomor": 13,
+      "judul": "Tambah Saldo: refund dan retur",
+      "mulai": 478.45
+    },
+    {
+      "nomor": 14,
+      "judul": "Riwayat Top-up: siapa mencatat",
+      "mulai": 517.25
+    },
+    {
+      "nomor": 15,
+      "judul": "Atur siapa yang boleh mengubah",
+      "mulai": 544.41
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.45,
+      "selesai": 5.38,
+      "teks": "Halo! Ada pelanggan yang titip uang dulu, belanjanya belakangan?",
+      "narasiDari": "[cheerfully] Halo! Ada pelanggan yang titip uang dulu, belanjanya belakangan? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 5.68,
+      "selesai": 9.76,
+      "teks": "Atau ada pesanan batal, padahal uangnya sudah masuk?",
+      "narasiDari": "[friendly] Atau ada pesanan batal, padahal uangnya sudah masuk? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 10.06,
+      "selesai": 14.64,
+      "teks": "Uang seperti itu disimpan di Saldo, atas nama pelanggannya.",
+      "sorot": "Saldo",
+      "narasiDari": "[friendly] Uang seperti itu disimpan di Saldo, atas nama pelanggannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 14.94,
+      "selesai": 19.37,
+      "teks": "Di video ini, kita pelajari cara mengurusnya sampai rapi.",
+      "narasiDari": "[friendly] Di video ini, kita pelajari cara mengurusnya sampai rapi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 19.67,
+      "selesai": 22.29,
+      "teks": "Buka menu Saldo di bawah layar.",
+      "sorot": "Saldo",
+      "narasiDari": "[friendly] Buka menu Saldo di bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 22.59,
+      "selesai": 26.61,
+      "teks": "Kotak kiri menunjukkan total saldo semua pelanggan.",
+      "narasiDari": "[friendly] Kotak kiri menunjukkan total saldo semua pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 26.91,
+      "selesai": 31.55,
+      "teks": "Ingat, ini uang titipan, jadi jangan dihitung sebagai omset.",
+      "narasiDari": "[friendly] Ingat, ini uang titipan, jadi jangan dihitung sebagai omset. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 31.85,
+      "selesai": 35.87,
+      "teks": "Kotak kanan menunjukkan top-up yang perlu Anda cek.",
+      "narasiDari": "[friendly] Kotak kanan menunjukkan top-ap yang perlu Anda cek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 36.17,
+      "selesai": 39.77,
+      "teks": "Kotaknya jadi kuning kalau ada yang menunggu.",
+      "narasiDari": "[friendly] Kotaknya jadi kuning kalau ada yang menunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 40.07,
+      "selesai": 44.71,
+      "teks": "Pelanggan Saya hanya menampilkan pelanggan yang Anda pegang.",
+      "sorot": "Pelanggan Saya",
+      "narasiDari": "[friendly] Pelanggan Saya hanya menampilkan pelanggan yang Anda pegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 45.01,
+      "selesai": 48.4,
+      "teks": "Mau lihat semuanya? Pilih Semua Pelanggan.",
+      "sorot": "Semua Pelanggan",
+      "narasiDari": "[friendly] Mau lihat semuanya? Pilih Semua Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 48.7,
+      "selesai": 52.93,
+      "teks": "Di bawahnya ada tiga tab. Kita mulai dari Perlu Dicek.",
+      "sorot": "Perlu Dicek",
+      "narasiDari": "[friendly] Di bawahnya ada tiga tab. Kita mulai dari Perlu Dicek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 53.58,
+      "selesai": 58.22,
+      "teks": "Isinya top-up yang diajukan pelanggan dari toko online Anda.",
+      "narasiDari": "[cheerfully] Isinya top-ap yang diajukan pelanggan dari toko online Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 58.52,
+      "selesai": 63.31,
+      "teks": "Contohnya, Lina mengajukan top-up 500 ribu lewat transfer BCA.",
+      "narasiDari": "[friendly] Contohnya, Lina mengajukan top-ap 500 ribu lewat transfer BCA. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 63.61,
+      "selesai": 68.74,
+      "teks": "Di kartunya ada nama, nominal, rekening tujuan, dan waktu kirimnya.",
+      "narasiDari": "[friendly] Di kartunya ada nama, nominal, rekening tujuan, dan waktu kirimnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 69.04,
+      "selesai": 74.32,
+      "teks": "Kalau ada tulisan kode unik, jumlah transfernya beda beberapa rupiah.",
+      "narasiDari": "[friendly] Kalau ada tulisan kode unik, jumlah transfernya beda beberapa rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 74.62,
+      "selesai": 79.33,
+      "teks": "Kode unik membantu Anda menemukan transfernya di mutasi bank.",
+      "narasiDari": "[friendly] Kode unik membantu Anda menemukan transfernya di mutasi bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 79.63,
+      "selesai": 82.88,
+      "teks": "Yang masuk ke saldo Lina tetap 500 ribu.",
+      "narasiDari": "[friendly] Yang masuk ke saldo Lina tetap 500 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 83.18,
+      "selesai": 88.18,
+      "teks": "Foto kecil di kiri itu bukti transfernya. Klik untuk memperbesar.",
+      "narasiDari": "[friendly] Foto kecil di kiri itu bukti transfernya. Klik untuk memperbesar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 88.48,
+      "selesai": 93.19,
+      "teks": "Kalau tulisannya Tanpa bukti, biasanya pelanggan bayar tunai.",
+      "narasiDari": "[friendly] Kalau tulisannya Tanpa bukti, biasanya pelanggan bayar tunai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 93.84,
+      "selesai": 97.23,
+      "teks": "Sekarang klik Cek & Setujui di kartu Lina.",
+      "sorot": "Cek & Setujui",
+      "narasiDari": "[cheerfully] Sekarang klik Cek dan Setujui di kartu Lina. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 97.53,
+      "selesai": 101.9,
+      "teks": "Jangan cuma percaya fotonya. Buka dulu mutasi bank Anda.",
+      "narasiDari": "[friendly] Jangan cuma percaya fotonya. Buka dulu mutasi bank Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 102.2,
+      "selesai": 105.51,
+      "teks": "Cocokkan nominal, rekening, dan waktunya.",
+      "narasiDari": "[friendly] Cocokkan nominal, rekening, dan waktunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 105.81,
+      "selesai": 111.02,
+      "teks": "Uangnya sudah masuk? Lihat Nominal disetujui, isinya sudah 500 ribu.",
+      "sorot": "Nominal disetujui",
+      "narasiDari": "[friendly] Uangnya sudah masuk? Lihat Nominal disetujui, isinya sudah 500 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 111.32,
+      "selesai": 114.7,
+      "teks": "Catatan untuk pelanggan boleh dikosongkan.",
+      "narasiDari": "[friendly] Catatan untuk pelanggan boleh dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 115.0,
+      "selesai": 118.25,
+      "teks": "Lalu klik tombol hijau Setujui di bawah.",
+      "sorot": "Setujui",
+      "narasiDari": "[friendly] Lalu klik tombol hijau Setujui di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 118.55,
+      "selesai": 122.85,
+      "teks": "Angka di tombolnya bisa beda sedikit, karena kode unik.",
+      "narasiDari": "[friendly] Angka di tombolnya bisa beda sedikit, karena kode unik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 123.15,
+      "selesai": 127.58,
+      "teks": "Saldo Lina langsung bertambah, dan Lina dapat notifikasi.",
+      "narasiDari": "[friendly] Saldo Lina langsung bertambah, dan Lina dapat notifikasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 127.88,
+      "selesai": 131.48,
+      "teks": "Uangnya juga otomatis tercatat di Saldo Bank.",
+      "sorot": "Saldo Bank",
+      "narasiDari": "[friendly] Uangnya juga otomatis tercatat di Saldo Bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 132.13,
+      "selesai": 137.06,
+      "teks": "Berikutnya Tari. Ia mengajukan 300 ribu, bayarnya tunai di toko.",
+      "narasiDari": "[cheerfully] Berikutnya Tari. Ia mengajukan 300 ribu, bayarnya tunai di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 137.36,
+      "selesai": 140.67,
+      "teks": "Tapi uang yang Anda terima cuma 250 ribu.",
+      "narasiDari": "[friendly] Tapi uang yang Anda terima cuma 250 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 140.97,
+      "selesai": 145.13,
+      "teks": "Tidak perlu ditolak. Klik Cek & Setujui seperti tadi.",
+      "sorot": "Cek & Setujui",
+      "narasiDari": "[friendly] Tidak perlu ditolak. Klik Cek dan Setujui seperti tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 145.43,
+      "selesai": 148.54,
+      "teks": "Ganti Nominal disetujui jadi 250 ribu.",
+      "sorot": "Nominal disetujui",
+      "narasiDari": "[friendly] Ganti Nominal disetujui jadi 250 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 148.84,
+      "selesai": 152.99,
+      "teks": "Muncul tulisan bahwa angkanya berbeda dari pengajuan.",
+      "narasiDari": "[friendly] Muncul tulisan bahwa angkanya berbeda dari pengajuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 153.29,
+      "selesai": 157.31,
+      "teks": "Tenang, nominal aslinya tetap tersimpan di catatan.",
+      "narasiDari": "[friendly] Tenang, nominal aslinya tetap tersimpan di catatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 157.61,
+      "selesai": 161.42,
+      "teks": "Klik Setujui. Yang masuk ke saldo Tari 250 ribu.",
+      "sorot": "Setujui",
+      "narasiDari": "[friendly] Klik Setujui. Yang masuk ke saldo Tari 250 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 162.07,
+      "selesai": 166.22,
+      "teks": "Sekarang Wati. Ada dua pengajuan, sama-sama 200 ribu.",
+      "narasiDari": "[cheerfully] Sekarang Wati. Ada dua pengajuan, sama-sama 200 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 166.52,
+      "selesai": 172.15,
+      "teks": "Kelolify memberi tanda kuning, karena jarak kirimnya kurang dari 30 menit.",
+      "narasiDari": "[friendly] Kelolifai memberi tanda kuning, karena jarak kirimnya kurang dari 30 menit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 172.45,
+      "selesai": 177.72,
+      "teks": "Bisa jadi Wati terkirim dua kali, bisa juga memang transfer dua kali.",
+      "narasiDari": "[friendly] Bisa jadi Wati terkirim dua kali, bisa juga memang transfer dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 178.02,
+      "selesai": 182.53,
+      "teks": "Cek mutasi bank. Di contoh ini, uang yang masuk cuma satu.",
+      "narasiDari": "[friendly] Cek mutasi bank. Di contoh ini, uang yang masuk cuma satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 182.83,
+      "selesai": 187.54,
+      "teks": "Setujui satu pengajuan, lalu klik Tolak di pengajuan satunya.",
+      "sorot": "Tolak",
+      "narasiDari": "[friendly] Setujui satu pengajuan, lalu klik Tolak di pengajuan satunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 187.84,
+      "selesai": 192.21,
+      "teks": "Alasannya wajib diisi. Anda bisa pilih Dana belum masuk.",
+      "sorot": "Dana belum masuk",
+      "narasiDari": "[friendly] Alasannya wajib diisi. Anda bisa pilih Dana belum masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 192.51,
+      "selesai": 197.72,
+      "teks": "Atau tulis sendiri, supaya pelanggan tahu apa yang harus diperbaiki.",
+      "narasiDari": "[friendly] Atau tulis sendiri, supaya pelanggan tahu apa yang harus diperbaiki. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 198.02,
+      "selesai": 203.01,
+      "teks": "Klik Tolak Top-up. Saldo Wati tidak bertambah dari pengajuan ini.",
+      "sorot": "Tolak Top-up",
+      "narasiDari": "[friendly] Klik Tolak Top-ap. Saldo Wati tidak bertambah dari pengajuan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 203.31,
+      "selesai": 207.89,
+      "teks": "Alasan tadi otomatis dikirim ke pelanggan lewat notifikasi.",
+      "narasiDari": "[friendly] Alasan tadi otomatis dikirim ke pelanggan lewat notifikasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 208.19,
+      "selesai": 212.34,
+      "teks": "Ada juga top-up dengan tanda ungu, Pendaftaran Mitra.",
+      "sorot": "Pendaftaran Mitra",
+      "narasiDari": "[friendly] Ada juga top-ap dengan tanda ungu, Pendaftaran Mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 212.64,
+      "selesai": 216.59,
+      "teks": "Artinya pelanggan itu sedang mendaftar jadi mitra.",
+      "narasiDari": "[friendly] Artinya pelanggan itu sedang mendaftar jadi mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 216.89,
+      "selesai": 221.33,
+      "teks": "Kalau disetujui sesuai syaratnya, levelnya naik otomatis.",
+      "narasiDari": "[friendly] Kalau disetujui sesuai syaratnya, levelnya naik otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 221.63,
+      "selesai": 226.69,
+      "teks": "Kalau ditolak, pendaftarannya ikut ditolak. Jadi cek lebih teliti.",
+      "narasiDari": "[friendly] Kalau ditolak, pendaftarannya ikut ditolak. Jadi cek lebih teliti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 227.34,
+      "selesai": 231.15,
+      "teks": "Tidak semua pelanggan mengajukan top-up sendiri.",
+      "narasiDari": "[cheerfully] Tidak semua pelanggan mengajukan top-ap sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 231.45,
+      "selesai": 236.79,
+      "teks": "Misalnya, Putri transfer 300 ribu, lalu kirim buktinya lewat WhatsApp.",
+      "narasiDari": "[friendly] Misalnya, Putri transfer 300 ribu, lalu kirim buktinya lewat WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 237.09,
+      "selesai": 240.41,
+      "teks": "Anda yang mencatatnya. Klik Top-up Saldo.",
+      "sorot": "Top-up Saldo",
+      "narasiDari": "[friendly] Anda yang mencatatnya. Klik Top-ap Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 240.71,
+      "selesai": 244.8,
+      "teks": "Ketik nama atau nomor HP Putri, lalu pilih orangnya.",
+      "narasiDari": "[friendly] Ketik nama atau nomor hapé Putri, lalu pilih orangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 245.1,
+      "selesai": 247.23,
+      "teks": "Isi nominalnya 300 ribu.",
+      "narasiDari": "[friendly] Isi nominalnya 300 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 247.53,
+      "selesai": 251.82,
+      "teks": "Di Uang masuk ke, pilih rekening yang menerima uangnya.",
+      "sorot": "Uang masuk ke",
+      "narasiDari": "[friendly] Di Uang masuk ke, pilih rekening yang menerima uangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 252.12,
+      "selesai": 257.19,
+      "teks": "Kalau transfer, bukti wajib dilampirkan. Klik Pilih foto atau PDF.",
+      "sorot": "Pilih foto atau PDF",
+      "narasiDari": "[friendly] Kalau transfer, bukti wajib dilampirkan. Klik Pilih foto atau pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 257.49,
+      "selesai": 261.92,
+      "teks": "Kalau bayarnya tunai, pilih Tunai. Buktinya boleh kosong.",
+      "sorot": "Tunai",
+      "narasiDari": "[friendly] Kalau bayarnya tunai, pilih Tunai. Buktinya boleh kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 262.22,
+      "selesai": 266.03,
+      "teks": "Sebelum disimpan, lihat baris di atas tombolnya.",
+      "narasiDari": "[friendly] Sebelum disimpan, lihat baris di atas tombolnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 266.33,
+      "selesai": 270.14,
+      "teks": "Saldo Putri dari nol jadi 300 ribu. Sudah benar.",
+      "narasiDari": "[friendly] Saldo Putri dari nol jadi 300 ribu. Sudah benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 270.44,
+      "selesai": 273.75,
+      "teks": "Klik tombol Top-up, lalu klik Ya, Top-up.",
+      "sorot": "Ya, Top-up",
+      "narasiDari": "[friendly] Klik tombol Top-ap, lalu klik Ya, Top-ap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 274.05,
+      "selesai": 278.91,
+      "teks": "Saldonya langsung masuk, tidak perlu dicek lagi di Perlu Dicek.",
+      "sorot": "Perlu Dicek",
+      "narasiDari": "[friendly] Saldonya langsung masuk, tidak perlu dicek lagi di Perlu Dicek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 279.56,
+      "selesai": 282.11,
+      "teks": "Pindah ke tab Saldo Pelanggan.",
+      "sorot": "Saldo Pelanggan",
+      "narasiDari": "[cheerfully] Pindah ke tab Saldo Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 282.41,
+      "selesai": 287.12,
+      "teks": "Semua yang masih punya saldo ada di sini, dari yang terbesar.",
+      "narasiDari": "[friendly] Semua yang masih punya saldo ada di sini, dari yang terbesar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 287.42,
+      "selesai": 291.3,
+      "teks": "Cari orangnya dengan mengetik nama atau nomor HP.",
+      "narasiDari": "[friendly] Cari orangnya dengan mengetik nama atau nomor hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 291.6,
+      "selesai": 295.97,
+      "teks": "Pelanggan yang saldonya kosong juga bisa dicari di sini.",
+      "narasiDari": "[friendly] Pelanggan yang saldonya kosong juga bisa dicari di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 296.27,
+      "selesai": 299.16,
+      "teks": "Klik Lina untuk melihat rinciannya.",
+      "narasiDari": "[friendly] Klik Lina untuk melihat rinciannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 299.46,
+      "selesai": 303.9,
+      "teks": "Di atas ada tombol ke Tagihan, Keep, dan Data milik Lina.",
+      "narasiDari": "[friendly] Di atas ada tombol ke Tagihan, kip, dan Data milik Lina. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 304.2,
+      "selesai": 307.59,
+      "teks": "Kotak merah menunjukkan saldonya saat ini.",
+      "narasiDari": "[friendly] Kotak merah menunjukkan saldonya saat ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 307.89,
+      "selesai": 312.74,
+      "teks": "Dari sini juga bisa klik Top-up Saldo, tanpa mencari nama lagi.",
+      "sorot": "Top-up Saldo",
+      "narasiDari": "[friendly] Dari sini juga bisa klik Top-ap Saldo, tanpa mencari nama lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 313.39,
+      "selesai": 318.04,
+      "teks": "Lina sudah memakai saldonya untuk membayar tagihan 150 ribu.",
+      "narasiDari": "[cheerfully] Lina sudah memakai saldonya untuk membayar tagihan 150 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 318.34,
+      "selesai": 322.91,
+      "teks": "Sekarang sisanya 350 ribu. Catatannya ada di Riwayat Saldo.",
+      "sorot": "Riwayat Saldo",
+      "narasiDari": "[friendly] Sekarang sisanya 350 ribu. Catatannya ada di Riwayat Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 323.21,
+      "selesai": 328.14,
+      "teks": "Tanda hijau berarti uang masuk, tanda merah berarti uang keluar.",
+      "narasiDari": "[friendly] Tanda hijau berarti uang masuk, tanda merah berarti uang keluar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 328.44,
+      "selesai": 333.01,
+      "teks": "Bayar Tagihan artinya saldo dipakai untuk melunasi tagihan.",
+      "sorot": "Bayar Tagihan",
+      "narasiDari": "[friendly] Bayar Tagihan artinya saldo dipakai untuk melunasi tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 333.31,
+      "selesai": 336.77,
+      "teks": "Klik barisnya kalau mau membuka tagihannya.",
+      "narasiDari": "[friendly] Klik barisnya kalau mau membuka tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 337.07,
+      "selesai": 340.88,
+      "teks": "Pengembalian Dana berarti uang kembali ke saldo.",
+      "sorot": "Pengembalian Dana",
+      "narasiDari": "[friendly] Pengembalian Dana berarti uang kembali ke saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 341.18,
+      "selesai": 345.33,
+      "teks": "Misalnya karena barang yang sudah dibayar dibatalkan.",
+      "narasiDari": "[friendly] Misalnya karena barang yang sudah dibayar dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 345.63,
+      "selesai": 349.44,
+      "teks": "Daftarnya panjang? Pilih Masuk atau Keluar saja.",
+      "narasiDari": "[friendly] Daftarnya panjang? Pilih Masuk atau Keluar saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 350.09,
+      "selesai": 353.9,
+      "teks": "Pelanggan sering tanya sisa saldonya lewat chat?",
+      "narasiDari": "[cheerfully] Pelanggan sering tanya sisa saldonya lewat chat? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 354.2,
+      "selesai": 357.44,
+      "teks": "Klik Bagikan ke WhatsApp di kotak merah.",
+      "sorot": "Bagikan ke WhatsApp",
+      "narasiDari": "[friendly] Klik Bagikan ke WhatsApp di kotak merah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 357.74,
+      "selesai": 362.88,
+      "teks": "Pesannya sudah jadi, isinya sisa saldo dan lima transaksi terakhir.",
+      "narasiDari": "[friendly] Pesannya sudah jadi, isinya sisa saldo dan lima transaksi terakhir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 363.18,
+      "selesai": 367.34,
+      "teks": "Tinggal kirim. Catatan admin tidak ikut di pesan ini.",
+      "narasiDari": "[friendly] Tinggal kirim. Catatan admin tidak ikut di pesan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 367.99,
+      "selesai": 371.51,
+      "teks": "Lalu, bagaimana saldo dipakai untuk belanja?",
+      "narasiDari": "[cheerfully] Lalu, bagaimana saldo dipakai untuk belanja? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 371.81,
+      "selesai": 376.25,
+      "teks": "Pelanggan bisa memakainya sendiri waktu membayar tagihan.",
+      "narasiDari": "[friendly] Pelanggan bisa memakainya sendiri waktu membayar tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 376.55,
+      "selesai": 381.54,
+      "teks": "Kalau minta dibantu, buka tagihannya, lalu klik Catat Pembayaran.",
+      "sorot": "Catat Pembayaran",
+      "narasiDari": "[friendly] Kalau minta dibantu, buka tagihannya, lalu klik Catat Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 381.84,
+      "selesai": 384.88,
+      "teks": "Di bagian Metode, pilih Potong Saldo.",
+      "sorot": "Potong Saldo",
+      "narasiDari": "[friendly] Di bagian Metode, pilih Potong Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 385.18,
+      "selesai": 389.97,
+      "teks": "Saldo tidak memotong tagihan sendiri, jadi harus dipilih dulu.",
+      "narasiDari": "[friendly] Saldo tidak memotong tagihan sendiri, jadi harus dipilih dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 390.27,
+      "selesai": 395.26,
+      "teks": "Cara mencatat pembayaran lengkapnya ada di video halaman Tagihan.",
+      "sorot": "Tagihan",
+      "narasiDari": "[friendly] Cara mencatat pembayaran lengkapnya ada di video halaman Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 395.91,
+      "selesai": 400.28,
+      "teks": "Sekarang Lina minta 100 ribu dari saldonya dikembalikan.",
+      "narasiDari": "[cheerfully] Sekarang Lina minta 100 ribu dari saldonya dikembalikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 400.58,
+      "selesai": 405.02,
+      "teks": "Transfer dulu uangnya ke Lina, lalu catat di Penyesuaian.",
+      "sorot": "Penyesuaian",
+      "narasiDari": "[friendly] Transfer dulu uangnya ke Lina, lalu catat di Penyesuaian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 405.32,
+      "selesai": 408.49,
+      "teks": "Pilih Kurangi Saldo, lalu isi 100 ribu.",
+      "sorot": "Kurangi Saldo",
+      "narasiDari": "[friendly] Pilih Kurangi Saldo, lalu isi 100 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 408.79,
+      "selesai": 412.46,
+      "teks": "Alasannya wajib. Klik Tarik saldo ke rekening.",
+      "sorot": "Tarik saldo ke rekening",
+      "narasiDari": "[friendly] Alasannya wajib. Klik Tarik saldo ke rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 412.76,
+      "selesai": 416.85,
+      "teks": "Di Uang keluar dari, pilih rekening yang Anda pakai.",
+      "sorot": "Uang keluar dari",
+      "narasiDari": "[friendly] Di Uang keluar dari, pilih rekening yang Anda pakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 417.15,
+      "selesai": 422.07,
+      "teks": "Bukti transfernya boleh dilampirkan, supaya gampang dicek nanti.",
+      "narasiDari": "[friendly] Bukti transfernya boleh dilampirkan, supaya gampang dicek nanti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 422.37,
+      "selesai": 427.09,
+      "teks": "Sisa saldo Lina jadi 250 ribu. Kalau sudah pas, klik Kurangi.",
+      "narasiDari": "[friendly] Sisa saldo Lina jadi 250 ribu. Kalau sudah pas, klik Kurangi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 427.39,
+      "selesai": 429.38,
+      "teks": "Lalu klik Ya, Kurangi.",
+      "sorot": "Ya, Kurangi",
+      "narasiDari": "[friendly] Lalu klik Ya, Kurangi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 429.68,
+      "selesai": 434.74,
+      "teks": "Saldo tidak bisa dikurangi melebihi isinya, jadi tidak akan minus.",
+      "narasiDari": "[friendly] Saldo tidak bisa dikurangi melebihi isinya, jadi tidak akan minus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 435.39,
+      "selesai": 439.69,
+      "teks": "Penyesuaian juga dipakai untuk membetulkan salah catat.",
+      "sorot": "Penyesuaian",
+      "narasiDari": "[cheerfully] Penyesuaian juga dipakai untuk membetulkan salah catat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 439.99,
+      "selesai": 444.28,
+      "teks": "Misalnya, top-up Putri yang 300 ribu tercatat dua kali.",
+      "narasiDari": "[friendly] Misalnya, top-ap Putri yang 300 ribu tercatat dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 444.58,
+      "selesai": 448.81,
+      "teks": "Saldonya jadi 600 ribu, padahal uangnya cuma 300 ribu.",
+      "narasiDari": "[friendly] Saldonya jadi 600 ribu, padahal uangnya cuma 300 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 449.11,
+      "selesai": 453.83,
+      "teks": "Buka saldo Putri, klik Penyesuaian, lalu pilih Kurangi Saldo.",
+      "sorot": "Kurangi Saldo",
+      "narasiDari": "[friendly] Buka saldo Putri, klik Penyesuaian, lalu pilih Kurangi Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 454.13,
+      "selesai": 458.28,
+      "teks": "Isi 300 ribu, lalu pilih alasan Koreksi top-up ganda.",
+      "sorot": "Koreksi top-up ganda",
+      "narasiDari": "[friendly] Isi 300 ribu, lalu pilih alasan Koreksi top-ap ganda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 458.58,
+      "selesai": 462.88,
+      "teks": "Pilih rekening yang sama, supaya Saldo Bank ikut benar.",
+      "sorot": "Saldo Bank",
+      "narasiDari": "[friendly] Pilih rekening yang sama, supaya Saldo Bank ikut benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 463.18,
+      "selesai": 467.68,
+      "teks": "Klik Kurangi, lalu Ya, Kurangi. Saldonya kembali 300 ribu.",
+      "sorot": "Ya, Kurangi",
+      "narasiDari": "[friendly] Klik Kurangi, lalu Ya, Kurangi. Saldonya kembali 300 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 467.98,
+      "selesai": 473.26,
+      "teks": "Catatan yang salah tetap terlihat di riwayat, begitu juga koreksinya.",
+      "narasiDari": "[friendly] Catatan yang salah tetap terlihat di riwayat, begitu juga koreksinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 473.56,
+      "selesai": 477.85,
+      "teks": "Jadi kalau ditanya pelanggan, Anda bisa menjelaskannya.",
+      "narasiDari": "[friendly] Jadi kalau ditanya pelanggan, Anda bisa menjelaskannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 478.5,
+      "selesai": 483.5,
+      "teks": "Kebalikannya, Tambah Saldo untuk mengembalikan uang ke pelanggan.",
+      "sorot": "Tambah Saldo",
+      "narasiDari": "[cheerfully] Kebalikannya, Tambah Saldo untuk mengembalikan uang ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 483.8,
+      "selesai": 487.12,
+      "teks": "Contohnya, ongkir Tari kelebihan 15 ribu.",
+      "narasiDari": "[friendly] Contohnya, ongkir Tari kelebihan 15 ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 487.42,
+      "selesai": 491.85,
+      "teks": "Pilih Tambah Saldo, isi 15 ribu, lalu klik Refund ongkir.",
+      "sorot": "Refund ongkir",
+      "narasiDari": "[friendly] Pilih Tambah Saldo, isi 15 ribu, lalu klik Refund ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 492.15,
+      "selesai": 497.01,
+      "teks": "Tulis juga nomor paketnya, supaya jelas untuk ongkir yang mana.",
+      "narasiDari": "[friendly] Tulis juga nomor paketnya, supaya jelas untuk ongkir yang mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 497.31,
+      "selesai": 501.68,
+      "teks": "Pelanggan bisa membaca alasannya, jadi tulis yang sopan.",
+      "narasiDari": "[friendly] Pelanggan bisa membaca alasannya, jadi tulis yang sopan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 501.98,
+      "selesai": 506.62,
+      "teks": "Ingat, penyesuaian juga menambah catatan uang di Saldo Bank.",
+      "sorot": "Saldo Bank",
+      "narasiDari": "[friendly] Ingat, penyesuaian juga menambah catatan uang di Saldo Bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 506.92,
+      "selesai": 511.43,
+      "teks": "Kalau uang aslinya tidak berpindah, cocokkan lagi di sana.",
+      "narasiDari": "[friendly] Kalau uang aslinya tidak berpindah, cocokkan lagi di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 511.73,
+      "selesai": 516.65,
+      "teks": "Untuk uang titipan baru, pakai Top-up Saldo, bukan Tambah Saldo.",
+      "sorot": "Top-up Saldo",
+      "narasiDari": "[friendly] Untuk uang titipan baru, pakai Top-ap Saldo, bukan Tambah Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 517.3,
+      "selesai": 519.78,
+      "teks": "Tab terakhir, Riwayat Top-up.",
+      "sorot": "Riwayat Top-up",
+      "narasiDari": "[cheerfully] Tab terakhir, Riwayat Top-ap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 520.08,
+      "selesai": 524.66,
+      "teks": "Semua top-up yang sudah disetujui atau ditolak ada di sini.",
+      "narasiDari": "[friendly] Semua top-ap yang sudah disetujui atau ditolak ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 524.96,
+      "selesai": 530.3,
+      "teks": "Di bawah nama, terlihat siapa yang mengajukan dan siapa yang mengecek.",
+      "narasiDari": "[friendly] Di bawah nama, terlihat siapa yang mengajukan dan siapa yang mengecek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 530.6,
+      "selesai": 535.6,
+      "teks": "Kalau tulisannya Dicatat admin, berarti dimasukkan oleh tim Anda.",
+      "sorot": "Dicatat admin",
+      "narasiDari": "[friendly] Kalau tulisannya Dicatat admin, berarti dimasukkan oleh tim Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 535.9,
+      "selesai": 539.63,
+      "teks": "Klik Bukti untuk membuka foto transfernya lagi.",
+      "sorot": "Bukti",
+      "narasiDari": "[friendly] Klik Bukti untuk membuka foto transfernya lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 539.93,
+      "selesai": 543.81,
+      "teks": "Mau cari yang ditolak saja? Klik Ditolak di atas.",
+      "sorot": "Ditolak",
+      "narasiDari": "[friendly] Mau cari yang ditolak saja? Klik Ditolak di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 544.46,
+      "selesai": 548.62,
+      "teks": "Karena ini soal uang, jangan semua admin diberi izin.",
+      "narasiDari": "[cheerfully] Karena ini soal uang, jangan semua admin diberi izin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 548.92,
+      "selesai": 554.33,
+      "teks": "Izinnya dipisah: satu untuk top-up, satu untuk menambah dan mengurangi.",
+      "narasiDari": "[friendly] Izinnya dipisah: satu untuk top-ap, satu untuk menambah dan mengurangi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 554.63,
+      "selesai": 559.28,
+      "teks": "Aturnya di menu Akun, Manajemen Admin, lalu Perizinan Admin.",
+      "sorot": "Perizinan Admin",
+      "narasiDari": "[friendly] Aturnya di menu Akun, Manajemen Admin, lalu Perizinan Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 559.58,
+      "selesai": 564.78,
+      "teks": "Jadi, buka Perlu Dicek setiap hari, dan cocokkan dengan mutasi bank.",
+      "sorot": "Perlu Dicek",
+      "narasiDari": "[friendly] Jadi, buka Perlu Dicek setiap hari, dan cocokkan dengan mutasi bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 565.08,
+      "selesai": 569.66,
+      "teks": "Uang titipan lewat Top-up Saldo, koreksi lewat Penyesuaian.",
+      "sorot": "Top-up Saldo",
+      "narasiDari": "[friendly] Uang titipan lewat Top-ap Saldo, koreksi lewat Penyesuaian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 569.96,
+      "selesai": 575.37,
+      "teks": "Kalau saldonya rapi, pelanggan juga tenang titip uang. Selamat bekerja!",
+      "narasiDari": "[friendly] Kalau saldonya rapi, pelanggan juga tenang titip uang. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    }
+  ],
+  "salam": "Selamat bekerja!",
+  "ringkasan": [
+    "Cocokkan dengan mutasi bank sebelum menyetujui top-up",
+    "Catat titipan langsung lewat Top-up Saldo",
+    "Cek sisa dan riwayatnya di Saldo Pelanggan",
+    "Tarik saldo dan koreksi lewat Penyesuaian",
+    "Batasi admin yang boleh mengubah saldo"
+  ],
+  "caption": {
+    "pembuka": "Pelanggan titip uang, minta refund, atau tanya sisa saldo? Ini cara mengurusnya di halaman Saldo.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}

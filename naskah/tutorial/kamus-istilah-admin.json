@@ -820,6 +820,118 @@
     {
       "istilah": "Logout",
       "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Pelanggan Saya",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Semua Pelanggan",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Nominal disetujui",
+      "tempat": "admin, Saldo, Cek Top-up"
+    },
+    {
+      "istilah": "Setujui",
+      "tempat": "admin, Saldo, Cek Top-up"
+    },
+    {
+      "istilah": "Dana belum masuk",
+      "tempat": "admin, Saldo, Tolak Top-up"
+    },
+    {
+      "istilah": "Tolak Top-up",
+      "tempat": "admin, Saldo, Tolak Top-up"
+    },
+    {
+      "istilah": "Pendaftaran Mitra",
+      "tempat": "admin, Saldo, Perlu Dicek"
+    },
+    {
+      "istilah": "Uang masuk ke",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Uang keluar dari",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Pilih foto atau PDF",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Tunai",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Ya, Top-up",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Riwayat Saldo",
+      "tempat": "admin, Saldo, Saldo Pelanggan"
+    },
+    {
+      "istilah": "Bayar Tagihan",
+      "tempat": "admin, Saldo, Riwayat Saldo"
+    },
+    {
+      "istilah": "Pengembalian Dana",
+      "tempat": "admin, Saldo, Riwayat Saldo"
+    },
+    {
+      "istilah": "Bagikan ke WhatsApp",
+      "tempat": "admin, Saldo, Saldo Pelanggan"
+    },
+    {
+      "istilah": "Catat Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Potong Saldo",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Kurangi Saldo",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Tambah Saldo",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Tarik saldo ke rekening",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Ya, Kurangi",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Koreksi top-up ganda",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Refund ongkir",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Dicatat admin",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
+      "istilah": "Bukti",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
+      "istilah": "Ditolak",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
+      "istilah": "Saldo Bank",
+      "tempat": "admin, menu Akun"
     }
   ]
 }
