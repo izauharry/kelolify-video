@@ -1,0 +1,35 @@
+# A07 · Kelola pesanan di menu PreOrder (serial tutorial admin)
+
+- **Status:** draf, menunggu persetujuan pemilik (24 Des 2026). Narasi, rekaman, dan render belum dibuat.
+- **Data:** `naskah/tutorial/A07-halaman-preorder.json` (117 kalimat, 16 langkah, perkiraan 9 menit).
+- **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
+- **Topik (putusan pemilik 24 Des 2026 17.21 WIB):** halaman PreOrder, bukan Keep. Pengaturan website menyusul nanti.
+
+## Fakta yang dipegang naskah
+Dilihat 24 Des 2026 di contoh.kelolify.com/admin/preorder (layar HP, tidak ada yang disimpan) dan kode Kelolify (`OrderBoard.tsx`,
+`PODetailClient.tsx`, `ProductionDetailClient.tsx`, `ClosedPOPanel.tsx`, `productionBoardFlags.ts`, `poStockExtraScreen.ts`, `productList.ts`).
+- Open PO diurut menurut tanggal rencana tutup; "Tutup PO terlama" = yang tanggalnya paling awal di atas.
+- Konfirmasi membuka WhatsApp berisi rekap pesanan dan memberi tanda centang. Pesanan berubah sesudahnya: label "Berubah sejak dikonfirmasi", tombol hijau lagi. Ada di Open PO dan Closed PO.
+- Tutup PO bisa massal (centang atau Pilih Semua). Produk wajib DP: Tagihan DP dibuat untuk tiap pemesan (`closePoDpLine`).
+- Buka Kembali: isi tanggal baru, Tagihan DP yang belum dibayar batal, ditolak bila ada DP yang sudah dibayar (`reopenSideEffectWarning`).
+- Salin & Kirim WA dan Download PDF berisi varian dan jumlah, tanpa nama pelanggan (`buildPORecapText`).
+- Submit ke Produksi: angka di atas pesanan jadi tambahan stok, tombolnya "Submit + N Tambahan". Kelebihan yang lebih besar dari pesanannya ditanya sekali lagi, jadi contohnya 3 menjadi 5.
+- Label Belum Lunas/Lunas = pembayaran ke supplier; HPP Belum Diisi = modal kosong; Harga Belum Ditentukan = harga jual kosong.
+- Biaya Produksi hanya di layar admin. DP 1: nominal, Sumber Dana (Tunai, Saldo Merek, rekening), bukti opsional, Simpan DP 1.
+- Tandai Ready: urut pemesan duluan; bisa per pelanggan di Rekap Per Pelanggan; Pindahkan memindah pcs ready ke pelanggan yang masih menunggu.
+- Gagal: hanya pcs yang belum datang yang batal, tagihannya ikut batal, uangnya kembali ke saldo pelanggan. Ada Batalkan Gagal.
+- Batal Submit ke Produksi hanya selama Dalam Produksi. Tombol Belum Ready membatalkan tanda ready.
+- Info Ready hanya muncul setelah produknya di Ready (`READY LENGKAP`). Selesai terisi otomatis setelah semua barang terkirim.
+
+## Rencana rekam (sesudah naskah dan suara disetujui)
+- Data baru khusus video: PO **Gamis Safira** (merek Naura Daily), HPP Rp120.000, tanpa DP, warna Mocca/Navy, ukuran M/L. Pesanan berurutan: Maya 2 Mocca M, Lina 1 Mocca M + 1 Navy L, Putri 2 Navy L (6 pcs, 3 pelanggan).
+- Submit Mocca M 3, Navy L 5 (2 tambahan). Total 8 × Rp120.000 = Rp960.000, DP 1 Rp400.000, kekurangan Rp560.000. **Angka ini hitungan; cocokkan dengan layar sebelum narasi dibuat.**
+- Lembar yang hanya dibuka, tidak ditekan: Buka Kembali, Gagal, Batal Submit ke Produksi, Belum Ready, Pindahkan. WhatsApp tidak pernah dikirim.
+- Selesai: Gamis Safira digeser dengan Tandai Selesai di akhir. Data A03, A04, A05, A06, dan UJI tidak disentuh; nama "UJI …" ditutup.
+
+## Tidak dibahas
+Sudah ada di episode lain: Merek Saya/Semua Merek (A01), Tambah Pesanan Manual dan Barcode (A03), Submit massal, Atur Harga, perpanjang PO, Buka PO Lagi (A05).
+Dilewati supaya tidak terlalu panjang: Ambil dari Ready Stok, kartu Sisa PO, Produksi Sendiri, bayar kombinasi, Lihat Detail Invoice Supplier, Hadiah Pembelian.
+
+## Teks WA pengantar
+Halo Kak, ini video cara mengelola pesanan di menu PreOrder: konfirmasi pesanan, tutup PO, kirim rekap ke supplier, catat pembayaran supplier, sampai mengabari pelanggan waktu barangnya ready. Kalau ada yang belum jelas, langsung chat ya.

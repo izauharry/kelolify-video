@@ -1,0 +1,700 @@
+{
+  "id": "A07-halaman-preorder",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN (sapaan Anda). Isi menu PreOrder: tab PO (Open/Closed PO) dan tab Produksi (Dalam Produksi, Belum Ready, Ready, Selesai). Waktu kalimat masih perkiraan sampai suaranya jadi.",
+  "label": "Tutorial admin · Episode 7",
+  "judul": "Kelola pesanan di menu PreOrder",
+  "sorotJudul": "menu PreOrder",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A07-halaman-preorder",
+  "potong": {
+    "mulai": 0,
+    "selesai": 550.21
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Open PO: pantau pesanan masuk",
+      "mulai": 21.138
+    },
+    {
+      "nomor": 2,
+      "judul": "Konfirmasi pesanan pelanggan",
+      "mulai": 84.935
+    },
+    {
+      "nomor": 3,
+      "judul": "Tutup PO, satu atau sekaligus",
+      "mulai": 124.059
+    },
+    {
+      "nomor": 4,
+      "judul": "Closed PO: siap dipesan ke supplier",
+      "mulai": 150.938
+    },
+    {
+      "nomor": 5,
+      "judul": "Rekap dan tagihan pelanggan",
+      "mulai": 181.274
+    },
+    {
+      "nomor": 6,
+      "judul": "Buka Kembali kalau PO perlu dibuka lagi",
+      "mulai": 202.876
+    },
+    {
+      "nomor": 7,
+      "judul": "Submit ke Produksi, plus tambahan stok",
+      "mulai": 224.774
+    },
+    {
+      "nomor": 8,
+      "judul": "Produksi: empat bagian dan labelnya",
+      "mulai": 264.762
+    },
+    {
+      "nomor": 9,
+      "judul": "Detail Produksi: catat bayar supplier",
+      "mulai": 302.635
+    },
+    {
+      "nomor": 10,
+      "judul": "Barang datang sebagian",
+      "mulai": 363.509
+    },
+    {
+      "nomor": 11,
+      "judul": "Atur siapa yang dapat duluan",
+      "mulai": 396.529
+    },
+    {
+      "nomor": 12,
+      "judul": "Barang yang gagal diproduksi",
+      "mulai": 421.294
+    },
+    {
+      "nomor": 13,
+      "judul": "Salah klik? Begini cara mundurnya",
+      "mulai": 454.774
+    },
+    {
+      "nomor": 14,
+      "judul": "Ready: kabari pelanggan",
+      "mulai": 472.056
+    },
+    {
+      "nomor": 15,
+      "judul": "Selesai: arsip PO",
+      "mulai": 503.421
+    },
+    {
+      "nomor": 16,
+      "judul": "Ringkasnya",
+      "mulai": 528.038
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.4,
+      "selesai": 4.794,
+      "teks": "Halo! PO sudah jalan, tapi bingung memantau pesanannya?"
+    },
+    {
+      "mulai": 4.794,
+      "selesai": 10.144,
+      "teks": "Siapa yang pesan, berapa pcs, dan barangnya sudah datang atau belum."
+    },
+    {
+      "mulai": 10.144,
+      "selesai": 15.788,
+      "teks": "Semuanya ada di menu PreOrder. Yuk, kita bahas dari awal sampai selesai."
+    },
+    {
+      "mulai": 15.788,
+      "selesai": 21.138,
+      "teks": "Contohnya Gamis Safira, produk PO yang sudah dipesan tiga pelanggan."
+    },
+    {
+      "mulai": 21.138,
+      "selesai": 26.194,
+      "teks": "Klik menu PreOrder di bawah. Yang pertama muncul adalah Open PO."
+    },
+    {
+      "mulai": 26.194,
+      "selesai": 31.985,
+      "teks": "Setiap kartu menunjukkan jumlah pemesan, jumlah pcs, dan tanggal tutupnya."
+    },
+    {
+      "mulai": 31.985,
+      "selesai": 37.409,
+      "teks": "Tutup PO terlama menaruh PO yang paling dekat waktu tutupnya di atas."
+    },
+    {
+      "mulai": 37.409,
+      "selesai": 41.582,
+      "teks": "Mau yang tutupnya masih lama? Klik Tutup PO terbaru."
+    },
+    {
+      "mulai": 41.582,
+      "selesai": 47.006,
+      "teks": "Produknya banyak? Ketik nama produk atau mereknya di kolom pencarian."
+    },
+    {
+      "mulai": 47.006,
+      "selesai": 49.782,
+      "teks": "Sekarang klik kartu Gamis Safira."
+    },
+    {
+      "mulai": 49.782,
+      "selesai": 53.735,
+      "teks": "Di atas ada ringkasannya: 6 pcs dari 3 pelanggan."
+    },
+    {
+      "mulai": 53.735,
+      "selesai": 58.276,
+      "teks": "Estimasi Profit baru terhitung kalau HPP-nya sudah diisi."
+    },
+    {
+      "mulai": 58.276,
+      "selesai": 62.818,
+      "teks": "Rekap Per Varian menghitung jumlah tiap warna dan ukuran."
+    },
+    {
+      "mulai": 62.818,
+      "selesai": 66.476,
+      "teks": "Mocca M dipesan 3 pcs, dan Navy L juga 3 pcs."
+    },
+    {
+      "mulai": 66.476,
+      "selesai": 71.606,
+      "teks": "Pindah ke Rekap Per Pelanggan. Di sini ada Maya, Lina, dan Putri."
+    },
+    {
+      "mulai": 71.606,
+      "selesai": 76.147,
+      "teks": "Di kartu Maya terlihat barang yang dipesan dan jumlahnya."
+    },
+    {
+      "mulai": 76.147,
+      "selesai": 80.321,
+      "teks": "Tab Riwayat mencatat pesanan yang dibuat dan diubah."
+    },
+    {
+      "mulai": 80.321,
+      "selesai": 84.935,
+      "teks": "Waktu dan nama orangnya ikut tercatat, jadi gampang dicek."
+    },
+    {
+      "mulai": 84.935,
+      "selesai": 89.476,
+      "teks": "Sebelum PO ditutup, pastikan dulu pesanannya tidak salah."
+    },
+    {
+      "mulai": 89.476,
+      "selesai": 92.106,
+      "teks": "Di kartu Maya, klik Konfirmasi."
+    },
+    {
+      "mulai": 92.106,
+      "selesai": 96.941,
+      "teks": "WhatsApp langsung terbuka, dan isi pesanannya sudah tertulis."
+    },
+    {
+      "mulai": 96.941,
+      "selesai": 103.1,
+      "teks": "Setelah itu tombolnya bertanda centang, supaya Anda tidak menghubungi dua kali."
+    },
+    {
+      "mulai": 103.1,
+      "selesai": 108.671,
+      "teks": "Kalau pesanannya berubah lagi, muncul label Berubah sejak dikonfirmasi."
+    },
+    {
+      "mulai": 108.671,
+      "selesai": 115.05,
+      "teks": "Tombolnya kembali hijau. Klik Konfirmasi sekali lagi untuk mengabari pelanggannya."
+    },
+    {
+      "mulai": 115.05,
+      "selesai": 119.076,
+      "teks": "Tombol PDF menyimpan rekap pesanan satu pelanggan."
+    },
+    {
+      "mulai": 119.076,
+      "selesai": 124.059,
+      "teks": "Pelanggan minta ganti warna atau ukuran? Klik Edit di kartunya."
+    },
+    {
+      "mulai": 124.059,
+      "selesai": 128.085,
+      "teks": "Kalau pesanannya sudah benar, PO-nya bisa ditutup."
+    },
+    {
+      "mulai": 128.085,
+      "selesai": 131.303,
+      "teks": "Satu produk, klik Tutup PO di kartunya."
+    },
+    {
+      "mulai": 131.303,
+      "selesai": 136.726,
+      "teks": "Kalau banyak, centang produknya satu per satu, atau klik Pilih Semua."
+    },
+    {
+      "mulai": 136.726,
+      "selesai": 140.974,
+      "teks": "Setelah itu klik Tutup PO sekali saja untuk semuanya."
+    },
+    {
+      "mulai": 140.974,
+      "selesai": 145.294,
+      "teks": "Baca bagian Yang akan terjadi, lalu klik Ya, Tutup PO."
+    },
+    {
+      "mulai": 145.294,
+      "selesai": 150.938,
+      "teks": "Kalau produknya wajib DP, Tagihan DP langsung dibuat untuk tiap pemesan."
+    },
+    {
+      "mulai": 150.938,
+      "selesai": 155.259,
+      "teks": "Gamis Safira sekarang ada di Closed PO. Klik kartunya."
+    },
+    {
+      "mulai": 155.259,
+      "selesai": 160.462,
+      "teks": "Label Belum diproses artinya varian itu belum dipesan ke supplier."
+    },
+    {
+      "mulai": 160.462,
+      "selesai": 166.768,
+      "teks": "Pelanggan titip catatan? Centang Sertakan catatan variasi sebelum mengirim rekap."
+    },
+    {
+      "mulai": 166.768,
+      "selesai": 171.088,
+      "teks": "Catatannya bisa dirapikan lewat Edit Catatan di bawah."
+    },
+    {
+      "mulai": 171.088,
+      "selesai": 176.659,
+      "teks": "Kirim rekapnya lewat Salin & Kirim WA, atau simpan dengan Download PDF."
+    },
+    {
+      "mulai": 176.659,
+      "selesai": 181.274,
+      "teks": "Rekap ini cuma berisi jumlah barang, tanpa nama pelanggan."
+    },
+    {
+      "mulai": 181.274,
+      "selesai": 184.124,
+      "teks": "Sekarang buka Rekap Per Pelanggan."
+    },
+    {
+      "mulai": 184.124,
+      "selesai": 188.076,
+      "teks": "Rekap Excel mengunduh semua pesanan ke satu file."
+    },
+    {
+      "mulai": 188.076,
+      "selesai": 192.838,
+      "teks": "Mau menagih sebelum barangnya diproduksi? Klik Buat Tagihan."
+    },
+    {
+      "mulai": 192.838,
+      "selesai": 196.791,
+      "teks": "Kalau tagihannya mau dicetak, klik Cetak Tagihan."
+    },
+    {
+      "mulai": 196.791,
+      "selesai": 202.876,
+      "teks": "Pilih dulu kertasnya: Printer Biasa untuk A4, atau Thermal untuk kertas struk."
+    },
+    {
+      "mulai": 202.876,
+      "selesai": 207.491,
+      "teks": "PO-nya kecepatan ditutup? Klik Buka Kembali di kanan atas."
+    },
+    {
+      "mulai": 207.491,
+      "selesai": 211.665,
+      "teks": "Isi tanggal tutup yang baru, lalu klik Buka Kembali."
+    },
+    {
+      "mulai": 211.665,
+      "selesai": 215.691,
+      "teks": "Pelanggan bisa pesan dan mengubah pesanannya lagi."
+    },
+    {
+      "mulai": 215.691,
+      "selesai": 219.424,
+      "teks": "Tagihan DP yang belum dibayar ikut dibatalkan."
+    },
+    {
+      "mulai": 219.424,
+      "selesai": 224.774,
+      "teks": "Tapi kalau sudah ada DP yang dibayar, PO-nya tidak bisa dibuka lagi."
+    },
+    {
+      "mulai": 224.774,
+      "selesai": 230.197,
+      "teks": "Kalau sudah pesan ke supplier, centang variannya di Rekap Per Varian."
+    },
+    {
+      "mulai": 230.197,
+      "selesai": 234.076,
+      "teks": "Semua varian sekaligus? Klik Pilih Semua Varian."
+    },
+    {
+      "mulai": 234.076,
+      "selesai": 236.559,
+      "teks": "Lalu klik Submit ke Produksi."
+    },
+    {
+      "mulai": 236.559,
+      "selesai": 240.438,
+      "teks": "Jumlahnya sudah terisi sesuai pesanan pelanggan."
+    },
+    {
+      "mulai": 240.438,
+      "selesai": 244.832,
+      "teks": "Mau pesan lebih untuk stok toko? Naikkan saja angkanya."
+    },
+    {
+      "mulai": 244.832,
+      "selesai": 248.638,
+      "teks": "Misalnya Navy L dipesan 3 pcs, lalu Anda isi 5."
+    },
+    {
+      "mulai": 248.638,
+      "selesai": 253.841,
+      "teks": "Yang 2 pcs dicatat sebagai tambahan stok, bukan pesanan pelanggan."
+    },
+    {
+      "mulai": 253.841,
+      "selesai": 259.191,
+      "teks": "Tombolnya berubah jadi Submit + 2 Tambahan. Klik kalau sudah sesuai."
+    },
+    {
+      "mulai": 259.191,
+      "selesai": 264.762,
+      "teks": "Lupa menambah? Isi belakangan lewat tombol Atur di baris Tambahan stok."
+    },
+    {
+      "mulai": 264.762,
+      "selesai": 269.229,
+      "teks": "Produknya pindah ke tab Produksi, bagian Dalam Produksi."
+    },
+    {
+      "mulai": 269.229,
+      "selesai": 274.212,
+      "teks": "Di kartunya ada tanggal submit, estimasi ready, dan jumlah pcs."
+    },
+    {
+      "mulai": 274.212,
+      "selesai": 279.194,
+      "teks": "Belum Lunas artinya Anda belum melunasi pembayaran ke supplier."
+    },
+    {
+      "mulai": 279.194,
+      "selesai": 283.588,
+      "teks": "Kalau sudah dibayar semua, labelnya berubah jadi Lunas."
+    },
+    {
+      "mulai": 283.588,
+      "selesai": 287.762,
+      "teks": "HPP Belum Diisi artinya harga modalnya masih kosong."
+    },
+    {
+      "mulai": 287.762,
+      "selesai": 292.744,
+      "teks": "Harga Belum Ditentukan artinya harga jualnya yang masih kosong."
+    },
+    {
+      "mulai": 292.744,
+      "selesai": 297.212,
+      "teks": "Tombol di atas daftar menyaring produk sesuai label itu."
+    },
+    {
+      "mulai": 297.212,
+      "selesai": 302.635,
+      "teks": "Misalnya, klik Belum Lunas untuk melihat supplier yang perlu dibayar."
+    },
+    {
+      "mulai": 302.635,
+      "selesai": 306.515,
+      "teks": "Klik kartu Gamis Safira untuk melihat detailnya."
+    },
+    {
+      "mulai": 306.515,
+      "selesai": 311.276,
+      "teks": "Pesan ke Supplier 8 pcs, sudah termasuk 2 pcs Tambahan Stok."
+    },
+    {
+      "mulai": 311.276,
+      "selesai": 315.009,
+      "teks": "Tiba menunjukkan berapa pcs yang sudah datang."
+    },
+    {
+      "mulai": 315.009,
+      "selesai": 320.653,
+      "teks": "Di bawahnya ada Biaya Produksi. Pelanggan tidak bisa melihat bagian ini."
+    },
+    {
+      "mulai": 320.653,
+      "selesai": 325.929,
+      "teks": "Total Produksi dihitung dari HPP dikali jumlah pcs, jadi Rp960.000."
+    },
+    {
+      "mulai": 325.929,
+      "selesai": 330.618,
+      "teks": "Sudah bayar DP ke supplier? Klik DP 1, lalu isi nominalnya."
+    },
+    {
+      "mulai": 330.618,
+      "selesai": 334.865,
+      "teks": "Pilih Sumber Dana, misalnya tunai atau rekening bank."
+    },
+    {
+      "mulai": 334.865,
+      "selesai": 339.921,
+      "teks": "Bukti transfernya boleh dilampirkan. Terakhir, klik Simpan DP 1."
+    },
+    {
+      "mulai": 339.921,
+      "selesai": 344.609,
+      "teks": "Kalau DP-nya Rp400.000, Kekurangan langsung jadi Rp560.000."
+    },
+    {
+      "mulai": 344.609,
+      "selesai": 349.812,
+      "teks": "Pembayaran terakhir dicatat di Pelunasan, dan ongkirnya di Ongkir."
+    },
+    {
+      "mulai": 349.812,
+      "selesai": 355.088,
+      "teks": "Bayar beberapa produk sekaligus? Centang kartunya, lalu klik Bayar."
+    },
+    {
+      "mulai": 355.088,
+      "selesai": 359.703,
+      "teks": "HPP belum tahu? Catat dulu biayanya, lalu klik Hitung HPP."
+    },
+    {
+      "mulai": 359.703,
+      "selesai": 363.509,
+      "teks": "Total biayanya otomatis dibagi ke semua varian."
+    },
+    {
+      "mulai": 363.509,
+      "selesai": 367.021,
+      "teks": "Barang datang sebagian dulu? Tidak masalah."
+    },
+    {
+      "mulai": 367.021,
+      "selesai": 370.459,
+      "teks": "Misalnya Mocca M baru datang 2 dari 3 pcs."
+    },
+    {
+      "mulai": 370.459,
+      "selesai": 374.926,
+      "teks": "Centang Mocca M di Rekap Varian, lalu klik Tandai Ready."
+    },
+    {
+      "mulai": 374.926,
+      "selesai": 380.865,
+      "teks": "Isi angka 2. Nomor paket atau tanggalnya bisa ditulis di Catatan kedatangan."
+    },
+    {
+      "mulai": 380.865,
+      "selesai": 383.421,
+      "teks": "Klik Tandai Ready sekali lagi."
+    },
+    {
+      "mulai": 383.421,
+      "selesai": 388.329,
+      "teks": "Label Mocca M sekarang Sebagian, artinya baru datang sebagian."
+    },
+    {
+      "mulai": 388.329,
+      "selesai": 391.915,
+      "teks": "Produknya juga pindah ke bagian Belum Ready."
+    },
+    {
+      "mulai": 391.915,
+      "selesai": 396.529,
+      "teks": "Garis di kartunya bertambah setiap ada barang yang datang."
+    },
+    {
+      "mulai": 396.529,
+      "selesai": 401.806,
+      "teks": "Yang pesan duluan otomatis dapat duluan, jadi 2 pcs itu untuk Maya."
+    },
+    {
+      "mulai": 401.806,
+      "selesai": 405.538,
+      "teks": "Mau memilih sendiri? Buka Rekap Per Pelanggan."
+    },
+    {
+      "mulai": 405.538,
+      "selesai": 410.594,
+      "teks": "Centang pelanggan yang barangnya datang, lalu klik Tandai Ready."
+    },
+    {
+      "mulai": 410.594,
+      "selesai": 415.65,
+      "teks": "Kalau sudah telanjur masuk ke Maya, klik Pindahkan di barangnya."
+    },
+    {
+      "mulai": 415.65,
+      "selesai": 421.294,
+      "teks": "Pilih pelanggan yang masih menunggu, isi jumlahnya, lalu klik Pindahkan."
+    },
+    {
+      "mulai": 421.294,
+      "selesai": 426.129,
+      "teks": "Bagaimana kalau supplier tidak bisa membuat salah satu warna?"
+    },
+    {
+      "mulai": 426.129,
+      "selesai": 430.156,
+      "teks": "Centang variannya, lalu klik Gagal di bawah layar."
+    },
+    {
+      "mulai": 430.156,
+      "selesai": 435.726,
+      "teks": "Pesanan yang barangnya belum datang dibatalkan, begitu juga tagihannya."
+    },
+    {
+      "mulai": 435.726,
+      "selesai": 440.415,
+      "teks": "Uang yang sudah dibayar pelanggan masuk ke Saldo Pelanggan."
+    },
+    {
+      "mulai": 440.415,
+      "selesai": 444.441,
+      "teks": "Barang yang sudah datang tetap milik pelanggannya."
+    },
+    {
+      "mulai": 444.441,
+      "selesai": 450.6,
+      "teks": "Baca dulu keterangannya sampai habis, karena pesanannya benar-benar dibatalkan."
+    },
+    {
+      "mulai": 450.6,
+      "selesai": 454.774,
+      "teks": "Salah pilih varian? Masih ada tombol Batalkan Gagal."
+    },
+    {
+      "mulai": 454.774,
+      "selesai": 460.491,
+      "teks": "Salah submit? Selama masih Dalam Produksi, klik Batal Submit ke Produksi."
+    },
+    {
+      "mulai": 460.491,
+      "selesai": 463.121,
+      "teks": "Produknya kembali ke Closed PO."
+    },
+    {
+      "mulai": 463.121,
+      "selesai": 468.765,
+      "teks": "Salah menandai ready? Centang variannya, lalu klik Belum Ready di bawah."
+    },
+    {
+      "mulai": 468.765,
+      "selesai": 472.056,
+      "teks": "Barangnya kembali ditandai belum datang."
+    },
+    {
+      "mulai": 472.056,
+      "selesai": 476.965,
+      "teks": "Setelah semua barang datang, produknya pindah ke bagian Ready."
+    },
+    {
+      "mulai": 476.965,
+      "selesai": 481.874,
+      "teks": "Yang 2 pcs tambahan tadi jadi stok Anda, dan bisa dijual lagi."
+    },
+    {
+      "mulai": 481.874,
+      "selesai": 487.812,
+      "teks": "Sekarang kabari pelanggannya. Klik produknya, lalu buka Rekap Per Pelanggan."
+    },
+    {
+      "mulai": 487.812,
+      "selesai": 493.235,
+      "teks": "Klik Info Ready di kartu Maya. Pesan WhatsApp-nya sudah siap dikirim."
+    },
+    {
+      "mulai": 493.235,
+      "selesai": 498.512,
+      "teks": "Yang sudah dikabari bertanda centang, jadi tidak ada yang terlewat."
+    },
+    {
+      "mulai": 498.512,
+      "selesai": 503.421,
+      "teks": "Lalu lanjutkan tagihan dan pengirimannya di menu Keep & Kirim."
+    },
+    {
+      "mulai": 503.421,
+      "selesai": 508.844,
+      "teks": "Kalau semua barangnya terkirim, produknya otomatis pindah ke Selesai."
+    },
+    {
+      "mulai": 508.844,
+      "selesai": 513.459,
+      "teks": "Mau dipindah lebih cepat? Klik Tandai Selesai di kartunya."
+    },
+    {
+      "mulai": 513.459,
+      "selesai": 518.441,
+      "teks": "Di Selesai, daftarnya bisa disaring: Bulan Ini atau Bulan Lalu."
+    },
+    {
+      "mulai": 518.441,
+      "selesai": 523.497,
+      "teks": "Klik Belum Terkirim untuk mengecek barang yang masih tertinggal."
+    },
+    {
+      "mulai": 523.497,
+      "selesai": 528.038,
+      "teks": "Terlalu cepat ditandai selesai? Klik Kembalikan ke Ready."
+    },
+    {
+      "mulai": 528.038,
+      "selesai": 533.241,
+      "teks": "Jadi urutannya: Open PO, Closed PO, Produksi, Ready, lalu Selesai."
+    },
+    {
+      "mulai": 533.241,
+      "selesai": 538.297,
+      "teks": "Setiap pagi, cek dulu Open PO yang sudah dekat tanggal tutupnya."
+    },
+    {
+      "mulai": 538.297,
+      "selesai": 543.647,
+      "teks": "Setelah itu cek Belum Ready, barangkali ada barang yang baru datang."
+    },
+    {
+      "mulai": 543.647,
+      "selesai": 549.806,
+      "teks": "Kalau bingung posisi produknya, cari namanya di menu PreOrder. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Open PO: pantau dan konfirmasi pesanan",
+    "Closed PO: kirim rekap ke supplier",
+    "Produksi: catat bayar dan barang datang",
+    "Ready: kabari pelanggan lewat Info Ready",
+    "Selesai: semua barang sudah terkirim"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Semua pesanan PO bisa dipantau di satu menu, dari pesanan masuk sampai barangnya terkirim. Ini isi menu PreOrder dan cara pakainya.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
