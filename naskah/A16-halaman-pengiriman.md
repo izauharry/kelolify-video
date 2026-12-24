@@ -1,6 +1,6 @@
 # A16 · Kirim paket dari halaman Pengiriman (serial tutorial admin)
 
-- **Status:** naskah versi 2 disetujui pemilik 24 Des 2026 23.38 WIB. Versi 1 disetujui 23.11 WIB, lalu direvisi pemilik 23.28 WIB. Suara Laras 12:14 dikirim 24 Des 2026, menunggu ACC. Rekaman belum dibuat.
+- **Status:** naskah versi 2 disetujui pemilik 24 Des 2026 23.38 WIB. Versi 1 disetujui 23.11 WIB, lalu direvisi pemilik 23.28 WIB. Suara Laras 12:14 dikirim 24 Des 2026, DI-ACC pemilik 25 Des 2026 00.02 WIB. Layar 19 langkah direkam 25 Des 2026 (`scripts/rekam/A16-langkah.cjs`), pratinjau menunggu OK pemilik.
 - **Data:** `naskah/tutorial/A16-halaman-pengiriman.json` (19 langkah, 169 kalimat, 12:14). SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda.
 - **Pilihan pemilik 24 Des 2026 22.49 WIB:** topik episode 16 = halaman Pengiriman, naskah lengkap.
@@ -39,6 +39,11 @@ Diterima, Kembalikan ke Siap Packing, Batalkan Pengiriman.
 - Nominal ongkir mengikuti tarif di layar. Kalau berbeda saat data dibuat, naskah disesuaikan sebelum suara dibuat.
 - Yang hanya sekali jalan: Catat Pembayaran Ongkir, Ganti Alamat, Revisi Isi, Gabungkan, Kirim Sekarang, Tandai Diterima.
 - Cek ongkir paling banyak 5 kali. WhatsApp hanya sampai pesannya siap. Nama dan nomor lain disamarkan.
+
+## Data yang dipakai saat direkam (25 Des 2026)
+- Klik sekali pakai sudah dijalankan: Set Ongkir, Catat Pembayaran, Ganti Alamat (Salwa), Revisi Isi dan Gabungkan (Intan, paket baru 33886569), Tandai Siap Kirim, Scan Packing, Cetak, Tandai Dikirim, Impor Resi, Tandai Diterima (Salwa). Rekam ulang langkah itu butuh data baru.
+- Hanya disorot, tidak diklik: Tandai Terkirim (2), Batalkan Pengiriman, Kembalikan ke Siap Packing, Retur Barang, Sudah Diambil.
+- Tiruan di browser perekam: dialog konfirmasi, layar WhatsApp dan Excel, nomor HP dan nama paket uji lama. Data toko tidak diubah olehnya.
 
 ## Tidak dibahas
 Membuat tagihan dan Request Kirim (A08), konfirmasi bukti (A09), daftar ekspedisi dan lokasi toko (usulan A17),
