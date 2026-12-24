@@ -15,7 +15,7 @@ import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { layarKosong } from "./kamera-kosong.mjs";
 import { tandaLolos } from "./lolos-sop.mjs";
-import { atasSubtitle, BAR_LANGKAH, muatTemplate, potonganLayar } from "./muat-template.mjs";
+import { atasSubtitle, bentukEpisode, muatTemplate, potonganLayar } from "./muat-template.mjs";
 
 const id = process.argv[2];
 if (!id) {
@@ -130,11 +130,16 @@ if (id >= "12") {
   }
 }
 
-// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): muat ±34 huruf.
-// Jumlah huruf saja meloloskan judul 33 huruf yang lebar hurufnya melebihi bar (A05, 24 Des 2026): hitung kira-kira lebarnya.
-const lebarJudul = (s) => [...s].reduce((n, c) => n + (/[ iljtfr.,:'I]/.test(c) ? 0.5 : /[mwMW]/.test(c) ? 1.4 : 1), 0);
-if (id >= "A05") for (const l of nas.langkah) if (lebarJudul(l.judul) > 28) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar, terpotong jadi "…" di bar langkah`);
-if (id >= "13") for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
+// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): lebar hurufnya diukur, bukan jumlahnya (A05 dan A11, 24 Des 2026:
+// "Tagihan Tanpa ACC dan Mode Tagihan" 34 huruf tetapi terpotong). 17,53 em masih muat, 18,31 em terpotong. Tanpa Python + Pillow
+// lebarnya ditaksir dari jenis hurufnya.
+if (id >= "13") {
+  const taksir = (s) => [...s].reduce((n, c) => n + (/[ iljtfr.,:'I]/.test(c) ? 0.5 : /[mwMW]/.test(c) ? 1.4 : 1), 0);
+  const ukur = "import sys,json;from PIL import ImageFont;f=ImageFont.truetype('public/font/PlusJakartaSans-variable.ttf',100);f.set_variation_by_axes([800]);print(json.dumps([f.getlength(x)/100 for x in json.loads(sys.argv[1])]))";
+  let lebar = null;
+  try { lebar = JSON.parse(execFileSync(process.platform === "win32" ? "python" : "python3", ["-c", ukur, JSON.stringify(nas.langkah.map((l) => l.judul))], { stdio: ["ignore", "pipe", "ignore"] }).toString()); } catch { /* ditaksir */ }
+  nas.langkah.forEach((l, i) => { if (lebar ? lebar[i] > 17.6 : taksir(l.judul) > 28 || l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar${lebar ? ` (${lebar[i].toFixed(1)} em, maks 17,6)` : ""}, terpotong jadi "…" di bar langkah`); });
+}
 
 // 2d. Episode beranalogi (A03, pemilik 24 Des 2026: "Layar kelolify ya tunjukkan juga caranya"; SOP 7c): tiap langkah = analogi dulu, lalu
 // layar yang menyebut apa yang diklik. Langkah terakhir (ringkasan) boleh analogi saja.
@@ -184,7 +189,7 @@ const zoomKetukan = new Map();
 {
   const kode = readFileSync("src/komponen/tutorial/rekaman.ts", "utf8");
   const angka = (nama) => Number((kode.match(new RegExp(`${nama} = ([\\d.]+)`)) || [])[1]);
-  const JEDA = angka("JEDA_GABUNG_KAMERA"), DASAR = angka("ZOOM_DASAR");
+  const JEDA = angka(rek.bingkai === "laptop" ? "JEDA_GABUNG_LAPTOP" : "JEDA_GABUNG_KAMERA"), DASAR = angka("ZOOM_DASAR");
   if (!JEDA || !DASAR) GAGAL("rekaman.ts tanpa JEDA_GABUNG_KAMERA/ZOOM_DASAR: kamera tidak bisa diperiksa");
   else {
     const [mendekat, sebelum, menjauh] = [0.9, 0.25, 0.6];
@@ -263,9 +268,10 @@ const zoomKetukan = new Map();
     const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b|\bme(ncari|nghitung|meriksa|mproses|nyimpan|nyiapkan|ngirim|mbuat|nerbitkan)( \w+)? ?(\.{2,3}|…)/i;
     for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) {
       // "Gagal (0)" = nama status di papan PreOrder (chip dan tombolnya), bukan pesan error.
+      // "1 baris tidak ditemukan: Moka / S" = isi pratinjau tempel yang memang diterangkan narasi (A06).
       // "Gagal Produksi", "Batalkan Gagal", dan badge GAGAL di Detail Produksi = fitur barang gagal diproduksi (A07), bukan pesan error.
       // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
-      const m = isi.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|(batalkan|tandai) gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
+      const m = isi.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|(batalkan|tandai) gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }
@@ -376,11 +382,11 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
 // subtitle atau di bawah bar langkah saat kamera zoom. Meniru hitungan kamera di LayarRekaman.tsx (konstanta dibaca
 // dari kodenya supaya tidak menyimpang).
 {
-  const kode = readFileSync("src/komponen/tutorial/LayarRekaman.tsx", "utf8");
+  const kode = readFileSync("src/komponen/tutorial/rekaman.ts", "utf8");
   const angka = (nama) => Number((kode.match(new RegExp(`${nama} = (\\d+)`)) || [])[1]);
   const batasBawah = angka("BATAS_FOKUS_BAWAH"), batasAtas = angka("BATAS_FOKUS_ATAS");
-  if (!batasBawah || !batasAtas) GAGAL("LayarRekaman.tsx tanpa BATAS_FOKUS_BAWAH/ATAS: kamera bisa mendorong tombol ke bawah subtitle/bar langkah");
-  else {
+  if (!batasBawah || !batasAtas) GAGAL("rekaman.ts tanpa BATAS_FOKUS_BAWAH/ATAS: kamera bisa mendorong tombol ke bawah subtitle/bar langkah");
+  else if (!nas.bentuk) { // letak khusus per bentuk (A06) diperiksa 4n dengan kode template yang sebenarnya
     const W = 1080, H = 1920, lebarHP = rek.bingkai === "laptop" ? 1000 : 700, atas = 330, bezel = 18, bilah = 70, pusatY = 880;
     const ZONA_SUB = 1290, ZONA_BAR = 345; // subtitle mulai ±1290 px; bar langkah berakhir ±345 px
     const sk = (lebarHP - bezel * 2) / rek.lebar;
@@ -406,7 +412,8 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
 // terseret ke bawah bar langkah di ekor tampilnya; 4b hanya melihat posisi akhirnya). Memakai kode template yang sebenarnya, bukan tiruan.
 {
   const M = await muatTemplate();
-  for (const data of potonganLayar(rek)) {
+  for (const bentuk of bentukEpisode(nas)) for (const data of potonganLayar(rek, bentuk)) {
+    const barLangkah = M.tataLayar(data).barLangkah, ket = nas.bentuk ? ` (${bentuk})` : "";
     const sk = M.ukuranLayarRekaman(data).skala;
     data.ketukan.forEach((k, i) => {
       const { awal, ekor, pudar } = M.rentangKotak(data, i);
@@ -414,10 +421,15 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
       for (let d = awal + 0.05; d < ekor + pudar * 0.6; d += 1 / 60) {
         const t = k.t + d, { kam, ty, oy } = M.letakKamera(data, t);
         const atas = kam.skala * (oy + k.y * sk) + ty, bawah = kam.skala * (oy + (k.y + k.h) * sk) + ty;
-        const lebih = Math.max(BAR_LANGKAH - atas, bawah - atasSubtitle(nas.kalimat, t));
-        if (lebih > 6) { tertutup += 1 / 60; if (lebih > paling) { paling = lebih; zona = BAR_LANGKAH - atas === lebih ? "bar langkah" : "subtitle"; } }
+        const lebih = Math.max(barLangkah - atas, bawah - atasSubtitle(M, nas.kalimat, t, bentuk));
+        if (lebih > 6) { tertutup += 1 / 60; if (lebih > paling) { paling = lebih; zona = barLangkah - atas === lebih ? "bar langkah" : "subtitle"; } }
       }
-      if (tertutup > 0.1) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak tertutup ${zona} ${tertutup.toFixed(2)} dtk (sampai ${Math.round(paling)} px) selama tampil`);
+      if (tertutup > 0.1) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak tertutup ${zona} ${tertutup.toFixed(2)} dtk (sampai ${Math.round(paling)} px) selama tampil${ket}`);
+      // Layar laptop di video tegak diperbesar jauh (A06): kotaknya juga tidak boleh keluar di kiri atau kanan.
+      if (nas.bentuk) {
+        const { kam, tx, ox } = M.letakKamera(data, k.t), kiri = kam.skala * (ox + k.x * sk) + tx, kanan = kam.skala * (ox + (k.x + k.w) * sk) + tx;
+        if (kiri < -6 || kanan > M.tataLayar(data).lebar + 6) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak keluar dari video di ${kiri < -6 ? "kiri" : "kanan"}${ket}`);
+      }
       if (k.sorot && ekor + pudar - awal < 0.55) GAGAL(`${komp(k.t)} dtk "${k.label}": kotak sorot hanya tampil ${(ekor + pudar - awal).toFixed(2)} dtk (jalankan panjangkan-sorot.py atau gabungkan)`);
     });
   }

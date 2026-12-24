@@ -5,7 +5,9 @@ import json, subprocess, sys
 import numpy as np
 FPS, L, T, CUKUP = 20, 195, 422, 0.8
 f = f'public/rekaman/{sys.argv[1]}'
-d = json.load(open(f + '.json')); kt = d['ketukan']; s = L / d['lebar']
+d = json.load(open(f + '.json')); kt = d['ketukan']; 
+if d.get('bingkai') == 'laptop': L, T = 560, 320  # A06: layar mendatar
+s = L / d['lebar']
 v = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f + '.mp4', '-vf', f'fps={FPS},scale={L}:{T},format=gray', '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout, np.uint8).reshape(-1, T, L)
 def mulai(i):
     k, p = kt[i], kt[i - 1] if i else None
