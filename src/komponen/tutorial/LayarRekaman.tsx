@@ -4,7 +4,7 @@ import { tintaPudar, warna } from "../../brand";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { BEZEL_HP, LayarHP } from "../LayarHP";
 import { BEZEL_LAPTOP, BILAH_LAPTOP, LayarLaptop } from "../LayarLaptop";
-import { kameraPada, lamaTahan, type DataRekaman, type Ketukan } from "./rekaman";
+import { bebasSejak, kameraPada, rentangKotak, type DataRekaman, type Ketukan } from "./rekaman";
 
 /** Geometri bingkai HP untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
 /** Lebar bingkai bawaan: HP 700 px, laptop 1000 px (layar 600 px CSS tetap terbaca). Ditiru cek-sop.mjs butir 4b. */
@@ -36,6 +36,44 @@ const statusPada = (detik: number, data: DataRekaman) => {
 export const BATAS_FOKUS_BAWAH = 920;
 /** Batas atas titik fokus saat zoom: bar langkah berakhir ±340 px. */
 export const BATAS_FOKUS_ATAS = 520;
+
+/**
+ * Letak bingkai layar di video pada detik tertentu: titik (x, y) komposisi tampil di (skala·x + tx, skala·y + ty).
+ * Fungsi murni, dipakai juga oleh `scripts/cek-sop.mjs` (butir 4n) untuk memeriksa kotak yang tertutup bar langkah/subtitle.
+ */
+export const letakKamera = (
+  data: DataRekaman,
+  detik: number,
+  { atas = 330, lebarHP = LEBAR_BINGKAI[data.bingkai ?? "hp"], lebar = 1080, tinggi = 1920, pusat = { x: 540, y: 880 } }: { atas?: number; lebarHP?: number; lebar?: number; tinggi?: number; pusat?: { x: number; y: number } } = {},
+) => {
+  const g = ukuranLayarRekaman(data, lebarHP);
+  const kiriHP = (lebar - lebarHP) / 2;
+  // Titik asal layar rekaman dalam koordinat komposisi.
+  const ox = kiriHP + g.bezel;
+  const oy = atas + g.bezel + g.bilahStatus;
+  const kam = kameraPada(detik, data);
+  const px = ox + kam.fokusX * g.skala;
+  const py = oy + kam.fokusY * g.skala;
+  // Titik fokus p dipetakan ke p + k·(pusat − p) dengan skala s: translate = (1 − s)·p + k·(pusat − p).
+  // Jepit geseran kamera: tombol di tepi layar (ikon keranjang kanan atas, tombol + paling kanan) tidak
+  // boleh menyeret HP keluar bingkai video. HP lebih kecil dari bingkai = tetap utuh di dalam; lebih
+  // besar = tetap menutupi bingkai.
+  const jepitGeser = (t: number, a0: number, a1: number, batas: number) => {
+    const s = kam.skala;
+    const [min, maks] = s * (a1 - a0) <= batas ? [-s * a0, batas - s * a1] : [batas - s * a1, -s * a0];
+    return Math.min(maks, Math.max(min, t));
+  };
+  const tx = jepitGeser((1 - kam.skala) * px + kam.k * (pusat.x - px), kiriHP, kiriHP + lebarHP, lebar);
+  const tyJepit = jepitGeser((1 - kam.skala) * py + kam.k * (pusat.y - py), atas, atas + g.tinggiHP, tinggi);
+  // Pemilik 18 Des (pratinjau ep3): tombol di bagian bawah layar tertutup subtitle karena jepitan di atas menahan
+  // HP menutupi dasar video. Saat zoom, HP boleh terangkat (latar terlihat di bawahnya) supaya titik fokus
+  // tidak turun melewati BATAS_FOKUS_BAWAH, yaitu tetap di atas zona subtitle.
+  // Sama untuk bagian atas: bar langkah (±220–340 px) menutupi tombol di puncak layar (pemilik 18 Des).
+  const fokusLayar = kam.skala * py + tyJepit;
+  const lewat = Math.max(0, fokusLayar - BATAS_FOKUS_BAWAH) - Math.max(0, BATAS_FOKUS_ATAS - fokusLayar);
+  return { kam, tx, ty: tyJepit - kam.k * lewat, ox, oy };
+};
+
 const jepit = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const pusat = (kt: Ketukan) => ({ x: kt.x + kt.w / 2, y: kt.y + kt.h / 2 });
 
@@ -114,37 +152,24 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
   );
 };
 
-/** Layar hasil klik sebelumnya tampil ±0,07 dtk sesudah klik; kotak dan titik berikutnya menunggu itu (ep11, 23 Des 2026). */
-const bebasSejak = (kt: Ketukan, sebelum?: Ketukan) =>
-  Math.max(kt.tampilSejak ?? -Infinity, sebelum && !sebelum.sorot ? sebelum.t + 0.12 : -Infinity);
-
-/** Detik (relatif terhadap ketukan) kotak mulai tampil. Sorot sesudah klik menunggu 0,35 dtk lagi: kamera masih
- * bergeser, kotak sempat menimpa bar langkah/subtitle (ep12). */
-const awalKotak = (kt: Ketukan, sebelum?: Ketukan) =>
-  kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(kt, sebelum) + (kt.sorot && sebelum && !sebelum.sorot ? 0.35 : 0) - kt.t, kt.sorot ? -1.0 : -(kt.dahulu ?? 0.5)));
-
 /** Kotak sorot stabilo di sekeliling elemen yang akan diketuk; satu sorotan pada satu waktu. */
-const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; sesudah?: Ketukan; detik: number; skala: number }> = ({ kt, sebelum, sesudah, detik, skala }) => {
+const KotakSorot: React.FC<{ data: DataRekaman; i: number; detik: number; skala: number; lebarLayar: number }> = ({ data, i, detik, skala, lebarLayar }) => {
+  const kt = data.ketukan[i];
   const d = detik - kt.t;
-  const t = PRESET_GERAK.transisi;
-  // Kotak hanya tampil saat koordinatnya benar: ketukan diukur 0,9 dtk sebelum ditekan (sorot 1,2 dtk) dan
-  // halaman bisa berganti begitu ditekan. Ketukan: hilang cepat sesudah ditekan. Sorot: ditahan selama kamera.
-  const awal = awalKotak(kt, sebelum); // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
-  // Satu kotak pada satu waktu (SOP 5t): sorot selesai sebelum kotak berikutnya mulai.
-  const batas = Math.min(kt.sorot && sesudah ? sesudah.t + awalKotak(sesudah, kt) - kt.t : Infinity, (kt.tampilSampai ?? Infinity) - kt.t);
-  const penuh = kt.sorot ? lamaTahan(kt) : kt.segera ? 0.3 : 0;
-  const pudar = kt.sorot ? (penuh + t > batas ? (kt.tampilSampai ? 0.1 : 0.15) : t) : kt.segera ? 0.12 : 0.06; // layar berganti ±0,07 dtk sesudah klik
-  const ekor = Math.min(penuh, batas - pudar);
+  const { awal, ekor, pudar } = rentangKotak(data, i);
   if (d < awal || d > ekor + pudar) return null;
   const opasitas = interpolate(d, [awal, awal + 0.12, ekor, ekor + pudar], [0, 1, 1, 0], jepit);
   const pad = 6;
+  // Elemen yang menempel tepi layar (mis. tab paling kanan): garis kotaknya tetap di dalam layar, tidak terpotong.
+  const kiri = Math.max(0, kt.x * skala - pad);
+  const kanan = Math.min(lebarLayar, (kt.x + kt.w) * skala + pad);
   return (
     <div
       style={{
         position: "absolute",
-        left: kt.x * skala - pad,
+        left: kiri,
         top: kt.y * skala - pad,
-        width: kt.w * skala + pad * 2,
+        width: kanan - kiri,
         height: kt.h * skala + pad * 2,
         border: `6px solid ${warna.stabilo}`,
         borderRadius: 4,
@@ -179,39 +204,16 @@ export const LayarRekaman: React.FC<{
   const lebarHP = lebarDiminta ?? LEBAR_BINGKAI[data.bingkai ?? "hp"];
   const g = ukuranLayarRekaman(data, lebarHP);
   const kiriHP = (width - lebarHP) / 2;
-  // Titik asal layar rekaman dalam koordinat komposisi.
-  const ox = kiriHP + g.bezel;
-  const oy = atas + g.bezel + g.bilahStatus;
 
   const status = statusPada(detik, data);
   const masuk = pegasDetik(frame, fps, 0);
-  const kam = kameraPada(detik, data);
-  const px = ox + kam.fokusX * g.skala;
-  const py = oy + kam.fokusY * g.skala;
-  // Titik fokus p dipetakan ke p + k·(pusat − p) dengan skala s: translate = (1 − s)·p + k·(pusat − p).
-  // Jepit geseran kamera: tombol di tepi layar (ikon keranjang kanan atas, tombol + paling kanan) tidak
-  // boleh menyeret HP keluar bingkai video. HP lebih kecil dari bingkai = tetap utuh di dalam; lebih
-  // besar = tetap menutupi bingkai.
-  const jepitGeser = (t: number, a0: number, a1: number, batas: number) => {
-    const s = kam.skala;
-    const [min, maks] = s * (a1 - a0) <= batas ? [-s * a0, batas - s * a1] : [batas - s * a1, -s * a0];
-    return Math.min(maks, Math.max(min, t));
-  };
-  const tx = jepitGeser((1 - kam.skala) * px + kam.k * (pusatKamera.x - px), kiriHP, kiriHP + lebarHP, width);
-  const tyJepit = jepitGeser((1 - kam.skala) * py + kam.k * (pusatKamera.y - py), atas, atas + g.tinggiHP, height);
-  // Pemilik 18 Des (pratinjau ep3): tombol di bagian bawah layar tertutup subtitle karena jepitan di atas menahan
-  // HP menutupi dasar video. Saat zoom, HP boleh terangkat (latar terlihat di bawahnya) supaya titik fokus
-  // tidak turun melewati BATAS_FOKUS_BAWAH, yaitu tetap di atas zona subtitle.
-  // Sama untuk bagian atas: bar langkah (±220–340 px) menutupi tombol di puncak layar (pemilik 18 Des).
-  const fokusLayar = kam.skala * py + tyJepit;
-  const lewat = Math.max(0, fokusLayar - BATAS_FOKUS_BAWAH) - Math.max(0, BATAS_FOKUS_ATAS - fokusLayar);
-  const ty = tyJepit - kam.k * lewat;
+  const { kam, tx, ty } = letakKamera(data, detik, { atas, lebarHP, lebar: width, tinggi: height, pusat: pusatKamera });
 
   const layar = (
     <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
       <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />
       {data.ketukan.map((kt, i) => (
-        <KotakSorot key={`s${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} sesudah={data.ketukan[i + 1]} detik={detik} skala={g.skala} />
+        <KotakSorot key={`s${kt.t}`} data={data} i={i} detik={detik} skala={g.skala} lebarLayar={g.lebarLayar} />
       ))}
       {data.ketukan.map((kt, i) =>
         kt.sorot ? null : (

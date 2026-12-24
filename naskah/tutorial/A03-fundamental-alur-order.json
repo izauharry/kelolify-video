@@ -1,0 +1,1248 @@
+{
+  "id": "A03-fundamental-alur-order",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN (sapaan Anda). Tiap langkah: analogi buku PO dan kresek, lalu cara mengerjakannya di layar Kelolify (pilihan dan permintaan pemilik 24 Des 2026). Waktu kalimat dari panjang suara asli; animasi dan rekaman mengikutinya.",
+  "label": "Tutorial admin · Episode 3",
+  "judul": "Fundamental alur order",
+  "sorotJudul": "alur order",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A03-fundamental-alur-order",
+  "potong": {
+    "mulai": 0,
+    "selesai": 483.68
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Open PO: buku masih dibuka",
+      "mulai": 25.018
+    },
+    {
+      "nomor": 2,
+      "judul": "Closed PO: buku sudah ditutup",
+      "mulai": 73.788
+    },
+    {
+      "nomor": 3,
+      "judul": "Tagihan DP: nota uang muka",
+      "mulai": 111.844
+    },
+    {
+      "nomor": 4,
+      "judul": "Produksi: pesan ke supplier",
+      "mulai": 143.045
+    },
+    {
+      "nomor": 5,
+      "judul": "Barang datang: Tandai Ready",
+      "mulai": 171.911
+    },
+    {
+      "nomor": 6,
+      "judul": "Barcode: stiker nama pemesan",
+      "mulai": 200.881
+    },
+    {
+      "nomor": 7,
+      "judul": "Keep: kresek pesanan",
+      "mulai": 225.766
+    },
+    {
+      "nomor": 8,
+      "judul": "Ready stock: ambil dari rak",
+      "mulai": 258.22
+    },
+    {
+      "nomor": 9,
+      "judul": "Tagihan: nota sampai lunas",
+      "mulai": 296.171
+    },
+    {
+      "nomor": 10,
+      "judul": "Tagihan batal dan lewat tempo",
+      "mulai": 344.263
+    },
+    {
+      "nomor": 11,
+      "judul": "Cancel Produk: keluar dari kresek",
+      "mulai": 376.378
+    },
+    {
+      "nomor": 12,
+      "judul": "Pengiriman: kresek kirim",
+      "mulai": 407.083
+    },
+    {
+      "nomor": 13,
+      "judul": "Ringkasnya",
+      "mulai": 465.446
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.4,
+      "selesai": 5.713,
+      "teks": "Halo! Masih bingung dengan alur order, dari pesan sampai barangnya dikirim?",
+      "tampilan": "analogi",
+      "adegan": "pembuka",
+      "narasiDari": "[cheerfully] Halo! Masih bingung dengan alur order, dari pesan sampai barangnya dikirim? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/001.mp3"
+    },
+    {
+      "mulai": 5.713,
+      "selesai": 10.112,
+      "teks": "Sebelum membuat produk dan mengatur toko, kita pahami dulu alurnya.",
+      "tampilan": "analogi",
+      "adegan": "pembuka",
+      "narasiDari": "[friendly] Sebelum membuat produk dan mengatur toko, kita pahami dulu alurnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/002.mp3"
+    },
+    {
+      "mulai": 10.112,
+      "selesai": 13.492,
+      "teks": "Bayangkan toko Anda jualan tanpa website.",
+      "tampilan": "analogi",
+      "adegan": "pembuka",
+      "narasiDari": "[friendly] Bayangkan toko Anda jualan tanpa website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/003.mp3"
+    },
+    {
+      "mulai": 13.492,
+      "selesai": 18.283,
+      "teks": "Anda cuma punya buku PO, kresek pesanan, dan kresek kirim.",
+      "tampilan": "analogi",
+      "adegan": "pembuka",
+      "narasiDari": "[friendly] Anda cuma punya buku p.o., krésék pesanan, dan krésék kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/004.mp3"
+    },
+    {
+      "mulai": 18.283,
+      "selesai": 21.82,
+      "teks": "Nah, alur di Kelolify sama seperti itu.",
+      "tampilan": "analogi",
+      "adegan": "pembuka",
+      "narasiDari": "[friendly] Nah, alur di Kelolifai sama seperti itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/005.mp3"
+    },
+    {
+      "mulai": 21.82,
+      "selesai": 25.018,
+      "teks": "Kita bahas satu per satu, lengkap dengan caranya.",
+      "tampilan": "analogi",
+      "adegan": "pembuka",
+      "narasiDari": "[friendly] Kita bahas satu per satu, lengkap dengan caranya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/006.mp3"
+    },
+    {
+      "mulai": 25.018,
+      "selesai": 28.868,
+      "teks": "Open PO itu seperti buku pesanan yang masih dibuka.",
+      "sorot": "Open PO",
+      "tampilan": "analogi",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Open p.o. itu seperti buku pesanan yang masih dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/007.mp3"
+    },
+    {
+      "mulai": 28.868,
+      "selesai": 32.248,
+      "teks": "Pelanggan bisa menulis dan mengubah pesanannya sendiri.",
+      "tampilan": "analogi",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Pelanggan bisa menulis dan mengubah pesanannya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/008.mp3"
+    },
+    {
+      "mulai": 32.248,
+      "selesai": 35.987,
+      "teks": "Ada yang pesan lewat WhatsApp? Anda yang menulis di bukunya.",
+      "tampilan": "analogi",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Ada yang pesan lewat WhatsApp? Anda yang menulis di bukunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/009.mp3"
+    },
+    {
+      "mulai": 35.987,
+      "selesai": 41.118,
+      "teks": "Di Kelolify, bukunya ada di menu PreOrder, bagian Open PO.",
+      "sorot": "PreOrder",
+      "tampilan": "layar",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Di Kelolifai, bukunya ada di menu pri-order, bagian Open p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/010.mp3"
+    },
+    {
+      "mulai": 41.118,
+      "selesai": 44.655,
+      "teks": "Klik produknya, lalu klik Rekap Per Pelanggan.",
+      "sorot": "Rekap Per Pelanggan",
+      "tampilan": "layar",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Klik produknya, lalu klik Rekap Per Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/011.mp3"
+    },
+    {
+      "mulai": 44.655,
+      "selesai": 48.218,
+      "teks": "Di sini terlihat siapa yang pesan dan berapa pcs.",
+      "tampilan": "layar",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Di sini terlihat siapa yang pesan dan berapa pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/012.mp3"
+    },
+    {
+      "mulai": 48.218,
+      "selesai": 52.173,
+      "teks": "Sekarang kita catat pesanan Sari yang masuk lewat WhatsApp.",
+      "tampilan": "layar",
+      "adegan": "open-po",
+      "chat": {
+        "nama": "Sari",
+        "pesan": "Kak, tolong catatkan Gamis Aisyah Mocca M, 1 pcs ya",
+        "jam": "10.24",
+        "mulai": 0.9,
+        "lama": 2.95
+      },
+      "narasiDari": "[friendly] Sekarang kita catat pesanan Sari yang masuk lewat WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/013.mp3"
+    },
+    {
+      "mulai": 52.173,
+      "selesai": 55.945,
+      "teks": "Klik Tambah Pesanan Manual, lalu pilih nama Sari.",
+      "sorot": "Tambah Pesanan Manual",
+      "tampilan": "layar",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Klik Tambah Pesanan Manual, lalu pilih nama Sari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/014.mp3"
+    },
+    {
+      "mulai": 55.945,
+      "selesai": 60.553,
+      "teks": "Klik Tambah / Pilih Varian, lalu pilih warna dan ukurannya.",
+      "sorot": "Tambah / Pilih Varian",
+      "tampilan": "layar",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Klik Tambah atau Pilih Varian, lalu pilih warna dan ukurannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/015.mp3"
+    },
+    {
+      "mulai": 60.553,
+      "selesai": 63.959,
+      "teks": "Isi jumlahnya, lalu klik Tambah ke Pesanan.",
+      "sorot": "Tambah ke Pesanan",
+      "tampilan": "layar",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Isi jumlahnya, lalu klik Tambah ke Pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/016.mp3"
+    },
+    {
+      "mulai": 63.959,
+      "selesai": 68.671,
+      "teks": "Terakhir, klik Buat Pesanan. Pesanan Sari sudah tercatat.",
+      "sorot": "Buat Pesanan",
+      "tampilan": "layar",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Terakhir, klik Buat Pesanan. Pesanan Sari sudah tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/017.mp3"
+    },
+    {
+      "mulai": 68.671,
+      "selesai": 73.788,
+      "teks": "Pelanggannya belum terdaftar? Tambahkan dulu di menu Akun, bagian Pelanggan.",
+      "sorot": "Akun",
+      "tampilan": "layar",
+      "adegan": "open-po",
+      "narasiDari": "[friendly] Pelanggannya belum terdaftar? Tambahkan dulu di menu Akun, bagian Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/018.mp3"
+    },
+    {
+      "mulai": 73.788,
+      "selesai": 79.154,
+      "teks": "Setelah waktunya habis, bukunya ditutup. Itu namanya Closed PO.",
+      "sorot": "Closed PO",
+      "tampilan": "analogi",
+      "adegan": "closed-po",
+      "narasiDari": "[cheerfully] Setelah waktunya habis, bukunya ditutup. Itu namanya Closed pé-o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/019.mp3"
+    },
+    {
+      "mulai": 79.154,
+      "selesai": 82.769,
+      "teks": "Pelanggan tidak bisa menulis atau mengubah pesanan lagi.",
+      "tampilan": "analogi",
+      "adegan": "closed-po",
+      "narasiDari": "[friendly] Pelanggan tidak bisa menulis atau mengubah pesanan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/020.mp3"
+    },
+    {
+      "mulai": 82.769,
+      "selesai": 86.508,
+      "teks": "Kalau ada yang perlu dikoreksi, cuma Anda yang bisa.",
+      "tampilan": "analogi",
+      "adegan": "closed-po",
+      "narasiDari": "[friendly] Kalau ada yang perlu dikoreksi, cuma Anda yang bisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/021.mp3"
+    },
+    {
+      "mulai": 86.508,
+      "selesai": 91.351,
+      "teks": "Di Kelolify, PO tertutup sendiri sehari setelah tanggal tutupnya.",
+      "tampilan": "layar",
+      "adegan": "closed-po",
+      "narasiDari": "[friendly] Di Kelolifai, p.o. tertutup sendiri sehari setelah tanggal tutupnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/022.mp3"
+    },
+    {
+      "mulai": 91.351,
+      "selesai": 95.463,
+      "teks": "Mau menutup lebih cepat? Klik Tutup PO di kartu produknya.",
+      "sorot": "Tutup PO",
+      "tampilan": "layar",
+      "adegan": "closed-po",
+      "narasiDari": "[friendly] Mau menutup lebih cepat? Klik Tutup p.o. di kartu produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/023.mp3"
+    },
+    {
+      "mulai": 95.463,
+      "selesai": 99.888,
+      "teks": "Baca dulu keterangannya, lalu klik Ya, Tutup PO.",
+      "sorot": "Ya, Tutup PO",
+      "tampilan": "layar",
+      "adegan": "closed-po",
+      "narasiDari": "[friendly] Baca dulu keterangannya, lalu klik Ya, Tutup p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/024.mp3"
+    },
+    {
+      "mulai": 99.888,
+      "selesai": 102.824,
+      "teks": "Produknya pindah ke bagian Closed PO.",
+      "sorot": "Closed PO",
+      "tampilan": "layar",
+      "adegan": "closed-po",
+      "narasiDari": "[friendly] Produknya pindah ke bagian Closed pé-o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/025.mp3"
+    },
+    {
+      "mulai": 102.824,
+      "selesai": 107.641,
+      "teks": "Untuk mengoreksi pesanan, buka Rekap Per Pelanggan, lalu klik Edit.",
+      "sorot": "Edit",
+      "tampilan": "layar",
+      "adegan": "closed-po",
+      "narasiDari": "[friendly] Untuk mengoreksi pesanan, buka Rekap Per Pelanggan, lalu klik Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/026.mp3"
+    },
+    {
+      "mulai": 107.641,
+      "selesai": 111.844,
+      "teks": "Pesanan susulan tetap dicatat lewat Tambah Pesanan Manual.",
+      "sorot": "Tambah Pesanan Manual",
+      "tampilan": "layar",
+      "adegan": "closed-po",
+      "narasiDari": "[friendly] Pesanan susulan tetap dicatat lewat Tambah Pesanan Manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/027.mp3"
+    },
+    {
+      "mulai": 111.844,
+      "selesai": 116.008,
+      "teks": "PO-nya pakai DP? Buatkan notanya untuk tiap pemesan.",
+      "tampilan": "analogi",
+      "adegan": "nota-dp",
+      "narasiDari": "[cheerfully] p.o.-nya pakai d.p.? Buatkan notanya untuk tiap pemesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/028.mp3"
+    },
+    {
+      "mulai": 116.008,
+      "selesai": 119.904,
+      "teks": "Berikan ke pelanggan, supaya DP-nya dibayar dulu.",
+      "tampilan": "analogi",
+      "adegan": "nota-dp",
+      "narasiDari": "[friendly] Berikan ke pelanggan, supaya d.p.-nya dibayar dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/029.mp3"
+    },
+    {
+      "mulai": 119.904,
+      "selesai": 123.493,
+      "teks": "Di Kelolify, ini namanya Tagihan DP.",
+      "sorot": "Tagihan DP",
+      "tampilan": "layar",
+      "adegan": "nota-dp",
+      "narasiDari": "[friendly] Di Kelolifai, ini namanya Tagihan dé-pé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/030.mp3"
+    },
+    {
+      "mulai": 123.493,
+      "selesai": 126.403,
+      "teks": "Anda tidak perlu menulisnya satu per satu.",
+      "tampilan": "layar",
+      "adegan": "nota-dp",
+      "narasiDari": "[friendly] Anda tidak perlu menulisnya satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/031.mp3"
+    },
+    {
+      "mulai": 126.403,
+      "selesai": 130.201,
+      "teks": "Cukup aktifkan Wajib DP waktu membuat produk PO-nya.",
+      "sorot": "Wajib DP",
+      "tampilan": "layar",
+      "adegan": "nota-dp",
+      "narasiDari": "[friendly] Cukup aktifkan Wajib d.p. waktu membuat produk p.o.-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/032.mp3"
+    },
+    {
+      "mulai": 130.201,
+      "selesai": 135.253,
+      "teks": "Saat PO ditutup, Tagihan DP langsung dibuat untuk semua pemesan.",
+      "sorot": "Tagihan DP",
+      "tampilan": "layar",
+      "adegan": "nota-dp",
+      "narasiDari": "[friendly] Saat p.o. ditutup, Tagihan d.p. langsung dibuat untuk semua pemesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/033.mp3"
+    },
+    {
+      "mulai": 135.253,
+      "selesai": 138.816,
+      "teks": "Siapa yang belum bayar DP, terlihat di menu Tagihan.",
+      "sorot": "Tagihan",
+      "tampilan": "layar",
+      "adegan": "nota-dp",
+      "narasiDari": "[friendly] Siapa yang belum bayar d.p., terlihat di menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/034.mp3"
+    },
+    {
+      "mulai": 138.816,
+      "selesai": 143.045,
+      "teks": "DP yang sudah dibayar nanti dipotong dari tagihan barangnya.",
+      "tampilan": "layar",
+      "adegan": "nota-dp",
+      "narasiDari": "[friendly] dé-pé yang sudah dibayar nanti dipotong dari tagihan barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/035.mp3"
+    },
+    {
+      "mulai": 143.045,
+      "selesai": 147.261,
+      "teks": "Sekarang jumlahkan isi bukunya, per warna dan ukuran.",
+      "tampilan": "analogi",
+      "adegan": "supplier",
+      "narasiDari": "[cheerfully] Sekarang jumlahkan isi bukunya, per warna dan ukuran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/036.mp3"
+    },
+    {
+      "mulai": 147.261,
+      "selesai": 150.53,
+      "teks": "Lalu pesankan ke supplier sesuai jumlah itu.",
+      "tampilan": "analogi",
+      "adegan": "supplier",
+      "narasiDari": "[friendly] Lalu pesankan ke supplier sesuai jumlah itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/037.mp3"
+    },
+    {
+      "mulai": 150.53,
+      "selesai": 154.537,
+      "teks": "Di Kelolify, hitungannya sudah jadi di Rekap Per Varian.",
+      "sorot": "Rekap Per Varian",
+      "tampilan": "layar",
+      "adegan": "supplier",
+      "narasiDari": "[friendly] Di Kelolifai, hitungannya sudah jadi di Rekap Per Varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/038.mp3"
+    },
+    {
+      "mulai": 154.537,
+      "selesai": 158.466,
+      "teks": "Kirim daftarnya ke supplier lewat Salin & Kirim WA.",
+      "sorot": "Salin & Kirim WA",
+      "tampilan": "layar",
+      "adegan": "supplier",
+      "narasiDari": "[friendly] Kirim daftarnya ke supplier lewat Salin dan Kirim w.a. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/039.mp3"
+    },
+    {
+      "mulai": 158.466,
+      "selesai": 163.048,
+      "teks": "Setelah itu, centang variannya, lalu klik Submit ke Produksi.",
+      "sorot": "Submit ke Produksi",
+      "tampilan": "layar",
+      "adegan": "supplier",
+      "narasiDari": "[friendly] Setelah itu, centang variannya, lalu klik Submit ke Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/040.mp3"
+    },
+    {
+      "mulai": 163.048,
+      "selesai": 167.133,
+      "teks": "Cek jumlahnya, lalu klik Submit ke Produksi sekali lagi.",
+      "sorot": "Submit ke Produksi",
+      "tampilan": "layar",
+      "adegan": "supplier",
+      "narasiDari": "[friendly] Cek jumlahnya, lalu klik Submit ke Produksi sekali lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/041.mp3"
+    },
+    {
+      "mulai": 167.133,
+      "selesai": 171.911,
+      "teks": "Sekarang produknya ada di Produksi, bagian Dalam Produksi.",
+      "sorot": "Dalam Produksi",
+      "tampilan": "layar",
+      "adegan": "supplier",
+      "narasiDari": "[friendly] Sekarang produknya ada di Produksi, bagian Dalam Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/042.mp3"
+    },
+    {
+      "mulai": 171.911,
+      "selesai": 175.813,
+      "teks": "Beberapa minggu kemudian, barangnya datang dari supplier.",
+      "tampilan": "analogi",
+      "adegan": "po-datang",
+      "narasiDari": "[cheerfully] Beberapa minggu kemudian, barangnya datang dari supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/043.mp3"
+    },
+    {
+      "mulai": 175.813,
+      "selesai": 179.552,
+      "teks": "Hitung dulu yang datang, lalu tandai ready di bukunya.",
+      "tampilan": "analogi",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Hitung dulu yang datang, lalu tandai ready di bukunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/044.mp3"
+    },
+    {
+      "mulai": 179.552,
+      "selesai": 183.873,
+      "teks": "Di Kelolify, buka menu Produksi, lalu klik produknya.",
+      "sorot": "Produksi",
+      "tampilan": "layar",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Di Kelolifai, buka menu Produksi, lalu klik produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/045.mp3"
+    },
+    {
+      "mulai": 183.873,
+      "selesai": 187.75,
+      "teks": "Centang varian yang sudah datang, lalu klik Tandai Ready.",
+      "sorot": "Tandai Ready",
+      "tampilan": "layar",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Centang varian yang sudah datang, lalu klik Tandai Ready. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/046.mp3"
+    },
+    {
+      "mulai": 187.75,
+      "selesai": 192.096,
+      "teks": "Isi jumlah yang datang. Baru datang sebagian? Kurangi angkanya.",
+      "tampilan": "layar",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Isi jumlah yang datang. Baru datang sebagian? Kurangi angkanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/047.mp3"
+    },
+    {
+      "mulai": 192.096,
+      "selesai": 197.018,
+      "teks": "Di bawahnya terlihat siapa yang kebagian. Yang pesan duluan dapat duluan.",
+      "tampilan": "layar",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Di bawahnya terlihat siapa yang kebagian. Yang pesan duluan dapat duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/048.mp3"
+    },
+    {
+      "mulai": 197.018,
+      "selesai": 200.881,
+      "teks": "Kalau sudah sesuai, klik Tandai Ready sekali lagi.",
+      "sorot": "Tandai Ready",
+      "tampilan": "layar",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Kalau sudah sesuai, klik Tandai Ready sekali lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/049.mp3"
+    },
+    {
+      "mulai": 200.881,
+      "selesai": 204.783,
+      "teks": "Sekarang tiap barang ditempeli stiker nama pemesannya.",
+      "tampilan": "analogi",
+      "adegan": "stiker",
+      "narasiDari": "[cheerfully] Sekarang tiap barang ditempeli stiker nama pemesannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/050.mp3"
+    },
+    {
+      "mulai": 204.783,
+      "selesai": 208.627,
+      "teks": "Jadi barangnya tidak tertukar waktu dibagi ke pelanggan.",
+      "tampilan": "analogi",
+      "adegan": "stiker",
+      "narasiDari": "[friendly] Jadi barangnya tidak tertukar waktu dibagi ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/051.mp3"
+    },
+    {
+      "mulai": 208.627,
+      "selesai": 213.444,
+      "teks": "Di Kelolify, stikernya tinggal dicetak. Klik tombol Barcode di atas.",
+      "sorot": "Barcode",
+      "tampilan": "layar",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Di Kelolifai, stikernya tinggal dicetak. Klik tombol Barcode di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/052.mp3"
+    },
+    {
+      "mulai": 213.444,
+      "selesai": 217.921,
+      "teks": "Pilih Hanya yang Sudah Ready, supaya yang belum datang tidak ikut.",
+      "sorot": "Hanya yang Sudah Ready",
+      "tampilan": "layar",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Pilih Hanya yang Sudah Ready, supaya yang belum datang tidak ikut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/053.mp3"
+    },
+    {
+      "mulai": 217.921,
+      "selesai": 221.876,
+      "teks": "Pilih ukuran kertasnya, lalu klik tombol Cetak di bawah.",
+      "sorot": "Cetak",
+      "tampilan": "layar",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Pilih ukuran kertasnya, lalu klik tombol Cetak di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/054.mp3"
+    },
+    {
+      "mulai": 221.876,
+      "selesai": 225.766,
+      "teks": "Satu pcs satu stiker, lengkap dengan nama pemesannya.",
+      "tampilan": "layar",
+      "adegan": "po-datang",
+      "narasiDari": "[friendly] Satu pis satu stiker, lengkap dengan nama pemesannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/055.mp3"
+    },
+    {
+      "mulai": 225.766,
+      "selesai": 230.217,
+      "teks": "Lihat nama di stikernya, lalu masukkan ke kresek pesanan orang itu.",
+      "tampilan": "analogi",
+      "adegan": "masuk-kresek",
+      "narasiDari": "[cheerfully] Lihat nama di stikernya, lalu masukkan ke krésék pesanan orang itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/056.mp3"
+    },
+    {
+      "mulai": 230.217,
+      "selesai": 234.328,
+      "teks": "Satu pelanggan satu kresek, walaupun pesan di banyak PO.",
+      "tampilan": "analogi",
+      "adegan": "masuk-kresek",
+      "narasiDari": "[friendly] Satu pelanggan satu krésék, walaupun pesan di banyak p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/057.mp3"
+    },
+    {
+      "mulai": 234.328,
+      "selesai": 237.336,
+      "teks": "Yang belum datang tetap tertulis di buku.",
+      "tampilan": "analogi",
+      "adegan": "masuk-kresek",
+      "narasiDari": "[friendly] Yang belum datang tetap tertulis di buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/058.mp3"
+    },
+    {
+      "mulai": 237.336,
+      "selesai": 241.082,
+      "teks": "Di Kelolify, kresek pesanan ini namanya Keep.",
+      "sorot": "Keep",
+      "tampilan": "layar",
+      "adegan": "masuk-kresek",
+      "narasiDari": "[friendly] Di Kelolifai, krésék pesanan ini namanya kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/059.mp3"
+    },
+    {
+      "mulai": 241.082,
+      "selesai": 245.272,
+      "teks": "Buka menu Keep & Kirim, lalu klik nama pelanggannya.",
+      "sorot": "Keep & Kirim",
+      "tampilan": "layar",
+      "adegan": "masuk-kresek",
+      "narasiDari": "[friendly] Buka menu kip dan Kirim, lalu klik nama pelanggannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/060.mp3"
+    },
+    {
+      "mulai": 245.272,
+      "selesai": 249.984,
+      "teks": "Belum Ready artinya masih di buku, menunggu barangnya datang.",
+      "sorot": "Belum Ready",
+      "tampilan": "layar",
+      "adegan": "masuk-kresek",
+      "narasiDari": "[friendly] Belum Ready artinya masih di buku, menunggu barangnya datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/061.mp3"
+    },
+    {
+      "mulai": 249.984,
+      "selesai": 253.783,
+      "teks": "Sudah Ready artinya barangnya sudah masuk kresek.",
+      "sorot": "Sudah Ready",
+      "tampilan": "layar",
+      "adegan": "masuk-kresek",
+      "narasiDari": "[friendly] Sudah Ready artinya barangnya sudah masuk krésék. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/062.mp3"
+    },
+    {
+      "mulai": 253.783,
+      "selesai": 258.22,
+      "teks": "Setelah Tandai Ready tadi, barangnya otomatis pindah ke sini.",
+      "tampilan": "layar",
+      "adegan": "masuk-kresek",
+      "narasiDari": "[friendly] Setelah Tandai Ready tadi, barangnya otomatis pindah ke sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/063.mp3"
+    },
+    {
+      "mulai": 258.22,
+      "selesai": 261.601,
+      "teks": "Kalau barangnya ready stock, tidak perlu lewat buku.",
+      "tampilan": "analogi",
+      "adegan": "ready-stock",
+      "narasiDari": "[cheerfully] Kalau barangnya redi stok, tidak perlu lewat buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/064.mp3"
+    },
+    {
+      "mulai": 261.601,
+      "selesai": 265.941,
+      "teks": "Pelanggan ambil sendiri dari rak, lalu masukkan ke kreseknya.",
+      "tampilan": "analogi",
+      "adegan": "ready-stock",
+      "narasiDari": "[friendly] Pelanggan ambil sendiri dari rak, lalu masukkan ke kréséknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/065.mp3"
+    },
+    {
+      "mulai": 265.941,
+      "selesai": 269.53,
+      "teks": "Di Kelolify, barangnya langsung masuk ke Sudah Ready.",
+      "sorot": "Sudah Ready",
+      "tampilan": "layar",
+      "adegan": "ready-stock",
+      "narasiDari": "[friendly] Di Kelolifai, barangnya langsung masuk ke Sudah Ready. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/066.mp3"
+    },
+    {
+      "mulai": 269.53,
+      "selesai": 273.563,
+      "teks": "Stoknya langsung berkurang, jadi tidak diambil orang lain.",
+      "tampilan": "layar",
+      "adegan": "ready-stock",
+      "narasiDari": "[friendly] Stoknya langsung berkurang, jadi tidak diambil orang lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/067.mp3"
+    },
+    {
+      "mulai": 273.563,
+      "selesai": 278.641,
+      "teks": "Kalau pesannya lewat WhatsApp, Anda yang mencatat. Misalnya, pesanan Dewi.",
+      "tampilan": "layar",
+      "adegan": "ready-stock",
+      "chat": {
+        "nama": "Dewi",
+        "pesan": "Kak, aku mau Hijab Voal warna Dusty, 1 ya",
+        "jam": "14.10",
+        "mulai": 0.7,
+        "lama": 4.0
+      },
+      "narasiDari": "[friendly] Kalau pesannya lewat WhatsApp, Anda yang mencatat. Misalnya, pesanan Dewi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/068.mp3"
+    },
+    {
+      "mulai": 278.641,
+      "selesai": 282.257,
+      "teks": "Klik tombol Pesanan di Keep, lalu pilih nama Dewi.",
+      "sorot": "Pesanan",
+      "tampilan": "layar",
+      "adegan": "ready-stock",
+      "narasiDari": "[friendly] Klik tombol Pesanan di kip, lalu pilih nama Dewi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/069.mp3"
+    },
+    {
+      "mulai": 282.257,
+      "selesai": 286.969,
+      "teks": "Pilih produk, varian, dan jumlahnya, lalu klik Buat Pesanan.",
+      "sorot": "Buat Pesanan",
+      "tampilan": "layar",
+      "adegan": "ready-stock",
+      "narasiDari": "[friendly] Pilih produk, varian, dan jumlahnya, lalu klik Buat Pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/070.mp3"
+    },
+    {
+      "mulai": 286.969,
+      "selesai": 291.446,
+      "teks": "Ready stock yang di-keep ada batasnya, bawaannya 7 hari.",
+      "tampilan": "layar",
+      "adegan": "ready-stock",
+      "narasiDari": "[friendly] redi stok yang di-kip ada batasnya, bawaannya tujuh hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/071.mp3"
+    },
+    {
+      "mulai": 291.446,
+      "selesai": 296.171,
+      "teks": "Lewat batas dan belum dibayar, barangnya otomatis balik ke rak.",
+      "tampilan": "layar",
+      "adegan": "ready-stock",
+      "narasiDari": "[friendly] Lewat batas dan belum dibayar, barangnya otomatis balik ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/072.mp3"
+    },
+    {
+      "mulai": 296.171,
+      "selesai": 299.97,
+      "teks": "Barangnya sudah di kresek? Sekarang buatkan notanya.",
+      "tampilan": "analogi",
+      "adegan": "lunas",
+      "narasiDari": "[cheerfully] Barangnya sudah di krésék? Sekarang buatkan notanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/073.mp3"
+    },
+    {
+      "mulai": 299.97,
+      "selesai": 304.003,
+      "teks": "Pelanggan transfer, lalu Anda cocokkan dengan mutasi bank.",
+      "tampilan": "analogi",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Pelanggan transfer, lalu Anda cocokkan dengan mutasi bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/074.mp3"
+    },
+    {
+      "mulai": 304.003,
+      "selesai": 307.977,
+      "teks": "Kalau uangnya sudah masuk, tempel label Lunas di barangnya.",
+      "sorot": "Lunas",
+      "tampilan": "analogi",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Kalau uangnya sudah masuk, tempel label Lunas di barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/075.mp3"
+    },
+    {
+      "mulai": 307.977,
+      "selesai": 311.723,
+      "teks": "Di Keep, klik nama Rina, lalu centang barangnya.",
+      "sorot": "Keep",
+      "tampilan": "layar",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Di kip, klik nama Rina, lalu centang barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/076.mp3"
+    },
+    {
+      "mulai": 311.723,
+      "selesai": 314.894,
+      "teks": "Setelah itu, klik Buat Tagihan Saja.",
+      "sorot": "Buat Tagihan Saja",
+      "tampilan": "layar",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Setelah itu, klik Buat Tagihan Saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/077.mp3"
+    },
+    {
+      "mulai": 314.894,
+      "selesai": 318.066,
+      "teks": "Cek barang dan jumlahnya, lalu klik Lanjut.",
+      "sorot": "Lanjut",
+      "tampilan": "layar",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Cek barang dan jumlahnya, lalu klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/078.mp3"
+    },
+    {
+      "mulai": 318.066,
+      "selesai": 322.02,
+      "teks": "Totalnya sudah dipotong DP. Klik Terbitkan Tagihan.",
+      "sorot": "Terbitkan Tagihan",
+      "tampilan": "layar",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Totalnya sudah dipotong d.p. Klik Terbitkan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/079.mp3"
+    },
+    {
+      "mulai": 322.02,
+      "selesai": 325.531,
+      "teks": "Lalu kirim ke Rina lewat Bagikan Tagihan ke WhatsApp.",
+      "sorot": "Bagikan Tagihan ke WhatsApp",
+      "tampilan": "layar",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Lalu kirim ke Rina lewat Bagikan Tagihan ke WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/080.mp3"
+    },
+    {
+      "mulai": 325.531,
+      "selesai": 329.408,
+      "teks": "Setelah Rina transfer, buktinya masuk ke menu Tagihan.",
+      "sorot": "Tagihan",
+      "tampilan": "layar",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Setelah Rina transfer, buktinya masuk ke menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/081.mp3"
+    },
+    {
+      "mulai": 329.408,
+      "selesai": 334.46,
+      "teks": "Buka pembayarannya, cocokkan dengan mutasi bank, lalu klik Konfirmasi.",
+      "sorot": "Konfirmasi",
+      "tampilan": "layar",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Buka pembayarannya, cocokkan dengan mutasi bank, lalu klik Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/082.mp3"
+    },
+    {
+      "mulai": 334.46,
+      "selesai": 338.963,
+      "teks": "Tagihannya sudah Lunas, dan barangnya di Keep ikut berlabel Lunas.",
+      "sorot": "Lunas",
+      "tampilan": "layar",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Tagihannya sudah Lunas, dan barangnya di kip ikut berlabel Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/083.mp3"
+    },
+    {
+      "mulai": 338.963,
+      "selesai": 344.263,
+      "teks": "Pelanggan juga bisa mengajukan tagihan sendiri. Anda tinggal klik ACC.",
+      "sorot": "ACC",
+      "tampilan": "layar",
+      "adegan": "lunas",
+      "narasiDari": "[friendly] Pelanggan juga bisa mengajukan tagihan sendiri. Anda tinggal klik a.c.c. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/084.mp3"
+    },
+    {
+      "mulai": 344.263,
+      "selesai": 348.087,
+      "teks": "Kalau tagihannya batal, cuma notanya yang dilepas.",
+      "tampilan": "analogi",
+      "adegan": "batal",
+      "narasiDari": "[cheerfully] Kalau tagihannya batal, cuma notanya yang dilepas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/085.mp3"
+    },
+    {
+      "mulai": 348.087,
+      "selesai": 350.814,
+      "teks": "Barangnya tetap ada di kresek pelanggan.",
+      "tampilan": "analogi",
+      "adegan": "batal",
+      "narasiDari": "[friendly] Barangnya tetap ada di krésék pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/086.mp3"
+    },
+    {
+      "mulai": 350.814,
+      "selesai": 354.743,
+      "teks": "Beda kalau tagihannya lewat tempo dan belum dibayar.",
+      "tampilan": "analogi",
+      "adegan": "batal",
+      "narasiDari": "[friendly] Beda kalau tagihannya lewat tempo dan belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/087.mp3"
+    },
+    {
+      "mulai": 354.743,
+      "selesai": 359.266,
+      "teks": "Barang ready stock balik ke rak, barang PO tetap di kresek.",
+      "tampilan": "analogi",
+      "adegan": "batal",
+      "narasiDari": "[friendly] Barang redi stok balik ke rak, barang p.o. tetap di krésék. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/088.mp3"
+    },
+    {
+      "mulai": 359.266,
+      "selesai": 363.926,
+      "teks": "Di Kelolify, buka tagihannya, lalu klik Batalkan Tagihan.",
+      "sorot": "Batalkan Tagihan",
+      "tampilan": "layar",
+      "adegan": "batal",
+      "narasiDari": "[friendly] Di Kelolifai, buka tagihannya, lalu klik Batalkan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/089.mp3"
+    },
+    {
+      "mulai": 363.926,
+      "selesai": 367.307,
+      "teks": "Barangnya kembali ke Keep, dan bisa Anda tagih lagi.",
+      "sorot": "Keep",
+      "tampilan": "layar",
+      "adegan": "batal",
+      "narasiDari": "[friendly] Barangnya kembali ke kip, dan bisa Anda tagih lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/090.mp3"
+    },
+    {
+      "mulai": 367.307,
+      "selesai": 371.758,
+      "teks": "Tagihan yang lewat tempo batal otomatis. Bawaannya 3 hari.",
+      "tampilan": "layar",
+      "adegan": "batal",
+      "narasiDari": "[friendly] Tagihan yang lewat témpo batal otomatis. Bawaannya tiga hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/091.mp3"
+    },
+    {
+      "mulai": 371.758,
+      "selesai": 376.378,
+      "teks": "Batas keep dan tempo bayar ini bisa Anda ubah di Pengaturan Website.",
+      "sorot": "Pengaturan Website",
+      "tampilan": "layar",
+      "adegan": "batal",
+      "narasiDari": "[friendly] Batas kip dan tempo bayar ini bisa Anda ubah di Pengaturan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/092.mp3"
+    },
+    {
+      "mulai": 376.378,
+      "selesai": 380.516,
+      "teks": "Kalau pelanggannya batal beli, barangnya dikeluarkan dari kresek.",
+      "tampilan": "analogi",
+      "adegan": "cancel",
+      "narasiDari": "[cheerfully] Kalau pelanggannya batal beli, barangnya dikeluarkan dari krésék. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/093.mp3"
+    },
+    {
+      "mulai": 380.516,
+      "selesai": 382.878,
+      "teks": "Barang ready stock balik ke rak.",
+      "tampilan": "analogi",
+      "adegan": "cancel",
+      "narasiDari": "[friendly] Barang redi stok balik ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/094.mp3"
+    },
+    {
+      "mulai": 382.878,
+      "selesai": 386.597,
+      "teks": "Barang PO diberikan ke pelanggan lain yang masih menunggu.",
+      "tampilan": "analogi",
+      "adegan": "cancel",
+      "narasiDari": "[friendly] Barang p.o. diberikan ke pelanggan lain yang masih menunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/095.mp3"
+    },
+    {
+      "mulai": 386.597,
+      "selesai": 390.807,
+      "teks": "Kalau sudah dibayar, uangnya disimpan di amplop atas namanya.",
+      "tampilan": "analogi",
+      "adegan": "cancel",
+      "narasiDari": "[friendly] Kalau sudah dibayar, uangnya disimpan di amplop atas namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/096.mp3"
+    },
+    {
+      "mulai": 390.807,
+      "selesai": 394.683,
+      "teks": "Di Keep, centang barangnya, lalu klik Cancel Produk.",
+      "sorot": "Cancel Produk",
+      "tampilan": "layar",
+      "adegan": "cancel",
+      "narasiDari": "[friendly] Di kip, centang barangnya, lalu klik Cancel Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/097.mp3"
+    },
+    {
+      "mulai": 394.683,
+      "selesai": 398.847,
+      "teks": "Baca dulu yang akan terjadi, lalu klik Ya, Cancel.",
+      "sorot": "Ya, Cancel",
+      "tampilan": "layar",
+      "adegan": "cancel",
+      "narasiDari": "[friendly] Baca dulu yang akan terjadi, lalu klik Ya, Cancel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/098.mp3"
+    },
+    {
+      "mulai": 398.847,
+      "selesai": 402.985,
+      "teks": "Barangnya otomatis balik ke stok atau pindah ke pemesan lain.",
+      "tampilan": "layar",
+      "adegan": "cancel",
+      "narasiDari": "[friendly] Barangnya otomatis balik ke stok atau pindah ke pemesan lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/099.mp3"
+    },
+    {
+      "mulai": 402.985,
+      "selesai": 407.083,
+      "teks": "Uangnya masuk ke Saldo Pelanggan, dan bisa dipakai lagi.",
+      "sorot": "Saldo Pelanggan",
+      "tampilan": "layar",
+      "adegan": "cancel",
+      "narasiDari": "[friendly] Uangnya masuk ke Saldo Pelanggan, dan bisa dipakai lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/100.mp3"
+    },
+    {
+      "mulai": 407.083,
+      "selesai": 410.333,
+      "teks": "Barang yang mau dikirim pindah ke kresek kirim.",
+      "tampilan": "analogi",
+      "adegan": "kirim",
+      "narasiDari": "[cheerfully] Barang yang mau dikirim pindah ke krésék kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/101.mp3"
+    },
+    {
+      "mulai": 410.333,
+      "selesai": 414.235,
+      "teks": "Kalau alamat dan ongkirnya sudah beres, kreseknya dilakban.",
+      "tampilan": "analogi",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Kalau alamat dan ongkirnya sudah beres, kréséknya dilakban. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/102.mp3"
+    },
+    {
+      "mulai": 414.235,
+      "selesai": 418.21,
+      "teks": "Kurir datang, paketnya dibawa sampai ke pelanggan.",
+      "tampilan": "analogi",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Kurir datang, paketnya dibawa sampai ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/103.mp3"
+    },
+    {
+      "mulai": 418.21,
+      "selesai": 422.896,
+      "teks": "Di Keep, centang barang yang mau dikirim, lalu klik Request Kirim.",
+      "sorot": "Request Kirim",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Di kip, centang barang yang mau dikirim, lalu klik Request Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/104.mp3"
+    },
+    {
+      "mulai": 422.896,
+      "selesai": 427.452,
+      "teks": "Cek barangnya, klik Lanjut, lalu pilih alamat dan kurirnya.",
+      "sorot": "Lanjut",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Cek barangnya, klik Lanjut, lalu pilih alamat dan kurirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/105.mp3"
+    },
+    {
+      "mulai": 427.452,
+      "selesai": 431.093,
+      "teks": "Klik Lanjut lagi, lalu klik Buat Request Kirim.",
+      "sorot": "Buat Request Kirim",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Klik Lanjut lagi, lalu klik Buat Request Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/106.mp3"
+    },
+    {
+      "mulai": 431.093,
+      "selesai": 435.597,
+      "teks": "Paketnya masuk ke Pengiriman, bagian Dikemas. Ini kresek kirimnya.",
+      "sorot": "Dikemas",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Paketnya masuk ke Pengiriman, bagian Dikemas. Ini krésék kirimnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/107.mp3"
+    },
+    {
+      "mulai": 435.597,
+      "selesai": 438.82,
+      "teks": "Tagihan Ongkir untuk pelanggan juga langsung dibuat.",
+      "sorot": "Tagihan Ongkir",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Tagihan Ongkir untuk pelanggan juga langsung dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/108.mp3"
+    },
+    {
+      "mulai": 438.82,
+      "selesai": 442.566,
+      "teks": "Kalau ongkirnya sudah dibayar, kemas dan lakban paketnya.",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Kalau ongkirnya sudah dibayar, kemas dan lakban paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/109.mp3"
+    },
+    {
+      "mulai": 442.566,
+      "selesai": 445.084,
+      "teks": "Lalu klik Tandai Siap Kirim.",
+      "sorot": "Tandai Siap Kirim",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Lalu klik Tandai Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/110.mp3"
+    },
+    {
+      "mulai": 445.084,
+      "selesai": 449.431,
+      "teks": "Setelah paketnya diambil kurir, klik Input Resi & Kirim.",
+      "sorot": "Input Resi & Kirim",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Setelah paketnya diambil kurir, klik Input Resi dan Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/111.mp3"
+    },
+    {
+      "mulai": 449.431,
+      "selesai": 452.759,
+      "teks": "Isi nomor resinya, lalu klik Kirim Sekarang.",
+      "sorot": "Kirim Sekarang",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Isi nomor resinya, lalu klik Kirim Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/112.mp3"
+    },
+    {
+      "mulai": 452.759,
+      "selesai": 455.381,
+      "teks": "Paketnya pindah ke Sedang Dikirim.",
+      "sorot": "Sedang Dikirim",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Paketnya pindah ke Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/113.mp3"
+    },
+    {
+      "mulai": 455.381,
+      "selesai": 460.355,
+      "teks": "Kalau sudah sampai, klik Tandai Diterima. Paketnya masuk Terkirim.",
+      "sorot": "Tandai Diterima",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Kalau sudah sampai, klik Tandai Diterima. Paketnya masuk Terkirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/114.mp3"
+    },
+    {
+      "mulai": 460.355,
+      "selesai": 465.446,
+      "teks": "Mau menagih barang dan ongkir sekaligus? Pakai Buat Tagihan + Kirim.",
+      "sorot": "Buat Tagihan + Kirim",
+      "tampilan": "layar",
+      "adegan": "kirim",
+      "narasiDari": "[friendly] Mau menagih barang dan ongkir sekaligus? Pakai Buat Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/115.mp3"
+    },
+    {
+      "mulai": 465.446,
+      "selesai": 469.871,
+      "teks": "Jadi, alur order itu cuma soal barangnya ada di mana.",
+      "tampilan": "analogi",
+      "adegan": "ringkas",
+      "narasiDari": "[cheerfully] Jadi, alur order itu cuma soal barangnya ada di mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/116.mp3"
+    },
+    {
+      "mulai": 469.871,
+      "selesai": 474.453,
+      "teks": "Masih di buku, sudah di kresek pesanan, atau di kresek kirim.",
+      "tampilan": "analogi",
+      "adegan": "ringkas",
+      "narasiDari": "[friendly] Masih di buku, sudah di krésék pesanan, atau di krésék kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/117.mp3"
+    },
+    {
+      "mulai": 474.453,
+      "selesai": 479.087,
+      "teks": "Barang PO lewat buku dulu. Barang ready stock langsung dari rak.",
+      "tampilan": "analogi",
+      "adegan": "ringkas",
+      "narasiDari": "[friendly] Barang p.o. lewat buku dulu. Barang redi stok langsung dari rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/118.mp3"
+    },
+    {
+      "mulai": 479.087,
+      "selesai": 483.68,
+      "teks": "Kalau bingung, bayangkan saja kreseknya. Selamat bekerja!",
+      "tampilan": "analogi",
+      "adegan": "ringkas",
+      "narasiDari": "[warmly] Kalau bingung, bayangkan saja kréséknya. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A03-fundamental-alur-order/119.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Open PO: buku dibuka, pelanggan menulis",
+    "Closed PO: buku ditutup, pesan ke supplier",
+    "Keep: kresek pesanan tiap pelanggan",
+    "Tagihan: nota, lunas kalau uangnya masuk",
+    "Pengiriman: kresek kirim sampai diterima"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Alur order jadi gampang kalau dibayangkan seperti buku PO dan kresek. Ini urutannya, lengkap dengan caranya.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}

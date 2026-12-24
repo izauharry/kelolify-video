@@ -90,6 +90,70 @@
       "tempat": "admin, Pusat Tindakan"
     },
     {
+      "istilah": "Tambah / Pilih Varian",
+      "tempat": "admin, Detail Open PO, Tambah Pesanan Manual"
+    },
+    {
+      "istilah": "Tambah ke Pesanan",
+      "tempat": "admin, Tambah Pesanan Manual, pilih varian"
+    },
+    {
+      "istilah": "Ya, Tutup PO",
+      "tempat": "admin, Open PO, Tutup PO"
+    },
+    {
+      "istilah": "Wajib DP",
+      "tempat": "admin, Tambah Produk PreOrder"
+    },
+    {
+      "istilah": "Tandai Ready",
+      "tempat": "admin, Produksi, detail produksi"
+    },
+    {
+      "istilah": "Barcode",
+      "tempat": "admin, Produksi, detail produksi"
+    },
+    {
+      "istilah": "Hanya yang Sudah Ready",
+      "tempat": "admin, Produksi, cetak barcode"
+    },
+    {
+      "istilah": "Cetak",
+      "tempat": "admin, Produksi, cetak barcode"
+    },
+    {
+      "istilah": "Terbitkan Tagihan",
+      "tempat": "admin, Keep, Buat Tagihan Saja"
+    },
+    {
+      "istilah": "Bagikan Tagihan ke WhatsApp",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Konfirmasi",
+      "tempat": "admin, Tagihan, pembayaran masuk"
+    },
+    {
+      "istilah": "Ya, Cancel",
+      "tempat": "admin, Keep, Cancel Produk"
+    },
+    {
+      "istilah": "Buat Request Kirim",
+      "tempat": "admin, Keep, Request Kirim"
+    },
+    {
+      "istilah": "Input Resi & Kirim",
+      "tempat": "admin, Pengiriman, Siap Kirim"
+    },
+    {
+      "istilah": "Kirim Sekarang",
+      "tempat": "admin, Pengiriman, Input Resi & Kirim"
+    },
+    {
+      "istilah": "Tandai Diterima",
+      "tempat": "admin, Pengiriman, Sedang Dikirim"
+    },
+    {
       "istilah": "Produk",
       "tempat": "admin, Produk"
     },
