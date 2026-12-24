@@ -1,6 +1,6 @@
 # A19 · Atur stok dan Stok Opname (serial tutorial admin)
 
-- **Status:** naskah versi 1 (164 kalimat, 17 langkah, perkiraan 11,5 menit) menunggu persetujuan pemilik. Topik diambil dari usulan urutan episode, belum dikonfirmasi khusus.
+- **Status:** naskah versi 1 (164 kalimat, 17 langkah) DISETUJUI pemilik 25 Des 2026 00.35 WIB. Suara Laras sedang dibuat.
 - **Data:** `naskah/tutorial/A19-stok-dan-stok-opname.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Stok (`/admin/stok`), Akun › Stok Opname (scan dan Excel), riwayat dan pembatalan, Laporan Stok Opname.
 - **Batas dengan episode lain:** A02 hanya mengenalkan menunya; A04 mengisi stok awal waktu membuat produk; label barcode, Pengaturan Print, dan Scan Packing dibahas di episode lain.
