@@ -1,9 +1,9 @@
 # A20 · Kelola pesanan Shopee dan TikTok Shop (serial tutorial admin)
 
-- **Status:** naskah versi 1 (234 kalimat, 27 langkah), menunggu persetujuan pemilik. Belum ada suara dan rekaman.
+- **Status:** naskah versi 1 ditambah permintaan pemilik 25 Des 00.33 WIB: arti logo di daftar Produk (langkah 11), plus label yang tertinggal. Kini 254 kalimat, 28 langkah, menunggu persetujuan pemilik. Belum ada suara dan rekaman.
 - **Data:** `naskah/tutorial/A20-shopee-dan-tiktok-shop.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Permintaan pemilik (25 Des 2026 00.12 WIB):** cara pakai dan setelan di Kasir Marketplace serta tab di Edit Produk, beberapa skenario sedetail mungkin, akun dianggap sudah terhubung.
-- **Cakupan:** tab Shopee dan TikTok Shop di Edit Produk; delapan tab Kasir Marketplace (`/admin/marketplace`).
+- **Cakupan:** tab Shopee dan TikTok Shop di Edit Produk; logo dan saringan di daftar Produk; delapan tab Kasir Marketplace (`/admin/marketplace`).
 - **Tidak dibahas:** menghubungkan akun, tarik produk dan tautan massal, impor produk, setelan di Pengaturan › Shopee / TikTok Shop, tombol Order Via, cara kerja di aplikasi seller.
 - **Alamat pickup (SOP 5u):** tidak berlaku, karena penontonnya pemilik barang sendiri, bukan pembeli yang dropship. Naskah sengaja memakai "di Shopee" / "aplikasi marketplace".
 
@@ -18,6 +18,8 @@ Dari kode Kelolify (`components/admin/marketplace/`, `lib/marketplace/`, `lib/ti
 - Batas kirim kuning bila kurang dari 6 jam, merah bila lewat.
 - Batal sebelum Selesai Dikemas: stok kembali sendiri. Sesudahnya: batalkan di Kasir. Sesudah diambil kurir: lewat Retur.
 - Dana: laporan resmi > otomatis > manual. Mode biaya otomatis Shopee dan TikTok Shop di PROD = aktif (dicek baca-saja 25 Des 2026).
+- Logo di daftar Produk (tab Ready Stock, `linkHealth.ts`): Tertaut semua, Sebagian, Dijeda (kuning), Bermasalah (merah); belum tertaut = tanpa logo.
+  Logonya membuka tab marketplace produk itu. Saringan: Semua, Belum tertaut, Tertaut, Bermasalah.
 - Retur muncul otomatis, stok baru bertambah saat barang diterima. Layak kembali ke stok, Rusak tidak. Refund Saja: stok tetap.
 - Tarik Dana menambah Saldo Bank. Laba di Laporan = penjualan bersih dikurangi biaya, PPh 22, HPP, dan potongan saldo.
 
