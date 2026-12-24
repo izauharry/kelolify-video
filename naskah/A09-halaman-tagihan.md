@@ -1,7 +1,7 @@
 # A09 · Halaman Tagihan (serial tutorial admin)
 
-- **Status:** naskah versi 1 disetujui pemilik 24 Des 2026 17.52 WIB; suara belum dibuat (batas harian ElevenLabs).
-- **Data:** `naskah/tutorial/A09-halaman-tagihan.json`, 145 kalimat, 17 langkah, perkiraan ±11 menit.
+- **Status:** naskah versi 1 disetujui pemilik 24 Des 2026 17.52 WIB; suara Laras 9:51 menunggu ACC.
+- **Data:** `naskah/tutorial/A09-halaman-tagihan.json`, 145 kalimat, 17 langkah, 9:51 sesuai suara.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
 - **Urutan (pemilik 24 Des 2026):** mengikuti menu di A01. A07 PreOrder, A08 Keep, A09 Tagihan, A10 Saldo; pengaturan website belakangan.
 - **Batas isi:** membuat tagihan dari Keep ada di A08. A09 mulai sesudah tagihannya ada; tombol Buat Tagihan di menu Tagihan dibahas singkat.
