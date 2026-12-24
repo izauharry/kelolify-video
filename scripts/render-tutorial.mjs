@@ -39,7 +39,7 @@ const captionUnggahan = (ep) =>
     ep.caption.pembuka,
     ...ep.ringkasan.map((l, i) => `${i + 1}. ${l}`),
     "",
-    "Toko online ini dibuat dengan Kelolify (kelolify.com).",
+    ep.seri === "admin" ? "Halaman admin ini bagian dari Kelolify (kelolify.com)." : "Toko online ini dibuat dengan Kelolify (kelolify.com).",
     "",
     ep.caption.tagar.join(" "),
   ].join("\n");
