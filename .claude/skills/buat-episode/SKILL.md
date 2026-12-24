@@ -342,4 +342,7 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   `"bentuk": ["mendatar", "tegak"]`; komposisi mendatar = `Tutorial-<id>-mendatar`, render dengan `render-potongan.mjs <id> --mendatar`. Letak bar langkah,
   subtitle, dan kamera tiap versi dari `tataLayar` (`rekaman.ts`); JSON rekaman bisa menyesuaikan lewat `tampilan`. Rekam 1120 × 640 (halaman laptop
   butuh lebar ≥ 1100 px) dengan `penunjuk: "kursor"`. cek-sop 4n memeriksa kedua versi; potret keduanya dilihat sendiri (`cek-ketukan.mjs <id> --mendatar`).
+- **Tabel laptop harus terbaca di HP** (A06, 24 Des 2026): isi `tataLayar` di naskah (`zoomDasar` tegak 1,9, mendatar 1,5). Kotak tinggi (satu kolom tabel)
+  otomatis dijaga di antara bar langkah dan subtitle. Kata yang disebut beruntun (harga, modal, diskon, …) memakai satu kotak gabungan lewat `kotak` + `buang`
+  di `A06-geser.json`, bukan satu kotak per kata. Urutan perapihan: rapikan-kotak, panjangkan-sorot, bersihkan-garis, tampil-sampai, kamera-kosong.
   Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.
