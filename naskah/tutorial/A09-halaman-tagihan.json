@@ -1,0 +1,877 @@
+{
+ "id": "A09-halaman-tagihan",
+ "status": "draf",
+ "seri": "admin",
+ "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan sampai suara dibuat. klik = kalimat yang disertai klik atau isian di layar.",
+ "label": "Tutorial admin · Episode 9",
+ "judul": "Halaman Tagihan",
+ "sorotJudul": "Tagihan",
+ "ilustrasi": null,
+ "rekaman": "rekaman/A09-halaman-tagihan",
+ "potong": {
+  "mulai": 0,
+  "selesai": 675.63
+ },
+ "langkah": [
+  {
+   "nomor": 1,
+   "judul": "Kenalan dengan halaman Tagihan",
+   "mulai": 0.4
+  },
+  {
+   "nomor": 2,
+   "judul": "Tagihan: baca kartu pelanggan",
+   "mulai": 33.41
+  },
+  {
+   "nomor": 3,
+   "judul": "Label Perlu ACC dan Lewat tempo",
+   "mulai": 84.85
+  },
+  {
+   "nomor": 4,
+   "judul": "Perlu ACC: cek pengajuan pelanggan",
+   "mulai": 125.53
+  },
+  {
+   "nomor": 5,
+   "judul": "Konfirmasi: cek bukti transfer",
+   "mulai": 170.5
+  },
+  {
+   "nomor": 6,
+   "judul": "Buat Tagihan dari halaman ini",
+   "mulai": 230.97
+  },
+  {
+   "nomor": 7,
+   "judul": "Isi satu tagihan",
+   "mulai": 278.84
+  },
+  {
+   "nomor": 8,
+   "judul": "Bagikan Tagihan ke WhatsApp",
+   "mulai": 330.64
+  },
+  {
+   "nomor": 9,
+   "judul": "Terbuka: tagihan yang belum lunas",
+   "mulai": 356.13
+  },
+  {
+   "nomor": 10,
+   "judul": "Tagih via WhatsApp",
+   "mulai": 385.63
+  },
+  {
+   "nomor": 11,
+   "judul": "Gabung beberapa tagihan jadi satu",
+   "mulai": 409.91
+  },
+  {
+   "nomor": 12,
+   "judul": "Catat Pembayaran dari Anda sendiri",
+   "mulai": 448.14
+  },
+  {
+   "nomor": 13,
+   "judul": "Edit atau Batalkan Tagihan",
+   "mulai": 514.16
+  },
+  {
+   "nomor": 14,
+   "judul": "Lewat tempo: kapan batal otomatis",
+   "mulai": 553.87
+  },
+  {
+   "nomor": 15,
+   "judul": "Riwayat dan Aktivitas",
+   "mulai": 583.71
+  },
+  {
+   "nomor": 16,
+   "judul": "Pembeli umum: order tanpa akun",
+   "mulai": 617.56
+  },
+  {
+   "nomor": 17,
+   "judul": "Ringkasnya",
+   "mulai": 651.69
+  }
+ ],
+ "kalimat": [
+  {
+   "mulai": 0.5,
+   "selesai": 4.51,
+   "teks": "Halo! Mau tahu pelanggan mana saja yang belum bayar?"
+  },
+  {
+   "mulai": 4.86,
+   "selesai": 9.22,
+   "teks": "Semuanya bisa dilihat di satu tempat, yaitu menu Tagihan."
+  },
+  {
+   "mulai": 9.57,
+   "selesai": 13.51,
+   "teks": "Di video sebelumnya, kita sudah bahas halaman Keep."
+  },
+  {
+   "mulai": 13.86,
+   "selesai": 19.0,
+   "teks": "Setelah barangnya dibuatkan tagihan, urusan bayarnya pindah ke sini."
+  },
+  {
+   "mulai": 19.35,
+   "selesai": 24.91,
+   "teks": "Kita bahas dari baca kartunya, terima pembayaran, sampai tagihannya lunas."
+  },
+  {
+   "mulai": 25.26,
+   "selesai": 29.48,
+   "teks": "Contohnya pakai tiga pelanggan: Maya, Wulan, dan Ratna."
+  },
+  {
+   "mulai": 29.83,
+   "selesai": 32.86,
+   "teks": "Yuk mulai. Klik menu Tagihan di bawah.",
+   "klik": true
+  },
+  {
+   "mulai": 33.51,
+   "selesai": 37.38,
+   "teks": "Di halaman ini, satu kartu berarti satu pelanggan."
+  },
+  {
+   "mulai": 37.73,
+   "selesai": 42.59,
+   "teks": "Di kanan namanya ada level pelanggan dan admin yang memegangnya."
+  },
+  {
+   "mulai": 42.94,
+   "selesai": 48.22,
+   "teks": "Lalu ada tiga jenis tagihan. Tagihan Barang untuk barang yang dipesan."
+  },
+  {
+   "mulai": 48.57,
+   "selesai": 51.03,
+   "teks": "Tagihan DP untuk uang muka PO."
+  },
+  {
+   "mulai": 51.38,
+   "selesai": 54.76,
+   "teks": "Tagihan Ongkir untuk ongkos kirim paketnya."
+  },
+  {
+   "mulai": 55.11,
+   "selesai": 60.32,
+   "teks": "Angkanya menghitung tagihan yang belum lunas, bukan jumlah barangnya."
+  },
+  {
+   "mulai": 60.67,
+   "selesai": 65.17,
+   "teks": "Belum ditagihkan artinya barangnya belum dibuatkan tagihan."
+  },
+  {
+   "mulai": 65.52,
+   "selesai": 70.02,
+   "teks": "Angka merah di kanan bawah adalah total yang belum dibayar."
+  },
+  {
+   "mulai": 70.37,
+   "selesai": 74.87,
+   "teks": "Kalau tulisannya Lunas semua, tidak ada yang perlu ditagih."
+  },
+  {
+   "mulai": 75.22,
+   "selesai": 80.22,
+   "teks": "Tulisan Saldo di bawah kartu artinya pelanggan punya uang titipan."
+  },
+  {
+   "mulai": 80.57,
+   "selesai": 84.3,
+   "teks": "Uang itu bisa dipakai untuk membayar tagihannya."
+  },
+  {
+   "mulai": 84.95,
+   "selesai": 88.89,
+   "teks": "Di bawah nama pelanggan, kadang ada label berwarna."
+  },
+  {
+   "mulai": 89.24,
+   "selesai": 94.73,
+   "teks": "Perlu ACC artinya pelanggan mengajukan tagihan dan menunggu jawaban Anda."
+  },
+  {
+   "mulai": 95.08,
+   "selesai": 100.71,
+   "teks": "Pembayaran Perlu Dikonfirmasi artinya pelanggan sudah kirim bukti transfer."
+  },
+  {
+   "mulai": 101.06,
+   "selesai": 105.14,
+   "teks": "Lewat tempo artinya batas waktu bayarnya sudah lewat."
+  },
+  {
+   "mulai": 105.49,
+   "selesai": 110.84,
+   "teks": "Kartu yang berlabel selalu tampil paling atas, jadi kerjakan dari atas."
+  },
+  {
+   "mulai": 111.19,
+   "selesai": 115.2,
+   "teks": "Orderan Saya menampilkan pelanggan yang Anda pegang."
+  },
+  {
+   "mulai": 115.55,
+   "selesai": 119.98,
+   "teks": "Kalau mau lihat pelanggan semua admin, klik Semua Orderan.",
+   "klik": true
+  },
+  {
+   "mulai": 120.33,
+   "selesai": 124.98,
+   "teks": "Cari satu orang? Ketik nama, nomor HP, atau nomor tagihannya."
+  },
+  {
+   "mulai": 125.63,
+   "selesai": 130.13,
+   "teks": "Kita mulai dari Maya. Dia mengajukan tagihan untuk 2 gamis."
+  },
+  {
+   "mulai": 130.48,
+   "selesai": 134.49,
+   "teks": "Klik kartunya. Tagihannya ada di tab Perlu Tindakan.",
+   "klik": true
+  },
+  {
+   "mulai": 134.84,
+   "selesai": 137.3,
+   "teks": "Lalu klik Lihat detail & aksi.",
+   "klik": true
+  },
+  {
+   "mulai": 137.65,
+   "selesai": 141.24,
+   "teks": "Cek dulu barang, jumlah, harga, dan diskonnya."
+  },
+  {
+   "mulai": 141.59,
+   "selesai": 145.88,
+   "teks": "Kalau ada yang kurang pas, bisa langsung diubah di sini."
+  },
+  {
+   "mulai": 146.23,
+   "selesai": 150.31,
+   "teks": "Mau kasih potongan lagi? Pakai Tambah Diskon / Promo."
+  },
+  {
+   "mulai": 150.66,
+   "selesai": 155.73,
+   "teks": "Potong Saldo Pelanggan dipakai kalau Maya mau bayar pakai saldonya."
+  },
+  {
+   "mulai": 156.08,
+   "selesai": 159.81,
+   "teks": "Kalau sudah cocok, klik ACC — Terbitkan Tagihan.",
+   "klik": true
+  },
+  {
+   "mulai": 160.16,
+   "selesai": 164.74,
+   "teks": "Sekarang statusnya Belum dibayar, dan Maya sudah bisa bayar."
+  },
+  {
+   "mulai": 165.09,
+   "selesai": 169.95,
+   "teks": "Kalau pengajuannya tidak cocok, pilih Tolak dan tulis alasannya."
+  },
+  {
+   "mulai": 170.6,
+   "selesai": 175.25,
+   "teks": "Berikutnya Wulan. Dia sudah transfer untuk tagihan Rp200.000."
+  },
+  {
+   "mulai": 175.6,
+   "selesai": 179.12,
+   "teks": "Buka kartunya, lalu klik Lihat detail & aksi.",
+   "klik": true
+  },
+  {
+   "mulai": 179.47,
+   "selesai": 183.69,
+   "teks": "Di atas ada foto bukti transfer dan rekening tujuannya."
+  },
+  {
+   "mulai": 184.04,
+   "selesai": 188.12,
+   "teks": "Klik Buka ukuran penuh kalau tulisannya kurang jelas.",
+   "klik": true
+  },
+  {
+   "mulai": 188.47,
+   "selesai": 193.4,
+   "teks": "Jangan cuma lihat fotonya. Cocokkan juga dengan mutasi bank Anda."
+  },
+  {
+   "mulai": 193.75,
+   "selesai": 197.13,
+   "teks": "Kalau uangnya sudah masuk, klik Konfirmasi.",
+   "klik": true
+  },
+  {
+   "mulai": 197.48,
+   "selesai": 202.55,
+   "teks": "Cek nominalnya, sesuaikan dengan uang yang benar-benar Anda terima."
+  },
+  {
+   "mulai": 202.9,
+   "selesai": 206.63,
+   "teks": "Lalu klik tombol Konfirmasi yang ada nominalnya.",
+   "klik": true
+  },
+  {
+   "mulai": 206.98,
+   "selesai": 211.77,
+   "teks": "Tagihan Wulan langsung Lunas, dan barangnya di Keep ikut lunas."
+  },
+  {
+   "mulai": 212.12,
+   "selesai": 216.27,
+   "teks": "Kalau uangnya kurang, statusnya jadi Dibayar sebagian."
+  },
+  {
+   "mulai": 216.62,
+   "selesai": 221.41,
+   "teks": "Kalau transfernya lebih, kelebihannya masuk ke saldo pelanggan."
+  },
+  {
+   "mulai": 221.76,
+   "selesai": 225.42,
+   "teks": "Kalau uangnya tidak ada di mutasi, pilih Tolak."
+  },
+  {
+   "mulai": 225.77,
+   "selesai": 230.42,
+   "teks": "Tulis alasannya, supaya Wulan tahu dan bisa kirim bukti lagi."
+  },
+  {
+   "mulai": 231.07,
+   "selesai": 235.93,
+   "teks": "Sekarang Ratna. Barangnya sudah ada di Keep, tapi belum ditagih."
+  },
+  {
+   "mulai": 236.28,
+   "selesai": 240.57,
+   "teks": "Selain dari Keep, tagihannya juga bisa dibuat dari sini."
+  },
+  {
+   "mulai": 240.92,
+   "selesai": 244.16,
+   "teks": "Klik Buat Tagihan, lalu ketik nama Ratna.",
+   "klik": true
+  },
+  {
+   "mulai": 244.51,
+   "selesai": 249.72,
+   "teks": "Barang yang belum dibayar langsung muncul. Ada Ready dan Belum Ready."
+  },
+  {
+   "mulai": 250.07,
+   "selesai": 254.79,
+   "teks": "Centang barang yang mau ditagih. Perkiraan totalnya Rp150.000.",
+   "klik": true
+  },
+  {
+   "mulai": 255.14,
+   "selesai": 260.07,
+   "teks": "Mau sekalian dikirim? Buka bagian Kirim Barang (Tagihan + Kirim)."
+  },
+  {
+   "mulai": 260.42,
+   "selesai": 264.36,
+   "teks": "Kali ini tagihannya saja. Klik Masukkan ke Tagihan.",
+   "klik": true
+  },
+  {
+   "mulai": 264.71,
+   "selesai": 268.93,
+   "teks": "Tagihannya jadi, dan halaman detailnya langsung tampil."
+  },
+  {
+   "mulai": 269.28,
+   "selesai": 272.94,
+   "teks": "Kalau barangnya sudah berlabel, pilih Scan SKU."
+  },
+  {
+   "mulai": 273.29,
+   "selesai": 278.29,
+   "teks": "Scan label tiap barang, jadi tidak perlu mencentang satu per satu."
+  },
+  {
+   "mulai": 278.94,
+   "selesai": 282.04,
+   "teks": "Kita lihat isi tagihan Ratna dari atas."
+  },
+  {
+   "mulai": 282.39,
+   "selesai": 286.4,
+   "teks": "Di bawah namanya ada tanggal dibuat dan Jatuh tempo."
+  },
+  {
+   "mulai": 286.75,
+   "selesai": 291.18,
+   "teks": "Tagihan saja artinya barangnya belum diatur pengirimannya."
+  },
+  {
+   "mulai": 291.53,
+   "selesai": 296.46,
+   "teks": "Kalau Tagihan + Kirim, paketnya langsung disiapkan setelah lunas."
+  },
+  {
+   "mulai": 296.81,
+   "selesai": 300.68,
+   "teks": "Rincian berisi barang, harga, dan diskon tiap pcs."
+  },
+  {
+   "mulai": 301.03,
+   "selesai": 306.45,
+   "teks": "Ringkasan Pembayaran menunjukkan total, yang sudah dibayar, dan sisanya."
+  },
+  {
+   "mulai": 306.8,
+   "selesai": 311.52,
+   "teks": "Transfer ke bank kadang beda beberapa rupiah karena kode unik."
+  },
+  {
+   "mulai": 311.87,
+   "selesai": 315.95,
+   "teks": "Kode ini membantu Anda mengenali transfer dari siapa."
+  },
+  {
+   "mulai": 316.3,
+   "selesai": 321.51,
+   "teks": "Cek HPP menghitung laba tagihan ini. Pelanggan tidak bisa melihatnya."
+  },
+  {
+   "mulai": 321.86,
+   "selesai": 326.29,
+   "teks": "Kalau mau langsung kirim barangnya, pakai Atur Pengiriman."
+  },
+  {
+   "mulai": 326.64,
+   "selesai": 330.09,
+   "teks": "Ada pesan khusus? Simpan di Catatan Tagihan."
+  },
+  {
+   "mulai": 330.74,
+   "selesai": 334.4,
+   "teks": "Tagihannya sudah jadi. Sekarang kirim ke Ratna."
+  },
+  {
+   "mulai": 334.75,
+   "selesai": 338.55,
+   "teks": "Paling gampang, klik Bagikan Tagihan ke WhatsApp.",
+   "klik": true
+  },
+  {
+   "mulai": 338.9,
+   "selesai": 343.48,
+   "teks": "WhatsApp langsung dibuka dengan rincian dan link tagihannya."
+  },
+  {
+   "mulai": 343.83,
+   "selesai": 347.63,
+   "teks": "Mau kirim berkasnya? Pakai Kirim PDF ke WhatsApp."
+  },
+  {
+   "mulai": 347.98,
+   "selesai": 352.63,
+   "teks": "Kalau perlu kertasnya, pilih dulu Printer Biasa atau Thermal."
+  },
+  {
+   "mulai": 352.98,
+   "selesai": 355.58,
+   "teks": "Setelah itu, klik Cetak Tagihan."
+  },
+  {
+   "mulai": 356.23,
+   "selesai": 359.96,
+   "teks": "Kembali ke halaman Ratna, lalu klik tab Terbuka.",
+   "klik": true
+  },
+  {
+   "mulai": 360.31,
+   "selesai": 363.76,
+   "teks": "Isinya semua tagihan Ratna yang belum lunas."
+  },
+  {
+   "mulai": 364.11,
+   "selesai": 368.12,
+   "teks": "Di atas ada Total tagihan, Dibayar, dan Belum lunas."
+  },
+  {
+   "mulai": 368.47,
+   "selesai": 373.61,
+   "teks": "Di bawahnya, pilih mau lihat Tagihan Barang, DP, Ongkir, atau Semua."
+  },
+  {
+   "mulai": 373.96,
+   "selesai": 379.66,
+   "teks": "Kalau DP-nya sudah lunas tapi barangnya belum ready, kartunya tetap di sini."
+  },
+  {
+   "mulai": 380.01,
+   "selesai": 385.08,
+   "teks": "Tenang, itu bukan utang. DP-nya nanti dipotong dari tagihan barang."
+  },
+  {
+   "mulai": 385.73,
+   "selesai": 390.23,
+   "teks": "Selain yang tadi, Ratna masih punya tagihan lama Rp100.000."
+  },
+  {
+   "mulai": 390.58,
+   "selesai": 394.24,
+   "teks": "Mau mengingatkan sekaligus? Centang dua-duanya.",
+   "klik": true
+  },
+  {
+   "mulai": 394.59,
+   "selesai": 396.98,
+   "teks": "Lalu klik Tagih via WhatsApp.",
+   "klik": true
+  },
+  {
+   "mulai": 397.33,
+   "selesai": 402.19,
+   "teks": "Pesannya sudah dibuatkan, lengkap dengan rincian dan link bayar."
+  },
+  {
+   "mulai": 402.54,
+   "selesai": 405.28,
+   "teks": "Kata-katanya boleh Anda ubah dulu."
+  },
+  {
+   "mulai": 405.63,
+   "selesai": 409.36,
+   "teks": "Kalau sudah pas, klik Buka WhatsApp, lalu kirim."
+  },
+  {
+   "mulai": 410.01,
+   "selesai": 414.02,
+   "teks": "Kalau Ratna maunya satu tagihan saja, bisa digabung."
+  },
+  {
+   "mulai": 414.37,
+   "selesai": 417.96,
+   "teks": "Centang lagi dua tagihannya, lalu klik Gabung.",
+   "klik": true
+  },
+  {
+   "mulai": 418.31,
+   "selesai": 423.59,
+   "teks": "Cek rincian dan totalnya. Rp150.000 ditambah Rp100.000 jadi Rp250.000."
+  },
+  {
+   "mulai": 423.94,
+   "selesai": 428.73,
+   "teks": "Pastikan dulu, karena setelah digabung tidak bisa dipisah lagi."
+  },
+  {
+   "mulai": 429.08,
+   "selesai": 432.53,
+   "teks": "Kalau sudah benar, klik Gabungkan 2 Tagihan.",
+   "klik": true
+  },
+  {
+   "mulai": 432.88,
+   "selesai": 438.02,
+   "teks": "Tagihan lamanya berlabel Digabung, jadi Ratna cukup bayar yang baru."
+  },
+  {
+   "mulai": 438.37,
+   "selesai": 442.24,
+   "teks": "Batas waktu bayarnya juga dihitung dari awal lagi."
+  },
+  {
+   "mulai": 442.59,
+   "selesai": 447.59,
+   "teks": "Yang bisa digabung hanya Tagihan Barang milik pelanggan yang sama."
+  },
+  {
+   "mulai": 448.24,
+   "selesai": 453.52,
+   "teks": "Ratna bayar langsung ke toko Rp100.000, jadi tidak ada bukti transfer."
+  },
+  {
+   "mulai": 453.87,
+   "selesai": 457.32,
+   "teks": "Buka tagihannya, lalu klik Catat Pembayaran.",
+   "klik": true
+  },
+  {
+   "mulai": 457.67,
+   "selesai": 461.89,
+   "teks": "Pilih metodenya. Ada Transfer, Tunai, dan Potong Saldo.",
+   "klik": true
+  },
+  {
+   "mulai": 462.24,
+   "selesai": 466.74,
+   "teks": "Potong Saldo dipakai kalau pelanggan bayar dengan saldonya."
+  },
+  {
+   "mulai": 467.09,
+   "selesai": 472.02,
+   "teks": "Sisa saldonya langsung kelihatan, dan tidak perlu bukti transfer."
+  },
+  {
+   "mulai": 472.37,
+   "selesai": 476.52,
+   "teks": "Ratna bayar tunai, jadi pilih Tunai dan isi Rp100.000.",
+   "klik": true
+  },
+  {
+   "mulai": 476.87,
+   "selesai": 481.52,
+   "teks": "Setelah Dicatat menunjukkan sisa tagihannya, yaitu Rp150.000."
+  },
+  {
+   "mulai": 481.87,
+   "selesai": 485.11,
+   "teks": "Kalau sudah cocok, klik Catat Pembayaran.",
+   "klik": true
+  },
+  {
+   "mulai": 485.46,
+   "selesai": 490.39,
+   "teks": "Statusnya jadi Dibayar sebagian. Sisanya bisa dicatat belakangan."
+  },
+  {
+   "mulai": 490.74,
+   "selesai": 494.54,
+   "teks": "Waktu Ratna melunasi, buka lagi Catat Pembayaran.",
+   "klik": true
+  },
+  {
+   "mulai": 494.89,
+   "selesai": 498.69,
+   "teks": "Klik Lunasi, dan nominal sisanya langsung terisi.",
+   "klik": true
+  },
+  {
+   "mulai": 499.04,
+   "selesai": 503.9,
+   "teks": "Bayar separuh tunai, separuh transfer? Pakai Tambah metode lain."
+  },
+  {
+   "mulai": 504.25,
+   "selesai": 508.26,
+   "teks": "Salah catat? Klik Batalkan Pembayaran di tagihannya."
+  },
+  {
+   "mulai": 508.61,
+   "selesai": 513.61,
+   "teks": "Cek pilihannya dulu, karena uangnya bisa masuk ke saldo pelanggan."
+  },
+  {
+   "mulai": 514.26,
+   "selesai": 518.41,
+   "teks": "Sekarang kembali ke Maya. Dia minta potongan Rp20.000."
+  },
+  {
+   "mulai": 518.76,
+   "selesai": 521.93,
+   "teks": "Buka tagihannya, lalu klik Edit Tagihan.",
+   "klik": true
+  },
+  {
+   "mulai": 522.28,
+   "selesai": 526.93,
+   "teks": "Di sini Anda bisa ubah jumlah, harga, atau tambah biaya lain."
+  },
+  {
+   "mulai": 527.28,
+   "selesai": 530.87,
+   "teks": "Klik Tambah Diskon / Promo, lalu isi Rp20.000.",
+   "klik": true
+  },
+  {
+   "mulai": 531.22,
+   "selesai": 534.88,
+   "teks": "Totalnya jadi Rp280.000. Klik Simpan Perubahan.",
+   "klik": true
+  },
+  {
+   "mulai": 535.23,
+   "selesai": 539.03,
+   "teks": "Besoknya, Maya bilang belum jadi ambil bulan ini."
+  },
+  {
+   "mulai": 539.38,
+   "selesai": 543.25,
+   "teks": "Tagihannya bisa dibatalkan. Klik Batalkan Tagihan.",
+   "klik": true
+  },
+  {
+   "mulai": 543.6,
+   "selesai": 548.25,
+   "teks": "Yang batal cuma tagihannya. Barangnya masih ada di Keep Maya."
+  },
+  {
+   "mulai": 548.6,
+   "selesai": 553.32,
+   "teks": "Kalau sudah ada pembayaran masuk, batalkan dulu pembayarannya."
+  },
+  {
+   "mulai": 553.97,
+   "selesai": 558.19,
+   "teks": "Tagihan juga punya batas waktu bayar, bawaannya 3 hari."
+  },
+  {
+   "mulai": 558.54,
+   "selesai": 564.1,
+   "teks": "Kalau lewat dan belum dibayar sama sekali, tagihannya bisa batal otomatis."
+  },
+  {
+   "mulai": 564.45,
+   "selesai": 568.88,
+   "teks": "Barang ready stock-nya bisa dijual lagi ke pelanggan lain."
+  },
+  {
+   "mulai": 569.23,
+   "selesai": 573.45,
+   "teks": "Kalau barang PO, barangnya tetap ada di Keep pelanggan."
+  },
+  {
+   "mulai": 573.8,
+   "selesai": 577.88,
+   "teks": "Tagihan yang sudah dibayar sebagian tidak ikut batal."
+  },
+  {
+   "mulai": 578.23,
+   "selesai": 583.16,
+   "teks": "Lamanya diatur di Pengaturan Website, bagian Tempo Bayar Tagihan."
+  },
+  {
+   "mulai": 583.81,
+   "selesai": 587.61,
+   "teks": "Tagihan yang sudah selesai pindah ke tab Riwayat."
+  },
+  {
+   "mulai": 587.96,
+   "selesai": 590.7,
+   "teks": "Klik Riwayat, lalu pilih bulannya.",
+   "klik": true
+  },
+  {
+   "mulai": 591.05,
+   "selesai": 593.79,
+   "teks": "Lunas artinya sudah dibayar penuh."
+  },
+  {
+   "mulai": 594.14,
+   "selesai": 598.79,
+   "teks": "Dibatalkan dan Ditolak artinya tagihannya tidak berlaku lagi."
+  },
+  {
+   "mulai": 599.14,
+   "selesai": 603.29,
+   "teks": "Kalau tahu nomor tagihannya, ketik saja di kotak cari."
+  },
+  {
+   "mulai": 603.64,
+   "selesai": 607.37,
+   "teks": "Sekarang kembali ke daftar, lalu klik Aktivitas.",
+   "klik": true
+  },
+  {
+   "mulai": 607.72,
+   "selesai": 611.73,
+   "teks": "Di sini terlihat tagihan baru yang dibuat pelanggan."
+  },
+  {
+   "mulai": 612.08,
+   "selesai": 617.01,
+   "teks": "Pilih Semua pembuat untuk melihat yang dibuat admin dan otomatis.",
+   "klik": true
+  },
+  {
+   "mulai": 617.66,
+   "selesai": 622.52,
+   "teks": "Kalau toko Anda menerima order tanpa akun, ada tab Pembeli umum."
+  },
+  {
+   "mulai": 622.87,
+   "selesai": 627.37,
+   "teks": "Klik Pembeli umum. Pesanan barunya ada di Perlu Konfirmasi.",
+   "klik": true
+  },
+  {
+   "mulai": 627.72,
+   "selesai": 632.01,
+   "teks": "Cek bukti transfernya, lalu pilih Konfirmasi atau Tolak."
+  },
+  {
+   "mulai": 632.36,
+   "selesai": 636.09,
+   "teks": "Setelah dikonfirmasi, tagihannya langsung lunas."
+  },
+  {
+   "mulai": 636.44,
+   "selesai": 641.79,
+   "teks": "Kadang uangnya harus dikembalikan, misalnya barangnya gagal diproduksi."
+  },
+  {
+   "mulai": 642.14,
+   "selesai": 646.29,
+   "teks": "Daftarnya ada di Dana pembeli umum perlu dikembalikan."
+  },
+  {
+   "mulai": 646.64,
+   "selesai": 651.14,
+   "teks": "Transfer dulu uangnya, baru klik Tandai Sudah Dikembalikan."
+  },
+  {
+   "mulai": 651.79,
+   "selesai": 655.1,
+   "teks": "Jadi, setiap hari cukup buka menu Tagihan."
+  },
+  {
+   "mulai": 655.45,
+   "selesai": 660.03,
+   "teks": "Pertama, selesaikan Perlu ACC dan bukti transfer yang masuk."
+  },
+  {
+   "mulai": 660.38,
+   "selesai": 664.32,
+   "teks": "Setelah itu, tagih yang Lewat tempo lewat WhatsApp."
+  },
+  {
+   "mulai": 664.67,
+   "selesai": 669.74,
+   "teks": "Jangan lupa cocokkan uangnya dengan mutasi sebelum klik Konfirmasi."
+  },
+  {
+   "mulai": 670.09,
+   "selesai": 674.88,
+   "teks": "Di video berikutnya, kita bahas halaman Saldo. Selamat bekerja!"
+  }
+ ],
+ "ringkasan": [
+  "Perlu ACC: cek barang dan harga, lalu ACC",
+  "Bukti transfer: cocokkan mutasi, Konfirmasi",
+  "Belum bayar: Tagih via WhatsApp",
+  "Bayar langsung ke toko: Catat Pembayaran",
+  "Dua tagihan bisa digabung jadi satu"
+ ],
+ "salam": "Selamat bekerja!",
+ "caption": {
+  "pembuka": "Siapa yang belum bayar dan siapa yang sudah transfer, semua ada di menu Tagihan. Ini cara pakainya dari ACC sampai lunas.",
+  "tagar": [
+   "#kelolify",
+   "#tutorialadmin",
+   "#tokoonline"
+  ]
+ }
+}

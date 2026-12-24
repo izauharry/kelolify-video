@@ -820,6 +820,198 @@
     {
       "istilah": "Logout",
       "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
+    },
+    {
+      "istilah": "Tagihan Barang",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Tagihan DP",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Tagihan Ongkir",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Lunas semua",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Semua Orderan",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Pembeli umum",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Dana pembeli umum perlu dikembalikan",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Tagih via WhatsApp",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Gabung",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Buka WhatsApp",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Total tagihan",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Dibayar",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Belum lunas",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Gabungkan 2 Tagihan",
+      "tempat": "admin, Tagihan, Gabung Tagihan"
+    },
+    {
+      "istilah": "Digabung",
+      "tempat": "admin, Tagihan, Gabung Tagihan"
+    },
+    {
+      "istilah": "ACC — Terbitkan Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Tambah Diskon / Promo",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Potong Saldo Pelanggan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Buka ukuran penuh",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Belum dibayar",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Dibayar sebagian",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Jatuh tempo",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Tagihan saja",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Ringkasan Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Transfer ke bank",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Cek HPP",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Atur Pengiriman",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Catatan Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Edit Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Simpan Perubahan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Batalkan Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Cetak Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Kirim PDF ke WhatsApp",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Printer Biasa",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Thermal",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Catat Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Batalkan Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Transfer",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Tunai",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Potong Saldo",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Lunasi",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Tambah metode lain",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Masukkan ke Tagihan",
+      "tempat": "admin, Tagihan, Buat Tagihan"
+    },
+    {
+      "istilah": "Perkiraan total",
+      "tempat": "admin, Tagihan, Buat Tagihan"
+    },
+    {
+      "istilah": "Kirim Barang (Tagihan + Kirim)",
+      "tempat": "admin, Tagihan, Buat Tagihan"
+    },
+    {
+      "istilah": "Semua pembuat",
+      "tempat": "admin, Tagihan, Aktivitas"
+    },
+    {
+      "istilah": "Perlu Konfirmasi",
+      "tempat": "admin, Tagihan, Pembeli umum"
+    },
+    {
+      "istilah": "Tandai Sudah Dikembalikan",
+      "tempat": "admin, Tagihan, Pembeli umum"
     }
   ]
 }
