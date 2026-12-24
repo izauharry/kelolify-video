@@ -7,11 +7,12 @@
 - **Revisi pemilik 24 Des 2026 23.28 WIB:** Siap Packing belum tentu dikirim (pelanggan minta tanggal tertentu atau menunggu barang lain ready),
   jadi paket dipilah dulu di Dikemas. Patokan yang dikirim = isi Siap Kirim. Sesudah dikemas dan alamatnya dicetak, baru ditandai dikirim
   (di aplikasi: Tandai Sedang Dikirim).
+- **Revisi pemilik 24 Des 2026 23.32 WIB:** input resi dilakukan di halaman Sedang Dikirim, termasuk impor resi sekaligus.
 - **Batas isi:** A08 berhenti saat paket masuk Pengiriman, A16 mulai dari situ. Bukti transfer dan ACC tetap di A09.
 
 ## Fakta yang dipegang naskah
 Dicoba di layar 24 Des 2026 dengan pelanggan percobaan "UJI A16 Coba": Set Ongkir, Catat Pembayaran, Ganti Alamat, Revisi Isi, Scan Packing,
-Gabungkan Kiriman, Tandai Siap Kirim, Tandai Sedang Dikirim (massal), Isi Resi. Dibaca dari layar atau kode, belum dijalankan: Ekspor/Impor Resi, Tandai
+Gabungkan Kiriman, Tandai Siap Kirim, Tandai Sedang Dikirim (massal), Isi Resi, Ekspor Excel, Impor Resi. Dibaca dari layar atau kode, belum dijalankan: Tandai
 Diterima, Kembalikan ke Siap Packing, Batalkan Pengiriman.
 - Scan Packing, Cetak Label Alamat, dan Cetak Surat Jalan juga ada di Siap Kirim, jadi urutan revisi pemilik jalan tanpa mengubah aplikasi.
 - Catatan pengiriman dari pelanggan tampil di Detail (kartu Catatan), tidak di kartu daftar Dikemas.
@@ -22,7 +23,8 @@ Diterima, Kembalikan ke Siap Packing, Batalkan Pengiriman.
 - Revisi Isi: barang yang dikurangi kembali ke Keep, tambahan diambil dari pesanan pelanggan di Keep, ongkir tidak berubah sendiri.
 - Scan Packing: lengkap, semua barang ada, dan ongkirnya beres = otomatis Siap Kirim (mig 7480, 7840).
 - Gabungkan Kiriman: satu pelanggan, belum dikirim, tidak bisa dipisah lagi. Resi Sendiri dan Dibayarkan Pembeli tidak bisa digabung.
-- Ekspor Excel hanya berisi paket yang belum punya resi.
+- Ekspor Excel hanya berisi paket yang belum punya resi dan mengikuti hasil pencarian. Impor Resi membuka lembar Isi Resi yang sudah terisi,
+  lalu Simpan Resi, lalu tombol Kabari per paket. Saat merekam, cari dulu nama contohnya supaya file hanya memuat paket contoh.
 - Batalkan Pengiriman: barang kembali ke Keep, tagihan ongkir belum dibayar ikut batal, yang sudah dibayar perlu Batalkan Pelunasan dulu.
 - Paket Belum Diterima di Pusat Tindakan: dikirim 14 hari lebih.
 
