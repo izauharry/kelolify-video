@@ -3,7 +3,7 @@
  * seluruhnya bila yang berubah hanya satu adegan, dan render yang terputus bisa dilanjutkan.
  *
  *   node scripts/render-potongan.mjs <id> --pratinjau              # semua potongan yang belum ada → out/pratinjau/<id>-pratinjau.mp4
- *   node scripts/render-potongan.mjs <id> --pratinjau --daftar     # hanya cetak nomor, waktu, dan isi tiap potongan
+ *   node scripts/render-potongan.mjs <id> --pratinjau --daftar     # hanya cetak nomor, waktu, bingkai awal, dan isi tiap potongan
  *   node scripts/render-potongan.mjs <id> --pratinjau --ulang 3,14 # render ulang potongan itu saja (atau: --ulang layar | analogi | semua)
  *   … --serentak 3                                                 # jumlah tab render (bawaan: jumlah inti)
  *
@@ -14,9 +14,9 @@
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderMedia, selectComposition } from "@remotion/renderer";
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, linkSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { cpus } from "node:os";
-import { resolve } from "node:path";
+import { dirname, resolve } from "node:path";
 
 const [id, ...arg] = process.argv.slice(2);
 const ada = (n) => arg.includes(`--${n}`);
@@ -43,10 +43,38 @@ function awalPotongan() {
   }
   return hasil;
 }
+const tautkan = (asal, tujuan) => { try { linkSync(asal, tujuan); } catch { copyFileSync(asal, tujuan); } };
+const salin = (asal, tujuan, lewati) => {
+  mkdirSync(tujuan, { recursive: true });
+  for (const f of readdirSync(asal, { withFileTypes: true })) {
+    if (f.isDirectory()) salin(`${asal}/${f.name}`, `${tujuan}/${f.name}`, lewati);
+    else if (!lewati(`${asal}/${f.name}`)) tautkan(`${asal}/${f.name}`, `${tujuan}/${f.name}`);
+  }
+};
+/**
+ * Pratinjau berukuran separuh, jadi rekaman layarnya juga cukup separuh ukuran (bagian layar ±1,4× lebih cepat). Penanda warnanya
+ * disamakan dengan aslinya supaya merah toko tidak bergeser. Isi public ditautkan (hard link), karena server bundel menolak symlink.
+ */
+const publikRingan = () => {
+  const asal = `public/${ep.rekaman}.mp4`, { size, mtimeMs } = statSync(asal);
+  const ringan = resolve(`out/.render/${id}-rekaman-${size}-${Math.round(mtimeMs)}.mp4`);
+  if (!existsSync(ringan)) {
+    const warna = execFileSync("ffprobe", ["-v", "error", "-select_streams", "v", "-show_entries", "stream=color_space", "-of", "csv=p=0", asal]).toString().trim();
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", asal, "-an", "-vf", "scale=trunc(iw/4)*2:trunc(ih/4)*2:flags=area", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-g", "60", "-pix_fmt", "yuv420p", ...(warna && warna !== "unknown" ? ["-colorspace", warna] : []), `${ringan}.tmp.mp4`], { stdio: "inherit" });
+    renameSync(`${ringan}.tmp.mp4`, ringan);
+  }
+  const dir = resolve("out/.render/publik");
+  rmSync(dir, { recursive: true, force: true });
+  salin("public", dir, (f) => /\/rekaman\/.*\.mp4$/.test(f));
+  mkdirSync(dirname(`${dir}/${ep.rekaman}`), { recursive: true });
+  tautkan(ringan, `${dir}/${ep.rekaman}.mp4`);
+  return dir;
+};
 const serveUrl = resolve("out/.render/bundel");
 const siapkan = async () => {
   rmSync(serveUrl, { recursive: true, force: true });
-  await bundle({ entryPoint: resolve("src/index.ts"), outDir: serveUrl, symlinkPublicDir: true });
+  mkdirSync(resolve("out/.render"), { recursive: true });
+  await bundle({ entryPoint: resolve("src/index.ts"), outDir: serveUrl, symlinkPublicDir: true, ...(pratinjau ? { publicDir: publikRingan() } : {}) });
 };
 const awal = awalPotongan();
 const potongan = awal.map((p, i) => ({
@@ -58,7 +86,7 @@ const potongan = awal.map((p, i) => ({
 }));
 const menit = (f) => `${Math.floor(f / FPS / 60)}:${((f / FPS) % 60).toFixed(1).padStart(4, "0")}`;
 if (ada("daftar")) {
-  for (const p of potongan) console.log(`${String(p.no).padStart(2)}  ${menit(p.dari)}  ${p.jenis.padEnd(8)} ${p.nama}${existsSync(p.berkas) ? "  (sudah ada)" : ""}`);
+  for (const p of potongan) console.log(`${String(p.no).padStart(2)}  ${menit(p.dari)}  ${String(p.dari).padStart(5)}  ${p.jenis.padEnd(8)} ${p.nama}${existsSync(p.berkas) ? "  (sudah ada)" : ""}`);
   process.exit(0);
 }
 if (!pratinjau) execFileSync(process.execPath, ["scripts/cek-sop.mjs", id], { stdio: "inherit" });
