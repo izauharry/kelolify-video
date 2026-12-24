@@ -31,6 +31,10 @@ bulat = lambda t: round(t * FPS) / FPS
 def potongan():
     """Kalimat beruntun bertampilan layar = satu potongan: (kalimat pertama, kalimat terakhir, mulai, selesai)."""
     hasil = []
+    if not any('tampilan' in k for k in KAL):  # naskah tanpa analogi (A04): satu potongan per langkah
+        akhir = N['potong']['selesai']; awal = [next(i for i, k in enumerate(KAL, 1) if k['mulai'] >= l['mulai'] - .01) for l in N['langkah']]
+        ujung = awal[1:] + [len(KAL) + 1]
+        return [(a, b - 1, KAL[a - 1]['mulai'], KAL[b - 1]['mulai'] if b <= len(KAL) else akhir) for a, b in zip(awal, ujung)]
     for i, k in enumerate(KAL, 1):
         if k['tampilan'] != 'layar': continue
         if hasil and hasil[-1][1] == i - 1: hasil[-1][1] = i
@@ -179,6 +183,8 @@ def kerjakan(arg):
                 di += 1
             pasang(im); x['b'] = max(di, round(x['b'] * FPS) if x['jenis'] != 'klik' else di) / FPS
         keadaan.append((x['a'], x['b'], seb, kini, x['no'], x.get('lembar', '')))
+    # Butir terakhir yang melewati ujung potongan memanjangkan videonya: semua potongan sesudahnya jadi terlambat dari suara (A04).
+    if di > f1: AWAS.append(f'{n:02d}: butir terakhir melewati ujung potongan {(di - f1) / FPS:.2f} dtk, majukan')
     tahan(f1)
     if enc:
         enc.stdin.close()
