@@ -326,6 +326,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Pelajaran A07** (24 Des 2026): di langkah rekam, tunggu isi halaman sesudah klik (`muat` = teks yang hanya ada di layar tujuan, lalu tunggu angka saringan dan label kartu terisi).
   Nama produk ada di daftar dan di detail, jadi tidak cukup sebagai tanda. Potret yang meleset ditukar berkasnya di folder reel lalu `--segmen N`. `w2` berupa angka positif dihitung dari
   awal kalimat, bukan sesudah kata `w`; pakai `-0.05` untuk "sampai kalimatnya habis". `potong(n)` membuang butir nomor n ke atas.
+- **Pelajaran A19** (25 Des 2026): label yang diterangkan narasi dilihat di layar toko contoh sebelum suara dibuat, bukan dari kode saja (di Kartu Stok, Tambah dan Kurangi
+  tertulis "Penyesuaian", bukan "Edit Manual"; dua kalimat harus dibuat ulang). Kata yang disebut dua kali di satu kalimat dipilih dengan `#2` (`"w": "terapkan#2"`), tanda bacanya
+  tidak membedakan. Lembar Excel dibuat tiruannya di atas halaman dari kolom berkas export asli (`A19-lembar.js`), berkas yang diunggah tetap asli. Kotak sorot di tabel
+  bergaris maksimal 3 kolom kalau tepinya jatuh di garis baris, supaya tidak dianggap memotong tulisan.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).

@@ -265,7 +265,7 @@ const s = {
       p.before(d);
     });
     await R.diam({ k: 100, w: 0.05, ...T, label: 'pilihan gudang' });
-    await R.sorot({ css: '#gudang' }, { k: 100, w: 'Punya', w2: 'cabang?', nama: 'Gudang yang dihitung', tepi: 4 });
+    await R.sorot({ css: '#gudang' }, { k: 100, w: 0.4, w2: 'cabang?', nama: 'Gudang yang dihitung', tepi: 4 });
     await R.sorot({ css: '#gudang button', n: 1 }, { k: 100, w: 'Pilih', w2: -0.05, nama: 'pilih gudang', tepi: 3 });
     await R.page.evaluate(() => document.getElementById('gudang').remove()); await R.diam({ k: 101, w: 0.02, ...T });
     await R.foto('sesi');
