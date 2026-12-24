@@ -209,7 +209,7 @@ const s = {
     await R.klik(tombol('Stok Opname'), { k: 77, w: 'Opname.', nama: 'Stok Opname', muat: F('Mocca') });
     await R.gulir({ t: 'Khimar Hanum', dalam: kartu }, 175, { k: 78, w: 0.02, ms: 500 });
     await R.sorot([{ t: /^Fisik \(total\)/, dalam: baris('Mocca') }, F('Mocca')], { k: 78, w: 'kolom', w2: -0.05, nama: 'Fisik (total)', tepi: 4 });
-    await R.klik(F('Mocca'), { k: 79, w: 'dihitung', nama: 'Fisik (total)' }); await R.ketik('12', { k: 79, w: '12,', per: 0.12 });
+    await R.klik(F('Mocca'), { k: 79, w: 'dihitung', nama: 'kotak Mocca' }); await R.ketik('12', { k: 79, w: '12,', per: 0.12 });
     await R.sorot(di('Mocca', /^sesuai$/i), { k: 79, w: 'tulisan', w2: -0.05, nama: 'sesuai', tepi: 4 });
     await R.sorot(di('Navy', /^Sistem:/), { k: 80, w: 'sistem', w2: -0.05, nama: 'sistem 10', tepi: 4 });
     await R.klik(F('Navy'), { k: 81, w: 'cuma', nama: 'Fisik (total)' }); await R.ketik('9', { k: 81, w: '9,', per: 0.12 });
@@ -265,7 +265,7 @@ const s = {
       p.before(d);
     });
     await R.diam({ k: 100, w: 0.05, ...T, label: 'pilihan gudang' });
-    await R.sorot({ css: '#gudang' }, { k: 100, w: 'gudang', w2: 'cabang?', nama: 'Gudang yang dihitung', tepi: 4 });
+    await R.sorot({ css: '#gudang' }, { k: 100, w: 'Punya', w2: 'cabang?', nama: 'Gudang yang dihitung', tepi: 4 });
     await R.sorot({ css: '#gudang button', n: 1 }, { k: 100, w: 'Pilih', w2: -0.05, nama: 'pilih gudang', tepi: 3 });
     await R.page.evaluate(() => document.getElementById('gudang').remove()); await R.diam({ k: 101, w: 0.02, ...T });
     await R.foto('sesi');
@@ -289,7 +289,7 @@ const s = {
     await R.klik(tombol('Undo'), { k: 106, w: 'Undo', nama: 'Undo' });
     await R.sorot(kt, { k: 107, w: 'Navy', w2: -0.05, nama: 'Navy 9 pcs', tepi: 2 });
     await R.sorot(tombol('Bunyi'), { k: 108, w: 'Bunyi', w2: 'pindaian.', nama: 'Bunyi', tepi: 2 });
-    await R.klik(tombol('Bunyi'), { k: 108, w: 'Klik', nama: 'Bunyi' });
+    await R.klik(tombol('Bunyi'), { k: 108, w: 'Klik', nama: 'ganti ke Senyap' });
     await R.ketuk(tombol('Senyap')); await R.el({ t: 'Tersinkron' }, 20000);
   },
   s12b: async (R) => {
@@ -350,7 +350,7 @@ const s = {
   s14b: async (R) => {
     await tutupLaporan(R); await R.segmen('14', true); R.potong(7); await lembar(R, SEMUA);
     await R.diam({ k: 130, w: 'filenya.', label: 'berkas dibuka' });
-    await R.sorot(sel(0), { k: 130, w: 'SKU,', w2: 'SKU,', nama: 'SKU', tepi: 0 });
+    await R.sorot(sel(0), { k: 130, w: 'Ada', w2: 'SKU,', nama: 'SKU', tepi: 0 });
     await R.sorot([...sel(1), ...sel(2)], { k: 130, w: 'nama', w2: 'varian,', nama: 'nama produk dan varian', tepi: 0 });
     await R.sorot(sel(5), { k: 130, w: 'stok', w2: -0.05, nama: 'stok sistem', tepi: 0 });
     await R.sorot(sel(6, 'KHMRE3'), { k: 131, w: 'kolom', w2: -0.05, nama: 'Stok Fisik', tepi: 0 });
@@ -439,7 +439,7 @@ const s = {
     await R.sorot(Y, { k: 161, w: 'sudah', w2: -0.05, nama: 'pakai scan', tepi: 0 });
     await R.sorot(X, { k: 162, w: 'Hitungannya', w2: -0.05, nama: 'lewat Excel', tepi: 0 });
     await stok(R); await R.diam({ k: 163, w: 0.05, label: 'halaman Stok' });
-    await R.sorot(kartu, { k: 163, w: 'barang', w2: 'sekali,', nama: 'barang laris', tepi: 0 });
+    await R.sorot([{ t: 'Khimar Hanum', dalam: kartu }, baris('Mocca')], { k: 163, w: 'barang', w2: 'sekali,', nama: 'barang laris', tepi: 0 });
     await R.sorot(tab('Ready Stock'), { k: 163, w: 'semua', w2: -0.05, nama: 'semua barang', tepi: 0 });
     await R.sorot(tombol('Stok Opname'), { k: 164, w: 'Mulai', w2: 'ini.', nama: 'mulai hari ini', tepi: 2 });
   },
