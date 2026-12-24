@@ -20,7 +20,7 @@ Dilihat 24 Des 2026 di contoh.kelolify.com (tanpa menyimpan apa pun) dan dicek k
 ## Sudah dicoba dengan data contoh (24 Des 2026)
 - Cocok dengan layar: stok berkurang 1 dan nilai naik Rp80.000; tagihan 2 pcs ikut digabung ke tagihan + kirim; DP Rp50.000 ikut dipotong (Rp410.000 jadi Rp360.000).
 - Disesuaikan: produk yang baru datang sebagian tetap berlabel "Sedang Produksi" (label "Persiapan Produksi" dan "Datang Bertahap" tidak dipakai lagi oleh aplikasi), dan tombol kirimnya bernama "Bagikan Tagihan ke WhatsApp".
-- Layar jangan direkam sebelum perbaikan "total belum lunas" di Keep tayang.
+- Perbaikan "total belum lunas" tayang 24 Des 18.58 WIB (Kelolify PR 2499) dan sudah dicek di halaman Tika: Sudah Ready Rp310.000, Belum Ready Rp270.000, sama dengan rencana di bawah. Layar boleh direkam.
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Data khusus A08, sudah dibuat, jangan dibuat ulang: pelanggan **Tika** dan **Nisa** (jangan pakai Maya, Wulan, Ratna, Lina, Putri: dipakai A07/A09).
