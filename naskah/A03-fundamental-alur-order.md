@@ -1,6 +1,6 @@
 # A03 · Fundamental alur order (serial tutorial admin)
 
-- **Status:** naskah disetujui pemilik 24 Des 2026 10.44 WIB. Suara Laras 119 kalimat (8:04) dikirim 10.57 WIB, menunggu persetujuan. Rekaman dan render belum dibuat.
+- **Status:** naskah disetujui pemilik 24 Des 2026 10.44 WIB. Suara Laras 119 kalimat (8:04) disetujui 11.03 WIB. Rekaman layar 12 bagian selesai; pratinjau sedang disusun, render penuh menunggu pratinjau di-OK.
 - **Data:** `naskah/tutorial/A03-fundamental-alur-order.json`. Tiap kalimat bertanda `tampilan` (`analogi` atau `layar`) dan `adegan` (id di `src/video/tutorial/analogi/daftar.ts`).
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda. Layar HP tegak 9:16.
 - **Permintaan pemilik 24 Des 2026:** (08.09) analogi toko fashion tanpa website: buku PO, kresek pesanan, kresek kirim. (08.10) analoginya dianimasikan.
