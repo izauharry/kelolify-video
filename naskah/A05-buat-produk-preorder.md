@@ -1,6 +1,8 @@
 # A05 · Buat produk PreOrder (serial tutorial admin)
 
 - **Status:** draf, menunggu persetujuan pemilik. Versi 3: 163 kalimat, 17 langkah, perkiraan 13 menit (versi 1 dinilai kurang lengkap soal variasi, harga jual, diskon, dan HPP). Suara, rekaman, dan render belum dibuat.
+- **Menunggu aplikasi** (pemilik 24 Des 2026): Buka PO akan membuat produk tampil "coming soon" dengan hitung mundur dan rail sendiri. Sesudah tayang, tulis ulang langkah 3
+  dan kalimat "langsung tampil/bisa dipesan" di langkah 13 sampai 15. Jangan buat suara atau rekaman sebelum itu.
 - **Data:** `naskah/tutorial/A05-buat-produk-preorder.json`. Lanjutan A04 (produk ready stock, form lengkap); yang sama cukup disebut singkat.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
 - **Susunan (putusan pemilik 24 Des 2026):** A04 ready stock, A05 PreOrder, A06 pengaturan toko.
