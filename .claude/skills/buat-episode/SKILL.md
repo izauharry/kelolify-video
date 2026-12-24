@@ -248,6 +248,22 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
+## 7c. Episode beranalogi dan demo cara (pemilik 24 Des 2026, A03)
+- **Contoh geraknya dikirim dulu**: analogi yang dianimasikan, tanpa suara, di halaman contoh (`pratinjau/`), bukan render video. Naskah ditulis
+  sesudah alurnya dibahas dengan pemilik.
+- **Bergantian tiap langkah** (pilihan pemilik): analogi bergerak dulu, lalu layar Kelolify untuk hal yang sama. Tiap kalimat di JSON ditandai
+  `"tampilan": "analogi"` atau `"layar"`, dan `"adegan"` = id di `src/video/tutorial/analogi/daftar.ts`.
+- **Layar Kelolify menunjukkan caranya, bukan cuma menampilkan halamannya** (pemilik: "Layar kelolify ya tunjukkan juga caranya"): tiap langkah
+  didemokan dari klik pertama sampai hasilnya terlihat. Contoh dari pemilik: order lewat chat = pesanan manual, buat tagihan, tandai ready,
+  cetak barcode. Tiap tombol yang diklik disebut namanya; isian yang banyak dipecah jadi beberapa kalimat supaya kliknya tidak menumpuk.
+- **Demo memakai data baru khusus video** di toko contoh, sama persis dengan analoginya (nama, barang, jumlah, nominal). Untuk data itu saja tombol
+  akhirnya boleh diklik (Buat Pesanan, Terbitkan Tagihan, Tandai Ready, Konfirmasi, Kirim Sekarang), dan baru dilakukan waktu merekam. Data lama
+  toko contoh tidak disentuh; Langganan Toko, Backup & Restore, dan Reset Data tetap tidak dibuka.
+- Kata "nota" hanya di kalimat analogi ("notanya"); di kalimat layar selalu "tagihan". Bagian yang tidak bisa didemokan (mis. lewat tempo, harus
+  menunggu 3 hari) disebut ke pemilik waktu mengirim naskah.
+- cek-sop 2d GAGAL bila ada kalimat tanpa `tampilan`, langkah tanpa bagian layar, urutannya bukan analogi lalu layar, layarnya tidak menyebut
+  satu klik atau pilihan, atau "nota" di kalimat layar. Langkah terakhir (ringkasan) boleh analogi saja.
+
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).
 Satu episode = satu PR (naskah + skrip rekam + daftar episode). MP4 dan rekaman tidak di-commit.

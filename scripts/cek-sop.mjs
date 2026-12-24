@@ -125,6 +125,22 @@ if (id >= "12") {
 // 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): muat ±34 huruf.
 if (id >= "13") for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
 
+// 2d. Episode beranalogi (A03, pemilik 24 Des 2026: "Layar kelolify ya tunjukkan juga caranya"; SOP 7c): tiap langkah = analogi dulu, lalu
+// layar yang menyebut apa yang diklik. Langkah terakhir (ringkasan) boleh analogi saja.
+if (nas.kalimat.some((k) => k.tampilan)) {
+  for (const k of nas.kalimat) {
+    if (!["analogi", "layar"].includes(k.tampilan)) GAGAL(`"${k.teks}": isi tampilan "analogi" atau "layar" (SOP 7c)`);
+    if (k.tampilan === "layar" && /\bnota(nya)?\b/i.test(k.teks)) GAGAL(`"${k.teks}": di layar Kelolify tulis "tagihan", bukan "nota" (SOP 7c)`);
+  }
+  nas.langkah.slice(0, -1).forEach((l, i) => {
+    const isi = nas.kalimat.filter((k) => k.mulai >= l.mulai - 0.01 && k.mulai < nas.langkah[i + 1].mulai - 0.01);
+    const urutan = isi.map((k) => (k.tampilan === "analogi" ? "a" : "l")).join("");
+    if (!/^a+l+$/.test(urutan)) GAGAL(`Langkah ${l.nomor} "${l.judul}": urutannya harus analogi dulu, lalu layar Kelolify (SOP 7c)`);
+    else if (!isi.some((k) => k.tampilan === "layar" && /\b(klik|pilih|centang|aktifkan)\b/i.test(k.teks)))
+      GAGAL(`Langkah ${l.nomor} "${l.judul}": layarnya belum menunjukkan caranya (SOP 7c)`);
+  });
+}
+
 // 3. Subtitle: tiap kalimat tampil ≥ 1,5 dtk dan berurutan.
 nas.kalimat.forEach((k, i) => {
   if (k.selesai - k.mulai < 1.5) GAGAL(`"${k.teks}" tampil ${(k.selesai - k.mulai).toFixed(2)} dtk < 1,5`);
