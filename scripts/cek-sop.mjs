@@ -273,7 +273,9 @@ const zoomKetukan = new Map();
       // "Gagal Produksi", "Batalkan Gagal", dan badge GAGAL di Detail Produksi = fitur barang gagal diproduksi (A07), bukan pesan error.
       // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
       // "Dikonfirmasi  Ditolak  Gagal" = deretan saringan di tab Pembeli umum, (A09), bukan pesan error.
-      const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
+      // Keterangan tetap di form promo, voucher ongkir, bundling, dan kolom cari Diskon Grosir (A13), bukan pesan error.
+      const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
+          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari/gi, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }
