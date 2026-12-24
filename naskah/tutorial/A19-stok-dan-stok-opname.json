@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A19-stok-dan-stok-opname",
   "potong": {
     "mulai": 0,
-    "selesai": 665.73
+    "selesai": 667.9
   },
   "langkah": [
     {
@@ -56,47 +56,47 @@
     {
       "nomor": 9,
       "judul": "Sebelum mulai menghitung",
-      "mulai": 280.081
+      "mulai": 282.251
     },
     {
       "nomor": 10,
       "judul": "Cara 1: di halaman Stok",
-      "mulai": 307.091
+      "mulai": 309.261
     },
     {
       "nomor": 11,
       "judul": "Cara 2: buat sesi scan",
-      "mulai": 366.742
+      "mulai": 368.912
     },
     {
       "nomor": 12,
       "judul": "Hitung barang dengan scan",
-      "mulai": 412.832
+      "mulai": 415.002
     },
     {
       "nomor": 13,
       "judul": "Periksa laporan, baru terapkan",
-      "mulai": 455.812
+      "mulai": 457.982
     },
     {
       "nomor": 14,
       "judul": "Cara 3: isi lewat Excel",
-      "mulai": 510.522
+      "mulai": 512.692
     },
     {
       "nomor": 15,
       "judul": "Salah hitung? Batalkan",
-      "mulai": 578.142
+      "mulai": 580.312
     },
     {
       "nomor": 16,
       "judul": "Laporan selisih stok",
-      "mulai": 615.392
+      "mulai": 617.562
     },
     {
       "nomor": 17,
       "judul": "Pilih cara yang pas",
-      "mulai": 643.032
+      "mulai": 645.202
     }
   ],
   "kalimat": [
@@ -512,798 +512,798 @@
     },
     {
       "mulai": 227.33,
-      "selesai": 231.0,
-      "teks": "Edit Manual berasal dari tombol Tambah atau Kurangi.",
-      "sorot": "Edit Manual",
-      "narasiDari": "[friendly] Edit Manual berasal dari tombol Tambah atau Kurangi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "selesai": 232.7,
+      "teks": "Penyesuaian berasal dari tombol Tambah, Kurangi, atau opname yang dibatalkan.",
+      "sorot": "Penyesuaian",
+      "narasiDari": "[friendly] Penyesuaian berasal dari tombol Tambah, Kurangi, atau opname yang dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/057.mp3"
     },
     {
-      "mulai": 231.3,
-      "selesai": 234.81,
+      "mulai": 233.0,
+      "selesai": 236.51,
       "teks": "Pembelian berarti barang masuk dari Pembelian Stok.",
       "sorot": "Pembelian",
       "narasiDari": "[friendly] Pembelian berarti barang masuk dari Pembelian Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/058.mp3"
     },
     {
-      "mulai": 235.11,
-      "selesai": 240.54,
+      "mulai": 236.81,
+      "selesai": 242.24,
       "teks": "Retur/Batal berarti barang kembali karena retur atau pesanan dibatalkan.",
       "sorot": "Retur/Batal",
       "narasiDari": "[friendly] Retur atau Batal berarti barang kembali karena retur atau pesanan dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/059.mp3"
     },
     {
-      "mulai": 240.84,
-      "selesai": 244.94,
+      "mulai": 242.54,
+      "selesai": 246.64,
       "teks": "Stok Opname berarti angkanya dibetulkan sesudah dihitung.",
       "sorot": "Stok Opname",
       "narasiDari": "[warmly] Stok Opname berarti angkanya dibetulkan sesudah dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/060.mp3"
     },
     {
-      "mulai": 245.24,
-      "selesai": 248.73,
-      "teks": "Penyesuaian muncul kalau hasil opname dibatalkan.",
-      "sorot": "Penyesuaian",
-      "narasiDari": "[friendly] Penyesuaian muncul kalau hasil opname dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 246.94,
+      "selesai": 250.9,
+      "teks": "Edit Manual berarti stoknya diubah dari halaman Edit Produk.",
+      "sorot": "Edit Manual",
+      "narasiDari": "[friendly] Edit Manual berarti stoknya diubah dari halaman Edit Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/061.mp3"
     },
     {
-      "mulai": 249.03,
-      "selesai": 253.7,
+      "mulai": 251.2,
+      "selesai": 255.87,
       "teks": "Barang Keluar berarti barang dipakai toko, misalnya untuk sampel.",
       "narasiDari": "[friendly] Barang Keluar berarti barang dipakai toko, misalnya untuk sampel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/062.mp3"
     },
     {
-      "mulai": 254.0,
-      "selesai": 258.13,
+      "mulai": 256.17,
+      "selesai": 260.3,
       "teks": "Keep Pembeli Umum berarti dipesan pembeli yang belum punya akun.",
       "sorot": "Keep Pembeli Umum",
       "narasiDari": "[friendly] Kip Pembeli Umum berarti dipesan pembeli yang belum punya akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/063.mp3"
     },
     {
-      "mulai": 258.43,
-      "selesai": 263.22,
+      "mulai": 260.6,
+      "selesai": 265.39,
       "teks": "Masuk dari Sisa PO berarti kelebihan barang PO jadi stok toko.",
       "sorot": "Masuk dari Sisa PO",
       "narasiDari": "[friendly] Masuk dari sisa p.o. berarti kelebihan barang p.o. jadi stok toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/064.mp3"
     },
     {
-      "mulai": 263.52,
-      "selesai": 268.21,
+      "mulai": 265.69,
+      "selesai": 270.38,
       "teks": "Pindah ke PO berarti stoknya dipakai untuk memenuhi pesanan PO.",
       "sorot": "Pindah ke PO",
       "narasiDari": "[friendly] Pindah ke p.o. berarti stoknya dipakai untuk memenuhi pesanan p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/065.mp3"
     },
     {
-      "mulai": 268.51,
-      "selesai": 272.221,
+      "mulai": 270.68,
+      "selesai": 274.391,
       "teks": "Retur Produksi berarti barang dikembalikan ke supplier.",
       "sorot": "Retur Produksi",
       "narasiDari": "[friendly] Retur Produksi berarti barang dikembalikan ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/066.mp3"
     },
     {
-      "mulai": 272.521,
-      "selesai": 276.271,
+      "mulai": 274.691,
+      "selesai": 278.441,
       "teks": "Kalau diawali Batal atau Lepas, barangnya kembali ke stok.",
       "narasiDari": "[friendly] Kalau diawali Batal atau Lepas, barangnya kembali ke stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/067.mp3"
     },
     {
-      "mulai": 276.571,
-      "selesai": 279.981,
+      "mulai": 278.741,
+      "selesai": 282.151,
       "teks": "Kalau ada angka yang janggal, mulai periksa dari kartu ini.",
       "narasiDari": "[friendly] Kalau ada angka yang janggal, mulai periksa dari kartu ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/068.mp3"
     },
     {
-      "mulai": 280.431,
-      "selesai": 284.001,
+      "mulai": 282.601,
+      "selesai": 286.171,
       "teks": "Sekarang bagian pentingnya, yaitu Stok Opname.",
       "narasiDari": "[cheerfully] Sekarang bagian pentingnya, yaitu Stok Opname. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/069.mp3"
     },
     {
-      "mulai": 284.301,
-      "selesai": 286.541,
+      "mulai": 286.471,
+      "selesai": 288.711,
       "teks": "Hitung semua barang yang ada di gudang.",
       "narasiDari": "[friendly] Hitung semua barang yang ada di gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/070.mp3"
     },
     {
-      "mulai": 286.841,
-      "selesai": 290.301,
+      "mulai": 289.011,
+      "selesai": 292.471,
       "teks": "Barang yang sudah dipesan tapi belum dikirim ikut dihitung.",
       "narasiDari": "[friendly] Barang yang sudah dipesan tapi belum dikirim ikut dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/071.mp3"
     },
     {
-      "mulai": 290.601,
-      "selesai": 295.621,
+      "mulai": 292.771,
+      "selesai": 297.791,
       "teks": "Contohnya 3 pcs Navy milik Wulan. Selama masih di gudang, hitung juga.",
       "narasiDari": "[friendly] Contohnya tiga pis Navy milik Wulan. Selama masih di gudang, hitung juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/072.mp3"
     },
     {
-      "mulai": 295.921,
-      "selesai": 298.661,
+      "mulai": 298.091,
+      "selesai": 300.831,
       "teks": "Barang yang sudah dikirim jangan dihitung lagi.",
       "narasiDari": "[friendly] Barang yang sudah dikirim jangan dihitung lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/073.mp3"
     },
     {
-      "mulai": 298.961,
-      "selesai": 302.631,
+      "mulai": 301.131,
+      "selesai": 304.801,
       "teks": "Pilih waktu sepi, supaya stok tidak berubah saat dihitung.",
       "narasiDari": "[friendly] Pilih waktu sepi, supaya stok tidak berubah saat dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/074.mp3"
     },
     {
-      "mulai": 302.931,
-      "selesai": 306.991,
+      "mulai": 305.101,
+      "selesai": 309.161,
       "teks": "Barang PO tidak ikut, karena opname ini khusus Ready Stock.",
       "narasiDari": "[friendly] Barang p.o. tidak ikut, karena opname ini khusus redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/075.mp3"
     },
     {
-      "mulai": 307.441,
-      "selesai": 311.301,
+      "mulai": 309.611,
+      "selesai": 313.471,
       "teks": "Cara pertama cocok kalau barang yang dihitung cuma sedikit.",
       "narasiDari": "[cheerfully] Cara pertama cocok kalau barang yang dihitung cuma sedikit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/076.mp3"
     },
     {
-      "mulai": 311.601,
-      "selesai": 314.791,
+      "mulai": 313.771,
+      "selesai": 316.961,
       "teks": "Di halaman Stok, klik tombol Stok Opname.",
       "narasiDari": "[friendly] Di halaman Stok, klik tombol Stok Opname. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/077.mp3"
     },
     {
-      "mulai": 315.091,
-      "selesai": 317.871,
+      "mulai": 317.261,
+      "selesai": 320.041,
       "teks": "Tiap varian sekarang punya kolom Fisik (total).",
       "sorot": "Fisik (total)",
       "narasiDari": "[warmly] Tiap varian sekarang punya kolom Fisik total. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/078.mp3"
     },
     {
-      "mulai": 318.171,
-      "selesai": 323.201,
+      "mulai": 320.341,
+      "selesai": 325.371,
       "teks": "Mocca dihitung ada 12. Isi 12, dan muncul tulisan sesuai.",
       "narasiDari": "[friendly] Mocca dihitung ada dua belas. Isi dua belas, dan muncul tulisan sesuai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/079.mp3"
     },
     {
-      "mulai": 323.501,
-      "selesai": 327.731,
+      "mulai": 325.671,
+      "selesai": 329.901,
       "teks": "Navy menurut sistem 10: bebas 7, sudah dipesan 3.",
       "narasiDari": "[friendly] Navy menurut sistem sepuluh: bebas tujuh, sudah dipesan tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/080.mp3"
     },
     {
-      "mulai": 328.031,
-      "selesai": 332.841,
+      "mulai": 330.201,
+      "selesai": 335.011,
       "teks": "Setelah dihitung cuma ada 9. Isi 9, selisihnya minus 1.",
       "narasiDari": "[friendly] Setelah dihitung cuma ada sembilan. Isi sembilan, selisihnya minus satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/081.mp3"
     },
     {
-      "mulai": 333.141,
-      "selesai": 337.511,
+      "mulai": 335.311,
+      "selesai": 339.681,
       "teks": "Jangan isi 6. Kelolify sendiri yang mengurangi barang milik Wulan.",
       "narasiDari": "[friendly] Jangan isi enam. Kelolifai sendiri yang mengurangi barang milik Wulan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/082.mp3"
     },
     {
-      "mulai": 337.811,
-      "selesai": 341.861,
+      "mulai": 339.981,
+      "selesai": 344.031,
       "teks": "Black belum dihitung? Biarkan kosong, stoknya tidak akan berubah.",
       "narasiDari": "[friendly] Black belum dihitung? Biarkan kosong, stoknya tidak akan berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/083.mp3"
     },
     {
-      "mulai": 342.161,
-      "selesai": 346.581,
+      "mulai": 344.331,
+      "selesai": 348.751,
       "teks": "Tulis Catatan opname kalau perlu, misalnya: hitung rak depan.",
       "narasiDari": "[friendly] Tulis Catatan opname kalau perlu, misalnya: hitung rak depan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/084.mp3"
     },
     {
-      "mulai": 346.881,
-      "selesai": 350.361,
+      "mulai": 349.051,
+      "selesai": 352.531,
       "teks": "Klik Terapkan Opname, lalu Ya, Terapkan.",
       "sorot": "Terapkan Opname",
       "narasiDari": "[friendly] Klik Terapkan Opname, lalu Ya, Terapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/085.mp3"
     },
     {
-      "mulai": 350.661,
-      "selesai": 354.631,
+      "mulai": 352.831,
+      "selesai": 356.801,
       "teks": "Navy sekarang 6 pcs bebas, dan pesanan Wulan tetap 3.",
       "narasiDari": "[friendly] Navy sekarang enam pis bebas, dan pesanan Wulan tetap tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/086.mp3"
     },
     {
-      "mulai": 354.931,
-      "selesai": 358.641,
+      "mulai": 357.101,
+      "selesai": 360.811,
       "teks": "Belum yakin? Klik Batal Opname sebelum menerapkannya.",
       "sorot": "Batal Opname",
       "narasiDari": "[warmly] Belum yakin? Klik Batal Opname sebelum menerapkannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/087.mp3"
     },
     {
-      "mulai": 358.941,
-      "selesai": 362.652,
+      "mulai": 361.111,
+      "selesai": 364.822,
       "teks": "Sesudah diterapkan, cara ini tidak punya tombol pembatalan.",
       "narasiDari": "[friendly] Sesudah diterapkan, cara ini tidak punya tombol pembatalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/088.mp3"
     },
     {
-      "mulai": 362.952,
-      "selesai": 366.642,
+      "mulai": 365.122,
+      "selesai": 368.812,
       "teks": "Kalau salah isi, hitung lagi dan masukkan angka yang benar.",
       "narasiDari": "[friendly] Kalau salah isi, hitung lagi dan masukkan angka yang benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/089.mp3"
     },
     {
-      "mulai": 367.092,
-      "selesai": 371.252,
+      "mulai": 369.262,
+      "selesai": 373.422,
       "teks": "Barangnya ratusan? Mengetik satu per satu pasti lama.",
       "narasiDari": "[cheerfully] Barangnya ratusan? Mengetik satu per satu pasti lama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/090.mp3"
     },
     {
-      "mulai": 371.552,
-      "selesai": 374.342,
+      "mulai": 373.722,
+      "selesai": 376.512,
       "teks": "Cara kedua: pindai label tiap barang.",
       "narasiDari": "[friendly] Cara kedua: pindai label tiap barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/091.mp3"
     },
     {
-      "mulai": 374.642,
-      "selesai": 378.852,
+      "mulai": 376.812,
+      "selesai": 381.022,
       "teks": "Syaratnya, barang sudah ditempeli label berisi SKU.",
       "narasiDari": "[friendly] Syaratnya, barang sudah ditempeli label berisi s.k.u. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/092.mp3"
     },
     {
-      "mulai": 379.152,
-      "selesai": 383.242,
+      "mulai": 381.322,
+      "selesai": 385.412,
       "teks": "Labelnya dibuat dari menu Cetak Barcode, kita bahas di episode lain.",
       "sorot": "Cetak Barcode",
       "narasiDari": "[friendly] Labelnya dibuat dari menu Cetak Barcode, kita bahas di episode lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/093.mp3"
     },
     {
-      "mulai": 383.542,
-      "selesai": 386.432,
+      "mulai": 385.712,
+      "selesai": 388.602,
       "teks": "Klik menu Akun, lalu Stok Opname.",
       "narasiDari": "[friendly] Klik menu Akun, lalu Stok Opname. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/094.mp3"
     },
     {
-      "mulai": 386.732,
-      "selesai": 390.462,
+      "mulai": 388.902,
+      "selesai": 392.632,
       "teks": "Klik Scan Stok Opname, lalu Mulai Sesi Scan Baru.",
       "sorot": "Scan Stok Opname",
       "narasiDari": "[friendly] Klik Scan Stok Opname, lalu Mulai Sesi Scan Baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/095.mp3"
     },
     {
-      "mulai": 390.762,
-      "selesai": 393.972,
+      "mulai": 392.932,
+      "selesai": 396.142,
       "teks": "Isi Nama sesi, misalnya: Rak Khimar.",
       "sorot": "Nama sesi",
       "narasiDari": "[warmly] Isi Nama sesi, misalnya: Rak Khimar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/096.mp3"
     },
     {
-      "mulai": 394.272,
-      "selesai": 397.312,
+      "mulai": 396.442,
+      "selesai": 399.482,
       "teks": "Cakupan menentukan barang mana yang mau dihitung.",
       "sorot": "Cakupan",
       "narasiDari": "[friendly] Cakupan menentukan barang mana yang mau dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/097.mp3"
     },
     {
-      "mulai": 397.612,
-      "selesai": 402.432,
+      "mulai": 399.782,
+      "selesai": 404.602,
       "teks": "Bisa Seluruh toko, Per merek, Per kategori, atau Per produk.",
       "narasiDari": "[friendly] Bisa Seluruh toko, Per merek, Per kategori, atau Per produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/098.mp3"
     },
     {
-      "mulai": 402.732,
-      "selesai": 407.492,
+      "mulai": 404.902,
+      "selesai": 409.662,
       "teks": "Sekarang pilih Per produk, cari Khimar Hanum, lalu klik produknya.",
       "narasiDari": "[friendly] Sekarang pilih Per produk, cari Khimar Hanum, lalu klik produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/099.mp3"
     },
     {
-      "mulai": 407.792,
-      "selesai": 411.142,
+      "mulai": 409.962,
+      "selesai": 413.312,
       "teks": "Punya gudang cabang? Pilih juga gudang yang sedang dihitung.",
       "narasiDari": "[friendly] Punya gudang cabang? Pilih juga gudang yang sedang dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/100.mp3"
     },
     {
-      "mulai": 411.442,
-      "selesai": 412.962,
+      "mulai": 413.612,
+      "selesai": 415.132,
       "teks": "Klik Mulai Scan.",
       "sorot": "Mulai Scan",
       "narasiDari": "[friendly] Klik Mulai Scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/101.mp3"
     },
     {
-      "mulai": 413.182,
-      "selesai": 415.812,
+      "mulai": 415.352,
+      "selesai": 417.982,
       "teks": "Satu kali pindai dihitung 1 pcs.",
       "narasiDari": "[cheerfully] Satu kali pindai dihitung satu pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/102.mp3"
     },
     {
-      "mulai": 416.112,
-      "selesai": 419.832,
+      "mulai": 418.282,
+      "selesai": 422.002,
       "teks": "Jadi 12 pcs Mocca berarti dipindai 12 kali.",
       "narasiDari": "[friendly] Jadi dua belas pis Mocca berarti dipindai dua belas kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/103.mp3"
     },
     {
-      "mulai": 420.132,
-      "selesai": 424.292,
+      "mulai": 422.302,
+      "selesai": 426.462,
       "teks": "Pakai alat scanner, atau klik Kamera untuk memakai kamera HP.",
       "sorot": "Kamera",
       "narasiDari": "[friendly] Pakai alat scanner, atau klik Kamera untuk memakai kamera hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/104.mp3"
     },
     {
-      "mulai": 424.592,
-      "selesai": 428.392,
+      "mulai": 426.762,
+      "selesai": 430.562,
       "teks": "Labelnya rusak? Ketik SKU-nya, lalu tekan Enter.",
       "narasiDari": "[warmly] Labelnya rusak? Ketik s.k.u.-nya, lalu tekan Enter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/105.mp3"
     },
     {
-      "mulai": 428.692,
-      "selesai": 432.272,
+      "mulai": 430.862,
+      "selesai": 434.442,
       "teks": "Kepindai dua kali? Klik Undo untuk membatalkan yang terakhir.",
       "sorot": "Undo",
       "narasiDari": "[friendly] Kepindai dua kali? Klik Andu untuk membatalkan yang terakhir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/106.mp3"
     },
     {
-      "mulai": 432.572,
-      "selesai": 434.872,
+      "mulai": 434.742,
+      "selesai": 437.042,
       "teks": "Navy selesai: 9 pcs.",
       "narasiDari": "[friendly] Navy selesai: sembilan pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/107.mp3"
     },
     {
-      "mulai": 435.172,
-      "selesai": 438.932,
+      "mulai": 437.342,
+      "selesai": 441.102,
       "teks": "Bunyi menandai setiap pindaian. Klik kalau mau diganti ke Senyap.",
       "sorot": "Bunyi",
       "narasiDari": "[friendly] Bunyi menandai setiap pindaian. Klik kalau mau diganti ke Senyap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/108.mp3"
     },
     {
-      "mulai": 439.232,
-      "selesai": 442.582,
+      "mulai": 441.402,
+      "selesai": 444.752,
       "teks": "Mau dibantu karyawan? Buka sesi yang sama di HP lain.",
       "narasiDari": "[friendly] Mau dibantu karyawan? Buka sesi yang sama di hapé lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/109.mp3"
     },
     {
-      "mulai": 442.882,
-      "selesai": 446.942,
+      "mulai": 445.052,
+      "selesai": 449.112,
       "teks": "Klik Gabung & Scan. Hitungan semua HP akan dijumlahkan.",
       "sorot": "Gabung & Scan",
       "narasiDari": "[friendly] Klik Gabung dan Scan. Hitungan semua hapé akan dijumlahkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/110.mp3"
     },
     {
-      "mulai": 447.242,
-      "selesai": 451.322,
+      "mulai": 449.412,
+      "selesai": 453.492,
       "teks": "Bagi raknya dulu, supaya barang yang sama tidak dihitung dua kali.",
       "narasiDari": "[friendly] Bagi raknya dulu, supaya barang yang sama tidak dihitung dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/111.mp3"
     },
     {
-      "mulai": 451.622,
-      "selesai": 455.712,
+      "mulai": 453.792,
+      "selesai": 457.882,
       "teks": "Internet putus? Jangan tutup halamannya sampai muncul Tersinkron.",
       "sorot": "Tersinkron",
       "narasiDari": "[friendly] Internet putus? Jangan tutup halamannya sampai muncul Tersinkron. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/112.mp3"
     },
     {
-      "mulai": 456.162,
-      "selesai": 459.242,
+      "mulai": 458.332,
+      "selesai": 461.412,
       "teks": "Sudah selesai? Klik Selesai & Lihat Laporan.",
       "sorot": "Selesai & Lihat Laporan",
       "narasiDari": "[cheerfully] Sudah selesai? Klik Selesai dan Lihat Laporan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/113.mp3"
     },
     {
-      "mulai": 459.542,
-      "selesai": 462.622,
+      "mulai": 461.712,
+      "selesai": 464.792,
       "teks": "Sampai di sini, stok di web belum berubah.",
       "narasiDari": "[warmly] Sampai di sini, stok di web belum berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/114.mp3"
     },
     {
-      "mulai": 462.922,
-      "selesai": 466.492,
+      "mulai": 465.092,
+      "selesai": 468.662,
       "teks": "Terhitung berisi barang yang sudah dipindai beserta selisihnya.",
       "sorot": "Terhitung",
       "narasiDari": "[friendly] Terhitung berisi barang yang sudah dipindai beserta selisihnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/115.mp3"
     },
     {
-      "mulai": 466.792,
-      "selesai": 470.582,
+      "mulai": 468.962,
+      "selesai": 472.752,
       "teks": "Belum discan berisi barang yang belum dipindai sama sekali.",
       "sorot": "Belum discan",
       "narasiDari": "[friendly] Belum di-scan berisi barang yang belum dipindai sama sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/116.mp3"
     },
     {
-      "mulai": 470.882,
-      "selesai": 474.812,
+      "mulai": 473.052,
+      "selesai": 476.982,
       "teks": "Belum terpetakan berisi label yang SKU-nya tidak dikenali.",
       "sorot": "Belum terpetakan",
       "narasiDari": "[friendly] Belum terpetakan berisi label yang s.k.u.-nya tidak dikenali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/117.mp3"
     },
     {
-      "mulai": 475.112,
-      "selesai": 479.042,
+      "mulai": 477.282,
+      "selesai": 481.212,
       "teks": "Lihat, Black masih ada di Belum discan. Raknya terlewat.",
       "narasiDari": "[friendly] Lihat, Black masih ada di Belum di-scan. Raknya terlewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/118.mp3"
     },
     {
-      "mulai": 479.342,
-      "selesai": 483.392,
+      "mulai": 481.512,
+      "selesai": 485.562,
       "teks": "Jangan buru-buru dicentang, karena stoknya akan dijadikan 0.",
       "narasiDari": "[friendly] Jangan buru-buru dicentang, karena stoknya akan dijadikan nol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/119.mp3"
     },
     {
-      "mulai": 483.692,
-      "selesai": 486.812,
+      "mulai": 485.862,
+      "selesai": 488.982,
       "teks": "Centang hanya kalau barangnya memang sudah habis.",
       "narasiDari": "[friendly] Centang hanya kalau barangnya memang sudah habis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/120.mp3"
     },
     {
-      "mulai": 487.112,
-      "selesai": 490.182,
+      "mulai": 489.282,
+      "selesai": 492.352,
       "teks": "Klik Lanjut Scan, lalu pindai semua Black.",
       "sorot": "Lanjut Scan",
       "narasiDari": "[friendly] Klik Lanjut Scan, lalu pindai semua Black. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/121.mp3"
     },
     {
-      "mulai": 490.482,
-      "selesai": 495.752,
+      "mulai": 492.652,
+      "selesai": 497.922,
       "teks": "Hasilnya 8 pcs, padahal di sistem 9. Berarti kurang 1.",
       "narasiDari": "[friendly] Hasilnya delapan pis, padahal di sistem sembilan. Berarti kurang satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/122.mp3"
     },
     {
-      "mulai": 496.052,
-      "selesai": 499.572,
+      "mulai": 498.222,
+      "selesai": 501.742,
       "teks": "Buka laporannya lagi. Mocca dan Navy sudah cocok.",
       "narasiDari": "[warmly] Buka laporannya lagi. Mocca dan Navy sudah cocok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/123.mp3"
     },
     {
-      "mulai": 499.872,
-      "selesai": 503.832,
+      "mulai": 502.042,
+      "selesai": 506.002,
       "teks": "Kalau masih ada SKU asing, periksa labelnya sebelum lanjut.",
       "narasiDari": "[friendly] Kalau masih ada s.k.u. asing, periksa labelnya sebelum lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/124.mp3"
     },
     {
-      "mulai": 504.132,
-      "selesai": 507.302,
+      "mulai": 506.302,
+      "selesai": 509.472,
       "teks": "Klik Terapkan, lalu Ya, terapkan.",
       "narasiDari": "[friendly] Klik Terapkan, lalu Ya, terapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/125.mp3"
     },
     {
-      "mulai": 507.602,
-      "selesai": 510.422,
+      "mulai": 509.772,
+      "selesai": 512.592,
       "teks": "Stok Black sekarang 8, sesuai isi rak.",
       "narasiDari": "[friendly] Stok Black sekarang delapan, sesuai isi rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/126.mp3"
     },
     {
-      "mulai": 510.872,
-      "selesai": 514.892,
+      "mulai": 513.042,
+      "selesai": 517.062,
       "teks": "Cara ketiga cocok kalau hitungannya dicatat di kertas atau laptop.",
       "narasiDari": "[cheerfully] Cara ketiga cocok kalau hitungannya dicatat di kertas atau laptop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/127.mp3"
     },
     {
-      "mulai": 515.192,
-      "selesai": 519.582,
+      "mulai": 517.362,
+      "selesai": 521.752,
       "teks": "Kembali ke Stok Opname, lalu buka Import & Export Stok Opname.",
       "sorot": "Import & Export Stok Opname",
       "narasiDari": "[friendly] Kembali ke Stok Opname, lalu buka Impor dan Ekspor Stok Opname. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/128.mp3"
     },
     {
-      "mulai": 519.882,
-      "selesai": 522.962,
+      "mulai": 522.052,
+      "selesai": 525.132,
       "teks": "Klik Export Stok untuk mengunduh daftar stok sekarang.",
       "sorot": "Export Stok",
       "narasiDari": "[friendly] Klik Ekspor Stok untuk mengunduh daftar stok sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/129.mp3"
     },
     {
-      "mulai": 523.262,
-      "selesai": 528.252,
+      "mulai": 525.432,
+      "selesai": 530.422,
       "teks": "Buka filenya. Ada SKU, nama produk, varian, dan stok sistem.",
       "narasiDari": "[friendly] Buka filenya. Ada s.k.u., nama produk, varian, dan stok sistem. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/130.mp3"
     },
     {
-      "mulai": 528.552,
-      "selesai": 532.352,
+      "mulai": 530.722,
+      "selesai": 534.522,
       "teks": "Isi kolom Stok Fisik saja dengan jumlah semua barang di gudang.",
       "sorot": "Stok Fisik",
       "narasiDari": "[friendly] Isi kolom Stok Fisik saja dengan jumlah semua barang di gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/131.mp3"
     },
     {
-      "mulai": 532.652,
-      "selesai": 537.052,
+      "mulai": 534.822,
+      "selesai": 539.222,
       "teks": "Kolom SKU jangan diubah, karena dipakai untuk mencocokkan barang.",
       "narasiDari": "[warmly] Kolom s.k.u. jangan diubah, karena dipakai untuk mencocokkan barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/132.mp3"
     },
     {
-      "mulai": 537.352,
-      "selesai": 539.742,
+      "mulai": 539.522,
+      "selesai": 541.912,
       "teks": "Hapus baris barang yang tidak dihitung.",
       "narasiDari": "[friendly] Hapus baris barang yang tidak dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/133.mp3"
     },
     {
-      "mulai": 540.042,
-      "selesai": 543.872,
+      "mulai": 542.212,
+      "selesai": 546.042,
       "teks": "Kalau barangnya habis, tulis 0. Jangan dikosongkan.",
       "narasiDari": "[friendly] Kalau barangnya habis, tulis nol. Jangan dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/134.mp3"
     },
     {
-      "mulai": 544.172,
-      "selesai": 549.402,
+      "mulai": 546.342,
+      "selesai": 551.572,
       "teks": "Contohnya Mocca diisi 11, Navy 9, dan Black lupa diisi.",
       "narasiDari": "[friendly] Contohnya Mocca diisi sebelas, Navy sembilan, dan Black lupa diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/135.mp3"
     },
     {
-      "mulai": 549.702,
-      "selesai": 553.432,
+      "mulai": 551.872,
+      "selesai": 555.602,
       "teks": "Simpan filenya, lalu klik Pilih File Excel untuk Import.",
       "narasiDari": "[friendly] Simpan filenya, lalu klik Pilih File Excel untuk Impor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/136.mp3"
     },
     {
-      "mulai": 553.732,
-      "selesai": 557.052,
+      "mulai": 555.902,
+      "selesai": 559.222,
       "teks": "Hasil pemeriksaan muncul dulu, dan stok belum berubah.",
       "narasiDari": "[friendly] Hasil pemeriksaan muncul dulu, dan stok belum berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/137.mp3"
     },
     {
-      "mulai": 557.352,
-      "selesai": 560.902,
+      "mulai": 559.522,
+      "selesai": 563.072,
       "teks": "Mocca masuk Ubah, karena dari 12 jadi 11.",
       "sorot": "Ubah",
       "narasiDari": "[friendly] Mocca masuk Ubah, karena dari dua belas jadi sebelas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/138.mp3"
     },
     {
-      "mulai": 561.202,
-      "selesai": 564.142,
+      "mulai": 563.372,
+      "selesai": 566.312,
       "teks": "Navy masuk Lewati, karena jumlahnya sudah sama.",
       "sorot": "Lewati",
       "narasiDari": "[friendly] Navy masuk Lewati, karena jumlahnya sudah sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/139.mp3"
     },
     {
-      "mulai": 564.442,
-      "selesai": 568.682,
+      "mulai": 566.612,
+      "selesai": 570.852,
       "teks": "Black masuk Error, karena kolomnya kosong. Stoknya tidak diubah.",
       "sorot": "Error",
       "narasiDari": "[friendly] Black masuk Error, karena kolomnya kosong. Stoknya tidak diubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/140.mp3"
     },
     {
-      "mulai": 568.982,
-      "selesai": 573.602,
+      "mulai": 571.152,
+      "selesai": 575.772,
       "teks": "Betulkan dulu: isi Black dengan 8, lalu pilih filenya lagi.",
       "narasiDari": "[warmly] Betulkan dulu: isi Black dengan delapan, lalu pilih filenya lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/141.mp3"
     },
     {
-      "mulai": 573.902,
-      "selesai": 578.042,
+      "mulai": 576.072,
+      "selesai": 580.212,
       "teks": "Kalau sudah benar, klik Terapkan. Mocca sekarang 11 pcs.",
       "narasiDari": "[friendly] Kalau sudah benar, klik Terapkan. Mocca sekarang sebelas pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/142.mp3"
     },
     {
-      "mulai": 578.492,
-      "selesai": 582.302,
+      "mulai": 580.662,
+      "selesai": 584.472,
       "teks": "Eh, 1 pcs Mocca tadi ada di etalase dan belum dihitung.",
       "narasiDari": "[cheerfully] Eh, satu pis Mocca tadi ada di etalase dan belum dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/143.mp3"
     },
     {
-      "mulai": 582.602,
-      "selesai": 585.852,
+      "mulai": 584.772,
+      "selesai": 588.022,
       "teks": "Tidak perlu mengulang. Lihat riwayat di halaman yang sama.",
       "narasiDari": "[friendly] Tidak perlu mengulang. Lihat riwayat di halaman yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/144.mp3"
     },
     {
-      "mulai": 586.152,
-      "selesai": 590.742,
+      "mulai": 588.322,
+      "selesai": 592.912,
       "teks": "Label Import berarti lewat Excel, dan Scan Opname lewat pindai.",
       "sorot": "Scan Opname",
       "narasiDari": "[friendly] Label Impor berarti lewat Excel, dan Scan Opname lewat pindai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/145.mp3"
     },
     {
-      "mulai": 591.042,
-      "selesai": 594.332,
+      "mulai": 593.212,
+      "selesai": 596.502,
       "teks": "Export hanya mencatat unduhan. Stok tidak berubah.",
       "sorot": "Export",
       "narasiDari": "[friendly] Ekspor hanya mencatat unduhan. Stok tidak berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/146.mp3"
     },
     {
-      "mulai": 594.632,
-      "selesai": 597.852,
+      "mulai": 596.802,
+      "selesai": 600.022,
       "teks": "Diterapkan berarti hasilnya sudah masuk ke stok.",
       "sorot": "Diterapkan",
       "narasiDari": "[friendly] Diterapkan berarti hasilnya sudah masuk ke stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/147.mp3"
     },
     {
-      "mulai": 598.152,
-      "selesai": 601.622,
+      "mulai": 600.322,
+      "selesai": 603.792,
       "teks": "Klik Batalkan Import, lalu Ya, Batalkan.",
       "sorot": "Batalkan Import",
       "narasiDari": "[friendly] Klik Batalkan Impor, lalu Ya, Batalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/148.mp3"
     },
     {
-      "mulai": 601.922,
-      "selesai": 606.432,
+      "mulai": 604.092,
+      "selesai": 608.602,
       "teks": "Mocca kembali jadi 12, dan labelnya berubah jadi Dibatalkan.",
       "sorot": "Dibatalkan",
       "narasiDari": "[friendly] Mocca kembali jadi dua belas, dan labelnya berubah jadi Dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/149.mp3"
     },
     {
-      "mulai": 606.732,
-      "selesai": 610.962,
+      "mulai": 608.902,
+      "selesai": 613.132,
       "teks": "Hasil scan dibatalkan lewat Batalkan Opname di riwayat ini juga.",
       "sorot": "Batalkan Opname",
       "narasiDari": "[warmly] Hasil scan dibatalkan lewat Batalkan Opname di riwayat ini juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/150.mp3"
     },
     {
-      "mulai": 611.262,
-      "selesai": 615.292,
+      "mulai": 613.432,
+      "selesai": 617.462,
       "teks": "Kalau stoknya jadi minus karena sudah laku, pembatalannya ditolak.",
       "narasiDari": "[friendly] Kalau stoknya jadi minus karena sudah laku, pembatalannya ditolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/151.mp3"
     },
     {
-      "mulai": 615.742,
-      "selesai": 619.102,
+      "mulai": 617.912,
+      "selesai": 621.272,
       "teks": "Berapa kerugian dari barang yang hilang? Lihat di laporannya.",
       "narasiDari": "[cheerfully] Berapa kerugian dari barang yang hilang? Lihat di laporannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/152.mp3"
     },
     {
-      "mulai": 619.402,
-      "selesai": 622.792,
+      "mulai": 621.572,
+      "selesai": 624.962,
       "teks": "Buka Laporan, lalu pilih Laporan Stok Opname.",
       "sorot": "Laporan Stok Opname",
       "narasiDari": "[friendly] Buka Laporan, lalu pilih Laporan Stok Opname. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/153.mp3"
     },
     {
-      "mulai": 623.092,
-      "selesai": 626.432,
+      "mulai": 625.262,
+      "selesai": 628.602,
       "teks": "Selisih Kurang adalah barang yang hilang dari catatan.",
       "sorot": "Selisih Kurang",
       "narasiDari": "[friendly] Selisih Kurang adalah barang yang hilang dari catatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/154.mp3"
     },
     {
-      "mulai": 626.732,
-      "selesai": 630.742,
+      "mulai": 628.902,
+      "selesai": 632.912,
       "teks": "Selisih Lebih adalah barang yang ada, tapi belum tercatat.",
       "sorot": "Selisih Lebih",
       "narasiDari": "[friendly] Selisih Lebih adalah barang yang ada, tapi belum tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/155.mp3"
     },
     {
-      "mulai": 631.042,
-      "selesai": 634.992,
+      "mulai": 633.212,
+      "selesai": 637.162,
       "teks": "Nilainya dihitung dari modal barang, lalu masuk ke Laba Rugi.",
       "narasiDari": "[friendly] Nilainya dihitung dari modal barang, lalu masuk ke Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/156.mp3"
     },
     {
-      "mulai": 635.292,
-      "selesai": 638.672,
+      "mulai": 637.462,
+      "selesai": 640.842,
       "teks": "Klik salah satu opname untuk melihat selisih tiap varian.",
       "narasiDari": "[friendly] Klik salah satu opname untuk melihat selisih tiap varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/157.mp3"
     },
     {
-      "mulai": 638.972,
-      "selesai": 642.932,
+      "mulai": 641.142,
+      "selesai": 645.102,
       "teks": "Kalau barang yang sama sering kurang, cek cara simpan dan packing-nya.",
       "narasiDari": "[friendly] Kalau barang yang sama sering kurang, cek cara simpan dan packing-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/158.mp3"
     },
     {
-      "mulai": 643.382,
-      "selesai": 646.242,
+      "mulai": 645.552,
+      "selesai": 648.412,
       "teks": "Jadi, cara mana yang sebaiknya dipakai?",
       "narasiDari": "[cheerfully] Jadi, cara mana yang sebaiknya dipakai? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/159.mp3"
     },
     {
-      "mulai": 646.542,
-      "selesai": 650.522,
+      "mulai": 648.712,
+      "selesai": 652.692,
       "teks": "Barang sedikit atau belum punya SKU, hitung di halaman Stok.",
       "narasiDari": "[friendly] Barang sedikit atau belum punya s.k.u., hitung di halaman Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/160.mp3"
     },
     {
-      "mulai": 650.822,
-      "selesai": 653.742,
+      "mulai": 652.992,
+      "selesai": 655.912,
       "teks": "Barang banyak dan sudah berlabel, pakai scan.",
       "narasiDari": "[friendly] Barang banyak dan sudah berlabel, pakai scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/161.mp3"
     },
     {
-      "mulai": 654.042,
-      "selesai": 656.822,
+      "mulai": 656.212,
+      "selesai": 658.992,
       "teks": "Hitungannya sudah dicatat, masukkan lewat Excel.",
       "narasiDari": "[friendly] Hitungannya sudah dicatat, masukkan lewat Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/162.mp3"
     },
     {
-      "mulai": 657.122,
-      "selesai": 661.562,
+      "mulai": 659.292,
+      "selesai": 663.732,
       "teks": "Hitung barang laris seminggu sekali, dan semua barang sebulan sekali.",
       "narasiDari": "[cheerfully] Hitung barang laris seminggu sekali, dan semua barang sebulan sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/163.mp3"
     },
     {
-      "mulai": 661.862,
-      "selesai": 664.932,
+      "mulai": 664.032,
+      "selesai": 667.102,
       "teks": "Mulai dari satu rak dulu hari ini. Selamat bekerja!",
       "narasiDari": "[cheerfully] Mulai dari satu rak dulu hari ini. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A19-stok-dan-stok-opname/164.mp3"

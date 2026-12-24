@@ -1,6 +1,6 @@
 # A19 · Atur stok dan Stok Opname (serial tutorial admin)
 
-- **Status:** naskah versi 1 (164 kalimat, 17 langkah) DISETUJUI pemilik 25 Des 2026 00.35 WIB. Suara Laras (11:05, lewat API langsung atas izin pemilik) dikirim 25 Des, menunggu ACC.
+- **Status:** naskah versi 1 (164 kalimat, 17 langkah) DISETUJUI pemilik 25 Des 2026 00.35 WIB. Suara Laras (11:07, lewat API langsung atas izin pemilik) DI-ACC 01.12 WIB. Kalimat 57 dan 61 dibetulkan sesudahnya (label Penyesuaian dan Edit Manual tertukar di naskah).
 - **Data:** `naskah/tutorial/A19-stok-dan-stok-opname.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Stok (`/admin/stok`), Akun › Stok Opname (scan dan Excel), riwayat dan pembatalan, Laporan Stok Opname.
 - **Batas dengan episode lain:** A02 hanya mengenalkan menunya; A04 mengisi stok awal waktu membuat produk; label barcode, Pengaturan Print, dan Scan Packing dibahas di episode lain.
@@ -14,6 +14,7 @@ Dari kode Kelolify `850043b` (`AdminStock.tsx`, `AdminStockOpname.tsx`, `stockSc
 - Nilai aset = stok × HPP (HPP kosong: harga jual), butuh izin `stok.nilai-aset`.
 - Opname di halaman Stok tidak masuk riwayat, jadi tidak punya tombol batal. Scan dan import punya; ditolak bila hasilnya minus.
 - Scan: 1 pindaian = 1 pcs; beberapa HP dijumlahkan; stok baru berubah sesudah Terapkan. "Belum discan" bawaan tidak disentuh.
+- Kartu Stok: tombol Tambah, Kurangi, dan pembatalan opname tercatat `adjustment` = Penyesuaian; Edit Manual = stok diubah dari form Edit Produk.
 - Excel: dicocokkan lewat SKU; kolom Stok Fisik kosong = Error dan tidak diubah; angka sama = Lewati.
 - Selisih dinilai modal barang dan masuk Laba Rugi; pengisian stok pertama tidak memengaruhi laba.
 
