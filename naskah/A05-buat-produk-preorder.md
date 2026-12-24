@@ -1,9 +1,9 @@
 # A05 · Buat produk PreOrder (serial tutorial admin)
 
-- **Status:** naskah versi 4 disetujui pemilik 24 Des 2026 (173 kalimat, 17 langkah). Suara Laras 13:16 sudah dibuat, menunggu ACC pemilik. Rekaman dan render belum dibuat.
+- **Status:** naskah versi 4 disetujui pemilik 24 Des 2026 (173 kalimat, 17 langkah). Suara Laras di-ACC 24 Des 2026 14.49 WIB. Kalimat 173 direkam ulang sesudahnya karena video berikutnya jadi buat produk lewat laptop (A06). Rekaman layar selesai 24 Des 2026; render penuh menunggu pratinjau di-OK.
 - **Data:** `naskah/tutorial/A05-buat-produk-preorder.json`. Lanjutan A04 (produk ready stock, form lengkap); yang sama cukup disebut singkat.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
-- **Susunan (putusan pemilik 24 Des 2026):** A04 ready stock, A05 PreOrder, A06 pengaturan toko.
+- **Susunan (putusan pemilik 24 Des 2026):** A04 ready stock, A05 PreOrder, A06 buat produk lewat laptop (diubah pemilik 24 Des 2026 sore), pengaturan toko mundur ke A07.
 
 ## Fakta yang dipegang naskah
 Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disimpan) dan kode Kelolify (`ProductForm.tsx`,
@@ -12,6 +12,7 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP, tidak ada yang disim
 - **Coming Soon** (Kelolify PR #2497, tayang 24 Des 2026; dilihat di toko contoh, produk Gamis Nayra). Buka PO + Jam buka (WIB): kosong = langsung buka; tanggal tanpa jam = 00.00 WIB;
   waktu mendatang = "Tampil sebagai Coming Soon", terbuka sendiri tepat waktunya. Rail Coming Soon paling atas di beranda dengan hitung mundur; halaman produk bisa dibuka, tombolnya "PO Belum Dibuka".
   Pesan Bagikan ke WhatsApp: judul Coming Soon, "PO dibuka …", tutup, estimasi, diskon, link. Mengosongkan Buka PO di Edit membuat PO langsung buka (`ProductForm.tsx`, `po_open_at` jadi null).
+- Sejak Kelolify PR #2498 harga perkiraan tampil selama Coming Soon (tanpa harga: "Harga menyusul.").
 - Tutup PO wajib, harus sesudah Buka PO. PO ditutup otomatis bila tanggalnya sudah lewat (sehari sesudahnya, waktu WIB).
 - DP: Nominal / Pcs atau % dari harga /pcs. Tagihan DP dibuat untuk tiap pemesan saat PO ditutup.
 - Stok PO Terbatas: kuota berlaku per varian, sisanya dihitung dari pesanan. Angka kuota tidak berkurang sendiri. Sisa kuota tampil di halaman produk.
