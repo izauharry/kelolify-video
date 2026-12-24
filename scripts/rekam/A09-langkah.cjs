@@ -342,7 +342,6 @@ module.exports = {
   s12c: async (R) => {
     const b = tb(/^Batalkan Pembayaran/); await R.segmen('12', true); R.potong(19);
     await buka(R, tagihan(fs.readFileSync(path.join(process.env.REEL, 'ratna3.txt'), 'utf8')), b); await keY(R, b, 330); await R.diam({ k: 109, w: 0.05, label: 'pembayaran tercatat' }); await cek(R, '12j');
-    await R.sorot(b, { k: 109, w: 'Klik', w2: -0.05, nama: 'Batalkan Pembayaran', tepi: 4 });
     await R.klik(b, { k: 109, w: 'Batalkan', nama: 'Batalkan Pembayaran', muat: ada(R, tb('Ya, Batalkan'), 700) });
     await R.sorot({ t: /kembali ke saldo Ratna\. Uang/ }, { k: 110, w: 'uangnya', w2: -0.05, nama: 'uang kembali ke saldo', tepi: 6 }); await R.ketuk(tb('Kembali'));
   },

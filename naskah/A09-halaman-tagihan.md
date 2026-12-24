@@ -1,6 +1,6 @@
 # A09 · Halaman Tagihan (serial tutorial admin)
 
-- **Status:** naskah versi 1 disetujui pemilik 24 Des 2026 17.52 WIB; suara Laras 9:51 menunggu ACC.
+- **Status:** naskah versi 1 disetujui pemilik 24 Des 2026 17.52 WIB; suara Laras 9:51 disetujui 24 Des 2026.
 - **Data:** `naskah/tutorial/A09-halaman-tagihan.json`, 145 kalimat, 17 langkah, 9:51 sesuai suara.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
 - **Urutan (pemilik 24 Des 2026):** mengikuti menu di A01. A07 PreOrder, A08 Keep, A09 Tagihan, A10 Saldo; pengaturan website belakangan.

@@ -1,0 +1,304 @@
+{
+ "05": {
+  "9": {
+   "w": 0.25
+  },
+  "25": {
+   "w2": -0.05
+  }
+ },
+ "06": {
+  "7": {
+   "w": 2.52
+  },
+  "8": {
+   "w": 3.2
+  },
+  "9": {
+   "w": 0.18
+  },
+  "10": {
+   "w": 0.62
+  },
+  "17": {
+   "w": 0.9
+  }
+ },
+ "07": {
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "diam",
+    "k": 63,
+    "w": 0,
+    "label": "Tagihan + Kirim",
+    "gambar": "s-kirim.png"
+   },
+   {
+    "no": 32,
+    "jenis": "sorot",
+    "k": 63,
+    "w": "Tagihan",
+    "w2": -0.05,
+    "label": "Kirim Barang (Tagihan + Kirim)",
+    "kotak": {
+     "x": 25,
+     "y": 497.56,
+     "w": 340,
+     "h": 54
+    }
+   },
+   {
+    "no": 33,
+    "jenis": "diam",
+    "k": 64,
+    "w": 0,
+    "label": "rincian tagihan",
+    "gambar": "s-atas.png"
+   },
+   {
+    "no": 34,
+    "jenis": "sorot",
+    "k": 67,
+    "w": "Kode",
+    "w2": -0.05,
+    "label": "kode unik",
+    "kotak": {
+     "x": 25,
+     "y": 307.28,
+     "w": 340,
+     "h": 96
+    }
+   }
+  ],
+  "4": {
+   "w": 0.5
+  }
+ },
+ "08": {
+  "4": {
+   "w": 0.4
+  }
+ },
+ "09": {
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 82,
+    "w": 0.1,
+    "w2": "utang.",
+    "label": "Tagihan DP",
+    "kotak": {
+     "x": 111.49,
+     "y": 357.5,
+     "w": 101.49,
+     "h": 46
+    }
+   },
+   {
+    "no": 32,
+    "jenis": "sorot",
+    "k": 82,
+    "w": "dipotong",
+    "w2": -0.05,
+    "label": "Tagihan Barang",
+    "kotak": {
+     "x": 16,
+     "y": 357.5,
+     "w": 97,
+     "h": 46
+    }
+   }
+  ]
+ },
+ "10": {
+  "4": {
+   "w": 1.85
+  },
+  "5": {
+   "w": 2.58
+  },
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 87,
+    "w": "Isi",
+    "w2": -0.05,
+    "label": "isi pesan",
+    "kotak": {
+     "x": 13,
+     "y": 470.42,
+     "w": 364,
+     "h": 282.25
+    }
+   }
+  ]
+ },
+ "11": {
+  "4": {
+   "w": 1.08
+  },
+  "9": {
+   "w": 2.85
+  },
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 96,
+    "w": "digabung",
+    "w2": -0.05,
+    "label": "gabungan dari dua tagihan",
+    "kotak": {
+     "x": 14,
+     "y": 204,
+     "w": 362,
+     "h": 62
+    }
+   }
+  ]
+ },
+ "12": {
+  "9": {
+   "w": 3.78
+  },
+  "16": {
+   "w": 0.9
+  },
+  "18": {
+   "w": 0.3
+  },
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 97,
+    "w": "Ratna",
+    "w2": -0.05,
+    "label": "tagihan Ratna",
+    "kotak": {
+     "x": 37,
+     "y": 462.5,
+     "w": 340,
+     "h": 152.5
+    }
+   },
+   {
+    "no": 32,
+    "jenis": "sorot",
+    "k": 100,
+    "w": "dipakai",
+    "w2": -0.05,
+    "label": "Potong Saldo",
+    "kotak": {
+     "x": 254.67,
+     "y": 385.5,
+     "w": 123.33,
+     "h": 48
+    }
+   },
+   {
+    "no": 33,
+    "jenis": "sorot",
+    "k": 106,
+    "w": 0.3,
+    "w2": "melunasi,",
+    "label": "Sisa tagihan",
+    "kotak": {
+     "x": 22,
+     "y": 671,
+     "w": 346,
+     "h": 28
+    }
+   }
+  ],
+  "22": {
+   "w": "pilihannya"
+  }
+ },
+ "13": {
+  "4": {
+   "w": 1.0
+  },
+  "17": {
+   "w": 3.5
+  }
+ },
+ "14": {
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 123,
+    "w": 0.2,
+    "w2": -0.05,
+    "label": "barang PO",
+    "kotak": {
+     "x": 27,
+     "y": 465.33,
+     "w": 336,
+     "h": 117.38
+    }
+   }
+  ]
+ },
+ "16": {
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 138,
+    "w": "uangnya",
+    "w2": -0.05,
+    "label": "Dana pembeli umum",
+    "kotak": {
+     "x": 12,
+     "y": 147,
+     "w": 366,
+     "h": 50
+    }
+   }
+  ]
+ },
+ "17": {
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 144,
+    "w": "cocokkan",
+    "w2": "mutasi",
+    "label": "transfer yang diharapkan",
+    "kotak": {
+     "x": 32,
+     "y": 266,
+     "w": 326,
+     "h": 28
+    }
+   }
+  ]
+ },
+ "15": {
+  "7": {
+   "w2": -0.05
+  },
+  "tambah": [
+   {
+    "no": 31,
+    "jenis": "sorot",
+    "k": 133,
+    "w": "melihat",
+    "w2": -0.05,
+    "label": "tagihan dari semua pembuat",
+    "kotak": {
+     "x": 15,
+     "y": 170.5,
+     "w": 360,
+     "h": 268
+    }
+   }
+  ]
+ }
+}
