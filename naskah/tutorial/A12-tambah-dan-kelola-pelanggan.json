@@ -1,0 +1,872 @@
+{
+  "id": "A12-tambah-dan-kelola-pelanggan",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan sampai suara dan rekaman jadi.",
+  "label": "Tutorial admin · Episode 12",
+  "judul": "Tambah dan kelola pelanggan",
+  "sorotJudul": "pelanggan",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A12-tambah-dan-kelola-pelanggan",
+  "potong": {
+    "mulai": 0,
+    "selesai": 453.64
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Buka Daftar Pelanggan",
+      "mulai": 0
+    },
+    {
+      "nomor": 2,
+      "judul": "Tambah Pelanggan: isi datanya",
+      "mulai": 32.65
+    },
+    {
+      "nomor": 3,
+      "judul": "Password, level, dan Simpan",
+      "mulai": 59.12
+    },
+    {
+      "nomor": 4,
+      "judul": "Baca kartu di Daftar Pelanggan",
+      "mulai": 109.79
+    },
+    {
+      "nomor": 5,
+      "judul": "Edit data pelanggan",
+      "mulai": 139.21
+    },
+    {
+      "nomor": 6,
+      "judul": "Isi Alamat Utama",
+      "mulai": 170.68
+    },
+    {
+      "nomor": 7,
+      "judul": "Ubah Level Pelanggan",
+      "mulai": 197.08
+    },
+    {
+      "nomor": 8,
+      "judul": "Apa itu Admin Handler",
+      "mulai": 227.41
+    },
+    {
+      "nomor": 9,
+      "judul": "Orderan Saya dan guna handler",
+      "mulai": 255.57
+    },
+    {
+      "nomor": 10,
+      "judul": "Ganti Admin Handler",
+      "mulai": 313.14
+    },
+    {
+      "nomor": 11,
+      "judul": "Banyak sekaligus: Aksi Masal",
+      "mulai": 355.45
+    },
+    {
+      "nomor": 12,
+      "judul": "Pending dan Buatkan Akun",
+      "mulai": 389.66
+    },
+    {
+      "nomor": 13,
+      "judul": "Nonaktifkan pelanggan",
+      "mulai": 422.95
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.4,
+      "selesai": 4.7,
+      "teks": "Halo! Ada pelanggan baru dari chat WA, tapi belum punya akun?",
+      "narasiDari": "[cheerfully] Halo! Ada pelanggan baru dari chat w.a., tapi belum punya akun? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 5.05,
+      "selesai": 9.13,
+      "teks": "Di video ini kita daftarkan dia sampai bisa login sendiri.",
+      "narasiDari": "[friendly] Di video ini kita daftarkan dia sampai bisa login sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 9.48,
+      "selesai": 13.99,
+      "teks": "Sekalian mengubah datanya, levelnya, dan admin yang memegangnya.",
+      "narasiDari": "[friendly] Sekalian mengubah datanya, levelnya, dan admin yang memegangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 14.34,
+      "selesai": 17.93,
+      "teks": "Contohnya Maya. Dia mau rutin belanja di toko Anda.",
+      "narasiDari": "[friendly] Contohnya Maya. Dia mau rutin belanja di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 18.28,
+      "selesai": 21.59,
+      "teks": "Klik Akun di kanan bawah, lalu pilih Pelanggan.",
+      "sorot": "Pelanggan",
+      "narasiDari": "[friendly] Klik Akun di kanan bawah, lalu pilih Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 21.94,
+      "selesai": 26.09,
+      "teks": "Sebelum menambah, cari dulu nama atau nomor WA-nya di sini.",
+      "narasiDari": "[friendly] Sebelum menambah, cari dulu nama atau nomor w.a.-nya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 26.44,
+      "selesai": 28.91,
+      "teks": "Siapa tahu dia sudah pernah daftar.",
+      "narasiDari": "[friendly] Siapa tahu dia sudah pernah daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 29.26,
+      "selesai": 32.5,
+      "teks": "Nama Maya belum ada, jadi kita buat akun baru.",
+      "narasiDari": "[friendly] Nama Maya belum ada, jadi kita buat akun baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 32.85,
+      "selesai": 34.55,
+      "teks": "Klik Tambah Pelanggan.",
+      "sorot": "Tambah Pelanggan",
+      "narasiDari": "[friendly] Klik Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 34.9,
+      "selesai": 39.19,
+      "teks": "Yang bertanda bintang wajib diisi. Sisanya boleh dikosongkan.",
+      "narasiDari": "[friendly] Yang bertanda bintang wajib diisi. Sisanya boleh dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 39.54,
+      "selesai": 42.08,
+      "teks": "Ketik nama lengkapnya, Maya Safitri.",
+      "narasiDari": "[friendly] Ketik nama lengkapnya, Maya Safitri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 42.43,
+      "selesai": 45.32,
+      "teks": "Nama toko diisi kalau dia berjualan lagi.",
+      "narasiDari": "[friendly] Nama toko diisi kalau dia berjualan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 45.67,
+      "selesai": 48.84,
+      "teks": "Lalu nomor WhatsApp. Pastikan angkanya benar.",
+      "narasiDari": "[friendly] Lalu nomor WhatsApp. Pastikan angkanya benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 49.19,
+      "selesai": 52.57,
+      "teks": "Nomor ini dipakai Maya untuk login ke toko Anda.",
+      "narasiDari": "[friendly] Nomor ini dipakai Maya untuk login ke toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 52.92,
+      "selesai": 55.59,
+      "teks": "Satu nomor hanya bisa untuk satu akun.",
+      "narasiDari": "[friendly] Satu nomor hanya bisa untuk satu akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 55.94,
+      "selesai": 58.97,
+      "teks": "Email boleh dilewati kalau dia tidak punya.",
+      "narasiDari": "[friendly] Email boleh dilewati kalau dia tidak punya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 59.32,
+      "selesai": 63.33,
+      "teks": "Berikutnya, password sementara. Minimal delapan karakter.",
+      "narasiDari": "[friendly] Berikutnya, password sementara. Minimal delapan karakter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 63.68,
+      "selesai": 66.78,
+      "teks": "Malas mengarang sendiri? Klik Buat otomatis.",
+      "sorot": "Buat otomatis",
+      "narasiDari": "[cheerfully] Malas mengarang sendiri? Klik Buat otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 67.13,
+      "selesai": 69.81,
+      "teks": "Salin dulu passwordnya sebelum lanjut.",
+      "narasiDari": "[friendly] Salin dulu passwordnya sebelum lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 70.16,
+      "selesai": 73.96,
+      "teks": "Setelah disimpan, password ini tidak ditampilkan lagi.",
+      "narasiDari": "[friendly] Setelah disimpan, password ini tidak ditampilkan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 74.31,
+      "selesai": 77.13,
+      "teks": "Di bawahnya ada pilihan level pelanggan.",
+      "narasiDari": "[friendly] Di bawahnya ada pilihan level pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 77.48,
+      "selesai": 82.06,
+      "teks": "Customer Biasa artinya belanja dengan harga normal, tanpa diskon.",
+      "sorot": "Customer Biasa",
+      "narasiDari": "[friendly] Customer Biasa artinya belanja dengan harga normal, tanpa diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 82.41,
+      "selesai": 86.28,
+      "teks": "Level lainnya dapat diskon sesuai persen yang tertulis.",
+      "narasiDari": "[friendly] Level lainnya dapat diskon sesuai persen yang tertulis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 86.63,
+      "selesai": 90.15,
+      "teks": "Maya masih baru, jadi kita biarkan Customer Biasa.",
+      "sorot": "Customer Biasa",
+      "narasiDari": "[friendly] Maya masih baru, jadi kita biarkan Customer Biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 90.5,
+      "selesai": 93.67,
+      "teks": "Pilihan admin handler sudah terisi nama Anda.",
+      "narasiDari": "[friendly] Pilihan admin handler sudah terisi nama Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 94.02,
+      "selesai": 96.77,
+      "teks": "Biarkan dulu. Nanti kita bahas gunanya.",
+      "narasiDari": "[friendly] Biarkan dulu. Nanti kita bahas gunanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 97.12,
+      "selesai": 98.88,
+      "teks": "Kalau sudah, klik Simpan.",
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Kalau sudah, klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 99.23,
+      "selesai": 102.82,
+      "teks": "Akunnya langsung aktif, tanpa perlu disetujui lagi.",
+      "narasiDari": "[friendly] Akunnya langsung aktif, tanpa perlu disetujui lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 103.17,
+      "selesai": 106.05,
+      "teks": "Kirim nomor WA dan password tadi ke Maya.",
+      "narasiDari": "[friendly] Kirim nomor w.a. dan password tadi ke Maya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 106.4,
+      "selesai": 109.64,
+      "teks": "Dia tinggal login, lalu bisa langsung belanja.",
+      "narasiDari": "[friendly] Dia tinggal login, lalu bisa langsung belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 109.99,
+      "selesai": 113.45,
+      "teks": "Sekarang nama Maya sudah ada di Daftar Pelanggan.",
+      "sorot": "Daftar Pelanggan",
+      "narasiDari": "[cheerfully] Sekarang nama Maya sudah ada di Daftar Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 113.8,
+      "selesai": 116.19,
+      "teks": "Di kartunya ada nama dan nomor WA.",
+      "narasiDari": "[friendly] Di kartunya ada nama dan nomor w.a. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 116.54,
+      "selesai": 119.22,
+      "teks": "Klik nomornya kalau mau langsung chat.",
+      "narasiDari": "[friendly] Klik nomornya kalau mau langsung chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 119.57,
+      "selesai": 122.88,
+      "teks": "Aktif artinya dia sudah bisa login dan belanja.",
+      "sorot": "Aktif",
+      "narasiDari": "[friendly] Aktif artinya dia sudah bisa login dan belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 123.23,
+      "selesai": 127.03,
+      "teks": "Label di sebelahnya adalah level dan admin handlernya.",
+      "narasiDari": "[friendly] Label di sebelahnya adalah level dan admin handlernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 127.38,
+      "selesai": 131.04,
+      "teks": "Ada juga total belanja dan kapan terakhir dia pesan.",
+      "narasiDari": "[friendly] Ada juga total belanja dan kapan terakhir dia pesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 131.39,
+      "selesai": 135.47,
+      "teks": "Maya baru didaftarkan, jadi tulisannya Belum pernah order.",
+      "narasiDari": "[friendly] Maya baru didaftarkan, jadi tulisannya Belum pernah order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 135.82,
+      "selesai": 139.06,
+      "teks": "Kalau dia pesan lewat chat, klik Buat Pesanan.",
+      "sorot": "Buat Pesanan",
+      "narasiDari": "[friendly] Kalau dia pesan lewat chat, klik Buat Pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 139.41,
+      "selesai": 143.29,
+      "teks": "Ada yang salah ketik, atau Maya ganti nomor? Klik Edit.",
+      "sorot": "Edit",
+      "narasiDari": "[friendly] Ada yang salah ketik, atau Maya ganti nomor? Klik Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 143.64,
+      "selesai": 147.58,
+      "teks": "Di tab General ada nama, nomor WA, email, dan nama toko.",
+      "sorot": "General",
+      "narasiDari": "[friendly] Di tab General ada nama, nomor w.a., email, dan nama toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 147.93,
+      "selesai": 151.73,
+      "teks": "Misalnya kita tambahkan nama tokonya, Maya Collection.",
+      "narasiDari": "[friendly] Misalnya kita tambahkan nama tokonya, Maya Collection. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 152.08,
+      "selesai": 154.76,
+      "teks": "Lalu klik Simpan di bagian atas layar.",
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Lalu klik Simpan di bagian atas layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 155.11,
+      "selesai": 158.42,
+      "teks": "Tunggu sampai muncul tulisan Berhasil disimpan.",
+      "narasiDari": "[friendly] Tunggu sampai muncul tulisan Berhasil disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 158.77,
+      "selesai": 162.64,
+      "teks": "Kalau nomor WA-nya diganti, dia login pakai nomor baru.",
+      "narasiDari": "[friendly] Kalau nomor w.a.-nya diganti, dia login pakai nomor baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 162.99,
+      "selesai": 166.51,
+      "teks": "Tab Keranjang berisi barang yang sedang dia pesan.",
+      "sorot": "Keranjang",
+      "narasiDari": "[friendly] Tab Keranjang berisi barang yang sedang dia pesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 166.86,
+      "selesai": 170.53,
+      "teks": "Tab Laporan berisi total order dan total belanjanya.",
+      "sorot": "Laporan",
+      "narasiDari": "[friendly] Tab Laporan berisi total order dan total belanjanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 170.88,
+      "selesai": 173.83,
+      "teks": "Masih di General, ada bagian Alamat Utama.",
+      "sorot": "Alamat Utama",
+      "narasiDari": "[friendly] Masih di General, ada bagian Alamat Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 174.18,
+      "selesai": 177.78,
+      "teks": "Isi kalau Maya sudah mengirim alamatnya lewat chat.",
+      "narasiDari": "[friendly] Isi kalau Maya sudah mengirim alamatnya lewat chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 178.13,
+      "selesai": 179.89,
+      "teks": "Klik Tambah Alamat Utama.",
+      "sorot": "Tambah Alamat Utama",
+      "narasiDari": "[friendly] Klik Tambah Alamat Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 180.24,
+      "selesai": 183.83,
+      "teks": "Isi nama penerima, nomor HP, dan alamat lengkapnya.",
+      "narasiDari": "[friendly] Isi nama penerima, nomor hapé, dan alamat lengkapnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 184.18,
+      "selesai": 187.98,
+      "teks": "Ketik kecamatannya, lalu pilih yang cocok dari daftar.",
+      "narasiDari": "[friendly] Ketik kecamatannya, lalu pilih yang cocok dari daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 188.33,
+      "selesai": 190.87,
+      "teks": "Kota dan provinsinya terisi sendiri.",
+      "narasiDari": "[friendly] Kota dan provinsinya terisi sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 191.22,
+      "selesai": 192.92,
+      "teks": "Lalu klik Simpan Alamat.",
+      "sorot": "Simpan Alamat",
+      "narasiDari": "[friendly] Lalu klik Simpan Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 193.27,
+      "selesai": 196.93,
+      "teks": "Dengan alamat ini, ongkirnya bisa dihitung otomatis.",
+      "narasiDari": "[friendly] Dengan alamat ini, ongkirnya bisa dihitung otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 197.28,
+      "selesai": 201.08,
+      "teks": "Maya sekarang sudah rutin belanja. Saatnya naik level.",
+      "narasiDari": "[cheerfully] Maya sekarang sudah rutin belanja. Saatnya naik level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 201.43,
+      "selesai": 204.46,
+      "teks": "Di Info Akun, buka pilihan Level Pelanggan.",
+      "sorot": "Level Pelanggan",
+      "narasiDari": "[friendly] Di Info Akun, buka pilihan Level Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 204.81,
+      "selesai": 207.91,
+      "teks": "Persen di belakang nama level itu diskonnya.",
+      "narasiDari": "[friendly] Persen di belakang nama level itu diskonnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 208.26,
+      "selesai": 211.5,
+      "teks": "Kita pilih level pertama, diskonnya 10 persen.",
+      "narasiDari": "[friendly] Kita pilih level pertama, diskonnya sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 211.85,
+      "selesai": 216.0,
+      "teks": "Jangan lupa klik Simpan. Tanpa itu, levelnya belum berubah.",
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Jangan lupa klik Simpan. Tanpa itu, levelnya belum berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 216.35,
+      "selesai": 220.37,
+      "teks": "Mulai pesanan berikutnya, Maya dapat harga level barunya.",
+      "narasiDari": "[friendly] Mulai pesanan berikutnya, Maya dapat harga level barunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 220.72,
+      "selesai": 223.88,
+      "teks": "Tagihan yang sudah dibuat tidak ikut berubah.",
+      "narasiDari": "[friendly] Tagihan yang sudah dibuat tidak ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 224.23,
+      "selesai": 227.26,
+      "teks": "Levelnya mau diturunkan? Caranya sama saja.",
+      "narasiDari": "[friendly] Levelnya mau diturunkan? Caranya sama saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 227.61,
+      "selesai": 230.01,
+      "teks": "Sekarang kita bahas Admin Handler.",
+      "sorot": "Admin Handler",
+      "narasiDari": "[friendly] Sekarang kita bahas Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 230.36,
+      "selesai": 234.23,
+      "teks": "Admin Handler adalah admin yang memegang pelanggan ini.",
+      "sorot": "Admin Handler",
+      "narasiDari": "[friendly] Admin Handler adalah admin yang memegang pelanggan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 234.58,
+      "selesai": 239.02,
+      "teks": "Dia yang membalas chat, menagih, sampai mengurus pengirimannya.",
+      "narasiDari": "[friendly] Dia yang membalas chat, menagih, sampai mengurus pengirimannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 239.37,
+      "selesai": 243.03,
+      "teks": "Bayangkan toko Anda punya dua admin, Dewi dan Siska.",
+      "narasiDari": "[friendly] Bayangkan toko Anda punya dua admin, Dewi dan Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 243.38,
+      "selesai": 246.41,
+      "teks": "Pelanggannya ratusan. Siapa mengurus siapa?",
+      "narasiDari": "[friendly] Pelanggannya ratusan. Siapa mengurus siapa? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 246.76,
+      "selesai": 251.05,
+      "teks": "Dengan handler, tiap admin punya daftar pelanggannya sendiri.",
+      "narasiDari": "[friendly] Dengan handler, tiap admin punya daftar pelanggannya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 251.4,
+      "selesai": 255.42,
+      "teks": "Jadi tidak ada yang ditagih dua kali atau malah terlewat.",
+      "narasiDari": "[friendly] Jadi tidak ada yang ditagih dua kali atau malah terlewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 255.77,
+      "selesai": 258.02,
+      "teks": "Guna pertama, membagi pekerjaan.",
+      "narasiDari": "[friendly] Guna pertama, membagi pekerjaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 258.37,
+      "selesai": 261.54,
+      "teks": "Buka Pusat Tindakan, lalu pilih Orderan Saya.",
+      "sorot": "Orderan Saya",
+      "narasiDari": "[friendly] Buka Pusat Tindakan, lalu pilih Orderan Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 261.89,
+      "selesai": 265.97,
+      "teks": "Yang tampil hanya pesanan dari pelanggan yang Anda pegang.",
+      "narasiDari": "[friendly] Yang tampil hanya pesanan dari pelanggan yang Anda pegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 266.32,
+      "selesai": 269.85,
+      "teks": "Pilihan yang sama ada di Keep & Kirim dan Tagihan.",
+      "sorot": "Keep & Kirim",
+      "narasiDari": "[friendly] Pilihan yang sama ada di kip dan Kirim dan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 270.2,
+      "selesai": 274.14,
+      "teks": "Pilih Semua kalau mau melihat pelanggan admin lain juga.",
+      "sorot": "Semua",
+      "narasiDari": "[friendly] Pilih Semua kalau mau melihat pelanggan admin lain juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 274.49,
+      "selesai": 277.87,
+      "teks": "Jadi handler tidak menutup data dari admin lain.",
+      "narasiDari": "[friendly] Jadi handler tidak menutup data dari admin lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 278.22,
+      "selesai": 281.95,
+      "teks": "Guna kedua, chat pelanggan masuk ke admin yang tepat.",
+      "narasiDari": "[friendly] Guna kedua, chat pelanggan masuk ke admin yang tepat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 282.3,
+      "selesai": 285.54,
+      "teks": "Maya klik tombol WhatsApp di halaman bayarnya.",
+      "narasiDari": "[friendly] Maya klik tombol WhatsApp di halaman bayarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 285.89,
+      "selesai": 289.55,
+      "teks": "Chatnya langsung masuk ke nomor WA admin handlernya.",
+      "narasiDari": "[friendly] Chatnya langsung masuk ke nomor w.a. admin handlernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 289.9,
+      "selesai": 294.2,
+      "teks": "Syaratnya, nomor WA admin itu sudah diisi di Manajemen Admin.",
+      "sorot": "Manajemen Admin",
+      "narasiDari": "[friendly] Syaratnya, nomor w.a. admin itu sudah diisi di Manajemen Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 294.55,
+      "selesai": 297.72,
+      "teks": "Kalau kosong, chatnya masuk ke nomor WA toko.",
+      "narasiDari": "[friendly] Kalau kosong, chatnya masuk ke nomor w.a. toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 298.07,
+      "selesai": 300.88,
+      "teks": "Guna ketiga, paket lebih mudah dikenali.",
+      "narasiDari": "[friendly] Guna ketiga, paket lebih mudah dikenali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 301.23,
+      "selesai": 305.04,
+      "teks": "Nama handler ikut tercetak di label barcode barangnya.",
+      "narasiDari": "[friendly] Nama handler ikut tercetak di label barcode barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 305.39,
+      "selesai": 307.78,
+      "teks": "Terakhir, untuk menghitung komisi.",
+      "narasiDari": "[friendly] Terakhir, untuk menghitung komisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 308.13,
+      "selesai": 312.99,
+      "teks": "Kalau Komisi Admin dipakai, komisinya masuk ke handler pelanggan itu.",
+      "sorot": "Komisi Admin",
+      "narasiDari": "[friendly] Kalau Komisi Admin dipakai, komisinya masuk ke handler pelanggan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 313.34,
+      "selesai": 316.02,
+      "teks": "Misalnya Maya sekarang dipegang Siska.",
+      "narasiDari": "[friendly] Misalnya Maya sekarang dipegang Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 316.37,
+      "selesai": 320.1,
+      "teks": "Klik Edit di kartu Maya, lalu turun ke Admin Handler.",
+      "sorot": "Admin Handler",
+      "narasiDari": "[friendly] Klik Edit di kartu Maya, lalu turun ke Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 320.45,
+      "selesai": 324.75,
+      "teks": "Angka di belakang nama adalah jumlah pelanggan yang dipegang.",
+      "narasiDari": "[friendly] Angka di belakang nama adalah jumlah pelanggan yang dipegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 325.1,
+      "selesai": 326.8,
+      "teks": "Pilih Siska.",
+      "narasiDari": "[friendly] Pilih Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 327.15,
+      "selesai": 330.88,
+      "teks": "Yang ini langsung tersimpan, tidak perlu klik Simpan.",
+      "narasiDari": "[friendly] Yang ini langsung tersimpan, tidak perlu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 331.23,
+      "selesai": 335.17,
+      "teks": "Kembali ke daftar, label di kartu Maya sudah jadi Siska.",
+      "narasiDari": "[cheerfully] Kembali ke daftar, label di kartu Maya sudah jadi Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 335.52,
+      "selesai": 339.54,
+      "teks": "Pesanan Maya sekarang muncul di Orderan Saya milik Siska.",
+      "sorot": "Orderan Saya",
+      "narasiDari": "[friendly] Pesanan Maya sekarang muncul di Orderan Saya milik Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 339.89,
+      "selesai": 342.35,
+      "teks": "Ada juga pilihan Tidak ada handler.",
+      "sorot": "Tidak ada handler",
+      "narasiDari": "[friendly] Ada juga pilihan Tidak ada handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 342.7,
+      "selesai": 347.42,
+      "teks": "Hati-hati, pesanannya jadi tidak muncul di Orderan Saya siapa saja.",
+      "sorot": "Orderan Saya",
+      "narasiDari": "[friendly] Hati-hati, pesanannya jadi tidak muncul di Orderan Saya siapa saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 347.77,
+      "selesai": 352.28,
+      "teks": "Muncul tulisan Gagal? Artinya pelanggan itu dipegang admin lain.",
+      "narasiDari": "[friendly] Muncul tulisan Gagal? Artinya pelanggan itu dipegang admin lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 352.63,
+      "selesai": 355.3,
+      "teks": "Minta Super Admin yang memindahkannya.",
+      "sorot": "Super Admin",
+      "narasiDari": "[friendly] Minta Super Admin yang memindahkannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 355.65,
+      "selesai": 359.95,
+      "teks": "Ada admin yang keluar, dan pelanggannya harus dipindah semua?",
+      "narasiDari": "[friendly] Ada admin yang keluar, dan pelanggannya harus dipindah semua? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 360.3,
+      "selesai": 362.69,
+      "teks": "Tidak perlu diganti satu per satu.",
+      "narasiDari": "[friendly] Tidak perlu diganti satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 363.04,
+      "selesai": 366.07,
+      "teks": "Centang pelanggannya, lalu klik Aksi Masal.",
+      "sorot": "Aksi Masal",
+      "narasiDari": "[friendly] Centang pelanggannya, lalu klik Aksi Masal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 366.42,
+      "selesai": 370.57,
+      "teks": "Pilih Tetapkan Admin Handler, lalu nama admin penggantinya.",
+      "sorot": "Tetapkan Admin Handler",
+      "narasiDari": "[friendly] Pilih Tetapkan Admin Handler, lalu nama admin penggantinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 370.92,
+      "selesai": 375.36,
+      "teks": "Terakhir klik Terapkan, dan handler semuanya langsung berganti.",
+      "narasiDari": "[friendly] Terakhir klik Terapkan, dan handler semuanya langsung berganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 375.71,
+      "selesai": 378.39,
+      "teks": "Ganti level banyak orang juga di sini.",
+      "narasiDari": "[friendly] Ganti level banyak orang juga di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 378.74,
+      "selesai": 381.2,
+      "teks": "Pilihannya Tetapkan Grup Pelanggan.",
+      "sorot": "Tetapkan Grup Pelanggan",
+      "narasiDari": "[friendly] Pilihannya Tetapkan Grup Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 381.55,
+      "selesai": 384.93,
+      "teks": "Pelanggan baru juga bisa dapat handler otomatis.",
+      "narasiDari": "[friendly] Pelanggan baru juga bisa dapat handler otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 385.28,
+      "selesai": 389.51,
+      "teks": "Aturannya di Grup Pelanggan, kita bahas di video tersendiri.",
+      "sorot": "Grup Pelanggan",
+      "narasiDari": "[friendly] Aturannya di Grup Pelanggan, kita bahas di video tersendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 389.86,
+      "selesai": 393.59,
+      "teks": "Ada pelanggan yang daftar sendiri lewat website toko?",
+      "narasiDari": "[friendly] Ada pelanggan yang daftar sendiri lewat website toko? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 393.94,
+      "selesai": 398.31,
+      "teks": "Kalau toko Anda memakai persetujuan, dia masuk ke tab Pending.",
+      "sorot": "Pending",
+      "narasiDari": "[friendly] Kalau toko Anda memakai persetujuan, dia masuk ke tab Pending. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 398.66,
+      "selesai": 402.53,
+      "teks": "Pilih level dan handlernya, lalu klik Simpan & Approve.",
+      "sorot": "Simpan & Approve",
+      "narasiDari": "[friendly] Pilih level dan handlernya, lalu klik Simpan dan Approve. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 402.88,
+      "selesai": 405.13,
+      "teks": "Kalau tidak dikenal, klik Tolak.",
+      "sorot": "Tolak",
+      "narasiDari": "[friendly] Kalau tidak dikenal, klik Tolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 405.48,
+      "selesai": 408.16,
+      "teks": "Ada juga yang pernah pesan tanpa akun.",
+      "narasiDari": "[friendly] Ada juga yang pernah pesan tanpa akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 408.51,
+      "selesai": 411.47,
+      "teks": "Tandanya tulisan Pembeli umum, tanpa akun.",
+      "narasiDari": "[friendly] Tandanya tulisan Pembeli umum, tanpa akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 411.82,
+      "selesai": 416.04,
+      "teks": "Nomornya sudah tercatat, jadi jangan pakai Tambah Pelanggan.",
+      "sorot": "Tambah Pelanggan",
+      "narasiDari": "[friendly] Nomornya sudah tercatat, jadi jangan pakai Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 416.39,
+      "selesai": 420.34,
+      "teks": "Klik Edit, isi password awalnya, lalu klik Buatkan Akun.",
+      "sorot": "Buatkan Akun",
+      "narasiDari": "[friendly] Klik Edit, isi password awalnya, lalu klik Buatkan Akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 420.69,
+      "selesai": 422.8,
+      "teks": "Riwayat pesanannya tetap utuh.",
+      "narasiDari": "[friendly] Riwayat pesanannya tetap utuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 423.15,
+      "selesai": 427.37,
+      "teks": "Ada pelanggan yang bermasalah? Klik Nonaktifkan di kartunya.",
+      "sorot": "Nonaktifkan",
+      "narasiDari": "[friendly] Ada pelanggan yang bermasalah? Klik Nonaktifkan di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 427.72,
+      "selesai": 431.32,
+      "teks": "Datanya tidak hilang, hanya pindah ke tab Nonaktif.",
+      "sorot": "Nonaktif",
+      "narasiDari": "[friendly] Datanya tidak hilang, hanya pindah ke tab Nonaktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 431.67,
+      "selesai": 434.55,
+      "teks": "Kalau sudah beres, klik Aktifkan Kembali.",
+      "sorot": "Aktifkan Kembali",
+      "narasiDari": "[friendly] Kalau sudah beres, klik Aktifkan Kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 434.9,
+      "selesai": 436.6,
+      "teks": "Kita ulang sebentar, ya.",
+      "narasiDari": "[friendly] Kita ulang sebentar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 436.95,
+      "selesai": 440.4,
+      "teks": "Pelanggan baru dari chat, pakai Tambah Pelanggan.",
+      "sorot": "Tambah Pelanggan",
+      "narasiDari": "[friendly] Pelanggan baru dari chat, pakai Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 440.75,
+      "selesai": 444.35,
+      "teks": "Data dan level diubah lewat Edit, lalu klik Simpan.",
+      "sorot": "Edit",
+      "narasiDari": "[friendly] Data dan level diubah lewat Edit, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 444.7,
+      "selesai": 448.15,
+      "teks": "Admin Handler langsung tersimpan setelah dipilih.",
+      "sorot": "Admin Handler",
+      "narasiDari": "[friendly] Admin Handler langsung tersimpan setelah dipilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 448.5,
+      "selesai": 452.79,
+      "teks": "Sekarang coba daftarkan satu pelanggan Anda. Selamat bekerja!",
+      "narasiDari": "[warmly] Sekarang coba daftarkan satu pelanggan Anda. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    }
+  ],
+  "ringkasan": [
+    "Pelanggan dari chat: Tambah Pelanggan",
+    "Kirim nomor WA dan passwordnya",
+    "Ubah level lewat Edit, lalu klik Simpan",
+    "Admin Handler memegang pelanggannya",
+    "Banyak pelanggan sekaligus: Aksi Masal"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Pelanggan baru dari chat WA? Ini cara mendaftarkannya, mengubah levelnya, dan membagi pelanggan ke tiap admin.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
