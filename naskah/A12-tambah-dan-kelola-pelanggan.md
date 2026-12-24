@@ -1,6 +1,7 @@
 # A12 · Tambah dan kelola pelanggan (serial tutorial admin)
 
-- **Status:** naskah versi 1 (121 kalimat, 13 langkah) DISETUJUI pemilik 24 Des 2026, 17.52 WIB. Suara Laras selesai (7:00, flow ElevenLabs R8yxWOvomlwSrSgr1jwC dan T9HRFOK07TAaSjmudD5L), menunggu ACC pemilik. Rekaman belum dibuat.
+- **Status:** naskah versi 1 (121 kalimat, 13 langkah) DISETUJUI pemilik 24 Des 2026, 17.52 WIB. Suara Laras selesai (7:00, flow ElevenLabs R8yxWOvomlwSrSgr1jwC dan T9HRFOK07TAaSjmudD5L), DISETUJUI 19.22 WIB. Rekaman selesai 24 Des 2026.
+- **Bagian yang tiruan di rekaman** (sebutkan ke pemilik): chat WA, halaman bayar dengan tombol WhatsApp, label barcode, daftar pilihan level dan handler. Daftar pelanggan selain Maya Safitri, tab Pending/Nonaktif, dan jawaban Aksi Masal memakai data contoh di perekam (`scripts/rekam/A12-data.cjs`), tidak menyentuh data toko. Email dan nomor WA admin Siska hanya diganti di tampilan.
 - **Data:** `naskah/tutorial/A12-tambah-dan-kelola-pelanggan.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16.
 - **Permintaan pemilik 24 Des 2026:** cara menambahkan pelanggan baru, edit pelanggan, ubah level, ubah handler, dan apa fungsi admin handler.
