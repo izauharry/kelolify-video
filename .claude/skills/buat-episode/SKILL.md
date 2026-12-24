@@ -296,6 +296,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   langkah di `scripts/rekam/<kode>-langkah.cjs`, lalu `susun-reel.py` menatanya ke waktu kata di suara jadi. Klik dan sorot disebut dengan kata yang
   diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
   Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
+- `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
   MutationObserver: disapu berkala, lalu tiap potret dibaca OCR. Awal langkah harus sama dengan akhir langkah sebelumnya (saklar dan isian yang sudah diubah).
