@@ -130,12 +130,15 @@ if (id >= "12") {
   }
 }
 
-// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): lebar hurufnya diukur, bukan jumlahnya (A11, 24 Des 2026:
-// "Tagihan Tanpa ACC dan Mode Tagihan" 34 huruf tetapi terpotong). 17,53 em masih muat, 18,31 em terpotong.
+// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): lebar hurufnya diukur, bukan jumlahnya (A05 dan A11, 24 Des 2026:
+// "Tagihan Tanpa ACC dan Mode Tagihan" 34 huruf tetapi terpotong). 17,53 em masih muat, 18,31 em terpotong. Tanpa Python + Pillow
+// lebarnya ditaksir dari jenis hurufnya.
 if (id >= "13") {
+  const taksir = (s) => [...s].reduce((n, c) => n + (/[ iljtfr.,:'I]/.test(c) ? 0.5 : /[mwMW]/.test(c) ? 1.4 : 1), 0);
   const ukur = "import sys,json;from PIL import ImageFont;f=ImageFont.truetype('public/font/PlusJakartaSans-variable.ttf',100);f.set_variation_by_axes([800]);print(json.dumps([f.getlength(x)/100 for x in json.loads(sys.argv[1])]))";
-  const lebar = JSON.parse(execFileSync(process.platform === "win32" ? "python" : "python3", ["-c", ukur, JSON.stringify(nas.langkah.map((l) => l.judul))]).toString());
-  nas.langkah.forEach((l, i) => { if (lebar[i] > 17.6) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": lebar ${lebar[i].toFixed(1)} em, terpotong di bar langkah (maks 17,6)`); });
+  let lebar = null;
+  try { lebar = JSON.parse(execFileSync(process.platform === "win32" ? "python" : "python3", ["-c", ukur, JSON.stringify(nas.langkah.map((l) => l.judul))], { stdio: ["ignore", "pipe", "ignore"] }).toString()); } catch { /* ditaksir */ }
+  nas.langkah.forEach((l, i) => { if (lebar ? lebar[i] > 17.6 : taksir(l.judul) > 28 || l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar${lebar ? ` (${lebar[i].toFixed(1)} em, maks 17,6)` : ""}, terpotong jadi "…" di bar langkah`); });
 }
 
 // 2d. Episode beranalogi (A03, pemilik 24 Des 2026: "Layar kelolify ya tunjukkan juga caranya"; SOP 7c): tiap langkah = analogi dulu, lalu
