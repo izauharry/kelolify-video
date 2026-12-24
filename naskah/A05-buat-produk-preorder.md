@@ -1,6 +1,6 @@
 # A05 · Buat produk PreOrder (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. versi 2: 140 kalimat, 16 langkah, perkiraan 11 menit (versi 1 dinilai kurang lengkap soal variasi, harga jual, diskon, dan HPP). Suara, rekaman, dan render belum dibuat.
+- **Status:** draf, menunggu persetujuan pemilik. versi 2: 143 kalimat, 16 langkah, perkiraan 11 menit (versi 1 dinilai kurang lengkap soal variasi, harga jual, diskon, dan HPP). Suara, rekaman, dan render belum dibuat.
 - **Data:** `naskah/tutorial/A05-buat-produk-preorder.json`. Lanjutan A04 (produk ready stock, form lengkap); yang sama cukup disebut singkat.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
 - **Susunan (putusan pemilik 24 Des 2026):** A04 ready stock, A05 PreOrder, A06 pengaturan toko.
