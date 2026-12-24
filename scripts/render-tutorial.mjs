@@ -3,6 +3,7 @@
  *
  *   node scripts/render-tutorial.mjs            # semua episode berstatus "disetujui"
  *   node scripts/render-tutorial.mjs 00-contoh  # satu episode, apa pun statusnya
+ *   node scripts/render-tutorial.mjs 00-contoh --tanpa-video   # videonya sudah ada (render-potongan.mjs): hanya QA, sampul, dan caption
  *
  * Per episode, di out/tutorial/<id>/:
  *   <id>.mp4               SATU versi saja, selalu dengan narasi (pemilik 18 Des 2026: jangan render
@@ -17,6 +18,7 @@ import { execFileSync } from "node:child_process";
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
 const pilih = process.argv[2];
+const tanpaVideo = process.argv.includes("--tanpa-video");
 const semua = readdirSync("naskah/tutorial")
   .filter((f) => /^A?\d{2}-.+\.json$/.test(f))
   .map((f) => JSON.parse(readFileSync(`naskah/tutorial/${f}`, "utf8")));
@@ -47,9 +49,11 @@ const captionUnggahan = (ep) =>
 for (const ep of daftar) {
   const folder = `out/${ep.seri === "admin" ? "tutorial-admin" : "tutorial"}/${ep.id}`;
   mkdirSync(folder, { recursive: true });
-  jalankan("node", ["scripts/cek-naskah.mjs", `naskah/tutorial/${ep.id}.json`, "--rekaman"]);
-  // Gerbang SOP (pemilik 18 Des 2026): GAGAL = berhenti, jangan render.
-  jalankan("node", ["scripts/cek-sop.mjs", ep.id]);
+  if (!tanpaVideo) {
+    jalankan("node", ["scripts/cek-naskah.mjs", `naskah/tutorial/${ep.id}.json`, "--rekaman"]);
+    // Gerbang SOP (pemilik 18 Des 2026): GAGAL = berhenti, jangan render.
+    jalankan("node", ["scripts/cek-sop.mjs", ep.id]);
+  }
   const adaNarasi = ep.kalimat.some((k) => k.narasi);
   if (!adaNarasi) {
     console.error(`${ep.id}: narasi belum ada. Tutorial selalu dirender DENGAN narasi (pemilik 18 Des 2026); buat narasi + ACC dulu.`);
@@ -57,7 +61,7 @@ for (const ep of daftar) {
   }
   const versi = [[`Tutorial-${ep.id}`, ep.id]];
   for (const [komposisi, nama] of versi) {
-    jalankan("npx", ["remotion", "render", komposisi, `${folder}/${nama}.mp4`, "--log=error"]);
+    if (!tanpaVideo) jalankan("npx", ["remotion", "render", komposisi, `${folder}/${nama}.mp4`, "--log=error"]);
     jalankan("node", ["scripts/qa-visual.mjs", `${folder}/${nama}.mp4`, "--jenis=tutorial", "--setiap=6"]);
     rmSync(`${folder}/qa-${nama}`, { recursive: true, force: true });
     // Windows kadang menolak memindah folder yang baru ditulis (EPERM, ep13): salin saja.
