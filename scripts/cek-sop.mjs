@@ -138,6 +138,9 @@ if (id >= "13") {
   const ukur = "import sys,json;from PIL import ImageFont;f=ImageFont.truetype('public/font/PlusJakartaSans-variable.ttf',100);f.set_variation_by_axes([800]);print(json.dumps([f.getlength(x)/100 for x in json.loads(sys.argv[1])]))";
   let lebar = null;
   try { lebar = JSON.parse(execFileSync(process.platform === "win32" ? "python" : "python3", ["-c", ukur, JSON.stringify(nas.langkah.map((l) => l.judul))], { stdio: ["ignore", "pipe", "ignore"] }).toString()); } catch { /* ditaksir */ }
+  // A20 (25 Des 2026): sorotan 22 huruf tidak bisa membungkus, jadi judulnya terpotong di tepi kanan.
+  if ((nas.sorotJudul ?? "").length > 18) GAGAL(`sorotJudul "${nas.sorotJudul}" ${nas.sorotJudul.length} huruf (maks 18): terpotong di tepi kanan kartu judul dan sampul`);
+  if (nas.sorotJudul && !nas.judul.includes(nas.sorotJudul)) GAGAL(`sorotJudul "${nas.sorotJudul}" tidak ada di judul`);
   nas.langkah.forEach((l, i) => { if (lebar ? lebar[i] > 17.6 : taksir(l.judul) > 28 || l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar${lebar ? ` (${lebar[i].toFixed(1)} em, maks 17,6)` : ""}, terpotong jadi "…" di bar langkah`); });
 }
 
