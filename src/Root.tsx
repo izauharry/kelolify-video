@@ -2,6 +2,8 @@ import { Composition, Still } from "remotion";
 import { FPS, FPS_TUTORIAL, LEBAR, TINGGI } from "./brand";
 import { DURASI_OUTRO, OutroMandiri } from "./komponen";
 import { CekTransfer, DURASI_CEK_TRANSFER } from "./video/CekTransfer";
+import { AnalogiAlurOrder } from "./video/tutorial/AnalogiAlurOrder";
+import { TOTAL as LAMA_ANALOGI } from "./video/tutorial/analogi/daftar";
 import { EPISODE } from "./video/tutorial/daftar";
 import { durasiEpisode } from "./video/tutorial/episode";
 import { EpisodeTutorial, metadataEpisode } from "./video/tutorial/EpisodeTutorial";
@@ -55,5 +57,14 @@ export const RemotionRoot: React.FC = () => (
       />,
       <Still key={`s-${ep.id}`} id={`Sampul-${ep.id}`} component={SampulTutorial} width={LEBAR} height={TINGGI} defaultProps={{ episode: ep }} />,
     ])}
+    {/* Bagian analogi untuk episode A03, belum jadi episode: naskah dan suaranya menunggu alurnya disetujui pemilik. */}
+    <Composition
+      id="A03-analogi"
+      component={AnalogiAlurOrder}
+      durationInFrames={Math.round(LAMA_ANALOGI * FPS_TUTORIAL)}
+      fps={FPS_TUTORIAL}
+      width={LEBAR}
+      height={TINGGI}
+    />
   </>
 );
