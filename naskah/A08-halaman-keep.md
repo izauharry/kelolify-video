@@ -1,6 +1,8 @@
 # A08 · Kelola pesanan di halaman Keep (serial tutorial admin)
 
-- **Status:** naskah disetujui pemilik 24 Des 2026 17.52 WIB (159 kalimat, 15 langkah, ±11 menit 40 detik). Data contoh sudah ada. Suara Laras sudah dibuat (11 menit 22 detik), menunggu ACC pemilik; rekaman dan render belum dibuat.
+- **Status:** naskah disetujui pemilik 24 Des 2026 17.52 WIB (159 kalimat, 15 langkah, ±11 menit 40 detik). Data contoh sudah ada. Suara Laras (11 menit 23 detik) disetujui 19.23 WIB. Rekaman 15 langkah selesai; pratinjau menunggu persetujuan, render penuh sesudahnya.
+- **Kalimat yang diganti sesudah suara disetujui:** 36 ("lalu klik Tambahkan ke Pesanan", mengikuti nama tombol di layar).
+- **Digambar di layar, bukan data tersimpan:** label yang tidak ada di data contoh (2/3 Lunas, DP Belum Lunas, DP Belum Ditagih, Ditagih di Tagihan Barang, Gagal Produksi, Batal, PO Ditutup), catatan Keep hangus, dan chat WhatsApp. Bentuk dan teksnya disalin dari kode aplikasi.
 - **Data:** `naskah/tutorial/A08-halaman-keep.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda.
 - **Permintaan pemilik 24 Des 2026 17.21 WIB:** halaman Keep jadi episode 8, urutan mengikuti menu yang dikenalkan di A01, Pengaturan Website belakangan.

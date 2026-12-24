@@ -343,3 +343,6 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   Berlaku juga untuk episode lanjutan yang form-nya sama (A05, pemilik 24 Des 2026): jangan dipotong dengan alasan "sudah di episode sebelumnya".
 - **Fitur penghemat waktu dibuka dari masalahnya** (pemilik 24 Des 2026, A05 harga menyusul): ceritakan dulu kerepotan admin (puluhan PO sehari, harga
   diisi satu per satu), lalu solusinya, lalu tunjukkan caranya sampai tuntas di menu lain bila perlu (Closed PO, Submit ke Produksi, Atur Harga).
+- **Pelajaran A08** (24 Des 2026): nama tombol bisa berubah menurut data ("Buat Pesanan" jadi "Tambahkan ke Pesanan" kalau barangnya sudah ada di Keep):
+  coba alurnya dengan data contoh yang sama persis sebelum suara dibuat. Potret layar yang nanti berubah (Batas keep, lembar Filter, lembar Cancel) disimpan dulu
+  sebagai titipan sebelum langkah pertama yang mengubah data. Kotak pada label ber-ikon diukur dari labelnya, bukan teksnya, supaya ikonnya tidak terpotong.
