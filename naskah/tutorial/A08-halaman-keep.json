@@ -1,0 +1,1053 @@
+{
+  "id": "A08-halaman-keep",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan. klik = kalimat yang disertai klik atau isian di layar.",
+  "label": "Tutorial admin · Episode 8",
+  "judul": "Kelola pesanan di halaman Keep",
+  "sorotJudul": "halaman Keep",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A08-halaman-keep",
+  "potong": {
+    "mulai": 0,
+    "selesai": 698.08
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenalan dengan menu Keep",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Kartu Keep: baca angkanya",
+      "mulai": 31.23
+    },
+    {
+      "nomor": 3,
+      "judul": "Cari dan Filter di Keep",
+      "mulai": 76.95
+    },
+    {
+      "nomor": 4,
+      "judul": "Pesanan dari chat masuk ke Keep",
+      "mulai": 139.33
+    },
+    {
+      "nomor": 5,
+      "judul": "Tombol di atas halaman Keep",
+      "mulai": 185.2
+    },
+    {
+      "nomor": 6,
+      "judul": "Sudah Ready dan Belum Ready",
+      "mulai": 208.56
+    },
+    {
+      "nomor": 7,
+      "judul": "Arti label barang di Keep",
+      "mulai": 255.57
+    },
+    {
+      "nomor": 8,
+      "judul": "Catatan dan Edit Variasi",
+      "mulai": 307.61
+    },
+    {
+      "nomor": 9,
+      "judul": "Ubah Pcs, harga, dan diskon",
+      "mulai": 336.93
+    },
+    {
+      "nomor": 10,
+      "judul": "Cancel Produk dari Keep",
+      "mulai": 415.38
+    },
+    {
+      "nomor": 11,
+      "judul": "Rekap Barang ke WhatsApp",
+      "mulai": 451.42
+    },
+    {
+      "nomor": 12,
+      "judul": "Buat Tagihan Saja",
+      "mulai": 476.9
+    },
+    {
+      "nomor": 13,
+      "judul": "Buat Tagihan + Kirim",
+      "mulai": 525.64
+    },
+    {
+      "nomor": 14,
+      "judul": "Request Kirim untuk yang lunas",
+      "mulai": 597.3
+    },
+    {
+      "nomor": 15,
+      "judul": "Batas keep dan cek harian",
+      "mulai": 644.06
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.4,
+      "selesai": 4.58,
+      "teks": "Halo! Pesanan pelanggan Anda masih dicatat di chat atau buku?"
+    },
+    {
+      "mulai": 4.93,
+      "selesai": 8.7,
+      "teks": "Yuk, kita kelola semuanya dari satu tempat, yaitu Keep.",
+      "sorot": "Keep"
+    },
+    {
+      "mulai": 9.05,
+      "selesai": 13.02,
+      "teks": "Keep itu ibarat kresek pesanan. Tiap pelanggan punya satu."
+    },
+    {
+      "mulai": 13.37,
+      "selesai": 17.89,
+      "teks": "Barang yang dipesan masuk ke sini, sampai dikirim atau dibatalkan."
+    },
+    {
+      "mulai": 18.24,
+      "selesai": 21.94,
+      "teks": "Di menu bawah, klik Keep & Kirim, lalu pilih tab Keep.",
+      "sorot": "Keep & Kirim",
+      "klik": true
+    },
+    {
+      "mulai": 22.29,
+      "selesai": 26.26,
+      "teks": "Orderan Saya hanya menampilkan pelanggan yang Anda pegang.",
+      "sorot": "Orderan Saya"
+    },
+    {
+      "mulai": 26.61,
+      "selesai": 30.58,
+      "teks": "Kalau mau lihat pelanggan semua admin, klik Semua Orderan.",
+      "sorot": "Semua Orderan",
+      "klik": true
+    },
+    {
+      "mulai": 31.23,
+      "selesai": 35.27,
+      "teks": "Satu kartu adalah satu pelanggan. Contohnya kartu Tika ini."
+    },
+    {
+      "mulai": 35.62,
+      "selesai": 40.14,
+      "teks": "Di sebelah namanya ada level pelanggan dan admin yang memegangnya."
+    },
+    {
+      "mulai": 40.49,
+      "selesai": 44.53,
+      "teks": "Sudah Ready 3 pcs, artinya 3 barang Tika sudah ada di toko.",
+      "sorot": "Sudah Ready"
+    },
+    {
+      "mulai": 44.88,
+      "selesai": 48.72,
+      "teks": "Belum Ready 2 pcs, artinya 2 barang lagi masih ditunggu.",
+      "sorot": "Belum Ready"
+    },
+    {
+      "mulai": 49.07,
+      "selesai": 53.59,
+      "teks": "Lunas dan Belum lunas menghitung pcs yang sudah dan belum dibayar.",
+      "sorot": "Lunas"
+    },
+    {
+      "mulai": 53.94,
+      "selesai": 57.91,
+      "teks": "Belum ditagihkan artinya barangnya belum masuk ke tagihan.",
+      "sorot": "Belum ditagihkan"
+    },
+    {
+      "mulai": 58.26,
+      "selesai": 62.51,
+      "teks": "Nominal belum lunas adalah sisa yang masih harus dibayar Tika.",
+      "sorot": "Nominal belum lunas"
+    },
+    {
+      "mulai": 62.86,
+      "selesai": 65.81,
+      "teks": "Angkanya sudah dipotong DP yang Tika bayar."
+    },
+    {
+      "mulai": 66.16,
+      "selesai": 70.95,
+      "teks": "Kalau tertulis harga menyusul, berarti harga barangnya belum Anda isi."
+    },
+    {
+      "mulai": 71.3,
+      "selesai": 76.3,
+      "teks": "Batas keep adalah sisa waktu sebelum barang ready stock dilepas otomatis.",
+      "sorot": "Batas keep"
+    },
+    {
+      "mulai": 76.95,
+      "selesai": 82.09,
+      "teks": "Pelanggannya sudah banyak? Ketik nama atau nomor HP-nya di kotak pencarian.",
+      "klik": true
+    },
+    {
+      "mulai": 82.44,
+      "selesai": 86.62,
+      "teks": "Kalau mau mencari berdasarkan kondisi barangnya, klik Filter.",
+      "sorot": "Filter",
+      "klik": true
+    },
+    {
+      "mulai": 86.97,
+      "selesai": 91.07,
+      "teks": "Di tiap pilihan sudah tertulis jumlah pelanggan dan pcs-nya."
+    },
+    {
+      "mulai": 91.42,
+      "selesai": 95.4,
+      "teks": "Lunas, belum dikirim artinya barangnya tinggal Anda kirim.",
+      "sorot": "Lunas, belum dikirim"
+    },
+    {
+      "mulai": 95.75,
+      "selesai": 100.95,
+      "teks": "Ready, belum lunas artinya barangnya ada, tapi pembayarannya masih ditunggu.",
+      "sorot": "Ready, belum lunas"
+    },
+    {
+      "mulai": 101.3,
+      "selesai": 105.34,
+      "teks": "Ready, belum ditagih artinya Anda belum membuat tagihannya.",
+      "sorot": "Ready, belum ditagih"
+    },
+    {
+      "mulai": 105.69,
+      "selesai": 110.63,
+      "teks": "Lunas, belum ready artinya sudah dibayar, tapi barangnya masih ditunggu.",
+      "sorot": "Lunas, belum ready"
+    },
+    {
+      "mulai": 110.98,
+      "selesai": 115.02,
+      "teks": "Belum ready, belum lunas isinya barang PO yang belum lunas.",
+      "sorot": "Belum ready, belum lunas"
+    },
+    {
+      "mulai": 115.37,
+      "selesai": 119.41,
+      "teks": "Hangus dalam 24 jam isinya keep yang waktunya hampir habis.",
+      "sorot": "Hangus dalam 24 jam"
+    },
+    {
+      "mulai": 119.76,
+      "selesai": 124.35,
+      "teks": "Misalnya, pilih Ready, belum ditagih. Daftarnya langsung tersaring.",
+      "sorot": "Ready, belum ditagih",
+      "klik": true
+    },
+    {
+      "mulai": 124.7,
+      "selesai": 129.01,
+      "teks": "Mau lihat semuanya lagi? Klik Filter, lalu pilih Semua pembeli.",
+      "sorot": "Semua pembeli",
+      "klik": true
+    },
+    {
+      "mulai": 129.36,
+      "selesai": 133.81,
+      "teks": "Di sebelahnya ada Riwayat, isinya barang yang baru masuk ke Keep.",
+      "sorot": "Riwayat",
+      "klik": true
+    },
+    {
+      "mulai": 134.16,
+      "selesai": 138.68,
+      "teks": "Dari sini kelihatan siapa yang menambahkan, barang apa, dan kapan."
+    },
+    {
+      "mulai": 139.33,
+      "selesai": 142.9,
+      "teks": "Tika chat, mau tambah satu Khimar Salma warna Black."
+    },
+    {
+      "mulai": 143.25,
+      "selesai": 146.12,
+      "teks": "Kembali ke daftar Keep, lalu klik Pesanan.",
+      "sorot": "Pesanan",
+      "klik": true
+    },
+    {
+      "mulai": 146.47,
+      "selesai": 149.62,
+      "teks": "Ketik nama atau nomor WA-nya, lalu pilih Tika.",
+      "klik": true
+    },
+    {
+      "mulai": 149.97,
+      "selesai": 154.56,
+      "teks": "Kalau namanya belum ada, tambahkan dulu lewat Akun, menu Pelanggan."
+    },
+    {
+      "mulai": 154.91,
+      "selesai": 157.65,
+      "teks": "Cari produknya, lalu pilih Khimar Salma.",
+      "klik": true
+    },
+    {
+      "mulai": 158.0,
+      "selesai": 161.08,
+      "teks": "Isi 1 di warna Black, lalu klik Buat Pesanan.",
+      "sorot": "Buat Pesanan",
+      "klik": true
+    },
+    {
+      "mulai": 161.43,
+      "selesai": 165.95,
+      "teks": "Barangnya langsung masuk ke Keep Tika, dan stoknya ikut berkurang."
+    },
+    {
+      "mulai": 166.3,
+      "selesai": 170.89,
+      "teks": "Kalau sudah di halaman Tika, bisa juga lewat tombol Produk di atas.",
+      "sorot": "Produk"
+    },
+    {
+      "mulai": 171.24,
+      "selesai": 175.35,
+      "teks": "Barangnya belum ada di website? Pakai Tambah Produk Non Web.",
+      "sorot": "Tambah Produk Non Web",
+      "klik": true
+    },
+    {
+      "mulai": 175.7,
+      "selesai": 180.22,
+      "teks": "Isi nama, harga, dan jumlahnya, lalu pilih Ready atau Belum Ready."
+    },
+    {
+      "mulai": 180.57,
+      "selesai": 184.55,
+      "teks": "Produk ini hanya masuk ke Keep, tidak tampil di toko Anda."
+    },
+    {
+      "mulai": 185.2,
+      "selesai": 188.21,
+      "teks": "Sekarang klik kartu Tika. Kita lihat isinya.",
+      "klik": true
+    },
+    {
+      "mulai": 188.56,
+      "selesai": 191.51,
+      "teks": "WA untuk langsung membuka chat dengan Tika.",
+      "sorot": "WA"
+    },
+    {
+      "mulai": 191.86,
+      "selesai": 194.66,
+      "teks": "Tagihan untuk melihat semua tagihan Tika.",
+      "sorot": "Tagihan"
+    },
+    {
+      "mulai": 195.01,
+      "selesai": 198.51,
+      "teks": "Saldo untuk melihat uang titipan Tika di toko Anda.",
+      "sorot": "Saldo"
+    },
+    {
+      "mulai": 198.86,
+      "selesai": 203.51,
+      "teks": "Ada juga Login Ke Akun Pelanggan, untuk melihat toko dari akun Tika.",
+      "sorot": "Login Ke Akun Pelanggan"
+    },
+    {
+      "mulai": 203.86,
+      "selesai": 207.91,
+      "teks": "Pakai seperlunya, karena setiap kali dipakai akan tercatat."
+    },
+    {
+      "mulai": 208.56,
+      "selesai": 212.12,
+      "teks": "Barang Tika dibagi dua, Belum Ready dan Sudah Ready.",
+      "sorot": "Belum Ready"
+    },
+    {
+      "mulai": 212.47,
+      "selesai": 217.26,
+      "teks": "Sudah Ready isinya barang ready stock dan barang PO yang sudah datang.",
+      "sorot": "Sudah Ready",
+      "klik": true
+    },
+    {
+      "mulai": 217.61,
+      "selesai": 221.72,
+      "teks": "Tulisan Ready sejak menunjukkan tanggal barangnya mulai ada.",
+      "sorot": "Ready sejak"
+    },
+    {
+      "mulai": 222.07,
+      "selesai": 226.52,
+      "teks": "Kotak di atas merangkum jumlah barang dan total yang belum lunas."
+    },
+    {
+      "mulai": 226.87,
+      "selesai": 231.8,
+      "teks": "DP yang sudah dibayar langsung dipotong, jadi tidak perlu dihitung lagi."
+    },
+    {
+      "mulai": 232.15,
+      "selesai": 236.54,
+      "teks": "Sekarang klik Belum Ready. Isinya barang PO yang masih ditunggu.",
+      "sorot": "Belum Ready",
+      "klik": true
+    },
+    {
+      "mulai": 236.89,
+      "selesai": 241.07,
+      "teks": "Label di pojok kartunya menunjukkan PO itu sudah sampai mana."
+    },
+    {
+      "mulai": 241.42,
+      "selesai": 246.35,
+      "teks": "Open PO artinya PO masih buka. PO Ditutup artinya pesanan sudah dikunci.",
+      "sorot": "Open PO"
+    },
+    {
+      "mulai": 246.7,
+      "selesai": 249.78,
+      "teks": "Lalu Persiapan Produksi, dan Sedang Produksi.",
+      "sorot": "Sedang Produksi"
+    },
+    {
+      "mulai": 250.13,
+      "selesai": 254.92,
+      "teks": "Datang Bertahap artinya sebagian sudah datang, tapi bagian Tika belum.",
+      "sorot": "Datang Bertahap"
+    },
+    {
+      "mulai": 255.57,
+      "selesai": 259.48,
+      "teks": "Di bawah tiap barang ada label. Kita bahas satu per satu."
+    },
+    {
+      "mulai": 259.83,
+      "selesai": 262.91,
+      "teks": "Belum Lunas artinya barang itu belum dibayar.",
+      "sorot": "Belum Lunas"
+    },
+    {
+      "mulai": 263.26,
+      "selesai": 267.17,
+      "teks": "Kalau tertulis 2/3 Lunas, baru 2 dari 3 pcs yang dibayar."
+    },
+    {
+      "mulai": 267.52,
+      "selesai": 271.01,
+      "teks": "Lunas artinya semua pcs di baris itu sudah dibayar.",
+      "sorot": "Lunas"
+    },
+    {
+      "mulai": 271.36,
+      "selesai": 275.4,
+      "teks": "DP Lunas artinya uang mukanya sudah masuk, tinggal sisanya.",
+      "sorot": "DP Lunas"
+    },
+    {
+      "mulai": 275.75,
+      "selesai": 278.69,
+      "teks": "Klik labelnya untuk membuka tagihan DP-nya.",
+      "klik": true
+    },
+    {
+      "mulai": 279.04,
+      "selesai": 283.22,
+      "teks": "DP Belum Lunas artinya tagihan DP-nya masih menunggu dibayar.",
+      "sorot": "DP Belum Lunas"
+    },
+    {
+      "mulai": 283.57,
+      "selesai": 287.2,
+      "teks": "DP Belum Ditagih artinya tagihan DP-nya belum dibuat.",
+      "sorot": "DP Belum Ditagih"
+    },
+    {
+      "mulai": 287.55,
+      "selesai": 292.69,
+      "teks": "Ditagih di Tagihan Barang artinya DP-nya ikut dibayar di tagihan barangnya.",
+      "sorot": "Ditagih di Tagihan Barang"
+    },
+    {
+      "mulai": 293.04,
+      "selesai": 297.15,
+      "teks": "Gagal Produksi artinya barangnya tidak jadi dibuat supplier.",
+      "sorot": "Gagal Produksi"
+    },
+    {
+      "mulai": 297.5,
+      "selesai": 302.5,
+      "teks": "Kalau tertulis Batal, barang itu sudah dibatalkan dan tidak ikut ditagih.",
+      "sorot": "Batal"
+    },
+    {
+      "mulai": 302.85,
+      "selesai": 306.96,
+      "teks": "Kalau ada nomor tagihan, klik saja untuk membuka tagihannya.",
+      "klik": true
+    },
+    {
+      "mulai": 307.61,
+      "selesai": 310.62,
+      "teks": "Tika mau ganti Rok Laila dari ukuran M ke L."
+    },
+    {
+      "mulai": 310.97,
+      "selesai": 314.95,
+      "teks": "Selama barangnya belum masuk produksi, masih bisa diganti."
+    },
+    {
+      "mulai": 315.3,
+      "selesai": 317.9,
+      "teks": "Di kartu Rok Laila, klik Edit Variasi.",
+      "sorot": "Edit Variasi",
+      "klik": true
+    },
+    {
+      "mulai": 318.25,
+      "selesai": 321.88,
+      "teks": "Hapus ukuran M, tambahkan ukuran L, lalu klik Simpan.",
+      "klik": true
+    },
+    {
+      "mulai": 322.23,
+      "selesai": 326.61,
+      "teks": "Kalau tertulis Variasi terkunci, barangnya sudah masuk produksi.",
+      "sorot": "Variasi terkunci"
+    },
+    {
+      "mulai": 326.96,
+      "selesai": 331.35,
+      "teks": "Ada pesan khusus? Klik Catatan, misalnya tulis: titipan Bu Rani.",
+      "sorot": "Catatan",
+      "klik": true
+    },
+    {
+      "mulai": 331.7,
+      "selesai": 336.28,
+      "teks": "Klik Simpan Catatan. Catatannya langsung tampil di bawah barangnya.",
+      "sorot": "Simpan Catatan",
+      "klik": true
+    },
+    {
+      "mulai": 336.93,
+      "selesai": 341.25,
+      "teks": "Kembali ke Sudah Ready. Tika mau tambah satu Khimar Dusty lagi.",
+      "sorot": "Sudah Ready",
+      "klik": true
+    },
+    {
+      "mulai": 341.6,
+      "selesai": 344.41,
+      "teks": "Di baris Dusty, klik Ubah, lalu Ubah Pcs.",
+      "sorot": "Ubah Pcs",
+      "klik": true
+    },
+    {
+      "mulai": 344.76,
+      "selesai": 348.11,
+      "teks": "Naikkan dari 2 ke 3, dan baca dulu keterangannya.",
+      "klik": true
+    },
+    {
+      "mulai": 348.46,
+      "selesai": 352.98,
+      "teks": "Di situ tertulis stok berkurang 1 dan nilai pesanan naik Rp80.000."
+    },
+    {
+      "mulai": 353.33,
+      "selesai": 355.73,
+      "teks": "Kalau sudah pas, klik Simpan 3 pcs.",
+      "klik": true
+    },
+    {
+      "mulai": 356.08,
+      "selesai": 360.05,
+      "teks": "Karena ambil 3, Tika minta harga khusus. Klik Ubah Diskon.",
+      "sorot": "Ubah Diskon",
+      "klik": true
+    },
+    {
+      "mulai": 360.4,
+      "selesai": 364.86,
+      "teks": "Ada tiga cara. Persen, misalnya diisi 10, harganya jadi Rp72.000.",
+      "sorot": "Persen",
+      "klik": true
+    },
+    {
+      "mulai": 365.21,
+      "selesai": 369.52,
+      "teks": "Nominal Rp, misalnya dipotong Rp10.000, harganya jadi Rp70.000.",
+      "sorot": "Nominal Rp",
+      "klik": true
+    },
+    {
+      "mulai": 369.87,
+      "selesai": 374.46,
+      "teks": "Atau Harga akhir. Ketik saja 70.000, potongannya dihitung otomatis.",
+      "sorot": "Harga akhir",
+      "klik": true
+    },
+    {
+      "mulai": 374.81,
+      "selesai": 379.81,
+      "teks": "Hasilnya terlihat di kotak Yang Dibayar Pembeli. Lalu klik Simpan Diskon.",
+      "sorot": "Simpan Diskon",
+      "klik": true
+    },
+    {
+      "mulai": 380.16,
+      "selesai": 384.34,
+      "teks": "Sekarang di barisnya ada tanda bahwa diskonnya diatur manual."
+    },
+    {
+      "mulai": 384.69,
+      "selesai": 388.87,
+      "teks": "Mau dikembalikan? Buka lagi, lalu klik Pakai diskon otomatis.",
+      "sorot": "Pakai diskon otomatis"
+    },
+    {
+      "mulai": 389.22,
+      "selesai": 393.74,
+      "teks": "Kalau yang salah harga jualnya, bukan diskonnya, pakai Ubah Harga.",
+      "sorot": "Ubah Harga",
+      "klik": true
+    },
+    {
+      "mulai": 394.09,
+      "selesai": 398.06,
+      "teks": "Yang berubah hanya pesanan Tika. Harga di toko tetap sama."
+    },
+    {
+      "mulai": 398.41,
+      "selesai": 404.37,
+      "teks": "Pelanggan punya voucher? Pasang lewat Tambahkan Voucher, sebelum memberi diskon manual.",
+      "sorot": "Tambahkan Voucher"
+    },
+    {
+      "mulai": 404.72,
+      "selesai": 409.24,
+      "teks": "Tombol harga dan diskon hanya tampil untuk admin yang diberi izin."
+    },
+    {
+      "mulai": 409.59,
+      "selesai": 414.73,
+      "teks": "Setelah barangnya ditagih, ubah harganya lewat Edit Tagihan, bukan di sini.",
+      "sorot": "Edit Tagihan"
+    },
+    {
+      "mulai": 415.38,
+      "selesai": 418.94,
+      "teks": "Tika tidak jadi ambil yang Black. Centang barangnya.",
+      "klik": true
+    },
+    {
+      "mulai": 419.29,
+      "selesai": 422.99,
+      "teks": "Tombol pilihannya muncul di bawah. Klik Cancel Produk.",
+      "sorot": "Cancel Produk",
+      "klik": true
+    },
+    {
+      "mulai": 423.34,
+      "selesai": 427.51,
+      "teks": "Baca dulu bagian Yang akan terjadi, supaya tidak salah batal.",
+      "sorot": "Yang akan terjadi"
+    },
+    {
+      "mulai": 427.86,
+      "selesai": 432.11,
+      "teks": "Stok ready stock kembali ke toko sebanyak pcs yang dibatalkan."
+    },
+    {
+      "mulai": 432.46,
+      "selesai": 437.8,
+      "teks": "Kalau barang PO sudah datang, dialihkan dulu ke pelanggan yang masih menunggu."
+    },
+    {
+      "mulai": 438.15,
+      "selesai": 442.19,
+      "teks": "Kalau barangnya sudah dibayar, uangnya masuk ke saldo Tika."
+    },
+    {
+      "mulai": 442.54,
+      "selesai": 446.52,
+      "teks": "Pilih siapa yang minta batal. Di sini, Permintaan pembeli.",
+      "sorot": "Permintaan pembeli",
+      "klik": true
+    },
+    {
+      "mulai": 446.87,
+      "selesai": 450.77,
+      "teks": "Klik Ya, Cancel 1 Pcs. Tika otomatis dapat pemberitahuan.",
+      "sorot": "Ya, Cancel",
+      "klik": true
+    },
+    {
+      "mulai": 451.42,
+      "selesai": 455.74,
+      "teks": "Sebelum ditagih, kirim dulu rekapnya supaya Tika bisa mengecek."
+    },
+    {
+      "mulai": 456.09,
+      "selesai": 458.48,
+      "teks": "Klik Rekap Barang. Ada dua pilihan.",
+      "sorot": "Rekap Barang",
+      "klik": true
+    },
+    {
+      "mulai": 458.83,
+      "selesai": 463.01,
+      "teks": "Versi Detail berisi rincian tiap warna, ukuran, dan harganya.",
+      "sorot": "Versi Detail"
+    },
+    {
+      "mulai": 463.36,
+      "selesai": 466.72,
+      "teks": "Versi Ringkas cukup satu baris untuk tiap produk.",
+      "sorot": "Versi Ringkas"
+    },
+    {
+      "mulai": 467.07,
+      "selesai": 470.83,
+      "teks": "Pilih salah satu, dan pesannya sudah siap di chat Tika.",
+      "klik": true
+    },
+    {
+      "mulai": 471.18,
+      "selesai": 476.25,
+      "teks": "Mau rekap sebagian saja? Centang dulu barangnya, baru klik Rekap Terpilih.",
+      "sorot": "Rekap Terpilih",
+      "klik": true
+    },
+    {
+      "mulai": 476.9,
+      "selesai": 480.19,
+      "teks": "Rekapnya sudah cocok, sekarang waktunya menagih."
+    },
+    {
+      "mulai": 480.54,
+      "selesai": 483.76,
+      "teks": "Tika mau bayar 2 Khimar dulu. Centang barisnya.",
+      "klik": true
+    },
+    {
+      "mulai": 484.11,
+      "selesai": 488.15,
+      "teks": "Karena barangnya belum mau dikirim, klik Buat Tagihan Saja.",
+      "sorot": "Buat Tagihan Saja",
+      "klik": true
+    },
+    {
+      "mulai": 488.5,
+      "selesai": 492.06,
+      "teks": "Ubah Qty ditagihkan dari 3 jadi 2, lalu klik Lanjut.",
+      "sorot": "Qty ditagihkan",
+      "klik": true
+    },
+    {
+      "mulai": 492.41,
+      "selesai": 495.97,
+      "teks": "Cek lagi. Dua pcs kali Rp70.000, totalnya Rp140.000."
+    },
+    {
+      "mulai": 496.32,
+      "selesai": 500.85,
+      "teks": "Klik Terbitkan Tagihan, dan tagihannya langsung bisa dibayar Tika.",
+      "sorot": "Terbitkan Tagihan",
+      "klik": true
+    },
+    {
+      "mulai": 501.2,
+      "selesai": 504.96,
+      "teks": "Klik tombol WhatsApp untuk mengirim tagihannya ke Tika."
+    },
+    {
+      "mulai": 505.31,
+      "selesai": 510.11,
+      "teks": "Kembali ke Keep. Barangnya masih ada, sekarang sudah bernomor tagihan.",
+      "klik": true
+    },
+    {
+      "mulai": 510.46,
+      "selesai": 515.53,
+      "teks": "Labelnya berubah jadi Ditahan tagihan, lengkap dengan sisa tempo bayarnya.",
+      "sorot": "Ditahan tagihan"
+    },
+    {
+      "mulai": 515.88,
+      "selesai": 520.46,
+      "teks": "Artinya barangnya disimpan untuk Tika sampai batas waktu bayar itu."
+    },
+    {
+      "mulai": 520.81,
+      "selesai": 524.99,
+      "teks": "Sisa 1 pcs-nya belum ditagih, dan bisa Anda tagih belakangan."
+    },
+    {
+      "mulai": 525.64,
+      "selesai": 529.96,
+      "teks": "Oh, Tika berubah pikiran. Semua barangnya mau dikirim sekalian."
+    },
+    {
+      "mulai": 530.31,
+      "selesai": 533.25,
+      "teks": "Klik Semua, lalu klik Buat Tagihan + Kirim.",
+      "sorot": "Buat Tagihan + Kirim",
+      "klik": true
+    },
+    {
+      "mulai": 533.6,
+      "selesai": 537.85,
+      "teks": "Tagihan yang tadi ikut digabung, jadi Tika cukup bayar sekali."
+    },
+    {
+      "mulai": 538.2,
+      "selesai": 542.17,
+      "teks": "DP gamisnya Rp50.000 juga otomatis dipotong dari totalnya."
+    },
+    {
+      "mulai": 542.52,
+      "selesai": 544.99,
+      "teks": "Klik Lanjut, lalu isi pengirimannya.",
+      "sorot": "Lanjut",
+      "klik": true
+    },
+    {
+      "mulai": 545.34,
+      "selesai": 550.27,
+      "teks": "Pilih dari Alamat Tersimpan, atau klik Alamat Baru dan tempel dari chat.",
+      "sorot": "Alamat Tersimpan"
+    },
+    {
+      "mulai": 550.62,
+      "selesai": 554.11,
+      "teks": "Cek kecamatannya, karena ongkir dihitung dari situ."
+    },
+    {
+      "mulai": 554.46,
+      "selesai": 558.85,
+      "teks": "Kalau dikirim atas nama toko Tika, pilih Kirim sebagai dropship.",
+      "sorot": "Kirim sebagai dropship"
+    },
+    {
+      "mulai": 559.2,
+      "selesai": 562.62,
+      "teks": "Pilih ekspedisinya, dan ongkirnya langsung muncul.",
+      "klik": true
+    },
+    {
+      "mulai": 562.97,
+      "selesai": 566.74,
+      "teks": "Kalau barangnya diambil sendiri, pilih Ambil di Tempat.",
+      "sorot": "Ambil di Tempat"
+    },
+    {
+      "mulai": 567.09,
+      "selesai": 570.85,
+      "teks": "Kalau Tika sudah pesan kurir, pilih Punya Resi Sendiri.",
+      "sorot": "Punya Resi Sendiri"
+    },
+    {
+      "mulai": 571.2,
+      "selesai": 575.18,
+      "teks": "Di bawah ada pilihan Kirim sekarang, tanpa menunggu lunas.",
+      "sorot": "Kirim sekarang, tanpa menunggu lunas"
+    },
+    {
+      "mulai": 575.53,
+      "selesai": 580.05,
+      "teks": "Centang hanya kalau Anda memang mengizinkan Tika bayar belakangan."
+    },
+    {
+      "mulai": 580.4,
+      "selesai": 584.17,
+      "teks": "Kali ini kita lewati. Klik Lanjut, lalu cek rinciannya.",
+      "sorot": "Lanjut",
+      "klik": true
+    },
+    {
+      "mulai": 584.52,
+      "selesai": 587.94,
+      "teks": "Kalau sudah benar, klik Terbitkan Tagihan + Kirim.",
+      "sorot": "Terbitkan Tagihan + Kirim",
+      "klik": true
+    },
+    {
+      "mulai": 588.29,
+      "selesai": 591.51,
+      "teks": "Di Keep muncul label Kirim otomatis saat lunas.",
+      "sorot": "Kirim otomatis saat lunas"
+    },
+    {
+      "mulai": 591.86,
+      "selesai": 596.65,
+      "teks": "Jadi setelah Tika melunasi, paketnya langsung masuk ke tab Pengiriman.",
+      "sorot": "Pengiriman"
+    },
+    {
+      "mulai": 597.3,
+      "selesai": 601.0,
+      "teks": "Kalau barangnya sudah lunas, tidak perlu ditagih lagi."
+    },
+    {
+      "mulai": 601.35,
+      "selesai": 605.26,
+      "teks": "Contohnya Nisa. Barangnya sudah dibayar, tinggal dikirim."
+    },
+    {
+      "mulai": 605.61,
+      "selesai": 609.72,
+      "teks": "Klik kartu Nisa, centang barangnya, lalu klik Request Kirim.",
+      "sorot": "Request Kirim",
+      "klik": true
+    },
+    {
+      "mulai": 610.07,
+      "selesai": 613.9,
+      "teks": "Cek jumlahnya di Qty kirim. Boleh dikirim sebagian dulu.",
+      "sorot": "Qty kirim"
+    },
+    {
+      "mulai": 614.25,
+      "selesai": 617.27,
+      "teks": "Klik Lanjut, lalu pilih alamat dan kurirnya.",
+      "sorot": "Lanjut",
+      "klik": true
+    },
+    {
+      "mulai": 617.62,
+      "selesai": 619.94,
+      "teks": "Terakhir, klik Buat Request Kirim.",
+      "sorot": "Buat Request Kirim",
+      "klik": true
+    },
+    {
+      "mulai": 620.29,
+      "selesai": 624.13,
+      "teks": "Barangnya keluar dari Keep dan pindah ke tab Pengiriman.",
+      "sorot": "Pengiriman"
+    },
+    {
+      "mulai": 624.48,
+      "selesai": 629.27,
+      "teks": "Kalau sudah lunas tapi pelanggan mau nitip dulu, biarkan saja di Keep."
+    },
+    {
+      "mulai": 629.62,
+      "selesai": 633.19,
+      "teks": "Jadi, ada tiga tombol, tergantung kondisi barangnya."
+    },
+    {
+      "mulai": 633.54,
+      "selesai": 636.41,
+      "teks": "Mau dibayar dulu, pilih Buat Tagihan Saja.",
+      "sorot": "Buat Tagihan Saja"
+    },
+    {
+      "mulai": 636.76,
+      "selesai": 640.67,
+      "teks": "Mau dibayar sekalian dikirim, pilih Buat Tagihan + Kirim.",
+      "sorot": "Buat Tagihan + Kirim"
+    },
+    {
+      "mulai": 641.02,
+      "selesai": 643.41,
+      "teks": "Sudah lunas, tinggal Request Kirim.",
+      "sorot": "Request Kirim"
+    },
+    {
+      "mulai": 644.06,
+      "selesai": 647.97,
+      "teks": "Terakhir, Batas keep. Ini hanya untuk barang ready stock.",
+      "sorot": "Batas keep"
+    },
+    {
+      "mulai": 648.32,
+      "selesai": 653.59,
+      "teks": "Bawaannya 7 hari. Kalau belum dibayar, barangnya dilepas dan stoknya kembali."
+    },
+    {
+      "mulai": 653.94,
+      "selesai": 658.39,
+      "teks": "Barang yang sudah masuk tagihan mengikuti tempo bayar tagihannya."
+    },
+    {
+      "mulai": 658.74,
+      "selesai": 663.06,
+      "teks": "Barang yang sudah dilepas masih tercatat di bagian Keep hangus.",
+      "sorot": "Keep hangus"
+    },
+    {
+      "mulai": 663.41,
+      "selesai": 667.31,
+      "teks": "Barang PO tidak punya batas keep, jadi tidak akan hangus."
+    },
+    {
+      "mulai": 667.66,
+      "selesai": 671.16,
+      "teks": "Lama batasnya bisa Anda ubah di Pengaturan Website.",
+      "sorot": "Pengaturan Website"
+    },
+    {
+      "mulai": 671.51,
+      "selesai": 674.73,
+      "teks": "Supaya rapi, cek Keep setiap hari lewat Filter.",
+      "sorot": "Filter",
+      "klik": true
+    },
+    {
+      "mulai": 675.08,
+      "selesai": 679.94,
+      "teks": "Mulai dari Hangus dalam 24 jam. Hubungi pelanggannya sebelum terlambat.",
+      "sorot": "Hangus dalam 24 jam"
+    },
+    {
+      "mulai": 680.29,
+      "selesai": 683.92,
+      "teks": "Lanjut ke Ready, belum ditagih, lalu buat tagihannya.",
+      "sorot": "Ready, belum ditagih"
+    },
+    {
+      "mulai": 684.27,
+      "selesai": 688.38,
+      "teks": "Terakhir Lunas, belum dikirim, supaya paketnya segera jalan.",
+      "sorot": "Lunas, belum dikirim"
+    },
+    {
+      "mulai": 688.73,
+      "selesai": 692.63,
+      "teks": "Nah, pesanan pelanggan Anda sekarang rapi di satu tempat."
+    },
+    {
+      "mulai": 692.98,
+      "selesai": 697.43,
+      "teks": "Soal tagihannya, kita bahas di video berikutnya. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Satu kartu Keep = satu pelanggan",
+    "Filter menunjukkan yang perlu dikerjakan dulu",
+    "Bayar dulu: Buat Tagihan Saja",
+    "Bayar sekalian kirim: Buat Tagihan + Kirim",
+    "Sudah lunas: Request Kirim"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Pesanan pelanggan tersebar di chat? Kelola semuanya dari halaman Keep, dari cek barang, tagih, sampai minta kirim.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
