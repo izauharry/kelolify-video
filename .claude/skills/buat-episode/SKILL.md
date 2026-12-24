@@ -277,4 +277,5 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Episode mengisi form harus lengkap pilihannya** (pemilik 24 Des 2026, A04: "apa sudah lengkap skenario diskon HPP harga jualnya dsb?"):
   daftar dulu semua pilihan di tiap tab dari kode dan layar, lalu tiap pilihan disebut kapan dipakai. Yang menghitung uang (harga beda per varian, harga
   tambahan, diskon persen/rupiah, modal) wajib punya contoh angka dan hasilnya, dan hasilnya dibaca dari form sungguhan, bukan dihitung sendiri.
+  Foto per variasi (Gambar per opsi) punya langkah sendiri, dan hasilnya diperlihatkan di halaman toko (pemilik 24 Des 2026).
   Pilihan yang sengaja dilewati ditulis di "Tidak dibahas". Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).

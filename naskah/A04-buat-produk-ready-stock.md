@@ -1,12 +1,14 @@
 # A04 · Buat produk ready stock (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. Versi 2: 154 kalimat, 14 langkah, perkiraan 10,5 menit. Suara, rekaman, dan render belum dibuat.
+- **Status:** draf, menunggu persetujuan pemilik. Versi 3: 164 kalimat, 15 langkah, perkiraan 11 menit. Suara, rekaman, dan render belum dibuat.
 - **Data:** `naskah/tutorial/A04-buat-produk-ready-stock.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16.
 - **Putusan pemilik 24 Des 2026:** Buat Produk dipecah dua: A04 ready stock, A05 PreOrder (utas terpisah). Pengaturan toko mundur ke A06.
 
 - **Revisi pemilik 24 Des 2026, 11.31 WIB:** "apa sudah lengkap skenario diskon HPP harga jualnya dsb? buat variasinya". Versi 2 menambah semua cara
   mengisi variasi, harga jual, harga tambahan, diskon, dan HPP dengan contoh angka.
+- **Revisi pemilik 24 Des 2026, 11.42 WIB:** "Tambahkan foto per variasi juga di bagian episode 4". Versi 3 punya langkah sendiri untuk foto tiap warna,
+  dan hasilnya diperlihatkan di halaman toko.
 
 ## Fakta yang dipegang naskah
 Dilihat 24 Des 2026 di contoh.kelolify.com/admin/products/new (layar HP, tidak ada yang disimpan) dan kode Kelolify
@@ -31,6 +33,8 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin/products/new (layar HP, tidak a
 - Margin dihitung dari harga umum. Diskon merek di Grup Pelanggan mengalahkan diskon produk.
 - Centang "Harga tambahan" berlaku untuk semua varian; melepasnya membuat semua tambahan jadi 0.
 - SKU dibuat otomatis saat disimpan. Semua stok kosong = produk masuk Arsip dan tampil sendiri begitu stok diisi.
+- Gambar per opsi: satu foto per opsi, ikut masuk slider halaman produk sesudah foto produk; klik opsi melompatkan slider ke fotonya. Opsi tanpa
+  foto boleh, slidernya tidak bergeser (`productGallery.ts`).
 - Foto maksimal 10, foto pertama Cover, tanda penggaris = Panduan Ukuran. Draf disimpan di perangkat, fotonya tidak ikut.
 - Sesudah disimpan muncul "Produk tersimpan pukul …" dan tombol Bagikan ke WhatsApp.
 
