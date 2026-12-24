@@ -1,0 +1,215 @@
+{
+ "01": {
+  "5": {
+   "w": 2.1
+  },
+  "tambah": [
+   {
+    "no": 11.1,
+    "jenis": "sorot",
+    "k": 10,
+    "w": "menampilkan",
+    "w2": -0.05,
+    "label": "pelanggan yang Anda pegang",
+    "kotak": {
+     "x": 13,
+     "y": 443.5,
+     "w": 364,
+     "h": 180
+    }
+   }
+  ]
+ },
+ "03": {
+  "11": {
+   "w2": -0.05
+  }
+ },
+ "05": {
+  "15": {
+   "w": "tadi"
+  },
+  "tambah": [
+   {
+    "no": 14.1,
+    "jenis": "sorot",
+    "k": 44,
+    "w": "Saldo",
+    "w2": -0.05,
+    "label": "top-up ditolak",
+    "kotak": {
+     "x": 12,
+     "y": 700,
+     "w": 366,
+     "h": 52
+    }
+   }
+  ]
+ },
+ "06": {
+  "9": {
+   "w": 1.85
+  },
+  "tambah": [
+   {
+    "no": 14.1,
+    "jenis": "sorot",
+    "k": 56,
+    "w": "bukti",
+    "w2": "dilampirkan",
+    "label": "Bukti transfer (wajib)",
+    "kotak": {
+     "x": 11,
+     "y": 558.35,
+     "w": 368,
+     "h": 26
+    }
+   }
+  ]
+ },
+ "07": {
+  "tambah": [
+   {
+    "no": 8.1,
+    "jenis": "sorot",
+    "k": 67,
+    "w": "atas",
+    "w2": "tombol",
+    "label": "Tagihan, Keep, Data",
+    "kotak": {
+     "x": 25,
+     "y": 446,
+     "w": 340,
+     "h": 44
+    }
+   }
+  ]
+ },
+ "08": {
+  "13": {
+   "w": 1.45
+  },
+  "14": {
+   "w": 2.75
+  }
+ },
+ "10": {
+  "tambah": [
+   {
+    "no": 8.1,
+    "jenis": "sorot",
+    "k": 86,
+    "w": "Saldo#1",
+    "w2": "sendiri",
+    "label": "Saldo Tari",
+    "kotak": {
+     "x": 13,
+     "y": 461,
+     "w": 364,
+     "h": 35
+    }
+   }
+  ]
+ },
+ "11": {
+  "tambah": [
+   {
+    "no": 2.1,
+    "jenis": "sorot",
+    "k": 89,
+    "w": "lalu",
+    "w2": "catat",
+    "label": "Penyesuaian",
+    "kotak": {
+     "x": 196,
+     "y": 590,
+     "w": 165,
+     "h": 50
+    }
+   }
+  ]
+ },
+ "12": {
+  "5": {
+   "w2": "cuma"
+  },
+  "7": {
+   "w": "Kurangi"
+  },
+  "9": {
+   "w": 0.5
+  },
+  "11": {
+   "k": 101,
+   "w": 3.95
+  },
+  "12": {
+   "w": "sama"
+  }
+ },
+ "13": {
+  "2": {
+   "w2": "untuk"
+  },
+  "3": {
+   "w": "pelanggan"
+  },
+  "5": {
+   "w2": "Saldo"
+  },
+  "7": {
+   "w": 2.1
+  },
+  "8": {
+   "w": "Refund"
+  },
+  "9": {
+   "w": "juga"
+  },
+  "10": {
+   "w": 0.95
+  },
+  "tambah": [
+   {
+    "no": 10.1,
+    "jenis": "sorot",
+    "k": 109,
+    "w": "supaya",
+    "w2": -0.05,
+    "label": "nomor paket",
+    "kotak": {
+     "x": 13,
+     "y": 518,
+     "w": 364,
+     "h": 68
+    }
+   }
+  ]
+ },
+ "14": {
+  "10": {
+   "w": 0.55
+  },
+  "11": {
+   "w": "Ditolak#2"
+  }
+ },
+ "15": {
+  "tambah": [
+   {
+    "no": 14.1,
+    "jenis": "sorot",
+    "k": 125,
+    "w": "rapi",
+    "w2": "uang",
+    "label": "saldo pelanggan",
+    "kotak": {
+     "x": 13,
+     "y": 443.5,
+     "w": 364,
+     "h": 180
+    }
+   }
+  ]
+ }
+}
