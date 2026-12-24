@@ -1,6 +1,6 @@
 # A15 · Atur admin dan izinnya (serial tutorial admin)
 
-- **Status:** naskah versi 1 (168 kalimat, 15 langkah, ±11 menit), menunggu persetujuan pemilik (24 Des 2026). Suara dan rekaman belum dibuat.
+- **Status:** naskah versi 1 (168 kalimat, 15 langkah) DISETUJUI pemilik 24 Des 2026 17.51 WIB. Suara Laras: 20 kalimat jadi, sisanya menunggu batas harian ElevenLabs.
 - **Data:** `naskah/tutorial/A15-manajemen-admin.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Manajemen Admin (`/admin/settings/admin-management`), empat tab, plus halaman Edit Akun.
 - **Batas dengan episode lain:** A12 menjelaskan fungsi admin handler dan mengubah handler satu pelanggan; A14 mengatur handler otomatis di Grup Pelanggan. Di sini hanya tab Assignment.
