@@ -10,7 +10,7 @@
  "rekaman": "rekaman/A05-buat-produk-preorder",
  "potong": {
   "mulai": 0,
-  "selesai": 796.29
+  "selesai": 797.649
  },
  "langkah": [
   {
@@ -1364,9 +1364,9 @@
   },
   {
    "mulai": 791.195,
-   "selesai": 795.485,
-   "teks": "Di video berikutnya, kita siapkan pengaturan tokonya. Selamat bekerja!",
-   "narasiDari": "[cheerfully] Di video berikutnya, kita siapkan pengaturan tokonya. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+   "selesai": 796.844,
+   "teks": "Di video berikutnya, kita buat produk lewat laptop, seperti mengisi Excel. Selamat bekerja!",
+   "narasiDari": "[cheerfully] Di video berikutnya, kita buat produk lewat laptop, seperti mengisi Excel. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
    "narasi": "suara/tutorial/A05-buat-produk-preorder/173.mp3"
   }
  ],
