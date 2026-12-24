@@ -1012,6 +1012,9 @@
     {
       "istilah": "Lihat aktivitas apa saja yang tercatat",
       "tempat": "admin, Manajemen Admin"
-    }
+    },
+    {"istilah": "Aksi Masal", "tempat": "admin, Pelanggan"},
+    {"istilah": "Tetapkan Admin Handler", "tempat": "admin, Pelanggan"},
+    {"istilah": "Terapkan", "tempat": "admin, Pelanggan"}
   ]
 }

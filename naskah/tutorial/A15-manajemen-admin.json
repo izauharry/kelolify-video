@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A15-manajemen-admin",
   "potong": {
     "mulai": 0,
-    "selesai": 677.02
+    "selesai": 679.29
   },
   "langkah": [
     {
@@ -65,28 +65,28 @@
     },
     {
       "nomor": 11,
-      "judul": "Assignment: bagi mitra ke admin",
+      "judul": "Bagi mitra ke admin",
       "mulai": 465.95
     },
     {
       "nomor": 12,
       "judul": "Edit Akun dan lupa password",
-      "mulai": 506.2
+      "mulai": 508.07
     },
     {
       "nomor": 13,
       "judul": "Nonaktifkan atau Hapus",
-      "mulai": 552.32
+      "mulai": 554.19
     },
     {
       "nomor": 14,
       "judul": "Log Aktivitas: siapa berbuat apa",
-      "mulai": 601.34
+      "mulai": 603.61
     },
     {
       "nomor": 15,
       "judul": "Kebiasaan yang bikin aman",
-      "mulai": 646.91
+      "mulai": 649.18
     }
   ],
   "kalimat": [
@@ -952,402 +952,407 @@
     },
     {
       "mulai": 465.95,
-      "selesai": 467.65,
-      "teks": "Lanjut ke tab Assignment.",
-      "sorot": "Assignment",
-      "narasiDari": "[cheerfully] Lanjut ke tab Assignment. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "selesai": 469.4,
+      "teks": "Sekarang kita bagi mitra ke admin yang melayaninya.",
+      "sorot": "mitra",
+      "narasiDari": "[cheerfully] Sekarang kita bagi mitra ke admin yang melayaninya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/115.mp3"
     },
     {
-      "mulai": 468.0,
-      "selesai": 471.31,
-      "teks": "Di sini Anda menentukan admin handler tiap mitra.",
-      "narasiDari": "[friendly] Di sini Anda menentukan admin handler tiap mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A15-manajemen-admin/116.mp3"
+      "mulai": 469.75,
+      "selesai": 473.6,
+      "teks": "Admin yang melayani satu pelanggan disebut admin handler.",
+      "narasiDari": "[friendly] Admin yang melayani satu pelanggan disebut admin handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/116.mp3",
+      "sorot": "admin handler"
     },
     {
-      "mulai": 471.66,
-      "selesai": 475.11,
-      "teks": "Admin handler adalah admin yang melayani mitra itu.",
-      "narasiDari": "[friendly] Admin handler adalah admin yang melayani mitra itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A15-manajemen-admin/117.mp3"
+      "mulai": 473.95,
+      "selesai": 477.8,
+      "teks": "Pesanan mitra itu masuk ke Orderan Saya di akun adminnya.",
+      "narasiDari": "[friendly] Pesanan mitra itu masuk ke Orderan Saya di akun adminnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/117.mp3",
+      "sorot": "Orderan Saya"
     },
     {
-      "mulai": 475.46,
-      "selesai": 478.84,
-      "teks": "Di bagian atas ada mitra yang belum punya handler.",
-      "narasiDari": "[friendly] Di bagian atas ada mitra yang belum punya handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A15-manajemen-admin/118.mp3"
+      "mulai": 478.15,
+      "selesai": 480.24,
+      "teks": "Klik Akun, lalu klik Pelanggan.",
+      "narasiDari": "[friendly] Klik Akun, lalu klik Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/118.mp3",
+      "sorot": "Pelanggan"
     },
     {
-      "mulai": 479.19,
-      "selesai": 482.43,
-      "teks": "Pilih adminnya, misalnya Rani, lalu klik Assign.",
-      "sorot": "Assign",
-      "narasiDari": "[friendly] Pilih adminnya, misalnya Rani, lalu klik Assign. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 480.59,
+      "selesai": 483.43,
+      "teks": "Cari mitranya, lalu klik Edit di kartunya.",
+      "sorot": "Edit",
+      "narasiDari": "[friendly] Cari mitranya, lalu klik Edit di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/119.mp3"
     },
     {
-      "mulai": 482.78,
-      "selesai": 485.96,
-      "teks": "Mitra itu pindah ke bagian Sudah punya handler.",
-      "narasiDari": "[friendly] Mitra itu pindah ke bagian Sudah punya handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A15-manajemen-admin/120.mp3"
+      "mulai": 483.78,
+      "selesai": 485.81,
+      "teks": "Geser ke bagian Admin Handler.",
+      "narasiDari": "[friendly] Geser ke bagian Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/120.mp3",
+      "sorot": "Admin Handler"
     },
     {
-      "mulai": 486.31,
-      "selesai": 489.75,
-      "teks": "Pesanannya juga masuk ke Orderan Saya di akun Rani.",
-      "sorot": "Orderan Saya",
-      "narasiDari": "[friendly] Pesanannya juga masuk ke Orderan Saya di akun Rani. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 486.16,
+      "selesai": 490.28,
+      "teks": "Pilih adminnya, misalnya Rani. Pilihannya langsung tersimpan.",
+      "sorot": "langsung tersimpan",
+      "narasiDari": "[friendly] Pilih adminnya, misalnya Rani. Pilihannya langsung tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/121.mp3"
     },
     {
-      "mulai": 490.1,
-      "selesai": 493.14,
-      "teks": "Mau dipindah ke admin lain? Klik Ganti Admin.",
-      "sorot": "Ganti Admin",
-      "narasiDari": "[friendly] Mau dipindah ke admin lain? Klik Ganti Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 490.63,
+      "selesai": 495.29,
+      "teks": "Mau memindahkan banyak mitra sekaligus? Kembali ke halaman Pelanggan.",
+      "sorot": "banyak mitra",
+      "narasiDari": "[friendly] Mau memindahkan banyak mitra sekaligus? Kembali ke halaman Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/122.mp3"
     },
     {
-      "mulai": 493.49,
-      "selesai": 496.06,
-      "teks": "Pilih admin barunya, lalu klik Simpan.",
-      "sorot": "Simpan",
-      "narasiDari": "[warmly] Pilih admin barunya, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 495.64,
+      "selesai": 499.83,
+      "teks": "Centang namanya, klik Aksi Masal, lalu Tetapkan Admin Handler.",
+      "sorot": "Aksi Masal",
+      "narasiDari": "[warmly] Centang namanya, klik Aksi Masal, lalu Tetapkan Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/123.mp3"
     },
     {
-      "mulai": 496.41,
-      "selesai": 500.67,
-      "teks": "Untuk satu pelanggan saja, bisa juga dari halaman pelanggannya.",
-      "narasiDari": "[friendly] Untuk satu pelanggan saja, bisa juga dari halaman pelanggannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A15-manajemen-admin/124.mp3"
+      "mulai": 500.18,
+      "selesai": 502.54,
+      "teks": "Pilih adminnya, lalu klik Terapkan.",
+      "narasiDari": "[friendly] Pilih adminnya, lalu klik Terapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/124.mp3",
+      "sorot": "Terapkan"
     },
     {
-      "mulai": 501.02,
-      "selesai": 505.55,
+      "mulai": 502.89,
+      "selesai": 507.42,
       "teks": "Kalau mau otomatis untuk pelanggan baru, aturnya di Grup Pelanggan.",
       "sorot": "Grup Pelanggan",
       "narasiDari": "[friendly] Kalau mau otomatis untuk pelanggan baru, aturnya di Grup Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/125.mp3"
     },
     {
-      "mulai": 506.2,
-      "selesai": 509.71,
+      "mulai": 508.07,
+      "selesai": 511.58,
       "teks": "Bagaimana kalau Rani ganti nomor atau lupa password?",
       "narasiDari": "[cheerfully] Bagaimana kalau Rani ganti nomor atau lupa password? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/126.mp3"
     },
     {
-      "mulai": 510.06,
-      "selesai": 513.64,
+      "mulai": 511.93,
+      "selesai": 515.51,
       "teks": "Buka Daftar Admin, lalu klik Edit Akun di kartu Rani.",
       "sorot": "Edit Akun",
       "narasiDari": "[friendly] Buka Daftar Admin, lalu klik Edit Akun di kartu Rani. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/127.mp3"
     },
     {
-      "mulai": 513.99,
-      "selesai": 517.91,
+      "mulai": 515.86,
+      "selesai": 519.78,
       "teks": "Nama, email, nomor WhatsApp, dan role bisa diubah di sini.",
       "narasiDari": "[friendly] Nama, email, nomor WhatsApp, dan role bisa diubah di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/128.mp3"
     },
     {
-      "mulai": 518.26,
-      "selesai": 520.62,
+      "mulai": 520.13,
+      "selesai": 522.49,
       "teks": "Pastikan nomor WhatsApp-nya terisi.",
       "narasiDari": "[friendly] Pastikan nomor WhatsApp-nya terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/129.mp3"
     },
     {
-      "mulai": 520.97,
-      "selesai": 525.03,
+      "mulai": 522.84,
+      "selesai": 526.9,
       "teks": "Tombol chat admin di tagihan pelanggannya membuka nomor ini.",
       "narasiDari": "[friendly] Tombol chat admin di tagihan pelanggannya membuka nomor ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/130.mp3"
     },
     {
-      "mulai": 525.38,
-      "selesai": 528.89,
+      "mulai": 527.25,
+      "selesai": 530.76,
       "teks": "Kalau kosong, chat-nya masuk ke nomor WhatsApp toko.",
       "narasiDari": "[friendly] Kalau kosong, chat-nya masuk ke nomor WhatsApp toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/131.mp3"
     },
     {
-      "mulai": 529.24,
-      "selesai": 532.28,
+      "mulai": 531.11,
+      "selesai": 534.15,
       "teks": "Untuk lupa password, geser ke Reset Password.",
       "sorot": "Reset Password",
       "narasiDari": "[warmly] Untuk lupa password, geser ke Reset Password. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/132.mp3"
     },
     {
-      "mulai": 532.63,
-      "selesai": 535.81,
+      "mulai": 534.5,
+      "selesai": 537.68,
       "teks": "Klik Buat otomatis, lalu klik Simpan Perubahan.",
       "sorot": "Buat otomatis",
       "narasiDari": "[friendly] Klik Buat otomatis, lalu klik Simpan Perubahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/133.mp3"
     },
     {
-      "mulai": 536.16,
-      "selesai": 539.81,
+      "mulai": 538.03,
+      "selesai": 541.68,
       "teks": "Password sementaranya muncul. Klik Kirim via WhatsApp.",
       "sorot": "Kirim via WhatsApp",
       "narasiDari": "[friendly] Password sementaranya muncul. Klik Kirim via WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/134.mp3"
     },
     {
-      "mulai": 540.16,
-      "selesai": 544.41,
+      "mulai": 542.03,
+      "selesai": 546.28,
       "teks": "Kirim sekarang, karena setelah ditutup tidak bisa dilihat lagi.",
       "narasiDari": "[friendly] Kirim sekarang, karena setelah ditutup tidak bisa dilihat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/135.mp3"
     },
     {
-      "mulai": 544.76,
-      "selesai": 547.8,
+      "mulai": 546.63,
+      "selesai": 549.67,
       "teks": "Rani otomatis keluar dari semua perangkatnya.",
       "narasiDari": "[friendly] Rani otomatis keluar dari semua perangkatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/136.mp3"
     },
     {
-      "mulai": 548.15,
-      "selesai": 551.67,
+      "mulai": 550.02,
+      "selesai": 553.54,
       "teks": "Waktu masuk lagi, dia diminta membuat password baru.",
       "narasiDari": "[friendly] Waktu masuk lagi, dia diminta membuat password baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/137.mp3"
     },
     {
-      "mulai": 552.32,
-      "selesai": 556.57,
+      "mulai": 554.19,
+      "selesai": 558.44,
       "teks": "Kalau ada karyawan yang berhenti, cabut aksesnya hari itu juga.",
       "narasiDari": "[cheerfully] Kalau ada karyawan yang berhenti, cabut aksesnya hari itu juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/138.mp3"
     },
     {
-      "mulai": 556.92,
-      "selesai": 560.57,
-      "teks": "Pindahkan dulu mitra yang dia layani lewat Assignment.",
-      "sorot": "Assignment",
-      "narasiDari": "[friendly] Pindahkan dulu mitra yang dia layani lewat Assignment. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 558.79,
+      "selesai": 562.84,
+      "teks": "Pindahkan dulu mitra yang dia layani dari halaman Pelanggan.",
+      "sorot": "Pindahkan",
+      "narasiDari": "[friendly] Pindahkan dulu mitra yang dia layani dari halaman Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/139.mp3"
     },
     {
-      "mulai": 560.92,
-      "selesai": 564.37,
+      "mulai": 563.19,
+      "selesai": 566.64,
       "teks": "Lalu buka Daftar Admin. Di kartunya ada dua tombol.",
       "sorot": "Daftar Admin",
       "narasiDari": "[friendly] Lalu buka Daftar Admin. Di kartunya ada dua tombol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/140.mp3"
     },
     {
-      "mulai": 564.72,
-      "selesai": 568.77,
+      "mulai": 566.99,
+      "selesai": 571.04,
       "teks": "Nonaktifkan mencabut akses adminnya, tapi akunnya tetap ada.",
       "sorot": "Nonaktifkan",
       "narasiDari": "[warmly] Nonaktifkan mencabut akses adminnya, tapi akunnya tetap ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/141.mp3"
     },
     {
-      "mulai": 569.12,
-      "selesai": 573.24,
+      "mulai": 571.39,
+      "selesai": 575.51,
       "teks": "Kalau dia kerja lagi, tambahkan lagi dengan kontak yang sama.",
       "narasiDari": "[friendly] Kalau dia kerja lagi, tambahkan lagi dengan kontak yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/142.mp3"
     },
     {
-      "mulai": 573.59,
-      "selesai": 577.65,
+      "mulai": 575.86,
+      "selesai": 579.92,
       "teks": "Izinnya mulai dari bawaan role, jadi atur ulang setelah itu.",
       "narasiDari": "[friendly] Izinnya mulai dari bawaan role, jadi atur ulang setelah itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/143.mp3"
     },
     {
-      "mulai": 578.0,
-      "selesai": 582.39,
+      "mulai": 580.27,
+      "selesai": 584.66,
       "teks": "Kalau Hapus, akunnya hilang permanen dan tidak bisa dikembalikan.",
       "sorot": "Hapus",
       "narasiDari": "[friendly] Kalau Hapus, akunnya hilang permanen dan tidak bisa dikembalikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/144.mp3"
     },
     {
-      "mulai": 582.74,
-      "selesai": 586.25,
+      "mulai": 585.01,
+      "selesai": 588.52,
       "teks": "Sebelum dihapus, akibatnya dijelaskan dulu di layar.",
       "narasiDari": "[friendly] Sebelum dihapus, akibatnya dijelaskan dulu di layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/145.mp3"
     },
     {
-      "mulai": 586.6,
-      "selesai": 590.25,
+      "mulai": 588.87,
+      "selesai": 592.52,
       "teks": "Data pesanan, tagihan, dan saldo pelanggan tetap aman.",
       "narasiDari": "[friendly] Data pesanan, tagihan, dan saldo pelanggan tetap aman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/146.mp3"
     },
     {
-      "mulai": 590.6,
-      "selesai": 594.79,
+      "mulai": 592.87,
+      "selesai": 597.06,
       "teks": "Akun yang juga terdaftar sebagai pelanggan tidak bisa dihapus.",
       "narasiDari": "[friendly] Akun yang juga terdaftar sebagai pelanggan tidak bisa dihapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/147.mp3"
     },
     {
-      "mulai": 595.14,
-      "selesai": 597.98,
+      "mulai": 597.41,
+      "selesai": 600.25,
       "teks": "Untuk akun seperti itu, pakai Nonaktifkan.",
       "sorot": "Nonaktifkan",
       "narasiDari": "[friendly] Untuk akun seperti itu, pakai Nonaktifkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/148.mp3"
     },
     {
-      "mulai": 598.33,
-      "selesai": 600.69,
+      "mulai": 600.6,
+      "selesai": 602.96,
       "teks": "Kalau ragu, pilih Nonaktifkan saja.",
       "sorot": "Nonaktifkan",
       "narasiDari": "[friendly] Kalau ragu, pilih Nonaktifkan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/149.mp3"
     },
     {
-      "mulai": 601.34,
-      "selesai": 605.94,
+      "mulai": 603.61,
+      "selesai": 608.21,
       "teks": "Tab terakhir, Log Aktivitas. Hanya Super Admin yang bisa melihatnya.",
       "sorot": "Log Aktivitas",
       "narasiDari": "[cheerfully] Tab terakhir, Log Aktivitas. Hanya Super Admin yang bisa melihatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/150.mp3"
     },
     {
-      "mulai": 606.29,
-      "selesai": 610.41,
+      "mulai": 608.56,
+      "selesai": 612.68,
       "teks": "Di sini tercatat nama admin, apa yang dikerjakan, dan jamnya.",
       "narasiDari": "[friendly] Di sini tercatat nama admin, apa yang dikerjakan, dan jamnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/151.mp3"
     },
     {
-      "mulai": 610.76,
-      "selesai": 615.09,
+      "mulai": 613.03,
+      "selesai": 617.36,
       "teks": "Misalnya, siapa yang menandai tagihan lunas atau menambah saldo.",
       "narasiDari": "[friendly] Misalnya, siapa yang menandai tagihan lunas atau menambah saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/152.mp3"
     },
     {
-      "mulai": 615.44,
-      "selesai": 620.03,
+      "mulai": 617.71,
+      "selesai": 622.3,
       "teks": "Garis kuning dan label Sensitif menandai yang perlu Anda perhatikan.",
       "sorot": "Sensitif",
       "narasiDari": "[friendly] Garis kuning dan label Sensitif menandai yang perlu Anda perhatikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/153.mp3"
     },
     {
-      "mulai": 620.38,
-      "selesai": 623.42,
+      "mulai": 622.65,
+      "selesai": 625.69,
       "teks": "Pilih rentangnya, dari 7 hari sampai 1 tahun.",
       "narasiDari": "[friendly] Pilih rentangnya, dari tujuh hari sampai satu tahun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/154.mp3"
     },
     {
-      "mulai": 623.77,
-      "selesai": 627.89,
+      "mulai": 626.04,
+      "selesai": 630.16,
       "teks": "Mau cek satu orang saja? Klik Filter admin & jenis aktivitas.",
       "sorot": "Filter admin & jenis aktivitas",
       "narasiDari": "[friendly] Mau cek satu orang saja? Klik Filter admin dan jenis aktivitas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/155.mp3"
     },
     {
-      "mulai": 628.24,
-      "selesai": 631.69,
+      "mulai": 630.51,
+      "selesai": 633.96,
       "teks": "Pilih nama adminnya, atau pilih jenis aktivitasnya.",
       "narasiDari": "[friendly] Pilih nama adminnya, atau pilih jenis aktivitasnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/156.mp3"
     },
     {
-      "mulai": 632.04,
-      "selesai": 634.54,
+      "mulai": 634.31,
+      "selesai": 636.81,
       "teks": "Kalau perlu disimpan, klik Unduh CSV.",
       "sorot": "Unduh CSV",
       "narasiDari": "[friendly] Kalau perlu disimpan, klik Unduh c.s.v. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/157.mp3"
     },
     {
-      "mulai": 634.89,
-      "selesai": 638.94,
+      "mulai": 637.16,
+      "selesai": 641.21,
       "teks": "Catatannya disimpan 365 hari, setelah itu terhapus otomatis.",
       "narasiDari": "[friendly] Catatannya disimpan tiga ratus enam puluh lima hari, setelah itu terhapus otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/158.mp3"
     },
     {
-      "mulai": 639.29,
-      "selesai": 641.52,
+      "mulai": 641.56,
+      "selesai": 643.79,
       "teks": "Tidak semua hal tercatat di sini.",
       "narasiDari": "[warmly] Tidak semua hal tercatat di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/159.mp3"
     },
     {
-      "mulai": 641.87,
-      "selesai": 646.26,
+      "mulai": 644.14,
+      "selesai": 648.53,
       "teks": "Daftarnya bisa dilihat di Lihat aktivitas apa saja yang tercatat.",
       "sorot": "Lihat aktivitas apa saja yang tercatat",
       "narasiDari": "[friendly] Daftarnya bisa dilihat di Lihat aktivitas apa saja yang tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/160.mp3"
     },
     {
-      "mulai": 646.91,
-      "selesai": 648.61,
+      "mulai": 649.18,
+      "selesai": 650.88,
       "teks": "Kita ulang sebentar, ya.",
       "narasiDari": "[cheerfully] Kita ulang sebentar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/161.mp3"
     },
     {
-      "mulai": 648.96,
-      "selesai": 652.34,
+      "mulai": 651.23,
+      "selesai": 654.61,
       "teks": "Satu orang satu akun, dan izinnya sesuai tugasnya.",
       "narasiDari": "[friendly] Satu orang satu akun, dan izinnya sesuai tugasnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/162.mp3"
     },
     {
-      "mulai": 652.69,
-      "selesai": 656.68,
+      "mulai": 654.96,
+      "selesai": 658.95,
       "teks": "Super Admin cukup dipegang Anda dan satu orang kepercayaan.",
       "sorot": "Super Admin",
       "narasiDari": "[friendly] Super Admin cukup dipegang Anda dan satu orang kepercayaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/163.mp3"
     },
     {
-      "mulai": 657.03,
-      "selesai": 661.08,
+      "mulai": 659.3,
+      "selesai": 663.35,
       "teks": "Jadi kalau Anda lupa password, masih ada yang bisa membantu.",
       "narasiDari": "[friendly] Jadi kalau Anda lupa password, masih ada yang bisa membantu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/164.mp3"
     },
     {
-      "mulai": 661.43,
-      "selesai": 666.16,
+      "mulai": 663.7,
+      "selesai": 668.43,
       "teks": "Cek Log Aktivitas seminggu sekali, supaya yang janggal cepat ketahuan.",
       "sorot": "Log Aktivitas",
       "narasiDari": "[friendly] Cek Log Aktivitas seminggu sekali, supaya yang janggal cepat ketahuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/165.mp3"
     },
     {
-      "mulai": 666.51,
-      "selesai": 670.16,
+      "mulai": 668.78,
+      "selesai": 672.43,
       "teks": "Kalau ada yang berhenti, langsung Nonaktifkan akunnya.",
       "sorot": "Nonaktifkan",
       "narasiDari": "[friendly] Kalau ada yang berhenti, langsung Nonaktifkan akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/166.mp3"
     },
     {
-      "mulai": 670.51,
-      "selesai": 673.82,
+      "mulai": 672.78,
+      "selesai": 676.09,
       "teks": "Sekarang coba buat akun untuk admin pertama Anda.",
       "narasiDari": "[cheerfully] Sekarang coba buat akun untuk admin pertama Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/167.mp3"
     },
     {
-      "mulai": 674.17,
-      "selesai": 675.87,
+      "mulai": 676.44,
+      "selesai": 678.14,
       "teks": "Selamat bekerja!",
       "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A15-manajemen-admin/168.mp3"

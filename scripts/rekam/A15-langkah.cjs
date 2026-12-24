@@ -1,6 +1,6 @@
 /**
  * Langkah rekam A15 (Manajemen Admin), dijalankan reel.cjs. Semua data admin, mitra, dan log = tiruan (A15-tiruan.cjs); tidak ada yang tersimpan
- * di toko contoh. Langkah 05–10 dijalankan berurutan dalam satu panggilan (lembar izin tetap terbuka). Langkah 11 menunggu putusan tab Assignment.
+ * di toko contoh. Langkah 05–10 dijalankan berurutan dalam satu panggilan (lembar izin tetap terbuka). Langkah 11 memakai halaman Pelanggan (tab Assignment kosong di toko contoh).
  */
 const fs = require('fs'), path = require('path');
 const tiruan = require('./A15-tiruan.cjs'), AM = '/admin/settings/admin-management';
@@ -169,6 +169,36 @@ module.exports = {
     await R.sorot(pilihRole, { k: 114, w: 'role', w2: 'dulu,', nama: 'pilih role', tepi: 0 });
     await R.sorot(grup('Pesanan'), { k: 114, w: 'atur', nama: 'atur izinnya', tepi: 0 });
   },
+  s11: async (R) => {
+    await R.page.context().addInitScript({ content: SAMAR }); await siap(R, { rani: true }); await R.segmen('11'); const A = 'Andi Pratama';
+    await R.sorot(kartu(A), { k: 115, w: 'admin', nama: 'kartu admin', tepi: 0 });
+    await R.sorot(di(A, 'Pelanggan di-handle', 1), { k: 116, w: 'melayani', nama: 'Pelanggan di-handle', tepi: 0 });
+    await R.sorot(di(A, 'Order aktif', 1), { k: 117, w: 'Pesanan', nama: 'Order aktif', tepi: 0 });
+    await R.klik(R.nav('Akun'), { k: 118, w: 'Akun,', nama: 'Akun', muat: 'Akun Saya' });
+    const menu = (t) => ({ css: 'main a, a', t: new RegExp(`^${t}`) }), pilih = { css: 'select[aria-label="Admin handler"]' }, massal = { css: '.fixed select' }, tetapkan = { css: 'button', t: /Tetapkan Admin Handler$/ };
+    await R.gulir(menu('Pelanggan'), Y, { k: 118, w: 'lalu', ms: 500 });
+    await R.klik(menu('Pelanggan'), { k: 118, w: 'Pelanggan.', nama: 'Pelanggan', muat: 'Tambah Pelanggan' });
+    const cari = { css: 'input[placeholder^="Cari"]' };
+    await R.klik(cari, { k: 119, w: 'Cari', nama: 'Cari pelanggan' }); await R.ketik('Lina', { k: 119, w: 'mitranya,' });
+    await R.klik({ css: 'article a', t: /^Edit$/ }, { k: 119, w: 'Edit', nama: 'Edit', muat: 'Admin Handler' });
+    await R.gulir(pilih, Y, { k: 120, w: 'Geser', ms: 900 });
+    await R.sorot({ css: 'section', t: /^Admin Handler/ }, { k: 120, w: 'Admin', nama: 'Admin Handler', tepi: 0 });
+    await R.sorot(pilih, { k: 121, w: 'Pilih', nama: 'pilih admin', tepi: 0 });
+    await (await R.el(pilih)).selectOption(tiruan.RANI); await R.el('Admin handler diperbarui.'); await R.diam({ k: 121, w: 'Rani.', label: 'Rani dipilih', tempat: true });
+    await R.sorot({ t: 'Admin handler diperbarui.' }, { k: 121, w: 'langsung', nama: 'langsung tersimpan' });
+    await R.page.evaluate(() => sessionStorage.clear()); await R.ketuk(R.nav('Akun')); await R.el('Akun Saya'); await R.ketuk(menu('Pelanggan')); await R.el('Tia Rahma');  await R.diam({ k: 122, w: 'Kembali', label: 'halaman Pelanggan' });
+    const pel = (n) => ({ css: 'button[aria-label="Pilih"]', dalam: { css: 'article', t: new RegExp(n) } });
+    await R.gulir(pel('Bunga'), 300, { k: 122, w: 'halaman', ms: 600 });
+    await R.klik(pel('Bunga'), { k: 123, w: 'Centang', nama: 'centang' }); await R.klik(pel('Dewi'), { k: 123, w: 'namanya,', nama: 'centang' });
+    await R.klik(R.btn('Aksi Masal'), { k: 123, w: 'Aksi', nama: 'Aksi Masal', muat: tetapkan });
+    await R.klik(tetapkan, { k: 123, w: 'Tetapkan', nama: 'Tetapkan Admin Handler', muat: 'Terapkan ke 2 akun' });
+    await R.sorot(massal, { k: 124, w: 'Pilih', nama: 'pilih admin', tepi: 0 });
+    await (await R.el(massal)).selectOption(tiruan.RANI); await R.diam({ k: 124, w: 'adminnya,', label: 'Rani dipilih', tempat: true });
+    await R.tiruDialog('Terapkan ke 2 akun', 'Ganti admin handler 2 akun?');
+    await R.klik(R.btn('Terapkan ke 2 akun'), { k: 124, w: 'klik', nama: 'Terapkan', muat: 'Ganti admin handler 2 akun?' });
+    await R.klik(R.btn('Oke'), { k: 124, w: 'Terapkan.', nama: 'Oke', muat: { css: '[role=status]' } });
+    await R.buka('/admin/account'); await R.diam({ k: 125, w: 0.05, label: 'menu Akun' }); await R.gulir(menu('Grup Pelanggan'), Y, { k: 125, w: 'otomatis', ms: 600 }); await R.sorot(menu('Grup Pelanggan'), { k: 125, w: 'Grup', nama: 'Grup Pelanggan', tepi: 0 });
+  },
   s12: async (R) => {
     const izinBaru = [...tiruan.UMUM, 'tagihan.kelola', 'keuangan.kas-tunai-lihat', 'keuangan.kas-tunai']; // sama dengan yang disimpan di langkah 10
     await siap(R, { rani: true, izinRani: izinBaru }); await R.ketuk(tab('Perizinan Admin')); await R.segmen('12');
@@ -193,7 +223,7 @@ module.exports = {
   s13: async (R) => {
     await siap(R, { rani: true }); await R.segmen('13'); const A = 'Andi Pratama', N = di(A, 'Nonaktifkan', 'tombol'), H = di(A, 'Hapus', 'tombol');
     await R.sorot(kartu(A), { k: 138, w: 'karyawan', nama: 'kartu admin', tepi: 0 });
-    await R.sorot(tab('Assignment'), { k: 139, w: 'Assignment.', nama: 'Assignment', tepi: 2 });
+    await R.sorot(di(A, 'Pelanggan di-handle', 1), { k: 139, w: 'mitra', nama: 'Pelanggan di-handle', tepi: 0 });
     await R.sorot([N, H], { k: 140, w: 'dua', nama: 'dua tombol', tepi: 3 });
     await R.sorot(N, { k: 141, w: 'Nonaktifkan', nama: 'Nonaktifkan', tepi: 3 });
     await R.sorot(R.btn('Tambah Admin Baru'), { k: 142, w: 'tambahkan', nama: 'Tambah Admin Baru', tepi: 2 });
