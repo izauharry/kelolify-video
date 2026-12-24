@@ -117,7 +117,7 @@ module.exports = {
     await R.klik(f('Semua pembeli'), { k: 28, w: 'pembeli.', nama: 'Semua pembeli', muat: () => R.jeda(2500) }); await cek(R, '3d');
     await R.klik(tb('Riwayat'), { k: 29, w: 'Riwayat,', nama: 'Riwayat', muat: async () => { await R.el(/^admin menambahkan .* ke pesanan Tika$/, 30000); await R.jeda(1200); } }); await cek(R, '3e');
     const r = { t: /^admin menambahkan Khimar Salma — Dusty ×2 ke pesanan Tika/ };
-    await R.gulir(r, 330, { k: 29, w: 'barang', ms: 500 });
+    await R.gulir(r, 330, { k: 29, w: 'barang', ms: 1200 });
     await R.sorot({ ...r, naik: 2 }, { k: 30, w: 'siapa', w2: -0.05, nama: 'siapa, barang apa, kapan', tepi: 3 }); await cek(R, '3f');
   },
 
