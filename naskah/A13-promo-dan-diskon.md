@@ -1,6 +1,6 @@
 # A13 · Lima cara promo dan diskon (serial tutorial admin)
 
-- **Status:** naskah disetujui 24 Des 2026 17.51 WIB (142 kalimat, 14 langkah). Suara Laras 10:20 di-ACC 19.09 WIB. Rekaman 14 langkah selesai 20.00 WIB.
+- **Status:** naskah disetujui 24 Des 2026 17.51 WIB (142 kalimat, 14 langkah). Suara Laras 10:20 di-ACC 19.09 WIB. Rekaman 14 langkah selesai 20.00 WIB. Pratinjau di-OK 22.10 WIB. Render penuh di PC 25 Des 02.07 WIB (10:32), versi akhir disetujui 06.36 WIB.
 - **Data:** `naskah/tutorial/A13-promo-dan-diskon.json`. SOP: skill `buat-episode` §7b, §7c (demo cara), §9.
 - **Permintaan pemilik 24 Des 2026, 17.27 WIB:** "promo-diskon ada 5 mode jelaskan semuanya berikan contohnya". Lima mode = isi halaman
   `/admin/promo-diskon`: Promo / Cuci Gudang, Voucher, Bundling, Hadiah Pembelian, Diskon Grosir.

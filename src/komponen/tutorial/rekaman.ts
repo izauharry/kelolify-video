@@ -6,6 +6,7 @@
  * ketukan jatuh pada frame yang sama). Semua posisi dalam piksel CSS viewport HP (390 × 844).
  */
 import { interpolate } from "remotion";
+import { UKURAN_VIDEO, type BentukVideo } from "../../brand/format";
 import { PRESET_GERAK } from "../gerak";
 
 export type Ketukan = {
@@ -39,6 +40,8 @@ export type Ketukan = {
   kameraSejak?: number;
   /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
   lama?: number;
+  /** Tarik (mis. isi ke bawah seperti Excel): kursor menekan di elemen ini saat `t`, lalu bergerak ke titik ini selama `lama` detik. */
+  seret?: { x: number; y: number; lama: number };
 };
 
 /** Lama kamera ditahan sesudah ketukan/sorotan. */
@@ -63,9 +66,51 @@ export type DataRekaman = {
   bilahStatus?: { t: number; latar: string; teks: string }[];
   /** Potongan layar di episode yang bergantian dengan analogi (A03); di luarnya gambar rekaman hanya ditahan. */
   potongan?: { mulai: number; selesai: number }[];
+  /** Penunjuk klik: bawaan titik sentuh (jari di HP); "kursor" = panah tetikus (A06, dikerjakan di laptop). */
+  penunjuk?: "sentuh" | "kursor";
+  /** Penyesuaian letak per bentuk video (A06 dirender mendatar dan tegak dari rekaman yang sama). */
+  tampilan?: Partial<Record<BentukVideo, Partial<TataLayar>>>;
+  /** Bentuk video yang sedang dirender/dicek. Diisi template dan skrip cek, bukan perekam. Kosong = tegak. */
+  bentuk?: BentukVideo;
   /** Detik potongan ini berganti ke bagian lain: kamera tidak menjauh lagi bila sisa waktunya < `SISA_MENJAUH`. */
   akhir?: number;
 };
+
+/** Letak layar rekaman dan batas teks di sekitarnya (piksel video). Satu sumber untuk template, cek-sop, dan kamera-kosong. */
+export type TataLayar = {
+  atas: number;
+  lebarBingkai: number;
+  /** Tinggi bilah status HP atau bilah alamat laptop. */
+  bilah: number;
+  /** Titik di video tempat elemen yang diklik dibawa saat zoom. */
+  pusat: { x: number; y: number };
+  /** Pusat elemen yang diklik dijaga di antara dua garis ini, supaya tidak tertutup bar langkah/subtitle. */
+  fokusAtas: number;
+  fokusBawah: number;
+  /** Tepi bawah bar langkah. */
+  barLangkah: number;
+  /** Perbesaran satu kelompok kamera; kosong = `ZOOM_DASAR` ke bawah. */
+  zoomDasar?: number;
+};
+/** Lebar bingkai bawaan: HP 700 px, laptop 1000 px (layar 600 px CSS tetap terbaca). */
+export const LEBAR_BINGKAI = { hp: 700, laptop: 1000 } as const;
+/** Titik fokus kamera (pusat elemen yang diketuk/disorot) tidak boleh lebih rendah dari ini saat zoom:
+ *  subtitle mulai ±1300 px. Dicek juga oleh scripts/cek-sop.mjs (butir zona subtitle). */
+export const BATAS_FOKUS_BAWAH = 920;
+/** Batas atas titik fokus saat zoom: bar langkah berakhir ±340 px. */
+export const BATAS_FOKUS_ATAS = 520;
+const TATA: Record<BentukVideo, Omit<TataLayar, "lebarBingkai">> = {
+  tegak: { atas: 330, bilah: 70, pusat: { x: 540, y: 880 }, fokusAtas: BATAS_FOKUS_ATAS, fokusBawah: BATAS_FOKUS_BAWAH, barLangkah: 345 },
+  mendatar: { atas: 116, bilah: 48, pusat: { x: 960, y: 520 }, fokusAtas: 300, fokusBawah: 720, barLangkah: 100 },
+};
+export const tataLayar = (data: DataRekaman): TataLayar & { lebar: number; tinggi: number } => {
+  const bentuk = data.bentuk ?? "tegak";
+  const lebarBingkai = bentuk === "mendatar" ? 1320 : LEBAR_BINGKAI[data.bingkai ?? "hp"];
+  return { ...UKURAN_VIDEO[bentuk], ...TATA[bentuk], lebarBingkai, ...data.tampilan?.[bentuk] };
+};
+/** Tepi atas subtitle (piksel video) untuk satu kalimat; kalimat panjang satu baris lebih tinggi. Kosong = tidak ada subtitle. */
+export const atasSubtitleTeks = (teks: string, bentuk: BentukVideo = "tegak") =>
+  bentuk === "mendatar" ? (teks.length > 66 ? 912 : teks ? 962 : 1080) : teks.length > 62 ? 1264 : teks ? 1290 : 1920;
 
 /** Sisa waktu terpendek (detik) sesudah kamera selesai menahan supaya masih pantas menjauh sebelum bagiannya berganti. */
 export const SISA_MENJAUH = 2;
@@ -112,7 +157,7 @@ export const kemajuanKamera = (detik: number, t: number, tahan: number = TEMPO_K
   return 1 - kurva((detik - c) / (d - c));
 };
 
-export type Kamera = { skala: number; fokusX: number; fokusY: number; k: number };
+export type Kamera = { skala: number; fokusX: number; fokusY: number; /** Tinggi kotak yang sedang dituju. */ tinggi: number; k: number };
 
 /**
  * Gaya kamera ala reel tutorial (pemilik 18 Des 2026: "zoom lalu scroll atas atau bawah tanpa zoom out,
@@ -121,11 +166,13 @@ export type Kamera = { skala: number; fokusX: number; fokusY: number; k: number 
  * `JEDA_GABUNG_KAMERA` detik sesudah kamera selesai menahan ketukan sebelumnya.
  */
 export const JEDA_GABUNG_KAMERA = 7;
+/** Layar laptop (A06): tulisannya kecil, jadi kamera lebih lama tetap dekat. */
+export const JEDA_GABUNG_LAPTOP = 12;
 
 /** Perbesaran tetap selama satu kelompok kamera (pemilik 18 Des: zoom sekali, lalu geser). */
 export const ZOOM_DASAR = 1.3;
 
-type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number; w: number; sorot?: boolean; hilang?: number; /** Detik kotaknya mulai tampil. */ kotakSejak: number; dari: number; sampai: number };
+type TitikKamera = { t: number; tahan: number; z: number; x: number; y: number; w: number; h: number; sorot?: boolean; hilang?: number; /** Detik kotaknya mulai tampil. */ kotakSejak: number; dari: number; sampai: number };
 
 /** Dua klik berdekatan (ep11, 23 Des 2026: tombol sudah keluar layar saat diklik): kamera baru bergeser sesudah klik sebelumnya. */
 const GESER_MIN = 0.5;
@@ -146,6 +193,17 @@ const awalKotak = (kt: Ketukan, sebelum?: Ketukan) =>
 const lebihAwal = (kt: Ketukan) =>
   Math.max(kt.sorot ? 0 : (kt.dahulu ?? 0.5) - 0.5, kt.t - TEMPO_KAMERA.sebelum - TEMPO_KAMERA.mendekat - (kt.kameraSejak ?? Infinity), 0);
 
+/** Layar laptop: kotak tinggi (kolom tabel, A06) harus muat di antara bar langkah dan subtitle. */
+export const ruangKotak = (data: DataRekaman) => {
+  const { barLangkah, bentuk } = { ...tataLayar(data), bentuk: data.bentuk ?? "tegak" };
+  return { atas: barLangkah + 14, bawah: (bentuk === "mendatar" ? 912 : 1264) - 14 };
+};
+const zoomSetinggi = (data: DataRekaman, h: number) => {
+  if (data.bingkai !== "laptop") return Infinity;
+  const { atas, bawah } = ruangKotak(data);
+  return (bawah - atas) / (h * (tataLayar(data).lebarBingkai / data.lebar));
+};
+
 /** Kelompokkan ketukan berurutan yang berdekatan; satu kelompok = satu kali mendekat dan menjauh. */
 export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
   const { mendekat, sebelum, menjauh } = TEMPO_KAMERA;
@@ -158,6 +216,7 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
       x: kt.x + kt.w / 2,
       y: kt.y + kt.h / 2,
       w: kt.w,
+      h: kt.h,
       sorot: kt.sorot,
       hilang: kt.tampilSampai,
       kotakSejak: kt.t + awalKotak(kt, semua[i - 1]),
@@ -170,7 +229,7 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
     const prev = akhir?.[akhir.length - 1];
     // Sambungan bagian tidak lagi memaksa menjauh (pemilik 18 Des, pratinjau 3 ep3: "di akhir masih terlalu sering
     // zoom in zoom out" — bagian akhir pendek-pendek): kamera tetap dekat dan bergeser melewati sambungan.
-    if (prev && p.t - sebelum - mendekat - (prev.t + prev.tahan + menjauh) <= JEDA_GABUNG_KAMERA) akhir.push(p);
+    if (prev && p.t - sebelum - mendekat - (prev.t + prev.tahan + menjauh) <= (data.bingkai === "laptop" ? JEDA_GABUNG_LAPTOP : JEDA_GABUNG_KAMERA)) akhir.push(p);
     else hasil.push([p]);
   }
   // Satu kelompok = satu perbesaran (pemilik 18 Des, pratinjau 3 ep3: "masih terlalu sering zoom in zoom out").
@@ -178,8 +237,8 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
   // memakai SATU perbesaran dasar (ZOOM_DASAR, atau lebih kecil bila semua anggotanya lebar); hanya kotak yang tak muat di perbesaran itu (lebih > 8%)
   // yang membuat kamera sedikit mundur, jadi selebihnya kamera hanya bergeser.
   for (const g of hasil) {
-    const dasar = Math.min(ZOOM_DASAR, Math.max(...g.map((p) => p.z)));
-    for (const p of g) p.z = Math.max(1.1, Math.min(dasar, (1.08 * data.lebar) / Math.max(p.w, 1)));
+    const dasar = tataLayar(data).zoomDasar ?? Math.min(ZOOM_DASAR, Math.max(...g.map((p) => p.z)));
+    for (const p of g) p.z = Math.max(1.1, Math.min(dasar, (1.08 * data.lebar) / Math.max(p.w, 1), zoomSetinggi(data, p.h)));
     // Kotak baru tampil sesudah kamera melewati tengah geserannya (A03): sebelumnya elemennya bisa masih di bawah subtitle/bar langkah.
     // Klik tetap memberi ancang-ancang paling sedikit 0,13 dtk.
     const tungguKamera = (p: TitikKamera) => {
@@ -252,7 +311,7 @@ export const rentangKotak = (data: DataRekaman, i: number) => {
  * piksel CSS viewport; `k` = kemajuan 0–1.
  */
 export const kameraPada = (detik: number, data: DataRekaman): Kamera => {
-  const diam: Kamera = { skala: 1, fokusX: data.lebar / 2, fokusY: data.tinggi / 2, k: 0 };
+  const diam: Kamera = { skala: 1, fokusX: data.lebar / 2, fokusY: data.tinggi / 2, tinggi: 0, k: 0 };
   const kel = kelompokDari(data);
   const kurva = PRESET_GERAK.kamera;
   for (const g of kel) {
@@ -271,10 +330,10 @@ export const kameraPada = (detik: number, data: DataRekaman): Kamera => {
       const q = g[i];
       if (detik <= q.dari) break;
       const u = kurva(Math.min(1, (detik - q.dari) / (q.sampai - q.dari)));
-      p = { ...q, z: g[i - 1].z + (q.z - g[i - 1].z) * u, x: g[i - 1].x + (q.x - g[i - 1].x) * u, y: g[i - 1].y + (q.y - g[i - 1].y) * u };
+      p = { ...q, z: g[i - 1].z + (q.z - g[i - 1].z) * u, x: g[i - 1].x + (q.x - g[i - 1].x) * u, y: g[i - 1].y + (q.y - g[i - 1].y) * u, h: g[i - 1].h + (q.h - g[i - 1].h) * u };
       if (u < 1) break;
     }
-    return { skala: 1 + (p.z - 1) * k, fokusX: p.x, fokusY: p.y, k };
+    return { skala: 1 + (p.z - 1) * k, fokusX: p.x, fokusY: p.y, tinggi: p.h, k };
   }
   return diam;
 };

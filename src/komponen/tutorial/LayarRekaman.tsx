@@ -3,17 +3,13 @@ import { AbsoluteFill, interpolate, interpolateColors, OffthreadVideo, staticFil
 import { tintaPudar, warna } from "../../brand";
 import { pegasDetik, PRESET_GERAK } from "../gerak";
 import { BEZEL_HP, LayarHP } from "../LayarHP";
-import { BEZEL_LAPTOP, BILAH_LAPTOP, LayarLaptop } from "../LayarLaptop";
-import { bebasSejak, kameraPada, rentangKotak, type DataRekaman, type Ketukan } from "./rekaman";
+import { BEZEL_LAPTOP, LayarLaptop } from "../LayarLaptop";
+import { bebasSejak, kameraPada, rentangKotak, ruangKotak, tataLayar, type DataRekaman, type Ketukan } from "./rekaman";
 
-/** Geometri bingkai HP untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
-/** Lebar bingkai bawaan: HP 700 px, laptop 1000 px (layar 600 px CSS tetap terbaca). Ditiru cek-sop.mjs butir 4b. */
-export const LEBAR_BINGKAI = { hp: 700, laptop: 1000 } as const;
-
-export const ukuranLayarRekaman = (data: DataRekaman, lebarHP: number = LEBAR_BINGKAI[data.bingkai ?? "hp"]) => {
-  const laptop = data.bingkai === "laptop";
-  const bezel = laptop ? BEZEL_LAPTOP : BEZEL_HP;
-  const bilahStatus = laptop ? BILAH_LAPTOP : 70;
+/** Geometri bingkai untuk rekaman: dipakai juga untuk menaruh subtitle di sekitarnya. */
+export const ukuranLayarRekaman = (data: DataRekaman, lebarHP: number = tataLayar(data).lebarBingkai) => {
+  const bezel = data.bingkai === "laptop" ? BEZEL_LAPTOP : BEZEL_HP;
+  const bilahStatus = tataLayar(data).bilah;
   const lebarLayar = lebarHP - bezel * 2;
   const skala = lebarLayar / data.lebar; // piksel CSS rekaman → piksel video
   const tinggiVideo = data.tinggi * skala;
@@ -31,21 +27,12 @@ const statusPada = (detik: number, data: DataRekaman) => {
   return { latar: interpolateColors(detik, u, [d[i - 1].latar, d[i].latar]), teks: interpolateColors(detik, u, [d[i - 1].teks, d[i].teks]) };
 };
 
-/** Titik fokus kamera (pusat elemen yang diketuk/disorot) tidak boleh lebih rendah dari ini saat zoom:
- *  subtitle mulai ±1300 px. Dicek juga oleh scripts/cek-sop.mjs (butir zona subtitle). */
-export const BATAS_FOKUS_BAWAH = 920;
-/** Batas atas titik fokus saat zoom: bar langkah berakhir ±340 px. */
-export const BATAS_FOKUS_ATAS = 520;
-
 /**
  * Letak bingkai layar di video pada detik tertentu: titik (x, y) komposisi tampil di (skala·x + tx, skala·y + ty).
  * Fungsi murni, dipakai juga oleh `scripts/cek-sop.mjs` (butir 4n) untuk memeriksa kotak yang tertutup bar langkah/subtitle.
  */
-export const letakKamera = (
-  data: DataRekaman,
-  detik: number,
-  { atas = 330, lebarHP = LEBAR_BINGKAI[data.bingkai ?? "hp"], lebar = 1080, tinggi = 1920, pusat = { x: 540, y: 880 } }: { atas?: number; lebarHP?: number; lebar?: number; tinggi?: number; pusat?: { x: number; y: number } } = {},
-) => {
+export const letakKamera = (data: DataRekaman, detik: number) => {
+  const { atas, lebarBingkai: lebarHP, lebar, tinggi, pusat, fokusAtas, fokusBawah } = tataLayar(data);
   const g = ukuranLayarRekaman(data, lebarHP);
   const kiriHP = (lebar - lebarHP) / 2;
   // Titik asal layar rekaman dalam koordinat komposisi.
@@ -67,10 +54,13 @@ export const letakKamera = (
   const tyJepit = jepitGeser((1 - kam.skala) * py + kam.k * (pusat.y - py), atas, atas + g.tinggiHP, tinggi);
   // Pemilik 18 Des (pratinjau ep3): tombol di bagian bawah layar tertutup subtitle karena jepitan di atas menahan
   // HP menutupi dasar video. Saat zoom, HP boleh terangkat (latar terlihat di bawahnya) supaya titik fokus
-  // tidak turun melewati BATAS_FOKUS_BAWAH, yaitu tetap di atas zona subtitle.
+  // tidak turun melewati fokusBawah, yaitu tetap di atas zona subtitle.
   // Sama untuk bagian atas: bar langkah (±220–340 px) menutupi tombol di puncak layar (pemilik 18 Des).
   const fokusLayar = kam.skala * py + tyJepit;
-  const lewat = Math.max(0, fokusLayar - BATAS_FOKUS_BAWAH) - Math.max(0, BATAS_FOKUS_ATAS - fokusLayar);
+  // Layar laptop (A06): seluruh kotak tinggi, bukan hanya titik tengahnya, dijaga di antara bar langkah dan subtitle.
+  const ruang = ruangKotak(data), separuh = data.bingkai === "laptop" ? (kam.skala * kam.tinggi * g.skala) / 2 : 0;
+  const [batasAtas, batasBawah] = separuh ? [Math.max(fokusAtas, ruang.atas + separuh), Math.min(fokusBawah, ruang.bawah - separuh)] : [fokusAtas, fokusBawah];
+  const lewat = Math.max(0, fokusLayar - batasBawah) - Math.max(0, batasAtas - fokusLayar);
   return { kam, tx, ty: tyJepit - kam.k * lewat, ox, oy };
 };
 
@@ -100,7 +90,7 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
   const pendek = !kt.segera && muncul + 0.12 >= kt.t - jeda - 0.05;
   const tiba = kt.segera ? kt.t : kt.t - jeda;
   const akhir = kt.t + riak;
-  if (detik < muncul || detik > akhir) return null;
+  if (detik < muncul || (detik > akhir && data.penunjuk !== "kursor")) return null;
 
   const tujuan = pusat(kt);
   // Jalan pendek dari sedikit di bawah-kanan tombol (bukan dari ketukan sebelumnya: halaman sudah berganti).
@@ -117,6 +107,25 @@ const TitikSentuh: React.FC<{ kt: Ketukan; sebelum?: Ketukan; detik: number; ska
   const tekanK = interpolate(detik, [kt.t - tekan, kt.t, kt.t + tekan], [1, 0.82, 1], jepit);
   const riakK = interpolate(detik, [kt.t, akhir], [0, 1], jepit);
   const r = 26;
+  if (data.penunjuk === "kursor") {
+    // Tarik: tombol tetikus ditahan dari elemen ini ke titik akhirnya, kursornya ikut bergerak.
+    const s = kt.seret;
+    const akhirKursor = kt.t + (s?.lama ?? 0) + 0.3;
+    if (detik > akhirKursor + 0.2) return null;
+    const v = s ? interpolate(detik, [kt.t, kt.t + s.lama], [0, 1], jepit) : 0;
+    const kx = x + (s ? (s.x - tujuan.x) * v : 0), ky = y + (s ? (s.y - tujuan.y) * v : 0);
+    const terang = interpolate(detik, [muncul, muncul + 0.12, akhirKursor, akhirKursor + 0.2], [0, 1, 1, 0], jepit);
+    return (
+      <>
+        {detik >= kt.t && detik <= akhir ? (
+          <div style={{ position: "absolute", left: tujuan.x * skala - r * (0.5 + riakK), top: tujuan.y * skala - r * (0.5 + riakK), width: r * (1 + 2 * riakK), height: r * (1 + 2 * riakK), borderRadius: "50%", border: `4px solid ${warna.navy}`, opacity: 1 - riakK }} />
+        ) : null}
+        <svg width={34} height={46} viewBox="0 0 34 46" style={{ position: "absolute", left: kx * skala - 3, top: ky * skala - 3, opacity: terang, transform: `scale(${tekanK})`, transformOrigin: "3px 3px", filter: `drop-shadow(0 4px 6px ${tintaPudar(0.35)})` }}>
+          <path d="M3 3 L3 35 L11 28 L16.5 41 L22.5 38.5 L17 26 L28 25.5 Z" fill={warna.tinta} stroke={warna.kertas} strokeWidth={3} strokeLinejoin="round" />
+        </svg>
+      </>
+    );
+  }
   return (
     <>
       {detik >= kt.t ? (
@@ -182,32 +191,28 @@ const KotakSorot: React.FC<{ data: DataRekaman; i: number; detik: number; skala:
 
 /**
  * Rekaman layar toko demo di dalam bingkai HP, dengan kamera (zoom & geser ke tombol yang diketuk),
- * kotak sorot, dan titik sentuh dari `DataRekaman`. Komposisi penuh 1080 × 1920: HP berpusat
- * horizontal di `atas` px. Teks (bar langkah, subtitle) ditaruh DI LUAR komponen ini supaya tidak
+ * kotak sorot, dan titik sentuh dari `DataRekaman`. Letaknya dari `tataLayar` (tegak 1080 × 1920
+ * atau mendatar 1920 × 1080). Teks (bar langkah, subtitle) ditaruh DI LUAR komponen ini supaya tidak
  * ikut zoom. `blurGerak` = motion blur kamera (@remotion/motion-blur); matikan untuk pratinjau cepat.
  */
 export const LayarRekaman: React.FC<{
   src: string;
   data: DataRekaman;
-  atas?: number;
-  lebarHP?: number;
-  /** Titik di layar video tempat fokus kamera dibawa saat zoom penuh. */
-  pusatKamera?: { x: number; y: number };
   /** Detik rekaman pada frame 0 komponen ini (bagian awal rekaman dipotong). */
   geser?: number;
   blurGerak?: boolean;
-}> = ({ src, data, atas = 330, lebarHP: lebarDiminta, pusatKamera = { x: 540, y: 880 }, geser = 0, blurGerak = true }) => {
+}> = ({ src, data, geser = 0, blurGerak = true }) => {
   const frame = useCurrentFrame();
-  const { fps, width, height } = useVideoConfig();
+  const { fps } = useVideoConfig();
   const detik = frame / fps + geser;
   const laptop = data.bingkai === "laptop";
-  const lebarHP = lebarDiminta ?? LEBAR_BINGKAI[data.bingkai ?? "hp"];
+  const { atas, lebarBingkai: lebarHP, lebar } = tataLayar(data);
   const g = ukuranLayarRekaman(data, lebarHP);
-  const kiriHP = (width - lebarHP) / 2;
+  const kiriHP = (lebar - lebarHP) / 2;
 
   const status = statusPada(detik, data);
   const masuk = pegasDetik(frame, fps, 0);
-  const { kam, tx, ty } = letakKamera(data, detik, { atas, lebarHP, lebar: width, tinggi: height, pusat: pusatKamera });
+  const { kam, tx, ty } = letakKamera(data, detik);
 
   const layar = (
     <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
@@ -235,7 +240,7 @@ export const LayarRekaman: React.FC<{
         }}
       >
         {laptop ? (
-          <LayarLaptop lebar={lebarHP} tinggi={g.tinggiHP} situs={[...(data.situs ?? [])].reverse().find((x) => detik >= x.t)?.nama ?? ""}>
+          <LayarLaptop lebar={lebarHP} tinggi={g.tinggiHP} bilah={g.bilahStatus} situs={[...(data.situs ?? [])].reverse().find((x) => detik >= x.t)?.nama ?? ""}>
             {layar}
           </LayarLaptop>
         ) : (

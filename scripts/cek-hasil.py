@@ -17,9 +17,10 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 ID, MP4 = sys.argv[1:3]
+MENDATAR = '-mendatar' in os.path.basename(MP4)
 ACUAN = sys.argv[sys.argv.index('--banding') + 1] if '--banding' in sys.argv else None
-FPS, JUDUL, W, H = 60, 3, 108, 192
-KELUAR = f"out/qa/{ID}-{'banding' if ACUAN else 'hasil'}"
+FPS, JUDUL, W, H = 60, 3, *((192, 108) if MENDATAR else (108, 192))
+KELUAR = f"out/qa/{ID}{'-mendatar' if MENDATAR else ''}-{'banding' if ACUAN else 'hasil'}"
 sys.stdout.reconfigure(encoding='utf-8')  # Windows memakai cp1252
 nas = json.load(open(f'naskah/tutorial/{ID}.json', encoding='utf-8'))
 rek = json.load(open(f"public/{nas['rekaman']}.json", encoding='utf-8'))
@@ -56,15 +57,27 @@ def cari_kedipan(P):
         jarak = lambda x, y: np.abs(x - y).reshape(len(a), -1).mean(axis=1)
         sama, beda = jarak(a, c), np.minimum(jarak(a, m), jarak(c, m))
         temu += [(int(i) + 1, k) for i in np.where((beda > 5) & (sama < .45 * beda))[0]]
-    hasil = []
+    hasil, gulir = [], []
     for f, k in sorted(temu):
         if not hasil or f - hasil[-1][0] >= 30:
-            hasil.append((f, k))
-    return hasil
+            (gulir if guliran(f, k) else hasil).append((f, k))
+    return hasil, gulir
+
+def guliran(f, k):
+    """Daftar berbaris kembar yang digulir tampak "kembali seperti semula" tiap satu baris (A08, Riwayat). Bukan kedipan bila SETIAP bingkai
+    di situ adalah bingkai sebelumnya yang bergeser naik (atau semuanya turun); titik yang tetap di tempat (bar, subtitle) boleh diam."""
+    w, h, n = 270, 480, k + 2
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{(f - 1 - .4) / FPS:.5f}', '-i', MP4, '-vf', f'scale={w}:{h}:flags=area,format=gray', '-frames:v', str(n), '-f', 'rawvideo', '-'],
+                       capture_output=True, check=True).stdout
+    x = np.frombuffer(b, np.uint8).reshape(-1, h, w).astype(np.float32)
+    def pas(a, c, s):  # c = a yang naik s titik
+        a, c, diam = (a[s:], c[:-s], np.abs(c - a)[:-s]) if s > 0 else (a[:s], c[-s:], np.abs(c - a)[-s:])
+        return np.minimum(np.abs(c - a), diam).mean() / max(diam.mean(), 1e-6)
+    return any(all(min(pas(a, c, arah * s) for s in range(1, 41)) < .35 for a, c in zip(x, x[1:])) for arah in (1, -1))
 
 def lembar(nama, daftar, kolom, lebar=220):
     """daftar = [(nomor bingkai, label)] atau [(nomor bingkai, label, video lain)]"""
-    tinggi = round(lebar * 16 / 9)
+    tinggi = round(lebar * H / W)
     huruf = ImageFont.load_default(14)
     o = Image.new('RGB', (kolom * (lebar + 4), -(-len(daftar) // kolom) * (tinggi + 22)), 'white')
     g = ImageDraw.Draw(o)
@@ -155,8 +168,8 @@ petak, beda = pindai()
 N = len(petak)
 print(f'{N} bingkai ({menit(N)})')
 
-kedip = cari_kedipan(petak)
-print(f'{len(kedip)} kedipan')
+kedip, gulir = cari_kedipan(petak)
+print(f'{len(kedip)} kedipan' + (f" (guliran daftar di {', '.join(sorted({menit(f)[:-3] for f, _ in gulir}))} tidak dihitung)" if gulir else ''))
 for f, k in kedip:
     print(f'  GAGAL {menit(f)}: layar lain menyela {k} bingkai (bingkai {f})')
 if kedip:

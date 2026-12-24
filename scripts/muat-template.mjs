@@ -20,12 +20,13 @@ export const muatTemplate = async () => {
 };
 
 /** Tiap potongan layar punya kameranya sendiri (`Bergantian.tsx`); episode biasa = satu potongan. */
-export const potonganLayar = (rek) =>
-  (rek.potongan ?? [{ mulai: -Infinity, selesai: Infinity }]).map((p) => ({ ...rek, akhir: rek.potongan ? p.selesai : undefined, ketukan: rek.ketukan.filter((k) => k.t >= p.mulai && k.t < p.selesai) }));
+export const potonganLayar = (rek, bentuk = "tegak") =>
+  (rek.potongan ?? [{ mulai: -Infinity, selesai: Infinity }]).map((p) => ({ ...rek, bentuk, akhir: rek.potongan ? p.selesai : undefined, ketukan: rek.ketukan.filter((k) => k.t >= p.mulai && k.t < p.selesai) }));
 
-/** Tepi atas subtitle (piksel video): kalimat tiga baris mulai lebih tinggi. Bar langkah berakhir di 345. */
-export const BAR_LANGKAH = 345;
-export const atasSubtitle = (kalimat, t) => {
-  const teks = kalimat.find((x) => t >= x.mulai && t < x.selesai)?.teks ?? "";
-  return teks.length > 62 ? 1264 : teks ? 1290 : 1920;
-};
+/** Bentuk video yang dirender episode ini (`bentuk` di naskah). */
+export const bentukEpisode = (nas) => nas.bentuk ?? ["tegak"];
+/** Nama komposisi dan akhiran berkas tiap bentuk: tegak tanpa akhiran. */
+export const akhiranBentuk = (bentuk) => (bentuk === "mendatar" ? "-mendatar" : "");
+
+/** Tepi atas subtitle (piksel video) pada detik `t`, menurut template. */
+export const atasSubtitle = (M, kalimat, t, bentuk) => M.atasSubtitleTeks(kalimat.find((x) => t >= x.mulai && t < x.selesai)?.teks ?? "", bentuk);

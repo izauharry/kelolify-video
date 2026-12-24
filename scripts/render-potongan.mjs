@@ -6,6 +6,7 @@
  *   node scripts/render-potongan.mjs <id> --pratinjau --daftar     # hanya cetak nomor, waktu, bingkai awal, dan isi tiap potongan
  *   node scripts/render-potongan.mjs <id> --pratinjau --ulang 3,14 # render ulang potongan itu saja (atau: --ulang layar | analogi | semua)
  *   … --cache-video 300                                            # batas memori bingkai rekaman (MB), untuk PC yang memorinya sempit
+ *   … --mendatar                                                    # versi 16:9 (episode dengan "bentuk": ["mendatar", …]); suaranya dipakai bersama
  *   … --serentak 3                                                 # jumlah tab render (bawaan: jumlah inti, di PC paling banyak 8)
  *
  * Potongan = bagian analogi/layar (episode bergantian) atau satu langkah (episode biasa). Gambarnya dirender tanpa suara, suaranya
@@ -19,6 +20,7 @@ import { createHash } from "node:crypto";
 import { copyFileSync, existsSync, linkSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { cpus } from "node:os";
 import { dirname, resolve } from "node:path";
+import { akhiranBentuk, bentukEpisode } from "./muat-template.mjs";
 import { pastikanLolos } from "./lolos-sop.mjs";
 
 const [id, ...arg] = process.argv.slice(2);
@@ -31,13 +33,15 @@ if (!id) {
 const FPS = 60, JUDUL = 3; // TAKARAN.judul (src/video/tutorial/episode.ts)
 const pratinjau = ada("pratinjau");
 const ep = JSON.parse(readFileSync(`naskah/tutorial/${id}.json`, "utf8"));
+const akhiran = akhiranBentuk(ada("mendatar") ? "mendatar" : "tegak");
+if (akhiran && !bentukEpisode(ep).includes("mendatar")) { console.error(`${id} tidak punya versi mendatar ("bentuk" di naskahnya)`); process.exit(1); }
 // Sama dengan remotion.config.ts, yang tidak dibaca saat merender lewat Node: di PC Windows pemilik GPU lewat ANGLE dan 8 tab.
 const windows = process.platform === "win32";
 const chromiumOptions = windows ? { gl: "angle" } : {};
 const serentak = Number(isi("serentak") ?? (windows ? Math.min(8, cpus().length) : cpus().length));
 const cacheVideo = Number(isi("cache-video") ?? 0); // MB; 0 = bawaan Remotion (sebagian dari RAM)
-const kerja = resolve(`out/.render/${id}-${pratinjau ? "pratinjau" : "penuh"}`);
-const keluar = resolve(pratinjau ? `out/pratinjau/${id}-pratinjau.mp4` : `out/${ep.seri === "admin" ? "tutorial-admin" : "tutorial"}/${id}/${id}.mp4`);
+const kerja = resolve(`out/.render/${id}${akhiran}-${pratinjau ? "pratinjau" : "penuh"}`);
+const keluar = resolve(pratinjau ? `out/pratinjau/${id}${akhiran}-pratinjau.mp4` : `out/${ep.seri === "admin" ? "tutorial-admin" : "tutorial"}/${id}/${id}${akhiran}.mp4`);
 
 /** Awal tiap potongan (detik rekaman). Bagian layar melebar 0,6 dtk supaya geseran masuk dan keluarnya ikut potongan layar. */
 function awalPotongan() {
@@ -141,7 +145,7 @@ const browser = await openBrowser("chrome", { browserExecutable, chromiumOptions
 const inputProps = pratinjau ? { pratinjau: true } : {};
 const umum = { serveUrl, inputProps, puppeteerInstance: browser, browserExecutable, chromiumOptions, logLevel: "error", overwrite: true, timeoutInMilliseconds: 120000,
   ...(cacheVideo ? { offthreadVideoCacheSizeInBytes: cacheVideo * 1024 * 1024 } : {}) };
-const composition = await selectComposition({ ...umum, id: `Tutorial-${id}` });
+const composition = await selectComposition({ ...umum, id: `Tutorial-${id}${akhiran}` });
 const gambar = { codec: "h264", pixelFormat: "yuv420p", colorSpace: "bt709", imageFormat: "jpeg", jpegQuality: 92, crf: pratinjau ? 23 : 18, scale: pratinjau ? 0.5 : 1, muted: true };
 log(`${antre.length} dari ${potongan.length} potongan`);
 for (const p of antre) {
