@@ -1,6 +1,6 @@
 # A10 · Halaman Saldo (serial tutorial admin)
 
-- **Status:** naskah draf (125 kalimat, 15 langkah, perkiraan 9,5 menit), menunggu persetujuan pemilik. Belum ada suara dan rekaman.
+- **Status:** naskah disetujui pemilik 24 Des 2026 17.30 WIB (125 kalimat, 15 langkah). Suara Laras 8:27 selesai (flow `Ew6IZcj5aovuGG2r0qzr`), menunggu ACC pemilik. Kalimat 22, 24, 61, dan 99 disesuaikan sedikit supaya ucapannya jelas. Rekaman belum dibuat.
 - **Data:** `naskah/tutorial/A10-halaman-saldo.json`. SOP: skill `buat-episode` §7b, §7c, dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda. Layar HP tegak 9:16.
 - **Permintaan pemilik 24 Des 2026 17.22 WIB:** halaman Saldo jadi episode 10, urutannya mengikuti tab yang dikenalkan di A01; pengaturan website belakangan.
