@@ -59,7 +59,7 @@ def jadwal(n, seg):
     B = json.load(open(f'{f}/reel.json'))['butir']; geser = G.get(f'{n:02d}', {})
     hasil = []
     for x in B + geser.get('tambah', []):
-        x = {**x, **geser.get(str(x['no']), {})}
+        x = {k: v for k, v in {**x, **geser.get(str(x['no']), {})}.items() if v is not None}  # null di geser = buang isian itu (gulir dijadikan lebur)
         if x.get('buang'): continue
         if x['jenis'] == 'awal': hasil.append({**x, 't': t0, 'a': t0, 'b': t0}); continue
         K = KAL[x['k'] - 1]; w = x['w']; i = None
