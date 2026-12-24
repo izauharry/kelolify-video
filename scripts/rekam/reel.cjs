@@ -34,7 +34,7 @@ async function alat(page, akar) {
   const jepret = () => page.screenshot({ type: 'png', caret: 'hide', timeout: 15000 });
   async function tenang(maks = 14) {
     await page.waitForLoadState('networkidle', { timeout: 5000 }).catch(() => {});
-    await page.waitForFunction(() => document.fonts.status === 'loaded' && !/Memuat|Checking your browser|Menyimpan|Memproses/.test(document.body.innerText) && !document.querySelector('.animate-pulse,.animate-spin')
+    await page.waitForFunction(() => document.fonts.status === 'loaded' && !/Memuat|Checking your browser|Menyimpan|Memproses/.test(document.body.innerText) && ![...document.querySelectorAll('.animate-pulse,.animate-spin')].some((e) => { const b = e.getBoundingClientRect(); return b.width > 0 && b.bottom > 0 && b.top < innerHeight; })
       && [...document.images].every((i) => { const b = i.getBoundingClientRect(); return b.bottom < 0 || b.top > innerHeight || b.width < 1 || (i.complete && i.naturalWidth > 0); }), null, { timeout: 15000 }).catch(() => console.log('  (masih memuat)'));
     let a = await jepret();
     for (let i = 0; i < maks; i++) { await jeda(160); const b = await jepret(); if (a.equals(b)) return b; a = b; }
