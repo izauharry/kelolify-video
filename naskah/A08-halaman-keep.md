@@ -1,6 +1,6 @@
 # A08 · Kelola pesanan di halaman Keep (serial tutorial admin)
 
-- **Status:** naskah disetujui pemilik 24 Des 2026 17.52 WIB (159 kalimat, 15 langkah, ±11 menit 40 detik). Data contoh sudah ada. Suara menunggu batas harian ElevenLabs; rekaman dan render belum dibuat.
+- **Status:** naskah disetujui pemilik 24 Des 2026 17.52 WIB (159 kalimat, 15 langkah, ±11 menit 40 detik). Data contoh sudah ada. Suara Laras sudah dibuat (11 menit 22 detik), menunggu ACC pemilik; rekaman dan render belum dibuat.
 - **Data:** `naskah/tutorial/A08-halaman-keep.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda.
 - **Permintaan pemilik 24 Des 2026 17.21 WIB:** halaman Keep jadi episode 8, urutan mengikuti menu yang dikenalkan di A01, Pengaturan Website belakangan.

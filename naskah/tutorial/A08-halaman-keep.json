@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A08-halaman-keep",
   "potong": {
     "mulai": 0,
-    "selesai": 699.73
+    "selesai": 683.16
   },
   "langkah": [
     {
@@ -21,106 +21,106 @@
     {
       "nomor": 2,
       "judul": "Kartu Keep: baca angkanya",
-      "mulai": 31.23
+      "mulai": 29.59
     },
     {
       "nomor": 3,
       "judul": "Cari dan Filter di Keep",
-      "mulai": 76.95
+      "mulai": 72.92
     },
     {
       "nomor": 4,
       "judul": "Pesanan dari chat masuk ke Keep",
-      "mulai": 139.33
+      "mulai": 134.531
     },
     {
       "nomor": 5,
       "judul": "Tombol di atas halaman Keep",
-      "mulai": 185.2
+      "mulai": 177.721
     },
     {
       "nomor": 6,
       "judul": "Sudah Ready dan Belum Ready",
-      "mulai": 208.56
+      "mulai": 199.691
     },
     {
       "nomor": 7,
       "judul": "Arti label barang di Keep",
-      "mulai": 256.6
+      "mulai": 246.881
     },
     {
       "nomor": 8,
       "judul": "Catatan dan Edit Variasi",
-      "mulai": 308.64
+      "mulai": 301.941
     },
     {
       "nomor": 9,
       "judul": "Ubah Pcs, harga, dan diskon",
-      "mulai": 337.96
+      "mulai": 330.601
     },
     {
       "nomor": 10,
       "judul": "Cancel Produk dari Keep",
-      "mulai": 416.4
+      "mulai": 412.131
     },
     {
       "nomor": 11,
       "judul": "Rekap Barang ke WhatsApp",
-      "mulai": 452.45
+      "mulai": 444.651
     },
     {
       "nomor": 12,
       "judul": "Buat Tagihan Saja",
-      "mulai": 477.93
+      "mulai": 468.861
     },
     {
       "nomor": 13,
       "judul": "Buat Tagihan + Kirim",
-      "mulai": 527.29
+      "mulai": 517.911
     },
     {
       "nomor": 14,
       "judul": "Request Kirim untuk yang lunas",
-      "mulai": 598.95
+      "mulai": 587.142
     },
     {
       "nomor": 15,
       "judul": "Batas keep dan cek harian",
-      "mulai": 645.71
+      "mulai": 631.762
     }
   ],
   "kalimat": [
     {
-      "mulai": 0.4,
-      "selesai": 4.58,
+      "mulai": 0.75,
+      "selesai": 4.67,
       "teks": "Halo! Pesanan pelanggan Anda masih dicatat di chat atau buku?",
       "narasiDari": "[cheerfully] Halo! Pesanan pelanggan Anda masih dicatat di chat atau buku? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/001.mp3"
     },
     {
-      "mulai": 4.93,
-      "selesai": 8.7,
+      "mulai": 4.97,
+      "selesai": 8.68,
       "teks": "Yuk, kita kelola semuanya dari satu tempat, yaitu Keep.",
       "sorot": "Keep",
       "narasiDari": "[cheerfully] Yuk, kita kelola semuanya dari satu tempat, yaitu kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/002.mp3"
     },
     {
-      "mulai": 9.05,
-      "selesai": 13.02,
+      "mulai": 8.98,
+      "selesai": 13.09,
       "teks": "Keep itu ibarat kresek pesanan. Tiap pelanggan punya satu.",
       "narasiDari": "[friendly] Kip itu ibarat krésék pesanan. Tiap pelanggan punya satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/003.mp3"
     },
     {
-      "mulai": 13.37,
-      "selesai": 17.89,
+      "mulai": 13.39,
+      "selesai": 17.76,
       "teks": "Barang yang dipesan masuk ke sini, sampai dikirim atau dibatalkan.",
       "narasiDari": "[friendly] Barang yang dipesan masuk ke sini, sampai dikirim atau dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/004.mp3"
     },
     {
-      "mulai": 18.24,
+      "mulai": 18.06,
       "selesai": 21.94,
       "teks": "Di menu bawah, klik Keep & Kirim, lalu pilih tab Keep.",
       "sorot": "Keep & Kirim",
@@ -129,16 +129,16 @@
       "narasi": "suara/tutorial/A08-halaman-keep/005.mp3"
     },
     {
-      "mulai": 22.29,
-      "selesai": 26.26,
+      "mulai": 22.24,
+      "selesai": 25.7,
       "teks": "Orderan Saya hanya menampilkan pelanggan yang Anda pegang.",
       "sorot": "Orderan Saya",
       "narasiDari": "[warmly] Orderan Saya hanya menampilkan pelanggan yang Anda pegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/006.mp3"
     },
     {
-      "mulai": 26.61,
-      "selesai": 30.58,
+      "mulai": 26.0,
+      "selesai": 29.49,
       "teks": "Kalau mau lihat pelanggan semua admin, klik Semua Orderan.",
       "sorot": "Semua Orderan",
       "klik": true,
@@ -146,92 +146,92 @@
       "narasi": "suara/tutorial/A08-halaman-keep/007.mp3"
     },
     {
-      "mulai": 31.23,
-      "selesai": 35.27,
+      "mulai": 29.94,
+      "selesai": 34.0,
       "teks": "Satu kartu adalah satu pelanggan. Contohnya kartu Tika ini.",
       "narasiDari": "[cheerfully] Satu kartu adalah satu pelanggan. Contohnya kartu Tika ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/008.mp3"
     },
     {
-      "mulai": 35.62,
-      "selesai": 40.14,
+      "mulai": 34.3,
+      "selesai": 38.22,
       "teks": "Di sebelah namanya ada level pelanggan dan admin yang memegangnya.",
       "narasiDari": "[friendly] Di sebelah namanya ada level pelanggan dan admin yang memegangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/009.mp3"
     },
     {
-      "mulai": 40.49,
-      "selesai": 44.53,
+      "mulai": 38.52,
+      "selesai": 43.15,
       "teks": "Sudah Ready 3 pcs, artinya 3 barang Tika sudah ada di toko.",
       "sorot": "Sudah Ready",
       "narasiDari": "[friendly] Sudah redi tiga pis, artinya tiga barang Tika sudah ada di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/010.mp3"
     },
     {
-      "mulai": 44.88,
-      "selesai": 48.72,
+      "mulai": 43.45,
+      "selesai": 47.74,
       "teks": "Belum Ready 2 pcs, artinya 2 barang lagi masih ditunggu.",
       "sorot": "Belum Ready",
       "narasiDari": "[friendly] Belum redi dua pis, artinya dua barang lagi masih ditunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/011.mp3"
     },
     {
-      "mulai": 49.07,
-      "selesai": 53.59,
+      "mulai": 48.04,
+      "selesai": 52.01,
       "teks": "Lunas dan Belum lunas menghitung pcs yang sudah dan belum dibayar.",
       "sorot": "Lunas",
       "narasiDari": "[friendly] Lunas dan Belum lunas menghitung pis yang sudah dan belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/012.mp3"
     },
     {
-      "mulai": 53.94,
-      "selesai": 57.91,
+      "mulai": 52.31,
+      "selesai": 56.21,
       "teks": "Belum ditagihkan artinya barangnya belum masuk ke tagihan.",
       "sorot": "Belum ditagihkan",
       "narasiDari": "[friendly] Belum ditagihkan artinya barangnya belum masuk ke tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/013.mp3"
     },
     {
-      "mulai": 58.26,
-      "selesai": 62.51,
+      "mulai": 56.51,
+      "selesai": 60.39,
       "teks": "Nominal belum lunas adalah sisa yang masih harus dibayar Tika.",
       "sorot": "Nominal belum lunas",
       "narasiDari": "[friendly] Nominal belum lunas adalah sisa yang masih harus dibayar Tika. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/014.mp3"
     },
     {
-      "mulai": 62.86,
-      "selesai": 65.81,
+      "mulai": 60.69,
+      "selesai": 63.57,
       "teks": "Angkanya sudah dipotong DP yang Tika bayar.",
       "narasiDari": "[warmly] Angkanya sudah dipotong d.p. yang Tika bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/015.mp3"
     },
     {
-      "mulai": 66.16,
-      "selesai": 70.95,
+      "mulai": 63.87,
+      "selesai": 68.28,
       "teks": "Kalau tertulis harga menyusul, berarti harga barangnya belum Anda isi.",
       "narasiDari": "[friendly] Kalau tertulis harga menyusul, berarti harga barangnya belum Anda isi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/016.mp3"
     },
     {
-      "mulai": 71.3,
-      "selesai": 76.3,
+      "mulai": 68.58,
+      "selesai": 72.82,
       "teks": "Batas keep adalah sisa waktu sebelum barang ready stock dilepas otomatis.",
       "sorot": "Batas keep",
       "narasiDari": "[friendly] Batas kip adalah sisa waktu sebelum barang redi stok dilepas otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/017.mp3"
     },
     {
-      "mulai": 76.95,
-      "selesai": 82.09,
+      "mulai": 73.27,
+      "selesai": 77.87,
       "teks": "Pelanggannya sudah banyak? Ketik nama atau nomor HP-nya di kotak pencarian.",
       "klik": true,
       "narasiDari": "[cheerfully] Pelanggannya sudah banyak? Ketik nama atau nomor hapé-nya di kotak pencarian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/018.mp3"
     },
     {
-      "mulai": 82.44,
-      "selesai": 86.62,
+      "mulai": 78.17,
+      "selesai": 81.73,
       "teks": "Kalau mau mencari berdasarkan kondisi barangnya, klik Filter.",
       "sorot": "Filter",
       "klik": true,
@@ -239,63 +239,63 @@
       "narasi": "suara/tutorial/A08-halaman-keep/019.mp3"
     },
     {
-      "mulai": 86.97,
-      "selesai": 91.07,
+      "mulai": 82.03,
+      "selesai": 85.47,
       "teks": "Di tiap pilihan sudah tertulis jumlah pelanggan dan pcs-nya.",
       "narasiDari": "[friendly] Di tiap pilihan sudah tertulis jumlah pelanggan dan pis-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/020.mp3"
     },
     {
-      "mulai": 91.42,
-      "selesai": 95.4,
+      "mulai": 85.77,
+      "selesai": 89.75,
       "teks": "Lunas, belum dikirim artinya barangnya tinggal Anda kirim.",
       "sorot": "Lunas, belum dikirim",
       "narasiDari": "[friendly] Lunas, belum dikirim artinya barangnya tinggal Anda kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/021.mp3"
     },
     {
-      "mulai": 95.75,
-      "selesai": 100.95,
+      "mulai": 90.05,
+      "selesai": 95.55,
       "teks": "Ready, belum lunas artinya barangnya ada, tapi pembayarannya masih ditunggu.",
       "sorot": "Ready, belum lunas",
       "narasiDari": "[friendly] Redi, belum lunas artinya barangnya ada, tapi pembayarannya masih ditunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/022.mp3"
     },
     {
-      "mulai": 101.3,
-      "selesai": 105.34,
+      "mulai": 95.85,
+      "selesai": 100.34,
       "teks": "Ready, belum ditagih artinya Anda belum membuat tagihannya.",
       "sorot": "Ready, belum ditagih",
       "narasiDari": "[friendly] Redi, belum ditagih artinya Anda belum membuat tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/023.mp3"
     },
     {
-      "mulai": 105.69,
-      "selesai": 110.63,
+      "mulai": 100.64,
+      "selesai": 106.15,
       "teks": "Lunas, belum ready artinya sudah dibayar, tapi barangnya masih ditunggu.",
       "sorot": "Lunas, belum ready",
       "narasiDari": "[warmly] Lunas, belum redi artinya sudah dibayar, tapi barangnya masih ditunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/024.mp3"
     },
     {
-      "mulai": 110.98,
-      "selesai": 115.02,
+      "mulai": 106.45,
+      "selesai": 111.03,
       "teks": "Belum ready, belum lunas isinya barang PO yang belum lunas.",
       "sorot": "Belum ready, belum lunas",
       "narasiDari": "[friendly] Belum redi, belum lunas isinya barang p.o. yang belum lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/025.mp3"
     },
     {
-      "mulai": 115.37,
-      "selesai": 119.41,
+      "mulai": 111.33,
+      "selesai": 115.511,
       "teks": "Hangus dalam 24 jam isinya keep yang waktunya hampir habis.",
       "sorot": "Hangus dalam 24 jam",
       "narasiDari": "[friendly] Hangus dalam dua puluh empat jam isinya kip yang waktunya hampir habis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/026.mp3"
     },
     {
-      "mulai": 119.76,
-      "selesai": 124.35,
+      "mulai": 115.811,
+      "selesai": 120.571,
       "teks": "Misalnya, pilih Ready, belum ditagih. Daftarnya langsung tersaring.",
       "sorot": "Ready, belum ditagih",
       "klik": true,
@@ -303,8 +303,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/027.mp3"
     },
     {
-      "mulai": 124.7,
-      "selesai": 129.01,
+      "mulai": 120.871,
+      "selesai": 125.061,
       "teks": "Mau lihat semuanya lagi? Klik Filter, lalu pilih Semua pembeli.",
       "sorot": "Semua pembeli",
       "klik": true,
@@ -312,8 +312,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/028.mp3"
     },
     {
-      "mulai": 129.36,
-      "selesai": 133.81,
+      "mulai": 125.361,
+      "selesai": 129.301,
       "teks": "Di sebelahnya ada Riwayat, isinya barang yang baru masuk ke Keep.",
       "sorot": "Riwayat",
       "klik": true,
@@ -321,22 +321,22 @@
       "narasi": "suara/tutorial/A08-halaman-keep/029.mp3"
     },
     {
-      "mulai": 134.16,
-      "selesai": 138.68,
+      "mulai": 129.601,
+      "selesai": 134.431,
       "teks": "Dari sini kelihatan siapa yang menambahkan, barang apa, dan kapan.",
       "narasiDari": "[friendly] Dari sini kelihatan siapa yang menambahkan, barang apa, dan kapan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/030.mp3"
     },
     {
-      "mulai": 139.33,
-      "selesai": 142.9,
+      "mulai": 134.881,
+      "selesai": 138.121,
       "teks": "Tika chat, mau tambah satu Khimar Salma warna Black.",
       "narasiDari": "[cheerfully] Tika chat, mau tambah satu Khimar Salma warna Black. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/031.mp3"
     },
     {
-      "mulai": 143.25,
-      "selesai": 146.12,
+      "mulai": 138.421,
+      "selesai": 141.271,
       "teks": "Kembali ke daftar Keep, lalu klik Pesanan.",
       "sorot": "Pesanan",
       "klik": true,
@@ -344,31 +344,31 @@
       "narasi": "suara/tutorial/A08-halaman-keep/032.mp3"
     },
     {
-      "mulai": 146.47,
-      "selesai": 149.62,
+      "mulai": 141.571,
+      "selesai": 145.151,
       "teks": "Ketik nama atau nomor WA-nya, lalu pilih Tika.",
       "klik": true,
       "narasiDari": "[warmly] Ketik nama atau nomor w.a.-nya, lalu pilih Tika. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/033.mp3"
     },
     {
-      "mulai": 149.97,
-      "selesai": 154.56,
+      "mulai": 145.451,
+      "selesai": 149.741,
       "teks": "Kalau namanya belum ada, tambahkan dulu lewat Akun, menu Pelanggan.",
       "narasiDari": "[friendly] Kalau namanya belum ada, tambahkan dulu lewat Akun, menu Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/034.mp3"
     },
     {
-      "mulai": 154.91,
-      "selesai": 157.65,
+      "mulai": 150.041,
+      "selesai": 153.171,
       "teks": "Cari produknya, lalu pilih Khimar Salma.",
       "klik": true,
       "narasiDari": "[friendly] Cari produknya, lalu pilih Khimar Salma. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/035.mp3"
     },
     {
-      "mulai": 158.0,
-      "selesai": 161.08,
+      "mulai": 153.471,
+      "selesai": 156.791,
       "teks": "Isi 1 di warna Black, lalu klik Buat Pesanan.",
       "sorot": "Buat Pesanan",
       "klik": true,
@@ -376,23 +376,23 @@
       "narasi": "suara/tutorial/A08-halaman-keep/036.mp3"
     },
     {
-      "mulai": 161.43,
-      "selesai": 165.95,
+      "mulai": 157.091,
+      "selesai": 161.001,
       "teks": "Barangnya langsung masuk ke Keep Tika, dan stoknya ikut berkurang.",
       "narasiDari": "[friendly] Barangnya langsung masuk ke kip Tika, dan stoknya ikut berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/037.mp3"
     },
     {
-      "mulai": 166.3,
-      "selesai": 170.89,
+      "mulai": 161.301,
+      "selesai": 165.301,
       "teks": "Kalau sudah di halaman Tika, bisa juga lewat tombol Produk di atas.",
       "sorot": "Produk",
       "narasiDari": "[friendly] Kalau sudah di halaman Tika, bisa juga lewat tombol Produk di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/038.mp3"
     },
     {
-      "mulai": 171.24,
-      "selesai": 175.35,
+      "mulai": 165.601,
+      "selesai": 168.741,
       "teks": "Barangnya belum ada di website? Pakai Tambah Produk Non Web.",
       "sorot": "Tambah Produk Non Web",
       "klik": true,
@@ -400,77 +400,77 @@
       "narasi": "suara/tutorial/A08-halaman-keep/039.mp3"
     },
     {
-      "mulai": 175.7,
-      "selesai": 180.22,
+      "mulai": 169.041,
+      "selesai": 173.971,
       "teks": "Isi nama, harga, dan jumlahnya, lalu pilih Ready atau Belum Ready.",
       "narasiDari": "[friendly] Isi nama, harga, dan jumlahnya, lalu pilih redi atau Belum redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/040.mp3"
     },
     {
-      "mulai": 180.57,
-      "selesai": 184.55,
+      "mulai": 174.271,
+      "selesai": 177.621,
       "teks": "Produk ini hanya masuk ke Keep, tidak tampil di toko Anda.",
       "narasiDari": "[friendly] Produk ini hanya masuk ke kip, tidak tampil di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/041.mp3"
     },
     {
-      "mulai": 185.2,
-      "selesai": 188.21,
+      "mulai": 178.071,
+      "selesai": 181.301,
       "teks": "Sekarang klik kartu Tika. Kita lihat isinya.",
       "klik": true,
       "narasiDari": "[cheerfully] Sekarang klik kartu Tika. Kita lihat isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/042.mp3"
     },
     {
-      "mulai": 188.56,
-      "selesai": 191.51,
+      "mulai": 181.601,
+      "selesai": 184.641,
       "teks": "WA untuk langsung membuka chat dengan Tika.",
       "sorot": "WA",
       "narasiDari": "[friendly] w.a. untuk langsung membuka chat dengan Tika. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/043.mp3"
     },
     {
-      "mulai": 191.86,
-      "selesai": 194.66,
+      "mulai": 184.941,
+      "selesai": 187.591,
       "teks": "Tagihan untuk melihat semua tagihan Tika.",
       "sorot": "Tagihan",
       "narasiDari": "[friendly] Tagihan untuk melihat semua tagihan Tika. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/044.mp3"
     },
     {
-      "mulai": 195.01,
-      "selesai": 198.51,
+      "mulai": 187.891,
+      "selesai": 190.931,
       "teks": "Saldo untuk melihat uang titipan Tika di toko Anda.",
       "sorot": "Saldo",
       "narasiDari": "[friendly] Saldo untuk melihat uang titipan Tika di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/045.mp3"
     },
     {
-      "mulai": 198.86,
-      "selesai": 203.51,
+      "mulai": 191.231,
+      "selesai": 195.511,
       "teks": "Ada juga Login Ke Akun Pelanggan, untuk melihat toko dari akun Tika.",
       "sorot": "Login Ke Akun Pelanggan",
       "narasiDari": "[friendly] Ada juga Login Ke Akun Pelanggan, untuk melihat toko dari akun Tika. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/046.mp3"
     },
     {
-      "mulai": 203.86,
-      "selesai": 207.91,
+      "mulai": 195.811,
+      "selesai": 199.591,
       "teks": "Pakai seperlunya, karena setiap kali dipakai akan tercatat.",
       "narasiDari": "[friendly] Pakai seperlunya, karena setiap kali dipakai akan tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/047.mp3"
     },
     {
-      "mulai": 208.56,
-      "selesai": 212.12,
+      "mulai": 200.041,
+      "selesai": 204.061,
       "teks": "Barang Tika dibagi dua, Belum Ready dan Sudah Ready.",
       "sorot": "Belum Ready",
       "narasiDari": "[cheerfully] Barang Tika dibagi dua, Belum redi dan Sudah redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/048.mp3"
     },
     {
-      "mulai": 212.47,
-      "selesai": 217.26,
+      "mulai": 204.361,
+      "selesai": 208.801,
       "teks": "Sudah Ready isinya barang ready stock dan barang PO yang sudah datang.",
       "sorot": "Sudah Ready",
       "klik": true,
@@ -478,30 +478,30 @@
       "narasi": "suara/tutorial/A08-halaman-keep/049.mp3"
     },
     {
-      "mulai": 217.61,
-      "selesai": 221.72,
+      "mulai": 209.101,
+      "selesai": 212.781,
       "teks": "Tulisan Ready sejak menunjukkan tanggal barangnya mulai ada.",
       "sorot": "Ready sejak",
       "narasiDari": "[friendly] Tulisan redi sejak menunjukkan tanggal barangnya mulai ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/050.mp3"
     },
     {
-      "mulai": 222.07,
-      "selesai": 226.52,
+      "mulai": 213.081,
+      "selesai": 217.321,
       "teks": "Kotak di atas merangkum jumlah barang dan total yang belum lunas.",
       "narasiDari": "[warmly] Kotak di atas merangkum jumlah barang dan total yang belum lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/051.mp3"
     },
     {
-      "mulai": 226.87,
-      "selesai": 231.8,
+      "mulai": 217.621,
+      "selesai": 222.051,
       "teks": "DP yang sudah dibayar langsung dipotong, jadi tidak perlu dihitung lagi.",
       "narasiDari": "[friendly] Dé-pé yang sudah dibayar langsung dipotong, jadi tidak perlu dihitung lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/052.mp3"
     },
     {
-      "mulai": 232.15,
-      "selesai": 236.54,
+      "mulai": 222.351,
+      "selesai": 226.941,
       "teks": "Sekarang klik Belum Ready. Isinya barang PO yang masih ditunggu.",
       "sorot": "Belum Ready",
       "klik": true,
@@ -509,146 +509,146 @@
       "narasi": "suara/tutorial/A08-halaman-keep/053.mp3"
     },
     {
-      "mulai": 236.89,
-      "selesai": 241.07,
+      "mulai": 227.241,
+      "selesai": 231.341,
       "teks": "Label di pojok kartunya menunjukkan PO itu sudah sampai mana.",
       "narasiDari": "[friendly] Label di pojok kartunya menunjukkan p.o. itu sudah sampai mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/054.mp3"
     },
     {
-      "mulai": 241.42,
-      "selesai": 246.35,
+      "mulai": 231.641,
+      "selesai": 238.161,
       "teks": "Open PO artinya PO masih buka. PO Ditutup artinya pesanan sudah dikunci.",
       "sorot": "Open PO",
       "narasiDari": "[friendly] Open p.o. artinya p.o. masih buka. p.o. ditutup artinya pesanan sudah dikunci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/055.mp3"
     },
     {
-      "mulai": 246.7,
-      "selesai": 250.6,
+      "mulai": 238.461,
+      "selesai": 242.331,
       "teks": "Sedang Produksi artinya barangnya sedang dibuat supplier.",
       "sorot": "Sedang Produksi",
       "narasiDari": "[friendly] Sedang Produksi artinya barangnya sedang dibuat supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/056.mp3"
     },
     {
-      "mulai": 250.95,
-      "selesai": 255.95,
+      "mulai": 242.631,
+      "selesai": 246.781,
       "teks": "Kalau baru datang sebagian, yang pesan duluan dapat barangnya lebih dulu.",
       "narasiDari": "[friendly] Kalau baru datang sebagian, yang pesan duluan dapat barangnya lebih dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/057.mp3"
     },
     {
-      "mulai": 256.6,
-      "selesai": 260.51,
+      "mulai": 247.231,
+      "selesai": 250.891,
       "teks": "Di bawah tiap barang ada label. Kita bahas satu per satu.",
       "narasiDari": "[cheerfully] Di bawah tiap barang ada label. Kita bahas satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/058.mp3"
     },
     {
-      "mulai": 260.86,
-      "selesai": 263.94,
+      "mulai": 251.191,
+      "selesai": 254.651,
       "teks": "Belum Lunas artinya barang itu belum dibayar.",
       "sorot": "Belum Lunas",
       "narasiDari": "[friendly] Belum Lunas artinya barang itu belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/059.mp3"
     },
     {
-      "mulai": 264.29,
-      "selesai": 268.19,
+      "mulai": 254.951,
+      "selesai": 259.621,
       "teks": "Kalau tertulis 2/3 Lunas, baru 2 dari 3 pcs yang dibayar.",
       "narasiDari": "[warmly] Kalau tertulis dua per tiga Lunas, baru dua dari tiga pis yang dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/060.mp3"
     },
     {
-      "mulai": 268.54,
-      "selesai": 272.04,
+      "mulai": 259.921,
+      "selesai": 263.851,
       "teks": "Lunas artinya semua pcs di baris itu sudah dibayar.",
       "sorot": "Lunas",
       "narasiDari": "[friendly] Lunas artinya semua pis di baris itu sudah dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/061.mp3"
     },
     {
-      "mulai": 272.39,
-      "selesai": 276.43,
+      "mulai": 264.151,
+      "selesai": 268.681,
       "teks": "DP Lunas artinya uang mukanya sudah masuk, tinggal sisanya.",
       "sorot": "DP Lunas",
       "narasiDari": "[friendly] Dé-pé Lunas artinya uang mukanya sudah masuk, tinggal sisanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/062.mp3"
     },
     {
-      "mulai": 276.78,
-      "selesai": 279.72,
+      "mulai": 268.981,
+      "selesai": 271.711,
       "teks": "Klik labelnya untuk membuka tagihan DP-nya.",
       "klik": true,
       "narasiDari": "[friendly] Klik labelnya untuk membuka tagihan dé-pé-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/063.mp3"
     },
     {
-      "mulai": 280.07,
-      "selesai": 284.25,
+      "mulai": 272.011,
+      "selesai": 277.641,
       "teks": "DP Belum Lunas artinya tagihan DP-nya masih menunggu dibayar.",
       "sorot": "DP Belum Lunas",
       "narasiDari": "[friendly] Dé-pé Belum Lunas artinya tagihan dé-pé-nya masih menunggu dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/064.mp3"
     },
     {
-      "mulai": 284.6,
-      "selesai": 288.23,
+      "mulai": 277.941,
+      "selesai": 282.621,
       "teks": "DP Belum Ditagih artinya tagihan DP-nya belum dibuat.",
       "sorot": "DP Belum Ditagih",
       "narasiDari": "[friendly] Dé-pé Belum Ditagih artinya tagihan dé-pé-nya belum dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/065.mp3"
     },
     {
-      "mulai": 288.58,
-      "selesai": 293.72,
+      "mulai": 282.921,
+      "selesai": 288.591,
       "teks": "Ditagih di Tagihan Barang artinya DP-nya ikut dibayar di tagihan barangnya.",
       "sorot": "Ditagih di Tagihan Barang",
       "narasiDari": "[friendly] Ditagih di Tagihan Barang artinya d.p.-nya ikut dibayar di tagihan barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/066.mp3"
     },
     {
-      "mulai": 294.07,
-      "selesai": 298.18,
+      "mulai": 288.891,
+      "selesai": 293.011,
       "teks": "Gagal Produksi artinya barangnya tidak jadi dibuat supplier.",
       "sorot": "Gagal Produksi",
       "narasiDari": "[friendly] Gagal Produksi artinya barangnya tidak jadi dibuat supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/067.mp3"
     },
     {
-      "mulai": 298.53,
-      "selesai": 303.53,
+      "mulai": 293.311,
+      "selesai": 297.921,
       "teks": "Kalau tertulis Batal, barang itu sudah dibatalkan dan tidak ikut ditagih.",
       "sorot": "Batal",
       "narasiDari": "[friendly] Kalau tertulis Batal, barang itu sudah dibatalkan dan tidak ikut ditagih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/068.mp3"
     },
     {
-      "mulai": 303.88,
-      "selesai": 307.99,
+      "mulai": 298.221,
+      "selesai": 301.841,
       "teks": "Kalau ada nomor tagihan, klik saja untuk membuka tagihannya.",
       "klik": true,
       "narasiDari": "[warmly] Kalau ada nomor tagihan, klik saja untuk membuka tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/069.mp3"
     },
     {
-      "mulai": 308.64,
-      "selesai": 311.65,
+      "mulai": 302.291,
+      "selesai": 305.611,
       "teks": "Tika mau ganti Rok Laila dari ukuran M ke L.",
       "narasiDari": "[cheerfully] Tika mau ganti Rok Laila dari ukuran M ke L. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/070.mp3"
     },
     {
-      "mulai": 312.0,
-      "selesai": 315.97,
+      "mulai": 305.911,
+      "selesai": 309.371,
       "teks": "Selama barangnya belum masuk produksi, masih bisa diganti.",
       "narasiDari": "[friendly] Selama barangnya belum masuk produksi, masih bisa diganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/071.mp3"
     },
     {
-      "mulai": 316.32,
-      "selesai": 318.93,
+      "mulai": 309.671,
+      "selesai": 312.461,
       "teks": "Di kartu Rok Laila, klik Edit Variasi.",
       "sorot": "Edit Variasi",
       "klik": true,
@@ -656,24 +656,24 @@
       "narasi": "suara/tutorial/A08-halaman-keep/072.mp3"
     },
     {
-      "mulai": 319.28,
-      "selesai": 322.91,
+      "mulai": 312.761,
+      "selesai": 316.861,
       "teks": "Hapus ukuran M, tambahkan ukuran L, lalu klik Simpan.",
       "klik": true,
       "narasiDari": "[friendly] Hapus ukuran M, tambahkan ukuran L, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/073.mp3"
     },
     {
-      "mulai": 323.26,
-      "selesai": 327.64,
+      "mulai": 317.161,
+      "selesai": 321.001,
       "teks": "Kalau tertulis Variasi terkunci, barangnya sudah masuk produksi.",
       "sorot": "Variasi terkunci",
       "narasiDari": "[friendly] Kalau tertulis Variasi terkunci, barangnya sudah masuk produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/074.mp3"
     },
     {
-      "mulai": 327.99,
-      "selesai": 332.37,
+      "mulai": 321.301,
+      "selesai": 326.071,
       "teks": "Ada pesan khusus? Klik Catatan, misalnya tulis: titipan Bu Rani.",
       "sorot": "Catatan",
       "klik": true,
@@ -681,8 +681,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/075.mp3"
     },
     {
-      "mulai": 332.72,
-      "selesai": 337.31,
+      "mulai": 326.371,
+      "selesai": 330.501,
       "teks": "Klik Simpan Catatan. Catatannya langsung tampil di bawah barangnya.",
       "sorot": "Simpan Catatan",
       "klik": true,
@@ -690,8 +690,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/076.mp3"
     },
     {
-      "mulai": 337.96,
-      "selesai": 342.28,
+      "mulai": 330.951,
+      "selesai": 335.121,
       "teks": "Kembali ke Sudah Ready. Tika mau tambah satu Khimar Dusty lagi.",
       "sorot": "Sudah Ready",
       "klik": true,
@@ -699,8 +699,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/077.mp3"
     },
     {
-      "mulai": 342.63,
-      "selesai": 345.43,
+      "mulai": 335.421,
+      "selesai": 339.291,
       "teks": "Di baris Dusty, klik Ubah, lalu Ubah Pcs.",
       "sorot": "Ubah Pcs",
       "klik": true,
@@ -708,31 +708,31 @@
       "narasi": "suara/tutorial/A08-halaman-keep/078.mp3"
     },
     {
-      "mulai": 345.78,
-      "selesai": 349.14,
+      "mulai": 339.591,
+      "selesai": 343.151,
       "teks": "Naikkan dari 2 ke 3, dan baca dulu keterangannya.",
       "klik": true,
       "narasiDari": "[friendly] Naikkan dari dua ke tiga, dan baca dulu keterangannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/079.mp3"
     },
     {
-      "mulai": 349.49,
-      "selesai": 354.01,
+      "mulai": 343.451,
+      "selesai": 348.731,
       "teks": "Di situ tertulis stok berkurang 1 dan nilai pesanan naik Rp80.000.",
       "narasiDari": "[friendly] Di situ tertulis stok berkurang satu dan nilai pesanan naik delapan puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/080.mp3"
     },
     {
-      "mulai": 354.36,
-      "selesai": 356.76,
+      "mulai": 349.031,
+      "selesai": 351.811,
       "teks": "Kalau sudah pas, klik Simpan 3 pcs.",
       "klik": true,
       "narasiDari": "[friendly] Kalau sudah pas, klik Simpan tiga pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/081.mp3"
     },
     {
-      "mulai": 357.11,
-      "selesai": 361.08,
+      "mulai": 352.111,
+      "selesai": 356.451,
       "teks": "Karena ambil 3, Tika minta harga khusus. Klik Ubah Diskon.",
       "sorot": "Ubah Diskon",
       "klik": true,
@@ -740,8 +740,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/082.mp3"
     },
     {
-      "mulai": 361.43,
-      "selesai": 365.88,
+      "mulai": 356.751,
+      "selesai": 362.841,
       "teks": "Ada tiga cara. Persen, misalnya diisi 10, harganya jadi Rp72.000.",
       "sorot": "Persen",
       "klik": true,
@@ -749,8 +749,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/083.mp3"
     },
     {
-      "mulai": 366.23,
-      "selesai": 370.55,
+      "mulai": 363.141,
+      "selesai": 369.441,
       "teks": "Nominal Rp, misalnya dipotong Rp10.000, harganya jadi Rp70.000.",
       "sorot": "Nominal Rp",
       "klik": true,
@@ -758,8 +758,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/084.mp3"
     },
     {
-      "mulai": 370.9,
-      "selesai": 375.49,
+      "mulai": 369.741,
+      "selesai": 374.881,
       "teks": "Atau Harga akhir. Ketik saja 70.000, potongannya dihitung otomatis.",
       "sorot": "Harga akhir",
       "klik": true,
@@ -767,8 +767,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/085.mp3"
     },
     {
-      "mulai": 375.84,
-      "selesai": 380.84,
+      "mulai": 375.181,
+      "selesai": 379.851,
       "teks": "Hasilnya terlihat di kotak Yang Dibayar Pembeli. Lalu klik Simpan Diskon.",
       "sorot": "Simpan Diskon",
       "klik": true,
@@ -776,23 +776,23 @@
       "narasi": "suara/tutorial/A08-halaman-keep/086.mp3"
     },
     {
-      "mulai": 381.19,
-      "selesai": 385.37,
+      "mulai": 380.151,
+      "selesai": 384.361,
       "teks": "Sekarang di barisnya ada tanda bahwa diskonnya diatur manual.",
       "narasiDari": "[warmly] Sekarang di barisnya ada tanda bahwa diskonnya diatur manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/087.mp3"
     },
     {
-      "mulai": 385.72,
-      "selesai": 389.89,
+      "mulai": 384.661,
+      "selesai": 389.011,
       "teks": "Mau dikembalikan? Buka lagi, lalu klik Pakai diskon otomatis.",
       "sorot": "Pakai diskon otomatis",
       "narasiDari": "[friendly] Mau dikembalikan? Buka lagi, lalu klik Pakai diskon otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/088.mp3"
     },
     {
-      "mulai": 390.24,
-      "selesai": 394.76,
+      "mulai": 389.311,
+      "selesai": 393.531,
       "teks": "Kalau yang salah harga jualnya, bukan diskonnya, pakai Ubah Harga.",
       "sorot": "Ubah Harga",
       "klik": true,
@@ -800,46 +800,46 @@
       "narasi": "suara/tutorial/A08-halaman-keep/089.mp3"
     },
     {
-      "mulai": 395.11,
-      "selesai": 399.09,
+      "mulai": 393.831,
+      "selesai": 397.691,
       "teks": "Yang berubah hanya pesanan Tika. Harga di toko tetap sama.",
       "narasiDari": "[friendly] Yang berubah hanya pesanan Tika. Harga di toko tetap sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/090.mp3"
     },
     {
-      "mulai": 399.44,
-      "selesai": 405.4,
+      "mulai": 397.991,
+      "selesai": 402.771,
       "teks": "Pelanggan punya voucher? Pasang lewat Tambahkan Voucher, sebelum memberi diskon manual.",
       "sorot": "Tambahkan Voucher",
       "narasiDari": "[friendly] Pelanggan punya voucher? Pasang lewat Tambahkan Voucher, sebelum memberi diskon manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/091.mp3"
     },
     {
-      "mulai": 405.75,
-      "selesai": 410.27,
+      "mulai": 403.071,
+      "selesai": 406.941,
       "teks": "Tombol harga dan diskon hanya tampil untuk admin yang diberi izin.",
       "narasiDari": "[friendly] Tombol harga dan diskon hanya tampil untuk admin yang diberi izin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/092.mp3"
     },
     {
-      "mulai": 410.62,
-      "selesai": 415.75,
+      "mulai": 407.241,
+      "selesai": 412.031,
       "teks": "Setelah barangnya ditagih, ubah harganya lewat Edit Tagihan, bukan di sini.",
       "sorot": "Edit Tagihan",
       "narasiDari": "[friendly] Setelah barangnya ditagih, ubah harganya lewat Edit Tagihan, bukan di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/093.mp3"
     },
     {
-      "mulai": 416.4,
-      "selesai": 419.97,
+      "mulai": 412.481,
+      "selesai": 415.451,
       "teks": "Tika tidak jadi ambil yang Black. Centang barangnya.",
       "klik": true,
       "narasiDari": "[cheerfully] Tika tidak jadi ambil yang Black. Centang barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/094.mp3"
     },
     {
-      "mulai": 420.32,
-      "selesai": 424.01,
+      "mulai": 415.751,
+      "selesai": 419.251,
       "teks": "Tombol pilihannya muncul di bawah. Klik Cancel Produk.",
       "sorot": "Cancel Produk",
       "klik": true,
@@ -847,37 +847,37 @@
       "narasi": "suara/tutorial/A08-halaman-keep/095.mp3"
     },
     {
-      "mulai": 424.36,
-      "selesai": 428.54,
+      "mulai": 419.551,
+      "selesai": 423.541,
       "teks": "Baca dulu bagian Yang akan terjadi, supaya tidak salah batal.",
       "sorot": "Yang akan terjadi",
       "narasiDari": "[warmly] Baca dulu bagian Yang akan terjadi, supaya tidak salah batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/096.mp3"
     },
     {
-      "mulai": 428.89,
-      "selesai": 433.14,
+      "mulai": 423.841,
+      "selesai": 427.301,
       "teks": "Stok ready stock kembali ke toko sebanyak pcs yang dibatalkan.",
       "narasiDari": "[friendly] Stok redi stok kembali ke toko sebanyak pis yang dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/097.mp3"
     },
     {
-      "mulai": 433.49,
-      "selesai": 438.83,
+      "mulai": 427.601,
+      "selesai": 431.871,
       "teks": "Kalau barang PO sudah datang, dialihkan dulu ke pelanggan yang masih menunggu.",
       "narasiDari": "[friendly] Kalau barang p.o. sudah datang, dialihkan dulu ke pelanggan yang masih menunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/098.mp3"
     },
     {
-      "mulai": 439.18,
-      "selesai": 443.22,
+      "mulai": 432.171,
+      "selesai": 435.741,
       "teks": "Kalau barangnya sudah dibayar, uangnya masuk ke saldo Tika.",
       "narasiDari": "[friendly] Kalau barangnya sudah dibayar, uangnya masuk ke saldo Tika. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/099.mp3"
     },
     {
-      "mulai": 443.57,
-      "selesai": 447.54,
+      "mulai": 436.041,
+      "selesai": 439.971,
       "teks": "Pilih siapa yang minta batal. Di sini, Permintaan pembeli.",
       "sorot": "Permintaan pembeli",
       "klik": true,
@@ -885,8 +885,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/100.mp3"
     },
     {
-      "mulai": 447.89,
-      "selesai": 451.8,
+      "mulai": 440.271,
+      "selesai": 444.551,
       "teks": "Klik Ya, Cancel 1 Pcs. Tika otomatis dapat pemberitahuan.",
       "sorot": "Ya, Cancel",
       "klik": true,
@@ -894,15 +894,15 @@
       "narasi": "suara/tutorial/A08-halaman-keep/101.mp3"
     },
     {
-      "mulai": 452.45,
-      "selesai": 456.76,
+      "mulai": 445.001,
+      "selesai": 449.341,
       "teks": "Sebelum ditagih, kirim dulu rekapnya supaya Tika bisa mengecek.",
       "narasiDari": "[cheerfully] Sebelum ditagih, kirim dulu rekapnya supaya Tika bisa mengecek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/102.mp3"
     },
     {
-      "mulai": 457.11,
-      "selesai": 459.51,
+      "mulai": 449.641,
+      "selesai": 452.231,
       "teks": "Klik Rekap Barang. Ada dua pilihan.",
       "sorot": "Rekap Barang",
       "klik": true,
@@ -910,32 +910,32 @@
       "narasi": "suara/tutorial/A08-halaman-keep/103.mp3"
     },
     {
-      "mulai": 459.86,
-      "selesai": 464.04,
+      "mulai": 452.531,
+      "selesai": 456.771,
       "teks": "Versi Detail berisi rincian tiap warna, ukuran, dan harganya.",
       "sorot": "Versi Detail",
       "narasiDari": "[friendly] Versi Detail berisi rincian tiap warna, ukuran, dan harganya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/104.mp3"
     },
     {
-      "mulai": 464.39,
-      "selesai": 467.75,
+      "mulai": 457.071,
+      "selesai": 460.131,
       "teks": "Versi Ringkas cukup satu baris untuk tiap produk.",
       "sorot": "Versi Ringkas",
       "narasiDari": "[warmly] Versi Ringkas cukup satu baris untuk tiap produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/105.mp3"
     },
     {
-      "mulai": 468.1,
-      "selesai": 471.86,
+      "mulai": 460.431,
+      "selesai": 463.931,
       "teks": "Pilih salah satu, dan pesannya sudah siap di chat Tika.",
       "klik": true,
       "narasiDari": "[friendly] Pilih salah satu, dan pesannya sudah siap di chat Tika. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/106.mp3"
     },
     {
-      "mulai": 472.21,
-      "selesai": 477.28,
+      "mulai": 464.231,
+      "selesai": 468.761,
       "teks": "Mau rekap sebagian saja? Centang dulu barangnya, baru klik Rekap Terpilih.",
       "sorot": "Rekap Terpilih",
       "klik": true,
@@ -943,23 +943,23 @@
       "narasi": "suara/tutorial/A08-halaman-keep/107.mp3"
     },
     {
-      "mulai": 477.93,
-      "selesai": 481.22,
+      "mulai": 469.211,
+      "selesai": 472.621,
       "teks": "Rekapnya sudah cocok, sekarang waktunya menagih.",
       "narasiDari": "[cheerfully] Rekapnya sudah cocok, sekarang waktunya menagih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/108.mp3"
     },
     {
-      "mulai": 481.57,
-      "selesai": 484.79,
+      "mulai": 472.921,
+      "selesai": 475.991,
       "teks": "Tika mau bayar 2 Khimar dulu. Centang barisnya.",
       "klik": true,
       "narasiDari": "[friendly] Tika mau bayar dua Khimar dulu. Centang barisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/109.mp3"
     },
     {
-      "mulai": 485.14,
-      "selesai": 489.18,
+      "mulai": 476.291,
+      "selesai": 479.891,
       "teks": "Karena barangnya belum mau dikirim, klik Buat Tagihan Saja.",
       "sorot": "Buat Tagihan Saja",
       "klik": true,
@@ -967,8 +967,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/110.mp3"
     },
     {
-      "mulai": 489.53,
-      "selesai": 493.09,
+      "mulai": 480.191,
+      "selesai": 484.421,
       "teks": "Ubah Qty ditagihkan dari 3 jadi 2, lalu klik Lanjut.",
       "sorot": "Qty ditagihkan",
       "klik": true,
@@ -976,15 +976,15 @@
       "narasi": "suara/tutorial/A08-halaman-keep/111.mp3"
     },
     {
-      "mulai": 493.44,
-      "selesai": 497.0,
+      "mulai": 484.721,
+      "selesai": 490.441,
       "teks": "Cek lagi. Dua pcs kali Rp70.000, totalnya Rp140.000.",
       "narasiDari": "[friendly] Cek lagi. Dua pis kali tujuh puluh ribu rupiah, totalnya seratus empat puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/112.mp3"
     },
     {
-      "mulai": 497.35,
-      "selesai": 501.87,
+      "mulai": 490.741,
+      "selesai": 494.841,
       "teks": "Klik Terbitkan Tagihan, dan tagihannya langsung bisa dibayar Tika.",
       "sorot": "Terbitkan Tagihan",
       "klik": true,
@@ -992,8 +992,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/113.mp3"
     },
     {
-      "mulai": 502.22,
-      "selesai": 506.61,
+      "mulai": 495.141,
+      "selesai": 499.001,
       "teks": "Klik Bagikan Tagihan ke WhatsApp, lalu kirim tagihannya ke Tika.",
       "sorot": "Bagikan Tagihan ke WhatsApp",
       "klik": true,
@@ -1001,45 +1001,45 @@
       "narasi": "suara/tutorial/A08-halaman-keep/114.mp3"
     },
     {
-      "mulai": 506.96,
-      "selesai": 511.75,
+      "mulai": 499.301,
+      "selesai": 503.861,
       "teks": "Kembali ke Keep. Barangnya masih ada, sekarang sudah bernomor tagihan.",
       "klik": true,
       "narasiDari": "[friendly] Kembali ke kip. Barangnya masih ada, sekarang sudah bernomor tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/115.mp3"
     },
     {
-      "mulai": 512.1,
-      "selesai": 517.17,
+      "mulai": 504.161,
+      "selesai": 508.901,
       "teks": "Labelnya berubah jadi Ditahan tagihan, lengkap dengan sisa tempo bayarnya.",
       "sorot": "Ditahan tagihan",
       "narasiDari": "[friendly] Labelnya berubah jadi Ditahan tagihan, lengkap dengan sisa témpo bayarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/116.mp3"
     },
     {
-      "mulai": 517.52,
-      "selesai": 522.11,
+      "mulai": 509.201,
+      "selesai": 513.611,
       "teks": "Artinya barangnya disimpan untuk Tika sampai batas waktu bayar itu.",
       "narasiDari": "[friendly] Artinya barangnya disimpan untuk Tika sampai batas waktu bayar itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/117.mp3"
     },
     {
-      "mulai": 522.46,
-      "selesai": 526.64,
+      "mulai": 513.911,
+      "selesai": 517.811,
       "teks": "Sisa 1 pcs-nya belum ditagih, dan bisa Anda tagih belakangan.",
       "narasiDari": "[friendly] Sisa satu pis-nya belum ditagih, dan bisa Anda tagih belakangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/118.mp3"
     },
     {
-      "mulai": 527.29,
-      "selesai": 531.6,
+      "mulai": 518.261,
+      "selesai": 522.611,
       "teks": "Oh, Tika berubah pikiran. Semua barangnya mau dikirim sekalian.",
       "narasiDari": "[cheerfully] Oh, Tika berubah pikiran. Semua barangnya mau dikirim sekalian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/119.mp3"
     },
     {
-      "mulai": 531.95,
-      "selesai": 534.9,
+      "mulai": 522.911,
+      "selesai": 526.421,
       "teks": "Klik Semua, lalu klik Buat Tagihan + Kirim.",
       "sorot": "Buat Tagihan + Kirim",
       "klik": true,
@@ -1047,22 +1047,22 @@
       "narasi": "suara/tutorial/A08-halaman-keep/120.mp3"
     },
     {
-      "mulai": 535.25,
-      "selesai": 539.49,
+      "mulai": 526.721,
+      "selesai": 530.801,
       "teks": "Tagihan yang tadi ikut digabung, jadi Tika cukup bayar sekali.",
       "narasiDari": "[friendly] Tagihan yang tadi ikut digabung, jadi Tika cukup bayar sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/121.mp3"
     },
     {
-      "mulai": 539.84,
-      "selesai": 543.82,
+      "mulai": 531.101,
+      "selesai": 535.511,
       "teks": "DP gamisnya Rp50.000 juga otomatis dipotong dari totalnya.",
       "narasiDari": "[friendly] Dé-pé gamisnya lima puluh ribu rupiah juga otomatis dipotong dari totalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/122.mp3"
     },
     {
-      "mulai": 544.17,
-      "selesai": 546.63,
+      "mulai": 535.811,
+      "selesai": 538.671,
       "teks": "Klik Lanjut, lalu isi pengirimannya.",
       "sorot": "Lanjut",
       "klik": true,
@@ -1070,70 +1070,70 @@
       "narasi": "suara/tutorial/A08-halaman-keep/123.mp3"
     },
     {
-      "mulai": 546.98,
-      "selesai": 551.91,
+      "mulai": 538.971,
+      "selesai": 543.631,
       "teks": "Pilih dari Alamat Tersimpan, atau klik Alamat Baru dan tempel dari chat.",
       "sorot": "Alamat Tersimpan",
       "narasiDari": "[friendly] Pilih dari Alamat Tersimpan, atau klik Alamat Baru dan tempel dari chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/124.mp3"
     },
     {
-      "mulai": 552.26,
-      "selesai": 555.76,
+      "mulai": 543.931,
+      "selesai": 547.251,
       "teks": "Cek kecamatannya, karena ongkir dihitung dari situ.",
       "narasiDari": "[friendly] Cek kecamatannya, karena ongkir dihitung dari situ. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/125.mp3"
     },
     {
-      "mulai": 556.11,
-      "selesai": 560.49,
+      "mulai": 547.551,
+      "selesai": 551.471,
       "teks": "Kalau dikirim atas nama toko Tika, pilih Kirim sebagai dropship.",
       "sorot": "Kirim sebagai dropship",
       "narasiDari": "[friendly] Kalau dikirim atas nama toko Tika, pilih Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/126.mp3"
     },
     {
-      "mulai": 560.84,
-      "selesai": 564.26,
+      "mulai": 551.771,
+      "selesai": 554.941,
       "teks": "Pilih ekspedisinya, dan ongkirnya langsung muncul.",
       "klik": true,
       "narasiDari": "[friendly] Pilih ekspedisinya, dan ongkirnya langsung muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/127.mp3"
     },
     {
-      "mulai": 564.61,
-      "selesai": 568.38,
+      "mulai": 555.241,
+      "selesai": 558.411,
       "teks": "Kalau barangnya diambil sendiri, pilih Ambil di Tempat.",
       "sorot": "Ambil di Tempat",
       "narasiDari": "[friendly] Kalau barangnya diambil sendiri, pilih Ambil di Tempat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/128.mp3"
     },
     {
-      "mulai": 568.73,
-      "selesai": 572.5,
+      "mulai": 558.711,
+      "selesai": 562.151,
       "teks": "Kalau Tika sudah pesan kurir, pilih Punya Resi Sendiri.",
       "sorot": "Punya Resi Sendiri",
       "narasiDari": "[friendly] Kalau Tika sudah pesan kurir, pilih Punya Resi Sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/129.mp3"
     },
     {
-      "mulai": 572.85,
-      "selesai": 576.82,
+      "mulai": 562.451,
+      "selesai": 566.041,
       "teks": "Di bawah ada pilihan Kirim sekarang, tanpa menunggu lunas.",
       "sorot": "Kirim sekarang, tanpa menunggu lunas",
       "narasiDari": "[friendly] Di bawah ada pilihan Kirim sekarang, tanpa menunggu lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/130.mp3"
     },
     {
-      "mulai": 577.17,
-      "selesai": 581.69,
+      "mulai": 566.341,
+      "selesai": 570.451,
       "teks": "Centang hanya kalau Anda memang mengizinkan Tika bayar belakangan.",
       "narasiDari": "[friendly] Centang hanya kalau Anda memang mengizinkan Tika bayar belakangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/131.mp3"
     },
     {
-      "mulai": 582.04,
-      "selesai": 585.81,
+      "mulai": 570.751,
+      "selesai": 574.932,
       "teks": "Kali ini kita lewati. Klik Lanjut, lalu cek rinciannya.",
       "sorot": "Lanjut",
       "klik": true,
@@ -1141,8 +1141,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/132.mp3"
     },
     {
-      "mulai": 586.16,
-      "selesai": 589.58,
+      "mulai": 575.232,
+      "selesai": 578.782,
       "teks": "Kalau sudah benar, klik Terbitkan Tagihan + Kirim.",
       "sorot": "Terbitkan Tagihan + Kirim",
       "klik": true,
@@ -1150,38 +1150,38 @@
       "narasi": "suara/tutorial/A08-halaman-keep/133.mp3"
     },
     {
-      "mulai": 589.93,
-      "selesai": 593.15,
+      "mulai": 579.082,
+      "selesai": 582.362,
       "teks": "Di Keep muncul label Kirim otomatis saat lunas.",
       "sorot": "Kirim otomatis saat lunas",
       "narasiDari": "[friendly] Di kip muncul label Kirim otomatis saat lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/134.mp3"
     },
     {
-      "mulai": 593.5,
-      "selesai": 598.3,
+      "mulai": 582.662,
+      "selesai": 587.042,
       "teks": "Jadi setelah Tika melunasi, paketnya langsung masuk ke tab Pengiriman.",
       "sorot": "Pengiriman",
       "narasiDari": "[friendly] Jadi setelah Tika melunasi, paketnya langsung masuk ke tab Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/135.mp3"
     },
     {
-      "mulai": 598.95,
-      "selesai": 602.65,
+      "mulai": 587.492,
+      "selesai": 590.632,
       "teks": "Kalau barangnya sudah lunas, tidak perlu ditagih lagi.",
       "narasiDari": "[cheerfully] Kalau barangnya sudah lunas, tidak perlu ditagih lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/136.mp3"
     },
     {
-      "mulai": 603.0,
-      "selesai": 606.9,
+      "mulai": 590.932,
+      "selesai": 594.842,
       "teks": "Contohnya Nisa. Barangnya sudah dibayar, tinggal dikirim.",
       "narasiDari": "[friendly] Contohnya Nisa. Barangnya sudah dibayar, tinggal dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/137.mp3"
     },
     {
-      "mulai": 607.25,
-      "selesai": 611.36,
+      "mulai": 595.142,
+      "selesai": 599.362,
       "teks": "Klik kartu Nisa, centang barangnya, lalu klik Request Kirim.",
       "sorot": "Request Kirim",
       "klik": true,
@@ -1189,16 +1189,16 @@
       "narasi": "suara/tutorial/A08-halaman-keep/138.mp3"
     },
     {
-      "mulai": 611.71,
-      "selesai": 615.55,
+      "mulai": 599.662,
+      "selesai": 603.202,
       "teks": "Cek jumlahnya di Qty kirim. Boleh dikirim sebagian dulu.",
       "sorot": "Qty kirim",
       "narasiDari": "[friendly] Cek jumlahnya di kuantiti kirim. Boleh dikirim sebagian dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/139.mp3"
     },
     {
-      "mulai": 615.9,
-      "selesai": 618.91,
+      "mulai": 603.502,
+      "selesai": 606.582,
       "teks": "Klik Lanjut, lalu pilih alamat dan kurirnya.",
       "sorot": "Lanjut",
       "klik": true,
@@ -1206,8 +1206,8 @@
       "narasi": "suara/tutorial/A08-halaman-keep/140.mp3"
     },
     {
-      "mulai": 619.26,
-      "selesai": 621.59,
+      "mulai": 606.882,
+      "selesai": 609.552,
       "teks": "Terakhir, klik Buat Request Kirim.",
       "sorot": "Buat Request Kirim",
       "klik": true,
@@ -1215,99 +1215,99 @@
       "narasi": "suara/tutorial/A08-halaman-keep/141.mp3"
     },
     {
-      "mulai": 621.94,
-      "selesai": 625.77,
+      "mulai": 609.852,
+      "selesai": 613.122,
       "teks": "Barangnya keluar dari Keep dan pindah ke tab Pengiriman.",
       "sorot": "Pengiriman",
       "narasiDari": "[friendly] Barangnya keluar dari kip dan pindah ke tab Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/142.mp3"
     },
     {
-      "mulai": 626.12,
-      "selesai": 630.92,
+      "mulai": 613.422,
+      "selesai": 617.542,
       "teks": "Kalau sudah lunas tapi pelanggan mau nitip dulu, biarkan saja di Keep.",
       "narasiDari": "[friendly] Kalau sudah lunas tapi pelanggan mau nitip dulu, biarkan saja di kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/143.mp3"
     },
     {
-      "mulai": 631.27,
-      "selesai": 634.83,
+      "mulai": 617.842,
+      "selesai": 621.432,
       "teks": "Jadi, ada tiga tombol, tergantung kondisi barangnya.",
       "narasiDari": "[friendly] Jadi, ada tiga tombol, tergantung kondisi barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/144.mp3"
     },
     {
-      "mulai": 635.18,
-      "selesai": 638.06,
+      "mulai": 621.732,
+      "selesai": 624.692,
       "teks": "Mau dibayar dulu, pilih Buat Tagihan Saja.",
       "sorot": "Buat Tagihan Saja",
       "narasiDari": "[friendly] Mau dibayar dulu, pilih Buat Tagihan Saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/145.mp3"
     },
     {
-      "mulai": 638.41,
-      "selesai": 642.31,
+      "mulai": 624.992,
+      "selesai": 629.102,
       "teks": "Mau dibayar sekalian dikirim, pilih Buat Tagihan + Kirim.",
       "sorot": "Buat Tagihan + Kirim",
       "narasiDari": "[friendly] Mau dibayar sekalian dikirim, pilih Buat Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/146.mp3"
     },
     {
-      "mulai": 642.66,
-      "selesai": 645.06,
+      "mulai": 629.402,
+      "selesai": 631.662,
       "teks": "Sudah lunas, tinggal Request Kirim.",
       "sorot": "Request Kirim",
       "narasiDari": "[friendly] Sudah lunas, tinggal Request Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/147.mp3"
     },
     {
-      "mulai": 645.71,
-      "selesai": 649.61,
+      "mulai": 632.112,
+      "selesai": 635.762,
       "teks": "Terakhir, Batas keep. Ini hanya untuk barang ready stock.",
       "sorot": "Batas keep",
       "narasiDari": "[cheerfully] Terakhir, Batas kip. Ini hanya untuk barang redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/148.mp3"
     },
     {
-      "mulai": 649.96,
-      "selesai": 655.24,
+      "mulai": 636.062,
+      "selesai": 641.072,
       "teks": "Bawaannya 7 hari. Kalau belum dibayar, barangnya dilepas dan stoknya kembali.",
       "narasiDari": "[friendly] Bawaannya tujuh hari. Kalau belum dibayar, barangnya dilepas dan stoknya kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/149.mp3"
     },
     {
-      "mulai": 655.59,
-      "selesai": 660.04,
+      "mulai": 641.372,
+      "selesai": 645.122,
       "teks": "Barang yang sudah masuk tagihan mengikuti tempo bayar tagihannya.",
       "narasiDari": "[warmly] Barang yang sudah masuk tagihan mengikuti témpo bayar tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/150.mp3"
     },
     {
-      "mulai": 660.39,
-      "selesai": 664.7,
+      "mulai": 645.422,
+      "selesai": 649.052,
       "teks": "Barang yang sudah dilepas masih tercatat di bagian Keep hangus.",
       "sorot": "Keep hangus",
       "narasiDari": "[friendly] Barang yang sudah dilepas masih tercatat di bagian kip hangus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/151.mp3"
     },
     {
-      "mulai": 665.05,
-      "selesai": 668.96,
+      "mulai": 649.352,
+      "selesai": 653.002,
       "teks": "Barang PO tidak punya batas keep, jadi tidak akan hangus.",
       "narasiDari": "[friendly] Barang p.o. tidak punya batas kip, jadi tidak akan hangus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/152.mp3"
     },
     {
-      "mulai": 669.31,
-      "selesai": 672.8,
+      "mulai": 653.302,
+      "selesai": 656.902,
       "teks": "Lama batasnya bisa Anda ubah di Pengaturan Website.",
       "sorot": "Pengaturan Website",
       "narasiDari": "[friendly] Lama batasnya bisa Anda ubah di Pengaturan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/153.mp3"
     },
     {
-      "mulai": 673.15,
-      "selesai": 676.37,
+      "mulai": 657.202,
+      "selesai": 660.452,
       "teks": "Supaya rapi, cek Keep setiap hari lewat Filter.",
       "sorot": "Filter",
       "klik": true,
@@ -1315,39 +1315,39 @@
       "narasi": "suara/tutorial/A08-halaman-keep/154.mp3"
     },
     {
-      "mulai": 676.72,
-      "selesai": 681.58,
+      "mulai": 660.752,
+      "selesai": 665.322,
       "teks": "Mulai dari Hangus dalam 24 jam. Hubungi pelanggannya sebelum terlambat.",
       "sorot": "Hangus dalam 24 jam",
       "narasiDari": "[friendly] Mulai dari Hangus dalam dua puluh empat jam. Hubungi pelanggannya sebelum terlambat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/155.mp3"
     },
     {
-      "mulai": 681.93,
-      "selesai": 685.56,
+      "mulai": 665.622,
+      "selesai": 669.312,
       "teks": "Lanjut ke Ready, belum ditagih, lalu buat tagihannya.",
       "sorot": "Ready, belum ditagih",
       "narasiDari": "[friendly] Lanjut ke redi, belum ditagih, lalu buat tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/156.mp3"
     },
     {
-      "mulai": 685.91,
-      "selesai": 690.02,
+      "mulai": 669.612,
+      "selesai": 673.762,
       "teks": "Terakhir Lunas, belum dikirim, supaya paketnya segera jalan.",
       "sorot": "Lunas, belum dikirim",
       "narasiDari": "[friendly] Terakhir Lunas, belum dikirim, supaya paketnya segera jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/157.mp3"
     },
     {
-      "mulai": 690.37,
-      "selesai": 694.28,
+      "mulai": 674.062,
+      "selesai": 677.822,
       "teks": "Nah, pesanan pelanggan Anda sekarang rapi di satu tempat.",
       "narasiDari": "[cheerfully] Nah, pesanan pelanggan Anda sekarang rapi di satu tempat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/158.mp3"
     },
     {
-      "mulai": 694.63,
-      "selesai": 699.08,
+      "mulai": 678.122,
+      "selesai": 682.362,
       "teks": "Soal tagihannya, kita bahas di video berikutnya. Selamat bekerja!",
       "narasiDari": "[cheerfully] Soal tagihannya, kita bahas di video berikutnya. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A08-halaman-keep/159.mp3"
