@@ -249,6 +249,8 @@ const zoomKetukan = new Map();
   // Bahasa "ind" wajib: tanpa itu tesseract diam-diam tak membaca apa pun (19 Des, ep4: 4d sempat lolos kosong).
   try { ada = /\bind\b/.test(execFileSync("tesseract", ["--list-langs"], { stdio: ["ignore", "pipe", "pipe"] }).toString()); } catch {}
   if (!ada) AWAS("tesseract + bahasa ind (apt tesseract-ocr-ind) tidak ada: cek layar error (4d) dilewati, jalankan cek-sop di cloud");
+  // OCR ±5 menit untuk episode 11 menit. --tanpa-ocr hanya bila mp4 rekamannya tidak berubah sejak OCR terakhir lolos (hanya data kotak yang digeser).
+  else if (process.argv.includes("--tanpa-ocr")) AWAS("cek layar error (4d) dilewati karena --tanpa-ocr: pastikan mp4 rekaman sama dengan yang terakhir lolos OCR");
   else if (existsSync(mp4)) {
     const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b/i;
     const dir = execFileSync("mktemp", ["-d"]).toString().trim();
@@ -285,7 +287,8 @@ const zoomKetukan = new Map();
     for (const baris of hasil.split("\n")) {
       const [f, isi] = baris.split("\t");
       // "Gagal (0)" = nama status di papan PreOrder (chip dan tombolnya), bukan pesan error.
-      const m = isi?.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").match(POLA);
+      // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
+      const m = isi?.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
       if (m) temuan.set(f, m[0]);
     }
     for (const [f, kata] of [...temuan].sort()) {

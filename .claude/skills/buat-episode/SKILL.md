@@ -282,6 +282,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   langkah di `scripts/rekam/<kode>-langkah.cjs`, lalu `susun-reel.py` menatanya ke waktu kata di suara jadi. Klik dan sorot disebut dengan kata yang
   diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
   Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
+- **Jumlah bingkai hasil gabungan harus sama** dengan yang dicetak `susun-reel.py` ("seharusnya N"). Butir terakhir yang melewati ujung langkah
+  membuat semua langkah sesudahnya terlambat dari suara (A04: 0,2 dtk); skripnya memberi AWAS, majukan butir itu lewat `-geser.json`.
 - **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar
   kotak, jadi di baris yang rapat bisa menimpa tulisan sebelah) → cek-sop. Hanya letak atau waktu sorot yang berubah: pakai `--data`, videonya tetap.
 - **Samarkan data lama toko contoh dengan daftar putih**, bukan daftar hitam: hanya nama, nomor, dan email data khusus video yang boleh tampil, sisanya diganti

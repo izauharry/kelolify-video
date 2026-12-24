@@ -183,6 +183,8 @@ def kerjakan(arg):
                 di += 1
             pasang(im); x['b'] = max(di, round(x['b'] * FPS) if x['jenis'] != 'klik' else di) / FPS
         keadaan.append((x['a'], x['b'], seb, kini, x['no'], x.get('lembar', '')))
+    # Butir terakhir yang melewati ujung potongan memanjangkan videonya: semua potongan sesudahnya jadi terlambat dari suara (A04).
+    if di > f1: AWAS.append(f'{n:02d}: butir terakhir melewati ujung potongan {(di - f1) / FPS:.2f} dtk, majukan')
     tahan(f1)
     if enc:
         enc.stdin.close()
