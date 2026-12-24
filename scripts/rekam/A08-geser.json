@@ -1,0 +1,355 @@
+{
+ "01": {
+  "4": {
+   "w2": -0.05
+  },
+  "5": {
+   "w": "kresek"
+  }
+ },
+ "04": {
+  "8": {
+   "w": 0.1
+  },
+  "9": {
+   "w": "dulu",
+   "w2": "Akun,"
+  },
+  "19": {
+   "w": "lewat"
+  },
+  "tambah": [
+   {
+    "no": 18.5,
+    "jenis": "sorot",
+    "k": 38,
+    "w": "sudah",
+    "w2": "Tika,",
+    "label": "halaman Tika",
+    "kotak": {
+     "x": 46,
+     "y": 24,
+     "w": 136,
+     "h": 50
+    }
+   }
+  ],
+  "6": {
+   "w": 1.1
+  }
+ },
+ "06": {
+  "tambah": [
+   {
+    "no": 10.5,
+    "jenis": "sorot",
+    "k": 53,
+    "w": "Isinya",
+    "w2": -0.05,
+    "label": "barang yang masih ditunggu",
+    "kotak": {
+     "x": 16,
+     "y": 455,
+     "w": 358,
+     "h": 325
+    }
+   }
+  ],
+  "17": {
+   "kotak": {
+    "x": 16,
+    "y": 294,
+    "w": 358,
+    "h": 322
+   }
+  }
+ },
+ "08": {
+  "6": {
+   "w": 1.45
+  },
+  "7": {
+   "w": 2.6
+  }
+ },
+ "09": {
+  "26": {
+   "w": 0.9
+  },
+  "27": {
+   "w": 1.95
+  },
+  "29": {
+   "w": 0.5
+  },
+  "tambah": [
+   {
+    "no": 21.5,
+    "jenis": "sorot",
+    "k": 85,
+    "w": "potongannya",
+    "w2": -0.05,
+    "label": "potongan dihitung otomatis",
+    "kotak": {
+     "x": 24,
+     "y": 506,
+     "w": 342,
+     "h": 22
+    }
+   },
+   {
+    "no": 30.5,
+    "jenis": "sorot",
+    "k": 90,
+    "w": "berubah",
+    "w2": "Tika.",
+    "label": "harga jual pesanan ini",
+    "kotak": {
+     "x": 16,
+     "y": 258,
+     "w": 358,
+     "h": 74
+    }
+   }
+  ]
+ },
+ "10": {
+  "tambah": [
+   {
+    "no": 13.5,
+    "jenis": "sorot",
+    "k": 101,
+    "w": "Tika",
+    "w2": -0.05,
+    "label": "Tika",
+    "kotak": {
+     "x": 46,
+     "y": 24,
+     "w": 136,
+     "h": 50
+    }
+   }
+  ]
+ },
+ "11": {
+  "10": {
+   "w": "Rekap#2",
+   "w2": -0.05
+  },
+  "6": {
+   "nama": "rekap satu baris"
+  }
+ },
+ "12": {
+  "14": {
+   "w": 0.85
+  },
+  "15": {
+   "w": 1.3
+  },
+  "tambah": [
+   {
+    "no": 1.5,
+    "jenis": "sorot",
+    "k": 108,
+    "w": "sekarang",
+    "w2": -0.05,
+    "label": "total belum lunas",
+    "kotak": {
+     "x": 16,
+     "y": 320,
+     "w": 358,
+     "h": 76
+    }
+   },
+   {
+    "no": 3.5,
+    "jenis": "sorot",
+    "k": 110,
+    "w": "barangnya",
+    "w2": "dikirim,",
+    "label": "Khimar Dusty dicentang",
+    "kotak": {
+     "x": 28,
+     "y": 456,
+     "w": 334,
+     "h": 144
+    }
+   },
+   {
+    "no": 10.5,
+    "jenis": "sorot",
+    "k": 113,
+    "w": "tagihannya",
+    "w2": -0.05,
+    "label": "tagihan terbit",
+    "kotak": {
+     "x": 16,
+     "y": 143,
+     "w": 358,
+     "h": 192
+    }
+   }
+  ],
+  "12": {
+   "kotak": {
+    "x": 8,
+    "y": 262,
+    "w": 320,
+    "h": 195
+   }
+  }
+ },
+ "13": {
+  "tambah": [
+   {
+    "no": 9.5,
+    "jenis": "sorot",
+    "k": 123,
+    "w": "isi",
+    "w2": -0.05,
+    "label": "langkah Pengiriman",
+    "kotak": {
+     "x": 144,
+     "y": 92,
+     "w": 88,
+     "h": 34
+    }
+   }
+  ],
+  "2": {
+   "kotak": {
+    "x": 16,
+    "y": 455,
+    "w": 358,
+    "h": 308
+   }
+  }
+ },
+ "14": {
+  "10": {
+   "w": "lalu",
+   "w2": 1.78
+  },
+  "11": {
+   "w": 1.85
+  },
+  "13": {
+   "w": 0.5
+  },
+  "23": {
+   "w": "sekalian"
+  },
+  "17": {
+   "kotak": {
+    "x": 16,
+    "y": 454.5,
+    "w": 358,
+    "h": 270
+   }
+  }
+ },
+ "15": {
+  "2": {
+   "buang": true
+  },
+  "tambah": [
+   {
+    "no": 3.5,
+    "jenis": "sorot",
+    "k": 149,
+    "w": 0.1,
+    "w2": "hari.",
+    "label": "Batas keep 7 hari",
+    "kotak": {
+     "x": 151.52,
+     "y": 540,
+     "w": 143.14,
+     "h": 21
+    }
+   },
+   {
+    "no": 18.5,
+    "jenis": "sorot",
+    "k": 158,
+    "w": "pesanan",
+    "w2": -0.05,
+    "label": "pesanan pelanggan",
+    "kotak": {
+     "x": 16,
+     "y": 278,
+     "w": 358,
+     "h": 334
+    }
+   },
+   {
+    "no": 18.6,
+    "jenis": "sorot",
+    "k": 159,
+    "w": "tagihannya,",
+    "w2": "berikutnya.",
+    "label": "Tagihan",
+    "kotak": {
+     "x": 202,
+     "y": 776,
+     "w": 48,
+     "h": 56
+    }
+   }
+  ]
+ },
+ "03": {
+  "tambah": [
+   {
+    "no": 14.5,
+    "jenis": "sorot",
+    "k": 28,
+    "w": 0.1,
+    "w2": "lagi?",
+    "label": "saringan yang aktif",
+    "kotak": {
+     "x": 16,
+     "y": 276,
+     "w": 358,
+     "h": 40
+    }
+   }
+  ],
+  "7": {
+   "kotak": {
+    "x": 293.5,
+    "y": 301.25,
+    "w": 71.5,
+    "h": 274
+   }
+  }
+ },
+ "07": {
+  "10": {
+   "nama": "buka tagihan DP"
+  }
+ },
+ "02": {
+  "6": {
+   "w2": -0.05,
+   "kotak": {
+    "x": 194,
+    "y": 316,
+    "w": 169,
+    "h": 44.33
+   },
+   "nama": "Lunas dan Belum lunas"
+  },
+  "7": {
+   "buang": true
+  },
+  "12": {
+   "kotak": {
+    "x": 235.73,
+    "y": 415.5,
+    "w": 122.27,
+    "h": 40
+   }
+  }
+ }
+}
