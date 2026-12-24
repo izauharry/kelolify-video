@@ -1,0 +1,969 @@
+{
+  "id": "A11-pengaturan-website",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan, dirapikan dari suara jadi.",
+  "label": "Tutorial admin · Episode 11",
+  "judul": "Isi Pengaturan Website",
+  "sorotJudul": "Website",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A11-pengaturan-website",
+  "potong": {
+    "mulai": 0,
+    "selesai": 737.82
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Buka Pengaturan Website",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Identitas Toko: nama dan logo",
+      "mulai": 43.79
+    },
+    {
+      "nomor": 3,
+      "judul": "Identitas Toko: WhatsApp Admin",
+      "mulai": 101.05
+    },
+    {
+      "nomor": 4,
+      "judul": "Tampil di Google (SEO)",
+      "mulai": 153.05
+    },
+    {
+      "nomor": 5,
+      "judul": "Pembeli: Pendaftaran Pelanggan Baru",
+      "mulai": 219.85
+    },
+    {
+      "nomor": 6,
+      "judul": "Pembeli Tanpa Akun",
+      "mulai": 263.16
+    },
+    {
+      "nomor": 7,
+      "judul": "Batas Keep Ready Stock",
+      "mulai": 299.64
+    },
+    {
+      "nomor": 8,
+      "judul": "Tempo Bayar Tagihan",
+      "mulai": 343.42
+    },
+    {
+      "nomor": 9,
+      "judul": "Tagihan Tanpa ACC dan Mode Tagihan",
+      "mulai": 395.49
+    },
+    {
+      "nomor": 10,
+      "judul": "Biaya Dropship/Packing",
+      "mulai": 470.42
+    },
+    {
+      "nomor": 11,
+      "judul": "Untuk mitra: Katalog dan Direktori",
+      "mulai": 501.19
+    },
+    {
+      "nomor": 12,
+      "judul": "Dropship Shopee dan TikTok Shop",
+      "mulai": 561.89
+    },
+    {
+      "nomor": 13,
+      "judul": "Produk & Stok",
+      "mulai": 637.32
+    },
+    {
+      "nomor": 14,
+      "judul": "Simpan Setelan",
+      "mulai": 697.72
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.4,
+      "selesai": 5.39,
+      "teks": "Halo! Toko online-nya sudah jadi, tapi aturannya belum Anda atur?"
+    },
+    {
+      "mulai": 5.74,
+      "selesai": 10.66,
+      "teks": "Tenang, hampir semuanya ada di satu halaman: Pengaturan Website.",
+      "sorot": "Pengaturan Website"
+    },
+    {
+      "mulai": 11.01,
+      "selesai": 15.36,
+      "teks": "Yuk, kita bahas satu per satu, lengkap dengan contohnya."
+    },
+    {
+      "mulai": 15.71,
+      "selesai": 18.28,
+      "teks": "Klik Akun di kanan bawah layar.",
+      "sorot": "Akun"
+    },
+    {
+      "mulai": 18.63,
+      "selesai": 23.19,
+      "teks": "Geser ke kelompok Pengaturan, lalu klik Pengaturan Website.",
+      "sorot": "Pengaturan Website"
+    },
+    {
+      "mulai": 23.54,
+      "selesai": 28.68,
+      "teks": "Isinya lima bagian, mulai dari Identitas Toko sampai Produk & Stok.",
+      "sorot": "Identitas Toko"
+    },
+    {
+      "mulai": 29.03,
+      "selesai": 33.66,
+      "teks": "Tombol simpannya cuma satu, di paling bawah: Simpan Setelan.",
+      "sorot": "Simpan Setelan"
+    },
+    {
+      "mulai": 34.01,
+      "selesai": 38.15,
+      "teks": "Jadi atur semuanya dulu, baru simpan sekali di akhir."
+    },
+    {
+      "mulai": 38.5,
+      "selesai": 43.14,
+      "teks": "Kalau menunya tidak ada, minta izinnya ke pemilik toko dulu."
+    },
+    {
+      "mulai": 43.79,
+      "selesai": 45.79,
+      "teks": "Mulai dari Nama toko.",
+      "sorot": "Nama toko"
+    },
+    {
+      "mulai": 46.14,
+      "selesai": 50.49,
+      "teks": "Tulis nama yang dikenal pelanggan, misalnya Rumah Naura."
+    },
+    {
+      "mulai": 50.84,
+      "selesai": 55.47,
+      "teks": "Nama ini tampil di website, tagihan, struk, dan label kirim."
+    },
+    {
+      "mulai": 55.82,
+      "selesai": 59.53,
+      "teks": "Pesan WhatsApp dari toko juga memakai nama ini."
+    },
+    {
+      "mulai": 59.88,
+      "selesai": 63.09,
+      "teks": "Jadi cek lagi ejaannya sebelum disimpan."
+    },
+    {
+      "mulai": 63.44,
+      "selesai": 68.14,
+      "teks": "Di bawahnya ada logo. Klik Unggah Logo, lalu pilih gambarnya.",
+      "sorot": "Unggah Logo"
+    },
+    {
+      "mulai": 68.49,
+      "selesai": 73.06,
+      "teks": "Kalau sudah ada logonya, tulisan tombolnya jadi Ganti Logo.",
+      "sorot": "Ganti Logo"
+    },
+    {
+      "mulai": 73.41,
+      "selesai": 77.33,
+      "teks": "Pakai gambar persegi, minimal 512 kali 512 piksel."
+    },
+    {
+      "mulai": 77.68,
+      "selesai": 80.39,
+      "teks": "Ukuran filenya paling besar 2 MB."
+    },
+    {
+      "mulai": 80.74,
+      "selesai": 85.09,
+      "teks": "Logo ini juga jadi gambar aplikasi toko di HP pelanggan."
+    },
+    {
+      "mulai": 85.44,
+      "selesai": 91.0,
+      "teks": "Khusus logo, gambarnya langsung tersimpan, tidak menunggu Simpan Setelan.",
+      "sorot": "Simpan Setelan"
+    },
+    {
+      "mulai": 91.35,
+      "selesai": 96.06,
+      "teks": "Pelanggan yang sudah install aplikasinya perlu install ulang."
+    },
+    {
+      "mulai": 96.41,
+      "selesai": 100.4,
+      "teks": "Setelah itu, baru logo barunya muncul di HP mereka."
+    },
+    {
+      "mulai": 101.05,
+      "selesai": 103.19,
+      "teks": "Lanjut ke WhatsApp Admin.",
+      "sorot": "WhatsApp Admin"
+    },
+    {
+      "mulai": 103.54,
+      "selesai": 107.81,
+      "teks": "Isi nomor yang memang dipakai untuk melayani pelanggan."
+    },
+    {
+      "mulai": 108.16,
+      "selesai": 113.01,
+      "teks": "Tombol Hubungi Admin di website akan membuka chat ke nomor ini.",
+      "sorot": "Hubungi Admin"
+    },
+    {
+      "mulai": 113.36,
+      "selesai": 118.07,
+      "teks": "Sudah diisi? Klik Coba buka, tulisan kecil di bawah nomornya.",
+      "sorot": "Coba buka"
+    },
+    {
+      "mulai": 118.42,
+      "selesai": 123.34,
+      "teks": "Kalau yang terbuka chat ke nomor toko Anda, berarti sudah benar."
+    },
+    {
+      "mulai": 123.69,
+      "selesai": 128.33,
+      "teks": "Lalu ada saklar Tombol Order via WhatsApp di halaman produk.",
+      "sorot": "Order via WhatsApp"
+    },
+    {
+      "mulai": 128.68,
+      "selesai": 132.74,
+      "teks": "Tombol ini tampil untuk pengunjung yang belum login."
+    },
+    {
+      "mulai": 133.09,
+      "selesai": 137.51,
+      "teks": "Mereka klik tombolnya, dan pesanannya masuk ke chat Anda."
+    },
+    {
+      "mulai": 137.86,
+      "selesai": 142.43,
+      "teks": "Tapi pesanan dari chat tidak otomatis tercatat di Kelolify."
+    },
+    {
+      "mulai": 142.78,
+      "selesai": 147.34,
+      "teks": "Jadi Anda perlu mencatatnya sendiri sebagai pesanan manual."
+    },
+    {
+      "mulai": 147.69,
+      "selesai": 152.4,
+      "teks": "Kalau maunya semua pelanggan daftar dulu, matikan saklar ini."
+    },
+    {
+      "mulai": 153.05,
+      "selesai": 155.47,
+      "teks": "Berikutnya, Tampil di Google.",
+      "sorot": "Tampil di Google"
+    },
+    {
+      "mulai": 155.82,
+      "selesai": 160.74,
+      "teks": "Bagian ini mengatur tulisan toko Anda di hasil pencarian Google."
+    },
+    {
+      "mulai": 161.09,
+      "selesai": 164.66,
+      "teks": "Di Judul di Google, tulis apa yang Anda jual.",
+      "sorot": "Judul di Google"
+    },
+    {
+      "mulai": 165.01,
+      "selesai": 168.57,
+      "teks": "Misalnya, Grosir Gamis dan Hijab Rumah Naura."
+    },
+    {
+      "mulai": 168.92,
+      "selesai": 173.49,
+      "teks": "Usahakan tidak lebih dari 60 huruf, supaya tidak terpotong."
+    },
+    {
+      "mulai": 173.84,
+      "selesai": 178.47,
+      "teks": "Di Deskripsi di Google, ceritakan sedikit tentang toko Anda.",
+      "sorot": "Deskripsi di Google"
+    },
+    {
+      "mulai": 178.82,
+      "selesai": 183.46,
+      "teks": "Misalnya, gamis harian untuk ibu dan anak, bisa beli grosir."
+    },
+    {
+      "mulai": 183.81,
+      "selesai": 188.44,
+      "teks": "Batasnya 160 huruf, dan hitungannya terlihat di bawah kotak."
+    },
+    {
+      "mulai": 188.79,
+      "selesai": 193.5,
+      "teks": "Hasilnya bisa langsung dilihat di Perkiraan tampil di Google.",
+      "sorot": "Perkiraan tampil di Google"
+    },
+    {
+      "mulai": 193.85,
+      "selesai": 197.56,
+      "teks": "Kalau dikosongkan, yang dipakai nama toko Anda."
+    },
+    {
+      "mulai": 197.91,
+      "selesai": 202.19,
+      "teks": "Paling bawah ada Kode verifikasi Google Search Console.",
+      "sorot": "Google Search Console"
+    },
+    {
+      "mulai": 202.54,
+      "selesai": 207.24,
+      "teks": "Ini untuk membuktikan ke Google bahwa website ini milik Anda."
+    },
+    {
+      "mulai": 207.59,
+      "selesai": 210.66,
+      "teks": "Tidak wajib, jadi boleh dilewati dulu."
+    },
+    {
+      "mulai": 211.01,
+      "selesai": 214.86,
+      "teks": "Kalau mau memakainya, klik Cara mendapatkan kode.",
+      "sorot": "Cara mendapatkan kode"
+    },
+    {
+      "mulai": 215.21,
+      "selesai": 219.2,
+      "teks": "Langkahnya sudah tertulis di situ, tinggal diikuti."
+    },
+    {
+      "mulai": 219.85,
+      "selesai": 224.91,
+      "teks": "Sekarang bagian Pembeli. Yang pertama, Pendaftaran Pelanggan Baru.",
+      "sorot": "Pendaftaran Pelanggan Baru"
+    },
+    {
+      "mulai": 225.26,
+      "selesai": 230.97,
+      "teks": "Kalau Akun baru langsung aktif dinyalakan, pendaftar bisa langsung belanja.",
+      "sorot": "Akun baru langsung aktif"
+    },
+    {
+      "mulai": 231.32,
+      "selesai": 234.81,
+      "teks": "Harga yang mereka dapat adalah harga normal."
+    },
+    {
+      "mulai": 235.16,
+      "selesai": 239.66,
+      "teks": "Mau harga khusus? Mereka memilih levelnya waktu mendaftar."
+    },
+    {
+      "mulai": 240.01,
+      "selesai": 244.21,
+      "teks": "Syarat tiap level Anda atur sendiri di Grup Pelanggan.",
+      "sorot": "Grup Pelanggan"
+    },
+    {
+      "mulai": 244.56,
+      "selesai": 249.91,
+      "teks": "Kalau saklarnya dimatikan, pendaftar baru harus menunggu Anda setujui."
+    },
+    {
+      "mulai": 250.26,
+      "selesai": 253.83,
+      "teks": "Mereka ada di menu Pelanggan, di tab Pending.",
+      "sorot": "Pending"
+    },
+    {
+      "mulai": 254.18,
+      "selesai": 257.89,
+      "teks": "Jadi kalau toko Anda untuk umum, nyalakan saja."
+    },
+    {
+      "mulai": 258.24,
+      "selesai": 262.51,
+      "teks": "Kalau hanya untuk mitra yang sudah Anda kenal, matikan."
+    },
+    {
+      "mulai": 263.16,
+      "selesai": 266.01,
+      "teks": "Di bawahnya ada Pembeli Tanpa Akun.",
+      "sorot": "Pembeli Tanpa Akun"
+    },
+    {
+      "mulai": 266.36,
+      "selesai": 270.5,
+      "teks": "Kalau dinyalakan, orang bisa pesan tanpa daftar dulu."
+    },
+    {
+      "mulai": 270.85,
+      "selesai": 275.34,
+      "teks": "Pesanannya masuk ke Kelolify dan menunggu Anda konfirmasi."
+    },
+    {
+      "mulai": 275.69,
+      "selesai": 280.11,
+      "teks": "Ini beda dengan Order via WhatsApp yang masuknya ke chat.",
+      "sorot": "Order via WhatsApp"
+    },
+    {
+      "mulai": 280.46,
+      "selesai": 284.74,
+      "teks": "Untuk memakainya, cek ongkir otomatis harus aktif dulu."
+    },
+    {
+      "mulai": 285.09,
+      "selesai": 288.94,
+      "teks": "Cara mengaktifkannya ada di Pengaturan Ekspedisi.",
+      "sorot": "Pengaturan Ekspedisi"
+    },
+    {
+      "mulai": 289.29,
+      "selesai": 293.71,
+      "teks": "Setelah dinyalakan, muncul pilihan Boleh pesan produk PO.",
+      "sorot": "Boleh pesan produk PO"
+    },
+    {
+      "mulai": 294.06,
+      "selesai": 298.99,
+      "teks": "Kalau ini ikut dinyalakan, mereka bayar penuh di awal, bukan DP."
+    },
+    {
+      "mulai": 299.64,
+      "selesai": 302.2,
+      "teks": "Masuk ke bagian Keep & Tagihan.",
+      "sorot": "Keep & Tagihan"
+    },
+    {
+      "mulai": 302.55,
+      "selesai": 306.54,
+      "teks": "Pernah ada yang keep barang, tapi tidak jadi bayar?"
+    },
+    {
+      "mulai": 306.89,
+      "selesai": 311.31,
+      "teks": "Barangnya tertahan, padahal ada orang lain yang mau beli."
+    },
+    {
+      "mulai": 311.66,
+      "selesai": 314.94,
+      "teks": "Batas Keep Ready Stock gunanya untuk itu.",
+      "sorot": "Batas Keep Ready Stock"
+    },
+    {
+      "mulai": 315.29,
+      "selesai": 319.0,
+      "teks": "Nyalakan Hangus otomatis, lalu pilih Lama keep.",
+      "sorot": "Hangus otomatis"
+    },
+    {
+      "mulai": 319.35,
+      "selesai": 322.41,
+      "teks": "Pilihannya dari 1 hari sampai 60 hari."
+    },
+    {
+      "mulai": 322.76,
+      "selesai": 325.04,
+      "teks": "Misalnya Anda pilih 3 hari."
+    },
+    {
+      "mulai": 325.39,
+      "selesai": 330.31,
+      "teks": "Keep yang belum dibayar sampai lewat 3 hari akan hangus sendiri."
+    },
+    {
+      "mulai": 330.66,
+      "selesai": 333.73,
+      "teks": "Barangnya lalu bisa dibeli orang lain."
+    },
+    {
+      "mulai": 334.08,
+      "selesai": 338.14,
+      "teks": "Aturan ini hanya untuk ready stock, bukan barang PO."
+    },
+    {
+      "mulai": 338.49,
+      "selesai": 342.77,
+      "teks": "Dan berlaku untuk keep baru, bukan yang sudah berjalan."
+    },
+    {
+      "mulai": 343.42,
+      "selesai": 346.13,
+      "teks": "Pasangannya, Tempo Bayar Tagihan.",
+      "sorot": "Tempo Bayar Tagihan"
+    },
+    {
+      "mulai": 346.48,
+      "selesai": 351.4,
+      "teks": "Kalau tadi untuk keep, yang ini untuk tagihan yang sudah dibuat."
+    },
+    {
+      "mulai": 351.75,
+      "selesai": 355.67,
+      "teks": "Nyalakan Batalkan otomatis, lalu pilih Lama tempo.",
+      "sorot": "Batalkan otomatis"
+    },
+    {
+      "mulai": 356.02,
+      "selesai": 360.3,
+      "teks": "Awalnya 3 hari, dan bisa diganti dari 1 sampai 14 hari."
+    },
+    {
+      "mulai": 360.65,
+      "selesai": 365.86,
+      "teks": "Lewat tempo dan belum dibayar sama sekali? Tagihannya batal sendiri."
+    },
+    {
+      "mulai": 366.21,
+      "selesai": 371.56,
+      "teks": "Keep ready stock di dalamnya ikut hangus, kalau Hangus otomatis aktif.",
+      "sorot": "Hangus otomatis"
+    },
+    {
+      "mulai": 371.91,
+      "selesai": 376.19,
+      "teks": "Barang PO tidak hilang, tapi kembali ke keep pelanggan."
+    },
+    {
+      "mulai": 376.54,
+      "selesai": 380.67,
+      "teks": "Tagihan yang sudah dibayar sebagian tidak ikut batal."
+    },
+    {
+      "mulai": 381.02,
+      "selesai": 384.8,
+      "teks": "Tagihan PO yang barangnya belum ready juga aman."
+    },
+    {
+      "mulai": 385.15,
+      "selesai": 389.93,
+      "teks": "Kalau saklarnya dimatikan, tagihan tidak pernah batal sendiri."
+    },
+    {
+      "mulai": 390.28,
+      "selesai": 394.84,
+      "teks": "Barangnya tertahan terus sampai dibayar atau Anda batalkan."
+    },
+    {
+      "mulai": 395.49,
+      "selesai": 397.77,
+      "teks": "Sekarang Tagihan Tanpa ACC.",
+      "sorot": "Tagihan Tanpa ACC"
+    },
+    {
+      "mulai": 398.12,
+      "selesai": 403.04,
+      "teks": "Biasanya tagihan yang diajukan pelanggan menunggu ACC dari Anda."
+    },
+    {
+      "mulai": 403.39,
+      "selesai": 408.53,
+      "teks": "Kalau Terbitkan otomatis dinyalakan, pelanggan bisa langsung bayar.",
+      "sorot": "Terbitkan otomatis"
+    },
+    {
+      "mulai": 408.88,
+      "selesai": 413.16,
+      "teks": "Cocok kalau pesanannya banyak dan harganya sudah pasti."
+    },
+    {
+      "mulai": 413.51,
+      "selesai": 417.57,
+      "teks": "Barang yang harganya menyusul tetap masuk Perlu ACC.",
+      "sorot": "Perlu ACC"
+    },
+    {
+      "mulai": 417.92,
+      "selesai": 422.49,
+      "teks": "Begitu juga Tagihan + Kirim yang ongkirnya belum terhitung.",
+      "sorot": "Tagihan + Kirim"
+    },
+    {
+      "mulai": 422.84,
+      "selesai": 427.47,
+      "teks": "Satu hal lagi, tagihan yang sudah dibayar tidak bisa diedit."
+    },
+    {
+      "mulai": 427.82,
+      "selesai": 432.81,
+      "teks": "Jadi kalau mau memberi diskon, tambahkan sebelum pelanggan bayar."
+    },
+    {
+      "mulai": 433.16,
+      "selesai": 437.44,
+      "teks": "Di bawahnya, Mode Tagihan mengatur cara barang ditagih.",
+      "sorot": "Mode Tagihan"
+    },
+    {
+      "mulai": 437.79,
+      "selesai": 442.07,
+      "teks": "Dua mode berarti pelanggan memilih sendiri setiap kali.",
+      "sorot": "Dua mode"
+    },
+    {
+      "mulai": 442.42,
+      "selesai": 446.2,
+      "teks": "Mau sekalian dikirim, atau bayar barangnya dulu."
+    },
+    {
+      "mulai": 446.55,
+      "selesai": 451.11,
+      "teks": "Hanya Tagihan + Kirim, ongkirnya langsung masuk di tagihan.",
+      "sorot": "Hanya Tagihan + Kirim"
+    },
+    {
+      "mulai": 451.46,
+      "selesai": 455.53,
+      "teks": "Setelah lunas, paketnya otomatis masuk Siap Packing.",
+      "sorot": "Siap Packing"
+    },
+    {
+      "mulai": 455.88,
+      "selesai": 459.66,
+      "teks": "Hanya Tagihan Saja, yang dibayar barangnya dulu.",
+      "sorot": "Hanya Tagihan Saja"
+    },
+    {
+      "mulai": 460.01,
+      "selesai": 465.93,
+      "teks": "Kirimnya nanti lewat Request Kirim, cocok untuk yang suka mengumpulkan barang.",
+      "sorot": "Request Kirim"
+    },
+    {
+      "mulai": 466.28,
+      "selesai": 469.77,
+      "teks": "Kalau belum yakin, biarkan di Dua mode saja.",
+      "sorot": "Dua mode"
+    },
+    {
+      "mulai": 470.42,
+      "selesai": 474.13,
+      "teks": "Terakhir di bagian ini, Biaya Dropship/Packing.",
+      "sorot": "Biaya Dropship/Packing"
+    },
+    {
+      "mulai": 474.48,
+      "selesai": 479.19,
+      "teks": "Pakai ini kalau Anda mengenakan biaya untuk kiriman dropship."
+    },
+    {
+      "mulai": 479.54,
+      "selesai": 483.39,
+      "teks": "Nyalakan saklarnya, lalu isi Nominal per kiriman.",
+      "sorot": "Nominal per kiriman"
+    },
+    {
+      "mulai": 483.74,
+      "selesai": 487.51,
+      "teks": "Misalnya 2 ribu rupiah untuk plastik dan lakban."
+    },
+    {
+      "mulai": 487.86,
+      "selesai": 492.43,
+      "teks": "Biayanya otomatis masuk ke tagihan ongkir kiriman dropship."
+    },
+    {
+      "mulai": 492.78,
+      "selesai": 495.63,
+      "teks": "Kiriman biasa tidak kena biaya ini."
+    },
+    {
+      "mulai": 495.98,
+      "selesai": 500.54,
+      "teks": "Tidak ada biaya tambahan? Saklarnya tidak perlu dinyalakan."
+    },
+    {
+      "mulai": 501.19,
+      "selesai": 505.9,
+      "teks": "Berikutnya, bagian untuk mitra yang ikut menjual barang Anda."
+    },
+    {
+      "mulai": 506.25,
+      "selesai": 511.46,
+      "teks": "Katalog Pelanggan memberi tiap pelanggan aktif link katalog sendiri.",
+      "sorot": "Katalog Pelanggan"
+    },
+    {
+      "mulai": 511.81,
+      "selesai": 517.01,
+      "teks": "Pembeli mereka pesan dari katalog itu, dan chat-nya masuk ke mereka."
+    },
+    {
+      "mulai": 517.36,
+      "selesai": 522.79,
+      "teks": "Harga yang tampil hanya harga normal, jadi harga mitra tidak kelihatan."
+    },
+    {
+      "mulai": 523.14,
+      "selesai": 528.06,
+      "teks": "Kalau saklarnya dimatikan, semua link katalog tidak bisa dibuka."
+    },
+    {
+      "mulai": 528.41,
+      "selesai": 531.19,
+      "teks": "Lalu ada Direktori Mitra Terdekat.",
+      "sorot": "Direktori Mitra Terdekat"
+    },
+    {
+      "mulai": 531.54,
+      "selesai": 536.81,
+      "teks": "Pengunjung memilih kecamatannya, lalu muncul mitra yang paling dekat."
+    },
+    {
+      "mulai": 537.16,
+      "selesai": 541.94,
+      "teks": "Yang tampil hanya mitra aktif yang sudah mengisi Alamat Utama.",
+      "sorot": "Alamat Utama"
+    },
+    {
+      "mulai": 542.29,
+      "selesai": 546.64,
+      "teks": "Alamat jalan dan nomor WhatsApp-nya tidak diperlihatkan."
+    },
+    {
+      "mulai": 546.99,
+      "selesai": 551.56,
+      "teks": "Tombol Mitra Terdekat juga bisa dipasang di halaman produk.",
+      "sorot": "Mitra Terdekat"
+    },
+    {
+      "mulai": 551.91,
+      "selesai": 556.83,
+      "teks": "Catat statistik menghitung berapa kali mitra dilihat dan diklik.",
+      "sorot": "Catat statistik"
+    },
+    {
+      "mulai": 557.18,
+      "selesai": 561.24,
+      "teks": "Belum punya mitra? Halaman ini boleh dimatikan dulu."
+    },
+    {
+      "mulai": 561.89,
+      "selesai": 565.89,
+      "teks": "Punya mitra yang jualan di Shopee atau TikTok Shop?"
+    },
+    {
+      "mulai": 566.24,
+      "selesai": 570.3,
+      "teks": "Aktifkan Dropship Shopee, atau Dropship TikTok Shop.",
+      "sorot": "Dropship Shopee"
+    },
+    {
+      "mulai": 570.65,
+      "selesai": 575.5,
+      "teks": "Mitra bisa mengunduh produk ready stock Anda sebagai satu file."
+    },
+    {
+      "mulai": 575.85,
+      "selesai": 580.06,
+      "teks": "File itu tinggal mereka unggah ke toko mereka sendiri."
+    },
+    {
+      "mulai": 580.41,
+      "selesai": 585.83,
+      "teks": "Hanya anggota Grup Pelanggan artinya khusus pelanggan yang punya level.",
+      "sorot": "Hanya anggota Grup Pelanggan"
+    },
+    {
+      "mulai": 586.18,
+      "selesai": 590.74,
+      "teks": "Cadangan stok mengurangi jumlah stok yang tertulis di file.",
+      "sorot": "Cadangan stok"
+    },
+    {
+      "mulai": 591.09,
+      "selesai": 594.73,
+      "teks": "Misalnya diisi 2. Stok 10 pcs jadi tertulis 8."
+    },
+    {
+      "mulai": 595.08,
+      "selesai": 599.86,
+      "teks": "Jadi kalau barang tinggal sedikit, mitra tidak kelebihan jual."
+    },
+    {
+      "mulai": 600.21,
+      "selesai": 605.13,
+      "teks": "Markup minimum menjaga supaya mitra tidak menjual terlalu murah.",
+      "sorot": "Markup minimum"
+    },
+    {
+      "mulai": 605.48,
+      "selesai": 607.61,
+      "teks": "Misalnya diisi 10 persen."
+    },
+    {
+      "mulai": 607.96,
+      "selesai": 613.1,
+      "teks": "Berarti mereka menjual paling murah 10 persen di atas harga normal."
+    },
+    {
+      "mulai": 613.45,
+      "selesai": 618.09,
+      "teks": "Yang terakhir di bagian ini, Produk Boleh Disalin Toko Lain.",
+      "sorot": "Produk Boleh Disalin Toko Lain"
+    },
+    {
+      "mulai": 618.44,
+      "selesai": 623.07,
+      "teks": "Mitra yang punya toko di Kelolify bisa menyalin produk Anda."
+    },
+    {
+      "mulai": 623.42,
+      "selesai": 628.91,
+      "teks": "Yang ikut hanya nama, foto, deskripsi, variasi, berat, dan harga normal."
+    },
+    {
+      "mulai": 629.26,
+      "selesai": 632.97,
+      "teks": "HPP, diskon, dan stok Anda tidak ikut tersalin."
+    },
+    {
+      "mulai": 633.32,
+      "selesai": 636.67,
+      "teks": "Tidak mau produknya disalin? Matikan saja."
+    },
+    {
+      "mulai": 637.32,
+      "selesai": 639.74,
+      "teks": "Bagian kelima, Produk & Stok.",
+      "sorot": "Produk & Stok"
+    },
+    {
+      "mulai": 640.09,
+      "selesai": 644.23,
+      "teks": "Kadang barang PO sudah datang, tapi pemesannya batal."
+    },
+    {
+      "mulai": 644.58,
+      "selesai": 649.29,
+      "teks": "Sisa PO Otomatis Jadi Ready Stok mengurus barang seperti ini.",
+      "sorot": "Sisa PO Otomatis Jadi Ready Stok"
+    },
+    {
+      "mulai": 649.64,
+      "selesai": 655.06,
+      "teks": "Kalau dinyalakan, barangnya langsung masuk ready stock dan bisa dijual."
+    },
+    {
+      "mulai": 655.41,
+      "selesai": 660.9,
+      "teks": "Kalau dimatikan, barangnya menunggu Anda pindahkan dari Detail Produksi.",
+      "sorot": "Detail Produksi"
+    },
+    {
+      "mulai": 661.25,
+      "selesai": 666.53,
+      "teks": "Lalu ada Hapus Foto Produk Lama, supaya penyimpanan toko tidak penuh.",
+      "sorot": "Hapus Foto Produk Lama"
+    },
+    {
+      "mulai": 666.88,
+      "selesai": 671.16,
+      "teks": "Yang dihapus hanya foto produk yang sudah tidak dijual."
+    },
+    {
+      "mulai": 671.51,
+      "selesai": 675.21,
+      "teks": "Waktunya bisa dipilih, dari 30 sampai 365 hari."
+    },
+    {
+      "mulai": 675.56,
+      "selesai": 680.2,
+      "teks": "Hati-hati, foto yang sudah terhapus tidak bisa dikembalikan."
+    },
+    {
+      "mulai": 680.55,
+      "selesai": 685.4,
+      "teks": "Kalau fotonya masih mau dipakai, simpan dulu di HP atau laptop."
+    },
+    {
+      "mulai": 685.75,
+      "selesai": 689.03,
+      "teks": "Riwayat pesanan dan tagihannya tetap ada."
+    },
+    {
+      "mulai": 689.38,
+      "selesai": 693.09,
+      "teks": "Tombol merah Hapus Sekarang tidak wajib diklik.",
+      "sorot": "Hapus Sekarang"
+    },
+    {
+      "mulai": 693.44,
+      "selesai": 697.07,
+      "teks": "Biarkan sistem yang menghapus sesuai waktunya."
+    },
+    {
+      "mulai": 697.72,
+      "selesai": 702.07,
+      "teks": "Semua sudah diatur? Klik Simpan Setelan di paling bawah.",
+      "sorot": "Simpan Setelan"
+    },
+    {
+      "mulai": 702.42,
+      "selesai": 706.13,
+      "teks": "Tunggu sampai muncul tulisan Setelan tersimpan.",
+      "sorot": "Setelan tersimpan"
+    },
+    {
+      "mulai": 706.48,
+      "selesai": 711.33,
+      "teks": "Kalau halamannya ditutup sebelum disimpan, perubahannya hilang."
+    },
+    {
+      "mulai": 711.68,
+      "selesai": 715.24,
+      "teks": "Setelah itu, buka toko Anda dan cek hasilnya."
+    },
+    {
+      "mulai": 715.59,
+      "selesai": 720.01,
+      "teks": "Pastikan nama, logo, dan tombol WhatsApp-nya sudah benar."
+    },
+    {
+      "mulai": 720.36,
+      "selesai": 723.79,
+      "teks": "Bingung mulai dari mana? Isi tiga ini dulu."
+    },
+    {
+      "mulai": 724.14,
+      "selesai": 727.49,
+      "teks": "Nama toko, logo, dan nomor WhatsApp admin."
+    },
+    {
+      "mulai": 727.84,
+      "selesai": 732.97,
+      "teks": "Aturan lainnya sudah terisi dari awal, dan bisa diganti kapan saja."
+    },
+    {
+      "mulai": 733.32,
+      "selesai": 737.17,
+      "teks": "Itu tadi isi Pengaturan Website. Selamat bekerja!",
+      "sorot": "Pengaturan Website"
+    }
+  ],
+  "ringkasan": [
+    "Isi dulu nama, logo, dan nomor WhatsApp",
+    "Pilih pendaftar langsung aktif atau disetujui",
+    "Atur batas keep dan tempo bayar tagihan",
+    "Aktifkan fitur mitra kalau diperlukan",
+    "Selesai mengatur, klik Simpan Setelan"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Isi Pengaturan Website dibahas satu per satu, dari nama toko sampai batas keep dan tempo tagihan.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
