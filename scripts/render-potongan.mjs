@@ -98,7 +98,7 @@ const kunciSuara = () => {
   const bagian = (f, nama) => { const isi = teks(f), i = isi.indexOf(`export const ${nama}`); if (i < 0) throw new Error(`${nama} tidak ada di ${f}`); return isi.slice(i, isi.indexOf("\n};\n", i)); };
   sidik.update(bagian("src/komponen/tutorial/AdeganTutorial.tsx", "MusikLatar")).update(bagian("src/komponen/tutorial/rekaman.ts", "volumeMusik"));
   const kode = ["src/video/tutorial/EpisodeTutorial.tsx", "src/video/tutorial/episode.ts"];
-  const bunyi = [...narasi.map((k) => `public/${k.narasi}`), "public/sfx/ketuk.wav", "public/sfx/langkah.wav", ...readdirSync("public/musik").sort().map((f) => `public/musik/${f}`)];
+  const bunyi = [...narasi.map((k) => `public/${k.narasi}`), "public/sfx/ketuk.wav", "public/sfx/langkah.wav", ...readdirSync("public/musik").filter((f) => /\.(mp3|wav|m4a|ogg)$/.test(f)).sort().map((f) => `public/musik/${f}`)];
   for (const f of kode) sidik.update(teks(f));
   for (const f of bunyi) sidik.update(readFileSync(f));
   return sidik.digest("hex").slice(0, 12);
@@ -154,7 +154,7 @@ if (potongan.every((p) => existsSync(p.berkas)) && !hanya) {
   const dasar = resolve(`out/.render/${id}-suara-${kunciSuara()}`), suara = existsSync(`${dasar}.flac`) ? `${dasar}.flac` : `${dasar}.wav`;
   if (existsSync(suara)) log(`suara memakai yang sudah ada: ${suara}`);
   else {
-    for (const f of readdirSync(dirname(suara))) if (f.startsWith(`${id}-suara-`)) rmSync(`${dirname(suara)}/${f}`);
+    for (const f of readdirSync(dirname(suara))) if (f.startsWith(`${id}-suara-`)) { rmSync(`${dirname(suara)}/${f}`); log(`${f} bukan suara untuk isi yang sekarang: dibuang, suaranya dirender ulang`); }
     await renderMedia({ ...umum, composition, codec: "wav", outputLocation: `${suara}.tmp.wav` });
     await pindah(`${suara}.tmp.wav`, suara);
     log("suara selesai");
