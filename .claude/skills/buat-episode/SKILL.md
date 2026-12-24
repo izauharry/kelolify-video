@@ -100,6 +100,7 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   sekaligus: bundelnya dipakai bersama.
 - **Cek video jadinya:** `python3 scripts/cek-hasil.py <id> <video.mp4>` sesudah pratinjau dan sesudah render penuh (±1 menit). Skrip ini memindai kedipan di semua
   bingkai (5y), sambungan potongan, dan mencetak potret klik yang berdekatan (5w) untuk dilihat sendiri. Lalu `qa-visual`.
+  Daftar panjang digulir ±1,2 dtk, bukan 0,5 dtk (A08, Riwayat: barisnya tidak terbaca); guliran halus tidak dihitung kedipan.
   Render penuh juga dibandingkan dengan pratinjau yang sudah disetujui (`--banding <pratinjau.mp4>`): gambar atau huruf yang hilang, warna yang bergeser, dan suara yang lain ketahuan.
 - **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
 
@@ -358,6 +359,9 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   Berlaku juga untuk episode lanjutan yang form-nya sama (A05, pemilik 24 Des 2026): jangan dipotong dengan alasan "sudah di episode sebelumnya".
 - **Fitur penghemat waktu dibuka dari masalahnya** (pemilik 24 Des 2026, A05 harga menyusul): ceritakan dulu kerepotan admin (puluhan PO sehari, harga
   diisi satu per satu), lalu solusinya, lalu tunjukkan caranya sampai tuntas di menu lain bila perlu (Closed PO, Submit ke Produksi, Atur Harga).
+- **Pelajaran A08** (24 Des 2026): nama tombol bisa berubah menurut data ("Buat Pesanan" jadi "Tambahkan ke Pesanan" kalau barangnya sudah ada di Keep):
+  coba alurnya dengan data contoh yang sama persis sebelum suara dibuat. Potret layar yang nanti berubah (Batas keep, lembar Filter, lembar Cancel) disimpan dulu
+  sebagai titipan sebelum langkah pertama yang mengubah data. Nama pelanggan di layar titipan harus sama dengan nama yang diucapkan (menit 7:12: narasi Tika, layar Nisa). Kotak pada label ber-ikon diukur dari labelnya, bukan teksnya, supaya ikonnya tidak terpotong.
 - **Episode cara cepat mendemokan semua jalan pintasnya** (pemilik 24 Des 2026, A06: tempel Excel, filter, dan tarik ke bawah diminta menyusul satu per
   satu): fitur yang dijanjikan "seperti Excel" didemokan tiap caranya dengan data yang sama, masing-masing langkah sendiri, lalu ditutup kapan memakai yang
   mana. Coba tiap cara di toko contoh dulu, termasuk yang gagal (nama tidak cocok). Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
