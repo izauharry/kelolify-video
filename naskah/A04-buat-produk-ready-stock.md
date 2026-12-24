@@ -1,9 +1,12 @@
 # A04 · Buat produk ready stock (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. 95 kalimat, 9 langkah, perkiraan 6,5 menit. Suara, rekaman, dan render belum dibuat.
+- **Status:** draf, menunggu persetujuan pemilik. Versi 2: 154 kalimat, 14 langkah, perkiraan 10,5 menit. Suara, rekaman, dan render belum dibuat.
 - **Data:** `naskah/tutorial/A04-buat-produk-ready-stock.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16.
 - **Putusan pemilik 24 Des 2026:** Buat Produk dipecah dua: A04 ready stock, A05 PreOrder (utas terpisah). Pengaturan toko mundur ke A06.
+
+- **Revisi pemilik 24 Des 2026, 11.31 WIB:** "apa sudah lengkap skenario diskon HPP harga jualnya dsb? buat variasinya". Versi 2 menambah semua cara
+  mengisi variasi, harga jual, harga tambahan, diskon, dan HPP dengan contoh angka.
 
 ## Fakta yang dipegang naskah
 Dilihat 24 Des 2026 di contoh.kelolify.com/admin/products/new (layar HP, tidak ada yang disimpan) dan kode Kelolify
@@ -14,20 +17,36 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin/products/new (layar HP, tidak a
 - "Ya, beda per varian" di Harga awalnya mencentang SEMUA grup: untuk harga per ukuran, hilangkan centang Warna (9 kombinasi jadi 3 harga).
 - Diskon level kosong = diskon bawaan Grup Pelanggan (toko contoh: Reseller 10%, Agen 15%).
 - Harga modal: Harga langsung, Diskon %, Diskon Rp. Bawaannya Diskon %. Tidak tampil ke pembeli.
+- Angka contoh dibaca langsung dari form (24 Des 2026), level Reseller 10% dan Agen 15%. Di narasi disebut "level pertama/kedua" (SOP 5r).
+  | Isian | Hasil |
+  | --- | --- |
+  | Harga 150.000 | mitra 135.000 / 127.500 |
+  | XL 160.000 | mitra 144.000 / 136.000 |
+  | XL 150.000 + tambahan 10.000 | umum 160.000, mitra 145.000 / 137.500 (tambahan ditempel setelah diskon) |
+  | Diskon level pertama 20% / Rp 20.000 | 120.000 / 130.000 |
+  | Diskon per varian: XL 160.000, level pertama 5% | 152.000 (M dan L kosong = ikut Pengaturan Diskon) |
+  | Modal per varian: XL Diskon 25% | modal 120.000, margin 40.000 (25%) |
+  | Modal langsung 100.000 | margin 50.000 (33%) |
+  | Modal Diskon 30% / Rp 40.000 | modal 105.000, margin 45.000 / modal 110.000, margin 40.000 (XL 160.000: modal 120.000) |
+- Margin dihitung dari harga umum. Diskon merek di Grup Pelanggan mengalahkan diskon produk.
+- Centang "Harga tambahan" berlaku untuk semua varian; melepasnya membuat semua tambahan jadi 0.
 - SKU dibuat otomatis saat disimpan. Semua stok kosong = produk masuk Arsip dan tampil sendiri begitu stok diisi.
 - Foto maksimal 10, foto pertama Cover, tanda penggaris = Panduan Ukuran. Draf disimpan di perangkat, fotonya tidak ikut.
 - Sesudah disimpan muncul "Produk tersimpan pukul …" dan tombol Bagikan ke WhatsApp.
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Data baru khusus video: Tunik Alesha, merek baru fiktif "Naura Daily", Mocca/Olive/Black × M/L/XL tanpa Black XL, harga 150.000 (XL 160.000),
-  modal 100.000, berat 300 gram, stok Mocca M 10 pcs. Untuk data ini saja Simpan boleh diklik. Data lama tidak disentuh.
+  modal 100.000 (XL 108.000), berat 300 gram, stok Mocca M 10 pcs. Untuk data ini saja Simpan boleh diklik. Data lama tidak disentuh.
 - Mengetik "Naura Daily" lalu Buat brand langsung menyimpan merek baru: lakukan sekali saja. Daftar merek memuat merek sungguhan dan "UJI …": samarkan.
 - Centang Black XL dihilangkan di papan "Warna · Black". Buang draf lama sebelum merekam supaya kotak kuning tidak tampil di awal.
 - Adegan Pulihkan Draf direkam terpisah (isi sebagian, muat ulang halaman), tidak disimpan. Bagikan ke WhatsApp hanya diperlihatkan, tidak dikirim.
+- Urutan demo harga: tiap cara diisi, hasilnya disorot, lalu dikembalikan sebelum cara berikutnya. Yang disimpan: XL 160.000 tanpa tambahan,
+  diskon kosong, modal beda per ukuran.
+- Nama level Reseller dan Agen tampil di layar; narasi tidak menyebutnya.
 - Butuh foto produk contoh: tiga warna, satu tabel ukuran.
 
 ## Tidak dibahas
-Produk PreOrder (A05), Tambah Produk v2, Tambah Produk dari Link, Template Variasi, Harga tambahan, Katalog Instagram, gudang, tab Shopee dan TikTok Shop.
+Produk PreOrder (A05), Tambah Produk v2, Tambah Produk dari Link, Katalog Instagram, gudang, tab Shopee dan TikTok Shop.
 
 ## Teks WA pengantar
 Halo Kak, ini video cara memasukkan barang ready stock ke toko: dari nama, warna, ukuran, harga, stok, sampai foto. Bisa diikuti sambil praktik langsung. Kalau ada yang belum jelas, langsung chat ya.
