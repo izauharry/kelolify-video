@@ -203,7 +203,7 @@ module.exports = {
     await R.sorot({ t: /^\+ ?Rp 500\.000$/ }, { k: 72, w: 'hijau', w2: 'masuk', nama: 'uang masuk', tepi: 6 });
     await R.sorot({ t: /^[−-] ?Rp 150\.000$/ }, { k: 72, w: 'merah', w2: -0.05, nama: 'uang keluar', tepi: 6 });
     await R.sorot(bayar, { k: 73, w: 'Bayar', w2: 'melunasi', nama: 'Bayar Tagihan', tepi: 6 });
-    await R.klik({ ...bayar, naik: 'tombol' }, { k: 74, w: 'barisnya', nama: 'baris Bayar Tagihan', muat: async () => { await R.el(/^Tagihan Barang #30714$/, 20000).catch((e) => console.log(e.message)); await R.jeda(2500); } });
+    await R.klik({ ...bayar, naik: 'tombol' }, { k: 74, w: 'barisnya', nama: 'barisnya', muat: async () => { await R.el(/^Tagihan Barang #30714$/, 20000).catch((e) => console.log(e.message)); await R.jeda(2500); } });
   },
   s08b: async (R) => {
     await R.segmen('08', true); R.potong(10); await panel(R, 'Wati'); await R.page.evaluate(() => 0); await R.gulir({ t: /^Riwayat Saldo$/i }, 330, { ms: 60 }); R.potong(10);
