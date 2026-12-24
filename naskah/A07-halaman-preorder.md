@@ -1,7 +1,7 @@
 # A07 · Kelola pesanan di menu PreOrder (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik (24 Des 2026). Narasi, rekaman, dan render belum dibuat.
-- **Data:** `naskah/tutorial/A07-halaman-preorder.json` (117 kalimat, 16 langkah, perkiraan 9 menit).
+- **Status:** naskah disetujui pemilik 24 Des 2026 17.30 WIB. Suara Laras 8:21 selesai, menunggu ACC. Rekaman dan render belum dibuat.
+- **Data:** `naskah/tutorial/A07-halaman-preorder.json` (117 kalimat, 16 langkah, 8:21 menurut suara).
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
 - **Topik (putusan pemilik 24 Des 2026 17.21 WIB):** halaman PreOrder, bukan Keep. Pengaturan website menyusul nanti.
 
@@ -23,7 +23,7 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin/preorder (layar HP, tidak ada y
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Data baru khusus video: PO **Gamis Safira** (merek Naura Daily), HPP Rp120.000, tanpa DP, warna Mocca/Navy, ukuran M/L. Pesanan berurutan: Maya 2 Mocca M, Lina 1 Mocca M + 1 Navy L, Putri 2 Navy L (6 pcs, 3 pelanggan).
-- Submit Mocca M 3, Navy L 5 (2 tambahan). Total 8 × Rp120.000 = Rp960.000, DP 1 Rp400.000, kekurangan Rp560.000. **Angka ini hitungan; cocokkan dengan layar sebelum narasi dibuat.**
+- Submit Mocca M 3, Navy L 5 (2 tambahan). Total 8 × Rp120.000 = Rp960.000, DP 1 Rp400.000, kekurangan Rp560.000. Rumusnya dicocokkan dengan produk lain di toko contoh: Total Produksi ikut menghitung tambahan stok (20 pcs × HPP = Rp1.000.000, dibayar Rp100.000, kekurangan Rp900.000).
 - Lembar yang hanya dibuka, tidak ditekan: Buka Kembali, Gagal, Batal Submit ke Produksi, Belum Ready, Pindahkan. WhatsApp tidak pernah dikirim.
 - Selesai: Gamis Safira digeser dengan Tandai Selesai di akhir. Data A03, A04, A05, A06, dan UJI tidak disentuh; nama "UJI …" ditutup.
 
