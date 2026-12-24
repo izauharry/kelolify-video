@@ -2,7 +2,7 @@
   "id": "A14-grup-pelanggan",
   "status": "disetujui",
   "seri": "admin",
-  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan, dirapikan dari suara jadi.",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda).",
   "label": "Tutorial admin · Episode 14",
   "judul": "Atur Grup Pelanggan dan diskonnya",
   "sorotJudul": "Grup Pelanggan",
@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A14-grup-pelanggan",
   "potong": {
     "mulai": 0,
-    "selesai": 687.37
+    "selesai": 590.47
   },
   "langkah": [
     {
@@ -21,1188 +21,1188 @@
     {
       "nomor": 2,
       "judul": "Nama Grup dan Diskon",
-      "mulai": 50.84
+      "mulai": 42.391
     },
     {
       "nomor": 3,
       "judul": "Urutan level dan Tambah Grup",
-      "mulai": 115.93
+      "mulai": 99.462
     },
     {
       "nomor": 4,
       "judul": "Diskon per Merek",
-      "mulai": 152.76
+      "mulai": 130.972
     },
     {
       "nomor": 5,
       "judul": "Diskon mana yang dipakai",
-      "mulai": 216.37
+      "mulai": 187.002
     },
     {
       "nomor": 6,
       "judul": "Auto Naik ke Grup Ini",
-      "mulai": 266.17
+      "mulai": 232.792
     },
     {
       "nomor": 7,
       "judul": "Periode Hitung",
-      "mulai": 314.18
+      "mulai": 274.532
     },
     {
       "nomor": 8,
       "judul": "Terapkan Aturan Sekarang",
-      "mulai": 379.34
+      "mulai": 332.482
     },
     {
       "nomor": 9,
       "judul": "Pendaftaran Mandiri",
-      "mulai": 416.8
+      "mulai": 363.522
     },
     {
       "nomor": 10,
       "judul": "Masa Aktif Keanggotaan",
-      "mulai": 467.59
+      "mulai": 406.372
     },
     {
       "nomor": 11,
       "judul": "Admin Handler Otomatis",
-      "mulai": 517.6
+      "mulai": 447.972
     },
     {
       "nomor": 12,
       "judul": "Handler otomatis per grup",
-      "mulai": 559.85
+      "mulai": 483.733
     },
     {
       "nomor": 13,
       "judul": "Pengajuan Mitra Terbaru",
-      "mulai": 599.59
+      "mulai": 516.023
     },
     {
       "nomor": 14,
       "judul": "Nonaktifkan atau Hapus Grup",
-      "mulai": 631.65
+      "mulai": 543.643
     },
     {
       "nomor": 15,
       "judul": "Mulai dari yang mana?",
-      "mulai": 668.55
+      "mulai": 573.773
     }
   ],
   "kalimat": [
     {
-      "mulai": 0.4,
-      "selesai": 5.46,
+      "mulai": 0.75,
+      "selesai": 4.931,
       "teks": "Halo! Harga untuk agen dan distributor Anda masih dihitung manual?",
       "narasiDari": "[cheerfully] Halo! Harga untuk agen dan distributor Anda masih dihitung manual? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/001.mp3"
     },
     {
-      "mulai": 5.81,
-      "selesai": 11.52,
+      "mulai": 5.231,
+      "selesai": 10.361,
       "teks": "Di Kelolify, tiap level bisa punya harga sendiri, dan hitungannya otomatis.",
       "narasiDari": "[cheerfully] Di Kelolifai, tiap level bisa punya harga sendiri, dan hitungannya otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/002.mp3"
     },
     {
-      "mulai": 11.87,
-      "selesai": 15.58,
+      "mulai": 10.661,
+      "selesai": 13.921,
       "teks": "Yuk, kita atur bareng dari awal sampai selesai.",
       "narasiDari": "[friendly] Yuk, kita atur bareng dari awal sampai selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/003.mp3"
     },
     {
-      "mulai": 15.93,
-      "selesai": 18.49,
+      "mulai": 14.221,
+      "selesai": 16.351,
       "teks": "Klik Akun di kanan bawah layar.",
       "sorot": "Akun",
       "narasiDari": "[friendly] Klik Akun di kanan bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/004.mp3"
     },
     {
-      "mulai": 18.84,
-      "selesai": 23.62,
+      "mulai": 16.651,
+      "selesai": 20.531,
       "teks": "Geser ke kelompok Pelanggan & Admin, lalu klik Grup Pelanggan.",
       "sorot": "Grup Pelanggan",
       "narasiDari": "[friendly] Geser ke kelompok Pelanggan dan Admin, lalu klik Grup Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/005.mp3"
     },
     {
-      "mulai": 23.97,
-      "selesai": 28.18,
+      "mulai": 20.831,
+      "selesai": 24.551,
       "teks": "Satu grup di halaman ini artinya satu level pelanggan.",
       "narasiDari": "[warmly] Satu grup di halaman ini artinya satu level pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/006.mp3"
     },
     {
-      "mulai": 28.53,
-      "selesai": 32.67,
+      "mulai": 24.851,
+      "selesai": 27.931,
       "teks": "Di atas tertulis berapa grup yang aktif di toko Anda.",
       "narasiDari": "[friendly] Di atas tertulis berapa grup yang aktif di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/007.mp3"
     },
     {
-      "mulai": 33.02,
-      "selesai": 35.94,
+      "mulai": 28.231,
+      "selesai": 30.981,
       "teks": "Satu toko bisa punya sampai 15 grup.",
       "narasiDari": "[friendly] Satu toko bisa punya sampai lima belas grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/008.mp3"
     },
     {
-      "mulai": 36.29,
-      "selesai": 40.07,
+      "mulai": 31.281,
+      "selesai": 34.501,
       "teks": "Nama levelnya bebas, sesuai kebiasaan toko Anda.",
       "narasiDari": "[friendly] Nama levelnya bebas, sesuai kebiasaan toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/009.mp3"
     },
     {
-      "mulai": 40.42,
-      "selesai": 45.13,
+      "mulai": 34.801,
+      "selesai": 38.191,
       "teks": "Pelanggan yang belum punya level tetap membayar harga normal.",
       "narasiDari": "[friendly] Pelanggan yang belum punya level tetap membayar harga normal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/010.mp3"
     },
     {
-      "mulai": 45.48,
-      "selesai": 50.19,
+      "mulai": 38.491,
+      "selesai": 42.291,
       "teks": "Kalau menu ini tidak ada, minta izinnya ke pemilik toko dulu.",
       "narasiDari": "[friendly] Kalau menu ini tidak ada, minta izinnya ke pemilik toko dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/011.mp3"
     },
     {
-      "mulai": 50.84,
-      "selesai": 54.12,
+      "mulai": 42.741,
+      "selesai": 45.521,
       "teks": "Geser ke bawah, sampai ke daftar grupnya.",
       "narasiDari": "[cheerfully] Geser ke bawah, sampai ke daftar grupnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/012.mp3"
     },
     {
-      "mulai": 54.47,
-      "selesai": 58.75,
+      "mulai": 45.821,
+      "selesai": 50.431,
       "teks": "Di toko contoh ini, Grup 1 sudah terisi, diskonnya 10%.",
       "narasiDari": "[friendly] Di toko contoh ini, Grup satu sudah terisi, diskonnya sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/013.mp3"
     },
     {
-      "mulai": 59.1,
-      "selesai": 61.95,
+      "mulai": 50.731,
+      "selesai": 54.351,
       "teks": "Grup 2 namanya Agen, diskonnya 15%.",
       "narasiDari": "[friendly] Grup dua namanya Agen, diskonnya lima belas persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/014.mp3"
     },
     {
-      "mulai": 62.3,
-      "selesai": 66.22,
+      "mulai": 54.651,
+      "selesai": 58.022,
       "teks": "Sekarang kita tambah satu level lagi: Distributor.",
       "narasiDari": "[warmly] Sekarang kita tambah satu level lagi: Distributor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/015.mp3"
     },
     {
-      "mulai": 66.57,
-      "selesai": 70.21,
+      "mulai": 58.322,
+      "selesai": 61.362,
       "teks": "Grup 3 masih kosong, jadi kita pakai yang ini.",
       "narasiDari": "[friendly] Grup tiga masih kosong, jadi kita pakai yang ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/016.mp3"
     },
     {
-      "mulai": 70.56,
-      "selesai": 75.2,
+      "mulai": 61.662,
+      "selesai": 65.612,
       "teks": "Klik tombol geser di kanan atasnya, sampai tulisannya Aktif.",
       "sorot": "Aktif",
       "narasiDari": "[friendly] Klik tombol geser di kanan atasnya, sampai tulisannya Aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/017.mp3"
     },
     {
-      "mulai": 75.55,
-      "selesai": 78.26,
+      "mulai": 65.912,
+      "selesai": 68.012,
       "teks": "Isi Nama Grup dengan Distributor.",
       "sorot": "Nama Grup",
       "narasiDari": "[friendly] Isi Nama Grup dengan Distributor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/018.mp3"
     },
     {
-      "mulai": 78.61,
-      "selesai": 81.03,
+      "mulai": 68.312,
+      "selesai": 71.392,
       "teks": "Lalu isi Diskon, misalnya 20.",
       "sorot": "Diskon",
       "narasiDari": "[friendly] Lalu isi Diskon, misalnya dua puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/019.mp3"
     },
     {
-      "mulai": 81.38,
-      "selesai": 84.87,
+      "mulai": 71.692,
+      "selesai": 74.252,
       "teks": "Contoh harganya langsung muncul di bawahnya.",
       "narasiDari": "[friendly] Contoh harganya langsung muncul di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/020.mp3"
     },
     {
-      "mulai": 85.22,
-      "selesai": 89.64,
+      "mulai": 74.552,
+      "selesai": 79.242,
       "teks": "Barang seharga Rp100.000 jadi Rp80.000 untuk Distributor.",
       "narasiDari": "[friendly] Barang seharga seratus ribu rupiah jadi delapan puluh ribu rupiah untuk Distributor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/021.mp3"
     },
     {
-      "mulai": 89.99,
-      "selesai": 93.7,
+      "mulai": 79.542,
+      "selesai": 82.722,
       "teks": "Terakhir, klik Simpan di bagian bawah kartunya.",
       "sorot": "Simpan",
       "narasiDari": "[friendly] Terakhir, klik Simpan di bagian bawah kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/022.mp3"
     },
     {
-      "mulai": 94.05,
-      "selesai": 97.97,
+      "mulai": 83.022,
+      "selesai": 85.742,
       "teks": "Tunggu sampai muncul tulisan \"Grup tersimpan\", ya.",
       "sorot": "Grup tersimpan",
       "narasiDari": "[friendly] Tunggu sampai muncul tulisan \"Grup tersimpan\", ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/023.mp3"
     },
     {
-      "mulai": 98.32,
-      "selesai": 103.53,
+      "mulai": 86.042,
+      "selesai": 90.642,
       "teks": "Setiap kartu punya tombol Simpan sendiri, jadi simpan satu per satu.",
       "narasiDari": "[warmly] Setiap kartu punya tombol Simpan sendiri, jadi simpan satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/024.mp3"
     },
     {
-      "mulai": 103.88,
-      "selesai": 109.37,
+      "mulai": 90.942,
+      "selesai": 94.992,
       "teks": "Pelanggan level ini langsung melihat harga barunya di website toko Anda.",
       "narasiDari": "[friendly] Pelanggan level ini langsung melihat harga barunya di website toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/025.mp3"
     },
     {
-      "mulai": 109.72,
-      "selesai": 115.28,
+      "mulai": 95.292,
+      "selesai": 99.362,
       "teks": "Untuk memasukkan pelanggan ke level ini, ubah levelnya di menu Pelanggan.",
       "sorot": "Pelanggan",
       "narasiDari": "[friendly] Untuk memasukkan pelanggan ke level ini, ubah levelnya di menu Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/026.mp3"
     },
     {
-      "mulai": 115.93,
-      "selesai": 121.42,
+      "mulai": 99.812,
+      "selesai": 104.452,
       "teks": "Perhatikan juga nomor grupnya, karena nomor ini menentukan urutan level.",
       "narasiDari": "[cheerfully] Perhatikan juga nomor grupnya, karena nomor ini menentukan urutan level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/027.mp3"
     },
     {
-      "mulai": 121.77,
-      "selesai": 127.12,
+      "mulai": 104.752,
+      "selesai": 109.432,
       "teks": "Grup 1 paling rendah, dan makin besar nomornya, makin tinggi levelnya.",
       "narasiDari": "[friendly] Grup satu paling rendah, dan makin besar nomornya, makin tinggi levelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/028.mp3"
     },
     {
-      "mulai": 127.47,
-      "selesai": 132.03,
+      "mulai": 109.732,
+      "selesai": 113.712,
       "teks": "Jadi isi dari diskon terkecil dulu, baru yang paling besar.",
       "narasiDari": "[friendly] Jadi isi dari diskon terkecil dulu, baru yang paling besar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/029.mp3"
     },
     {
-      "mulai": 132.38,
-      "selesai": 137.37,
+      "mulai": 114.012,
+      "selesai": 118.272,
       "teks": "Kalau urutannya terbalik, naik level otomatisnya ikut salah arah.",
       "narasiDari": "[friendly] Kalau urutannya terbalik, naik level otomatisnya ikut salah arah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/030.mp3"
     },
     {
-      "mulai": 137.72,
-      "selesai": 141.93,
+      "mulai": 118.572,
+      "selesai": 121.932,
       "teks": "Grupnya kurang? Klik Tambah Grup di kartu paling atas.",
       "sorot": "Tambah Grup",
       "narasiDari": "[friendly] Grupnya kurang? Klik Tambah Grup di kartu paling atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/031.mp3"
     },
     {
-      "mulai": 142.28,
-      "selesai": 147.2,
+      "mulai": 122.232,
+      "selesai": 126.892,
       "teks": "Grup baru muncul dalam keadaan Nonaktif, dan diskonnya masih 0%.",
       "sorot": "Nonaktif",
       "narasiDari": "[friendly] Grup baru muncul dalam keadaan Nonaktif, dan diskonnya masih nol persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/032.mp3"
     },
     {
-      "mulai": 147.55,
-      "selesai": 152.11,
+      "mulai": 127.192,
+      "selesai": 130.872,
       "teks": "Jadi harga pelanggan belum berubah sebelum Anda mengisinya.",
       "narasiDari": "[warmly] Jadi harga pelanggan belum berubah sebelum Anda mengisinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/033.mp3"
     },
     {
-      "mulai": 152.76,
-      "selesai": 156.04,
+      "mulai": 131.322,
+      "selesai": 133.972,
       "teks": "Kadang satu merek diskonnya beda sendiri.",
       "narasiDari": "[cheerfully] Kadang satu merek diskonnya beda sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/034.mp3"
     },
     {
-      "mulai": 156.39,
-      "selesai": 161.03,
+      "mulai": 134.272,
+      "selesai": 140.382,
       "teks": "Misalnya, Agen dapat 15%, tapi khusus Naura Daily dapat 25%.",
       "narasiDari": "[friendly] Misalnya, Agen dapat lima belas persen, tapi khusus Naura Daily dapat dua puluh lima persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/035.mp3"
     },
     {
-      "mulai": 161.38,
-      "selesai": 165.66,
+      "mulai": 140.682,
+      "selesai": 143.932,
       "teks": "Aturannya ada di Diskon per Merek, di dalam kartu Agen.",
       "sorot": "Diskon per Merek",
       "narasiDari": "[friendly] Aturannya ada di Diskon per Merek, di dalam kartu Agen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/036.mp3"
     },
     {
-      "mulai": 166.01,
-      "selesai": 168.01,
+      "mulai": 144.232,
+      "selesai": 145.522,
       "teks": "Klik Tambah Merek.",
       "sorot": "Tambah Merek",
       "narasiDari": "[friendly] Klik Tambah Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/037.mp3"
     },
     {
-      "mulai": 168.36,
-      "selesai": 172.07,
+      "mulai": 145.822,
+      "selesai": 149.692,
       "teks": "Pilih mereknya, lalu isi 25 di kolom persennya.",
       "narasiDari": "[friendly] Pilih mereknya, lalu isi dua puluh lima di kolom persennya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/038.mp3"
     },
     {
-      "mulai": 172.42,
-      "selesai": 176.84,
+      "mulai": 149.992,
+      "selesai": 154.892,
       "teks": "Barang Rp100.000 dari merek ini jadi Rp75.000 untuk Agen.",
       "narasiDari": "[friendly] Barang seratus ribu rupiah dari merek ini jadi tujuh puluh lima ribu rupiah untuk Agen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/039.mp3"
     },
     {
-      "mulai": 177.19,
-      "selesai": 180.18,
+      "mulai": 155.192,
+      "selesai": 157.882,
       "teks": "Sebelum menyimpan, klik Lihat dampak.",
       "sorot": "Lihat dampak",
       "narasiDari": "[friendly] Sebelum menyimpan, klik Lihat dampak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/040.mp3"
     },
     {
-      "mulai": 180.53,
-      "selesai": 184.67,
+      "mulai": 158.182,
+      "selesai": 161.392,
       "teks": "Di sini terlihat berapa produk yang harganya berubah.",
       "narasiDari": "[friendly] Di sini terlihat berapa produk yang harganya berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/041.mp3"
     },
     {
-      "mulai": 185.02,
-      "selesai": 188.66,
+      "mulai": 161.692,
+      "selesai": 164.792,
       "teks": "Harga lama dan harga barunya juga ditampilkan.",
       "narasiDari": "[warmly] Harga lama dan harga barunya juga ditampilkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/042.mp3"
     },
     {
-      "mulai": 189.01,
-      "selesai": 193.86,
+      "mulai": 165.092,
+      "selesai": 168.832,
       "teks": "Kalau harganya jadi di bawah modal, ada peringatan warna merah.",
       "narasiDari": "[friendly] Kalau harganya jadi di bawah modal, ada peringatan warna merah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/043.mp3"
     },
     {
-      "mulai": 194.21,
-      "selesai": 197.99,
+      "mulai": 169.132,
+      "selesai": 172.302,
       "teks": "Kalau sudah cocok, klik Simpan Diskon per Merek.",
       "sorot": "Simpan Diskon per Merek",
       "narasiDari": "[friendly] Kalau sudah cocok, klik Simpan Diskon per Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/044.mp3"
     },
     {
-      "mulai": 198.34,
-      "selesai": 201.76,
+      "mulai": 172.602,
+      "selesai": 175.852,
       "teks": "Akan muncul kotak konfirmasi, lalu klik OK.",
       "narasiDari": "[friendly] Akan muncul kotak konfirmasi, lalu klik oke. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/045.mp3"
     },
     {
-      "mulai": 202.11,
-      "selesai": 206.17,
+      "mulai": 176.152,
+      "selesai": 179.462,
       "teks": "Tombol ini terpisah dari Simpan yang di bawah kartu.",
       "narasiDari": "[friendly] Tombol ini terpisah dari Simpan yang di bawah kartu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/046.mp3"
     },
     {
-      "mulai": 206.52,
-      "selesai": 210.66,
+      "mulai": 179.762,
+      "selesai": 182.642,
       "teks": "Harga di pesanan yang sudah masuk tidak ikut berubah.",
       "narasiDari": "[friendly] Harga di pesanan yang sudah masuk tidak ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/047.mp3"
     },
     {
-      "mulai": 211.01,
-      "selesai": 215.72,
+      "mulai": 182.942,
+      "selesai": 186.902,
       "teks": "Salah pilih merek? Klik ikon tempat sampah, lalu simpan lagi.",
       "narasiDari": "[friendly] Salah pilih merek? Klik ikon tempat sampah, lalu simpan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/048.mp3"
     },
     {
-      "mulai": 216.37,
-      "selesai": 221.79,
+      "mulai": 187.352,
+      "selesai": 191.792,
       "teks": "Sekarang ada tiga tempat untuk mengisi diskon level. Mana yang dipakai?",
       "narasiDari": "[cheerfully] Sekarang ada tiga tempat untuk mengisi diskon level. Mana yang dipakai? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/049.mp3"
     },
     {
-      "mulai": 222.14,
-      "selesai": 225.35,
+      "mulai": 192.092,
+      "selesai": 194.802,
       "teks": "Yang paling diutamakan Diskon per Merek.",
       "sorot": "Diskon per Merek",
       "narasiDari": "[friendly] Yang paling diutamakan Diskon per Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/050.mp3"
     },
     {
-      "mulai": 225.7,
-      "selesai": 229.91,
+      "mulai": 195.102,
+      "selesai": 198.772,
       "teks": "Kalau mereknya punya aturan, diskon lainnya diabaikan.",
       "narasiDari": "[warmly] Kalau mereknya punya aturan, diskon lainnya diabaikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/051.mp3"
     },
     {
-      "mulai": 230.26,
-      "selesai": 234.54,
+      "mulai": 199.072,
+      "selesai": 202.662,
       "teks": "Kedua, diskon level yang Anda isi di halaman produknya.",
       "narasiDari": "[friendly] Kedua, diskon level yang Anda isi di halaman produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/052.mp3"
     },
     {
-      "mulai": 234.89,
-      "selesai": 239.67,
+      "mulai": 202.962,
+      "selesai": 206.832,
       "teks": "Kalau dua-duanya kosong, barulah dipakai Diskon di kartu grup.",
       "sorot": "Diskon",
       "narasiDari": "[friendly] Kalau dua-duanya kosong, barulah dipakai Diskon di kartu grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/053.mp3"
     },
     {
-      "mulai": 240.02,
-      "selesai": 243.58,
+      "mulai": 207.132,
+      "selesai": 211.102,
       "teks": "Contohnya, Agen dapat 15% untuk semua barang.",
       "narasiDari": "[friendly] Contohnya, Agen dapat lima belas persen untuk semua barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/054.mp3"
     },
     {
-      "mulai": 243.93,
-      "selesai": 247.64,
+      "mulai": 211.402,
+      "selesai": 215.202,
       "teks": "Di halaman satu gamis, Anda isi 20% untuk Agen.",
       "narasiDari": "[friendly] Di halaman satu gamis, Anda isi dua puluh persen untuk Agen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/055.mp3"
     },
     {
-      "mulai": 247.99,
-      "selesai": 250.7,
+      "mulai": 215.502,
+      "selesai": 218.642,
       "teks": "Khusus gamis itu, Agen dapat 20%.",
       "narasiDari": "[friendly] Khusus gamis itu, Agen dapat dua puluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/056.mp3"
     },
     {
-      "mulai": 251.05,
-      "selesai": 255.26,
+      "mulai": 218.942,
+      "selesai": 224.472,
       "teks": "Tapi kalau mereknya Anda atur 25%, gamis itu jadi 25%.",
-      "narasiDari": "[friendly] Tapi kalau mereknya Anda atur dua puluh lima persen, gamis itu jadi dua puluh lima persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[warmly] Tapi kalau mereknya Anda atur dua puluh lima persen, gamis itu jadi dua puluh lima persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/057.mp3"
     },
     {
-      "mulai": 255.61,
-      "selesai": 259.53,
+      "mulai": 224.772,
+      "selesai": 228.042,
       "teks": "Diskonnya tidak dijumlah, yang dipakai cukup satu.",
       "narasiDari": "[friendly] Diskonnya tidak dijumlah, yang dipakai cukup satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/058.mp3"
     },
     {
-      "mulai": 259.88,
-      "selesai": 265.52,
+      "mulai": 228.342,
+      "selesai": 232.692,
       "teks": "Produk Non Web tidak ikut Diskon per Merek, karena harganya diketik admin.",
       "sorot": "Produk Non Web",
       "narasiDari": "[friendly] Produk Non Web tidak ikut Diskon per Merek, karena harganya diketik admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/059.mp3"
     },
     {
-      "mulai": 266.17,
-      "selesai": 271.31,
+      "mulai": 233.142,
+      "selesai": 237.452,
       "teks": "Berikutnya, naik level otomatis untuk pelanggan yang rajin belanja.",
       "narasiDari": "[cheerfully] Berikutnya, naik level otomatis untuk pelanggan yang rajin belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/060.mp3"
     },
     {
-      "mulai": 271.66,
-      "selesai": 276.01,
+      "mulai": 237.752,
+      "selesai": 241.672,
       "teks": "Kita atur di kartu Agen. Nyalakan Auto Naik ke Grup Ini.",
       "sorot": "Auto Naik ke Grup Ini",
       "narasiDari": "[friendly] Kita atur di kartu Agen. Nyalakan Auto Naik ke Grup Ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/061.mp3"
     },
     {
-      "mulai": 276.36,
-      "selesai": 280.28,
+      "mulai": 241.972,
+      "selesai": 245.562,
       "teks": "Syaratnya ada dua: total belanja dan jumlah order.",
       "narasiDari": "[friendly] Syaratnya ada dua: total belanja dan jumlah order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/062.mp3"
     },
     {
-      "mulai": 280.63,
-      "selesai": 284.19,
+      "mulai": 245.862,
+      "selesai": 249.592,
       "teks": "Isi Min. Total Belanja, misalnya Rp5.000.000.",
       "sorot": "Min. Total Belanja",
       "narasiDari": "[friendly] Isi Minimal Total Belanja, misalnya lima juta rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/063.mp3"
     },
     {
-      "mulai": 284.54,
-      "selesai": 287.75,
+      "mulai": 249.892,
+      "selesai": 253.242,
       "teks": "Isi Min. Jumlah Order, misalnya 10 kali.",
       "sorot": "Min. Jumlah Order",
       "narasiDari": "[friendly] Isi Minimal Jumlah Order, misalnya sepuluh kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/064.mp3"
     },
     {
-      "mulai": 288.1,
-      "selesai": 291.74,
+      "mulai": 253.542,
+      "selesai": 256.802,
       "teks": "Kalau salah satunya tidak dipakai, isi saja 0.",
       "narasiDari": "[friendly] Kalau salah satunya tidak dipakai, isi saja nol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/065.mp3"
     },
     {
-      "mulai": 292.09,
-      "selesai": 294.37,
+      "mulai": 257.102,
+      "selesai": 259.062,
       "teks": "Di atasnya ada dua pilihan.",
       "narasiDari": "[friendly] Di atasnya ada dua pilihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/066.mp3"
     },
     {
-      "mulai": 294.72,
-      "selesai": 299.93,
+      "mulai": 259.362,
+      "selesai": 263.672,
       "teks": "Penuhi semua syarat: belanja dan ordernya harus tercapai dua-duanya.",
       "sorot": "Penuhi semua syarat",
       "narasiDari": "[friendly] Penuhi semua syarat: belanja dan ordernya harus tercapai dua-duanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/067.mp3"
     },
     {
-      "mulai": 300.28,
-      "selesai": 304.7,
+      "mulai": 263.972,
+      "selesai": 267.602,
       "teks": "Cukup salah satu: yang tercapai duluan, itu yang dipakai.",
       "sorot": "Cukup salah satu",
       "narasiDari": "[friendly] Cukup salah satu: yang tercapai duluan, itu yang dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/068.mp3"
     },
     {
-      "mulai": 305.05,
-      "selesai": 308.76,
+      "mulai": 267.902,
+      "selesai": 270.942,
       "teks": "Yang dihitung hanya tagihan yang sudah dibayar.",
       "narasiDari": "[warmly] Yang dihitung hanya tagihan yang sudah dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/069.mp3"
     },
     {
-      "mulai": 309.11,
-      "selesai": 313.53,
+      "mulai": 271.242,
+      "selesai": 274.432,
       "teks": "Order yang belum dibayar sama sekali tidak ikut dihitung.",
       "narasiDari": "[friendly] Order yang belum dibayar sama sekali tidak ikut dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/070.mp3"
     },
     {
-      "mulai": 314.18,
-      "selesai": 319.24,
+      "mulai": 274.882,
+      "selesai": 279.452,
       "teks": "Lalu pilih Periode Hitung, yaitu belanja kapan saja yang dihitung.",
       "sorot": "Periode Hitung",
       "narasiDari": "[cheerfully] Lalu pilih Periode Hitung, yaitu belanja kapan saja yang dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/071.mp3"
     },
     {
-      "mulai": 319.59,
-      "selesai": 324.58,
+      "mulai": 279.752,
+      "selesai": 284.022,
       "teks": "Sepanjang waktu: semua belanja sejak pertama kali jadi pelanggan.",
       "sorot": "Sepanjang waktu",
       "narasiDari": "[friendly] Sepanjang waktu: semua belanja sejak pertama kali jadi pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/072.mp3"
     },
     {
-      "mulai": 324.93,
-      "selesai": 328.85,
+      "mulai": 284.322,
+      "selesai": 287.792,
       "teks": "Bulan berjalan: dihitung dari tanggal 1 bulan ini.",
       "sorot": "Bulan berjalan",
       "narasiDari": "[friendly] Bulan berjalan: dihitung dari tanggal satu bulan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/073.mp3"
     },
     {
-      "mulai": 329.2,
-      "selesai": 333.12,
+      "mulai": 288.092,
+      "selesai": 291.652,
       "teks": "Tahun berjalan: dihitung dari 1 Januari tahun ini.",
       "sorot": "Tahun berjalan",
       "narasiDari": "[friendly] Tahun berjalan: dihitung dari satu Januari tahun ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/074.mp3"
     },
     {
-      "mulai": 333.47,
-      "selesai": 338.25,
+      "mulai": 291.952,
+      "selesai": 296.662,
       "teks": "N hari terakhir: Anda isi sendiri jumlah harinya, misalnya 90.",
       "sorot": "N hari terakhir",
       "narasiDari": "[friendly] En hari terakhir: Anda isi sendiri jumlah harinya, misalnya sembilan puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/075.mp3"
     },
     {
-      "mulai": 338.6,
-      "selesai": 342.09,
+      "mulai": 296.962,
+      "selesai": 300.192,
       "teks": "Untuk contoh ini, kita pilih Bulan berjalan.",
       "sorot": "Bulan berjalan",
       "narasiDari": "[friendly] Untuk contoh ini, kita pilih Bulan berjalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/076.mp3"
     },
     {
-      "mulai": 342.44,
-      "selesai": 346.65,
+      "mulai": 300.492,
+      "selesai": 303.532,
       "teks": "Ringkasan syaratnya bisa dibaca di kotak paling bawah.",
       "narasiDari": "[friendly] Ringkasan syaratnya bisa dibaca di kotak paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/077.mp3"
     },
     {
-      "mulai": 347.0,
-      "selesai": 349.56,
+      "mulai": 303.832,
+      "selesai": 306.012,
       "teks": "Kalau sudah benar, klik Simpan.",
       "sorot": "Simpan",
       "narasiDari": "[warmly] Kalau sudah benar, klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/078.mp3"
     },
     {
-      "mulai": 349.91,
-      "selesai": 353.12,
+      "mulai": 306.312,
+      "selesai": 309.442,
       "teks": "Misalnya Bu Rina, levelnya masih Grup 1.",
       "narasiDari": "[friendly] Misalnya Bu Rina, levelnya masih Grup satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/079.mp3"
     },
     {
-      "mulai": 353.47,
-      "selesai": 358.61,
+      "mulai": 309.742,
+      "selesai": 315.812,
       "teks": "Bulan ini belanjanya Rp5.200.000 dari 12 order, dan semuanya lunas.",
       "narasiDari": "[friendly] Bulan ini belanjanya lima juta dua ratus ribu rupiah dari dua belas order, dan semuanya lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/080.mp3"
     },
     {
-      "mulai": 358.96,
-      "selesai": 363.52,
+      "mulai": 316.112,
+      "selesai": 320.432,
       "teks": "Dua syaratnya tercapai, jadi Bu Rina otomatis naik ke Agen.",
       "narasiDari": "[friendly] Dua syaratnya tercapai, jadi Bu Rina otomatis naik ke Agen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/081.mp3"
     },
     {
-      "mulai": 363.87,
-      "selesai": 367.79,
+      "mulai": 320.732,
+      "selesai": 323.512,
       "teks": "Bu Rina juga langsung dapat notifikasi naik level.",
       "narasiDari": "[friendly] Bu Rina juga langsung dapat notifikasi naik level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/082.mp3"
     },
     {
-      "mulai": 368.14,
-      "selesai": 373.63,
+      "mulai": 323.812,
+      "selesai": 327.872,
       "teks": "Kalau syarat beberapa grup tercapai, pelanggan masuk ke level tertinggi.",
       "narasiDari": "[friendly] Kalau syarat beberapa grup tercapai, pelanggan masuk ke level tertinggi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/083.mp3"
     },
     {
-      "mulai": 373.98,
-      "selesai": 378.69,
+      "mulai": 328.172,
+      "selesai": 332.382,
       "teks": "Di Grup 1 tidak ada Auto Naik, karena itu level paling dasar.",
       "sorot": "Auto Naik",
       "narasiDari": "[friendly] Di Grup satu tidak ada Auto Naik, karena itu level paling dasar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/084.mp3"
     },
     {
-      "mulai": 379.34,
-      "selesai": 383.69,
+      "mulai": 332.832,
+      "selesai": 336.252,
       "teks": "Habis mengubah syarat, pelanggan lama perlu dicek ulang.",
       "narasiDari": "[cheerfully] Habis mengubah syarat, pelanggan lama perlu dicek ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/085.mp3"
     },
     {
-      "mulai": 384.04,
-      "selesai": 388.25,
+      "mulai": 336.552,
+      "selesai": 340.122,
       "teks": "Kembali ke atas, ke kartu Terapkan ke Semua Pelanggan.",
       "sorot": "Terapkan ke Semua Pelanggan",
       "narasiDari": "[friendly] Kembali ke atas, ke kartu Terapkan ke Semua Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/086.mp3"
     },
     {
-      "mulai": 388.6,
-      "selesai": 391.09,
+      "mulai": 340.422,
+      "selesai": 342.392,
       "teks": "Klik Terapkan Aturan Sekarang.",
       "sorot": "Terapkan Aturan Sekarang",
       "narasiDari": "[warmly] Klik Terapkan Aturan Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/087.mp3"
     },
     {
-      "mulai": 391.44,
-      "selesai": 396.0,
+      "mulai": 342.692,
+      "selesai": 346.242,
       "teks": "Semua pelanggan aktif dicek ulang memakai aturan yang baru.",
       "narasiDari": "[friendly] Semua pelanggan aktif dicek ulang memakai aturan yang baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/088.mp3"
     },
     {
-      "mulai": 396.35,
-      "selesai": 401.63,
+      "mulai": 346.542,
+      "selesai": 351.452,
       "teks": "Hati-hati, level naik sekaligus dan notifikasinya tidak bisa ditarik.",
       "narasiDari": "[friendly] Hati-hati, level naik sekaligus dan notifikasinya tidak bisa ditarik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/089.mp3"
     },
     {
-      "mulai": 401.98,
-      "selesai": 406.4,
+      "mulai": 351.752,
+      "selesai": 355.482,
       "teks": "Jadi pastikan syaratnya sudah benar sebelum Anda klik OK.",
       "narasiDari": "[friendly] Jadi pastikan syaratnya sudah benar sebelum Anda klik oke. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/090.mp3"
     },
     {
-      "mulai": 406.75,
-      "selesai": 411.31,
+      "mulai": 355.782,
+      "selesai": 359.222,
       "teks": "Setelah selesai, terlihat berapa pelanggan yang naik level.",
       "narasiDari": "[friendly] Setelah selesai, terlihat berapa pelanggan yang naik level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/091.mp3"
     },
     {
-      "mulai": 411.66,
-      "selesai": 416.15,
+      "mulai": 359.522,
+      "selesai": 363.422,
       "teks": "Tombol ini hanya menaikkan level, tidak pernah menurunkan.",
       "narasiDari": "[friendly] Tombol ini hanya menaikkan level, tidak pernah menurunkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/092.mp3"
     },
     {
-      "mulai": 416.8,
-      "selesai": 421.08,
+      "mulai": 363.872,
+      "selesai": 367.322,
       "teks": "Ada juga pelanggan yang ingin daftar sendiri jadi Agen.",
       "narasiDari": "[cheerfully] Ada juga pelanggan yang ingin daftar sendiri jadi Agen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/093.mp3"
     },
     {
-      "mulai": 421.43,
-      "selesai": 424.85,
+      "mulai": 367.622,
+      "selesai": 370.312,
       "teks": "Nyalakan Pendaftaran Mandiri di kartu Agen.",
       "sorot": "Pendaftaran Mandiri",
       "narasiDari": "[friendly] Nyalakan Pendaftaran Mandiri di kartu Agen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/094.mp3"
     },
     {
-      "mulai": 425.2,
-      "selesai": 429.34,
+      "mulai": 370.612,
+      "selesai": 374.102,
       "teks": "Pilihan Agen akan muncul saat pelanggan membuat akun.",
       "narasiDari": "[friendly] Pilihan Agen akan muncul saat pelanggan membuat akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/095.mp3"
     },
     {
-      "mulai": 429.69,
-      "selesai": 434.54,
+      "mulai": 374.402,
+      "selesai": 377.932,
       "teks": "Pelanggan yang sudah punya akun bisa daftar dari halaman Mitra.",
       "sorot": "Mitra",
       "narasiDari": "[warmly] Pelanggan yang sudah punya akun bisa daftar dari halaman Mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/096.mp3"
     },
     {
-      "mulai": 434.89,
-      "selesai": 438.38,
+      "mulai": 378.232,
+      "selesai": 381.262,
       "teks": "Di bawahnya ada Syarat Top-up Saldo Minimal.",
       "sorot": "Syarat Top-up Saldo Minimal",
       "narasiDari": "[friendly] Di bawahnya ada Syarat Top-ap Saldo Minimal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/097.mp3"
     },
     {
-      "mulai": 438.73,
-      "selesai": 443.65,
+      "mulai": 381.562,
+      "selesai": 385.872,
       "teks": "Kalau dikosongkan, daftarnya gratis dan levelnya langsung aktif.",
       "narasiDari": "[friendly] Kalau dikosongkan, daftarnya gratis dan levelnya langsung aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/098.mp3"
     },
     {
-      "mulai": 444.0,
-      "selesai": 448.71,
+      "mulai": 386.172,
+      "selesai": 390.692,
       "teks": "Kalau diisi Rp500.000, pelanggan harus top-up minimal segitu.",
       "narasiDari": "[friendly] Kalau diisi lima ratus ribu rupiah, pelanggan harus top-ap minimal segitu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/099.mp3"
     },
     {
-      "mulai": 449.06,
-      "selesai": 453.62,
+      "mulai": 390.992,
+      "selesai": 394.572,
       "teks": "Uangnya masuk ke saldo pelanggan, dan bisa dipakai belanja.",
       "narasiDari": "[friendly] Uangnya masuk ke saldo pelanggan, dan bisa dipakai belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/100.mp3"
     },
     {
-      "mulai": 453.97,
-      "selesai": 459.32,
+      "mulai": 394.872,
+      "selesai": 399.192,
       "teks": "Setelah top-up-nya Anda setujui di menu Saldo, levelnya naik otomatis.",
       "sorot": "Saldo",
       "narasiDari": "[friendly] Setelah top-ap-nya Anda setujui di menu Saldo, levelnya naik otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/101.mp3"
     },
     {
-      "mulai": 459.67,
-      "selesai": 463.31,
+      "mulai": 399.492,
+      "selesai": 403.002,
       "teks": "Diskonnya besar? Sebaiknya jangan digratiskan.",
-      "narasiDari": "[friendly] Diskonnya besar? Sebaiknya jangan digratiskan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[cheerfully] Diskonnya besar? Sebaiknya jangan digratiskan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/102.mp3"
     },
     {
-      "mulai": 463.66,
-      "selesai": 466.94,
+      "mulai": 403.302,
+      "selesai": 406.272,
       "teks": "Selesai mengisi, jangan lupa klik Simpan.",
       "sorot": "Simpan",
       "narasiDari": "[friendly] Selesai mengisi, jangan lupa klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/103.mp3"
     },
     {
-      "mulai": 467.59,
-      "selesai": 470.94,
+      "mulai": 406.722,
+      "selesai": 409.792,
       "teks": "Biasanya level tidak pernah turun sendiri.",
       "narasiDari": "[cheerfully] Biasanya level tidak pernah turun sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/104.mp3"
     },
     {
-      "mulai": 471.29,
-      "selesai": 475.0,
+      "mulai": 410.092,
+      "selesai": 413.382,
       "teks": "Kecuali Anda menyalakan Masa Aktif Keanggotaan.",
       "sorot": "Masa Aktif Keanggotaan",
       "narasiDari": "[warmly] Kecuali Anda menyalakan Masa Aktif Keanggotaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/105.mp3"
     },
     {
-      "mulai": 475.35,
-      "selesai": 478.06,
+      "mulai": 413.682,
+      "selesai": 416.662,
       "teks": "Isi Masa Aktif, misalnya 3 bulan.",
       "sorot": "Masa Aktif",
-      "narasiDari": "[friendly] Isi Masa Aktif, misalnya tiga bulan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[warmly] Isi Masa Aktif, misalnya tiga bulan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/106.mp3"
     },
     {
-      "mulai": 478.41,
-      "selesai": 482.9,
+      "mulai": 416.962,
+      "selesai": 420.632,
       "teks": "Kalau tiga bulan tidak belanja, levelnya dilepas otomatis.",
       "narasiDari": "[friendly] Kalau tiga bulan tidak belanja, levelnya dilepas otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/107.mp3"
     },
     {
-      "mulai": 483.25,
-      "selesai": 487.67,
+      "mulai": 420.932,
+      "selesai": 424.192,
       "teks": "Harganya kembali ke harga normal, bukan turun satu level.",
       "narasiDari": "[friendly] Harganya kembali ke harga normal, bukan turun satu level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/108.mp3"
     },
     {
-      "mulai": 488.02,
-      "selesai": 492.3,
+      "mulai": 424.492,
+      "selesai": 427.802,
       "teks": "Tujuh hari sebelumnya, pelanggan dapat peringatan dulu.",
       "narasiDari": "[friendly] Tujuh hari sebelumnya, pelanggan dapat peringatan dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/109.mp3"
     },
     {
-      "mulai": 492.65,
-      "selesai": 497.79,
+      "mulai": 428.102,
+      "selesai": 432.262,
       "teks": "Belanja berapa saja yang sudah dibayar, masa aktifnya diperpanjang.",
       "narasiDari": "[friendly] Belanja berapa saja yang sudah dibayar, masa aktifnya diperpanjang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/110.mp3"
     },
     {
-      "mulai": 498.14,
-      "selesai": 503.06,
+      "mulai": 432.562,
+      "selesai": 436.402,
       "teks": "Kalau Auto Naik di grup ini juga menyala, perhatikan periodenya.",
       "sorot": "Auto Naik",
       "narasiDari": "[friendly] Kalau Auto Naik di grup ini juga menyala, perhatikan periodenya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/111.mp3"
     },
     {
-      "mulai": 503.41,
-      "selesai": 508.62,
+      "mulai": 436.702,
+      "selesai": 441.222,
       "teks": "Jangan pilih Sepanjang waktu, karena belanja lamanya tetap dihitung.",
       "sorot": "Sepanjang waktu",
       "narasiDari": "[friendly] Jangan pilih Sepanjang waktu, karena belanja lamanya tetap dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/112.mp3"
     },
     {
-      "mulai": 508.97,
-      "selesai": 512.89,
+      "mulai": 441.522,
+      "selesai": 444.102,
       "teks": "Pelanggan yang baru turun bisa langsung naik lagi.",
       "narasiDari": "[friendly] Pelanggan yang baru turun bisa langsung naik lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/113.mp3"
     },
     {
-      "mulai": 513.24,
-      "selesai": 516.95,
+      "mulai": 444.402,
+      "selesai": 447.872,
       "teks": "Pilih Bulan berjalan atau N hari terakhir saja.",
       "sorot": "Bulan berjalan",
-      "narasiDari": "[warmly] Pilih Bulan berjalan atau en hari terakhir saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[friendly] Pilih Bulan berjalan atau en hari terakhir saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/114.mp3"
     },
     {
-      "mulai": 517.6,
-      "selesai": 523.31,
+      "mulai": 448.322,
+      "selesai": 452.962,
       "teks": "Setiap pelanggan bisa punya admin handler, yaitu admin yang mendampinginya.",
       "sorot": "admin handler",
       "narasiDari": "[cheerfully] Setiap pelanggan bisa punya admin handler, yaitu admin yang mendampinginya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/115.mp3"
     },
     {
-      "mulai": 523.66,
-      "selesai": 529.22,
+      "mulai": 453.262,
+      "selesai": 457.783,
       "teks": "Kartu Admin Handler Otomatis mengatur siapa yang memegang pelanggan baru.",
       "sorot": "Admin Handler Otomatis",
       "narasiDari": "[friendly] Kartu Admin Handler Otomatis mengatur siapa yang memegang pelanggan baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/116.mp3"
     },
     {
-      "mulai": 529.57,
-      "selesai": 531.57,
+      "mulai": 458.083,
+      "selesai": 459.653,
       "teks": "Pilihannya ada tiga.",
       "narasiDari": "[friendly] Pilihannya ada tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/117.mp3"
     },
     {
-      "mulai": 531.92,
-      "selesai": 535.91,
+      "mulai": 459.953,
+      "selesai": 463.743,
       "teks": "Manual: dibiarkan kosong, nanti Anda pilih sendiri.",
       "sorot": "Manual",
       "narasiDari": "[friendly] Manual: dibiarkan kosong, nanti Anda pilih sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/118.mp3"
     },
     {
-      "mulai": 536.26,
-      "selesai": 540.68,
+      "mulai": 464.043,
+      "selesai": 467.823,
       "teks": "Admin tertentu: semua pelanggan baru dipegang satu admin.",
       "sorot": "Admin tertentu",
       "narasiDari": "[friendly] Admin tertentu: semua pelanggan baru dipegang satu admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/119.mp3"
     },
     {
-      "mulai": 541.03,
-      "selesai": 545.52,
+      "mulai": 468.123,
+      "selesai": 472.283,
       "teks": "Acak (bagi rata): pelanggan baru dibagi ke beberapa admin.",
       "sorot": "Acak (bagi rata)",
       "narasiDari": "[friendly] Acak (bagi rata): pelanggan baru dibagi ke beberapa admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/120.mp3"
     },
     {
-      "mulai": 545.87,
-      "selesai": 550.51,
+      "mulai": 472.583,
+      "selesai": 475.833,
       "teks": "Admin yang pelanggannya paling sedikit dapat giliran duluan.",
       "narasiDari": "[friendly] Admin yang pelanggannya paling sedikit dapat giliran duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/121.mp3"
     },
     {
-      "mulai": 550.86,
-      "selesai": 555.57,
+      "mulai": 476.133,
+      "selesai": 480.493,
       "teks": "Centang hanya admin yang boleh ikut, misalnya Dewi dan Siska.",
       "narasiDari": "[friendly] Centang hanya admin yang boleh ikut, misalnya Dewi dan Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/122.mp3"
     },
     {
-      "mulai": 555.92,
-      "selesai": 559.2,
+      "mulai": 480.793,
+      "selesai": 483.633,
       "teks": "Kalau sudah, klik Simpan Setelan Handler.",
       "sorot": "Simpan Setelan Handler",
       "narasiDari": "[warmly] Kalau sudah, klik Simpan Setelan Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/123.mp3"
     },
     {
-      "mulai": 559.85,
-      "selesai": 563.2,
+      "mulai": 484.083,
+      "selesai": 486.853,
       "teks": "Di bawahnya ada Handler otomatis per grup.",
       "sorot": "Handler otomatis per grup",
       "narasiDari": "[cheerfully] Di bawahnya ada Handler otomatis per grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/124.mp3"
     },
     {
-      "mulai": 563.55,
-      "selesai": 568.61,
+      "mulai": 487.153,
+      "selesai": 491.843,
       "teks": "Misalnya semua Agen dipegang Dewi, dan Distributor dipegang Siska.",
       "narasiDari": "[friendly] Misalnya semua Agen dipegang Dewi, dan Distributor dipegang Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/125.mp3"
     },
     {
-      "mulai": 568.96,
-      "selesai": 573.45,
+      "mulai": 492.143,
+      "selesai": 495.823,
       "teks": "Pilih nama adminnya di tiap grup, lalu klik Simpan Aturan.",
       "sorot": "Simpan Aturan",
       "narasiDari": "[friendly] Pilih nama adminnya di tiap grup, lalu klik Simpan Aturan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/126.mp3"
     },
     {
-      "mulai": 573.8,
-      "selesai": 577.01,
+      "mulai": 496.123,
+      "selesai": 498.643,
       "teks": "Satu admin boleh memegang beberapa grup.",
       "narasiDari": "[friendly] Satu admin boleh memegang beberapa grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/127.mp3"
     },
     {
-      "mulai": 577.36,
-      "selesai": 581.07,
+      "mulai": 498.943,
+      "selesai": 501.853,
       "teks": "Grup yang tidak diatur tetap Ikut default toko.",
       "sorot": "Ikut default toko",
       "narasiDari": "[friendly] Grup yang tidak diatur tetap Ikut default toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/128.mp3"
     },
     {
-      "mulai": 581.42,
-      "selesai": 586.27,
+      "mulai": 502.153,
+      "selesai": 506.173,
       "teks": "Artinya mengikuti pilihan di kartu Admin Handler Otomatis tadi.",
       "sorot": "Admin Handler Otomatis",
       "narasiDari": "[friendly] Artinya mengikuti pilihan di kartu Admin Handler Otomatis tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/129.mp3"
     },
     {
-      "mulai": 586.62,
-      "selesai": 591.33,
+      "mulai": 506.473,
+      "selesai": 509.913,
       "teks": "Aturan ini berlaku untuk pelanggan baru dan yang pindah grup.",
       "narasiDari": "[friendly] Aturan ini berlaku untuk pelanggan baru dan yang pindah grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/130.mp3"
     },
     {
-      "mulai": 591.68,
-      "selesai": 594.67,
+      "mulai": 510.213,
+      "selesai": 512.433,
       "teks": "Handler pelanggan lama tidak berubah.",
       "narasiDari": "[friendly] Handler pelanggan lama tidak berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/131.mp3"
     },
     {
-      "mulai": 595.02,
-      "selesai": 598.94,
+      "mulai": 512.733,
+      "selesai": 515.923,
       "teks": "Handler yang Anda pilih manual juga tidak ditimpa.",
       "narasiDari": "[warmly] Handler yang Anda pilih manual juga tidak ditimpa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/132.mp3"
     },
     {
-      "mulai": 599.59,
-      "selesai": 602.87,
+      "mulai": 516.373,
+      "selesai": 519.363,
       "teks": "Paling bawah ada Pengajuan Mitra Terbaru.",
       "sorot": "Pengajuan Mitra Terbaru",
       "narasiDari": "[cheerfully] Paling bawah ada Pengajuan Mitra Terbaru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/133.mp3"
     },
     {
-      "mulai": 603.22,
-      "selesai": 608.14,
+      "mulai": 519.663,
+      "selesai": 523.633,
       "teks": "Di sini terlihat siapa yang daftar sendiri, dan level tujuannya.",
       "narasiDari": "[friendly] Di sini terlihat siapa yang daftar sendiri, dan level tujuannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/134.mp3"
     },
     {
-      "mulai": 608.49,
-      "selesai": 612.63,
+      "mulai": 523.933,
+      "selesai": 527.613,
       "teks": "Menunggu dikonfirmasi: top-up-nya belum Anda setujui.",
       "sorot": "Menunggu dikonfirmasi",
       "narasiDari": "[friendly] Menunggu dikonfirmasi: top-ap-nya belum Anda setujui. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/135.mp3"
     },
     {
-      "mulai": 612.98,
-      "selesai": 616.97,
+      "mulai": 527.913,
+      "selesai": 531.633,
       "teks": "Buka menu Saldo, cek uangnya, lalu setujui di sana.",
       "sorot": "Saldo",
       "narasiDari": "[friendly] Buka menu Saldo, cek uangnya, lalu setujui di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/136.mp3"
     },
     {
-      "mulai": 617.32,
-      "selesai": 619.96,
+      "mulai": 531.933,
+      "selesai": 534.373,
       "teks": "Disetujui: levelnya sudah aktif.",
       "sorot": "Disetujui",
       "narasiDari": "[friendly] Disetujui: levelnya sudah aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/137.mp3"
     },
     {
-      "mulai": 620.31,
-      "selesai": 624.8,
+      "mulai": 534.673,
+      "selesai": 538.743,
       "teks": "Ditolak: pengajuannya tidak diterima, jadi levelnya tetap.",
       "sorot": "Ditolak",
       "narasiDari": "[friendly] Ditolak: pengajuannya tidak diterima, jadi levelnya tetap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/138.mp3"
     },
     {
-      "mulai": 625.15,
-      "selesai": 631.0,
+      "mulai": 539.043,
+      "selesai": 543.543,
       "teks": "Yang daftar gratis langsung Disetujui, jadi tinggal Anda sapa lewat WhatsApp.",
       "sorot": "Disetujui",
       "narasiDari": "[friendly] Yang daftar gratis langsung Disetujui, jadi tinggal Anda sapa lewat WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/139.mp3"
     },
     {
-      "mulai": 631.65,
-      "selesai": 635.57,
+      "mulai": 543.993,
+      "selesai": 547.193,
       "teks": "Terakhir, kalau ada level yang tidak dipakai lagi.",
       "narasiDari": "[cheerfully] Terakhir, kalau ada level yang tidak dipakai lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/140.mp3"
     },
     {
-      "mulai": 635.92,
-      "selesai": 640.13,
+      "mulai": 547.493,
+      "selesai": 551.613,
       "teks": "Cara paling aman, ubah jadi Nonaktif lalu klik Simpan.",
       "sorot": "Nonaktif",
       "narasiDari": "[warmly] Cara paling aman, ubah jadi Nonaktif lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/141.mp3"
     },
     {
-      "mulai": 640.48,
-      "selesai": 644.69,
+      "mulai": 551.913,
+      "selesai": 555.033,
       "teks": "Pelanggan di grup itu sementara membayar harga normal.",
       "narasiDari": "[friendly] Pelanggan di grup itu sementara membayar harga normal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/142.mp3"
     },
     {
-      "mulai": 645.04,
-      "selesai": 649.39,
+      "mulai": 555.333,
+      "selesai": 558.673,
       "teks": "Kalau diaktifkan lagi, diskonnya kembali seperti semula.",
       "narasiDari": "[friendly] Kalau diaktifkan lagi, diskonnya kembali seperti semula. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/143.mp3"
     },
     {
-      "mulai": 649.74,
-      "selesai": 653.3,
+      "mulai": 558.973,
+      "selesai": 561.773,
       "teks": "Hapus Grup menghapus grupnya untuk selamanya.",
       "sorot": "Hapus Grup",
       "narasiDari": "[friendly] Hapus Grup menghapus grupnya untuk selamanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/144.mp3"
     },
     {
-      "mulai": 653.65,
-      "selesai": 657.71,
+      "mulai": 562.073,
+      "selesai": 565.193,
       "teks": "Grup yang masih ada pelanggannya tidak bisa dihapus.",
       "narasiDari": "[friendly] Grup yang masih ada pelanggannya tidak bisa dihapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/145.mp3"
     },
     {
-      "mulai": 658.06,
-      "selesai": 663.34,
+      "mulai": 565.493,
+      "selesai": 569.943,
       "teks": "Begitu juga yang masih dipakai di promo, voucher, atau diskon produk.",
       "narasiDari": "[friendly] Begitu juga yang masih dipakai di promo, voucher, atau diskon produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/146.mp3"
     },
     {
-      "mulai": 663.69,
-      "selesai": 667.9,
+      "mulai": 570.243,
+      "selesai": 573.673,
       "teks": "Pesannya menyebut apa saja yang perlu dibereskan dulu.",
       "narasiDari": "[friendly] Pesannya menyebut apa saja yang perlu dibereskan dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/147.mp3"
     },
     {
-      "mulai": 668.55,
-      "selesai": 672.76,
+      "mulai": 574.123,
+      "selesai": 577.913,
       "teks": "Baru mulai? Cukup isi nama dan diskon tiap level dulu.",
       "narasiDari": "[cheerfully] Baru mulai? Cukup isi nama dan diskon tiap level dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/148.mp3"
     },
     {
-      "mulai": 673.11,
-      "selesai": 677.39,
+      "mulai": 578.213,
+      "selesai": 581.483,
       "teks": "Lalu masukkan pelanggan Anda ke levelnya masing-masing.",
       "narasiDari": "[friendly] Lalu masukkan pelanggan Anda ke levelnya masing-masing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/149.mp3"
     },
     {
-      "mulai": 677.74,
-      "selesai": 682.23,
+      "mulai": 581.783,
+      "selesai": 585.693,
       "teks": "Naik level otomatis dan pendaftaran mandiri bisa menyusul.",
       "narasiDari": "[cheerfully] Naik level otomatis dan pendaftaran mandiri bisa menyusul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A14-grup-pelanggan/150.mp3"
     },
     {
-      "mulai": 682.58,
-      "selesai": 686.72,
+      "mulai": 585.993,
+      "selesai": 589.673,
       "teks": "Itu tadi isi halaman Grup Pelanggan. Selamat bekerja!",
       "sorot": "Grup Pelanggan",
       "narasiDari": "[cheerfully] Itu tadi isi halaman Grup Pelanggan. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
