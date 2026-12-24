@@ -49,6 +49,15 @@ function awalPotongan() {
   }
   return hasil;
 }
+/** Di Windows berkas yang baru ditulis bisa terkunci sebentar (antivirus): coba lagi, jangan sampai render panjang berhenti di tengah. */
+const pindah = async (asal, tujuan) => {
+  for (let i = 0; ; i++) {
+    try { return renameSync(asal, tujuan); } catch (e) {
+      if (i >= 40 || !["EPERM", "EBUSY", "EACCES"].includes(e.code)) throw e;
+      await new Promise((r) => setTimeout(r, 500));
+    }
+  }
+};
 const tautkan = (asal, tujuan) => { try { linkSync(asal, tujuan); } catch { copyFileSync(asal, tujuan); } };
 const salin = (asal, tujuan, lewati) => {
   mkdirSync(tujuan, { recursive: true });
@@ -96,7 +105,7 @@ const kunciSuara = () => {
 };
 const serveUrl = resolve("out/.render/bundel");
 const siapkan = async () => {
-  rmSync(serveUrl, { recursive: true, force: true });
+  rmSync(serveUrl, { recursive: true, force: true, maxRetries: 20, retryDelay: 500 });
   mkdirSync(resolve("out/.render"), { recursive: true });
   await bundle({ entryPoint: resolve("src/index.ts"), outDir: serveUrl, symlinkPublicDir: true, ...(pratinjau ? { publicDir: publikRingan() } : {}) });
 };
@@ -136,7 +145,7 @@ for (const p of antre) {
   const sampai = p.sampai ?? composition.durationInFrames - 1;
   const mulai = Date.now();
   await renderMedia({ ...umum, ...gambar, composition, frameRange: [p.dari, sampai], concurrency: serentak, outputLocation: `${p.berkas}.tmp.mp4` });
-  renameSync(`${p.berkas}.tmp.mp4`, p.berkas);
+  await pindah(`${p.berkas}.tmp.mp4`, p.berkas);
   const lama = (Date.now() - mulai) / 1000;
   log(`${p.no}/${potongan.length} ${p.jenis} ${p.nama}: ${sampai - p.dari + 1} bingkai, ${lama.toFixed(0)} dtk (${((sampai - p.dari + 1) / lama).toFixed(0)} per dtk)`);
 }
@@ -147,7 +156,7 @@ if (potongan.every((p) => existsSync(p.berkas)) && !hanya) {
   else {
     for (const f of readdirSync(dirname(suara))) if (f.startsWith(`${id}-suara-`)) rmSync(`${dirname(suara)}/${f}`);
     await renderMedia({ ...umum, composition, codec: "wav", outputLocation: `${suara}.tmp.wav` });
-    renameSync(`${suara}.tmp.wav`, suara);
+    await pindah(`${suara}.tmp.wav`, suara);
     log("suara selesai");
   }
   writeFileSync(`${kerja}/daftar.txt`, potongan.map((p) => `file '${p.berkas.replaceAll("\\", "/")}'`).join("\n") + "\n");
