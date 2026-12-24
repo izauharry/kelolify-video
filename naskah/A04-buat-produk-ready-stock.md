@@ -1,6 +1,6 @@
 # A04 · Buat produk ready stock (serial tutorial admin)
 
-- **Status:** naskah versi 3 DISETUJUI pemilik 24 Des 2026, 11.46 WIB (164 kalimat, 15 langkah). Suara Laras selesai (11:27, flow ElevenLabs 782SXZnG0OzxsRw3BwkH), belum di-ACC. **DITAHAN pemilik 24 Des 2026, 12.00 WIB:** menunggu fitur Coming Soon tayang, lalu form dicek ulang dan naskahnya diperbarui sebelum rekam.
+- **Status:** naskah versi 3 DISETUJUI pemilik 24 Des 2026, 11.46 WIB (164 kalimat, 15 langkah). Suara Laras selesai (11:27, flow ElevenLabs 782SXZnG0OzxsRw3BwkH), belum di-ACC. Sempat ditahan pemilik sampai Coming Soon tayang; form Ready Stok, hitungan harga, dan halaman tokonya dicek ulang 24 Des 13.55 WIB (Kelolify 542cb41): naskah dan suara tidak perlu berubah.
 - **Data:** `naskah/tutorial/A04-buat-produk-ready-stock.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16.
 - **Putusan pemilik 24 Des 2026:** Buat Produk dipecah dua: A04 ready stock, A05 PreOrder (utas terpisah). Pengaturan toko mundur ke A06.
@@ -47,6 +47,8 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin/products/new (layar HP, tidak a
 - Urutan demo harga: tiap cara diisi, hasilnya disorot, lalu dikembalikan sebelum cara berikutnya. Yang disimpan: XL 160.000 tanpa tambahan,
   diskon kosong, modal beda per ukuran.
 - Nama level Reseller dan Agen tampil di layar; narasi tidak menyebutnya.
+- Beranda toko kini memuat rail Coming Soon paling atas selama ada PO yang belum dibuka (Gamis Nayra sampai 26 Des 10.00 WIB). Tunjukkan produk lewat tab
+  Ready Stock atau langsung halaman produknya, supaya rekaman tidak bergantung pada rail itu.
 - Butuh foto produk contoh: tiga warna, satu tabel ukuran.
 
 ## Tidak dibahas

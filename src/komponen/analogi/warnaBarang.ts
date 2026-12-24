@@ -1,0 +1,27 @@
+/**
+ * Warna BENDA di adegan analogi (kain, kardus, lakban, kulit), setara warna di foto produk.
+ * Bukan warna merek: teks, latar, label, dan stempel tetap dari `src/brand/warna.ts`.
+ */
+export const kain = {
+  olive: { utama: "#7F8C58", gelap: "#65713F", terang: "#97A371" },
+  mocca: { utama: "#B48D6C", gelap: "#957051", terang: "#C9A687" },
+  dusty: { utama: "#D79DA8", gelap: "#BC7F8C", terang: "#E7B9C1" },
+  sage: { utama: "#A9B8A0", gelap: "#8A9B81", terang: "#C2CEBB" },
+  krem: { utama: "#E8D9C3", gelap: "#CDBB9F", terang: "#F4EADB" },
+} as const;
+
+export type WarnaKain = keyof typeof kain;
+
+export const bahan = {
+  kardus: "#CB9C64",
+  kardusGelap: "#AC7F49",
+  kardusTerang: "#DFBA88",
+  kardusDalam: "#7E5A31",
+  tulisanKardus: "#5E411F",
+  lakban: "#B78446",
+  lakbanTerang: "#D3A567",
+  logam: "#B7BACA",
+  logamGelap: "#8B8FA3",
+  kulit: "#EBC29C",
+  kulitGelap: "#D6A67C",
+} as const;

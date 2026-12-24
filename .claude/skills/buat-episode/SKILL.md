@@ -77,7 +77,7 @@ Daftarkan episode di `src/video/tutorial/daftar.ts`. Potret beberapa frame (kart
 ringkasan, penutup) dengan `npx remotion still Tutorial-<id> … --scale=0.4` sebelum render penuh.
 
 ## 7. Render + QA + ekspor
-`node scripts/cek-ketukan.mjs <id>` DULU (murah, sebelum render ±50 menit): lihat lembar ketukannya,
+`node scripts/cek-ketukan.mjs <id>` DULU (murah, ±1 menit, sebelum render ±50 menit): lihat semua `lembar-*.png`-nya,
 perbaiki yang meleset. Lalu `node scripts/render-tutorial.mjs <id>` → `out/tutorial/<id>/`: SATU MP4 bernarasi
 (pemilik 18 Des 2026: render satu jenis saja, selalu dengan narasi; jangan render versi tanpa narasi), sampul, caption unggahan, dan bahan QA. Jalankan daftar lihat-sendiri skill `qa-visual`
 pada lembar kontaknya. Hanya audio yang berubah (musik/narasi)? Render audio saja
@@ -95,6 +95,8 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   sebelum klik terakhir di selanya), lalu cek ulang tiap narasi muat.
 - **Pratinjau dulu:** render versi ringan (`--scale=0.5 --props='{"pratinjau":true}'` = tanpa motion blur) untuk dicek pemilik sebelum
   render penuh. Render penuh hanya satu versi, selalu bernarasi.
+  Episode panjang: `node scripts/render-potongan.mjs <id> --pratinjau` merender per bagian lalu menyambungnya; sesudah revisi cukup `--ulang 3,14` (nomor dari `--daftar`),
+  bagian lain dan suaranya tidak dirender lagi. Jangan menjalankan dua sekaligus: bundelnya dipakai bersama.
 - **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
 
 ## 7b. Daftar cek wajib sebelum mengirim (pelajaran revisi episode 1, 17–18 Des 2026)
@@ -242,6 +244,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5ad. **Kotak sorot tampil minimal ±0,6 dtk** (A02, 24 Des 2026): sesudah `rapikan-kotak.py <id>` jalankan `python3 scripts/rekam/panjangkan-sorot.py <id>`; yang tercetak SISA < 0,6 digabung jadi satu
    kotak atau babnya direkam ulang. Tiga sorot beruntun dalam satu kalimat pendek = satu kotak gabungan. Data asli di layar dicari dengan `python3 scripts/rekam/baca-layar.py <rekaman.mp4>` (OCR tiap layar berbeda).
    Halaman berat (Stok): isi sudah ada di DOM tetapi gambarnya bisa tertinggal di rekaman; lihat lembar `lihat-sorot.py`, jangan percaya pencarian elemen saja.
+5ae. **Kotak sorot tidak boleh terseret kamera** (A03, 24 Des 2026): kotak yang masih tampil waktu kamera bergeser ikut masuk ke bawah bar langkah atau subtitle. Template sekarang
+   menghilangkan kotak begitu kamera pergi, kamera menunggu kotaknya sempat dibaca, dan kotak baru menunggu kameranya hampir sampai (`rentangKotak`, `tungguKamera` di `rekaman.ts`).
+   Diperiksa cek-sop 4n di setiap bingkai, memakai kode template yang sebenarnya. Garis kotaknya juga diberi sela ±2 px dari tulisan sebelah (`bersihkan-garis.py`); ikon di depan
+   tulisan ikut masuk kotak.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
    PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
@@ -250,6 +256,40 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Cek SOP, cek klik per bingkai, dan `qa-visual` tetap dijalankan pada hasilnya sebelum dikirim.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
+
+## 7c. Episode beranalogi dan demo cara (pemilik 24 Des 2026, A03)
+- **Contoh geraknya dikirim dulu**: analogi yang dianimasikan, tanpa suara, sebagai halaman yang bisa diputar di HP, bukan render video. Naskah
+  ditulis sesudah alurnya dibahas dengan pemilik. Pembuat halamannya: `git show 5fb285f:pratinjau/a03-analogi/bangun.mjs` (sudah dihapus dari folder kerja).
+- **Bergantian tiap langkah** (pilihan pemilik): analogi bergerak dulu, lalu layar Kelolify untuk hal yang sama. Tiap kalimat di JSON ditandai
+  `"tampilan": "analogi"` atau `"layar"`, dan `"adegan"` = id di `src/video/tutorial/analogi/daftar.ts`.
+- **Layar Kelolify menunjukkan caranya, bukan cuma menampilkan halamannya** (pemilik: "Layar kelolify ya tunjukkan juga caranya"): tiap langkah
+  didemokan dari klik pertama sampai hasilnya terlihat. Contoh dari pemilik: order lewat chat = pesanan manual, buat tagihan, tandai ready,
+  cetak barcode. Tiap tombol yang diklik disebut namanya; isian yang banyak dipecah jadi beberapa kalimat supaya kliknya tidak menumpuk.
+- **Demo memakai data baru khusus video** di toko contoh, sama persis dengan analoginya (nama, barang, jumlah, nominal). Untuk data itu saja tombol
+  akhirnya boleh diklik (Buat Pesanan, Terbitkan Tagihan, Tandai Ready, Konfirmasi, Kirim Sekarang), dan baru dilakukan waktu merekam. Data lama
+  toko contoh tidak disentuh; Langganan Toko, Backup & Restore, dan Reset Data tetap tidak dibuka.
+- Kata "nota" hanya di kalimat analogi ("notanya"); di kalimat layar selalu "tagihan". Bagian yang tidak bisa didemokan (mis. lewat tempo, harus
+  menunggu 3 hari) disebut ke pemilik waktu mengirim naskah.
+- cek-sop 2d GAGAL bila ada kalimat tanpa `tampilan`, langkah tanpa bagian layar, urutannya bukan analogi lalu layar, layarnya tidak menyebut
+  satu klik atau pilihan, atau "nota" di kalimat layar. Langkah terakhir (ringkasan) boleh analogi saja.
+- **Ejaan ucapan hasil uji A03** (24 Des 2026): "kresek" ditulis "krésék" (tanpa aksen dibaca pepet, seperti "kelas"), "tempo" ditulis "témpo",
+  "Closed PO" ditulis "Closed pé-o" ("Closed p.o." dibaca "pi-o"). "DP" di awal kalimat atau sesudah kata berakhiran n ditulis "dé-pé" ("d.p." terdengar
+  "di-pe" atau "be-pe"). Kalimat pernyataan yang nadanya naik di akhir dibuat ulang. Speech-to-text tidak menangkap salah vokal: dengarkan kata yang
+  baru pertama kali dipakai, dan sebutkan menitnya ke pemilik waktu mengirim suara.
+- **Waktu kalimat dari suara asli**: sesudah suara jadi, `mulai`/`selesai` diisi dari panjang mp3 yang sudah dipangkas, dengan sela 0,35 dtk antar kalimat,
+  0,5 dtk saat berganti analogi/layar, dan 0,65 dtk di awal langkah. Animasi analogi dan rekaman layar mengikuti waktu itu, bukan sebaliknya.
+- **Rekam per keadaan layar, bukan video** (A03): `scripts/rekam/reel.cjs` memotret tiap keadaan layar (sebelum klik, sesudah klik, tiap isian) memakai
+  langkah di `scripts/rekam/<kode>-langkah.cjs`, lalu `susun-reel.py` menatanya ke waktu kata di suara jadi. Klik dan sorot disebut dengan kata yang
+  diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
+  Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
+- **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar
+  kotak, jadi di baris yang rapat bisa menimpa tulisan sebelah) → cek-sop. Hanya letak atau waktu sorot yang berubah: pakai `--data`, videonya tetap.
+- **Samarkan data lama toko contoh dengan daftar putih**, bukan daftar hitam: hanya nama, nomor, dan email data khusus video yang boleh tampil, sisanya diganti
+  atau disembunyikan (`A03-samarkan.js`). Dialog bawaan peramban dan layar cetak tidak ikut terpotret, jadi dibuat tiruannya di halaman (`reel-halaman.js`).
+- **Benda analogi yang kecil punya bentuk ringkas** (`mini`): kartu, buku, atau rak yang tampil di bawah separuh ukurannya hanya memuat nama besar, karena rincian
+  di bawah 24 px tidak terbaca. Stempel "Lunas" tidak menimpa angka: rinciannya diredupkan dulu. Label dan benda tidak masuk zona tombol TikTok di kanan.
+- **Lihat semua adegan dengan lembar potret**: `node scripts/potret-lembar.mjs Tutorial-<id> out/lembar.png --geser 3 25:34:12` (12 potret ±6 dtk). Lihat tiap adegan analogi
+  dan tiap bagian layar sebelum pratinjau dirender.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).
