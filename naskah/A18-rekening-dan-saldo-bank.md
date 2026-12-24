@@ -1,6 +1,6 @@
 # A18 · Atur rekening dan saldo bank (serial tutorial admin)
 
-- **Status:** naskah versi 1 (draf), menunggu persetujuan pemilik. Suara dan rekaman belum dibuat.
+- **Status:** naskah versi 1 disetujui pemilik 25 Des 2026 00.18 WIB. Suara Laras 175 kalimat dibuat (12:15), menunggu ACC suara. Rekaman belum dibuat.
 - **Data:** `naskah/tutorial/A18-rekening-dan-saldo-bank.json` (20 langkah, 175 kalimat, ±12 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Permintaan pemilik 25 Des 2026 00.08 WIB:** Ekspedisi jadi episode sendiri (A17); Rekening digabung dengan Saldo Bank di episode ini.
 - **Cakupan:** Akun › Pengaturan Rekening (`/admin/payment-accounts`) dan Akun › Saldo Bank / Kas (`/admin/saldo-bank`).
