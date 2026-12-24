@@ -822,6 +822,286 @@
       "tempat": "admin, menu Akun: Komunikasi, langganan, dan data toko"
     },
     {
+      "istilah": "Tutup PO terlama",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Tutup PO terbaru",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Pilih Semua",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Berubah sejak dikonfirmasi",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Kirim WhatsApp Lagi",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "PDF",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Yang akan terjadi",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Belum diproses",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Sertakan catatan variasi",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Edit Catatan",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Download PDF",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Rekap Excel",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Cetak Tagihan",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Printer Biasa",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Thermal",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Pilih Semua Varian",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Tambahan stok",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Atur",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Estimasi Profit",
+      "tempat": "admin, PreOrder"
+    },
+    {
+      "istilah": "Harga Belum Ditentukan",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Pesan ke Supplier",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Tiba",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Total Produksi",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Kekurangan",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "DP 1",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Sumber Dana",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Simpan DP 1",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Pelunasan",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Ongkir",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Bayar",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Hitung HPP",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Rekap Varian",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Sebagian",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Catatan kedatangan",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Pindahkan",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Gagal",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Batalkan Gagal",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Batal Submit ke Produksi",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Info Ready",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Tandai Selesai",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Bulan Ini",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Bulan Lalu",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Belum Terkirim",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Pelanggan Saya",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Semua Pelanggan",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Nominal disetujui",
+      "tempat": "admin, Saldo, Cek Top-up"
+    },
+    {
+      "istilah": "Setujui",
+      "tempat": "admin, Saldo, Cek Top-up"
+    },
+    {
+      "istilah": "Dana belum masuk",
+      "tempat": "admin, Saldo, Tolak Top-up"
+    },
+    {
+      "istilah": "Tolak Top-up",
+      "tempat": "admin, Saldo, Tolak Top-up"
+    },
+    {
+      "istilah": "Pendaftaran Mitra",
+      "tempat": "admin, Saldo, Perlu Dicek"
+    },
+    {
+      "istilah": "Uang masuk ke",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Uang keluar dari",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Pilih foto atau PDF",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Tunai",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Ya, Top-up",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Riwayat Saldo",
+      "tempat": "admin, Saldo, Saldo Pelanggan"
+    },
+    {
+      "istilah": "Bayar Tagihan",
+      "tempat": "admin, Saldo, Riwayat Saldo"
+    },
+    {
+      "istilah": "Pengembalian Dana",
+      "tempat": "admin, Saldo, Riwayat Saldo"
+    },
+    {
+      "istilah": "Bagikan ke WhatsApp",
+      "tempat": "admin, Saldo, Saldo Pelanggan"
+    },
+    {
+      "istilah": "Catat Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Potong Saldo",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Kurangi Saldo",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Tambah Saldo",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Tarik saldo ke rekening",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Ya, Kurangi",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Koreksi top-up ganda",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Refund ongkir",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Dicatat admin",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
+      "istilah": "Bukti",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
+      "istilah": "Ditolak",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
       "istilah": "General",
       "tempat": "admin, form Tambah Produk"
     },
@@ -980,6 +1260,58 @@
     {
       "istilah": "Cara isi modal",
       "tempat": "admin, form Tambah Produk"
+    },
+    {
+      "istilah": "Jadwal PO",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Buka PO",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Estimasi Ready",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Wajib DP",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Nominal / Pcs",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "% dari harga /pcs",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Batasi jumlah pesanan",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Kuota PO",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Atur Harga",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Harga dasar",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Harga Jual Belum Diisi",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Coming Soon",
+      "tempat": "toko, beranda dan halaman produk"
+    },
+    {
+      "istilah": "PO Belum Dibuka",
+      "tempat": "toko, beranda dan halaman produk"
     },
     {
       "istilah": "Aktif",
