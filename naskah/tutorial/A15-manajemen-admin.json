@@ -1,0 +1,1377 @@
+{
+  "id": "A15-manajemen-admin",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 15",
+  "judul": "Atur admin dan izinnya",
+  "sorotJudul": "izinnya",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A15-manajemen-admin",
+  "potong": {
+    "mulai": 0,
+    "selesai": 657.57
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenapa tiap admin perlu akun",
+      "mulai": 0.6
+    },
+    {
+      "nomor": 2,
+      "judul": "Super Admin dan admin biasa",
+      "mulai": 44.2
+    },
+    {
+      "nomor": 3,
+      "judul": "Membaca Daftar Admin",
+      "mulai": 84.68
+    },
+    {
+      "nomor": 4,
+      "judul": "Tambah Admin Baru",
+      "mulai": 116.3
+    },
+    {
+      "nomor": 5,
+      "judul": "Perizinan Admin: atur izin",
+      "mulai": 161.74
+    },
+    {
+      "nomor": 6,
+      "judul": "Izin pesanan dan tagihan",
+      "mulai": 207.141
+    },
+    {
+      "nomor": 7,
+      "judul": "Izin saldo, stok, dan produk",
+      "mulai": 257.391
+    },
+    {
+      "nomor": 8,
+      "judul": "Izin pelanggan dan kasir",
+      "mulai": 298.071
+    },
+    {
+      "nomor": 9,
+      "judul": "Izin uang, pengaturan, dan data",
+      "mulai": 329.182
+    },
+    {
+      "nomor": 10,
+      "judul": "Contoh izin untuk tiap tugas",
+      "mulai": 395.682
+    },
+    {
+      "nomor": 11,
+      "judul": "Bagi mitra ke admin",
+      "mulai": 449.802
+    },
+    {
+      "nomor": 12,
+      "judul": "Edit Akun dan lupa password",
+      "mulai": 490.672
+    },
+    {
+      "nomor": 13,
+      "judul": "Nonaktifkan atau Hapus",
+      "mulai": 535.042
+    },
+    {
+      "nomor": 14,
+      "judul": "Log Aktivitas: siapa berbuat apa",
+      "mulai": 582.712
+    },
+    {
+      "nomor": 15,
+      "judul": "Kebiasaan yang bikin aman",
+      "mulai": 629.462
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.67,
+      "teks": "Halo! Toko makin ramai, dan sekarang ada karyawan yang ikut bantu?",
+      "narasiDari": "[cheerfully] Halo! Toko makin ramai, dan sekarang ada karyawan yang ikut bantu? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/001.mp3"
+    },
+    {
+      "mulai": 5.97,
+      "selesai": 10.43,
+      "teks": "Jangan pinjamkan akun Anda. Buatkan akun sendiri untuk tiap orang.",
+      "narasiDari": "[cheerfully] Jangan pinjamkan akun Anda. Buatkan akun sendiri untuk tiap orang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/002.mp3"
+    },
+    {
+      "mulai": 10.73,
+      "selesai": 14.37,
+      "teks": "Jadi tiap orang hanya membuka menu yang memang tugasnya.",
+      "narasiDari": "[friendly] Jadi tiap orang hanya membuka menu yang memang tugasnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/003.mp3"
+    },
+    {
+      "mulai": 14.67,
+      "selesai": 18.41,
+      "teks": "Dan kalau ada yang keliru, ketahuan siapa yang mengerjakannya.",
+      "narasiDari": "[friendly] Dan kalau ada yang keliru, ketahuan siapa yang mengerjakannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/004.mp3"
+    },
+    {
+      "mulai": 18.71,
+      "selesai": 22.63,
+      "teks": "Semuanya diatur di Manajemen Admin. Yuk, kita bahas sampai tuntas.",
+      "sorot": "Manajemen Admin",
+      "narasiDari": "[friendly] Semuanya diatur di Manajemen Admin. Yuk, kita bahas sampai tuntas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/005.mp3"
+    },
+    {
+      "mulai": 22.93,
+      "selesai": 25.08,
+      "teks": "Klik Akun di kanan bawah layar.",
+      "sorot": "Akun",
+      "narasiDari": "[warmly] Klik Akun di kanan bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/006.mp3"
+    },
+    {
+      "mulai": 25.38,
+      "selesai": 28.93,
+      "teks": "Geser ke Pelanggan & Admin, lalu klik Manajemen Admin.",
+      "sorot": "Manajemen Admin",
+      "narasiDari": "[friendly] Geser ke Pelanggan dan Admin, lalu klik Manajemen Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/007.mp3"
+    },
+    {
+      "mulai": 29.23,
+      "selesai": 32.66,
+      "teks": "Di atas ada empat tab. Yang pertama, Daftar Admin.",
+      "sorot": "Daftar Admin",
+      "narasiDari": "[friendly] Di atas ada empat tab. Yang pertama, Daftar Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/008.mp3"
+    },
+    {
+      "mulai": 32.96,
+      "selesai": 36.16,
+      "teks": "Assignment untuk membagi mitra ke admin yang melayaninya.",
+      "sorot": "Assignment",
+      "narasiDari": "[friendly] Assignment untuk membagi mitra ke admin yang melayaninya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/009.mp3"
+    },
+    {
+      "mulai": 36.46,
+      "selesai": 40.16,
+      "teks": "Perizinan Admin untuk mengatur apa saja yang boleh dikerjakan.",
+      "sorot": "Perizinan Admin",
+      "narasiDari": "[friendly] Perizinan Admin untuk mengatur apa saja yang boleh dikerjakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/010.mp3"
+    },
+    {
+      "mulai": 40.46,
+      "selesai": 44.1,
+      "teks": "Dan Log Aktivitas untuk melihat siapa mengerjakan apa.",
+      "sorot": "Log Aktivitas",
+      "narasiDari": "[friendly] Dan Log Aktivitas untuk melihat siapa mengerjakan apa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/011.mp3"
+    },
+    {
+      "mulai": 44.55,
+      "selesai": 47.76,
+      "teks": "Sebelum menambah admin, kenali dulu tiga role-nya.",
+      "narasiDari": "[cheerfully] Sebelum menambah admin, kenali dulu tiga role-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/012.mp3"
+    },
+    {
+      "mulai": 48.06,
+      "selesai": 50.75,
+      "teks": "Role itu jabatan admin di Kelolify.",
+      "narasiDari": "[friendly] Role itu jabatan admin di Kelolifai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/013.mp3"
+    },
+    {
+      "mulai": 51.05,
+      "selesai": 54.08,
+      "teks": "Super Admin bisa membuka dan mengatur semuanya.",
+      "sorot": "Super Admin",
+      "narasiDari": "[friendly] Super Admin bisa membuka dan mengatur semuanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/014.mp3"
+    },
+    {
+      "mulai": 54.38,
+      "selesai": 57.05,
+      "teks": "Biasanya ini akun pemilik toko.",
+      "narasiDari": "[warmly] Biasanya ini akun pemilik toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/015.mp3"
+    },
+    {
+      "mulai": 57.35,
+      "selesai": 62.36,
+      "teks": "Admin Umum untuk kerja harian: pesanan, stok, produk, dan pelanggan.",
+      "sorot": "Admin Umum",
+      "narasiDari": "[friendly] Admin Umum untuk kerja harian: pesanan, stok, produk, dan pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/016.mp3"
+    },
+    {
+      "mulai": 62.66,
+      "selesai": 67.24,
+      "teks": "Admin Biaya untuk urusan uang: saldo, tagihan, dan pembayaran.",
+      "sorot": "Admin Biaya",
+      "narasiDari": "[friendly] Admin Biaya untuk urusan uang: saldo, tagihan, dan pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/017.mp3"
+    },
+    {
+      "mulai": 67.54,
+      "selesai": 72.18,
+      "teks": "Admin Biaya juga bisa membuka pesanan, supaya tagihannya bisa dicocokkan.",
+      "sorot": "Admin Biaya",
+      "narasiDari": "[friendly] Admin Biaya juga bisa membuka pesanan, supaya tagihannya bisa dicocokkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/018.mp3"
+    },
+    {
+      "mulai": 72.48,
+      "selesai": 76.89,
+      "teks": "Role hanya titik awal. Izinnya masih bisa Anda ubah satu per satu.",
+      "narasiDari": "[friendly] Role hanya titik awal. Izinnya masih bisa Anda ubah satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/019.mp3"
+    },
+    {
+      "mulai": 77.19,
+      "selesai": 80.75,
+      "teks": "Hanya Super Admin yang bisa menambah admin dan mengubah izin.",
+      "sorot": "Super Admin",
+      "narasiDari": "[friendly] Hanya Super Admin yang bisa menambah admin dan mengubah izin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/020.mp3"
+    },
+    {
+      "mulai": 81.05,
+      "selesai": 84.58,
+      "teks": "Jadi, jangan berikan Super Admin ke sembarang orang.",
+      "sorot": "Super Admin",
+      "narasiDari": "[friendly] Jadi, jangan berikan Super Admin ke sembarang orang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/021.mp3"
+    },
+    {
+      "mulai": 85.03,
+      "selesai": 88.85,
+      "teks": "Kembali ke Daftar Admin. Satu kartu untuk satu admin.",
+      "sorot": "Daftar Admin",
+      "narasiDari": "[cheerfully] Kembali ke Daftar Admin. Satu kartu untuk satu admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/022.mp3"
+    },
+    {
+      "mulai": 89.15,
+      "selesai": 93.44,
+      "teks": "Ada nama, email atau nomor WhatsApp, dan role-nya di kanan.",
+      "narasiDari": "[friendly] Ada nama, email atau nomor WhatsApp, dan role-nya di kanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/023.mp3"
+    },
+    {
+      "mulai": 93.74,
+      "selesai": 96.98,
+      "teks": "Tulisan Saya menandai akun yang sedang Anda pakai.",
+      "narasiDari": "[warmly] Tulisan Saya menandai akun yang sedang Anda pakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/024.mp3"
+    },
+    {
+      "mulai": 97.28,
+      "selesai": 101.2,
+      "teks": "Pelanggan di-handle adalah jumlah pelanggan yang dilayani admin ini.",
+      "sorot": "Pelanggan di-handle",
+      "narasiDari": "[friendly] Pelanggan di-handle adalah jumlah pelanggan yang dilayani admin ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/025.mp3"
+    },
+    {
+      "mulai": 101.5,
+      "selesai": 104.95,
+      "teks": "Order aktif adalah pesanan mereka yang masih berjalan.",
+      "sorot": "Order aktif",
+      "narasiDari": "[friendly] Order aktif adalah pesanan mereka yang masih berjalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/026.mp3"
+    },
+    {
+      "mulai": 105.25,
+      "selesai": 108.56,
+      "teks": "Dari dua angka ini kelihatan siapa yang paling sibuk.",
+      "narasiDari": "[friendly] Dari dua angka ini kelihatan siapa yang paling sibuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/027.mp3"
+    },
+    {
+      "mulai": 108.86,
+      "selesai": 111.6,
+      "teks": "Klik Lihat Pelanggan untuk melihat nama-namanya.",
+      "sorot": "Lihat Pelanggan",
+      "narasiDari": "[friendly] Klik Lihat Pelanggan untuk melihat nama-namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/028.mp3"
+    },
+    {
+      "mulai": 111.9,
+      "selesai": 116.2,
+      "teks": "Di tiap nama ada jumlah order aktifnya. Kalau sudah, klik Tutup.",
+      "sorot": "Tutup",
+      "narasiDari": "[friendly] Di tiap nama ada jumlah order aktifnya. Kalau sudah, klik Tutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/029.mp3"
+    },
+    {
+      "mulai": 116.65,
+      "selesai": 120.95,
+      "teks": "Sekarang kita buat akun untuk karyawan baru, misalnya Rani.",
+      "narasiDari": "[cheerfully] Sekarang kita buat akun untuk karyawan baru, misalnya Rani. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/030.mp3"
+    },
+    {
+      "mulai": 121.25,
+      "selesai": 122.83,
+      "teks": "Klik Tambah Admin Baru.",
+      "sorot": "Tambah Admin Baru",
+      "narasiDari": "[friendly] Klik Tambah Admin Baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/031.mp3"
+    },
+    {
+      "mulai": 123.13,
+      "selesai": 126.85,
+      "teks": "Isi namanya. Nama ini yang nanti tampil di Log Aktivitas.",
+      "sorot": "Log Aktivitas",
+      "narasiDari": "[friendly] Isi namanya. Nama ini yang nanti tampil di Log Aktivitas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/032.mp3"
+    },
+    {
+      "mulai": 127.15,
+      "selesai": 130.12,
+      "teks": "Lalu isi email atau nomor WhatsApp Rani.",
+      "narasiDari": "[warmly] Lalu isi email atau nomor WhatsApp Rani. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/033.mp3"
+    },
+    {
+      "mulai": 130.42,
+      "selesai": 134.23,
+      "teks": "Ini yang dipakai Rani untuk masuk, jadi cek lagi angkanya.",
+      "narasiDari": "[friendly] Ini yang dipakai Rani untuk masuk, jadi cek lagi angkanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/034.mp3"
+    },
+    {
+      "mulai": 134.53,
+      "selesai": 138.07,
+      "teks": "Setelah itu, isi password. Minimal delapan karakter.",
+      "narasiDari": "[friendly] Setelah itu, isi password. Minimal delapan karakter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/035.mp3"
+    },
+    {
+      "mulai": 138.37,
+      "selesai": 142.36,
+      "teks": "Kalau nomornya sudah punya akun di toko Anda, password-nya dikosongkan.",
+      "narasiDari": "[friendly] Kalau nomornya sudah punya akun di toko Anda, password-nya dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/036.mp3"
+    },
+    {
+      "mulai": 142.66,
+      "selesai": 145.22,
+      "teks": "Rani tetap masuk dengan password lamanya.",
+      "narasiDari": "[friendly] Rani tetap masuk dengan password lamanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/037.mp3"
+    },
+    {
+      "mulai": 145.52,
+      "selesai": 147.97,
+      "teks": "Di Role Admin, pilih Admin Umum.",
+      "sorot": "Admin Umum",
+      "narasiDari": "[friendly] Di Role Admin, pilih Admin Umum. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/038.mp3"
+    },
+    {
+      "mulai": 148.27,
+      "selesai": 150.55,
+      "teks": "Terakhir, klik Simpan Admin.",
+      "sorot": "Simpan Admin",
+      "narasiDari": "[friendly] Terakhir, klik Simpan Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/039.mp3"
+    },
+    {
+      "mulai": 150.85,
+      "selesai": 153.29,
+      "teks": "Nama Rani sudah ada di Daftar Admin.",
+      "sorot": "Daftar Admin",
+      "narasiDari": "[friendly] Nama Rani sudah ada di Daftar Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/040.mp3"
+    },
+    {
+      "mulai": 153.59,
+      "selesai": 157.07,
+      "teks": "Kirim nomor dan password-nya langsung ke Rani, jangan ke grup.",
+      "narasiDari": "[friendly] Kirim nomor dan password-nya langsung ke Rani, jangan ke grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/041.mp3"
+    },
+    {
+      "mulai": 157.37,
+      "selesai": 161.64,
+      "teks": "Rani masuk dari alamat toko Anda, ditambah garis miring admin.",
+      "narasiDari": "[warmly] Rani masuk dari alamat toko Anda, ditambah garis miring admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/042.mp3"
+    },
+    {
+      "mulai": 162.09,
+      "selesai": 165.68,
+      "teks": "Akun Rani sudah jadi. Sekarang kita atur izinnya.",
+      "narasiDari": "[cheerfully] Akun Rani sudah jadi. Sekarang kita atur izinnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/043.mp3"
+    },
+    {
+      "mulai": 165.98,
+      "selesai": 169.09,
+      "teks": "Klik Perizinan Admin, lalu klik nama Rani.",
+      "sorot": "Perizinan Admin",
+      "narasiDari": "[friendly] Klik Perizinan Admin, lalu klik nama Rani. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/044.mp3"
+    },
+    {
+      "mulai": 169.39,
+      "selesai": 174.02,
+      "teks": "Admin Umum yang baru dibuat memegang 21 dari 56 izin.",
+      "sorot": "Admin Umum",
+      "narasiDari": "[friendly] Admin Umum yang baru dibuat memegang dua puluh satu dari lima puluh enam izin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/045.mp3"
+    },
+    {
+      "mulai": 174.32,
+      "selesai": 176.92,
+      "teks": "Izinnya dibagi jadi dua belas kelompok.",
+      "narasiDari": "[friendly] Izinnya dibagi jadi dua belas kelompok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/046.mp3"
+    },
+    {
+      "mulai": 177.22,
+      "selesai": 180.77,
+      "teks": "Angka di kanan menunjukkan berapa izin yang sudah dinyalakan.",
+      "narasiDari": "[friendly] Angka di kanan menunjukkan berapa izin yang sudah dinyalakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/047.mp3"
+    },
+    {
+      "mulai": 181.07,
+      "selesai": 183.57,
+      "teks": "Klik nama kelompoknya untuk membuka isinya.",
+      "narasiDari": "[friendly] Klik nama kelompoknya untuk membuka isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/048.mp3"
+    },
+    {
+      "mulai": 183.87,
+      "selesai": 187.581,
+      "teks": "Geser saklarnya untuk memberi atau mencabut satu izin.",
+      "narasiDari": "[friendly] Geser saklarnya untuk memberi atau mencabut satu izin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/049.mp3"
+    },
+    {
+      "mulai": 187.881,
+      "selesai": 190.641,
+      "teks": "Mau semuanya sekaligus? Klik Centang semua.",
+      "sorot": "Centang semua",
+      "narasiDari": "[friendly] Mau semuanya sekaligus? Klik Centang semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/050.mp3"
+    },
+    {
+      "mulai": 190.941,
+      "selesai": 194.981,
+      "teks": "Kalau sudah penuh, tombolnya berubah jadi Kosongkan semua.",
+      "sorot": "Kosongkan semua",
+      "narasiDari": "[warmly] Kalau sudah penuh, tombolnya berubah jadi Kosongkan semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/051.mp3"
+    },
+    {
+      "mulai": 195.281,
+      "selesai": 200.001,
+      "teks": "Bingung mencari izinnya? Ketik di kotak Cari izin, misalnya saldo.",
+      "sorot": "Cari izin",
+      "narasiDari": "[friendly] Bingung mencari izinnya? Ketik di kotak Cari izin, misalnya saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/052.mp3"
+    },
+    {
+      "mulai": 200.301,
+      "selesai": 202.341,
+      "teks": "Perhatikan juga label Sensitif.",
+      "sorot": "Sensitif",
+      "narasiDari": "[friendly] Perhatikan juga label Sensitif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/053.mp3"
+    },
+    {
+      "mulai": 202.641,
+      "selesai": 207.041,
+      "teks": "Izin ini bisa mengubah uang atau data, jadi berikan seperlunya.",
+      "narasiDari": "[friendly] Izin ini bisa mengubah uang atau data, jadi berikan seperlunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/054.mp3"
+    },
+    {
+      "mulai": 207.491,
+      "selesai": 211.191,
+      "teks": "Kita bahas isinya, mulai dari Pesanan & Pengiriman.",
+      "sorot": "Pesanan & Pengiriman",
+      "narasiDari": "[cheerfully] Kita bahas isinya, mulai dari Pesanan dan Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/055.mp3"
+    },
+    {
+      "mulai": 211.491,
+      "selesai": 215.771,
+      "teks": "Kelola pesanan untuk menambah, mengubah, dan membatalkan pesanan.",
+      "narasiDari": "[friendly] Kelola pesanan untuk menambah, mengubah, dan membatalkan pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/056.mp3"
+    },
+    {
+      "mulai": 216.071,
+      "selesai": 219.511,
+      "teks": "Kelola pengiriman untuk mengatur ongkir dan mengisi resi.",
+      "sorot": "Kelola pengiriman",
+      "narasiDari": "[friendly] Kelola pengiriman untuk mengatur ongkir dan mengisi resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/057.mp3"
+    },
+    {
+      "mulai": 219.811,
+      "selesai": 222.731,
+      "teks": "Scan packing pengiriman cocok untuk orang gudang.",
+      "sorot": "Scan packing pengiriman",
+      "narasiDari": "[friendly] Scan packing pengiriman cocok untuk orang gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/058.mp3"
+    },
+    {
+      "mulai": 223.031,
+      "selesai": 226.751,
+      "teks": "Dia bisa cek isi paket, tapi tidak bisa mengubah ongkir.",
+      "narasiDari": "[friendly] Dia bisa cek isi paket, tapi tidak bisa mengubah ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/059.mp3"
+    },
+    {
+      "mulai": 227.051,
+      "selesai": 230.191,
+      "teks": "Ubah harga & diskon pesanan termasuk Sensitif.",
+      "sorot": "Ubah harga & diskon pesanan",
+      "narasiDari": "[warmly] Ubah harga dan diskon pesanan termasuk Sensitif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/060.mp3"
+    },
+    {
+      "mulai": 230.491,
+      "selesai": 234.471,
+      "teks": "Tanpa izin ini, harga pesanan tidak bisa diubah sesukanya.",
+      "narasiDari": "[friendly] Tanpa izin ini, harga pesanan tidak bisa diubah sesukanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/061.mp3"
+    },
+    {
+      "mulai": 234.771,
+      "selesai": 237.151,
+      "teks": "Lanjut ke Tagihan & Pembayaran.",
+      "sorot": "Tagihan & Pembayaran",
+      "narasiDari": "[friendly] Lanjut ke Tagihan dan Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/062.mp3"
+    },
+    {
+      "mulai": 237.451,
+      "selesai": 241.691,
+      "teks": "Kelola tagihan untuk membuat, mengubah, dan membatalkan tagihan.",
+      "sorot": "Kelola tagihan",
+      "narasiDari": "[friendly] Kelola tagihan untuk membuat, mengubah, dan membatalkan tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/063.mp3"
+    },
+    {
+      "mulai": 241.991,
+      "selesai": 245.891,
+      "teks": "Konfirmasi pembayaran untuk menerima atau menolak bukti transfer.",
+      "sorot": "Konfirmasi pembayaran",
+      "narasiDari": "[friendly] Konfirmasi pembayaran untuk menerima atau menolak bukti transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/064.mp3"
+    },
+    {
+      "mulai": 246.191,
+      "selesai": 249.391,
+      "teks": "Berikan ke orang yang memang bisa mengecek mutasi rekening.",
+      "narasiDari": "[friendly] Berikan ke orang yang memang bisa mengecek mutasi rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/065.mp3"
+    },
+    {
+      "mulai": 249.691,
+      "selesai": 253.831,
+      "teks": "Kirim barang belum lunas artinya barang berangkat sebelum dibayar.",
+      "sorot": "Kirim barang belum lunas",
+      "narasiDari": "[friendly] Kirim barang belum lunas artinya barang berangkat sebelum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/066.mp3"
+    },
+    {
+      "mulai": 254.131,
+      "selesai": 257.291,
+      "teks": "Pikirkan dulu sebelum memberi izin yang satu ini.",
+      "narasiDari": "[friendly] Pikirkan dulu sebelum memberi izin yang satu ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/067.mp3"
+    },
+    {
+      "mulai": 257.741,
+      "selesai": 260.271,
+      "teks": "Berikutnya, Saldo & Poin.",
+      "sorot": "Saldo & Poin",
+      "narasiDari": "[cheerfully] Berikutnya, Saldo dan Poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/068.mp3"
+    },
+    {
+      "mulai": 260.571,
+      "selesai": 264.801,
+      "teks": "Verifikasi top-up saldo hanya untuk menyetujui atau menolak top-up.",
+      "sorot": "Verifikasi top-up saldo",
+      "narasiDari": "[warmly] Verifikasi top-ap saldo hanya untuk menyetujui atau menolak top-ap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/069.mp3"
+    },
+    {
+      "mulai": 265.101,
+      "selesai": 269.211,
+      "teks": "Kalau Tambah & kurangi saldo pelanggan, dia bisa mengubah saldo langsung.",
+      "sorot": "Tambah & kurangi saldo pelanggan",
+      "narasiDari": "[friendly] Kalau Tambah dan kurangi saldo pelanggan, dia bisa mengubah saldo langsung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/070.mp3"
+    },
+    {
+      "mulai": 269.511,
+      "selesai": 273.461,
+      "teks": "Di Stok, Pembelian & Retur, ada Lihat halaman stok.",
+      "sorot": "Lihat halaman stok",
+      "narasiDari": "[friendly] Di Stok, Pembelian dan Retur, ada Lihat halaman stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/071.mp3"
+    },
+    {
+      "mulai": 273.761,
+      "selesai": 276.571,
+      "teks": "Izin ini hanya untuk melihat jumlah barangnya.",
+      "narasiDari": "[friendly] Izin ini hanya untuk melihat jumlah barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/072.mp3"
+    },
+    {
+      "mulai": 276.871,
+      "selesai": 281.161,
+      "teks": "Kalau dia juga menghitung barang, tambahkan Edit stok & opname.",
+      "sorot": "Edit stok & opname",
+      "narasiDari": "[friendly] Kalau dia juga menghitung barang, tambahkan Edit stok dan opname. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/073.mp3"
+    },
+    {
+      "mulai": 281.461,
+      "selesai": 285.381,
+      "teks": "Nilai modalnya baru terlihat kalau izin nilai aset dinyalakan.",
+      "narasiDari": "[friendly] Nilai modalnya baru terlihat kalau izin nilai aset dinyalakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/074.mp3"
+    },
+    {
+      "mulai": 285.681,
+      "selesai": 288.931,
+      "teks": "Lalu Katalog Produk, untuk yang mengurus barang jualan.",
+      "sorot": "Katalog Produk",
+      "narasiDari": "[friendly] Lalu Katalog Produk, untuk yang mengurus barang jualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/075.mp3"
+    },
+    {
+      "mulai": 289.231,
+      "selesai": 293.171,
+      "teks": "Kelola produk untuk menambah, mengubah, dan menghapus produk.",
+      "sorot": "Kelola produk",
+      "narasiDari": "[friendly] Kelola produk untuk menambah, mengubah, dan menghapus produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/076.mp3"
+    },
+    {
+      "mulai": 293.471,
+      "selesai": 297.971,
+      "teks": "Promo, voucher, bundling, dan hadiah punya izin masing-masing.",
+      "narasiDari": "[friendly] Promo, voucher, bundling, dan hadiah punya izin masing-masing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/077.mp3"
+    },
+    {
+      "mulai": 298.421,
+      "selesai": 301.771,
+      "teks": "Pelanggan & Komunikasi untuk admin yang melayani pembeli.",
+      "sorot": "Pelanggan & Komunikasi",
+      "narasiDari": "[cheerfully] Pelanggan dan Komunikasi untuk admin yang melayani pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/078.mp3"
+    },
+    {
+      "mulai": 302.071,
+      "selesai": 306.061,
+      "teks": "Kelola pelanggan untuk menyetujui pendaftaran dan mengubah data mereka.",
+      "sorot": "Kelola pelanggan",
+      "narasiDari": "[friendly] Kelola pelanggan untuk menyetujui pendaftaran dan mengubah data mereka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/079.mp3"
+    },
+    {
+      "mulai": 306.361,
+      "selesai": 310.541,
+      "teks": "Login sebagai pelanggan artinya masuk ke akun milik pelanggan.",
+      "sorot": "Login sebagai pelanggan",
+      "narasiDari": "[friendly] Login sebagai pelanggan artinya masuk ke akun milik pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/080.mp3"
+    },
+    {
+      "mulai": 310.841,
+      "selesai": 315.022,
+      "teks": "Izin ini Sensitif, jadi nyalakan hanya kalau memang perlu.",
+      "sorot": "Sensitif",
+      "narasiDari": "[friendly] Izin ini Sensitif, jadi nyalakan hanya kalau memang perlu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/081.mp3"
+    },
+    {
+      "mulai": 315.322,
+      "selesai": 317.842,
+      "teks": "Untuk toko fisik, ada Kasir (POS).",
+      "sorot": "Kasir (POS)",
+      "narasiDari": "[friendly] Untuk toko fisik, ada Kasir pos. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/082.mp3"
+    },
+    {
+      "mulai": 318.142,
+      "selesai": 320.802,
+      "teks": "Akses kasir untuk melayani penjualan di tempat.",
+      "narasiDari": "[friendly] Akses kasir untuk melayani penjualan di tempat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/083.mp3"
+    },
+    {
+      "mulai": 321.102,
+      "selesai": 325.182,
+      "teks": "Batalkan transaksi kasir sebaiknya dipegang orang kepercayaan Anda.",
+      "sorot": "Batalkan transaksi kasir",
+      "narasiDari": "[friendly] Batalkan transaksi kasir sebaiknya dipegang orang kepercayaan Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/084.mp3"
+    },
+    {
+      "mulai": 325.482,
+      "selesai": 329.082,
+      "teks": "Kasir Marketplace untuk mencatat pesanan Shopee dan TikTok Shop.",
+      "sorot": "Kasir Marketplace",
+      "narasiDari": "[friendly] Kasir Marketplace untuk mencatat pesanan Shopee dan TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/085.mp3"
+    },
+    {
+      "mulai": 329.532,
+      "selesai": 334.172,
+      "teks": "Sekarang kelompok yang paling perlu dijaga: Keuangan & Laporan.",
+      "sorot": "Keuangan & Laporan",
+      "narasiDari": "[cheerfully] Sekarang kelompok yang paling perlu dijaga: Keuangan dan Laporan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/086.mp3"
+    },
+    {
+      "mulai": 334.472,
+      "selesai": 338.042,
+      "teks": "Izin laporan penjualan juga membuka angka uang di Dashboard.",
+      "sorot": "Dashboard",
+      "narasiDari": "[warmly] Izin laporan penjualan juga membuka angka uang di Dashboard. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/087.mp3"
+    },
+    {
+      "mulai": 338.342,
+      "selesai": 342.192,
+      "teks": "Angkanya untuk seluruh toko, bukan hanya pelanggan yang dia layani.",
+      "narasiDari": "[friendly] Angkanya untuk seluruh toko, bukan hanya pelanggan yang dia layani. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/088.mp3"
+    },
+    {
+      "mulai": 342.492,
+      "selesai": 346.592,
+      "teks": "Lihat komisi sendiri aman diberikan ke admin yang dapat komisi.",
+      "sorot": "Lihat komisi sendiri",
+      "narasiDari": "[friendly] Lihat komisi sendiri aman diberikan ke admin yang dapat komisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/089.mp3"
+    },
+    {
+      "mulai": 346.892,
+      "selesai": 350.152,
+      "teks": "Saldo bank punya dua izin: Lihat dan Kelola.",
+      "narasiDari": "[friendly] Saldo bank punya dua izin: Lihat dan Kelola. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/090.mp3"
+    },
+    {
+      "mulai": 350.452,
+      "selesai": 353.992,
+      "teks": "Kalau Kelola dinyalakan, izin Lihat ikut menyala.",
+      "narasiDari": "[friendly] Kalau Kelola dinyalakan, izin Lihat ikut menyala. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/091.mp3"
+    },
+    {
+      "mulai": 354.292,
+      "selesai": 358.412,
+      "teks": "Untuk kasir, cukup izin Kas Tunai. Rekening bank tetap tertutup.",
+      "narasiDari": "[friendly] Untuk kasir, cukup izin Kas Tunai. Rekening bank tetap tertutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/092.mp3"
+    },
+    {
+      "mulai": 358.712,
+      "selesai": 363.262,
+      "teks": "Pengaturan Toko untuk website, rekening, ekspedisi, dan template.",
+      "sorot": "Pengaturan Toko",
+      "narasiDari": "[friendly] Pengaturan Toko untuk website, rekening, ekspedisi, dan template. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/093.mp3"
+    },
+    {
+      "mulai": 363.562,
+      "selesai": 367.822,
+      "teks": "Hati-hati dengan izin rekening, karena ke situlah pelanggan membayar.",
+      "narasiDari": "[friendly] Hati-hati dengan izin rekening, karena ke situlah pelanggan membayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/094.mp3"
+    },
+    {
+      "mulai": 368.122,
+      "selesai": 372.142,
+      "teks": "Data & Sistem berisi backup, restore, dan Reset Data.",
+      "sorot": "Data & Sistem",
+      "narasiDari": "[friendly] Data dan Sistem berisi backup, restore, dan Reset Data. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/095.mp3"
+    },
+    {
+      "mulai": 372.442,
+      "selesai": 376.952,
+      "teks": "Reset Data bisa menghapus data toko, jadi pegang sendiri saja.",
+      "sorot": "Reset Data",
+      "narasiDari": "[warmly] Reset Data bisa menghapus data toko, jadi pegang sendiri saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/096.mp3"
+    },
+    {
+      "mulai": 377.252,
+      "selesai": 379.582,
+      "teks": "Terakhir, izin Manajemen Admin.",
+      "sorot": "Manajemen Admin",
+      "narasiDari": "[friendly] Terakhir, izin Manajemen Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/097.mp3"
+    },
+    {
+      "mulai": 379.882,
+      "selesai": 383.842,
+      "teks": "Dengan izin ini, dia bisa melihat daftar admin dan membagi mitra.",
+      "narasiDari": "[friendly] Dengan izin ini, dia bisa melihat daftar admin dan membagi mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/098.mp3"
+    },
+    {
+      "mulai": 384.142,
+      "selesai": 387.742,
+      "teks": "Tapi tetap tidak bisa menambah admin atau mengubah izin.",
+      "narasiDari": "[friendly] Tapi tetap tidak bisa menambah admin atau mengubah izin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/099.mp3"
+    },
+    {
+      "mulai": 388.042,
+      "selesai": 392.762,
+      "teks": "Ada juga daftar Khusus Super Admin, misalnya Laba Rugi dan Neraca.",
+      "sorot": "Khusus Super Admin",
+      "narasiDari": "[friendly] Ada juga daftar Khusus Super Admin, misalnya Laba Rugi dan Neraca. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/100.mp3"
+    },
+    {
+      "mulai": 393.062,
+      "selesai": 395.582,
+      "teks": "Isinya tidak bisa diberikan ke role lain.",
+      "narasiDari": "[friendly] Isinya tidak bisa diberikan ke role lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/101.mp3"
+    },
+    {
+      "mulai": 396.032,
+      "selesai": 399.322,
+      "teks": "Masih bingung harus memilih yang mana? Ini contohnya.",
+      "narasiDari": "[cheerfully] Masih bingung harus memilih yang mana? Ini contohnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/102.mp3"
+    },
+    {
+      "mulai": 399.622,
+      "selesai": 404.872,
+      "teks": "Orang gudang: scan packing, kelola pengiriman, cetak dokumen, dan lihat stok.",
+      "narasiDari": "[friendly] Orang gudang: scan packing, kelola pengiriman, cetak dokumen, dan lihat stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/103.mp3"
+    },
+    {
+      "mulai": 405.172,
+      "selesai": 409.622,
+      "teks": "Admin chat: kelola pesanan, kelola tagihan, dan kelola pelanggan.",
+      "narasiDari": "[friendly] Admin chat: kelola pesanan, kelola tagihan, dan kelola pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/104.mp3"
+    },
+    {
+      "mulai": 409.922,
+      "selesai": 414.562,
+      "teks": "Kasir: akses kasir, ditambah kas tunai kalau dia menghitung uang laci.",
+      "narasiDari": "[warmly] Kasir: akses kasir, ditambah kas tunai kalau dia menghitung uang laci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/105.mp3"
+    },
+    {
+      "mulai": 414.862,
+      "selesai": 419.482,
+      "teks": "Bagian keuangan: mulai dari role Admin Biaya, lalu sesuaikan.",
+      "sorot": "Admin Biaya",
+      "narasiDari": "[friendly] Bagian keuangan: mulai dari role Admin Biaya, lalu sesuaikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/106.mp3"
+    },
+    {
+      "mulai": 419.782,
+      "selesai": 423.232,
+      "teks": "Mulai dari sedikit dulu. Kalau kurang, tinggal ditambah.",
+      "narasiDari": "[friendly] Mulai dari sedikit dulu. Kalau kurang, tinggal ditambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/107.mp3"
+    },
+    {
+      "mulai": 423.532,
+      "selesai": 426.292,
+      "teks": "Kalau sudah pas, klik Simpan Perizinan.",
+      "sorot": "Simpan Perizinan",
+      "narasiDari": "[friendly] Kalau sudah pas, klik Simpan Perizinan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/108.mp3"
+    },
+    {
+      "mulai": 426.592,
+      "selesai": 430.792,
+      "teks": "Jangan lupa disimpan, karena saklarnya belum berlaku sebelum itu.",
+      "narasiDari": "[friendly] Jangan lupa disimpan, karena saklarnya belum berlaku sebelum itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/109.mp3"
+    },
+    {
+      "mulai": 431.092,
+      "selesai": 435.652,
+      "teks": "Kalau Rani membuka halaman tanpa izin, muncul tulisan Akses dibatasi.",
+      "sorot": "Akses dibatasi",
+      "narasiDari": "[friendly] Kalau Rani membuka halaman tanpa izin, muncul tulisan Akses dibatasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/110.mp3"
+    },
+    {
+      "mulai": 435.952,
+      "selesai": 439.242,
+      "teks": "Di situ tertulis nama izin yang perlu dia minta ke Anda.",
+      "narasiDari": "[friendly] Di situ tertulis nama izin yang perlu dia minta ke Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/111.mp3"
+    },
+    {
+      "mulai": 439.542,
+      "selesai": 442.402,
+      "teks": "Satu lagi, hati-hati waktu mengganti role.",
+      "narasiDari": "[friendly] Satu lagi, hati-hati waktu mengganti role. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/112.mp3"
+    },
+    {
+      "mulai": 442.702,
+      "selesai": 445.952,
+      "teks": "Izin yang sudah Anda atur kembali ke bawaan role barunya.",
+      "narasiDari": "[friendly] Izin yang sudah Anda atur kembali ke bawaan role barunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/113.mp3"
+    },
+    {
+      "mulai": 446.252,
+      "selesai": 449.702,
+      "teks": "Jadi pilih role dulu, baru atur izinnya.",
+      "narasiDari": "[warmly] Jadi pilih role dulu, baru atur izinnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/114.mp3"
+    },
+    {
+      "mulai": 450.152,
+      "selesai": 453.282,
+      "teks": "Sekarang kita bagi mitra ke admin yang melayaninya.",
+      "sorot": "mitra",
+      "narasiDari": "[cheerfully] Sekarang kita bagi mitra ke admin yang melayaninya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/115.mp3"
+    },
+    {
+      "mulai": 453.582,
+      "selesai": 457.092,
+      "teks": "Admin yang melayani satu pelanggan disebut admin handler.",
+      "narasiDari": "[friendly] Admin yang melayani satu pelanggan disebut admin handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/116.mp3",
+      "sorot": "admin handler"
+    },
+    {
+      "mulai": 457.392,
+      "selesai": 460.932,
+      "teks": "Pesanan mitra itu masuk ke Orderan Saya di akun adminnya.",
+      "narasiDari": "[friendly] Pesanan mitra itu masuk ke Orderan Saya di akun adminnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/117.mp3",
+      "sorot": "Orderan Saya"
+    },
+    {
+      "mulai": 461.232,
+      "selesai": 463.752,
+      "teks": "Klik Akun, lalu klik Pelanggan.",
+      "narasiDari": "[friendly] Klik Akun, lalu klik Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/118.mp3",
+      "sorot": "Pelanggan"
+    },
+    {
+      "mulai": 464.052,
+      "selesai": 467.062,
+      "teks": "Cari mitranya, lalu klik Edit di kartunya.",
+      "sorot": "Edit",
+      "narasiDari": "[friendly] Cari mitranya, lalu klik Edit di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/119.mp3"
+    },
+    {
+      "mulai": 467.362,
+      "selesai": 469.242,
+      "teks": "Geser ke bagian Admin Handler.",
+      "narasiDari": "[friendly] Geser ke bagian Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/120.mp3",
+      "sorot": "Admin Handler"
+    },
+    {
+      "mulai": 469.542,
+      "selesai": 474.122,
+      "teks": "Pilih adminnya, misalnya Rani. Pilihannya langsung tersimpan.",
+      "sorot": "langsung tersimpan",
+      "narasiDari": "[friendly] Pilih adminnya, misalnya Rani. Pilihannya langsung tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/121.mp3"
+    },
+    {
+      "mulai": 474.422,
+      "selesai": 478.242,
+      "teks": "Mau memindahkan banyak mitra sekaligus? Kembali ke halaman Pelanggan.",
+      "sorot": "banyak mitra",
+      "narasiDari": "[friendly] Mau memindahkan banyak mitra sekaligus? Kembali ke halaman Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/122.mp3"
+    },
+    {
+      "mulai": 478.542,
+      "selesai": 483.322,
+      "teks": "Centang namanya, klik Aksi Masal, lalu Tetapkan Admin Handler.",
+      "sorot": "Aksi Masal",
+      "narasiDari": "[warmly] Centang namanya, klik Aksi Masal, lalu Tetapkan Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/123.mp3"
+    },
+    {
+      "mulai": 483.622,
+      "selesai": 486.222,
+      "teks": "Pilih adminnya, lalu klik Terapkan.",
+      "narasiDari": "[friendly] Pilih adminnya, lalu klik Terapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/124.mp3",
+      "sorot": "Terapkan"
+    },
+    {
+      "mulai": 486.522,
+      "selesai": 490.572,
+      "teks": "Kalau mau otomatis untuk pelanggan baru, aturnya di Grup Pelanggan.",
+      "sorot": "Grup Pelanggan",
+      "narasiDari": "[friendly] Kalau mau otomatis untuk pelanggan baru, aturnya di Grup Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/125.mp3"
+    },
+    {
+      "mulai": 491.022,
+      "selesai": 494.762,
+      "teks": "Bagaimana kalau Rani ganti nomor atau lupa password?",
+      "narasiDari": "[cheerfully] Bagaimana kalau Rani ganti nomor atau lupa password? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/126.mp3"
+    },
+    {
+      "mulai": 495.062,
+      "selesai": 498.802,
+      "teks": "Buka Daftar Admin, lalu klik Edit Akun di kartu Rani.",
+      "sorot": "Edit Akun",
+      "narasiDari": "[friendly] Buka Daftar Admin, lalu klik Edit Akun di kartu Rani. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/127.mp3"
+    },
+    {
+      "mulai": 499.102,
+      "selesai": 503.482,
+      "teks": "Nama, email, nomor WhatsApp, dan role bisa diubah di sini.",
+      "narasiDari": "[friendly] Nama, email, nomor WhatsApp, dan role bisa diubah di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/128.mp3"
+    },
+    {
+      "mulai": 503.782,
+      "selesai": 506.092,
+      "teks": "Pastikan nomor WhatsApp-nya terisi.",
+      "narasiDari": "[friendly] Pastikan nomor WhatsApp-nya terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/129.mp3"
+    },
+    {
+      "mulai": 506.392,
+      "selesai": 509.752,
+      "teks": "Tombol chat admin di tagihan pelanggannya membuka nomor ini.",
+      "narasiDari": "[friendly] Tombol chat admin di tagihan pelanggannya membuka nomor ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/130.mp3"
+    },
+    {
+      "mulai": 510.052,
+      "selesai": 513.212,
+      "teks": "Kalau kosong, chat-nya masuk ke nomor WhatsApp toko.",
+      "narasiDari": "[friendly] Kalau kosong, chat-nya masuk ke nomor WhatsApp toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/131.mp3"
+    },
+    {
+      "mulai": 513.512,
+      "selesai": 516.622,
+      "teks": "Untuk lupa password, geser ke Reset Password.",
+      "sorot": "Reset Password",
+      "narasiDari": "[warmly] Untuk lupa password, geser ke Reset Password. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/132.mp3"
+    },
+    {
+      "mulai": 516.922,
+      "selesai": 520.362,
+      "teks": "Klik Buat otomatis, lalu klik Simpan Perubahan.",
+      "sorot": "Buat otomatis",
+      "narasiDari": "[friendly] Klik Buat otomatis, lalu klik Simpan Perubahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/133.mp3"
+    },
+    {
+      "mulai": 520.662,
+      "selesai": 524.122,
+      "teks": "Password sementaranya muncul. Klik Kirim via WhatsApp.",
+      "sorot": "Kirim via WhatsApp",
+      "narasiDari": "[friendly] Password sementaranya muncul. Klik Kirim via WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/134.mp3"
+    },
+    {
+      "mulai": 524.422,
+      "selesai": 528.272,
+      "teks": "Kirim sekarang, karena setelah ditutup tidak bisa dilihat lagi.",
+      "narasiDari": "[friendly] Kirim sekarang, karena setelah ditutup tidak bisa dilihat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/135.mp3"
+    },
+    {
+      "mulai": 528.572,
+      "selesai": 531.302,
+      "teks": "Rani otomatis keluar dari semua perangkatnya.",
+      "narasiDari": "[friendly] Rani otomatis keluar dari semua perangkatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/136.mp3"
+    },
+    {
+      "mulai": 531.602,
+      "selesai": 534.942,
+      "teks": "Waktu masuk lagi, dia diminta membuat password baru.",
+      "narasiDari": "[friendly] Waktu masuk lagi, dia diminta membuat password baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/137.mp3"
+    },
+    {
+      "mulai": 535.392,
+      "selesai": 539.292,
+      "teks": "Kalau ada karyawan yang berhenti, cabut aksesnya hari itu juga.",
+      "narasiDari": "[cheerfully] Kalau ada karyawan yang berhenti, cabut aksesnya hari itu juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/138.mp3"
+    },
+    {
+      "mulai": 539.592,
+      "selesai": 542.982,
+      "teks": "Pindahkan dulu mitra yang dia layani dari halaman Pelanggan.",
+      "sorot": "Pindahkan",
+      "narasiDari": "[friendly] Pindahkan dulu mitra yang dia layani dari halaman Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/139.mp3"
+    },
+    {
+      "mulai": 543.282,
+      "selesai": 547.092,
+      "teks": "Lalu buka Daftar Admin. Di kartunya ada dua tombol.",
+      "sorot": "Daftar Admin",
+      "narasiDari": "[friendly] Lalu buka Daftar Admin. Di kartunya ada dua tombol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/140.mp3"
+    },
+    {
+      "mulai": 547.392,
+      "selesai": 551.642,
+      "teks": "Nonaktifkan mencabut akses adminnya, tapi akunnya tetap ada.",
+      "sorot": "Nonaktifkan",
+      "narasiDari": "[warmly] Nonaktifkan mencabut akses adminnya, tapi akunnya tetap ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/141.mp3"
+    },
+    {
+      "mulai": 551.942,
+      "selesai": 555.452,
+      "teks": "Kalau dia kerja lagi, tambahkan lagi dengan kontak yang sama.",
+      "narasiDari": "[friendly] Kalau dia kerja lagi, tambahkan lagi dengan kontak yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/142.mp3"
+    },
+    {
+      "mulai": 555.752,
+      "selesai": 559.772,
+      "teks": "Izinnya mulai dari bawaan role, jadi atur ulang setelah itu.",
+      "narasiDari": "[friendly] Izinnya mulai dari bawaan role, jadi atur ulang setelah itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/143.mp3"
+    },
+    {
+      "mulai": 560.072,
+      "selesai": 564.422,
+      "teks": "Kalau Hapus, akunnya hilang permanen dan tidak bisa dikembalikan.",
+      "sorot": "Hapus",
+      "narasiDari": "[friendly] Kalau Hapus, akunnya hilang permanen dan tidak bisa dikembalikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/144.mp3"
+    },
+    {
+      "mulai": 564.722,
+      "selesai": 568.122,
+      "teks": "Sebelum dihapus, akibatnya dijelaskan dulu di layar.",
+      "narasiDari": "[friendly] Sebelum dihapus, akibatnya dijelaskan dulu di layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/145.mp3"
+    },
+    {
+      "mulai": 568.422,
+      "selesai": 572.442,
+      "teks": "Data pesanan, tagihan, dan saldo pelanggan tetap aman.",
+      "narasiDari": "[friendly] Data pesanan, tagihan, dan saldo pelanggan tetap aman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/146.mp3"
+    },
+    {
+      "mulai": 572.742,
+      "selesai": 576.362,
+      "teks": "Akun yang juga terdaftar sebagai pelanggan tidak bisa dihapus.",
+      "narasiDari": "[friendly] Akun yang juga terdaftar sebagai pelanggan tidak bisa dihapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/147.mp3"
+    },
+    {
+      "mulai": 576.662,
+      "selesai": 579.752,
+      "teks": "Untuk akun seperti itu, pakai Nonaktifkan.",
+      "sorot": "Nonaktifkan",
+      "narasiDari": "[friendly] Untuk akun seperti itu, pakai Nonaktifkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/148.mp3"
+    },
+    {
+      "mulai": 580.052,
+      "selesai": 582.612,
+      "teks": "Kalau ragu, pilih Nonaktifkan saja.",
+      "sorot": "Nonaktifkan",
+      "narasiDari": "[friendly] Kalau ragu, pilih Nonaktifkan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/149.mp3"
+    },
+    {
+      "mulai": 583.062,
+      "selesai": 587.832,
+      "teks": "Tab terakhir, Log Aktivitas. Hanya Super Admin yang bisa melihatnya.",
+      "sorot": "Log Aktivitas",
+      "narasiDari": "[cheerfully] Tab terakhir, Log Aktivitas. Hanya Super Admin yang bisa melihatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/150.mp3"
+    },
+    {
+      "mulai": 588.132,
+      "selesai": 592.222,
+      "teks": "Di sini tercatat nama admin, apa yang dikerjakan, dan jamnya.",
+      "narasiDari": "[friendly] Di sini tercatat nama admin, apa yang dikerjakan, dan jamnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/151.mp3"
+    },
+    {
+      "mulai": 592.522,
+      "selesai": 596.792,
+      "teks": "Misalnya, siapa yang menandai tagihan lunas atau menambah saldo.",
+      "narasiDari": "[friendly] Misalnya, siapa yang menandai tagihan lunas atau menambah saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/152.mp3"
+    },
+    {
+      "mulai": 597.092,
+      "selesai": 601.172,
+      "teks": "Garis kuning dan label Sensitif menandai yang perlu Anda perhatikan.",
+      "sorot": "Sensitif",
+      "narasiDari": "[friendly] Garis kuning dan label Sensitif menandai yang perlu Anda perhatikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/153.mp3"
+    },
+    {
+      "mulai": 601.472,
+      "selesai": 605.032,
+      "teks": "Pilih rentangnya, dari 7 hari sampai 1 tahun.",
+      "narasiDari": "[friendly] Pilih rentangnya, dari tujuh hari sampai satu tahun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/154.mp3"
+    },
+    {
+      "mulai": 605.332,
+      "selesai": 609.542,
+      "teks": "Mau cek satu orang saja? Klik Filter admin & jenis aktivitas.",
+      "sorot": "Filter admin & jenis aktivitas",
+      "narasiDari": "[friendly] Mau cek satu orang saja? Klik Filter admin dan jenis aktivitas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/155.mp3"
+    },
+    {
+      "mulai": 609.842,
+      "selesai": 613.472,
+      "teks": "Pilih nama adminnya, atau pilih jenis aktivitasnya.",
+      "narasiDari": "[friendly] Pilih nama adminnya, atau pilih jenis aktivitasnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/156.mp3"
+    },
+    {
+      "mulai": 613.772,
+      "selesai": 616.712,
+      "teks": "Kalau perlu disimpan, klik Unduh CSV.",
+      "sorot": "Unduh CSV",
+      "narasiDari": "[friendly] Kalau perlu disimpan, klik Unduh c.s.v. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/157.mp3"
+    },
+    {
+      "mulai": 617.012,
+      "selesai": 621.962,
+      "teks": "Catatannya disimpan 365 hari, setelah itu terhapus otomatis.",
+      "narasiDari": "[friendly] Catatannya disimpan tiga ratus enam puluh lima hari, setelah itu terhapus otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/158.mp3"
+    },
+    {
+      "mulai": 622.262,
+      "selesai": 624.722,
+      "teks": "Tidak semua hal tercatat di sini.",
+      "narasiDari": "[warmly] Tidak semua hal tercatat di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/159.mp3"
+    },
+    {
+      "mulai": 625.022,
+      "selesai": 629.362,
+      "teks": "Daftarnya bisa dilihat di Lihat aktivitas apa saja yang tercatat.",
+      "sorot": "Lihat aktivitas apa saja yang tercatat",
+      "narasiDari": "[friendly] Daftarnya bisa dilihat di Lihat aktivitas apa saja yang tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/160.mp3"
+    },
+    {
+      "mulai": 629.812,
+      "selesai": 631.322,
+      "teks": "Kita ulang sebentar, ya.",
+      "narasiDari": "[cheerfully] Kita ulang sebentar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/161.mp3"
+    },
+    {
+      "mulai": 631.512,
+      "selesai": 635.262,
+      "teks": "Satu orang satu akun, dan izinnya sesuai tugasnya.",
+      "narasiDari": "[friendly] Satu orang satu akun, dan izinnya sesuai tugasnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/162.mp3"
+    },
+    {
+      "mulai": 635.562,
+      "selesai": 639.222,
+      "teks": "Super Admin cukup dipegang Anda dan satu orang kepercayaan.",
+      "sorot": "Super Admin",
+      "narasiDari": "[friendly] Super Admin cukup dipegang Anda dan satu orang kepercayaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/163.mp3"
+    },
+    {
+      "mulai": 639.522,
+      "selesai": 643.572,
+      "teks": "Jadi kalau Anda lupa password, masih ada yang bisa membantu.",
+      "narasiDari": "[friendly] Jadi kalau Anda lupa password, masih ada yang bisa membantu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/164.mp3"
+    },
+    {
+      "mulai": 643.872,
+      "selesai": 648.182,
+      "teks": "Cek Log Aktivitas seminggu sekali, supaya yang janggal cepat ketahuan.",
+      "sorot": "Log Aktivitas",
+      "narasiDari": "[friendly] Cek Log Aktivitas seminggu sekali, supaya yang janggal cepat ketahuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/165.mp3"
+    },
+    {
+      "mulai": 648.482,
+      "selesai": 651.622,
+      "teks": "Kalau ada yang berhenti, langsung Nonaktifkan akunnya.",
+      "sorot": "Nonaktifkan",
+      "narasiDari": "[friendly] Kalau ada yang berhenti, langsung Nonaktifkan akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/166.mp3"
+    },
+    {
+      "mulai": 651.922,
+      "selesai": 655.202,
+      "teks": "Sekarang coba buat akun untuk admin pertama Anda.",
+      "narasiDari": "[cheerfully] Sekarang coba buat akun untuk admin pertama Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/167.mp3"
+    },
+    {
+      "mulai": 655.502,
+      "selesai": 657.012,
+      "teks": "Selamat bekerja!",
+      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A15-manajemen-admin/168.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Satu orang satu akun admin",
+    "Pilih role dulu, baru atur izinnya",
+    "Izin Sensitif diberikan seperlunya",
+    "Karyawan berhenti? Nonaktifkan akunnya",
+    "Cek Log Aktivitas seminggu sekali"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Punya karyawan yang ikut mengurus toko? Ini cara membuat akunnya, mengatur izinnya, dan melihat siapa mengerjakan apa.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
