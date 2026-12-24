@@ -1,0 +1,926 @@
+{
+  "id": "A14-grup-pelanggan",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan, dirapikan dari suara jadi.",
+  "label": "Tutorial admin · Episode 14",
+  "judul": "Atur Grup Pelanggan dan diskonnya",
+  "sorotJudul": "Grup Pelanggan",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A14-grup-pelanggan",
+  "potong": {
+    "mulai": 0,
+    "selesai": 687.37
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenalan dengan Grup Pelanggan",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Nama Grup dan Diskon",
+      "mulai": 50.84
+    },
+    {
+      "nomor": 3,
+      "judul": "Urutan level dan Tambah Grup",
+      "mulai": 115.93
+    },
+    {
+      "nomor": 4,
+      "judul": "Diskon per Merek",
+      "mulai": 152.76
+    },
+    {
+      "nomor": 5,
+      "judul": "Diskon mana yang dipakai",
+      "mulai": 216.37
+    },
+    {
+      "nomor": 6,
+      "judul": "Auto Naik ke Grup Ini",
+      "mulai": 266.17
+    },
+    {
+      "nomor": 7,
+      "judul": "Periode Hitung",
+      "mulai": 314.18
+    },
+    {
+      "nomor": 8,
+      "judul": "Terapkan Aturan Sekarang",
+      "mulai": 379.34
+    },
+    {
+      "nomor": 9,
+      "judul": "Pendaftaran Mandiri",
+      "mulai": 416.8
+    },
+    {
+      "nomor": 10,
+      "judul": "Masa Aktif Keanggotaan",
+      "mulai": 467.59
+    },
+    {
+      "nomor": 11,
+      "judul": "Admin Handler Otomatis",
+      "mulai": 517.6
+    },
+    {
+      "nomor": 12,
+      "judul": "Handler otomatis per grup",
+      "mulai": 559.85
+    },
+    {
+      "nomor": 13,
+      "judul": "Pengajuan Mitra Terbaru",
+      "mulai": 599.59
+    },
+    {
+      "nomor": 14,
+      "judul": "Nonaktifkan atau Hapus Grup",
+      "mulai": 631.65
+    },
+    {
+      "nomor": 15,
+      "judul": "Mulai dari yang mana?",
+      "mulai": 668.55
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.4,
+      "selesai": 5.46,
+      "teks": "Halo! Harga untuk agen dan distributor Anda masih dihitung manual?"
+    },
+    {
+      "mulai": 5.81,
+      "selesai": 11.52,
+      "teks": "Di Kelolify, tiap level bisa punya harga sendiri, dan hitungannya otomatis."
+    },
+    {
+      "mulai": 11.87,
+      "selesai": 15.58,
+      "teks": "Yuk, kita atur bareng dari awal sampai selesai."
+    },
+    {
+      "mulai": 15.93,
+      "selesai": 18.49,
+      "teks": "Klik Akun di kanan bawah layar.",
+      "sorot": "Akun"
+    },
+    {
+      "mulai": 18.84,
+      "selesai": 23.62,
+      "teks": "Geser ke kelompok Pelanggan & Admin, lalu klik Grup Pelanggan.",
+      "sorot": "Grup Pelanggan"
+    },
+    {
+      "mulai": 23.97,
+      "selesai": 28.18,
+      "teks": "Satu grup di halaman ini artinya satu level pelanggan."
+    },
+    {
+      "mulai": 28.53,
+      "selesai": 32.67,
+      "teks": "Di atas tertulis berapa grup yang aktif di toko Anda."
+    },
+    {
+      "mulai": 33.02,
+      "selesai": 35.94,
+      "teks": "Satu toko bisa punya sampai 15 grup."
+    },
+    {
+      "mulai": 36.29,
+      "selesai": 40.07,
+      "teks": "Nama levelnya bebas, sesuai kebiasaan toko Anda."
+    },
+    {
+      "mulai": 40.42,
+      "selesai": 45.13,
+      "teks": "Pelanggan yang belum punya level tetap membayar harga normal."
+    },
+    {
+      "mulai": 45.48,
+      "selesai": 50.19,
+      "teks": "Kalau menu ini tidak ada, minta izinnya ke pemilik toko dulu."
+    },
+    {
+      "mulai": 50.84,
+      "selesai": 54.12,
+      "teks": "Geser ke bawah, sampai ke daftar grupnya."
+    },
+    {
+      "mulai": 54.47,
+      "selesai": 58.75,
+      "teks": "Di toko contoh ini, Grup 1 sudah terisi, diskonnya 10%."
+    },
+    {
+      "mulai": 59.1,
+      "selesai": 61.95,
+      "teks": "Grup 2 namanya Agen, diskonnya 15%."
+    },
+    {
+      "mulai": 62.3,
+      "selesai": 66.22,
+      "teks": "Sekarang kita tambah satu level lagi: Distributor."
+    },
+    {
+      "mulai": 66.57,
+      "selesai": 70.21,
+      "teks": "Grup 3 masih kosong, jadi kita pakai yang ini."
+    },
+    {
+      "mulai": 70.56,
+      "selesai": 75.2,
+      "teks": "Klik tombol geser di kanan atasnya, sampai tulisannya Aktif.",
+      "sorot": "Aktif"
+    },
+    {
+      "mulai": 75.55,
+      "selesai": 78.26,
+      "teks": "Isi Nama Grup dengan Distributor.",
+      "sorot": "Nama Grup"
+    },
+    {
+      "mulai": 78.61,
+      "selesai": 81.03,
+      "teks": "Lalu isi Diskon, misalnya 20.",
+      "sorot": "Diskon"
+    },
+    {
+      "mulai": 81.38,
+      "selesai": 84.87,
+      "teks": "Contoh harganya langsung muncul di bawahnya."
+    },
+    {
+      "mulai": 85.22,
+      "selesai": 89.64,
+      "teks": "Barang seharga Rp100.000 jadi Rp80.000 untuk Distributor."
+    },
+    {
+      "mulai": 89.99,
+      "selesai": 93.7,
+      "teks": "Terakhir, klik Simpan di bagian bawah kartunya.",
+      "sorot": "Simpan"
+    },
+    {
+      "mulai": 94.05,
+      "selesai": 97.97,
+      "teks": "Tunggu sampai muncul tulisan \"Grup tersimpan\", ya.",
+      "sorot": "Grup tersimpan"
+    },
+    {
+      "mulai": 98.32,
+      "selesai": 103.53,
+      "teks": "Setiap kartu punya tombol Simpan sendiri, jadi simpan satu per satu."
+    },
+    {
+      "mulai": 103.88,
+      "selesai": 109.37,
+      "teks": "Pelanggan level ini langsung melihat harga barunya di website toko Anda."
+    },
+    {
+      "mulai": 109.72,
+      "selesai": 115.28,
+      "teks": "Untuk memasukkan pelanggan ke level ini, ubah levelnya di menu Pelanggan.",
+      "sorot": "Pelanggan"
+    },
+    {
+      "mulai": 115.93,
+      "selesai": 121.42,
+      "teks": "Perhatikan juga nomor grupnya, karena nomor ini menentukan urutan level."
+    },
+    {
+      "mulai": 121.77,
+      "selesai": 127.12,
+      "teks": "Grup 1 paling rendah, dan makin besar nomornya, makin tinggi levelnya."
+    },
+    {
+      "mulai": 127.47,
+      "selesai": 132.03,
+      "teks": "Jadi isi dari diskon terkecil dulu, baru yang paling besar."
+    },
+    {
+      "mulai": 132.38,
+      "selesai": 137.37,
+      "teks": "Kalau urutannya terbalik, naik level otomatisnya ikut salah arah."
+    },
+    {
+      "mulai": 137.72,
+      "selesai": 141.93,
+      "teks": "Grupnya kurang? Klik Tambah Grup di kartu paling atas.",
+      "sorot": "Tambah Grup"
+    },
+    {
+      "mulai": 142.28,
+      "selesai": 147.2,
+      "teks": "Grup baru muncul dalam keadaan Nonaktif, dan diskonnya masih 0%.",
+      "sorot": "Nonaktif"
+    },
+    {
+      "mulai": 147.55,
+      "selesai": 152.11,
+      "teks": "Jadi harga pelanggan belum berubah sebelum Anda mengisinya."
+    },
+    {
+      "mulai": 152.76,
+      "selesai": 156.04,
+      "teks": "Kadang satu merek diskonnya beda sendiri."
+    },
+    {
+      "mulai": 156.39,
+      "selesai": 161.03,
+      "teks": "Misalnya, Agen dapat 15%, tapi khusus Naura Daily dapat 25%."
+    },
+    {
+      "mulai": 161.38,
+      "selesai": 165.66,
+      "teks": "Aturannya ada di Diskon per Merek, di dalam kartu Agen.",
+      "sorot": "Diskon per Merek"
+    },
+    {
+      "mulai": 166.01,
+      "selesai": 168.01,
+      "teks": "Klik Tambah Merek.",
+      "sorot": "Tambah Merek"
+    },
+    {
+      "mulai": 168.36,
+      "selesai": 172.07,
+      "teks": "Pilih mereknya, lalu isi 25 di kolom persennya."
+    },
+    {
+      "mulai": 172.42,
+      "selesai": 176.84,
+      "teks": "Barang Rp100.000 dari merek ini jadi Rp75.000 untuk Agen."
+    },
+    {
+      "mulai": 177.19,
+      "selesai": 180.18,
+      "teks": "Sebelum menyimpan, klik Lihat dampak.",
+      "sorot": "Lihat dampak"
+    },
+    {
+      "mulai": 180.53,
+      "selesai": 184.67,
+      "teks": "Di sini terlihat berapa produk yang harganya berubah."
+    },
+    {
+      "mulai": 185.02,
+      "selesai": 188.66,
+      "teks": "Harga lama dan harga barunya juga ditampilkan."
+    },
+    {
+      "mulai": 189.01,
+      "selesai": 193.86,
+      "teks": "Kalau harganya jadi di bawah modal, ada peringatan warna merah."
+    },
+    {
+      "mulai": 194.21,
+      "selesai": 197.99,
+      "teks": "Kalau sudah cocok, klik Simpan Diskon per Merek.",
+      "sorot": "Simpan Diskon per Merek"
+    },
+    {
+      "mulai": 198.34,
+      "selesai": 201.76,
+      "teks": "Akan muncul kotak konfirmasi, lalu klik OK."
+    },
+    {
+      "mulai": 202.11,
+      "selesai": 206.17,
+      "teks": "Tombol ini terpisah dari Simpan yang di bawah kartu."
+    },
+    {
+      "mulai": 206.52,
+      "selesai": 210.66,
+      "teks": "Harga di pesanan yang sudah masuk tidak ikut berubah."
+    },
+    {
+      "mulai": 211.01,
+      "selesai": 215.72,
+      "teks": "Salah pilih merek? Klik ikon tempat sampah, lalu simpan lagi."
+    },
+    {
+      "mulai": 216.37,
+      "selesai": 221.79,
+      "teks": "Sekarang ada tiga tempat untuk mengisi diskon level. Mana yang dipakai?"
+    },
+    {
+      "mulai": 222.14,
+      "selesai": 225.35,
+      "teks": "Yang paling diutamakan Diskon per Merek.",
+      "sorot": "Diskon per Merek"
+    },
+    {
+      "mulai": 225.7,
+      "selesai": 229.91,
+      "teks": "Kalau mereknya punya aturan, diskon lainnya diabaikan."
+    },
+    {
+      "mulai": 230.26,
+      "selesai": 234.54,
+      "teks": "Kedua, diskon level yang Anda isi di halaman produknya."
+    },
+    {
+      "mulai": 234.89,
+      "selesai": 239.67,
+      "teks": "Kalau dua-duanya kosong, barulah dipakai Diskon di kartu grup.",
+      "sorot": "Diskon"
+    },
+    {
+      "mulai": 240.02,
+      "selesai": 243.58,
+      "teks": "Contohnya, Agen dapat 15% untuk semua barang."
+    },
+    {
+      "mulai": 243.93,
+      "selesai": 247.64,
+      "teks": "Di halaman satu gamis, Anda isi 20% untuk Agen."
+    },
+    {
+      "mulai": 247.99,
+      "selesai": 250.7,
+      "teks": "Khusus gamis itu, Agen dapat 20%."
+    },
+    {
+      "mulai": 251.05,
+      "selesai": 255.26,
+      "teks": "Tapi kalau mereknya Anda atur 25%, gamis itu jadi 25%."
+    },
+    {
+      "mulai": 255.61,
+      "selesai": 259.53,
+      "teks": "Diskonnya tidak dijumlah, yang dipakai cukup satu."
+    },
+    {
+      "mulai": 259.88,
+      "selesai": 265.52,
+      "teks": "Produk Non Web tidak ikut Diskon per Merek, karena harganya diketik admin.",
+      "sorot": "Produk Non Web"
+    },
+    {
+      "mulai": 266.17,
+      "selesai": 271.31,
+      "teks": "Berikutnya, naik level otomatis untuk pelanggan yang rajin belanja."
+    },
+    {
+      "mulai": 271.66,
+      "selesai": 276.01,
+      "teks": "Kita atur di kartu Agen. Nyalakan Auto Naik ke Grup Ini.",
+      "sorot": "Auto Naik ke Grup Ini"
+    },
+    {
+      "mulai": 276.36,
+      "selesai": 280.28,
+      "teks": "Syaratnya ada dua: total belanja dan jumlah order."
+    },
+    {
+      "mulai": 280.63,
+      "selesai": 284.19,
+      "teks": "Isi Min. Total Belanja, misalnya Rp5.000.000.",
+      "sorot": "Min. Total Belanja"
+    },
+    {
+      "mulai": 284.54,
+      "selesai": 287.75,
+      "teks": "Isi Min. Jumlah Order, misalnya 10 kali.",
+      "sorot": "Min. Jumlah Order"
+    },
+    {
+      "mulai": 288.1,
+      "selesai": 291.74,
+      "teks": "Kalau salah satunya tidak dipakai, isi saja 0."
+    },
+    {
+      "mulai": 292.09,
+      "selesai": 294.37,
+      "teks": "Di atasnya ada dua pilihan."
+    },
+    {
+      "mulai": 294.72,
+      "selesai": 299.93,
+      "teks": "Penuhi semua syarat: belanja dan ordernya harus tercapai dua-duanya.",
+      "sorot": "Penuhi semua syarat"
+    },
+    {
+      "mulai": 300.28,
+      "selesai": 304.7,
+      "teks": "Cukup salah satu: yang tercapai duluan, itu yang dipakai.",
+      "sorot": "Cukup salah satu"
+    },
+    {
+      "mulai": 305.05,
+      "selesai": 308.76,
+      "teks": "Yang dihitung hanya tagihan yang sudah dibayar."
+    },
+    {
+      "mulai": 309.11,
+      "selesai": 313.53,
+      "teks": "Order yang belum dibayar sama sekali tidak ikut dihitung."
+    },
+    {
+      "mulai": 314.18,
+      "selesai": 319.24,
+      "teks": "Lalu pilih Periode Hitung, yaitu belanja kapan saja yang dihitung.",
+      "sorot": "Periode Hitung"
+    },
+    {
+      "mulai": 319.59,
+      "selesai": 324.58,
+      "teks": "Sepanjang waktu: semua belanja sejak pertama kali jadi pelanggan.",
+      "sorot": "Sepanjang waktu"
+    },
+    {
+      "mulai": 324.93,
+      "selesai": 328.85,
+      "teks": "Bulan berjalan: dihitung dari tanggal 1 bulan ini.",
+      "sorot": "Bulan berjalan"
+    },
+    {
+      "mulai": 329.2,
+      "selesai": 333.12,
+      "teks": "Tahun berjalan: dihitung dari 1 Januari tahun ini.",
+      "sorot": "Tahun berjalan"
+    },
+    {
+      "mulai": 333.47,
+      "selesai": 338.25,
+      "teks": "N hari terakhir: Anda isi sendiri jumlah harinya, misalnya 90.",
+      "sorot": "N hari terakhir"
+    },
+    {
+      "mulai": 338.6,
+      "selesai": 342.09,
+      "teks": "Untuk contoh ini, kita pilih Bulan berjalan.",
+      "sorot": "Bulan berjalan"
+    },
+    {
+      "mulai": 342.44,
+      "selesai": 346.65,
+      "teks": "Ringkasan syaratnya bisa dibaca di kotak paling bawah."
+    },
+    {
+      "mulai": 347.0,
+      "selesai": 349.56,
+      "teks": "Kalau sudah benar, klik Simpan.",
+      "sorot": "Simpan"
+    },
+    {
+      "mulai": 349.91,
+      "selesai": 353.12,
+      "teks": "Misalnya Bu Rina, levelnya masih Grup 1."
+    },
+    {
+      "mulai": 353.47,
+      "selesai": 358.61,
+      "teks": "Bulan ini belanjanya Rp5.200.000 dari 12 order, dan semuanya lunas."
+    },
+    {
+      "mulai": 358.96,
+      "selesai": 363.52,
+      "teks": "Dua syaratnya tercapai, jadi Bu Rina otomatis naik ke Agen."
+    },
+    {
+      "mulai": 363.87,
+      "selesai": 367.79,
+      "teks": "Bu Rina juga langsung dapat notifikasi naik level."
+    },
+    {
+      "mulai": 368.14,
+      "selesai": 373.63,
+      "teks": "Kalau syarat beberapa grup tercapai, pelanggan masuk ke level tertinggi."
+    },
+    {
+      "mulai": 373.98,
+      "selesai": 378.69,
+      "teks": "Di Grup 1 tidak ada Auto Naik, karena itu level paling dasar.",
+      "sorot": "Auto Naik"
+    },
+    {
+      "mulai": 379.34,
+      "selesai": 383.69,
+      "teks": "Habis mengubah syarat, pelanggan lama perlu dicek ulang."
+    },
+    {
+      "mulai": 384.04,
+      "selesai": 388.25,
+      "teks": "Kembali ke atas, ke kartu Terapkan ke Semua Pelanggan.",
+      "sorot": "Terapkan ke Semua Pelanggan"
+    },
+    {
+      "mulai": 388.6,
+      "selesai": 391.09,
+      "teks": "Klik Terapkan Aturan Sekarang.",
+      "sorot": "Terapkan Aturan Sekarang"
+    },
+    {
+      "mulai": 391.44,
+      "selesai": 396.0,
+      "teks": "Semua pelanggan aktif dicek ulang memakai aturan yang baru."
+    },
+    {
+      "mulai": 396.35,
+      "selesai": 401.63,
+      "teks": "Hati-hati, level naik sekaligus dan notifikasinya tidak bisa ditarik."
+    },
+    {
+      "mulai": 401.98,
+      "selesai": 406.4,
+      "teks": "Jadi pastikan syaratnya sudah benar sebelum Anda klik OK."
+    },
+    {
+      "mulai": 406.75,
+      "selesai": 411.31,
+      "teks": "Setelah selesai, terlihat berapa pelanggan yang naik level."
+    },
+    {
+      "mulai": 411.66,
+      "selesai": 416.15,
+      "teks": "Tombol ini hanya menaikkan level, tidak pernah menurunkan."
+    },
+    {
+      "mulai": 416.8,
+      "selesai": 421.08,
+      "teks": "Ada juga pelanggan yang ingin daftar sendiri jadi Agen."
+    },
+    {
+      "mulai": 421.43,
+      "selesai": 424.85,
+      "teks": "Nyalakan Pendaftaran Mandiri di kartu Agen.",
+      "sorot": "Pendaftaran Mandiri"
+    },
+    {
+      "mulai": 425.2,
+      "selesai": 429.34,
+      "teks": "Pilihan Agen akan muncul saat pelanggan membuat akun."
+    },
+    {
+      "mulai": 429.69,
+      "selesai": 434.54,
+      "teks": "Pelanggan yang sudah punya akun bisa daftar dari halaman Mitra.",
+      "sorot": "Mitra"
+    },
+    {
+      "mulai": 434.89,
+      "selesai": 438.38,
+      "teks": "Di bawahnya ada Syarat Top-up Saldo Minimal.",
+      "sorot": "Syarat Top-up Saldo Minimal"
+    },
+    {
+      "mulai": 438.73,
+      "selesai": 443.65,
+      "teks": "Kalau dikosongkan, daftarnya gratis dan levelnya langsung aktif."
+    },
+    {
+      "mulai": 444.0,
+      "selesai": 448.71,
+      "teks": "Kalau diisi Rp500.000, pelanggan harus top-up minimal segitu."
+    },
+    {
+      "mulai": 449.06,
+      "selesai": 453.62,
+      "teks": "Uangnya masuk ke saldo pelanggan, dan bisa dipakai belanja."
+    },
+    {
+      "mulai": 453.97,
+      "selesai": 459.32,
+      "teks": "Setelah top-up-nya Anda setujui di menu Saldo, levelnya naik otomatis.",
+      "sorot": "Saldo"
+    },
+    {
+      "mulai": 459.67,
+      "selesai": 463.31,
+      "teks": "Diskonnya besar? Sebaiknya jangan digratiskan."
+    },
+    {
+      "mulai": 463.66,
+      "selesai": 466.94,
+      "teks": "Selesai mengisi, jangan lupa klik Simpan.",
+      "sorot": "Simpan"
+    },
+    {
+      "mulai": 467.59,
+      "selesai": 470.94,
+      "teks": "Biasanya level tidak pernah turun sendiri."
+    },
+    {
+      "mulai": 471.29,
+      "selesai": 475.0,
+      "teks": "Kecuali Anda menyalakan Masa Aktif Keanggotaan.",
+      "sorot": "Masa Aktif Keanggotaan"
+    },
+    {
+      "mulai": 475.35,
+      "selesai": 478.06,
+      "teks": "Isi Masa Aktif, misalnya 3 bulan.",
+      "sorot": "Masa Aktif"
+    },
+    {
+      "mulai": 478.41,
+      "selesai": 482.9,
+      "teks": "Kalau tiga bulan tidak belanja, levelnya dilepas otomatis."
+    },
+    {
+      "mulai": 483.25,
+      "selesai": 487.67,
+      "teks": "Harganya kembali ke harga normal, bukan turun satu level."
+    },
+    {
+      "mulai": 488.02,
+      "selesai": 492.3,
+      "teks": "Tujuh hari sebelumnya, pelanggan dapat peringatan dulu."
+    },
+    {
+      "mulai": 492.65,
+      "selesai": 497.79,
+      "teks": "Belanja berapa saja yang sudah dibayar, masa aktifnya diperpanjang."
+    },
+    {
+      "mulai": 498.14,
+      "selesai": 503.06,
+      "teks": "Kalau Auto Naik di grup ini juga menyala, perhatikan periodenya.",
+      "sorot": "Auto Naik"
+    },
+    {
+      "mulai": 503.41,
+      "selesai": 508.62,
+      "teks": "Jangan pilih Sepanjang waktu, karena belanja lamanya tetap dihitung.",
+      "sorot": "Sepanjang waktu"
+    },
+    {
+      "mulai": 508.97,
+      "selesai": 512.89,
+      "teks": "Pelanggan yang baru turun bisa langsung naik lagi."
+    },
+    {
+      "mulai": 513.24,
+      "selesai": 516.95,
+      "teks": "Pilih Bulan berjalan atau N hari terakhir saja.",
+      "sorot": "Bulan berjalan"
+    },
+    {
+      "mulai": 517.6,
+      "selesai": 523.31,
+      "teks": "Setiap pelanggan bisa punya admin handler, yaitu admin yang mendampinginya.",
+      "sorot": "admin handler"
+    },
+    {
+      "mulai": 523.66,
+      "selesai": 529.22,
+      "teks": "Kartu Admin Handler Otomatis mengatur siapa yang memegang pelanggan baru.",
+      "sorot": "Admin Handler Otomatis"
+    },
+    {
+      "mulai": 529.57,
+      "selesai": 531.57,
+      "teks": "Pilihannya ada tiga."
+    },
+    {
+      "mulai": 531.92,
+      "selesai": 535.91,
+      "teks": "Manual: dibiarkan kosong, nanti Anda pilih sendiri.",
+      "sorot": "Manual"
+    },
+    {
+      "mulai": 536.26,
+      "selesai": 540.68,
+      "teks": "Admin tertentu: semua pelanggan baru dipegang satu admin.",
+      "sorot": "Admin tertentu"
+    },
+    {
+      "mulai": 541.03,
+      "selesai": 545.52,
+      "teks": "Acak (bagi rata): pelanggan baru dibagi ke beberapa admin.",
+      "sorot": "Acak (bagi rata)"
+    },
+    {
+      "mulai": 545.87,
+      "selesai": 550.51,
+      "teks": "Admin yang pelanggannya paling sedikit dapat giliran duluan."
+    },
+    {
+      "mulai": 550.86,
+      "selesai": 555.57,
+      "teks": "Centang hanya admin yang boleh ikut, misalnya Dewi dan Siska."
+    },
+    {
+      "mulai": 555.92,
+      "selesai": 559.2,
+      "teks": "Kalau sudah, klik Simpan Setelan Handler.",
+      "sorot": "Simpan Setelan Handler"
+    },
+    {
+      "mulai": 559.85,
+      "selesai": 563.2,
+      "teks": "Di bawahnya ada Handler otomatis per grup.",
+      "sorot": "Handler otomatis per grup"
+    },
+    {
+      "mulai": 563.55,
+      "selesai": 568.61,
+      "teks": "Misalnya semua Agen dipegang Dewi, dan Distributor dipegang Siska."
+    },
+    {
+      "mulai": 568.96,
+      "selesai": 573.45,
+      "teks": "Pilih nama adminnya di tiap grup, lalu klik Simpan Aturan.",
+      "sorot": "Simpan Aturan"
+    },
+    {
+      "mulai": 573.8,
+      "selesai": 577.01,
+      "teks": "Satu admin boleh memegang beberapa grup."
+    },
+    {
+      "mulai": 577.36,
+      "selesai": 581.07,
+      "teks": "Grup yang tidak diatur tetap Ikut default toko.",
+      "sorot": "Ikut default toko"
+    },
+    {
+      "mulai": 581.42,
+      "selesai": 586.27,
+      "teks": "Artinya mengikuti pilihan di kartu Admin Handler Otomatis tadi.",
+      "sorot": "Admin Handler Otomatis"
+    },
+    {
+      "mulai": 586.62,
+      "selesai": 591.33,
+      "teks": "Aturan ini berlaku untuk pelanggan baru dan yang pindah grup."
+    },
+    {
+      "mulai": 591.68,
+      "selesai": 594.67,
+      "teks": "Handler pelanggan lama tidak berubah."
+    },
+    {
+      "mulai": 595.02,
+      "selesai": 598.94,
+      "teks": "Handler yang Anda pilih manual juga tidak ditimpa."
+    },
+    {
+      "mulai": 599.59,
+      "selesai": 602.87,
+      "teks": "Paling bawah ada Pengajuan Mitra Terbaru.",
+      "sorot": "Pengajuan Mitra Terbaru"
+    },
+    {
+      "mulai": 603.22,
+      "selesai": 608.14,
+      "teks": "Di sini terlihat siapa yang daftar sendiri, dan level tujuannya."
+    },
+    {
+      "mulai": 608.49,
+      "selesai": 612.63,
+      "teks": "Menunggu dikonfirmasi: top-up-nya belum Anda setujui.",
+      "sorot": "Menunggu dikonfirmasi"
+    },
+    {
+      "mulai": 612.98,
+      "selesai": 616.97,
+      "teks": "Buka menu Saldo, cek uangnya, lalu setujui di sana.",
+      "sorot": "Saldo"
+    },
+    {
+      "mulai": 617.32,
+      "selesai": 619.96,
+      "teks": "Disetujui: levelnya sudah aktif.",
+      "sorot": "Disetujui"
+    },
+    {
+      "mulai": 620.31,
+      "selesai": 624.8,
+      "teks": "Ditolak: pengajuannya tidak diterima, jadi levelnya tetap.",
+      "sorot": "Ditolak"
+    },
+    {
+      "mulai": 625.15,
+      "selesai": 631.0,
+      "teks": "Yang daftar gratis langsung Disetujui, jadi tinggal Anda sapa lewat WhatsApp.",
+      "sorot": "Disetujui"
+    },
+    {
+      "mulai": 631.65,
+      "selesai": 635.57,
+      "teks": "Terakhir, kalau ada level yang tidak dipakai lagi."
+    },
+    {
+      "mulai": 635.92,
+      "selesai": 640.13,
+      "teks": "Cara paling aman, ubah jadi Nonaktif lalu klik Simpan.",
+      "sorot": "Nonaktif"
+    },
+    {
+      "mulai": 640.48,
+      "selesai": 644.69,
+      "teks": "Pelanggan di grup itu sementara membayar harga normal."
+    },
+    {
+      "mulai": 645.04,
+      "selesai": 649.39,
+      "teks": "Kalau diaktifkan lagi, diskonnya kembali seperti semula."
+    },
+    {
+      "mulai": 649.74,
+      "selesai": 653.3,
+      "teks": "Hapus Grup menghapus grupnya untuk selamanya.",
+      "sorot": "Hapus Grup"
+    },
+    {
+      "mulai": 653.65,
+      "selesai": 657.71,
+      "teks": "Grup yang masih ada pelanggannya tidak bisa dihapus."
+    },
+    {
+      "mulai": 658.06,
+      "selesai": 663.34,
+      "teks": "Begitu juga yang masih dipakai di promo, voucher, atau diskon produk."
+    },
+    {
+      "mulai": 663.69,
+      "selesai": 667.9,
+      "teks": "Pesannya menyebut apa saja yang perlu dibereskan dulu."
+    },
+    {
+      "mulai": 668.55,
+      "selesai": 672.76,
+      "teks": "Baru mulai? Cukup isi nama dan diskon tiap level dulu."
+    },
+    {
+      "mulai": 673.11,
+      "selesai": 677.39,
+      "teks": "Lalu masukkan pelanggan Anda ke levelnya masing-masing."
+    },
+    {
+      "mulai": 677.74,
+      "selesai": 682.23,
+      "teks": "Naik level otomatis dan pendaftaran mandiri bisa menyusul."
+    },
+    {
+      "mulai": 682.58,
+      "selesai": 686.72,
+      "teks": "Itu tadi isi halaman Grup Pelanggan. Selamat bekerja!",
+      "sorot": "Grup Pelanggan"
+    }
+  ],
+  "ringkasan": [
+    "Isi nama dan diskon, lalu klik Simpan",
+    "Urutkan dari diskon terkecil ke terbesar",
+    "Merek khusus? Pakai Diskon per Merek",
+    "Naik level otomatis dari belanja yang dibayar",
+    "Nonaktifkan dulu, jangan langsung dihapus"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Harga tiap level pelanggan bisa beda dan dihitung otomatis. Video ini membahas halaman Grup Pelanggan dari diskon, naik level, sampai admin handler.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
