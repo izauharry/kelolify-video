@@ -308,8 +308,8 @@
     {
       "mulai": 128.49,
       "selesai": 132.55,
-      "teks": "Baca bagian Yang akan terjadi, lalu klik Ya, Tutup PO.",
-      "narasiDari": "[friendly] Baca bagian Yang akan terjadi, lalu klik Ya, Tutup p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "teks": "Baca bagian Yang akan terjadi, lalu klik Tutup 2 PO.",
+      "narasiDari": "[friendly] Baca bagian Yang akan terjadi, lalu klik Tutup dua p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A07-halaman-preorder/031.mp3"
     },
     {
@@ -910,8 +910,8 @@
     {
       "mulai": 495.843,
       "selesai": 500.813,
-      "teks": "Kalau bingung posisi produknya, cari namanya di menu PreOrder. Selamat bekerja!",
-      "narasiDari": "[cheerfully] Kalau bingung posisi produknya, cari namanya di menu pri-order. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "teks": "Kalau bingung posisi produknya, cari namanya di tiap bagian. Selamat bekerja!",
+      "narasiDari": "[warmly] Kalau bingung posisi produknya, cari namanya di tiap bagian. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A07-halaman-preorder/117.mp3"
     }
   ],

@@ -1,6 +1,8 @@
 # A07 · Kelola pesanan di menu PreOrder (serial tutorial admin)
 
-- **Status:** naskah disetujui pemilik 24 Des 2026 17.30 WIB. Suara Laras 8:21 selesai, menunggu ACC. Rekaman dan render belum dibuat.
+- **Status:** naskah disetujui pemilik 24 Des 2026 17.30 WIB, suara Laras disetujui 17.52 WIB, rekaman 16 langkah selesai. Pratinjau menunggu persetujuan; render penuh sesudahnya.
+- **Kalimat yang diganti sesudah suara disetujui:** 31 ("lalu klik Tutup 2 PO", mengikuti nama tombolnya) dan 117 ("cari namanya di tiap bagian", karena kolom cari hanya mencari di bagian yang sedang dibuka).
+- **Data demo (jangan diubah):** Gamis Safira `3d73c512…` (3 pelanggan, 6 pcs, sudah di Selesai) dan Rok Nabila `974faf91…` (Belum Ready 1/2), merek Naura Daily; pelanggan Maya, Lina, Putri 08990000122471 sampai 473.
 - **Data:** `naskah/tutorial/A07-halaman-preorder.json` (117 kalimat, 16 langkah, 8:21 menurut suara).
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16. SOP: skill `buat-episode` §7b dan §9.
 - **Topik (putusan pemilik 24 Des 2026 17.21 WIB):** halaman PreOrder, bukan Keep. Pengaturan website menyusul nanti.
