@@ -168,8 +168,8 @@ module.exports = {
     await R.sorot(R.btn('Simpan Cek Transfer Otomatis'), { k: 71, w: 'mengubah', nama: 'Simpan Cek Transfer Otomatis', tepi: 2 });
   },
   s09: async (R) => {
-    await siap(R, { sembunyi: true, nonaktif: true, set: { ...KODE } }, PR); await R.segmen('09');
-    await R.sorot([rek('QRIS'), rek('BRI')], { k: 72, w: 'Rekening', w2: 'siap.', nama: 'rekening sudah siap', tepi: 0 });
+    await siap(R, { sembunyi: true, nonaktif: true, set: { ...KODE } }, PR); await (await R.el(rek('BRI'))).evaluate((e) => scrollTo(0, scrollY + e.getBoundingClientRect().top - 230)); await R.segmen('09');
+    await R.sorot(rek('BRI'), { k: 72, w: 'Rekening', w2: 'siap.', nama: 'rekening sudah siap', tepi: 0 });
     await R.klik(R.nav('Akun'), { k: 73, w: 'Akun,', nama: 'Akun', muat: 'Akun Saya' });
     await R.gulir(menu('Saldo Bank / Kas'), Y, { k: 73, w: 'lalu', ms: 700 });
     await R.klik(menu('Saldo Bank / Kas'), { k: 73, w: 'Bank', nama: 'Saldo Bank / Kas', muat: 'E-Wallet Lama' });
@@ -228,7 +228,7 @@ module.exports = {
     await R.klik(R.btn('Ya, Catat'), { k: 101, w: 'Ya,', nama: 'Ya, Catat', muat: 'Kas Keluar Rp 6.500 berhasil dicatat.' });
     await R.jeda(4500); await R.gulir(saldoTercatat, 300, { k: 102, w: 0, ms: 600 });
     await R.sorot(saldoTercatat, { k: 102, w: 'BRI', nama: 'Saldo Tercatat', tepi: 0 });
-    await R.sorot({ t: 'Penyesuaian (Kas Masuk / Kas Keluar)', naik: 'kartu' }, { k: 103, w: 'jangan', nama: 'bukan untuk biaya toko', tepi: 0 });
+    await R.sorot(R.btn('Kas Keluar'), { k: 103, w: 'jangan', nama: 'bukan untuk biaya toko', tepi: 0 });
     await R.buka(AKUN); await R.diam({ k: 104, w: 0.05, label: 'menu Akun' });
     await R.gulir(menu('Biaya Operasional'), Y, { k: 104, w: 'menu', ms: 500 });
     await R.klik(menu('Biaya Operasional'), { k: 104, w: 'Operasional,', nama: 'Biaya Operasional', muat: 'Daftar Biaya' });
