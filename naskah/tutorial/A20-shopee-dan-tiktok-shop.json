@@ -1,6 +1,6 @@
 {
   "id": "A20-shopee-dan-tiktok-shop",
-  "status": "draf",
+  "status": "disetujui",
   "seri": "admin",
   "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
   "label": "Tutorial admin · Episode 20",
@@ -158,1406 +158,1914 @@
     {
       "mulai": 0.6,
       "selesai": 6.47,
-      "teks": "Halo! Jualan di Shopee, TikTok Shop, dan website, stoknya masih dihitung manual?"
+      "teks": "Halo! Jualan di Shopee, TikTok Shop, dan website, stoknya masih dihitung manual?",
+      "narasiDari": "[cheerfully] Halo! Jualan di Shopee, TikTok Shop, dan website, stoknya masih dihitung manual? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/001.mp3"
     },
     {
       "mulai": 6.67,
       "selesai": 12.47,
-      "teks": "Laku di Shopee, lupa dikurangi di website. Akhirnya barang habis tetap terjual."
+      "teks": "Laku di Shopee, lupa dikurangi di website. Akhirnya barang habis tetap terjual.",
+      "narasiDari": "[cheerfully] Laku di Shopee, lupa dikurangi di website. Akhirnya barang habis tetap terjual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/002.mp3"
     },
     {
       "mulai": 12.67,
       "selesai": 16.88,
-      "teks": "Di Kelolify, ketiganya bisa memakai satu stok yang sama."
+      "teks": "Di Kelolify, ketiganya bisa memakai satu stok yang sama.",
+      "narasiDari": "[friendly] Di Kelolifai, ketiganya bisa memakai satu stok yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/003.mp3"
     },
     {
       "mulai": 17.08,
       "selesai": 21.71,
-      "teks": "Di video ini, akun Shopee dan TikTok Shop-nya sudah terhubung."
+      "teks": "Di video ini, akun Shopee dan TikTok Shop-nya sudah terhubung.",
+      "narasiDari": "[friendly] Di video ini, akun Shopee dan TikTok Shop-nya sudah terhubung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/004.mp3"
     },
     {
       "mulai": 21.91,
       "selesai": 25.57,
-      "teks": "Jadi kita langsung ke cara pakainya sehari-hari."
+      "teks": "Jadi kita langsung ke cara pakainya sehari-hari.",
+      "narasiDari": "[friendly] Jadi kita langsung ke cara pakainya sehari-hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/005.mp3"
     },
     {
       "mulai": 25.77,
       "selesai": 29.36,
       "teks": "Pertama, tautkan dulu produknya di Edit Produk.",
-      "sorot": "Edit"
+      "sorot": "Edit",
+      "narasiDari": "[warmly] Pertama, tautkan dulu produknya di Edit Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/006.mp3"
     },
     {
       "mulai": 29.56,
       "selesai": 34.05,
       "teks": "Setelah itu, pesanan yang masuk diurus di Kasir Marketplace.",
-      "sorot": "Kasir Marketplace"
+      "sorot": "Kasir Marketplace",
+      "narasiDari": "[friendly] Setelah itu, pesanan yang masuk diurus di Kasir Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/007.mp3"
     },
     {
       "mulai": 34.25,
       "selesai": 37.98,
       "teks": "Buka menu Produk, cari barangnya, lalu klik Edit.",
-      "sorot": "Produk"
+      "sorot": "Produk",
+      "narasiDari": "[cheerfully] Buka menu Produk, cari barangnya, lalu klik Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/008.mp3"
     },
     {
       "mulai": 38.18,
       "selesai": 42.05,
-      "teks": "Contohnya Gamis Aruna, dengan warna Black dan Navy."
+      "teks": "Contohnya Gamis Aruna, dengan warna Black dan Navy.",
+      "narasiDari": "[friendly] Contohnya Gamis Aruna, dengan warna Black dan Navy. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/009.mp3"
     },
     {
       "mulai": 42.25,
       "selesai": 47.15,
       "teks": "Geser barisan tab di atas sampai kelihatan Shopee dan TikTok Shop.",
-      "sorot": "Shopee"
+      "sorot": "Shopee",
+      "narasiDari": "[friendly] Geser barisan tab di atas sampai kelihatan Shopee dan TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/010.mp3"
     },
     {
       "mulai": 47.35,
       "selesai": 51.29,
-      "teks": "Dua tab ini hanya ada di produk yang sudah disimpan."
+      "teks": "Dua tab ini hanya ada di produk yang sudah disimpan.",
+      "narasiDari": "[friendly] Dua tab ini hanya ada di produk yang sudah disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/011.mp3"
     },
     {
       "mulai": 51.49,
       "selesai": 56.46,
-      "teks": "Kalau tabnya tidak muncul, cek izin marketplace di akun admin Anda."
+      "teks": "Kalau tabnya tidak muncul, cek izin marketplace di akun admin Anda.",
+      "narasiDari": "[friendly] Kalau tabnya tidak muncul, cek izin marketplace di akun admin Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/012.mp3"
     },
     {
       "mulai": 56.66,
       "selesai": 61.63,
-      "teks": "Yang bisa ditautkan hanya produk ready stock. Produk PO belum bisa."
+      "teks": "Yang bisa ditautkan hanya produk ready stock. Produk PO belum bisa.",
+      "narasiDari": "[friendly] Yang bisa ditautkan hanya produk redi stok. Produk p.o. belum bisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/013.mp3"
     },
     {
       "mulai": 61.83,
       "selesai": 67.08,
       "teks": "Klik Shopee. Kalau tokonya lebih dari satu, pilih dulu Toko Shopee-nya.",
-      "sorot": "Shopee"
+      "sorot": "Shopee",
+      "narasiDari": "[friendly] Klik Shopee. Kalau tokonya lebih dari satu, pilih dulu Toko Shopee-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/014.mp3"
     },
     {
       "mulai": 67.28,
       "selesai": 71.7,
-      "teks": "Kasus pertama: gamis ini sudah lebih dulu dijual di Shopee."
+      "teks": "Kasus pertama: gamis ini sudah lebih dulu dijual di Shopee.",
+      "narasiDari": "[cheerfully] Kasus pertama: gamis ini sudah lebih dulu dijual di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/015.mp3"
     },
     {
       "mulai": 71.9,
       "selesai": 76.11,
       "teks": "Klik Tambah produk Shopee, lalu ketik nama atau SKU-nya.",
-      "sorot": "Tambah produk Shopee"
+      "sorot": "Tambah produk Shopee",
+      "narasiDari": "[friendly] Klik Tambah produk Shopee, lalu ketik nama atau s.k.u.-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/016.mp3"
     },
     {
       "mulai": 76.31,
       "selesai": 79.56,
       "teks": "Kalau produknya sudah muncul, klik Tambah.",
-      "sorot": "Tambah"
+      "sorot": "Tambah",
+      "narasiDari": "[friendly] Kalau produknya sudah muncul, klik Tambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/017.mp3"
     },
     {
       "mulai": 79.76,
       "selesai": 84.66,
       "teks": "Di bawahnya ada Varian website. Tiap varian punya pilihan sendiri.",
-      "sorot": "Varian website"
+      "sorot": "Varian website",
+      "narasiDari": "[friendly] Di bawahnya ada Varian website. Tiap varian punya pilihan sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/018.mp3"
     },
     {
       "mulai": 84.86,
       "selesai": 88.87,
       "teks": "Kalau SKU-nya sama, klik Cocokkan otomatis lewat SKU.",
-      "sorot": "Cocokkan otomatis lewat SKU"
+      "sorot": "Cocokkan otomatis lewat SKU",
+      "narasiDari": "[friendly] Kalau s.k.u.-nya sama, klik Cocokkan otomatis lewat s.k.u. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/019.mp3"
     },
     {
       "mulai": 89.07,
       "selesai": 93.21,
       "teks": "Black dan Navy langsung terisi, dengan tanda Cocok SKU.",
-      "sorot": "Cocok SKU"
+      "sorot": "Cocok SKU",
+      "narasiDari": "[friendly] Black dan Navy langsung terisi, dengan tanda Cocok s.k.u. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/020.mp3"
     },
     {
       "mulai": 93.41,
       "selesai": 97.97,
-      "teks": "Kalau SKU-nya beda, pilih sendiri variasi Shopee yang sesuai."
+      "teks": "Kalau SKU-nya beda, pilih sendiri variasi Shopee yang sesuai.",
+      "narasiDari": "[friendly] Kalau s.k.u.-nya beda, pilih sendiri variasi Shopee yang sesuai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/021.mp3"
     },
     {
       "mulai": 98.17,
       "selesai": 100.52,
       "teks": "Tandanya jadi Dipilih manual.",
-      "sorot": "Dipilih manual"
+      "sorot": "Dipilih manual",
+      "narasiDari": "[friendly] Tandanya jadi Dipilih manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/022.mp3"
     },
     {
       "mulai": 100.72,
       "selesai": 105.97,
       "teks": "Dipakai varian lain artinya variasi itu sudah ditautkan ke varian lain.",
-      "sorot": "Dipakai varian lain"
+      "sorot": "Dipakai varian lain",
+      "narasiDari": "[friendly] Dipakai varian lain artinya variasi itu sudah ditautkan ke varian lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/023.mp3"
     },
     {
       "mulai": 106.17,
       "selesai": 111.21,
-      "teks": "Jangan sampai tertukar, karena stok dan pesanannya ikut pilihan ini."
+      "teks": "Jangan sampai tertukar, karena stok dan pesanannya ikut pilihan ini.",
+      "narasiDari": "[warmly] Jangan sampai tertukar, karena stok dan pesanannya ikut pilihan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/024.mp3"
     },
     {
       "mulai": 111.41,
       "selesai": 116.93,
       "teks": "Klik Simpan tautan. Sebelum tersimpan, ada perubahan stok yang perlu dicek.",
-      "sorot": "Simpan tautan"
+      "sorot": "Simpan tautan",
+      "narasiDari": "[friendly] Klik Simpan tautan. Sebelum tersimpan, ada perubahan stok yang perlu dicek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/025.mp3"
     },
     {
       "mulai": 117.13,
       "selesai": 121.62,
-      "teks": "Misalnya, stok Shopee tadinya 5, nanti ikut website jadi 12."
+      "teks": "Misalnya, stok Shopee tadinya 5, nanti ikut website jadi 12.",
+      "narasiDari": "[friendly] Misalnya, stok Shopee tadinya lima, nanti ikut website jadi dua belas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/026.mp3"
     },
     {
       "mulai": 121.82,
       "selesai": 125.2,
       "teks": "Kalau angkanya sudah benar, klik Ya, simpan.",
-      "sorot": "Ya, simpan"
+      "sorot": "Ya, simpan",
+      "narasiDari": "[friendly] Kalau angkanya sudah benar, klik Ya, simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/027.mp3"
     },
     {
       "mulai": 125.4,
       "selesai": 130.3,
-      "teks": "Setelah ini, stok di website berubah, stok di Shopee ikut dikirim."
+      "teks": "Setelah ini, stok di website berubah, stok di Shopee ikut dikirim.",
+      "narasiDari": "[friendly] Setelah ini, stok di website berubah, stok di Shopee ikut dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/028.mp3"
     },
     {
       "mulai": 130.5,
       "selesai": 135.19,
       "teks": "Mau SKU-nya disamakan sekalian? Geser ke Samakan SKU di Shopee.",
-      "sorot": "Samakan SKU di Shopee"
+      "sorot": "Samakan SKU di Shopee",
+      "narasiDari": "[cheerfully] Mau s.k.u.-nya disamakan sekalian? Geser ke Samakan s.k.u. di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/029.mp3"
     },
     {
       "mulai": 135.39,
       "selesai": 140.43,
       "teks": "Klik Lihat SKU yang berbeda, centang yang mau diganti, lalu samakan.",
-      "sorot": "Lihat SKU yang berbeda"
+      "sorot": "Lihat SKU yang berbeda",
+      "narasiDari": "[friendly] Klik Lihat s.k.u. yang berbeda, centang yang mau diganti, lalu samakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/030.mp3"
     },
     {
       "mulai": 140.63,
       "selesai": 145.12,
-      "teks": "Gamis yang sama dijual di dua etalase Shopee? Itu juga bisa."
+      "teks": "Gamis yang sama dijual di dua etalase Shopee? Itu juga bisa.",
+      "narasiDari": "[friendly] Gamis yang sama dijual di dua étalase Shopee? Itu juga bisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/031.mp3"
     },
     {
       "mulai": 145.32,
       "selesai": 150.36,
       "teks": "Tambahkan produk Shopee kedua, lalu klik Tautkan produk Shopee lain.",
-      "sorot": "Tautkan produk Shopee lain"
+      "sorot": "Tautkan produk Shopee lain",
+      "narasiDari": "[friendly] Tambahkan produk Shopee kedua, lalu klik Tautkan produk Shopee lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/032.mp3"
     },
     {
       "mulai": 150.56,
       "selesai": 155.94,
-      "teks": "Keduanya memakai satu stok, jadi hati-hati kalau stoknya tinggal sedikit."
+      "teks": "Keduanya memakai satu stok, jadi hati-hati kalau stoknya tinggal sedikit.",
+      "narasiDari": "[warmly] Keduanya memakai satu stok, jadi hati-hati kalau stoknya tinggal sedikit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/033.mp3"
     },
     {
       "mulai": 156.14,
       "selesai": 160.97,
       "teks": "Ingin tahu stok terakhir yang dikirim? Klik Riwayat di variannya.",
-      "sorot": "Riwayat"
+      "sorot": "Riwayat",
+      "narasiDari": "[friendly] Ingin tahu stok terakhir yang dikirim? Klik Riwayat di variannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/034.mp3"
     },
     {
       "mulai": 161.17,
       "selesai": 165.66,
       "teks": "Kalau ada yang berubah di Shopee, klik Segarkan dari Shopee.",
-      "sorot": "Segarkan dari Shopee"
+      "sorot": "Segarkan dari Shopee",
+      "narasiDari": "[friendly] Kalau ada yang berubah di Shopee, klik Segarkan dari Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/035.mp3"
     },
     {
       "mulai": 165.86,
       "selesai": 170.76,
-      "teks": "Kasus berikutnya: Anda ikut flash sale, dan stoknya diatur khusus."
+      "teks": "Kasus berikutnya: Anda ikut flash sale, dan stoknya diatur khusus.",
+      "narasiDari": "[cheerfully] Kasus berikutnya: Anda ikut flash sale, dan stoknya diatur khusus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/036.mp3"
     },
     {
       "mulai": 170.96,
       "selesai": 176.21,
       "teks": "Klik Jeda Sinkron stok produk ini, pilih alasannya, lalu Jeda sekarang.",
-      "sorot": "Jeda Sinkron stok produk ini"
+      "sorot": "Jeda Sinkron stok produk ini",
+      "narasiDari": "[friendly] Klik Jeda Sinkron stok produk ini, pilih alasannya, lalu Jeda sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/037.mp3"
     },
     {
       "mulai": 176.41,
       "selesai": 180.35,
-      "teks": "Selama dijeda, stok website tidak dikirim ke Shopee."
+      "teks": "Selama dijeda, stok website tidak dikirim ke Shopee.",
+      "narasiDari": "[friendly] Selama dijeda, stok website tidak dikirim ke Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/038.mp3"
     },
     {
       "mulai": 180.55,
       "selesai": 184.62,
       "teks": "Flash sale sudah selesai? Klik Lanjutkan Sinkron stok.",
-      "sorot": "Lanjutkan Sinkron stok"
+      "sorot": "Lanjutkan Sinkron stok",
+      "narasiDari": "[friendly] Flash sale sudah selesai? Klik Lanjutkan Sinkron stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/039.mp3"
     },
     {
       "mulai": 184.82,
       "selesai": 188.83,
       "teks": "Cek angka yang akan dikirim, lalu klik Ya, lanjutkan.",
-      "sorot": "Ya, lanjutkan"
+      "sorot": "Ya, lanjutkan",
+      "narasiDari": "[friendly] Cek angka yang akan dikirim, lalu klik Ya, lanjutkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/040.mp3"
     },
     {
       "mulai": 189.03,
       "selesai": 193.17,
       "teks": "Kalau sudah tidak dijual di Shopee, pakai Lepas tautan.",
-      "sorot": "Lepas tautan"
+      "sorot": "Lepas tautan",
+      "narasiDari": "[friendly] Kalau sudah tidak dijual di Shopee, pakai Lepas tautan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/041.mp3"
     },
     {
       "mulai": 193.37,
       "selesai": 196.96,
       "teks": "Masih di tab Shopee, ada kartu Kategori Shopee.",
-      "sorot": "Kategori Shopee"
+      "sorot": "Kategori Shopee",
+      "narasiDari": "[cheerfully] Masih di tab Shopee, ada kartu Kategori Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/042.mp3"
     },
     {
       "mulai": 197.16,
       "selesai": 201.17,
-      "teks": "Biasanya sudah terisi, mengikuti kategori di website."
+      "teks": "Biasanya sudah terisi, mengikuti kategori di website.",
+      "narasiDari": "[friendly] Biasanya sudah terisi, mengikuti kategori di website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/043.mp3"
     },
     {
       "mulai": 201.37,
       "selesai": 206.48,
       "teks": "Kalau kurang pas, klik Ubah, lalu pilih dari saran atau cari sendiri.",
-      "sorot": "Ubah"
+      "sorot": "Ubah",
+      "narasiDari": "[friendly] Kalau kurang pas, klik Ubah, lalu pilih dari saran atau cari sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/044.mp3"
     },
     {
       "mulai": 206.68,
       "selesai": 211.65,
-      "teks": "Pilihan itu hanya untuk produk ini, produk lain tidak ikut berubah."
+      "teks": "Pilihan itu hanya untuk produk ini, produk lain tidak ikut berubah.",
+      "narasiDari": "[friendly] Pilihan itu hanya untuk produk ini, produk lain tidak ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/045.mp3"
     },
     {
       "mulai": 211.85,
       "selesai": 216.41,
       "teks": "Mau kembali seperti semula? Klik Pakai kategori website lagi.",
-      "sorot": "Pakai kategori website lagi"
+      "sorot": "Pakai kategori website lagi",
+      "narasiDari": "[friendly] Mau kembali seperti semula? Klik Pakai kategori website lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/046.mp3"
     },
     {
       "mulai": 216.61,
       "selesai": 221.1,
       "teks": "Berikutnya, Panduan Ukuran. Ada kategori yang mewajibkannya.",
-      "sorot": "Panduan Ukuran"
+      "sorot": "Panduan Ukuran",
+      "narasiDari": "[friendly] Berikutnya, Panduan Ukuran. Ada kategori yang mewajibkannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/047.mp3"
     },
     {
       "mulai": 221.3,
       "selesai": 225.93,
       "teks": "Klik Unggah Panduan Ukuran, pilih gambarnya, lalu klik Simpan.",
-      "sorot": "Unggah Panduan Ukuran"
+      "sorot": "Unggah Panduan Ukuran",
+      "narasiDari": "[friendly] Klik Unggah Panduan Ukuran, pilih gambarnya, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/048.mp3"
     },
     {
       "mulai": 226.13,
       "selesai": 230.27,
-      "teks": "Gambar ini juga dipakai di halaman produk website Anda."
+      "teks": "Gambar ini juga dipakai di halaman produk website Anda.",
+      "narasiDari": "[friendly] Gambar ini juga dipakai di halaman produk website Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/049.mp3"
     },
     {
       "mulai": 230.47,
       "selesai": 234.75,
-      "teks": "Dua kartu ini dipakai waktu produk baru dibuat di Shopee."
+      "teks": "Dua kartu ini dipakai waktu produk baru dibuat di Shopee.",
+      "narasiDari": "[friendly] Dua kartu ini dipakai waktu produk baru dibuat di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/050.mp3"
     },
     {
       "mulai": 234.95,
       "selesai": 238.96,
-      "teks": "Kasus kedua: barangnya baru, dan belum ada di Shopee."
+      "teks": "Kasus kedua: barangnya baru, dan belum ada di Shopee.",
+      "narasiDari": "[cheerfully] Kasus kedua: barangnya baru, dan belum ada di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/051.mp3"
     },
     {
       "mulai": 239.16,
       "selesai": 243.44,
       "teks": "Tidak perlu mengetik ulang di sana. Pakai Buat di Shopee.",
-      "sorot": "Buat di Shopee"
+      "sorot": "Buat di Shopee",
+      "narasiDari": "[friendly] Tidak perlu mengetik ulang di sana. Pakai Buat di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/052.mp3"
     },
     {
       "mulai": 243.64,
       "selesai": 248.2,
       "teks": "Klik Periksa Kesiapan. Kelolify mengecek data produknya dulu.",
-      "sorot": "Periksa Kesiapan"
+      "sorot": "Periksa Kesiapan",
+      "narasiDari": "[friendly] Klik Periksa Kesiapan. Kelolifai mengecek data produknya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/053.mp3"
     },
     {
       "mulai": 248.4,
       "selesai": 252.75,
       "teks": "Kalau ada yang kurang, muncul Belum bisa dibuat di Shopee.",
-      "sorot": "Belum bisa dibuat di Shopee"
+      "sorot": "Belum bisa dibuat di Shopee",
+      "narasiDari": "[friendly] Kalau ada yang kurang, muncul Belum bisa dibuat di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/054.mp3"
     },
     {
       "mulai": 252.95,
       "selesai": 257.78,
-      "teks": "Lengkapi yang disebut di situ, misalnya SKU, berat, atau fotonya."
+      "teks": "Lengkapi yang disebut di situ, misalnya SKU, berat, atau fotonya.",
+      "narasiDari": "[friendly] Lengkapi yang disebut di situ, misalnya s.k.u., berat, atau fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/055.mp3"
     },
     {
       "mulai": 257.98,
       "selesai": 262.67,
       "teks": "Kalau sudah lengkap, ada Pratinjau. Baca pelan-pelan dari atas.",
-      "sorot": "Pratinjau"
+      "sorot": "Pratinjau",
+      "narasiDari": "[friendly] Kalau sudah lengkap, ada Pratinjau. Baca pelan-pelan dari atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/056.mp3"
     },
     {
       "mulai": 262.87,
       "selesai": 267.91,
-      "teks": "Cek kategori, harga di Shopee, berat, jasa kirim, foto, dan stoknya."
+      "teks": "Cek kategori, harga di Shopee, berat, jasa kirim, foto, dan stoknya.",
+      "narasiDari": "[friendly] Cek kategori, harga di Shopee, berat, jasa kirim, foto, dan stoknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/057.mp3"
     },
     {
       "mulai": 268.11,
       "selesai": 273.63,
-      "teks": "Harga di Shopee bisa berbeda, karena ada tambahan markup dari setelan toko."
+      "teks": "Harga di Shopee bisa berbeda, karena ada tambahan markup dari setelan toko.",
+      "narasiDari": "[friendly] Harga di Shopee bisa berbeda, karena ada tambahan mark-ap dari setelan toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/058.mp3"
     },
     {
       "mulai": 273.83,
       "selesai": 277.97,
-      "teks": "Produk baru disembunyikan dulu, supaya sempat Anda cek."
+      "teks": "Produk baru disembunyikan dulu, supaya sempat Anda cek.",
+      "narasiDari": "[friendly] Produk baru disembunyikan dulu, supaya sempat Anda cek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/059.mp3"
     },
     {
       "mulai": 278.17,
       "selesai": 282.86,
       "teks": "Mau langsung dijual? Centang Langsung tampilkan sesudah dibuat.",
-      "sorot": "Langsung tampilkan sesudah dibuat"
+      "sorot": "Langsung tampilkan sesudah dibuat",
+      "narasiDari": "[warmly] Mau langsung dijual? Centang Langsung tampilkan sesudah dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/060.mp3"
     },
     {
       "mulai": 283.06,
       "selesai": 287.75,
       "teks": "Setelah yakin, klik Buat di Shopee, lalu tunggu sampai selesai.",
-      "sorot": "Buat di Shopee"
+      "sorot": "Buat di Shopee",
+      "narasiDari": "[friendly] Setelah yakin, klik Buat di Shopee, lalu tunggu sampai selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/061.mp3"
     },
     {
       "mulai": 287.95,
       "selesai": 293.13,
       "teks": "Kalau Izin per langkah dipakai, klik Izinkan & Jalankan di tiap tahap.",
-      "sorot": "Izin per langkah"
+      "sorot": "Izin per langkah",
+      "narasiDari": "[friendly] Kalau Izin per langkah dipakai, klik Izinkan dan Jalankan di tiap tahap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/062.mp3"
     },
     {
       "mulai": 293.33,
       "selesai": 298.65,
-      "teks": "Setelah selesai, variannya otomatis tertaut. Tidak perlu ditautkan lagi."
+      "teks": "Setelah selesai, variannya otomatis tertaut. Tidak perlu ditautkan lagi.",
+      "narasiDari": "[friendly] Setelah selesai, variannya otomatis tertaut. Tidak perlu ditautkan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/063.mp3"
     },
     {
       "mulai": 298.85,
       "selesai": 302.79,
       "teks": "Klik Lihat produk di Shopee untuk mengecek hasilnya.",
-      "sorot": "Lihat produk di Shopee"
+      "sorot": "Lihat produk di Shopee",
+      "narasiDari": "[friendly] Klik Lihat produk di Shopee untuk mengecek hasilnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/064.mp3"
     },
     {
       "mulai": 302.99,
       "selesai": 307.96,
       "teks": "Sekarang tab TikTok Shop. Caranya mirip, tapi ada beberapa bedanya.",
-      "sorot": "TikTok Shop"
+      "sorot": "TikTok Shop",
+      "narasiDari": "[cheerfully] Sekarang tab TikTok Shop. Caranya mirip, tapi ada beberapa bedanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/065.mp3"
     },
     {
       "mulai": 308.16,
       "selesai": 312.65,
       "teks": "Untuk barang yang sudah ada, klik Tambah produk TikTok Shop.",
-      "sorot": "Tambah produk TikTok Shop"
+      "sorot": "Tambah produk TikTok Shop",
+      "narasiDari": "[friendly] Untuk barang yang sudah ada, klik Tambah produk TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/066.mp3"
     },
     {
       "mulai": 312.85,
       "selesai": 317.75,
       "teks": "Klik Cocokkan otomatis. Di sini, nama varian juga ikut dicocokkan.",
-      "sorot": "Cocokkan otomatis"
+      "sorot": "Cocokkan otomatis",
+      "narasiDari": "[friendly] Klik Cocokkan otomatis. Di sini, nama varian juga ikut dicocokkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/067.mp3"
     },
     {
       "mulai": 317.95,
       "selesai": 322.92,
       "teks": "Yang diisi dari nama varian, periksa dulu, lalu klik Simpan tautan.",
-      "sorot": "Simpan tautan"
+      "sorot": "Simpan tautan",
+      "narasiDari": "[friendly] Yang diisi dari nama varian, periksa dulu, lalu klik Simpan tautan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/068.mp3"
     },
     {
       "mulai": 323.12,
       "selesai": 327.54,
-      "teks": "Jeda di TikTok Shop juga berbeda, jadi perhatikan yang ini."
+      "teks": "Jeda di TikTok Shop juga berbeda, jadi perhatikan yang ini.",
+      "narasiDari": "[warmly] Jeda di TikTok Shop juga berbeda, jadi perhatikan yang ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/069.mp3"
     },
     {
       "mulai": 327.74,
       "selesai": 332.43,
-      "teks": "Selama dijeda, pesanan produk itu tidak memotong stok otomatis."
+      "teks": "Selama dijeda, pesanan produk itu tidak memotong stok otomatis.",
+      "narasiDari": "[friendly] Selama dijeda, pesanan produk itu tidak memotong stok otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/070.mp3"
     },
     {
       "mulai": 332.63,
       "selesai": 336.84,
-      "teks": "Pesanannya harus Anda scan sendiri di Kasir Marketplace."
+      "teks": "Pesanannya harus Anda scan sendiri di Kasir Marketplace.",
+      "narasiDari": "[friendly] Pesanannya harus Anda scan sendiri di Kasir Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/071.mp3"
     },
     {
       "mulai": 337.04,
       "selesai": 342.01,
-      "teks": "Kalau SKU-nya disamakan, TikTok Shop akan meninjau ulang produknya."
+      "teks": "Kalau SKU-nya disamakan, TikTok Shop akan meninjau ulang produknya.",
+      "narasiDari": "[friendly] Kalau s.k.u.-nya disamakan, TikTok Shop akan meninjau ulang produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/072.mp3"
     },
     {
       "mulai": 342.21,
       "selesai": 346.22,
-      "teks": "Jadi jangan lakukan itu waktu produknya sedang ramai."
+      "teks": "Jadi jangan lakukan itu waktu produknya sedang ramai.",
+      "narasiDari": "[friendly] Jadi jangan lakukan itu waktu produknya sedang ramai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/073.mp3"
     },
     {
       "mulai": 346.42,
       "selesai": 351.05,
       "teks": "Untuk barang baru, pilih kategorinya, lalu isi Panduan ukuran.",
-      "sorot": "Panduan ukuran"
+      "sorot": "Panduan ukuran",
+      "narasiDari": "[cheerfully] Untuk barang baru, pilih kategorinya, lalu isi Panduan ukuran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/074.mp3"
     },
     {
       "mulai": 351.25,
       "selesai": 356.01,
-      "teks": "Cek juga judulnya. Kalau terlalu pendek, TikTok Shop menolaknya."
+      "teks": "Cek juga judulnya. Kalau terlalu pendek, TikTok Shop menolaknya.",
+      "narasiDari": "[friendly] Cek juga judulnya. Kalau terlalu pendek, TikTok Shop menolaknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/075.mp3"
     },
     {
       "mulai": 356.21,
       "selesai": 360.28,
       "teks": "Pilih Barang impor, Ya atau Tidak, sesuai barang Anda.",
-      "sorot": "Barang impor"
+      "sorot": "Barang impor",
+      "narasiDari": "[friendly] Pilih Barang impor, Ya atau Tidak, sesuai barang Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/076.mp3"
     },
     {
       "mulai": 360.48,
       "selesai": 365.04,
       "teks": "Baca Pratinjau-nya. Kalau ada yang diubah, klik Periksa lagi.",
-      "sorot": "Pratinjau"
+      "sorot": "Pratinjau",
+      "narasiDari": "[friendly] Baca Pratinjau-nya. Kalau ada yang diubah, klik Periksa lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/077.mp3"
     },
     {
       "mulai": 365.24,
       "selesai": 368.62,
       "teks": "Kalau sudah benar, klik Buat di TikTok Shop.",
-      "sorot": "Buat di TikTok Shop"
+      "sorot": "Buat di TikTok Shop",
+      "narasiDari": "[warmly] Kalau sudah benar, klik Buat di TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/078.mp3"
     },
     {
       "mulai": 368.82,
       "selesai": 373.93,
-      "teks": "Produknya ditinjau TikTok Shop dulu, jadi belum langsung bisa dibeli."
+      "teks": "Produknya ditinjau TikTok Shop dulu, jadi belum langsung bisa dibeli.",
+      "narasiDari": "[friendly] Produknya ditinjau TikTok Shop dulu, jadi belum langsung bisa dibeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/079.mp3"
     },
     {
       "mulai": 374.13,
       "selesai": 377.31,
       "teks": "Hasilnya bisa dicek lewat Periksa status.",
-      "sorot": "Periksa status"
+      "sorot": "Periksa status",
+      "narasiDari": "[friendly] Hasilnya bisa dicek lewat Periksa status. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/080.mp3"
     },
     {
       "mulai": 377.51,
       "selesai": 383.38,
       "teks": "Kalau berhenti di tengah jalan, klik Lanjutkan. Produknya tidak dibuat dua kali.",
-      "sorot": "Lanjutkan"
+      "sorot": "Lanjutkan",
+      "narasiDari": "[friendly] Kalau berhenti di tengah jalan, klik Lanjutkan. Produknya tidak dibuat dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/081.mp3"
     },
     {
       "mulai": 383.58,
       "selesai": 387.45,
-      "teks": "Hati-hati kalau mengubah produk yang sudah tertaut."
+      "teks": "Hati-hati kalau mengubah produk yang sudah tertaut.",
+      "narasiDari": "[cheerfully] Hati-hati kalau mengubah produk yang sudah tertaut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/082.mp3"
     },
     {
       "mulai": 387.65,
       "selesai": 392.97,
-      "teks": "Varian yang dihapus atau dinonaktifkan, stoknya di marketplace jadi nol."
+      "teks": "Varian yang dihapus atau dinonaktifkan, stoknya di marketplace jadi nol.",
+      "narasiDari": "[friendly] Varian yang dihapus atau dinonaktifkan, stoknya di marketplace jadi nol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/083.mp3"
     },
     {
       "mulai": 393.17,
       "selesai": 398.0,
-      "teks": "Kalau SKU website diganti, SKU di marketplace tidak ikut berubah."
+      "teks": "Kalau SKU website diganti, SKU di marketplace tidak ikut berubah.",
+      "narasiDari": "[friendly] Kalau s.k.u. website diganti, s.k.u. di marketplace tidak ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/084.mp3"
     },
     {
       "mulai": 398.2,
       "selesai": 404.34,
-      "teks": "Harga juga begitu. Kalau harga di website berubah, sesuaikan sendiri di marketplace."
+      "teks": "Harga juga begitu. Kalau harga di website berubah, sesuaikan sendiri di marketplace.",
+      "narasiDari": "[friendly] Harga juga begitu. Kalau harga di website berubah, sesuaikan sendiri di marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/085.mp3"
     },
     {
       "mulai": 404.54,
       "selesai": 408.96,
-      "teks": "Sebelum disimpan, baca dulu peringatan yang muncul di form."
+      "teks": "Sebelum disimpan, baca dulu peringatan yang muncul di form.",
+      "narasiDari": "[friendly] Sebelum disimpan, baca dulu peringatan yang muncul di form. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/086.mp3"
     },
     {
       "mulai": 409.16,
       "selesai": 413.44,
       "teks": "Sekarang kembali ke daftar Produk, lalu buka Ready Stock.",
-      "sorot": "Produk"
+      "sorot": "Produk",
+      "narasiDari": "[cheerfully] Sekarang kembali ke daftar Produk, lalu buka Redi Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/087.mp3"
     },
     {
       "mulai": 413.64,
       "selesai": 418.33,
-      "teks": "Produk yang sudah ditautkan punya logo Shopee atau TikTok Shop."
+      "teks": "Produk yang sudah ditautkan punya logo Shopee atau TikTok Shop.",
+      "narasiDari": "[friendly] Produk yang sudah ditautkan punya logo Shopee atau TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/088.mp3"
     },
     {
       "mulai": 418.53,
       "selesai": 422.95,
-      "teks": "Kalau logonya tidak ada, berarti produknya belum ditautkan."
+      "teks": "Kalau logonya tidak ada, berarti produknya belum ditautkan.",
+      "narasiDari": "[friendly] Kalau logonya tidak ada, berarti produknya belum ditautkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/089.mp3"
     },
     {
       "mulai": 423.15,
       "selesai": 426.67,
-      "teks": "Di sebelah logo ada statusnya. Artinya begini."
+      "teks": "Di sebelah logo ada statusnya. Artinya begini.",
+      "narasiDari": "[friendly] Di sebelah logo ada statusnya. Artinya begini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/090.mp3"
     },
     {
       "mulai": 426.87,
       "selesai": 431.5,
       "teks": "Tertaut semua artinya semua varian yang aktif sudah ditautkan.",
-      "sorot": "Tertaut semua"
+      "sorot": "Tertaut semua",
+      "narasiDari": "[friendly] Tertaut semua artinya semua varian yang aktif sudah ditautkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/091.mp3"
     },
     {
       "mulai": 431.7,
       "selesai": 435.84,
       "teks": "Sebagian artinya masih ada varian yang belum ditautkan.",
-      "sorot": "Sebagian"
+      "sorot": "Sebagian",
+      "narasiDari": "[friendly] Sebagian artinya masih ada varian yang belum ditautkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/092.mp3"
     },
     {
       "mulai": 436.04,
       "selesai": 441.22,
       "teks": "Dijeda, warnanya kuning, artinya kiriman stoknya sedang Anda hentikan.",
-      "sorot": "Dijeda"
+      "sorot": "Dijeda",
+      "narasiDari": "[friendly] Dijeda, warnanya kuning, artinya kiriman stoknya sedang Anda hentikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/093.mp3"
     },
     {
       "mulai": 441.42,
       "selesai": 446.53,
       "teks": "Bermasalah, warnanya merah, artinya ada tautan yang perlu diperbaiki.",
-      "sorot": "Bermasalah"
+      "sorot": "Bermasalah",
+      "narasiDari": "[friendly] Bermasalah, warnanya merah, artinya ada tautan yang perlu diperbaiki. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/094.mp3"
     },
     {
       "mulai": 446.73,
       "selesai": 451.42,
-      "teks": "Misalnya variannya sudah dihapus, atau SKU-nya tidak sama lagi."
+      "teks": "Misalnya variannya sudah dihapus, atau SKU-nya tidak sama lagi.",
+      "narasiDari": "[friendly] Misalnya variannya sudah dihapus, atau s.k.u.-nya tidak sama lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/095.mp3"
     },
     {
       "mulai": 451.62,
       "selesai": 456.59,
-      "teks": "Klik logo Shopee-nya untuk langsung masuk ke tab Shopee produk itu."
+      "teks": "Klik logo Shopee-nya untuk langsung masuk ke tab Shopee produk itu.",
+      "narasiDari": "[warmly] Klik logo Shopee-nya untuk langsung masuk ke tab Shopee produk itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/096.mp3"
     },
     {
       "mulai": 456.79,
       "selesai": 461.35,
-      "teks": "Di atas daftar juga ada logo, gunanya untuk menyaring produk."
+      "teks": "Di atas daftar juga ada logo, gunanya untuk menyaring produk.",
+      "narasiDari": "[friendly] Di atas daftar juga ada logo, gunanya untuk menyaring produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/097.mp3"
     },
     {
       "mulai": 461.55,
       "selesai": 464.87,
       "teks": "Klik logo Shopee, lalu pilih Belum tertaut.",
-      "sorot": "Belum tertaut"
+      "sorot": "Belum tertaut",
+      "narasiDari": "[friendly] Klik logo Shopee, lalu pilih Belum tertaut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/098.mp3"
     },
     {
       "mulai": 465.07,
       "selesai": 469.28,
-      "teks": "Yang tampil hanya produk yang belum ditautkan ke Shopee."
+      "teks": "Yang tampil hanya produk yang belum ditautkan ke Shopee.",
+      "narasiDari": "[friendly] Yang tampil hanya produk yang belum ditautkan ke Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/099.mp3"
     },
     {
       "mulai": 469.48,
       "selesai": 473.9,
       "teks": "Pilih Bermasalah untuk melihat semua yang perlu diperbaiki.",
-      "sorot": "Bermasalah"
+      "sorot": "Bermasalah",
+      "narasiDari": "[friendly] Pilih Bermasalah untuk melihat semua yang perlu diperbaiki. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/100.mp3"
     },
     {
       "mulai": 474.1,
       "selesai": 478.24,
-      "teks": "Produknya sudah tertaut. Sekarang kita urus pesanannya."
+      "teks": "Produknya sudah tertaut. Sekarang kita urus pesanannya.",
+      "narasiDari": "[cheerfully] Produknya sudah tertaut. Sekarang kita urus pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/101.mp3"
     },
     {
       "mulai": 478.44,
       "selesai": 483.69,
       "teks": "Klik Akun, geser ke Penjualan & Pembelian, lalu klik Kasir Marketplace.",
-      "sorot": "Akun"
+      "sorot": "Akun",
+      "narasiDari": "[friendly] Klik Akun, geser ke Penjualan dan Pembelian, lalu klik Kasir Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/102.mp3"
     },
     {
       "mulai": 483.89,
       "selesai": 487.48,
-      "teks": "Di atas ada delapan tab. Kita kenalan sebentar."
+      "teks": "Di atas ada delapan tab. Kita kenalan sebentar.",
+      "narasiDari": "[friendly] Di atas ada delapan tab. Kita kenalan sebentar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/103.mp3"
     },
     {
       "mulai": 487.68,
       "selesai": 492.31,
       "teks": "Scan Pesanan untuk mencatat pesanan yang belum masuk otomatis.",
-      "sorot": "Scan Pesanan"
+      "sorot": "Scan Pesanan",
+      "narasiDari": "[friendly] Scan Pesanan untuk mencatat pesanan yang belum masuk otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/104.mp3"
     },
     {
       "mulai": 492.51,
       "selesai": 497.89,
       "teks": "Pesanan Shopee dan Pesanan TikTok Shop untuk mengemas pesanan yang masuk.",
-      "sorot": "Pesanan Shopee"
+      "sorot": "Pesanan Shopee",
+      "narasiDari": "[warmly] Pesanan Shopee dan Pesanan TikTok Shop untuk mengemas pesanan yang masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/105.mp3"
     },
     {
       "mulai": 498.09,
       "selesai": 503.06,
       "teks": "Input Biaya untuk mencatat uang yang Anda terima dari tiap pesanan.",
-      "sorot": "Input Biaya"
+      "sorot": "Input Biaya",
+      "narasiDari": "[friendly] Input Biaya untuk mencatat uang yang Anda terima dari tiap pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/106.mp3"
     },
     {
       "mulai": 503.26,
       "selesai": 508.3,
       "teks": "Retur untuk paket yang kembali, dan Saldo untuk uang di marketplace.",
-      "sorot": "Retur"
+      "sorot": "Retur",
+      "narasiDari": "[friendly] Retur untuk paket yang kembali, dan Saldo untuk uang di marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/107.mp3"
     },
     {
       "mulai": 508.5,
       "selesai": 512.92,
       "teks": "Laporan untuk melihat untungnya, dan Toko untuk setelannya.",
-      "sorot": "Laporan"
+      "sorot": "Laporan",
+      "narasiDari": "[friendly] Laporan untuk melihat untungnya, dan Toko untuk setelannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/108.mp3"
     },
     {
       "mulai": 513.12,
       "selesai": 517.81,
-      "teks": "Angka di sebelah tab adalah jumlah yang masih perlu dikerjakan."
+      "teks": "Angka di sebelah tab adalah jumlah yang masih perlu dikerjakan.",
+      "narasiDari": "[friendly] Angka di sebelah tab adalah jumlah yang masih perlu dikerjakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/109.mp3"
     },
     {
       "mulai": 518.01,
       "selesai": 521.95,
       "teks": "Ada pesanan baru di Shopee? Klik tab Pesanan Shopee.",
-      "sorot": "Pesanan Shopee"
+      "sorot": "Pesanan Shopee",
+      "narasiDari": "[cheerfully] Ada pesanan baru di Shopee? Klik tab Pesanan Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/110.mp3"
     },
     {
       "mulai": 522.15,
       "selesai": 527.33,
-      "teks": "Pesanan yang siap dikirim muncul sendiri, dan stoknya sudah terpotong."
+      "teks": "Pesanan yang siap dikirim muncul sendiri, dan stoknya sudah terpotong.",
+      "narasiDari": "[friendly] Pesanan yang siap dikirim muncul sendiri, dan stoknya sudah terpotong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/111.mp3"
     },
     {
       "mulai": 527.53,
       "selesai": 532.64,
       "teks": "Ada lima bagian. Mulai dari Perlu dikemas, isinya pekerjaan hari ini.",
-      "sorot": "Perlu dikemas"
+      "sorot": "Perlu dikemas",
+      "narasiDari": "[friendly] Ada lima bagian. Mulai dari Perlu dikemas, isinya pekerjaan hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/112.mp3"
     },
     {
       "mulai": 532.84,
       "selesai": 536.91,
       "teks": "Sudah dikemas untuk paket yang menunggu diambil kurir.",
-      "sorot": "Sudah dikemas"
+      "sorot": "Sudah dikemas",
+      "narasiDari": "[friendly] Sudah dikemas untuk paket yang menunggu diambil kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/113.mp3"
     },
     {
       "mulai": 537.11,
       "selesai": 540.22,
       "teks": "Lalu ada Dikirim/Selesai dan Dibatalkan.",
-      "sorot": "Dikirim/Selesai"
+      "sorot": "Dikirim/Selesai",
+      "narasiDari": "[warmly] Lalu ada Dikirim atau Selesai, dan Dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/114.mp3"
     },
     {
       "mulai": 540.42,
       "selesai": 545.25,
       "teks": "Perlu perhatian isinya pesanan yang bermasalah. Nanti kita bahas.",
-      "sorot": "Perlu perhatian"
+      "sorot": "Perlu perhatian",
+      "narasiDari": "[friendly] Perlu perhatian isinya pesanan yang bermasalah. Nanti kita bahas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/115.mp3"
     },
     {
       "mulai": 545.45,
       "selesai": 550.83,
-      "teks": "Di tiap kartu ada nomor pesanan, resi, jumlah barang, dan batas kirimnya."
+      "teks": "Di tiap kartu ada nomor pesanan, resi, jumlah barang, dan batas kirimnya.",
+      "narasiDari": "[friendly] Di tiap kartu ada nomor pesanan, resi, jumlah barang, dan batas kirimnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/116.mp3"
     },
     {
       "mulai": 551.03,
       "selesai": 556.35,
-      "teks": "Tulisan kuning berarti waktunya hampir habis. Merah berarti sudah lewat."
+      "teks": "Tulisan kuning berarti waktunya hampir habis. Merah berarti sudah lewat.",
+      "narasiDari": "[friendly] Tulisan kuning berarti waktunya hampir habis. Merah berarti sudah lewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/117.mp3"
     },
     {
       "mulai": 556.55,
       "selesai": 560.14,
-      "teks": "Jadi kerjakan yang merah dan kuning lebih dulu."
+      "teks": "Jadi kerjakan yang merah dan kuning lebih dulu.",
+      "narasiDari": "[friendly] Jadi kerjakan yang merah dan kuning lebih dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/118.mp3"
     },
     {
       "mulai": 560.34,
       "selesai": 565.79,
-      "teks": "Mencari satu pesanan? Ketik nomor pesanan, resi, SKU, atau nama produknya."
+      "teks": "Mencari satu pesanan? Ketik nomor pesanan, resi, SKU, atau nama produknya.",
+      "narasiDari": "[friendly] Mencari satu pesanan? Ketik nomor pesanan, resi, s.k.u., atau nama produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/119.mp3"
     },
     {
       "mulai": 565.99,
       "selesai": 570.89,
-      "teks": "Skenario pertama, pesanan berisi dua gamis: satu Black, satu Navy."
+      "teks": "Skenario pertama, pesanan berisi dua gamis: satu Black, satu Navy.",
+      "narasiDari": "[cheerfully] Skenario pertama, pesanan berisi dua gamis: satu Black, satu Navy. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/120.mp3"
     },
     {
       "mulai": 571.09,
       "selesai": 575.3,
-      "teks": "Cetak dulu label pengirimannya di Shopee, seperti biasa."
+      "teks": "Cetak dulu label pengirimannya di Shopee, seperti biasa.",
+      "narasiDari": "[friendly] Cetak dulu label pengirimannya di Shopee, seperti biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/121.mp3"
     },
     {
       "mulai": 575.5,
       "selesai": 579.09,
-      "teks": "Lalu scan nomor pesanan atau resi di label itu."
+      "teks": "Lalu scan nomor pesanan atau resi di label itu.",
+      "narasiDari": "[friendly] Lalu scan nomor pesanan atau resi di label itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/122.mp3"
     },
     {
       "mulai": 579.29,
       "selesai": 585.16,
       "teks": "Tidak punya alat scan? Pakai Kamera, atau centang Ketik untuk mengetik nomornya.",
-      "sorot": "Kamera"
+      "sorot": "Kamera",
+      "narasiDari": "[warmly] Tidak punya alat scan? Pakai Kamera, atau centang Ketik untuk mengetik nomornya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/123.mp3"
     },
     {
       "mulai": 585.36,
       "selesai": 590.47,
-      "teks": "Pesanannya langsung muncul, lengkap dengan foto dan jumlah barangnya."
+      "teks": "Pesanannya langsung muncul, lengkap dengan foto dan jumlah barangnya.",
+      "narasiDari": "[friendly] Pesanannya langsung muncul, lengkap dengan foto dan jumlah barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/124.mp3"
     },
     {
       "mulai": 590.67,
       "selesai": 595.5,
-      "teks": "Sekarang scan label SKU di tiap barang. Satu kali scan, satu pcs."
+      "teks": "Sekarang scan label SKU di tiap barang. Satu kali scan, satu pcs.",
+      "narasiDari": "[friendly] Sekarang scan label s.k.u. di tiap barang. Satu kali scan, satu pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/125.mp3"
     },
     {
       "mulai": 595.7,
       "selesai": 598.6,
-      "teks": "Hitungannya naik dari 0 sampai 2 pcs."
+      "teks": "Hitungannya naik dari 0 sampai 2 pcs.",
+      "narasiDari": "[friendly] Hitungannya naik dari nol sampai dua pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/126.mp3"
     },
     {
       "mulai": 598.8,
       "selesai": 603.43,
       "teks": "Kalau sudah muncul Semua barang lengkap, klik Selesai Dikemas.",
-      "sorot": "Selesai Dikemas"
+      "sorot": "Selesai Dikemas",
+      "narasiDari": "[friendly] Kalau sudah muncul Semua barang lengkap, klik Selesai Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/127.mp3"
     },
     {
       "mulai": 603.63,
       "selesai": 608.81,
       "teks": "Paketnya pindah ke Sudah dikemas, dan tercatat siapa yang mengemasnya.",
-      "sorot": "Sudah dikemas"
+      "sorot": "Sudah dikemas",
+      "narasiDari": "[friendly] Paketnya pindah ke Sudah dikemas, dan tercatat siapa yang mengemasnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/128.mp3"
     },
     {
       "mulai": 609.01,
       "selesai": 614.19,
-      "teks": "Scan ini hanya mencocokkan isi paket. Stoknya tidak dipotong dua kali."
+      "teks": "Scan ini hanya mencocokkan isi paket. Stoknya tidak dipotong dua kali.",
+      "narasiDari": "[friendly] Scan ini hanya mencocokkan isi paket. Stoknya tidak dipotong dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/129.mp3"
     },
     {
       "mulai": 614.39,
       "selesai": 617.77,
-      "teks": "Skenario kedua, salah ambil barang dari rak."
+      "teks": "Skenario kedua, salah ambil barang dari rak.",
+      "narasiDari": "[cheerfully] Skenario kedua, salah ambil barang dari rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/130.mp3"
     },
     {
       "mulai": 617.97,
       "selesai": 623.22,
-      "teks": "Kalau muncul Bukan isi pesanan ini, jangan masukkan barangnya ke paket."
+      "teks": "Kalau muncul Bukan isi pesanan ini, jangan masukkan barangnya ke paket.",
+      "narasiDari": "[friendly] Kalau muncul Bukan isi pesanan ini, jangan masukkan barangnya ke paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/131.mp3"
     },
     {
       "mulai": 623.42,
       "selesai": 628.18,
-      "teks": "Kalau muncul Jumlahnya sudah cukup, berarti barangnya kelebihan."
+      "teks": "Kalau muncul Jumlahnya sudah cukup, berarti barangnya kelebihan.",
+      "narasiDari": "[warmly] Kalau muncul Jumlahnya sudah cukup, berarti barangnya kelebihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/132.mp3"
     },
     {
       "mulai": 628.38,
       "selesai": 633.56,
-      "teks": "Dua-duanya tidak ikut terhitung, jadi tinggal ambil barang yang benar."
+      "teks": "Dua-duanya tidak ikut terhitung, jadi tinggal ambil barang yang benar.",
+      "narasiDari": "[friendly] Dua-duanya tidak ikut terhitung, jadi tinggal ambil barang yang benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/133.mp3"
     },
     {
       "mulai": 633.76,
       "selesai": 637.56,
       "teks": "Salah scan satu kali? Klik Batalkan Scan Terakhir.",
-      "sorot": "Batalkan Scan Terakhir"
+      "sorot": "Batalkan Scan Terakhir",
+      "narasiDari": "[friendly] Salah scan satu kali? Klik Batalkan Scan Terakhir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/134.mp3"
     },
     {
       "mulai": 637.76,
       "selesai": 640.94,
       "teks": "Mau mengulang dari awal? Klik Ulang Scan.",
-      "sorot": "Ulang Scan"
+      "sorot": "Ulang Scan",
+      "narasiDari": "[friendly] Mau mengulang dari awal? Klik Ulang Scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/135.mp3"
     },
     {
       "mulai": 641.14,
       "selesai": 646.04,
       "teks": "Paketnya sudah selesai, tapi perlu dibongkar? Klik Batalkan Kemas.",
-      "sorot": "Batalkan Kemas"
+      "sorot": "Batalkan Kemas",
+      "narasiDari": "[friendly] Paketnya sudah selesai, tapi perlu dibongkar? Klik Batalkan Kemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/136.mp3"
     },
     {
       "mulai": 646.24,
       "selesai": 650.87,
       "teks": "Pesanannya kembali ke Perlu dikemas, lalu scan lagi dari awal.",
-      "sorot": "Perlu dikemas"
+      "sorot": "Perlu dikemas",
+      "narasiDari": "[friendly] Pesanannya kembali ke Perlu dikemas, lalu scan lagi dari awal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/137.mp3"
     },
     {
       "mulai": 651.07,
       "selesai": 656.39,
       "teks": "Setelah dikemas, ada Foto Paket. Boleh dilewati, tapi sebaiknya dipakai.",
-      "sorot": "Foto Paket"
+      "sorot": "Foto Paket",
+      "narasiDari": "[cheerfully] Setelah dikemas, ada Foto Paket. Boleh dilewati, tapi sebaiknya dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/138.mp3"
     },
     {
       "mulai": 656.59,
       "selesai": 659.7,
       "teks": "Klik Ambil Foto, atau pilih dari Galeri.",
-      "sorot": "Ambil Foto"
+      "sorot": "Ambil Foto",
+      "narasiDari": "[friendly] Klik Ambil Foto, atau pilih dari Galeri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/139.mp3"
     },
     {
       "mulai": 659.9,
       "selesai": 664.39,
-      "teks": "Kalau nanti pembeli komplain, Anda punya bukti isi paketnya."
+      "teks": "Kalau nanti pembeli komplain, Anda punya bukti isi paketnya.",
+      "narasiDari": "[friendly] Kalau nanti pembeli komplain, Anda punya bukti isi paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/140.mp3"
     },
     {
       "mulai": 664.59,
       "selesai": 668.73,
-      "teks": "Fotonya juga bisa dikirim ke pembeli lewat chat Shopee."
+      "teks": "Fotonya juga bisa dikirim ke pembeli lewat chat Shopee.",
+      "narasiDari": "[warmly] Fotonya juga bisa dikirim ke pembeli lewat chat Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/141.mp3"
     },
     {
       "mulai": 668.93,
       "selesai": 673.21,
       "teks": "Klik Simpan Foto & Salin Pesan, lalu klik Buka di Shopee.",
-      "sorot": "Simpan Foto & Salin Pesan"
+      "sorot": "Simpan Foto & Salin Pesan",
+      "narasiDari": "[friendly] Klik Simpan Foto dan Salin Pesan, lalu klik Buka di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/142.mp3"
     },
     {
       "mulai": 673.41,
       "selesai": 677.69,
-      "teks": "Cari pembelinya, tempel pesannya, lalu lampirkan fotonya."
+      "teks": "Cari pembelinya, tempel pesannya, lalu lampirkan fotonya.",
+      "narasiDari": "[friendly] Cari pembelinya, tempel pesannya, lalu lampirkan fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/143.mp3"
     },
     {
       "mulai": 677.89,
       "selesai": 683.34,
       "teks": "Kalau ada tombol Kirim lewat Shopee Chat, bisa dikirim langsung dari sini.",
-      "sorot": "Kirim lewat Shopee Chat"
+      "sorot": "Kirim lewat Shopee Chat",
+      "narasiDari": "[friendly] Kalau ada tombol Kirim lewat Shopee Chat, bisa dikirim langsung dari sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/144.mp3"
     },
     {
       "mulai": 683.54,
       "selesai": 687.2,
       "teks": "Untuk TikTok Shop, buka tab Pesanan TikTok Shop.",
-      "sorot": "Pesanan TikTok Shop"
+      "sorot": "Pesanan TikTok Shop",
+      "narasiDari": "[cheerfully] Untuk TikTok Shop, buka tab Pesanan TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/145.mp3"
     },
     {
       "mulai": 687.4,
       "selesai": 690.72,
-      "teks": "Bagian dan cara scannya sama dengan Shopee."
+      "teks": "Bagian dan cara scannya sama dengan Shopee.",
+      "narasiDari": "[friendly] Bagian dan cara scannya sama dengan Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/146.mp3"
     },
     {
       "mulai": 690.92,
       "selesai": 695.55,
-      "teks": "Bedanya, yang di-scan adalah ID Pesanan atau resi TikTok Shop."
+      "teks": "Bedanya, yang di-scan adalah ID Pesanan atau resi TikTok Shop.",
+      "narasiDari": "[friendly] Bedanya, yang di-scan adalah ai-di Pesanan atau resi TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/147.mp3"
     },
     {
       "mulai": 695.75,
       "selesai": 699.96,
-      "teks": "Atur pengiriman dan cetak labelnya tetap di TikTok Shop."
+      "teks": "Atur pengiriman dan cetak labelnya tetap di TikTok Shop.",
+      "narasiDari": "[friendly] Atur pengiriman dan cetak labelnya tetap di TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/148.mp3"
     },
     {
       "mulai": 700.16,
       "selesai": 705.13,
-      "teks": "Setelah itu, scan isi paketnya di sini sebelum diserahkan ke kurir."
+      "teks": "Setelah itu, scan isi paketnya di sini sebelum diserahkan ke kurir.",
+      "narasiDari": "[friendly] Setelah itu, scan isi paketnya di sini sebelum diserahkan ke kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/149.mp3"
     },
     {
       "mulai": 705.33,
       "selesai": 709.2,
-      "teks": "Bagaimana kalau pembelinya batal? Ada tiga keadaan."
+      "teks": "Bagaimana kalau pembelinya batal? Ada tiga keadaan.",
+      "narasiDari": "[cheerfully] Bagaimana kalau pembelinya batal? Ada tiga keadaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/150.mp3"
     },
     {
       "mulai": 709.4,
       "selesai": 713.82,
       "teks": "Pertama, labelnya Pembeli minta batal. Jangan dikemas dulu.",
-      "sorot": "Pembeli minta batal"
+      "sorot": "Pembeli minta batal",
+      "narasiDari": "[friendly] Pertama, labelnya Pembeli minta batal. Jangan dikemas dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/151.mp3"
     },
     {
       "mulai": 714.02,
       "selesai": 718.92,
-      "teks": "Tunggu sampai pembatalannya disetujui atau ditolak di marketplace."
+      "teks": "Tunggu sampai pembatalannya disetujui atau ditolak di marketplace.",
+      "narasiDari": "[friendly] Tunggu sampai pembatalannya disetujui atau ditolak di marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/152.mp3"
     },
     {
       "mulai": 719.12,
       "selesai": 723.95,
-      "teks": "Kedua, pesanannya batal sebelum dikemas. Stoknya kembali sendiri."
+      "teks": "Kedua, pesanannya batal sebelum dikemas. Stoknya kembali sendiri.",
+      "narasiDari": "[friendly] Kedua, pesanannya batal sebelum dikemas. Stoknya kembali sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/153.mp3"
     },
     {
       "mulai": 724.15,
       "selesai": 728.29,
-      "teks": "Kalau barangnya sudah diambil, cukup kembalikan ke rak."
+      "teks": "Kalau barangnya sudah diambil, cukup kembalikan ke rak.",
+      "narasiDari": "[friendly] Kalau barangnya sudah diambil, cukup kembalikan ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/154.mp3"
     },
     {
       "mulai": 728.49,
       "selesai": 733.39,
       "teks": "Ketiga, batal setelah dikemas. Labelnya Batal, stok belum kembali.",
-      "sorot": "Batal, stok belum kembali"
+      "sorot": "Batal, stok belum kembali",
+      "narasiDari": "[friendly] Ketiga, batal setelah dikemas. Labelnya Batal, stok belum kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/155.mp3"
     },
     {
       "mulai": 733.59,
       "selesai": 737.66,
       "teks": "Bongkar paketnya, lalu klik Buka di Kasir Marketplace.",
-      "sorot": "Buka di Kasir Marketplace"
+      "sorot": "Buka di Kasir Marketplace",
+      "narasiDari": "[friendly] Bongkar paketnya, lalu klik Buka di Kasir Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/156.mp3"
     },
     {
       "mulai": 737.86,
       "selesai": 742.28,
       "teks": "Klik Batal di kartu pesanannya, lalu klik Batalkan Pesanan.",
-      "sorot": "Batal"
+      "sorot": "Batal",
+      "narasiDari": "[friendly] Klik Batal di kartu pesanannya, lalu klik Batalkan Pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/157.mp3"
     },
     {
       "mulai": 742.48,
       "selesai": 746.83,
-      "teks": "Setelah itu, barangnya kembali jadi stok yang bisa dijual."
+      "teks": "Setelah itu, barangnya kembali jadi stok yang bisa dijual.",
+      "narasiDari": "[friendly] Setelah itu, barangnya kembali jadi stok yang bisa dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/158.mp3"
     },
     {
       "mulai": 747.03,
       "selesai": 751.59,
-      "teks": "Kalau paketnya sudah dibawa kurir, jangan dibatalkan di sini."
+      "teks": "Kalau paketnya sudah dibawa kurir, jangan dibatalkan di sini.",
+      "narasiDari": "[warmly] Kalau paketnya sudah dibawa kurir, jangan dibatalkan di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/159.mp3"
     },
     {
       "mulai": 751.79,
       "selesai": 755.52,
       "teks": "Tunggu paketnya kembali, lalu catat di tab Retur.",
-      "sorot": "Retur"
+      "sorot": "Retur",
+      "narasiDari": "[friendly] Tunggu paketnya kembali, lalu catat di tab Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/160.mp3"
     },
     {
       "mulai": 755.72,
       "selesai": 759.52,
       "teks": "Sekarang kita lihat label lain di Perlu perhatian.",
-      "sorot": "Perlu perhatian"
+      "sorot": "Perlu perhatian",
+      "narasiDari": "[cheerfully] Sekarang kita lihat label lain di Perlu perhatian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/161.mp3"
     },
     {
       "mulai": 759.72,
       "selesai": 764.9,
       "teks": "Ada barang belum tertaut artinya produknya belum ditautkan ke website.",
-      "sorot": "Ada barang belum tertaut"
+      "sorot": "Ada barang belum tertaut",
+      "narasiDari": "[friendly] Ada barang belum tertaut artinya produknya belum ditautkan ke website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/162.mp3"
     },
     {
       "mulai": 765.1,
       "selesai": 770.07,
       "teks": "Stok belum dipotong artinya pesanan itu belum mengurangi stok Anda.",
-      "sorot": "Stok belum dipotong"
+      "sorot": "Stok belum dipotong",
+      "narasiDari": "[friendly] Stok belum dipotong artinya pesanan itu belum mengurangi stok Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/163.mp3"
     },
     {
       "mulai": 770.27,
       "selesai": 774.55,
       "teks": "Untuk dua label ini, catat pesanannya lewat Scan Pesanan.",
-      "sorot": "Scan Pesanan"
+      "sorot": "Scan Pesanan",
+      "narasiDari": "[friendly] Untuk dua label ini, catat pesanannya lewat Scan Pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/164.mp3"
     },
     {
       "mulai": 774.75,
       "selesai": 780.13,
-      "teks": "Setelah itu, tautkan produknya, supaya pesanan berikutnya masuk otomatis."
+      "teks": "Setelah itu, tautkan produknya, supaya pesanan berikutnya masuk otomatis.",
+      "narasiDari": "[friendly] Setelah itu, tautkan produknya, supaya pesanan berikutnya masuk otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/165.mp3"
     },
     {
       "mulai": 780.33,
       "selesai": 785.44,
       "teks": "Stok jadi minus artinya barang yang terjual melebihi stok di website.",
-      "sorot": "Stok jadi minus"
+      "sorot": "Stok jadi minus",
+      "narasiDari": "[friendly] Stok jadi minus artinya barang yang terjual melebihi stok di website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/166.mp3"
     },
     {
       "mulai": 785.64,
       "selesai": 790.47,
-      "teks": "Hitung barangnya di rak, lalu betulkan stoknya lewat Stok Opname."
+      "teks": "Hitung barangnya di rak, lalu betulkan stoknya lewat Stok Opname.",
+      "narasiDari": "[friendly] Hitung barangnya di rak, lalu betulkan stoknya lewat Stok Opname. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/167.mp3"
     },
     {
       "mulai": 790.67,
       "selesai": 794.54,
       "teks": "Di TikTok Shop ada juga Sebagian barang dibatalkan.",
-      "sorot": "Sebagian barang dibatalkan"
+      "sorot": "Sebagian barang dibatalkan",
+      "narasiDari": "[warmly] Di TikTok Shop ada juga Sebagian barang dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/168.mp3"
     },
     {
       "mulai": 794.74,
       "selesai": 799.23,
-      "teks": "Jangan kemas barang yang batal, lalu catat pcs-nya di Retur."
+      "teks": "Jangan kemas barang yang batal, lalu catat pcs-nya di Retur.",
+      "narasiDari": "[friendly] Jangan kemas barang yang batal, lalu catat pis-nya di Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/169.mp3"
     },
     {
       "mulai": 799.43,
       "selesai": 804.19,
       "teks": "Koneksi diputus artinya status pesanannya tidak diperbarui lagi.",
-      "sorot": "Koneksi diputus"
+      "sorot": "Koneksi diputus",
+      "narasiDari": "[friendly] Koneksi diputus artinya status pesanannya tidak diperbarui lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/170.mp3"
     },
     {
       "mulai": 804.39,
       "selesai": 808.81,
-      "teks": "Cek dulu statusnya di aplikasi TikTok Shop sebelum dikirim."
+      "teks": "Cek dulu statusnya di aplikasi TikTok Shop sebelum dikirim.",
+      "narasiDari": "[friendly] Cek dulu statusnya di aplikasi TikTok Shop sebelum dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/171.mp3"
     },
     {
       "mulai": 809.01,
       "selesai": 814.39,
       "teks": "Dibuat saat terputus artinya pesanan masuk waktu akunnya tidak terhubung.",
-      "sorot": "Dibuat saat terputus"
+      "sorot": "Dibuat saat terputus",
+      "narasiDari": "[friendly] Dibuat saat terputus artinya pesanan masuk waktu akunnya tidak terhubung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/172.mp3"
     },
     {
       "mulai": 814.59,
       "selesai": 820.39,
       "teks": "Stok disisihkan artinya barangnya ditahan, supaya tidak terjual di tempat lain.",
-      "sorot": "Stok disisihkan"
+      "sorot": "Stok disisihkan",
+      "narasiDari": "[friendly] Stok disisihkan artinya barangnya ditahan, supaya tidak terjual di tempat lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/173.mp3"
     },
     {
       "mulai": 820.59,
       "selesai": 825.63,
       "teks": "Status belum dikenali artinya pesanannya perlu dicek di TikTok Shop.",
-      "sorot": "Status belum dikenali"
+      "sorot": "Status belum dikenali",
+      "narasiDari": "[friendly] Status belum dikenali artinya pesanannya perlu dicek di TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/174.mp3"
     },
     {
       "mulai": 825.83,
       "selesai": 831.01,
       "teks": "Sekarang tab Scan Pesanan, untuk pesanan yang stoknya belum terpotong.",
-      "sorot": "Scan Pesanan"
+      "sorot": "Scan Pesanan",
+      "narasiDari": "[cheerfully] Sekarang tab Scan Pesanan, untuk pesanan yang stoknya belum terpotong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/175.mp3"
     },
     {
       "mulai": 831.21,
       "selesai": 836.73,
-      "teks": "Pilih dulu jenisnya: Shopee Reguler, Shopee Instan/Kilat, atau TikTok Shop."
+      "teks": "Pilih dulu jenisnya: Shopee Reguler, Shopee Instan/Kilat, atau TikTok Shop.",
+      "narasiDari": "[friendly] Pilih dulu jenisnya: Shopee Reguler, Shopee Instan atau Kilat, atau TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/176.mp3"
     },
     {
       "mulai": 836.93,
       "selesai": 841.07,
-      "teks": "Scan nomor pesanannya, lalu scan label SKU tiap barang."
+      "teks": "Scan nomor pesanannya, lalu scan label SKU tiap barang.",
+      "narasiDari": "[warmly] Scan nomor pesanannya, lalu scan label s.k.u. tiap barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/177.mp3"
     },
     {
       "mulai": 841.27,
       "selesai": 845.62,
-      "teks": "Jumlahnya salah? Betulkan dengan tombol tambah dan kurang."
+      "teks": "Jumlahnya salah? Betulkan dengan tombol tambah dan kurang.",
+      "narasiDari": "[friendly] Jumlahnya salah? Betulkan dengan tombol tambah dan kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/178.mp3"
     },
     {
       "mulai": 845.82,
       "selesai": 850.03,
       "teks": "Klik Simpan Pesanan. Di sini stoknya langsung terpotong.",
-      "sorot": "Simpan Pesanan"
+      "sorot": "Simpan Pesanan",
+      "narasiDari": "[friendly] Klik Simpan Pesanan. Di sini stoknya langsung terpotong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/179.mp3"
     },
     {
       "mulai": 850.23,
       "selesai": 855.06,
-      "teks": "Pesanan berikutnya tinggal di-scan. Yang tadi otomatis tersimpan."
+      "teks": "Pesanan berikutnya tinggal di-scan. Yang tadi otomatis tersimpan.",
+      "narasiDari": "[friendly] Pesanan berikutnya tinggal di-scan. Yang tadi otomatis tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/180.mp3"
     },
     {
       "mulai": 855.26,
       "selesai": 860.78,
       "teks": "Untuk Shopee Reguler, Dana Diterima boleh langsung diisi, boleh juga nanti.",
-      "sorot": "Dana Diterima"
+      "sorot": "Dana Diterima",
+      "narasiDari": "[friendly] Untuk Shopee Reguler, Dana Diterima boleh langsung diisi, boleh juga nanti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/181.mp3"
     },
     {
       "mulai": 860.98,
       "selesai": 866.57,
-      "teks": "Kalau pesanannya sudah masuk otomatis, Anda diarahkan ke halaman pesanannya."
+      "teks": "Kalau pesanannya sudah masuk otomatis, Anda diarahkan ke halaman pesanannya.",
+      "narasiDari": "[friendly] Kalau pesanannya sudah masuk otomatis, Anda diarahkan ke halaman pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/182.mp3"
     },
     {
       "mulai": 866.77,
       "selesai": 870.57,
       "teks": "Pesanan yang sudah di-scan ada di daftar Hari ini.",
-      "sorot": "Hari ini"
+      "sorot": "Hari ini",
+      "narasiDari": "[cheerfully] Pesanan yang sudah di-scan ada di daftar Hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/183.mp3"
     },
     {
       "mulai": 870.77,
       "selesai": 875.46,
       "teks": "Kalau salah scan, klik Hapus Scan. Nomornya bisa di-scan ulang.",
-      "sorot": "Hapus Scan"
+      "sorot": "Hapus Scan",
+      "narasiDari": "[friendly] Kalau salah scan, klik Hapus Scan. Nomornya bisa di-scan ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/184.mp3"
     },
     {
       "mulai": 875.66,
       "selesai": 878.91,
       "teks": "Kalau pembelinya memang batal, klik Batal.",
-      "sorot": "Batal"
+      "sorot": "Batal",
+      "narasiDari": "[friendly] Kalau pembelinya memang batal, klik Batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/185.mp3"
     },
     {
       "mulai": 879.11,
       "selesai": 883.05,
-      "teks": "Di dua pilihan itu, semua barangnya kembali ke stok."
+      "teks": "Di dua pilihan itu, semua barangnya kembali ke stok.",
+      "narasiDari": "[warmly] Di dua pilihan itu, semua barangnya kembali ke stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/186.mp3"
     },
     {
       "mulai": 883.25,
       "selesai": 888.15,
-      "teks": "Sekarang soal uang. Harga jual dan uang yang diterima itu berbeda."
+      "teks": "Sekarang soal uang. Harga jual dan uang yang diterima itu berbeda.",
+      "narasiDari": "[cheerfully] Sekarang soal uang. Harga jual dan uang yang diterima itu berbeda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/187.mp3"
     },
     {
       "mulai": 888.35,
       "selesai": 893.18,
-      "teks": "Contohnya, gamis terjual Rp370.000, tapi yang diterima Rp318.000."
+      "teks": "Contohnya, gamis terjual Rp370.000, tapi yang diterima Rp318.000.",
+      "narasiDari": "[friendly] Contohnya, gamis terjual tiga ratus tujuh puluh ribu rupiah, tapi yang diterima tiga ratus delapan belas ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/188.mp3"
     },
     {
       "mulai": 893.38,
       "selesai": 896.63,
-      "teks": "Selisih Rp52.000 adalah biaya marketplace."
+      "teks": "Selisih Rp52.000 adalah biaya marketplace.",
+      "narasiDari": "[friendly] Selisih lima puluh dua ribu rupiah adalah biaya marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/189.mp3"
     },
     {
       "mulai": 896.83,
       "selesai": 901.52,
       "teks": "Label Menunggu Biaya artinya uang yang diterima belum tercatat.",
-      "sorot": "Menunggu Biaya"
+      "sorot": "Menunggu Biaya",
+      "narasiDari": "[friendly] Label Menunggu Biaya artinya uang yang diterima belum tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/190.mp3"
     },
     {
       "mulai": 901.72,
       "selesai": 906.14,
       "teks": "Biaya Final artinya sudah tercatat, dan masuk ke Laba Rugi.",
-      "sorot": "Biaya Final"
+      "sorot": "Biaya Final",
+      "narasiDari": "[friendly] Biaya Final artinya sudah tercatat, dan masuk ke Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/191.mp3"
     },
     {
       "mulai": 906.34,
       "selesai": 910.83,
-      "teks": "Biasanya terisi sendiri setelah dananya dilepas marketplace."
+      "teks": "Biasanya terisi sendiri setelah dananya dilepas marketplace.",
+      "narasiDari": "[friendly] Biasanya terisi sendiri setelah dananya dilepas marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/192.mp3"
     },
     {
       "mulai": 911.03,
       "selesai": 915.86,
       "teks": "Kalau ada yang belum terisi, buka tab Input Biaya. Ada tiga cara.",
-      "sorot": "Input Biaya"
+      "sorot": "Input Biaya",
+      "narasiDari": "[friendly] Kalau ada yang belum terisi, buka tab Input Biaya. Ada tiga cara. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/193.mp3"
     },
     {
       "mulai": 916.06,
       "selesai": 921.17,
-      "teks": "Cara pertama, unduh laporan penghasilan dari Shopee atau TikTok Shop."
+      "teks": "Cara pertama, unduh laporan penghasilan dari Shopee atau TikTok Shop.",
+      "narasiDari": "[friendly] Cara pertama, unduh laporan penghasilan dari Shopee atau TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/194.mp3"
     },
     {
       "mulai": 921.37,
       "selesai": 926.55,
       "teks": "Klik Pilih file laporan (.xlsx), cek hasilnya, lalu klik Simpan impor.",
-      "sorot": "Pilih file laporan (.xlsx)"
+      "sorot": "Pilih file laporan (.xlsx)",
+      "narasiDari": "[warmly] Klik Pilih file laporan, cek hasilnya, lalu klik Simpan impor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/195.mp3"
     },
     {
       "mulai": 926.75,
       "selesai": 931.58,
-      "teks": "Ini paling disarankan, karena angkanya langsung dari marketplace."
+      "teks": "Ini paling disarankan, karena angkanya langsung dari marketplace.",
+      "narasiDari": "[friendly] Ini paling disarankan, karena angkanya langsung dari marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/196.mp3"
     },
     {
       "mulai": 931.78,
       "selesai": 935.99,
-      "teks": "Cara kedua, tempel nomor pesanan dan dananya dari Excel."
+      "teks": "Cara kedua, tempel nomor pesanan dan dananya dari Excel.",
+      "narasiDari": "[friendly] Cara kedua, tempel nomor pesanan dan dananya dari Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/197.mp3"
     },
     {
       "mulai": 936.19,
       "selesai": 939.37,
       "teks": "Klik Cocokkan, cek sebentar, lalu simpan.",
-      "sorot": "Cocokkan"
+      "sorot": "Cocokkan",
+      "narasiDari": "[friendly] Klik Cocokkan, cek sebentar, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/198.mp3"
     },
     {
       "mulai": 939.57,
       "selesai": 943.99,
       "teks": "Cara ketiga, pakai Ketik cepat untuk beberapa pesanan saja.",
-      "sorot": "Ketik cepat"
+      "sorot": "Ketik cepat",
+      "narasiDari": "[friendly] Cara ketiga, pakai Ketik cepat untuk beberapa pesanan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/199.mp3"
     },
     {
       "mulai": 944.19,
       "selesai": 948.2,
       "teks": "Scan nomornya, ketik Dana Diterima, lalu tekan Enter.",
-      "sorot": "Dana Diterima"
+      "sorot": "Dana Diterima",
+      "narasiDari": "[friendly] Scan nomornya, ketik Dana Diterima, lalu tekan Enter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/200.mp3"
     },
     {
       "mulai": 948.4,
       "selesai": 952.13,
-      "teks": "Pesanan yang belum terisi dibagi menurut umurnya."
+      "teks": "Pesanan yang belum terisi dibagi menurut umurnya.",
+      "narasiDari": "[friendly] Pesanan yang belum terisi dibagi menurut umurnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/201.mp3"
     },
     {
       "mulai": 952.33,
       "selesai": 957.3,
-      "teks": "Dahulukan yang lebih dari 14 hari, lalu cek dananya di marketplace."
+      "teks": "Dahulukan yang lebih dari 14 hari, lalu cek dananya di marketplace.",
+      "narasiDari": "[friendly] Dahulukan yang lebih dari empat belas hari, lalu cek dananya di marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/202.mp3"
     },
     {
       "mulai": 957.5,
       "selesai": 962.82,
-      "teks": "Skenario berikutnya, paketnya kembali karena pembeli tidak bisa ditemui."
+      "teks": "Skenario berikutnya, paketnya kembali karena pembeli tidak bisa ditemui.",
+      "narasiDari": "[cheerfully] Skenario berikutnya, paketnya kembali karena pembeli tidak bisa ditemui. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/203.mp3"
     },
     {
       "mulai": 963.02,
       "selesai": 966.47,
       "teks": "Buka tab Retur. Lihat bagian Menunggu barang.",
-      "sorot": "Retur"
+      "sorot": "Retur",
+      "narasiDari": "[warmly] Buka tab Retur. Lihat bagian Menunggu barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/204.mp3"
     },
     {
       "mulai": 966.67,
       "selesai": 970.54,
-      "teks": "Retur dan paket gagal kirim muncul sendiri di sini."
+      "teks": "Retur dan paket gagal kirim muncul sendiri di sini.",
+      "narasiDari": "[friendly] Retur dan paket gagal kirim muncul sendiri di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/205.mp3"
     },
     {
       "mulai": 970.74,
       "selesai": 975.78,
-      "teks": "Tapi stoknya belum bertambah, karena barangnya belum sampai ke Anda."
+      "teks": "Tapi stoknya belum bertambah, karena barangnya belum sampai ke Anda.",
+      "narasiDari": "[friendly] Tapi stoknya belum bertambah, karena barangnya belum sampai ke Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/206.mp3"
     },
     {
       "mulai": 975.98,
       "selesai": 979.23,
       "teks": "Paketnya sudah datang? Klik Terima Barang.",
-      "sorot": "Terima Barang"
+      "sorot": "Terima Barang",
+      "narasiDari": "[friendly] Paketnya sudah datang? Klik Terima Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/207.mp3"
     },
     {
       "mulai": 979.43,
       "selesai": 983.57,
       "teks": "Pilihannya Gagal Kirim. Scan semua barang yang kembali.",
-      "sorot": "Gagal Kirim"
+      "sorot": "Gagal Kirim",
+      "narasiDari": "[friendly] Pilihannya Gagal Kirim. Scan semua barang yang kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/208.mp3"
     },
     {
       "mulai": 983.77,
       "selesai": 987.98,
       "teks": "Kalau semuanya bagus, klik Semua pcs sisa kembali layak.",
-      "sorot": "Semua pcs sisa kembali layak"
+      "sorot": "Semua pcs sisa kembali layak",
+      "narasiDari": "[friendly] Kalau semuanya bagus, klik Semua pis sisa kembali layak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/209.mp3"
     },
     {
       "mulai": 988.18,
       "selesai": 992.53,
       "teks": "Klik Simpan. Barangnya kembali jadi stok yang bisa dijual.",
-      "sorot": "Simpan"
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Klik Simpan. Barangnya kembali jadi stok yang bisa dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/210.mp3"
     },
     {
       "mulai": 992.73,
       "selesai": 997.63,
-      "teks": "Pesanannya jadi nol rupiah, jadi tidak dihitung sebagai penjualan."
+      "teks": "Pesanannya jadi nol rupiah, jadi tidak dihitung sebagai penjualan.",
+      "narasiDari": "[friendly] Pesanannya jadi nol rupiah, jadi tidak dihitung sebagai penjualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/211.mp3"
     },
     {
       "mulai": 997.83,
       "selesai": 1003.21,
-      "teks": "Berikutnya, pembeli mengembalikan dua gamis, dan satu di antaranya sobek."
+      "teks": "Berikutnya, pembeli mengembalikan dua gamis, dan satu di antaranya sobek.",
+      "narasiDari": "[cheerfully] Berikutnya, pembeli mengembalikan dua gamis, dan satu di antaranya sobek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/212.mp3"
     },
     {
       "mulai": 1003.41,
       "selesai": 1008.38,
       "teks": "Klik Terima Barang, lalu cocokkan barangnya dengan alasan returnya.",
-      "sorot": "Terima Barang"
+      "sorot": "Terima Barang",
+      "narasiDari": "[warmly] Klik Terima Barang, lalu cocokkan barangnya dengan alasan returnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/213.mp3"
     },
     {
       "mulai": 1008.58,
       "selesai": 1013.14,
       "teks": "Kalau tadi sempat difoto, bandingkan dengan Lihat Foto Paket.",
-      "sorot": "Lihat Foto Paket"
+      "sorot": "Lihat Foto Paket",
+      "narasiDari": "[friendly] Kalau tadi sempat difoto, bandingkan dengan Lihat Foto Paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/214.mp3"
     },
     {
       "mulai": 1013.34,
       "selesai": 1018.24,
       "teks": "Gamis yang bagus, catat sebagai Layak. Barang ini kembali ke stok.",
-      "sorot": "Layak"
+      "sorot": "Layak",
+      "narasiDari": "[friendly] Gamis yang bagus, catat sebagai Layak. Barang ini kembali ke stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/215.mp3"
     },
     {
       "mulai": 1018.44,
       "selesai": 1023.07,
       "teks": "Yang sobek, klik tambah di Rusak. Barang ini tidak masuk stok.",
-      "sorot": "Rusak"
+      "sorot": "Rusak",
+      "narasiDari": "[friendly] Yang sobek, klik tambah di Rusak. Barang ini tidak masuk stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/216.mp3"
     },
     {
       "mulai": 1023.27,
       "selesai": 1027.83,
       "teks": "Tulis catatannya, misalnya sobek di lengan, lalu klik Simpan.",
-      "sorot": "Simpan"
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Tulis catatannya, misalnya sobek di lengan, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/217.mp3"
     },
     {
       "mulai": 1028.03,
       "selesai": 1032.52,
       "teks": "Ada juga Refund Saja: uangnya kembali, tapi barangnya tidak.",
-      "sorot": "Refund Saja"
+      "sorot": "Refund Saja",
+      "narasiDari": "[friendly] Ada juga Refund Saja: uangnya kembali, tapi barangnya tidak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/218.mp3"
     },
     {
       "mulai": 1032.72,
       "selesai": 1035.76,
-      "teks": "Untuk kasus ini, stoknya tidak berubah."
+      "teks": "Untuk kasus ini, stoknya tidak berubah.",
+      "narasiDari": "[friendly] Untuk kasus ini, stoknya tidak berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/219.mp3"
     },
     {
       "mulai": 1035.96,
       "selesai": 1040.59,
       "teks": "Kalau barangnya tidak jadi dikirim balik, klik Tandai Selesai.",
-      "sorot": "Tandai Selesai"
+      "sorot": "Tandai Selesai",
+      "narasiDari": "[friendly] Kalau barangnya tidak jadi dikirim balik, klik Tandai Selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/220.mp3"
     },
     {
       "mulai": 1040.79,
       "selesai": 1044.04,
-      "teks": "Isi alasannya. Stoknya juga tidak berubah."
+      "teks": "Isi alasannya. Stoknya juga tidak berubah.",
+      "narasiDari": "[friendly] Isi alasannya. Stoknya juga tidak berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/221.mp3"
     },
     {
       "mulai": 1044.24,
       "selesai": 1048.93,
       "teks": "Yang sudah beres pindah ke Sudah diterima atau Selesai/Ditolak.",
-      "sorot": "Sudah diterima"
+      "sorot": "Sudah diterima",
+      "narasiDari": "[warmly] Yang sudah beres pindah ke Sudah diterima atau ke Selesai dan Ditolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/222.mp3"
     },
     {
       "mulai": 1049.13,
       "selesai": 1053.62,
       "teks": "Lanjut ke tab Saldo. Satu kartu untuk satu toko marketplace.",
-      "sorot": "Saldo"
+      "sorot": "Saldo",
+      "narasiDari": "[cheerfully] Lanjut ke tab Saldo. Satu kartu untuk satu toko marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/223.mp3"
     },
     {
       "mulai": 1053.82,
       "selesai": 1058.1,
-      "teks": "Isinya perkiraan uang Anda yang masih ada di marketplace."
+      "teks": "Isinya perkiraan uang Anda yang masih ada di marketplace.",
+      "narasiDari": "[friendly] Isinya perkiraan uang Anda yang masih ada di marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/224.mp3"
     },
     {
       "mulai": 1058.3,
       "selesai": 1062.31,
       "teks": "Kalau uangnya sudah ditarik ke bank, klik Tarik Dana.",
-      "sorot": "Tarik Dana"
+      "sorot": "Tarik Dana",
+      "narasiDari": "[friendly] Kalau uangnya sudah ditarik ke bank, klik Tarik Dana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/225.mp3"
     },
     {
       "mulai": 1062.51,
       "selesai": 1066.58,
-      "teks": "Pilih rekeningnya, isi jumlah yang masuk, lalu simpan."
+      "teks": "Pilih rekeningnya, isi jumlah yang masuk, lalu simpan.",
+      "narasiDari": "[friendly] Pilih rekeningnya, isi jumlah yang masuk, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/226.mp3"
     },
     {
       "mulai": 1066.78,
       "selesai": 1071.47,
-      "teks": "Misalnya masuk Rp2.000.000. Saldo Bank langsung ikut bertambah."
+      "teks": "Misalnya masuk Rp2.000.000. Saldo Bank langsung ikut bertambah.",
+      "narasiDari": "[friendly] Misalnya masuk dua juta rupiah. Saldo Bank langsung ikut bertambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/227.mp3"
     },
     {
       "mulai": 1071.67,
       "selesai": 1075.54,
-      "teks": "Jadi jangan dicatat lagi di Kas Masuk, nanti dobel."
+      "teks": "Jadi jangan dicatat lagi di Kas Masuk, nanti dobel.",
+      "narasiDari": "[friendly] Jadi jangan dicatat lagi di Kas Masuk, nanti dobel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/228.mp3"
     },
     {
       "mulai": 1075.74,
       "selesai": 1079.95,
       "teks": "Bayar iklan dari saldo marketplace? Klik Catat Potongan.",
-      "sorot": "Catat Potongan"
+      "sorot": "Catat Potongan",
+      "narasiDari": "[friendly] Bayar iklan dari saldo marketplace? Klik Catat Potongan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/229.mp3"
     },
     {
       "mulai": 1080.15,
       "selesai": 1084.09,
       "teks": "Pilih Iklan, isi jumlah dan tanggalnya, lalu simpan.",
-      "sorot": "Iklan"
+      "sorot": "Iklan",
+      "narasiDari": "[friendly] Pilih Iklan, isi jumlah dan tanggalnya, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/230.mp3"
     },
     {
       "mulai": 1084.29,
       "selesai": 1089.26,
-      "teks": "Biaya tarik dana, kompensasi, dan penyesuaian juga dicatat di sini."
+      "teks": "Biaya tarik dana, kompensasi, dan penyesuaian juga dicatat di sini.",
+      "narasiDari": "[warmly] Biaya tarik dana, kompensasi, dan penyesuaian juga dicatat di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/231.mp3"
     },
     {
       "mulai": 1089.46,
       "selesai": 1094.09,
       "teks": "Salah catat? Di Riwayat, klik Batalkan, lalu klik sekali lagi.",
-      "sorot": "Riwayat"
+      "sorot": "Riwayat",
+      "narasiDari": "[friendly] Salah catat? Di Riwayat, klik Batalkan, lalu klik sekali lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/232.mp3"
     },
     {
       "mulai": 1094.29,
       "selesai": 1098.78,
-      "teks": "Cocokkan angkanya dengan saldo di aplikasi marketplace Anda."
+      "teks": "Cocokkan angkanya dengan saldo di aplikasi marketplace Anda.",
+      "narasiDari": "[friendly] Cocokkan angkanya dengan saldo di aplikasi marketplace Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/233.mp3"
     },
     {
       "mulai": 1098.98,
       "selesai": 1103.81,
       "teks": "Untuk melihat untungnya, buka tab Laporan, lalu pilih tanggalnya.",
-      "sorot": "Laporan"
+      "sorot": "Laporan",
+      "narasiDari": "[cheerfully] Untuk melihat untungnya, buka tab Laporan, lalu pilih tanggalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/234.mp3"
     },
     {
       "mulai": 1104.01,
       "selesai": 1108.36,
       "teks": "Pilih Tanggal Dana Diterima supaya cocok dengan Laba Rugi.",
-      "sorot": "Tanggal Dana Diterima"
+      "sorot": "Tanggal Dana Diterima",
+      "narasiDari": "[friendly] Pilih Tanggal Dana Diterima supaya cocok dengan Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/235.mp3"
     },
     {
       "mulai": 1108.56,
       "selesai": 1113.19,
       "teks": "Pilih Tanggal kemas kalau mau melihat pesanan yang dikerjakan.",
-      "sorot": "Tanggal kemas"
+      "sorot": "Tanggal kemas",
+      "narasiDari": "[friendly] Pilih Tanggal kemas kalau mau melihat pesanan yang dikerjakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/236.mp3"
     },
     {
       "mulai": 1113.39,
       "selesai": 1117.95,
-      "teks": "Di atas ada penjualan bersih, dana diterima, biaya, dan laba."
+      "teks": "Di atas ada penjualan bersih, dana diterima, biaya, dan laba.",
+      "narasiDari": "[friendly] Di atas ada penjualan bersih, dana diterima, biaya, dan laba. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/237.mp3"
     },
     {
       "mulai": 1118.15,
       "selesai": 1123.53,
-      "teks": "Labanya sudah dikurangi modal, biaya marketplace, dan iklan yang dicatat."
+      "teks": "Labanya sudah dikurangi modal, biaya marketplace, dan iklan yang dicatat.",
+      "narasiDari": "[friendly] Labanya sudah dikurangi modal, biaya marketplace, dan iklan yang dicatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/238.mp3"
     },
     {
       "mulai": 1123.73,
       "selesai": 1128.22,
       "teks": "Di bawahnya ada Perlu ditindak, isinya hal yang belum beres.",
-      "sorot": "Perlu ditindak"
+      "sorot": "Perlu ditindak",
+      "narasiDari": "[friendly] Di bawahnya ada Perlu ditindak, isinya hal yang belum beres. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/239.mp3"
     },
     {
       "mulai": 1128.42,
       "selesai": 1132.43,
-      "teks": "Lalu ada rincian per toko, per produk, dan per admin."
+      "teks": "Lalu ada rincian per toko, per produk, dan per admin.",
+      "narasiDari": "[warmly] Lalu ada rincian per toko, per produk, dan per admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/240.mp3"
     },
     {
       "mulai": 1132.63,
       "selesai": 1135.19,
       "teks": "Butuh filenya? Klik Unduh Excel.",
-      "sorot": "Unduh Excel"
+      "sorot": "Unduh Excel",
+      "narasiDari": "[friendly] Butuh filenya? Klik Unduh Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/241.mp3"
     },
     {
       "mulai": 1135.39,
       "selesai": 1140.08,
       "teks": "Terakhir, tab Toko. Di sini nama toko marketplace bisa diganti.",
-      "sorot": "Toko"
+      "sorot": "Toko",
+      "narasiDari": "[cheerfully] Terakhir, tab Toko. Di sini nama toko marketplace bisa diganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/242.mp3"
     },
     {
       "mulai": 1140.28,
       "selesai": 1144.01,
-      "teks": "Nama ini yang tampil di daftar Kasir Marketplace."
+      "teks": "Nama ini yang tampil di daftar Kasir Marketplace.",
+      "narasiDari": "[friendly] Nama ini yang tampil di daftar Kasir Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/243.mp3"
     },
     {
       "mulai": 1144.21,
       "selesai": 1149.39,
       "teks": "Di bawahnya ada kotak centang Aktif, untuk menerima scan pesanan baru.",
-      "sorot": "Aktif"
+      "sorot": "Aktif",
+      "narasiDari": "[friendly] Di bawahnya ada kotak centang Aktif, untuk menerima scan pesanan baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/244.mp3"
     },
     {
       "mulai": 1149.59,
       "selesai": 1154.63,
-      "teks": "Kalau dinonaktifkan, scan baru ditolak, tapi pesanan lama tetap ada."
+      "teks": "Kalau dinonaktifkan, scan baru ditolak, tapi pesanan lama tetap ada.",
+      "narasiDari": "[friendly] Kalau dinonaktifkan, scan baru ditolak, tapi pesanan lama tetap ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/245.mp3"
     },
     {
       "mulai": 1154.83,
       "selesai": 1158.42,
       "teks": "Kalau ada yang diubah, jangan lupa klik Simpan.",
-      "sorot": "Simpan"
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Kalau ada yang diubah, jangan lupa klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/246.mp3"
     },
     {
       "mulai": 1158.62,
       "selesai": 1161.94,
-      "teks": "Banyak, ya? Tapi kerja hariannya sederhana."
+      "teks": "Banyak, ya? Tapi kerja hariannya sederhana.",
+      "narasiDari": "[cheerfully] Banyak, ya? Tapi kerja hariannya sederhana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/247.mp3"
     },
     {
       "mulai": 1162.14,
       "selesai": 1166.49,
       "teks": "Pagi, buka Perlu perhatian, lalu bereskan yang bermasalah.",
-      "sorot": "Perlu perhatian"
+      "sorot": "Perlu perhatian",
+      "narasiDari": "[friendly] Pagi, buka Perlu perhatian, lalu bereskan yang bermasalah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/248.mp3"
     },
     {
       "mulai": 1166.69,
       "selesai": 1170.56,
       "teks": "Setelah itu, kemas semua yang ada di Perlu dikemas.",
-      "sorot": "Perlu dikemas"
+      "sorot": "Perlu dikemas",
+      "narasiDari": "[warmly] Setelah itu, kemas semua yang ada di Perlu dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/249.mp3"
     },
     {
       "mulai": 1170.76,
       "selesai": 1174.77,
       "teks": "Ada paket yang kembali? Catat di Retur hari itu juga.",
-      "sorot": "Retur"
+      "sorot": "Retur",
+      "narasiDari": "[friendly] Ada paket yang kembali? Catat di Retur hari itu juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/250.mp3"
     },
     {
       "mulai": 1174.97,
       "selesai": 1178.98,
       "teks": "Seminggu sekali, cek Input Biaya, Saldo, dan Laporan.",
-      "sorot": "Input Biaya"
+      "sorot": "Input Biaya",
+      "narasiDari": "[friendly] Seminggu sekali, cek Input Biaya, Saldo, dan Laporan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/251.mp3"
     },
     {
       "mulai": 1179.18,
       "selesai": 1183.53,
-      "teks": "Setiap ada produk baru, tautkan dulu sebelum mulai dijual."
+      "teks": "Setiap ada produk baru, tautkan dulu sebelum mulai dijual.",
+      "narasiDari": "[friendly] Setiap ada produk baru, tautkan dulu sebelum mulai dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/252.mp3"
     },
     {
       "mulai": 1183.73,
       "selesai": 1187.11,
-      "teks": "Sekarang coba tautkan satu produk Anda dulu."
+      "teks": "Sekarang coba tautkan satu produk Anda dulu.",
+      "narasiDari": "[cheerfully] Sekarang coba tautkan satu produk Anda dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/253.mp3"
     },
     {
       "mulai": 1187.31,
       "selesai": 1189.01,
-      "teks": "Selamat bekerja!"
+      "teks": "Selamat bekerja!",
+      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-shopee-dan-tiktok-shop/254.mp3"
     }
   ],
   "ringkasan": [
