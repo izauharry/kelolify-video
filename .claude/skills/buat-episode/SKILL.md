@@ -96,7 +96,10 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
 - **Pratinjau dulu:** render versi ringan (`--scale=0.5 --props='{"pratinjau":true}'` = tanpa motion blur) untuk dicek pemilik sebelum
   render penuh. Render penuh hanya satu versi, selalu bernarasi.
   Episode panjang: `node scripts/render-potongan.mjs <id> --pratinjau` merender per bagian lalu menyambungnya; sesudah revisi cukup `--ulang 3,14` (nomor dari `--daftar`),
-  bagian lain dan suaranya tidak dirender lagi. Jangan menjalankan dua sekaligus: bundelnya dipakai bersama.
+  bagian lain dan suaranya tidak dirender lagi. Tanpa `--pratinjau` = render penuh, lengkap dengan bahan QA, sampul, dan caption. Jangan menjalankan dua
+  sekaligus: bundelnya dipakai bersama.
+- **Cek video jadinya:** `python3 scripts/cek-hasil.py <id> <video.mp4>` sesudah pratinjau dan sesudah render penuh (±1 menit). Skrip ini memindai kedipan di semua
+  bingkai (5y), sambungan potongan, dan mencetak potret klik yang berdekatan (5w) untuk dilihat sendiri. Lalu `qa-visual`.
 - **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
 
 ## 7b. Daftar cek wajib sebelum mengirim (pelajaran revisi episode 1, 17–18 Des 2026)
@@ -153,7 +156,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5j. **Revisi pratinjau 3 ep3** (pemilik 18 Des): (a) **layar error/belum terisi** ("0 dari 4 item dipilih",
    "Pilih minimal satu item", "error", "gagal") tidak boleh tampil, sekejap pun: buang bingkainya (`BUANG`); cek-sop 4d
    meng-OCR rekaman tiap 0,5 dtk (butuh tesseract + bahasa `ind`/paket tesseract-ocr-ind; tanpa itu cek-sop AWAS).
-   Termasuk "Memuat…", kerangka abu-abu, halaman kosong, dan ekor kotak klik di atas halaman baru (pelajaran ep4 19 Des):
+   Termasuk "Memuat…", "Mencari…" di bawah kotak cari (A03), kerangka abu-abu, halaman kosong, dan ekor kotak klik di atas halaman baru (pelajaran ep4 19 Des):
    ganti dengan bingkai termuat (overlay still, pola `scripts/rekam/04-koreksi-bingkai.sh`), lalu tinjau ulang tiap
    0,05 dtk di sekitar setiap pindah halaman, karena OCR 0,5 dtk melewatkan kedipan pendek.
    Tutup berdasarkan NOMOR bingkai, bukan detik (22 Des: tambalan berbasis detik meleset 3-6 bingkai, "Memuat" tetap
@@ -223,7 +226,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    layar merender ulang nomor aslinya (pola penutupnya: `11-tutup-nomor.py`).
 5w. **Dua klik berdekatan (< 1,2 dtk)** (ep11, 23 Des 2026): kotak berikutnya sempat melayang di layar lama dan tombol sudah keluar layar saat
    diklik. Kini kotak, titik, dan kamera menunggu klik sebelumnya (`bebasSejak` di `LayarRekaman.tsx`, `dari`/`sampai` di `rekaman.ts`). Tetap
-   potret −0,7 s.d. +0,4 dtk pada tiap klik yang berjarak < 1,2 dtk dari klik sebelumnya di PRATINJAU jadi, bukan hanya di rekaman.
+   potret −0,7 s.d. +0,4 dtk pada tiap klik yang berjarak < 1,2 dtk dari klik sebelumnya di PRATINJAU jadi, bukan hanya di rekaman (`cek-hasil.py`).
    Ep12: kotak sorot yang menyusul klik juga menunggu kamera selesai bergeser, dan bar langkah baru berganti saat kalimat langkah itu mulai
    (cek `langkah[].mulai` = `mulai` kalimat pertamanya, jangan satu kalimat lebih awal).
 5y. **Kedipan 1-3 bingkai saat halaman berganti** (ep11, 23 Des 2026): lolos dari OCR 0,5 dtk, cek klik, dan pratinjau yang sudah di-OK. Sesudah `--gabung`
@@ -248,6 +251,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    menghilangkan kotak begitu kamera pergi, kamera menunggu kotaknya sempat dibaca, dan kotak baru menunggu kameranya hampir sampai (`rentangKotak`, `tungguKamera` di `rekaman.ts`).
    Diperiksa cek-sop 4n di setiap bingkai, memakai kode template yang sebenarnya. Garis kotaknya juga diberi sela ±2 px dari tulisan sebelah (`bersihkan-garis.py`); ikon di depan
    tulisan ikut masuk kotak.
+5af. **Kamera tidak menunggu di layar kosong** (A03, 24 Des 2026): sesudah klik yang mengganti halaman, tempat yang tadi diklik sering kosong, padahal kameranya
+   baru berangkat ±1,2 dtk sebelum elemen berikutnya. Di A03 layarnya putih sampai 1,8 dtk saat narasi sudah membahas hasilnya; lolos dari potret per klik karena
+   terjadi di antara dua klik. `node scripts/kamera-kosong.mjs <id>` membuat kameranya langsung berangkat. Diperiksa cek-sop 4o (maks 0,9 dtk).
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
    PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
@@ -283,7 +289,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
   Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
 - **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar
-  kotak, jadi di baris yang rapat bisa menimpa tulisan sebelah) → cek-sop. Hanya letak atau waktu sorot yang berubah: pakai `--data`, videonya tetap.
+  kotak, jadi di baris yang rapat bisa menimpa tulisan sebelah) → `node scripts/kamera-kosong.mjs <id>` (5af) → cek-sop. Hanya letak atau waktu sorot yang berubah: pakai `--data`, videonya tetap.
 - **Samarkan data lama toko contoh dengan daftar putih**, bukan daftar hitam: hanya nama, nomor, dan email data khusus video yang boleh tampil, sisanya diganti
   atau disembunyikan (`A03-samarkan.js`). Dialog bawaan peramban dan layar cetak tidak ikut terpotret, jadi dibuat tiruannya di halaman (`reel-halaman.js`).
 - **Benda analogi yang kecil punya bentuk ringkas** (`mini`): kartu, buku, atau rak yang tampil di bawah separuh ukurannya hanya memuat nama besar, karena rincian
