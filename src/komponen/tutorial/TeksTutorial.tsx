@@ -149,7 +149,10 @@ export const SubtitleKalimat: React.FC<{ kalimat: Kalimat[]; geser?: number; baw
       }}
     >
       <Kertas style={{ padding: "22px 30px", maxWidth: "100%" }}>
-        <div style={{ ...gayaBadan, fontWeight: 600, fontSize: 52, lineHeight: 1.22, textAlign: "center" }}>{k.teks}</div>
+        <div style={{ ...gayaBadan, fontWeight: 600, fontSize: 52, lineHeight: 1.22, textAlign: "center" }}>
+          {/* "DP-nya", "dua-duanya" tidak boleh terbelah di ujung baris (A05, 24 Des 2026): pakai tanda hubung tak terputus. */}
+          {k.teks.replace(/(\w)-(?=\w)/g, "$1\u2011")}
+        </div>
       </Kertas>
     </div>
   );
