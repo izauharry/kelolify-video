@@ -20,8 +20,9 @@ ID, MP4 = sys.argv[1:3]
 ACUAN = sys.argv[sys.argv.index('--banding') + 1] if '--banding' in sys.argv else None
 FPS, JUDUL, W, H = 60, 3, 108, 192
 KELUAR = f"out/qa/{ID}-{'banding' if ACUAN else 'hasil'}"
-nas = json.load(open(f'naskah/tutorial/{ID}.json'))
-rek = json.load(open(f"public/{nas['rekaman']}.json"))
+sys.stdout.reconfigure(encoding='utf-8')  # Windows memakai cp1252
+nas = json.load(open(f'naskah/tutorial/{ID}.json', encoding='utf-8'))
+rek = json.load(open(f"public/{nas['rekaman']}.json", encoding='utf-8'))
 menit = lambda f: f'{int(f // FPS // 60)}:{f / FPS % 60:05.2f}'
 
 def pindai():
@@ -71,7 +72,7 @@ def lembar(nama, daftar, kolom, lebar=220):
     for v, gg in gugus:
         pilih = '+'.join(f'eq(n,{f - gg[0]})' for f in gg)
         b = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{max(0, gg[0] - .4) / FPS:.5f}', '-i', v, '-vf', f"select='{pilih}',scale={lebar}:{tinggi}",
-                            '-vsync', '0', '-frames:v', str(len(gg)), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
+                            '-fps_mode', 'passthrough', '-frames:v', str(len(gg)), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
         for f, x in zip(gg, np.frombuffer(b, np.uint8).reshape(-1, tinggi, lebar, 3)):
             gambar[v, f] = Image.fromarray(x)
     for i, (f, l, *v) in enumerate(daftar):
@@ -88,7 +89,7 @@ def banding():
     if jumlah[0] != jumlah[1]:
         print(f'  GAGAL jumlah bingkainya beda: {jumlah[0]} dan {jumlah[1]}')
         return 1
-    buka = lambda f: subprocess.Popen(['ffmpeg', '-v', 'error', '-i', f, '-vf', f"select='not(mod(n,2))',scale={W}:{H}:flags=area,format=rgb24", '-vsync', '0', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
+    buka = lambda f: subprocess.Popen(['ffmpeg', '-v', 'error', '-i', f, '-vf', f"select='not(mod(n,2))',scale={W}:{H}:flags=area,format=rgb24", '-fps_mode', 'passthrough', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
     rata = lambda x: x.reshape(len(x), H // 12, 12, W // 12, 12, 3).mean(axis=(2, 4, 5), dtype=np.float32)
     selisih = lambda x, y: np.maximum(x, y) - np.minimum(x, y)
     pa, pb = buka(MP4), buka(ACUAN)
