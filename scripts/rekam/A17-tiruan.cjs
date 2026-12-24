@@ -50,7 +50,7 @@ module.exports = async function tiruan(page, awal = {}) {
         for (const [k, v] of Object.entries(D.setelan)) if (!ada.has(k) && (!minta || minta.includes(k))) isi.push({ key: k, value: v });
         return r.fulfill({ response: h, json: isi });
       }
-      if (rpc && t === 'admin_list_warehouses') { const h = await r.fetch(), b = await h.json(); return r.fulfill({ response: h, json: [...b.filter((x) => x.is_main).map((x) => ({ ...x, missing_weight_count: 0, product_count: (x.product_count ?? 0) - (G[0]?.product_count ?? 0) })), ...G] }); }
+      if (rpc && t === 'admin_list_warehouses') { const h = await r.fetch(), b = await h.json(); return r.fulfill({ response: h, json: [...b.filter((x) => x.is_main).map((x) => ({ ...x, missing_weight_count: 0, product_count: 200 - (G[0]?.product_count ?? 0) })), ...G] }); }
       if (rpc && t === 'admin_save_warehouse') { const x = q.postDataJSON(); console.log('  TIRUAN simpan gudang'); D.kurirGudang = x.p_expedition_ids; G.push(gudang({ name: x.p_name, area_id: x.p_area_id, district_key: x.p_district_key, location_label: x.p_location_label, address: x.p_warehouse_address, expedition_ids: x.p_expedition_ids })); return jawab(r, SURABAYA); }
       if (rpc && t === 'admin_set_products_warehouse') { console.log('  TIRUAN pindah gudang'); return jawab(r, q.postDataJSON().p_product_ids.length); }
       if (rpc && /^(log_|admin_(set|save|update|delete|create|archive|move|mark)|set_|save_|update_|delete_|create_|mark_)/.test(t)) { console.log(`  DIBLOKIR rpc ${t}`); return jawab(r, null); }

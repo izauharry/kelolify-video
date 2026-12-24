@@ -157,8 +157,9 @@ module.exports = {
     await R.sorot(label('JNE REG'), { k: 56, w: 'belum', nama: 'JNE lain masih tampil', tepi: 6 });
     await R.sorot(label('JNE YES'), { k: 57, w: 'JNE', nama: 'JNE YES disembunyikan', tepi: 5 });
     await R.sorot([baris('JNE REG'), baris('JNE YES')], { k: 57, w: 'semua', nama: 'semua baris JNE', tepi: 0 });
-    await R.klik(saklar('JNE YES'), { k: 58, w: 'disembunyikan', nama: 'saklar JNE YES' });
+    await R.sorot(label('JNE YES'), { k: 58, w: 'disembunyikan', nama: 'JNE YES disembunyikan', tepi: 5 });
     await R.sorot({ css: 'button[aria-label="Hapus"]', dalam: baris('JNE YES') }, { k: 58, w: 'dihapus,', nama: 'Hapus', tepi: 2 });
+    await R.klik(saklar('JNE YES'), { k: 58, w: 'dipakai', nama: 'saklar JNE YES' });
   },
   s08: async (R) => {
     await siap(R, {}); await taruh(R, baris('JNE YES'), YB); await R.segmen('08'); const N = 'JNE YES';
