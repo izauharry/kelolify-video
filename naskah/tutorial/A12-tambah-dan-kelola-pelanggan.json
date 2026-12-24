@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A12-tambah-dan-kelola-pelanggan",
   "potong": {
     "mulai": 0,
-    "selesai": 453.64
+    "selesai": 420.7
   },
   "langkah": [
     {
@@ -21,836 +21,957 @@
     {
       "nomor": 2,
       "judul": "Tambah Pelanggan: isi datanya",
-      "mulai": 32.65
+      "mulai": 31.614
     },
     {
       "nomor": 3,
       "judul": "Password, level, dan Simpan",
-      "mulai": 59.12
+      "mulai": 56.918
     },
     {
       "nomor": 4,
       "judul": "Baca kartu di Daftar Pelanggan",
-      "mulai": 109.79
+      "mulai": 103.355
     },
     {
       "nomor": 5,
       "judul": "Edit data pelanggan",
-      "mulai": 139.21
+      "mulai": 131.356
     },
     {
       "nomor": 6,
       "judul": "Isi Alamat Utama",
-      "mulai": 170.68
+      "mulai": 161.621
     },
     {
       "nomor": 7,
       "judul": "Ubah Level Pelanggan",
-      "mulai": 197.08
+      "mulai": 186.621
     },
     {
       "nomor": 8,
       "judul": "Apa itu Admin Handler",
-      "mulai": 227.41
+      "mulai": 215.548
     },
     {
       "nomor": 9,
       "judul": "Orderan Saya dan guna handler",
-      "mulai": 255.57
+      "mulai": 241.558
     },
     {
       "nomor": 10,
       "judul": "Ganti Admin Handler",
-      "mulai": 313.14
+      "mulai": 294.273
     },
     {
       "nomor": 11,
       "judul": "Banyak sekaligus: Aksi Masal",
-      "mulai": 355.45
+      "mulai": 331.793
     },
     {
       "nomor": 12,
       "judul": "Pending dan Buatkan Akun",
-      "mulai": 389.66
+      "mulai": 362.553
     },
     {
       "nomor": 13,
       "judul": "Nonaktifkan pelanggan",
-      "mulai": 422.95
+      "mulai": 393.325
     }
   ],
   "kalimat": [
     {
       "mulai": 0.4,
-      "selesai": 4.7,
+      "selesai": 4.914,
       "teks": "Halo! Ada pelanggan baru dari chat WA, tapi belum punya akun?",
-      "narasiDari": "[cheerfully] Halo! Ada pelanggan baru dari chat w.a., tapi belum punya akun? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Halo! Ada pelanggan baru dari chat w.a., tapi belum punya akun? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/001.mp3"
     },
     {
-      "mulai": 5.05,
-      "selesai": 9.13,
+      "mulai": 5.264,
+      "selesai": 8.886,
       "teks": "Di video ini kita daftarkan dia sampai bisa login sendiri.",
-      "narasiDari": "[friendly] Di video ini kita daftarkan dia sampai bisa login sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di video ini kita daftarkan dia sampai bisa login sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/002.mp3"
     },
     {
-      "mulai": 9.48,
-      "selesai": 13.99,
+      "mulai": 9.236,
+      "selesai": 13.257,
       "teks": "Sekalian mengubah datanya, levelnya, dan admin yang memegangnya.",
-      "narasiDari": "[friendly] Sekalian mengubah datanya, levelnya, dan admin yang memegangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Sekalian mengubah datanya, levelnya, dan admin yang memegangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/003.mp3"
     },
     {
-      "mulai": 14.34,
-      "selesai": 17.93,
+      "mulai": 13.607,
+      "selesai": 17.119,
       "teks": "Contohnya Maya. Dia mau rutin belanja di toko Anda.",
-      "narasiDari": "[friendly] Contohnya Maya. Dia mau rutin belanja di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Contohnya Maya. Dia mau rutin belanja di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/004.mp3"
     },
     {
-      "mulai": 18.28,
-      "selesai": 21.59,
+      "mulai": 17.469,
+      "selesai": 20.683,
       "teks": "Klik Akun di kanan bawah, lalu pilih Pelanggan.",
       "sorot": "Pelanggan",
-      "narasiDari": "[friendly] Klik Akun di kanan bawah, lalu pilih Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik Akun di kanan bawah, lalu pilih Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/005.mp3"
     },
     {
-      "mulai": 21.94,
-      "selesai": 26.09,
+      "mulai": 21.033,
+      "selesai": 24.97,
       "teks": "Sebelum menambah, cari dulu nama atau nomor WA-nya di sini.",
-      "narasiDari": "[friendly] Sebelum menambah, cari dulu nama atau nomor w.a.-nya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Sebelum menambah, cari dulu nama atau nomor w.a.-nya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/006.mp3"
     },
     {
-      "mulai": 26.44,
-      "selesai": 28.91,
+      "mulai": 25.32,
+      "selesai": 27.571,
       "teks": "Siapa tahu dia sudah pernah daftar.",
-      "narasiDari": "[friendly] Siapa tahu dia sudah pernah daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Siapa tahu dia sudah pernah daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/007.mp3"
     },
     {
-      "mulai": 29.26,
-      "selesai": 32.5,
+      "mulai": 27.921,
+      "selesai": 31.164,
       "teks": "Nama Maya belum ada, jadi kita buat akun baru.",
-      "narasiDari": "[friendly] Nama Maya belum ada, jadi kita buat akun baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Nama Maya belum ada, jadi kita buat akun baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/008.mp3"
     },
     {
-      "mulai": 32.85,
-      "selesai": 34.55,
+      "mulai": 31.814,
+      "selesai": 33.314,
       "teks": "Klik Tambah Pelanggan.",
       "sorot": "Tambah Pelanggan",
-      "narasiDari": "[friendly] Klik Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/009.mp3"
     },
     {
-      "mulai": 34.9,
-      "selesai": 39.19,
+      "mulai": 33.527,
+      "selesai": 37.653,
       "teks": "Yang bertanda bintang wajib diisi. Sisanya boleh dikosongkan.",
-      "narasiDari": "[friendly] Yang bertanda bintang wajib diisi. Sisanya boleh dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Yang bertanda bintang wajib diisi. Sisanya boleh dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/010.mp3"
     },
     {
-      "mulai": 39.54,
-      "selesai": 42.08,
+      "mulai": 38.003,
+      "selesai": 40.417,
       "teks": "Ketik nama lengkapnya, Maya Safitri.",
-      "narasiDari": "[friendly] Ketik nama lengkapnya, Maya Safitri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ketik nama lengkapnya, Maya Safitri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/011.mp3"
     },
     {
-      "mulai": 42.43,
-      "selesai": 45.32,
+      "mulai": 40.767,
+      "selesai": 43.619,
       "teks": "Nama toko diisi kalau dia berjualan lagi.",
-      "narasiDari": "[friendly] Nama toko diisi kalau dia berjualan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Nama toko diisi kalau dia berjualan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/012.mp3"
     },
     {
-      "mulai": 45.67,
-      "selesai": 48.84,
+      "mulai": 43.969,
+      "selesai": 47.059,
       "teks": "Lalu nomor WhatsApp. Pastikan angkanya benar.",
-      "narasiDari": "[friendly] Lalu nomor WhatsApp. Pastikan angkanya benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Lalu nomor WhatsApp. Pastikan angkanya benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/013.mp3"
     },
     {
-      "mulai": 49.19,
-      "selesai": 52.57,
+      "mulai": 47.409,
+      "selesai": 50.54,
       "teks": "Nomor ini dipakai Maya untuk login ke toko Anda.",
-      "narasiDari": "[friendly] Nomor ini dipakai Maya untuk login ke toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Nomor ini dipakai Maya untuk login ke toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/014.mp3"
     },
     {
-      "mulai": 52.92,
-      "selesai": 55.59,
+      "mulai": 50.89,
+      "selesai": 53.542,
       "teks": "Satu nomor hanya bisa untuk satu akun.",
-      "narasiDari": "[friendly] Satu nomor hanya bisa untuk satu akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Satu nomor hanya bisa untuk satu akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/015.mp3"
     },
     {
-      "mulai": 55.94,
-      "selesai": 58.97,
+      "mulai": 53.892,
+      "selesai": 56.468,
       "teks": "Email boleh dilewati kalau dia tidak punya.",
-      "narasiDari": "[friendly] Email boleh dilewati kalau dia tidak punya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Email boleh dilewati kalau dia tidak punya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/016.mp3"
     },
     {
-      "mulai": 59.32,
-      "selesai": 63.33,
+      "mulai": 57.118,
+      "selesai": 60.853,
       "teks": "Berikutnya, password sementara. Minimal delapan karakter.",
-      "narasiDari": "[friendly] Berikutnya, password sementara. Minimal delapan karakter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Berikutnya, password sementara. Minimal delapan karakter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/017.mp3"
     },
     {
-      "mulai": 63.68,
-      "selesai": 66.78,
+      "mulai": 61.203,
+      "selesai": 64.248,
       "teks": "Malas mengarang sendiri? Klik Buat otomatis.",
       "sorot": "Buat otomatis",
-      "narasiDari": "[cheerfully] Malas mengarang sendiri? Klik Buat otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Malas mengarang sendiri? Klik Buat otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/018.mp3"
     },
     {
-      "mulai": 67.13,
-      "selesai": 69.81,
+      "mulai": 64.598,
+      "selesai": 66.779,
       "teks": "Salin dulu passwordnya sebelum lanjut.",
-      "narasiDari": "[friendly] Salin dulu passwordnya sebelum lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Salin dulu passwordnya sebelum lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/019.mp3"
     },
     {
-      "mulai": 70.16,
-      "selesai": 73.96,
+      "mulai": 67.129,
+      "selesai": 70.37,
       "teks": "Setelah disimpan, password ini tidak ditampilkan lagi.",
-      "narasiDari": "[friendly] Setelah disimpan, password ini tidak ditampilkan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Setelah disimpan, password ini tidak ditampilkan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/020.mp3"
     },
     {
-      "mulai": 74.31,
-      "selesai": 77.13,
+      "mulai": 70.72,
+      "selesai": 73.167,
       "teks": "Di bawahnya ada pilihan level pelanggan.",
-      "narasiDari": "[friendly] Di bawahnya ada pilihan level pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di bawahnya ada pilihan level pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/021.mp3"
     },
     {
-      "mulai": 77.48,
-      "selesai": 82.06,
+      "mulai": 73.517,
+      "selesai": 77.875,
       "teks": "Customer Biasa artinya belanja dengan harga normal, tanpa diskon.",
       "sorot": "Customer Biasa",
-      "narasiDari": "[friendly] Customer Biasa artinya belanja dengan harga normal, tanpa diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Customer Biasa artinya belanja dengan harga normal, tanpa diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/022.mp3"
     },
     {
-      "mulai": 82.41,
-      "selesai": 86.28,
+      "mulai": 78.225,
+      "selesai": 81.365,
       "teks": "Level lainnya dapat diskon sesuai persen yang tertulis.",
-      "narasiDari": "[friendly] Level lainnya dapat diskon sesuai persen yang tertulis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Level lainnya dapat diskon sesuai persen yang tertulis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/023.mp3"
     },
     {
-      "mulai": 86.63,
-      "selesai": 90.15,
+      "mulai": 81.715,
+      "selesai": 85.159,
       "teks": "Maya masih baru, jadi kita biarkan Customer Biasa.",
       "sorot": "Customer Biasa",
-      "narasiDari": "[friendly] Maya masih baru, jadi kita biarkan Customer Biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Maya masih baru, jadi kita biarkan Customer Biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/024.mp3"
     },
     {
-      "mulai": 90.5,
-      "selesai": 93.67,
+      "mulai": 85.509,
+      "selesai": 88.108,
       "teks": "Pilihan admin handler sudah terisi nama Anda.",
-      "narasiDari": "[friendly] Pilihan admin handler sudah terisi nama Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pilihan admin handler sudah terisi nama Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/025.mp3"
     },
     {
-      "mulai": 94.02,
-      "selesai": 96.77,
+      "mulai": 88.458,
+      "selesai": 91.348,
       "teks": "Biarkan dulu. Nanti kita bahas gunanya.",
-      "narasiDari": "[friendly] Biarkan dulu. Nanti kita bahas gunanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Biarkan dulu. Nanti kita bahas gunanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/026.mp3"
     },
     {
-      "mulai": 97.12,
-      "selesai": 98.88,
+      "mulai": 91.698,
+      "selesai": 93.539,
       "teks": "Kalau sudah, klik Simpan.",
       "sorot": "Simpan",
-      "narasiDari": "[friendly] Kalau sudah, klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kalau sudah, klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/027.mp3"
     },
     {
-      "mulai": 99.23,
-      "selesai": 102.82,
+      "mulai": 93.889,
+      "selesai": 96.981,
       "teks": "Akunnya langsung aktif, tanpa perlu disetujui lagi.",
-      "narasiDari": "[friendly] Akunnya langsung aktif, tanpa perlu disetujui lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Akunnya langsung aktif, tanpa perlu disetujui lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/028.mp3"
     },
     {
-      "mulai": 103.17,
-      "selesai": 106.05,
+      "mulai": 97.331,
+      "selesai": 99.832,
       "teks": "Kirim nomor WA dan password tadi ke Maya.",
-      "narasiDari": "[friendly] Kirim nomor w.a. dan password tadi ke Maya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kirim nomor w.a. dan password tadi ke Maya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/029.mp3"
     },
     {
-      "mulai": 106.4,
-      "selesai": 109.64,
+      "mulai": 100.182,
+      "selesai": 102.905,
       "teks": "Dia tinggal login, lalu bisa langsung belanja.",
-      "narasiDari": "[friendly] Dia tinggal login, lalu bisa langsung belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Dia tinggal login, lalu bisa langsung belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/030.mp3"
     },
     {
-      "mulai": 109.99,
-      "selesai": 113.45,
+      "mulai": 103.555,
+      "selesai": 106.771,
       "teks": "Sekarang nama Maya sudah ada di Daftar Pelanggan.",
       "sorot": "Daftar Pelanggan",
-      "narasiDari": "[cheerfully] Sekarang nama Maya sudah ada di Daftar Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Sekarang nama Maya sudah ada di Daftar Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/031.mp3"
     },
     {
-      "mulai": 113.8,
-      "selesai": 116.19,
+      "mulai": 107.121,
+      "selesai": 109.778,
       "teks": "Di kartunya ada nama dan nomor WA.",
-      "narasiDari": "[friendly] Di kartunya ada nama dan nomor w.a. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di kartunya ada nama dan nomor w.a. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/032.mp3"
     },
     {
-      "mulai": 116.54,
-      "selesai": 119.22,
+      "mulai": 110.128,
+      "selesai": 111.997,
       "teks": "Klik nomornya kalau mau langsung chat.",
-      "narasiDari": "[friendly] Klik nomornya kalau mau langsung chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik nomornya kalau mau langsung chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/033.mp3"
     },
     {
-      "mulai": 119.57,
-      "selesai": 122.88,
+      "mulai": 112.347,
+      "selesai": 115.761,
       "teks": "Aktif artinya dia sudah bisa login dan belanja.",
       "sorot": "Aktif",
-      "narasiDari": "[friendly] Aktif artinya dia sudah bisa login dan belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Aktif artinya dia sudah bisa login dan belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/034.mp3"
     },
     {
-      "mulai": 123.23,
-      "selesai": 127.03,
+      "mulai": 116.111,
+      "selesai": 119.498,
       "teks": "Label di sebelahnya adalah level dan admin handlernya.",
-      "narasiDari": "[friendly] Label di sebelahnya adalah level dan admin handlernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Label di sebelahnya adalah level dan admin handlernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/035.mp3"
     },
     {
-      "mulai": 127.38,
-      "selesai": 131.04,
+      "mulai": 119.848,
+      "selesai": 123.243,
       "teks": "Ada juga total belanja dan kapan terakhir dia pesan.",
-      "narasiDari": "[friendly] Ada juga total belanja dan kapan terakhir dia pesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ada juga total belanja dan kapan terakhir dia pesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/036.mp3"
     },
     {
-      "mulai": 131.39,
-      "selesai": 135.47,
+      "mulai": 123.593,
+      "selesai": 127.701,
       "teks": "Maya baru didaftarkan, jadi tulisannya Belum pernah order.",
-      "narasiDari": "[friendly] Maya baru didaftarkan, jadi tulisannya Belum pernah order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Maya baru didaftarkan, jadi tulisannya Belum pernah order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/037.mp3"
     },
     {
-      "mulai": 135.82,
-      "selesai": 139.06,
+      "mulai": 128.051,
+      "selesai": 130.906,
       "teks": "Kalau dia pesan lewat chat, klik Buat Pesanan.",
       "sorot": "Buat Pesanan",
-      "narasiDari": "[friendly] Kalau dia pesan lewat chat, klik Buat Pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kalau dia pesan lewat chat, klik Buat Pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/038.mp3"
     },
     {
-      "mulai": 139.41,
-      "selesai": 143.29,
+      "mulai": 131.556,
+      "selesai": 135.505,
       "teks": "Ada yang salah ketik, atau Maya ganti nomor? Klik Edit.",
       "sorot": "Edit",
-      "narasiDari": "[friendly] Ada yang salah ketik, atau Maya ganti nomor? Klik Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ada yang salah ketik, atau Maya ganti nomor? Klik Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/039.mp3"
     },
     {
-      "mulai": 143.64,
-      "selesai": 147.58,
+      "mulai": 135.855,
+      "selesai": 140.419,
       "teks": "Di tab General ada nama, nomor WA, email, dan nama toko.",
       "sorot": "General",
-      "narasiDari": "[friendly] Di tab General ada nama, nomor w.a., email, dan nama toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di tab General ada nama, nomor w.a., email, dan nama toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/040.mp3"
     },
     {
-      "mulai": 147.93,
-      "selesai": 151.73,
+      "mulai": 140.769,
+      "selesai": 144.336,
       "teks": "Misalnya kita tambahkan nama tokonya, Maya Collection.",
-      "narasiDari": "[friendly] Misalnya kita tambahkan nama tokonya, Maya Collection. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Misalnya kita tambahkan nama tokonya, Maya Collection. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/041.mp3"
     },
     {
-      "mulai": 152.08,
-      "selesai": 154.76,
+      "mulai": 144.686,
+      "selesai": 147.203,
       "teks": "Lalu klik Simpan di bagian atas layar.",
       "sorot": "Simpan",
-      "narasiDari": "[friendly] Lalu klik Simpan di bagian atas layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Lalu klik Simpan di bagian atas layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/042.mp3"
     },
     {
-      "mulai": 155.11,
-      "selesai": 158.42,
+      "mulai": 147.553,
+      "selesai": 150.523,
       "teks": "Tunggu sampai muncul tulisan Berhasil disimpan.",
-      "narasiDari": "[friendly] Tunggu sampai muncul tulisan Berhasil disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Tunggu sampai muncul tulisan Berhasil disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/043.mp3"
     },
     {
-      "mulai": 158.77,
-      "selesai": 162.64,
+      "mulai": 150.873,
+      "selesai": 154.459,
       "teks": "Kalau nomor WA-nya diganti, dia login pakai nomor baru.",
-      "narasiDari": "[friendly] Kalau nomor w.a.-nya diganti, dia login pakai nomor baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kalau nomor w.a.-nya diganti, dia login pakai nomor baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/044.mp3"
     },
     {
-      "mulai": 162.99,
-      "selesai": 166.51,
+      "mulai": 154.809,
+      "selesai": 157.594,
       "teks": "Tab Keranjang berisi barang yang sedang dia pesan.",
       "sorot": "Keranjang",
-      "narasiDari": "[friendly] Tab Keranjang berisi barang yang sedang dia pesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Tab Keranjang berisi barang yang sedang dia pesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/045.mp3"
     },
     {
-      "mulai": 166.86,
-      "selesai": 170.53,
+      "mulai": 157.944,
+      "selesai": 161.171,
       "teks": "Tab Laporan berisi total order dan total belanjanya.",
       "sorot": "Laporan",
-      "narasiDari": "[friendly] Tab Laporan berisi total order dan total belanjanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Tab Laporan berisi total order dan total belanjanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/046.mp3"
     },
     {
-      "mulai": 170.88,
-      "selesai": 173.83,
+      "mulai": 161.821,
+      "selesai": 164.79,
       "teks": "Masih di General, ada bagian Alamat Utama.",
       "sorot": "Alamat Utama",
-      "narasiDari": "[friendly] Masih di General, ada bagian Alamat Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Masih di General, ada bagian Alamat Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/047.mp3"
     },
     {
-      "mulai": 174.18,
-      "selesai": 177.78,
+      "mulai": 165.14,
+      "selesai": 168.067,
       "teks": "Isi kalau Maya sudah mengirim alamatnya lewat chat.",
-      "narasiDari": "[friendly] Isi kalau Maya sudah mengirim alamatnya lewat chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Isi kalau Maya sudah mengirim alamatnya lewat chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/048.mp3"
     },
     {
-      "mulai": 178.13,
-      "selesai": 179.89,
+      "mulai": 168.417,
+      "selesai": 170.013,
       "teks": "Klik Tambah Alamat Utama.",
       "sorot": "Tambah Alamat Utama",
-      "narasiDari": "[friendly] Klik Tambah Alamat Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik Tambah Alamat Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/049.mp3"
     },
     {
-      "mulai": 180.24,
-      "selesai": 183.83,
+      "mulai": 170.363,
+      "selesai": 173.929,
       "teks": "Isi nama penerima, nomor HP, dan alamat lengkapnya.",
-      "narasiDari": "[friendly] Isi nama penerima, nomor hapé, dan alamat lengkapnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Isi nama penerima, nomor hapé, dan alamat lengkapnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/050.mp3"
     },
     {
-      "mulai": 184.18,
-      "selesai": 187.98,
+      "mulai": 174.279,
+      "selesai": 177.802,
       "teks": "Ketik kecamatannya, lalu pilih yang cocok dari daftar.",
-      "narasiDari": "[friendly] Ketik kecamatannya, lalu pilih yang cocok dari daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ketik kecamatannya, lalu pilih yang cocok dari daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/051.mp3"
     },
     {
-      "mulai": 188.33,
-      "selesai": 190.87,
+      "mulai": 178.152,
+      "selesai": 180.526,
       "teks": "Kota dan provinsinya terisi sendiri.",
-      "narasiDari": "[friendly] Kota dan provinsinya terisi sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kota dan provinsinya terisi sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/052.mp3"
     },
     {
-      "mulai": 191.22,
-      "selesai": 192.92,
+      "mulai": 180.876,
+      "selesai": 182.527,
       "teks": "Lalu klik Simpan Alamat.",
       "sorot": "Simpan Alamat",
-      "narasiDari": "[friendly] Lalu klik Simpan Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Lalu klik Simpan Alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/053.mp3"
     },
     {
-      "mulai": 193.27,
-      "selesai": 196.93,
+      "mulai": 182.877,
+      "selesai": 186.171,
       "teks": "Dengan alamat ini, ongkirnya bisa dihitung otomatis.",
-      "narasiDari": "[friendly] Dengan alamat ini, ongkirnya bisa dihitung otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Dengan alamat ini, ongkirnya bisa dihitung otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/054.mp3"
     },
     {
-      "mulai": 197.28,
-      "selesai": 201.08,
+      "mulai": 186.821,
+      "selesai": 190.541,
       "teks": "Maya sekarang sudah rutin belanja. Saatnya naik level.",
-      "narasiDari": "[cheerfully] Maya sekarang sudah rutin belanja. Saatnya naik level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Maya sekarang sudah rutin belanja. Saatnya naik level. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/055.mp3"
     },
     {
-      "mulai": 201.43,
-      "selesai": 204.46,
+      "mulai": 190.891,
+      "selesai": 193.942,
       "teks": "Di Info Akun, buka pilihan Level Pelanggan.",
       "sorot": "Level Pelanggan",
-      "narasiDari": "[friendly] Di Info Akun, buka pilihan Level Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di Info Akun, buka pilihan Level Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/056.mp3"
     },
     {
-      "mulai": 204.81,
-      "selesai": 207.91,
+      "mulai": 194.292,
+      "selesai": 196.921,
       "teks": "Persen di belakang nama level itu diskonnya.",
-      "narasiDari": "[friendly] Persen di belakang nama level itu diskonnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Persen di belakang nama level itu diskonnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/057.mp3"
     },
     {
-      "mulai": 208.26,
-      "selesai": 211.5,
+      "mulai": 197.271,
+      "selesai": 200.517,
       "teks": "Kita pilih level pertama, diskonnya 10 persen.",
-      "narasiDari": "[friendly] Kita pilih level pertama, diskonnya sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kita pilih level pertama, diskonnya sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/058.mp3"
     },
     {
-      "mulai": 211.85,
-      "selesai": 216.0,
+      "mulai": 200.867,
+      "selesai": 205.013,
       "teks": "Jangan lupa klik Simpan. Tanpa itu, levelnya belum berubah.",
       "sorot": "Simpan",
-      "narasiDari": "[friendly] Jangan lupa klik Simpan. Tanpa itu, levelnya belum berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Jangan lupa klik Simpan. Tanpa itu, levelnya belum berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/059.mp3"
     },
     {
-      "mulai": 216.35,
-      "selesai": 220.37,
+      "mulai": 205.363,
+      "selesai": 208.851,
       "teks": "Mulai pesanan berikutnya, Maya dapat harga level barunya.",
-      "narasiDari": "[friendly] Mulai pesanan berikutnya, Maya dapat harga level barunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Mulai pesanan berikutnya, Maya dapat harga level barunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/060.mp3"
     },
     {
-      "mulai": 220.72,
-      "selesai": 223.88,
+      "mulai": 209.201,
+      "selesai": 211.689,
       "teks": "Tagihan yang sudah dibuat tidak ikut berubah.",
-      "narasiDari": "[friendly] Tagihan yang sudah dibuat tidak ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Tagihan yang sudah dibuat tidak ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/061.mp3"
     },
     {
-      "mulai": 224.23,
-      "selesai": 227.26,
+      "mulai": 212.039,
+      "selesai": 215.098,
       "teks": "Levelnya mau diturunkan? Caranya sama saja.",
-      "narasiDari": "[friendly] Levelnya mau diturunkan? Caranya sama saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Levelnya mau diturunkan? Caranya sama saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/062.mp3"
     },
     {
-      "mulai": 227.61,
-      "selesai": 230.01,
+      "mulai": 215.748,
+      "selesai": 217.825,
       "teks": "Sekarang kita bahas Admin Handler.",
       "sorot": "Admin Handler",
-      "narasiDari": "[friendly] Sekarang kita bahas Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Sekarang kita bahas Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/063.mp3"
     },
     {
-      "mulai": 230.36,
-      "selesai": 234.23,
+      "mulai": 218.175,
+      "selesai": 221.268,
       "teks": "Admin Handler adalah admin yang memegang pelanggan ini.",
       "sorot": "Admin Handler",
-      "narasiDari": "[friendly] Admin Handler adalah admin yang memegang pelanggan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Admin Handler adalah admin yang memegang pelanggan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/064.mp3"
     },
     {
-      "mulai": 234.58,
-      "selesai": 239.02,
+      "mulai": 221.618,
+      "selesai": 225.742,
       "teks": "Dia yang membalas chat, menagih, sampai mengurus pengirimannya.",
-      "narasiDari": "[friendly] Dia yang membalas chat, menagih, sampai mengurus pengirimannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Dia yang membalas chat, menagih, sampai mengurus pengirimannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/065.mp3"
     },
     {
-      "mulai": 239.37,
-      "selesai": 243.03,
+      "mulai": 226.092,
+      "selesai": 229.875,
       "teks": "Bayangkan toko Anda punya dua admin, Dewi dan Siska.",
-      "narasiDari": "[friendly] Bayangkan toko Anda punya dua admin, Dewi dan Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Bayangkan toko Anda punya dua admin, Dewi dan Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/066.mp3"
     },
     {
-      "mulai": 243.38,
-      "selesai": 246.41,
+      "mulai": 230.225,
+      "selesai": 233.195,
       "teks": "Pelanggannya ratusan. Siapa mengurus siapa?",
-      "narasiDari": "[friendly] Pelanggannya ratusan. Siapa mengurus siapa? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pelanggannya ratusan. Siapa mengurus siapa? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/067.mp3"
     },
     {
-      "mulai": 246.76,
-      "selesai": 251.05,
+      "mulai": 233.545,
+      "selesai": 236.955,
       "teks": "Dengan handler, tiap admin punya daftar pelanggannya sendiri.",
-      "narasiDari": "[friendly] Dengan handler, tiap admin punya daftar pelanggannya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Dengan handler, tiap admin punya daftar pelanggannya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/068.mp3"
     },
     {
-      "mulai": 251.4,
-      "selesai": 255.42,
+      "mulai": 237.305,
+      "selesai": 241.108,
       "teks": "Jadi tidak ada yang ditagih dua kali atau malah terlewat.",
-      "narasiDari": "[friendly] Jadi tidak ada yang ditagih dua kali atau malah terlewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Jadi tidak ada yang ditagih dua kali atau malah terlewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/069.mp3"
     },
     {
-      "mulai": 255.77,
-      "selesai": 258.02,
+      "mulai": 241.758,
+      "selesai": 244.254,
       "teks": "Guna pertama, membagi pekerjaan.",
-      "narasiDari": "[friendly] Guna pertama, membagi pekerjaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Guna pertama, membagi pekerjaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/070.mp3"
     },
     {
-      "mulai": 258.37,
-      "selesai": 261.54,
+      "mulai": 244.604,
+      "selesai": 247.877,
       "teks": "Buka Pusat Tindakan, lalu pilih Orderan Saya.",
       "sorot": "Orderan Saya",
-      "narasiDari": "[friendly] Buka Pusat Tindakan, lalu pilih Orderan Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Buka Pusat Tindakan, lalu pilih Orderan Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/071.mp3"
     },
     {
-      "mulai": 261.89,
-      "selesai": 265.97,
+      "mulai": 248.227,
+      "selesai": 251.298,
       "teks": "Yang tampil hanya pesanan dari pelanggan yang Anda pegang.",
-      "narasiDari": "[friendly] Yang tampil hanya pesanan dari pelanggan yang Anda pegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Yang tampil hanya pesanan dari pelanggan yang Anda pegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/072.mp3"
     },
     {
-      "mulai": 266.32,
-      "selesai": 269.85,
+      "mulai": 251.648,
+      "selesai": 255.252,
       "teks": "Pilihan yang sama ada di Keep & Kirim dan Tagihan.",
       "sorot": "Keep & Kirim",
-      "narasiDari": "[friendly] Pilihan yang sama ada di kip dan Kirim dan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pilihan yang sama ada di kip dan Kirim dan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/073.mp3"
     },
     {
-      "mulai": 270.2,
-      "selesai": 274.14,
+      "mulai": 255.602,
+      "selesai": 258.623,
       "teks": "Pilih Semua kalau mau melihat pelanggan admin lain juga.",
       "sorot": "Semua",
-      "narasiDari": "[friendly] Pilih Semua kalau mau melihat pelanggan admin lain juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pilih Semua kalau mau melihat pelanggan admin lain juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/074.mp3"
     },
     {
-      "mulai": 274.49,
-      "selesai": 277.87,
+      "mulai": 258.973,
+      "selesai": 262.278,
       "teks": "Jadi handler tidak menutup data dari admin lain.",
-      "narasiDari": "[friendly] Jadi handler tidak menutup data dari admin lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Jadi handler tidak menutup data dari admin lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/075.mp3"
     },
     {
-      "mulai": 278.22,
-      "selesai": 281.95,
+      "mulai": 262.628,
+      "selesai": 265.874,
       "teks": "Guna kedua, chat pelanggan masuk ke admin yang tepat.",
-      "narasiDari": "[friendly] Guna kedua, chat pelanggan masuk ke admin yang tepat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Guna kedua, chat pelanggan masuk ke admin yang tepat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/076.mp3"
     },
     {
-      "mulai": 282.3,
-      "selesai": 285.54,
+      "mulai": 266.224,
+      "selesai": 268.726,
       "teks": "Maya klik tombol WhatsApp di halaman bayarnya.",
-      "narasiDari": "[friendly] Maya klik tombol WhatsApp di halaman bayarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Maya klik tombol WhatsApp di halaman bayarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/077.mp3"
     },
     {
-      "mulai": 285.89,
-      "selesai": 289.55,
+      "mulai": 269.076,
+      "selesai": 271.952,
       "teks": "Chatnya langsung masuk ke nomor WA admin handlernya.",
-      "narasiDari": "[friendly] Chatnya langsung masuk ke nomor w.a. admin handlernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Chatnya langsung masuk ke nomor w.a. admin handlernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/078.mp3"
     },
     {
-      "mulai": 289.9,
-      "selesai": 294.2,
+      "mulai": 272.302,
+      "selesai": 276.672,
       "teks": "Syaratnya, nomor WA admin itu sudah diisi di Manajemen Admin.",
       "sorot": "Manajemen Admin",
-      "narasiDari": "[friendly] Syaratnya, nomor w.a. admin itu sudah diisi di Manajemen Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Syaratnya, nomor w.a. admin itu sudah diisi di Manajemen Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/079.mp3"
     },
     {
-      "mulai": 294.55,
-      "selesai": 297.72,
+      "mulai": 277.022,
+      "selesai": 280.172,
       "teks": "Kalau kosong, chatnya masuk ke nomor WA toko.",
-      "narasiDari": "[friendly] Kalau kosong, chatnya masuk ke nomor w.a. toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kalau kosong, chatnya masuk ke nomor w.a. toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/080.mp3"
     },
     {
-      "mulai": 298.07,
-      "selesai": 300.88,
+      "mulai": 280.522,
+      "selesai": 283.394,
       "teks": "Guna ketiga, paket lebih mudah dikenali.",
-      "narasiDari": "[friendly] Guna ketiga, paket lebih mudah dikenali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Guna ketiga, paket lebih mudah dikenali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/081.mp3"
     },
     {
-      "mulai": 301.23,
-      "selesai": 305.04,
+      "mulai": 283.744,
+      "selesai": 286.855,
       "teks": "Nama handler ikut tercetak di label barcode barangnya.",
-      "narasiDari": "[friendly] Nama handler ikut tercetak di label barcode barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Nama handler ikut tercetak di label barcode barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/082.mp3"
     },
     {
-      "mulai": 305.39,
-      "selesai": 307.78,
+      "mulai": 287.205,
+      "selesai": 289.334,
       "teks": "Terakhir, untuk menghitung komisi.",
-      "narasiDari": "[friendly] Terakhir, untuk menghitung komisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Terakhir, untuk menghitung komisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/083.mp3"
     },
     {
-      "mulai": 308.13,
-      "selesai": 312.99,
+      "mulai": 289.684,
+      "selesai": 293.823,
       "teks": "Kalau Komisi Admin dipakai, komisinya masuk ke handler pelanggan itu.",
       "sorot": "Komisi Admin",
-      "narasiDari": "[friendly] Kalau Komisi Admin dipakai, komisinya masuk ke handler pelanggan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kalau Komisi Admin dipakai, komisinya masuk ke handler pelanggan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/084.mp3"
     },
     {
-      "mulai": 313.34,
-      "selesai": 316.02,
+      "mulai": 294.473,
+      "selesai": 297.115,
       "teks": "Misalnya Maya sekarang dipegang Siska.",
-      "narasiDari": "[friendly] Misalnya Maya sekarang dipegang Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Misalnya Maya sekarang dipegang Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/085.mp3"
     },
     {
-      "mulai": 316.37,
-      "selesai": 320.1,
+      "mulai": 297.465,
+      "selesai": 300.916,
       "teks": "Klik Edit di kartu Maya, lalu turun ke Admin Handler.",
       "sorot": "Admin Handler",
-      "narasiDari": "[friendly] Klik Edit di kartu Maya, lalu turun ke Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik Edit di kartu Maya, lalu turun ke Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/086.mp3"
     },
     {
-      "mulai": 320.45,
-      "selesai": 324.75,
+      "mulai": 301.266,
+      "selesai": 304.588,
       "teks": "Angka di belakang nama adalah jumlah pelanggan yang dipegang.",
-      "narasiDari": "[friendly] Angka di belakang nama adalah jumlah pelanggan yang dipegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Angka di belakang nama adalah jumlah pelanggan yang dipegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/087.mp3"
     },
     {
-      "mulai": 325.1,
-      "selesai": 326.8,
+      "mulai": 304.938,
+      "selesai": 306.438,
       "teks": "Pilih Siska.",
-      "narasiDari": "[friendly] Pilih Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pilih Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/088.mp3"
     },
     {
-      "mulai": 327.15,
-      "selesai": 330.88,
+      "mulai": 306.458,
+      "selesai": 309.405,
       "teks": "Yang ini langsung tersimpan, tidak perlu klik Simpan.",
-      "narasiDari": "[friendly] Yang ini langsung tersimpan, tidak perlu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Yang ini langsung tersimpan, tidak perlu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/089.mp3"
     },
     {
-      "mulai": 331.23,
-      "selesai": 335.17,
+      "mulai": 309.755,
+      "selesai": 313.595,
       "teks": "Kembali ke daftar, label di kartu Maya sudah jadi Siska.",
-      "narasiDari": "[cheerfully] Kembali ke daftar, label di kartu Maya sudah jadi Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Kembali ke daftar, label di kartu Maya sudah jadi Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/090.mp3"
     },
     {
-      "mulai": 335.52,
-      "selesai": 339.54,
+      "mulai": 313.945,
+      "selesai": 317.346,
       "teks": "Pesanan Maya sekarang muncul di Orderan Saya milik Siska.",
       "sorot": "Orderan Saya",
-      "narasiDari": "[friendly] Pesanan Maya sekarang muncul di Orderan Saya milik Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pesanan Maya sekarang muncul di Orderan Saya milik Siska. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/091.mp3"
     },
     {
-      "mulai": 339.89,
-      "selesai": 342.35,
+      "mulai": 317.696,
+      "selesai": 320.104,
       "teks": "Ada juga pilihan Tidak ada handler.",
       "sorot": "Tidak ada handler",
-      "narasiDari": "[friendly] Ada juga pilihan Tidak ada handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ada juga pilihan Tidak ada handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/092.mp3"
     },
     {
-      "mulai": 342.7,
-      "selesai": 347.42,
+      "mulai": 320.454,
+      "selesai": 324.615,
       "teks": "Hati-hati, pesanannya jadi tidak muncul di Orderan Saya siapa saja.",
       "sorot": "Orderan Saya",
-      "narasiDari": "[friendly] Hati-hati, pesanannya jadi tidak muncul di Orderan Saya siapa saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Hati-hati, pesanannya jadi tidak muncul di Orderan Saya siapa saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/093.mp3"
     },
     {
-      "mulai": 347.77,
-      "selesai": 352.28,
+      "mulai": 324.965,
+      "selesai": 329.137,
       "teks": "Muncul tulisan Gagal? Artinya pelanggan itu dipegang admin lain.",
-      "narasiDari": "[friendly] Muncul tulisan Gagal? Artinya pelanggan itu dipegang admin lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Muncul tulisan Gagal? Artinya pelanggan itu dipegang admin lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/094.mp3"
     },
     {
-      "mulai": 352.63,
-      "selesai": 355.3,
+      "mulai": 329.487,
+      "selesai": 331.343,
       "teks": "Minta Super Admin yang memindahkannya.",
       "sorot": "Super Admin",
-      "narasiDari": "[friendly] Minta Super Admin yang memindahkannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Minta Super Admin yang memindahkannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/095.mp3"
     },
     {
-      "mulai": 355.65,
-      "selesai": 359.95,
+      "mulai": 331.993,
+      "selesai": 335.453,
       "teks": "Ada admin yang keluar, dan pelanggannya harus dipindah semua?",
-      "narasiDari": "[friendly] Ada admin yang keluar, dan pelanggannya harus dipindah semua? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ada admin yang keluar, dan pelanggannya harus dipindah semua? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/096.mp3"
     },
     {
-      "mulai": 360.3,
-      "selesai": 362.69,
+      "mulai": 335.803,
+      "selesai": 337.947,
       "teks": "Tidak perlu diganti satu per satu.",
-      "narasiDari": "[friendly] Tidak perlu diganti satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Tidak perlu diganti satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/097.mp3"
     },
     {
-      "mulai": 363.04,
-      "selesai": 366.07,
+      "mulai": 338.297,
+      "selesai": 341.248,
       "teks": "Centang pelanggannya, lalu klik Aksi Masal.",
       "sorot": "Aksi Masal",
-      "narasiDari": "[friendly] Centang pelanggannya, lalu klik Aksi Masal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Centang pelanggannya, lalu klik Aksi Masal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/098.mp3"
     },
     {
-      "mulai": 366.42,
-      "selesai": 370.57,
+      "mulai": 341.598,
+      "selesai": 345.268,
       "teks": "Pilih Tetapkan Admin Handler, lalu nama admin penggantinya.",
       "sorot": "Tetapkan Admin Handler",
-      "narasiDari": "[friendly] Pilih Tetapkan Admin Handler, lalu nama admin penggantinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pilih Tetapkan Admin Handler, lalu nama admin penggantinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/099.mp3"
     },
     {
-      "mulai": 370.92,
-      "selesai": 375.36,
+      "mulai": 345.618,
+      "selesai": 350.161,
       "teks": "Terakhir klik Terapkan, dan handler semuanya langsung berganti.",
-      "narasiDari": "[friendly] Terakhir klik Terapkan, dan handler semuanya langsung berganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Terakhir klik Terapkan, dan handler semuanya langsung berganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/100.mp3"
     },
     {
-      "mulai": 375.71,
-      "selesai": 378.39,
+      "mulai": 350.511,
+      "selesai": 352.7,
       "teks": "Ganti level banyak orang juga di sini.",
-      "narasiDari": "[friendly] Ganti level banyak orang juga di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ganti level banyak orang juga di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/101.mp3"
     },
     {
-      "mulai": 378.74,
-      "selesai": 381.2,
+      "mulai": 353.05,
+      "selesai": 355.289,
       "teks": "Pilihannya Tetapkan Grup Pelanggan.",
       "sorot": "Tetapkan Grup Pelanggan",
-      "narasiDari": "[friendly] Pilihannya Tetapkan Grup Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pilihannya Tetapkan Grup Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/102.mp3"
     },
     {
-      "mulai": 381.55,
-      "selesai": 384.93,
+      "mulai": 355.639,
+      "selesai": 358.375,
       "teks": "Pelanggan baru juga bisa dapat handler otomatis.",
-      "narasiDari": "[friendly] Pelanggan baru juga bisa dapat handler otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pelanggan baru juga bisa dapat handler otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/103.mp3"
     },
     {
-      "mulai": 385.28,
-      "selesai": 389.51,
+      "mulai": 358.725,
+      "selesai": 362.103,
       "teks": "Aturannya di Grup Pelanggan, kita bahas di video tersendiri.",
       "sorot": "Grup Pelanggan",
-      "narasiDari": "[friendly] Aturannya di Grup Pelanggan, kita bahas di video tersendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Aturannya di Grup Pelanggan, kita bahas di video tersendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/104.mp3"
     },
     {
-      "mulai": 389.86,
-      "selesai": 393.59,
+      "mulai": 362.753,
+      "selesai": 365.523,
       "teks": "Ada pelanggan yang daftar sendiri lewat website toko?",
-      "narasiDari": "[friendly] Ada pelanggan yang daftar sendiri lewat website toko? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ada pelanggan yang daftar sendiri lewat website toko? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/105.mp3"
     },
     {
-      "mulai": 393.94,
-      "selesai": 398.31,
+      "mulai": 365.873,
+      "selesai": 369.643,
       "teks": "Kalau toko Anda memakai persetujuan, dia masuk ke tab Pending.",
       "sorot": "Pending",
-      "narasiDari": "[friendly] Kalau toko Anda memakai persetujuan, dia masuk ke tab Pending. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kalau toko Anda memakai persetujuan, dia masuk ke tab Pending. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/106.mp3"
     },
     {
-      "mulai": 398.66,
-      "selesai": 402.53,
+      "mulai": 369.993,
+      "selesai": 373.547,
       "teks": "Pilih level dan handlernya, lalu klik Simpan & Approve.",
       "sorot": "Simpan & Approve",
-      "narasiDari": "[friendly] Pilih level dan handlernya, lalu klik Simpan dan Approve. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pilih level dan handlernya, lalu klik Simpan dan Approve. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/107.mp3"
     },
     {
-      "mulai": 402.88,
-      "selesai": 405.13,
+      "mulai": 373.897,
+      "selesai": 375.957,
       "teks": "Kalau tidak dikenal, klik Tolak.",
       "sorot": "Tolak",
-      "narasiDari": "[friendly] Kalau tidak dikenal, klik Tolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kalau tidak dikenal, klik Tolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/108.mp3"
     },
     {
-      "mulai": 405.48,
-      "selesai": 408.16,
+      "mulai": 376.307,
+      "selesai": 378.532,
       "teks": "Ada juga yang pernah pesan tanpa akun.",
-      "narasiDari": "[friendly] Ada juga yang pernah pesan tanpa akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ada juga yang pernah pesan tanpa akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/109.mp3"
     },
     {
-      "mulai": 408.51,
-      "selesai": 411.47,
+      "mulai": 378.882,
+      "selesai": 381.908,
       "teks": "Tandanya tulisan Pembeli umum, tanpa akun.",
-      "narasiDari": "[friendly] Tandanya tulisan Pembeli umum, tanpa akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Tandanya tulisan Pembeli umum, tanpa akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/110.mp3"
     },
     {
-      "mulai": 411.82,
-      "selesai": 416.04,
+      "mulai": 382.257,
+      "selesai": 386.01,
       "teks": "Nomornya sudah tercatat, jadi jangan pakai Tambah Pelanggan.",
       "sorot": "Tambah Pelanggan",
-      "narasiDari": "[friendly] Nomornya sudah tercatat, jadi jangan pakai Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Nomornya sudah tercatat, jadi jangan pakai Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/111.mp3"
     },
     {
-      "mulai": 416.39,
-      "selesai": 420.34,
+      "mulai": 386.36,
+      "selesai": 390.646,
       "teks": "Klik Edit, isi password awalnya, lalu klik Buatkan Akun.",
       "sorot": "Buatkan Akun",
-      "narasiDari": "[friendly] Klik Edit, isi password awalnya, lalu klik Buatkan Akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik Edit, isi password awalnya, lalu klik Buatkan Akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/112.mp3"
     },
     {
-      "mulai": 420.69,
-      "selesai": 422.8,
+      "mulai": 390.996,
+      "selesai": 392.875,
       "teks": "Riwayat pesanannya tetap utuh.",
-      "narasiDari": "[friendly] Riwayat pesanannya tetap utuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Riwayat pesanannya tetap utuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/113.mp3"
     },
     {
-      "mulai": 423.15,
-      "selesai": 427.37,
+      "mulai": 393.525,
+      "selesai": 397.104,
       "teks": "Ada pelanggan yang bermasalah? Klik Nonaktifkan di kartunya.",
       "sorot": "Nonaktifkan",
-      "narasiDari": "[friendly] Ada pelanggan yang bermasalah? Klik Nonaktifkan di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Ada pelanggan yang bermasalah? Klik Nonaktifkan di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/114.mp3"
     },
     {
-      "mulai": 427.72,
-      "selesai": 431.32,
+      "mulai": 397.454,
+      "selesai": 400.818,
       "teks": "Datanya tidak hilang, hanya pindah ke tab Nonaktif.",
       "sorot": "Nonaktif",
-      "narasiDari": "[friendly] Datanya tidak hilang, hanya pindah ke tab Nonaktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Datanya tidak hilang, hanya pindah ke tab Nonaktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/115.mp3"
     },
     {
-      "mulai": 431.67,
-      "selesai": 434.55,
+      "mulai": 401.168,
+      "selesai": 403.919,
       "teks": "Kalau sudah beres, klik Aktifkan Kembali.",
       "sorot": "Aktifkan Kembali",
-      "narasiDari": "[friendly] Kalau sudah beres, klik Aktifkan Kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kalau sudah beres, klik Aktifkan Kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/116.mp3"
     },
     {
-      "mulai": 434.9,
-      "selesai": 436.6,
+      "mulai": 404.269,
+      "selesai": 405.769,
       "teks": "Kita ulang sebentar, ya.",
-      "narasiDari": "[friendly] Kita ulang sebentar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kita ulang sebentar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/117.mp3"
     },
     {
-      "mulai": 436.95,
-      "selesai": 440.4,
+      "mulai": 405.944,
+      "selesai": 408.912,
       "teks": "Pelanggan baru dari chat, pakai Tambah Pelanggan.",
       "sorot": "Tambah Pelanggan",
-      "narasiDari": "[friendly] Pelanggan baru dari chat, pakai Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pelanggan baru dari chat, pakai Tambah Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/118.mp3"
     },
     {
-      "mulai": 440.75,
-      "selesai": 444.35,
+      "mulai": 409.262,
+      "selesai": 412.877,
       "teks": "Data dan level diubah lewat Edit, lalu klik Simpan.",
       "sorot": "Edit",
-      "narasiDari": "[friendly] Data dan level diubah lewat Edit, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Data dan level diubah lewat Edit, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/119.mp3"
     },
     {
-      "mulai": 444.7,
-      "selesai": 448.15,
+      "mulai": 413.227,
+      "selesai": 415.856,
       "teks": "Admin Handler langsung tersimpan setelah dipilih.",
       "sorot": "Admin Handler",
-      "narasiDari": "[friendly] Admin Handler langsung tersimpan setelah dipilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Admin Handler langsung tersimpan setelah dipilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/120.mp3"
     },
     {
-      "mulai": 448.5,
-      "selesai": 452.79,
+      "mulai": 416.206,
+      "selesai": 420.2,
       "teks": "Sekarang coba daftarkan satu pelanggan Anda. Selamat bekerja!",
-      "narasiDari": "[warmly] Sekarang coba daftarkan satu pelanggan Anda. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Sekarang coba daftarkan satu pelanggan Anda. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A12-tambah-dan-kelola-pelanggan/121.mp3"
     }
   ],
   "ringkasan": [
