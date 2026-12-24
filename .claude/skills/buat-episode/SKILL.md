@@ -255,6 +255,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5af. **Kamera tidak menunggu di layar kosong** (A03, 24 Des 2026): sesudah klik yang mengganti halaman, tempat yang tadi diklik sering kosong, padahal kameranya
    baru berangkat ±1,2 dtk sebelum elemen berikutnya. Di A03 layarnya putih sampai 1,8 dtk saat narasi sudah membahas hasilnya; lolos dari potret per klik karena
    terjadi di antara dua klik. `node scripts/kamera-kosong.mjs <id>` membuat kameranya langsung berangkat. Diperiksa cek-sop 4o (maks 0,9 dtk).
+5ag. **Judul langkah utuh, kata tidak terbelah** (A05, 24 Des 2026): judul yang terlalu lebar terpotong jadi "…" di bar langkah (dihitung `cek-sop.mjs`),
+  dan "DP-nya" atau "dua-duanya" tidak boleh terbelah di ujung baris subtitle (`SubtitleKalimat` memakai tanda hubung tak terputus). Lihat juga tanggal
+  dan angka contoh di pembuka: harus sama dengan yang diisi di langkah-langkahnya.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
    PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
@@ -268,6 +271,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    **Memeriksa dan mengambil hasilnya** (A03): begitu Remote Control dimulai di sebuah utas, akses folder utas itu tertutup dan tidak kembali walaupun sesinya sudah
    dihentikan. Jadi kirim semua aset sebelum Remote Control dimulai, dan periksa hasilnya di PC lewat Remote Control juga: `cek-hasil.py` jalan di Windows (Python yang sudah
    punya numpy dan Pillow: bawaan ekstensi Windows-MCP). Pemilik di luar rumah dan perlu menontonnya dari HP → render salinannya di cloud (8 menit video ±55 menit).
+   **Zip aset** (A05): ikutkan juga suara jadi `out/.render/<id>-suara-*` (.wav atau .flac; PC tidak membuat ulang, hemat ±9 menit) dan pratinjaunya untuk `--banding`. Komponen bersama
+   berubah sesudah pratinjau → render ulang semua potongan yang terkena, supaya `--banding` tidak GAGAL karena baris subtitle berbeda.
+   **Tab render di PC: `--serentak 4`** (A10, 24 Des 2026): dengan 8 tab, render penuh gagal kehabisan memori walaupun RAM bebas 7 GB; dengan 4 tab, episode 8,5 menit
+   selesai ±27 menit. Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
@@ -339,3 +346,6 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   tambahan, diskon persen/rupiah, modal) wajib punya contoh angka dan hasilnya, dan hasilnya dibaca dari form sungguhan, bukan dihitung sendiri.
   Foto per variasi (Gambar per opsi) punya langkah sendiri, dan hasilnya diperlihatkan di halaman toko (pemilik 24 Des 2026).
   Pilihan yang sengaja dilewati ditulis di "Tidak dibahas". Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+  Berlaku juga untuk episode lanjutan yang form-nya sama (A05, pemilik 24 Des 2026): jangan dipotong dengan alasan "sudah di episode sebelumnya".
+- **Fitur penghemat waktu dibuka dari masalahnya** (pemilik 24 Des 2026, A05 harga menyusul): ceritakan dulu kerepotan admin (puluhan PO sehari, harga
+  diisi satu per satu), lalu solusinya, lalu tunjukkan caranya sampai tuntas di menu lain bila perlu (Closed PO, Submit ke Produksi, Atur Harga).

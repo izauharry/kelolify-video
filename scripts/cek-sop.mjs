@@ -131,6 +131,9 @@ if (id >= "12") {
 }
 
 // 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): muat ±34 huruf.
+// Jumlah huruf saja meloloskan judul 33 huruf yang lebar hurufnya melebihi bar (A05, 24 Des 2026): hitung kira-kira lebarnya.
+const lebarJudul = (s) => [...s].reduce((n, c) => n + (/[ iljtfr.,:'I]/.test(c) ? 0.5 : /[mwMW]/.test(c) ? 1.4 : 1), 0);
+if (id >= "A05") for (const l of nas.langkah) if (lebarJudul(l.judul) > 28) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar, terpotong jadi "…" di bar langkah`);
 if (id >= "13") for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
 
 // 2d. Episode beranalogi (A03, pemilik 24 Des 2026: "Layar kelolify ya tunjukkan juga caranya"; SOP 7c): tiap langkah = analogi dulu, lalu

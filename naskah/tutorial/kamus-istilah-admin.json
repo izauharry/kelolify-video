@@ -995,7 +995,113 @@
     },
     {
       "istilah": "Kembalikan ke Ready",
-      "tempat": "admin, Produksi"
+      "tempat": "admin, Produksi",
+      "istilah": "Pelanggan Saya",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Semua Pelanggan",
+      "tempat": "admin, Saldo"
+    },
+    {
+      "istilah": "Nominal disetujui",
+      "tempat": "admin, Saldo, Cek Top-up"
+    },
+    {
+      "istilah": "Setujui",
+      "tempat": "admin, Saldo, Cek Top-up"
+    },
+    {
+      "istilah": "Dana belum masuk",
+      "tempat": "admin, Saldo, Tolak Top-up"
+    },
+    {
+      "istilah": "Tolak Top-up",
+      "tempat": "admin, Saldo, Tolak Top-up"
+    },
+    {
+      "istilah": "Pendaftaran Mitra",
+      "tempat": "admin, Saldo, Perlu Dicek"
+    },
+    {
+      "istilah": "Uang masuk ke",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Uang keluar dari",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Pilih foto atau PDF",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Tunai",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Ya, Top-up",
+      "tempat": "admin, Saldo, Top-up Saldo"
+    },
+    {
+      "istilah": "Riwayat Saldo",
+      "tempat": "admin, Saldo, Saldo Pelanggan"
+    },
+    {
+      "istilah": "Bayar Tagihan",
+      "tempat": "admin, Saldo, Riwayat Saldo"
+    },
+    {
+      "istilah": "Pengembalian Dana",
+      "tempat": "admin, Saldo, Riwayat Saldo"
+    },
+    {
+      "istilah": "Bagikan ke WhatsApp",
+      "tempat": "admin, Saldo, Saldo Pelanggan"
+    },
+    {
+      "istilah": "Catat Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Potong Saldo",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Kurangi Saldo",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Tambah Saldo",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Tarik saldo ke rekening",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Ya, Kurangi",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Koreksi top-up ganda",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Refund ongkir",
+      "tempat": "admin, Saldo, Penyesuaian"
+    },
+    {
+      "istilah": "Dicatat admin",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
+      "istilah": "Bukti",
+      "tempat": "admin, Saldo, Riwayat Top-up"
+    },
+    {
+      "istilah": "Ditolak",
+      "tempat": "admin, Saldo, Riwayat Top-up"
     },
     {
       "istilah": "General",
@@ -1156,6 +1262,58 @@
     {
       "istilah": "Cara isi modal",
       "tempat": "admin, form Tambah Produk"
+    },
+    {
+      "istilah": "Jadwal PO",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Buka PO",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Estimasi Ready",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Wajib DP",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Nominal / Pcs",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "% dari harga /pcs",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Batasi jumlah pesanan",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Kuota PO",
+      "tempat": "admin, Tambah Produk"
+    },
+    {
+      "istilah": "Atur Harga",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Harga dasar",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Harga Jual Belum Diisi",
+      "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Coming Soon",
+      "tempat": "toko, beranda dan halaman produk"
+    },
+    {
+      "istilah": "PO Belum Dibuka",
+      "tempat": "toko, beranda dan halaman produk"
     }
   ]
 }
