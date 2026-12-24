@@ -14,6 +14,7 @@ import { execFileSync, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { layarKosong } from "./kamera-kosong.mjs";
+import { tandaLolos } from "./lolos-sop.mjs";
 import { atasSubtitle, bentukEpisode, muatTemplate, potonganLayar } from "./muat-template.mjs";
 
 const id = process.argv[2];
@@ -29,6 +30,7 @@ const durasi = (f) =>
 
 let gagal = 0;
 let awas = 0;
+let lengkap = true; // false = ada cek yang dilewati di mesin ini
 const GAGAL = (m) => (gagal++, console.log(`GAGAL  ${m}`));
 const AWAS = (m) => (awas++, console.log(`AWAS   ${m}`));
 const komp = (t) => (3 + t - nas.potong.mulai).toFixed(1); // detik di video jadi (sesudah kartu judul 3 dtk)
@@ -252,7 +254,7 @@ const zoomKetukan = new Map();
   let ada = false;
   // Bahasa "ind" wajib: tanpa itu tesseract diam-diam tak membaca apa pun (19 Des, ep4: 4d sempat lolos kosong).
   try { ada = /\bind\b/.test(execFileSync("tesseract", ["--list-langs"], { stdio: ["ignore", "pipe", "pipe"] }).toString()); } catch {}
-  if (!ada) AWAS("tesseract + bahasa ind (apt tesseract-ocr-ind) tidak ada: cek layar error (4d) dilewati, jalankan cek-sop di cloud");
+  if (!ada) lengkap = false, AWAS("tesseract + bahasa ind (apt tesseract-ocr-ind) tidak ada: cek layar error (4d) dilewati, jalankan cek-sop di cloud");
   else if (existsSync(mp4)) {
     // "Mencari…" di bawah kotak cari, "Menghitung ulang…", dan sejenisnya = keadaan menunggu, sama dengan "Memuat" (A03).
     const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b|\bme(ncari|nghitung|meriksa|mproses|nyimpan|nyiapkan|ngirim|mbuat|nerbitkan)( \w+)? ?(\.{2,3}|…)/i;
@@ -444,4 +446,8 @@ if (/tanpa-narasi`\]\]/.test(render) || /Tutorial-\$\{ep\.id\}-tanpa-narasi`, `\
 
 console.log(`\nCek SOP ${id}: ${gagal} GAGAL, ${awas} AWAS`);
 console.log("Cek mata wajib (laporkan per butir): nama profil Rima, login tanpa blur, kotak/titik klik per frame, nada narasi.");
+if (!gagal && lengkap) {
+  mkdirSync("out/.cek", { recursive: true });
+  writeFileSync(tandaLolos(id), `${new Date().toISOString()}, 0 GAGAL, ${awas} AWAS\n`);
+}
 process.exit(gagal ? 1 : 0);

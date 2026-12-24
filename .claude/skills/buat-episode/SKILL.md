@@ -100,6 +100,7 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   sekaligus: bundelnya dipakai bersama.
 - **Cek video jadinya:** `python3 scripts/cek-hasil.py <id> <video.mp4>` sesudah pratinjau dan sesudah render penuh (±1 menit). Skrip ini memindai kedipan di semua
   bingkai (5y), sambungan potongan, dan mencetak potret klik yang berdekatan (5w) untuk dilihat sendiri. Lalu `qa-visual`.
+  Render penuh juga dibandingkan dengan pratinjau yang sudah disetujui (`--banding <pratinjau.mp4>`): gambar atau huruf yang hilang dan warna yang bergeser ketahuan.
 - **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
 
 ## 7b. Daftar cek wajib sebelum mengirim (pelajaran revisi episode 1, 17–18 Des 2026)
@@ -260,6 +261,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    **Antre:** satu render sekaligus di PC, untuk semua thread (serial pembeli dan admin). Sebelum mulai, cek proses Remotion/Chrome Headless yang berjalan dan
    thread video lain; ada yang merender → tunggu selesai. Jangan berganti cabang git, `git pull`, atau menghapus aset di folder itu saat thread lain merender.
    Cek SOP, cek klik per bingkai, dan `qa-visual` tetap dijalankan pada hasilnya sebelum dikirim.
+   **Mengirim aset ke PC** (A03, 24 Des 2026): repo ini publik, jadi rekaman, suara, dan video tidak lewat GitHub. Bungkus jadi satu zip, pecah ≤ 24 MB, taruh di
+   `/mnt/project-files`, salin lewat akses folder (`device_commit_files`), gabungkan di sana, lalu cocokkan sha256-nya. Folder project menambah penanda di mp3 dan mp4
+   (isinya sama, hash-nya beda), jadi kirim zip-nya, bukan berkas media satu per satu. Ikutkan `out/.cek/lolos-<id>-*.txt` (tanda cek-sop 0 GAGAL dari cloud): selama isi
+   naskah, rekaman, suara, dan kodenya persis sama, render penuh di PC tidak mengulang cek-sop, yang di sana bisa GAGAL karena ffmpeg-nya mengukur hening lebih panjang.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
@@ -308,7 +313,7 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Penonton:** pemilik dan admin toko penyewa. Sapaan **Anda** (cek-naskah GAGAL pada "kamu"). Orang yang berbelanja disebut **pelanggan**.
 - **Id** `A01-<slug>`, `A02-…`, dengan `"seri": "admin"` di naskahnya. Nama tombol dari `naskah/tutorial/kamus-istilah-admin.json`.
 - **Pelajaran A01** (24 Des 2026): rekam per bab, lalu `--gabung`, lalu geser garis kotak yang memotong tulisan (`A01-rapikan-kotak.py`, sekaligus `tampil-sampai.py`), baru cek-sop.
-  Sisakan sela terukur ≤ 0,55 dtk di cloud: ffmpeg di PC mengukur hening lebih panjang (sampai 0,28 dtk) dan cek-sop di sana bisa GAGAL. Foto bukti transfer toko contoh bertulisan "UJI": ganti di perekam.
+  ffmpeg di PC mengukur hening lebih panjang (sampai 0,28 dtk) dan cek-sop di sana bisa GAGAL: bawa tanda lolos dari cloud (8a). Foto bukti transfer toko contoh bertulisan "UJI": ganti di perekam.
 - **Folder hasil sendiri** (permintaan pemilik): `out/tutorial-admin/<id>/` di PC, `/mnt/project-files/video/tutorial-admin/<id>/` di project.
 - **Layar HP tegak 9:16** (pilihan pemilik 24 Des 2026). Fitur khusus laptop (Kasir) memakai `bingkai: "laptop"`.
 - **Durasi boleh lebih dari 5 menit**; tiap tab dijelaskan satu per satu. Salam penutup "Selamat bekerja!".

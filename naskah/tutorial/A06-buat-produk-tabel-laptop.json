@@ -1,9 +1,12 @@
 {
   "id": "A06-buat-produk-tabel-laptop",
-  "status": "draf",
+  "status": "disetujui",
   "seri": "admin",
-  "bentuk": ["mendatar", "tegak"],
-  "catatan": "Serial tutorial ADMIN (sapaan Anda). Tambah Produk v2 (tabel) di laptop: Isi otomatis, filter, tarik ke bawah, tempel dari Excel. Waktu masih perkiraan, diganti dari suara jadi.",
+  "bentuk": [
+    "mendatar",
+    "tegak"
+  ],
+  "catatan": "Serial tutorial ADMIN (sapaan Anda). Tambah Produk v2 (tabel) di laptop: Isi otomatis, filter, tarik ke bawah, tempel dari Excel.",
   "label": "Tutorial admin · Episode 6",
   "judul": "Buat produk seperti Excel",
   "sorotJudul": "seperti Excel",
@@ -84,717 +87,1003 @@
     {
       "mulai": 0.75,
       "selesai": 4.82,
-      "teks": "Halo! Produk Anda harganya beda-beda, diskonnya juga rumit?"
+      "teks": "Halo! Produk Anda harganya beda-beda, diskonnya juga rumit?",
+      "narasiDari": "[cheerfully] Halo! Produk Anda harganya beda-beda, diskonnya juga rumit? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/001.mp3"
     },
     {
       "mulai": 5.17,
       "selesai": 8.41,
-      "teks": "Kalau diisi satu per satu lewat HP, pasti lama."
+      "teks": "Kalau diisi satu per satu lewat HP, pasti lama.",
+      "narasiDari": "[cheerfully] Kalau diisi satu per satu lewat hapé, pasti lama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/002.mp3"
     },
     {
       "mulai": 8.76,
       "selesai": 11.93,
-      "teks": "Coba buka laptop, lalu pakai Tambah Produk v2."
+      "teks": "Coba buka laptop, lalu pakai Tambah Produk v2.",
+      "narasiDari": "[friendly] Coba buka laptop, lalu pakai Tambah Produk versi dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/003.mp3"
     },
     {
       "mulai": 12.28,
       "selesai": 16.7,
-      "teks": "Isiannya berupa tabel seperti Excel, jadi lebih mudah dan cepat."
+      "teks": "Isiannya berupa tabel seperti Excel, jadi lebih mudah dan cepat.",
+      "narasiDari": "[friendly] Isiannya berupa tabel seperti Excel, jadi lebih mudah dan cepat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/004.mp3"
     },
     {
       "mulai": 17.05,
       "selesai": 20.36,
-      "teks": "Contohnya, gamis empat warna dengan lima ukuran."
+      "teks": "Contohnya, gamis empat warna dengan lima ukuran.",
+      "narasiDari": "[friendly] Contohnya, gamis empat warna dengan lima ukuran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/005.mp3"
     },
     {
       "mulai": 20.71,
       "selesai": 24.16,
-      "teks": "Totalnya 20 varian, dan harganya beda tiap ukuran."
+      "teks": "Totalnya 20 varian, dan harganya beda tiap ukuran.",
+      "narasiDari": "[warmly] Totalnya dua puluh varian, dan harganya beda tiap ukuran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/006.mp3"
     },
     {
       "mulai": 24.51,
       "selesai": 28.16,
-      "teks": "Yuk, kita isi bareng sampai produknya tampil di toko."
+      "teks": "Yuk, kita isi bareng sampai produknya tampil di toko.",
+      "narasiDari": "[friendly] Yuk, kita isi bareng sampai produknya tampil di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/007.mp3"
     },
     {
       "mulai": 28.51,
       "selesai": 31.75,
-      "teks": "Di laptop, buka halaman admin seperti biasanya."
+      "teks": "Di laptop, buka halaman admin seperti biasanya.",
+      "narasiDari": "[friendly] Di laptop, buka halaman admin seperti biasanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/008.mp3"
     },
     {
       "mulai": 32.1,
       "selesai": 34.38,
-      "teks": "Klik Produk di menu sebelah kiri."
+      "teks": "Klik Produk di menu sebelah kiri.",
+      "narasiDari": "[friendly] Klik Produk di menu sebelah kiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/009.mp3"
     },
     {
       "mulai": 34.73,
       "selesai": 38.73,
-      "teks": "Lalu klik Tambah Produk v2, di bawah tombol Tambah Produk."
+      "teks": "Lalu klik Tambah Produk v2, di bawah tombol Tambah Produk.",
+      "narasiDari": "[friendly] Lalu klik Tambah Produk versi dua, di bawah tombol Tambah Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/010.mp3"
     },
     {
       "mulai": 39.08,
       "selesai": 42.73,
-      "teks": "Di sini cuma ada empat tab, dari General sampai Foto."
+      "teks": "Di sini cuma ada empat tab, dari General sampai Foto.",
+      "narasiDari": "[friendly] Di sini cuma ada empat tab, dari General sampai Foto. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/011.mp3"
     },
     {
       "mulai": 43.08,
       "selesai": 46.74,
-      "teks": "Harga, berat, dan stok jadi satu di tab Harga & Stok."
+      "teks": "Harga, berat, dan stok jadi satu di tab Harga & Stok.",
+      "narasiDari": "[friendly] Harga, berat, dan stok jadi satu di tab Harga dan Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/012.mp3"
     },
     {
       "mulai": 47.39,
       "selesai": 51.46,
-      "teks": "Mulai dari General. Isinya sama dengan Tambah Produk biasa."
+      "teks": "Mulai dari General. Isinya sama dengan Tambah Produk biasa.",
+      "narasiDari": "[cheerfully] Mulai dari General. Isinya sama dengan Tambah Produk biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/013.mp3"
     },
     {
       "mulai": 51.81,
       "selesai": 55.46,
-      "teks": "Barangnya sudah ada di gudang, jadi pilih Ready Stok."
+      "teks": "Barangnya sudah ada di gudang, jadi pilih Ready Stok.",
+      "narasiDari": "[friendly] Barangnya sudah ada di gudang, jadi pilih redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/014.mp3"
     },
     {
       "mulai": 55.81,
       "selesai": 58.85,
-      "teks": "Tulis nama produknya, misalnya Gamis Zahira."
+      "teks": "Tulis nama produknya, misalnya Gamis Zahira.",
+      "narasiDari": "[warmly] Tulis nama produknya, misalnya Gamis Zahira. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/015.mp3"
     },
     {
       "mulai": 59.2,
       "selesai": 62.58,
-      "teks": "Di Brand, ketik mereknya, lalu pilih dari daftar."
+      "teks": "Di Brand, ketik mereknya, lalu pilih dari daftar.",
+      "narasiDari": "[friendly] Di Brand, ketik mereknya, lalu pilih dari daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/016.mp3"
     },
     {
       "mulai": 62.93,
       "selesai": 66.31,
-      "teks": "Isi Kategori dengan jenis barangnya, yaitu Gamis."
+      "teks": "Isi Kategori dengan jenis barangnya, yaitu Gamis.",
+      "narasiDari": "[friendly] Isi Kategori dengan jenis barangnya, yaitu Gamis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/017.mp3"
     },
     {
       "mulai": 66.66,
       "selesai": 70.59,
-      "teks": "Di Deskripsi, tulis bahan, ukuran, dan cara perawatannya."
+      "teks": "Di Deskripsi, tulis bahan, ukuran, dan cara perawatannya.",
+      "narasiDari": "[friendly] Di Deskripsi, tulis bahan, ukuran, dan cara perawatannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/018.mp3"
     },
     {
       "mulai": 70.94,
       "selesai": 75.49,
-      "teks": "Produk PreOrder juga bisa dibuat di sini. Tinggal pilih Pre-order."
+      "teks": "Produk PreOrder juga bisa dibuat di sini. Tinggal pilih Pre-order.",
+      "narasiDari": "[friendly] Produk pri-order juga bisa dibuat di sini. Tinggal pilih pri-order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/019.mp3"
     },
     {
       "mulai": 76.14,
       "selesai": 80.69,
-      "teks": "Lanjut ke tab Variasi. Klik Tambah Grup Variasi, lalu tulis Warna."
+      "teks": "Lanjut ke tab Variasi. Klik Tambah Grup Variasi, lalu tulis Warna.",
+      "narasiDari": "[cheerfully] Lanjut ke tab Variasi. Klik Tambah Grup Variasi, lalu tulis Warna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/020.mp3"
     },
     {
       "mulai": 81.04,
       "selesai": 84.21,
-      "teks": "Isi pilihannya: Black, Navy, Olive, dan Mocca."
+      "teks": "Isi pilihannya: Black, Navy, Olive, dan Mocca.",
+      "narasiDari": "[friendly] Isi pilihannya: Black, Navy, Olive, dan Mocca. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/021.mp3"
     },
     {
       "mulai": 84.56,
       "selesai": 86.98,
-      "teks": "Tambah satu grup lagi untuk Ukuran."
+      "teks": "Tambah satu grup lagi untuk Ukuran.",
+      "narasiDari": "[friendly] Tambah satu grup lagi untuk Ukuran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/022.mp3"
     },
     {
       "mulai": 87.33,
       "selesai": 89.26,
-      "teks": "Isinya S, M, L, XL, dan XXL."
+      "teks": "Isinya S, M, L, XL, dan XXL.",
+      "narasiDari": "[friendly] Isinya S, M, L, XL, dan XXL. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/023.mp3"
     },
     {
       "mulai": 89.61,
       "selesai": 93.47,
-      "teks": "Supaya tiap warna ada fotonya, aktifkan Gambar per opsi."
+      "teks": "Supaya tiap warna ada fotonya, aktifkan Gambar per opsi.",
+      "narasiDari": "[warmly] Supaya tiap warna ada fotonya, aktifkan Gambar per opsi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/024.mp3"
     },
     {
       "mulai": 93.82,
       "selesai": 97.47,
-      "teks": "Klik kotak di kiri nama warnanya, lalu pilih fotonya."
+      "teks": "Klik kotak di kiri nama warnanya, lalu pilih fotonya.",
+      "narasiDari": "[friendly] Klik kotak di kiri nama warnanya, lalu pilih fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/025.mp3"
     },
     {
       "mulai": 97.82,
       "selesai": 101.41,
-      "teks": "Empat warna dan lima ukuran otomatis jadi 20 varian."
+      "teks": "Empat warna dan lima ukuran otomatis jadi 20 varian.",
+      "narasiDari": "[friendly] Empat warna dan lima ukuran otomatis jadi dua puluh varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/026.mp3"
     },
     {
       "mulai": 102.06,
       "selesai": 104.2,
-      "teks": "Sekarang buka tab Harga & Stok."
+      "teks": "Sekarang buka tab Harga & Stok.",
+      "narasiDari": "[cheerfully] Sekarang buka tab Harga dan Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/027.mp3"
     },
     {
       "mulai": 104.55,
       "selesai": 108.48,
-      "teks": "Di atas ada daftar harga, modal, diskon, berat, dan stok."
+      "teks": "Di atas ada daftar harga, modal, diskon, berat, dan stok.",
+      "narasiDari": "[friendly] Di atas ada daftar harga, modal, diskon, berat, dan stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/028.mp3"
     },
     {
       "mulai": 108.83,
       "selesai": 113.31,
-      "teks": "Kalau angkanya sama untuk semua varian, isi langsung di barisnya."
+      "teks": "Kalau angkanya sama untuk semua varian, isi langsung di barisnya.",
+      "narasiDari": "[friendly] Kalau angkanya sama untuk semua varian, isi langsung di barisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/029.mp3"
     },
     {
       "mulai": 113.66,
       "selesai": 117.18,
-      "teks": "Kalau angkanya beda-beda, centang kotak di kirinya."
+      "teks": "Kalau angkanya beda-beda, centang kotak di kirinya.",
+      "narasiDari": "[friendly] Kalau angkanya beda-beda, centang kotak di kirinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/030.mp3"
     },
     {
       "mulai": 117.53,
       "selesai": 120.49,
-      "teks": "Isi dulu Harga jual 185 ribu, lalu centang."
+      "teks": "Isi dulu Harga jual 185 ribu, lalu centang.",
+      "narasiDari": "[friendly] Isi dulu Harga jual seratus delapan puluh lima ribu, lalu centang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/031.mp3"
     },
     {
       "mulai": 120.84,
       "selesai": 125.26,
-      "teks": "Tabelnya langsung muncul di bawah, satu baris untuk satu varian."
+      "teks": "Tabelnya langsung muncul di bawah, satu baris untuk satu varian.",
+      "narasiDari": "[friendly] Tabelnya langsung muncul di bawah, satu baris untuk satu varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/032.mp3"
     },
     {
       "mulai": 125.61,
       "selesai": 128.71,
-      "teks": "Kolom Harga Jual sudah terisi 185 ribu semua."
+      "teks": "Kolom Harga Jual sudah terisi 185 ribu semua.",
+      "narasiDari": "[warmly] Kolom Harga Jual sudah terisi seratus delapan puluh lima ribu semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/033.mp3"
     },
     {
       "mulai": 129.06,
       "selesai": 132.1,
-      "teks": "Centang juga modal, diskon, berat, dan stok."
+      "teks": "Centang juga modal, diskon, berat, dan stok.",
+      "narasiDari": "[friendly] Centang juga modal, diskon, berat, dan stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/034.mp3"
     },
     {
       "mulai": 132.45,
       "selesai": 135.48,
-      "teks": "Setiap centang menambah kolom baru di tabel."
+      "teks": "Setiap centang menambah kolom baru di tabel.",
+      "narasiDari": "[friendly] Setiap centang menambah kolom baru di tabel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/035.mp3"
     },
     {
       "mulai": 135.83,
       "selesai": 140.11,
-      "teks": "Untuk diskon, pilih persen atau rupiah dulu sebelum dicentang."
+      "teks": "Untuk diskon, pilih persen atau rupiah dulu sebelum dicentang.",
+      "narasiDari": "[friendly] Untuk diskon, pilih persen atau rupiah dulu sebelum dicentang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/036.mp3"
     },
     {
       "mulai": 140.46,
       "selesai": 144.8,
-      "teks": "Kita pakai persen, jadi angkanya nanti cukup ditulis 5 atau 10."
+      "teks": "Kita pakai persen, jadi angkanya nanti cukup ditulis 5 atau 10.",
+      "narasiDari": "[friendly] Kita pakai persen, jadi angkanya nanti cukup ditulis lima atau sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/037.mp3"
     },
     {
       "mulai": 145.15,
       "selesai": 148.67,
-      "teks": "Kolom diskonnya mengikuti level mitra di toko Anda."
+      "teks": "Kolom diskonnya mengikuti level mitra di toko Anda.",
+      "narasiDari": "[friendly] Kolom diskonnya mengikuti level mitra di toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/038.mp3"
     },
     {
       "mulai": 149.32,
       "selesai": 153.66,
-      "teks": "Cara cepat pertama, Isi otomatis. Klik tombolnya di atas tabel."
+      "teks": "Cara cepat pertama, Isi otomatis. Klik tombolnya di atas tabel.",
+      "narasiDari": "[cheerfully] Cara cepat pertama, Isi otomatis. Klik tombolnya di atas tabel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/039.mp3"
     },
     {
       "mulai": 154.01,
       "selesai": 157.19,
-      "teks": "Cocok kalau ukuran besar harganya lebih mahal."
+      "teks": "Cocok kalau ukuran besar harganya lebih mahal.",
+      "narasiDari": "[friendly] Cocok kalau ukuran besar harganya lebih mahal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/040.mp3"
     },
     {
       "mulai": 157.54,
       "selesai": 161.05,
-      "teks": "Harga dasarnya 185 ribu. Di Tambahan, pilih Ukuran."
+      "teks": "Harga dasarnya 185 ribu. Di Tambahan, pilih Ukuran.",
+      "narasiDari": "[friendly] Harga dasarnya seratus delapan puluh lima ribu. Di Tambahan, pilih Ukuran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/041.mp3"
     },
     {
       "mulai": 161.4,
       "selesai": 163.54,
-      "teks": "Isi XL 10 ribu dan XXL 20 ribu."
+      "teks": "Isi XL 10 ribu dan XXL 20 ribu.",
+      "narasiDari": "[warmly] Isi XL sepuluh ribu dan XXL dua puluh ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/042.mp3"
     },
     {
       "mulai": 163.89,
       "selesai": 167.62,
-      "teks": "Ukuran lain dikosongkan, jadi tetap pakai harga dasar."
+      "teks": "Ukuran lain dikosongkan, jadi tetap pakai harga dasar.",
+      "narasiDari": "[friendly] Ukuran lain dikosongkan, jadi tetap pakai harga dasar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/043.mp3"
     },
     {
       "mulai": 167.97,
       "selesai": 172.03,
-      "teks": "Lanjut ke modal. Dasarnya 120 ribu, lalu pilih Ukuran lagi."
+      "teks": "Lanjut ke modal. Dasarnya 120 ribu, lalu pilih Ukuran lagi.",
+      "narasiDari": "[friendly] Lanjut ke modal. Dasarnya seratus dua puluh ribu, lalu pilih Ukuran lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/044.mp3"
     },
     {
       "mulai": 172.38,
       "selesai": 174.87,
-      "teks": "Tambahan XL 6 ribu, dan XXL 12 ribu."
+      "teks": "Tambahan XL 6 ribu, dan XXL 12 ribu.",
+      "narasiDari": "[friendly] Tambahan XL enam ribu, dan XXL dua belas ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/045.mp3"
     },
     {
       "mulai": 175.22,
       "selesai": 178.18,
-      "teks": "Berat juga sama caranya. Dasarnya 500 gram."
+      "teks": "Berat juga sama caranya. Dasarnya 500 gram.",
+      "narasiDari": "[friendly] Berat juga sama caranya. Dasarnya lima ratus gram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/046.mp3"
     },
     {
       "mulai": 178.53,
       "selesai": 181.22,
-      "teks": "XL tambah 50 gram, XXL tambah 100 gram."
+      "teks": "XL tambah 50 gram, XXL tambah 100 gram.",
+      "narasiDari": "[friendly] XL tambah lima puluh gram, XXL tambah seratus gram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/047.mp3"
     },
     {
       "mulai": 181.57,
       "selesai": 183.92,
-      "teks": "Klik Selesai, lalu lihat tabelnya."
+      "teks": "Klik Selesai, lalu lihat tabelnya.",
+      "narasiDari": "[friendly] Klik Selesai, lalu lihat tabelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/048.mp3"
     },
     {
       "mulai": 184.27,
       "selesai": 188.34,
-      "teks": "Harga, modal, dan berat untuk 20 varian sudah terisi semua."
+      "teks": "Harga, modal, dan berat untuk 20 varian sudah terisi semua.",
+      "narasiDari": "[friendly] Harga, modal, dan berat untuk dua puluh varian sudah terisi semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/049.mp3"
     },
     {
       "mulai": 188.69,
       "selesai": 191.86,
-      "teks": "Harga XL jadi 195 ribu, dan XXL jadi 205 ribu."
+      "teks": "Harga XL jadi 195 ribu, dan XXL jadi 205 ribu.",
+      "narasiDari": "[friendly] Harga XL jadi seratus sembilan puluh lima ribu, dan XXL jadi dua ratus lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/050.mp3"
     },
     {
       "mulai": 192.21,
       "selesai": 196.28,
-      "teks": "Kalau yang membedakan harga itu warnanya, pilih Warna saja."
+      "teks": "Kalau yang membedakan harga itu warnanya, pilih Warna saja.",
+      "narasiDari": "[warmly] Kalau yang membedakan harga itu warnanya, pilih Warna saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/051.mp3"
     },
     {
       "mulai": 196.63,
       "selesai": 199.8,
-      "teks": "Punya produk lain dengan pola harga yang sama?"
+      "teks": "Punya produk lain dengan pola harga yang sama?",
+      "narasiDari": "[friendly] Punya produk lain dengan pola harga yang sama? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/052.mp3"
     },
     {
       "mulai": 200.15,
       "selesai": 204.08,
-      "teks": "Klik Salin aturan dari produk lain, lalu pilih produknya."
+      "teks": "Klik Salin aturan dari produk lain, lalu pilih produknya.",
+      "narasiDari": "[friendly] Klik Salin aturan dari produk lain, lalu pilih produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/053.mp3"
     },
     {
       "mulai": 204.73,
       "selesai": 208.52,
-      "teks": "Cara cepat kedua, pakai filter. Kita coba untuk diskon."
+      "teks": "Cara cepat kedua, pakai filter. Kita coba untuk diskon.",
+      "narasiDari": "[cheerfully] Cara cepat kedua, pakai filter. Kita coba untuk diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/054.mp3"
     },
     {
       "mulai": 208.87,
       "selesai": 212.25,
-      "teks": "Misalnya, khusus XXL diskon mitranya lebih kecil."
+      "teks": "Misalnya, khusus XXL diskon mitranya lebih kecil.",
+      "narasiDari": "[friendly] Misalnya, khusus XXL diskon mitranya lebih kecil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/055.mp3"
     },
     {
       "mulai": 212.6,
       "selesai": 217.22,
-      "teks": "Klik XXL di baris Ukuran. Tabelnya tinggal menampilkan empat baris."
+      "teks": "Klik XXL di baris Ukuran. Tabelnya tinggal menampilkan empat baris.",
+      "narasiDari": "[friendly] Klik XXL di baris Ukuran. Tabelnya tinggal menampilkan empat baris. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/056.mp3"
     },
     {
       "mulai": 217.57,
       "selesai": 221.37,
-      "teks": "Di Terapkan ke semua, pilih kolom diskon level pertama."
+      "teks": "Di Terapkan ke semua, pilih kolom diskon level pertama.",
+      "narasiDari": "[friendly] Di Terapkan ke semua, pilih kolom diskon level pertama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/057.mp3"
     },
     {
       "mulai": 221.72,
       "selesai": 223.99,
-      "teks": "Isi 5, lalu klik Isi yang kosong."
+      "teks": "Isi 5, lalu klik Isi yang kosong.",
+      "narasiDari": "[friendly] Isi lima, lalu klik Isi yang kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/058.mp3"
     },
     {
       "mulai": 224.34,
       "selesai": 227.31,
-      "teks": "Keempat baris XXL langsung terisi 5 persen."
+      "teks": "Keempat baris XXL langsung terisi 5 persen.",
+      "narasiDari": "[friendly] Keempat baris XXL langsung terisi lima persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/059.mp3"
     },
     {
       "mulai": 227.66,
       "selesai": 231.66,
-      "teks": "Lanjut ke kolom diskon level kedua. Isi 8, lalu klik lagi."
+      "teks": "Lanjut ke kolom diskon level kedua. Isi 8, lalu klik lagi.",
+      "narasiDari": "[warmly] Lanjut ke kolom diskon level kedua. Isi delapan, lalu klik lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/060.mp3"
     },
     {
       "mulai": 232.01,
       "selesai": 235.59,
-      "teks": "Klik Hapus saringan supaya semua varian tampil lagi."
+      "teks": "Klik Hapus saringan supaya semua varian tampil lagi.",
+      "narasiDari": "[friendly] Klik Hapus saringan supaya semua varian tampil lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/061.mp3"
     },
     {
       "mulai": 235.94,
       "selesai": 240.36,
-      "teks": "Contoh lain, warna Mocca mau dihabiskan dengan diskon 20 persen."
+      "teks": "Contoh lain, warna Mocca mau dihabiskan dengan diskon 20 persen.",
+      "narasiDari": "[friendly] Contoh lain, warna Mocca mau dihabiskan dengan diskon dua puluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/062.mp3"
     },
     {
       "mulai": 240.71,
       "selesai": 244.09,
-      "teks": "Klik Mocca, isi 20 di kolom diskon level pertama."
+      "teks": "Klik Mocca, isi 20 di kolom diskon level pertama.",
+      "narasiDari": "[friendly] Klik Mocca, isi dua puluh di kolom diskon level pertama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/063.mp3"
     },
     {
       "mulai": 244.44,
       "selesai": 248.3,
-      "teks": "Kali ini tetap klik Isi yang kosong, jangan Timpa semua."
+      "teks": "Kali ini tetap klik Isi yang kosong, jangan Timpa semua.",
+      "narasiDari": "[friendly] Kali ini tetap klik Isi yang kosong, jangan Timpa semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/064.mp3"
     },
     {
       "mulai": 248.65,
       "selesai": 252.51,
-      "teks": "Jadi Mocca ukuran XXL tetap 5 persen, seperti yang tadi."
+      "teks": "Jadi Mocca ukuran XXL tetap 5 persen, seperti yang tadi.",
+      "narasiDari": "[friendly] Jadi Mocca ukuran XXL tetap lima persen, seperti yang tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/065.mp3"
     },
     {
       "mulai": 252.86,
       "selesai": 256.93,
-      "teks": "Timpa semua dipakai kalau angka lamanya memang mau diganti."
+      "teks": "Timpa semua dipakai kalau angka lamanya memang mau diganti.",
+      "narasiDari": "[friendly] Timpa semua dipakai kalau angka lamanya memang mau diganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/066.mp3"
     },
     {
       "mulai": 257.28,
       "selesai": 261.28,
-      "teks": "Filternya bisa digabung, misalnya Mocca dengan XL dan XXL."
+      "teks": "Filternya bisa digabung, misalnya Mocca dengan XL dan XXL.",
+      "narasiDari": "[friendly] Filternya bisa digabung, misalnya Mocca dengan XL dan XXL. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/067.mp3"
     },
     {
       "mulai": 261.63,
       "selesai": 265.36,
-      "teks": "Mau cari satu varian saja? Ketik di kolom Cari varian."
+      "teks": "Mau cari satu varian saja? Ketik di kolom Cari varian.",
+      "narasiDari": "[friendly] Mau cari satu varian saja? Ketik di kolom Cari varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/068.mp3"
     },
     {
       "mulai": 265.71,
       "selesai": 269.64,
-      "teks": "Sel diskon yang kosong tetap ikut diskon bawaan levelnya."
+      "teks": "Sel diskon yang kosong tetap ikut diskon bawaan levelnya.",
+      "narasiDari": "[warmly] Sel diskon yang kosong tetap ikut diskon bawaan levelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/069.mp3"
     },
     {
       "mulai": 270.29,
       "selesai": 274.36,
-      "teks": "Cara cepat ketiga, tarik ke bawah. Persis seperti di Excel."
+      "teks": "Cara cepat ketiga, tarik ke bawah. Persis seperti di Excel.",
+      "narasiDari": "[cheerfully] Cara cepat ketiga, tarik ke bawah. Persis seperti di Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/070.mp3"
     },
     {
       "mulai": 274.71,
       "selesai": 278.29,
-      "teks": "Kita pakai untuk stok. Klik sel stok Black ukuran S."
+      "teks": "Kita pakai untuk stok. Klik sel stok Black ukuran S.",
+      "narasiDari": "[friendly] Kita pakai untuk stok. Klik sel stok Black ukuran S. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/071.mp3"
     },
     {
       "mulai": 278.64,
       "selesai": 281.54,
-      "teks": "Ketik 10. Di pojok selnya ada kotak kecil."
+      "teks": "Ketik 10. Di pojok selnya ada kotak kecil.",
+      "narasiDari": "[friendly] Ketik sepuluh. Di pojok selnya ada kotak kecil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/072.mp3"
     },
     {
       "mulai": 281.89,
       "selesai": 285.34,
-      "teks": "Tahan kotak kecil itu, lalu tarik sampai ukuran L."
+      "teks": "Tahan kotak kecil itu, lalu tarik sampai ukuran L.",
+      "narasiDari": "[friendly] Tahan kotak kecil itu, lalu tarik sampai ukuran L. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/073.mp3"
     },
     {
       "mulai": 285.69,
       "selesai": 289.13,
-      "teks": "Lepas, dan angka 10 langsung tersalin ke bawahnya."
+      "teks": "Lepas, dan angka 10 langsung tersalin ke bawahnya.",
+      "narasiDari": "[friendly] Lepas, dan angka sepuluh langsung tersalin ke bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/074.mp3"
     },
     {
       "mulai": 289.48,
       "selesai": 291.97,
-      "teks": "Untuk XL, ketik 6, lalu tekan Enter."
+      "teks": "Untuk XL, ketik 6, lalu tekan Enter.",
+      "narasiDari": "[friendly] Untuk XL, ketik enam, lalu tekan Enter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/075.mp3"
     },
     {
       "mulai": 292.32,
       "selesai": 295.08,
-      "teks": "Kursornya turun sendiri ke XXL. Ketik 4."
+      "teks": "Kursornya turun sendiri ke XXL. Ketik 4.",
+      "narasiDari": "[friendly] Kursornya turun sendiri ke XXL. Ketik empat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/076.mp3"
     },
     {
       "mulai": 295.43,
       "selesai": 298.46,
-      "teks": "Stok Black selesai. Warna lain polanya sama?"
+      "teks": "Stok Black selesai. Warna lain polanya sama?",
+      "narasiDari": "[friendly] Stok Black selesai. Warna lain polanya sama? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/077.mp3"
     },
     {
       "mulai": 298.81,
       "selesai": 302.4,
-      "teks": "Klik stok Black S, tahan Shift, lalu klik Black XXL."
+      "teks": "Klik stok Black S, tahan Shift, lalu klik Black XXL.",
+      "narasiDari": "[warmly] Klik stok Black S, tahan Shift, lalu klik Black XXL. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/078.mp3"
     },
     {
       "mulai": 302.75,
       "selesai": 306.26,
-      "teks": "Lima sel itu sekarang terpilih, warnanya jadi biru."
+      "teks": "Lima sel itu sekarang terpilih, warnanya jadi biru.",
+      "narasiDari": "[friendly] Lima sel itu sekarang terpilih, warnanya jadi biru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/079.mp3"
     },
     {
       "mulai": 306.61,
       "selesai": 309.86,
-      "teks": "Tarik kotak kecilnya sampai baris paling bawah."
+      "teks": "Tarik kotak kecilnya sampai baris paling bawah.",
+      "narasiDari": "[friendly] Tarik kotak kecilnya sampai baris paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/080.mp3"
     },
     {
       "mulai": 310.21,
       "selesai": 314.14,
-      "teks": "Pola stoknya otomatis berulang di Navy, Olive, dan Mocca."
+      "teks": "Pola stoknya otomatis berulang di Navy, Olive, dan Mocca.",
+      "narasiDari": "[friendly] Pola stoknya otomatis berulang di Navy, Olive, dan Mocca. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/081.mp3"
     },
     {
       "mulai": 314.49,
       "selesai": 317.73,
-      "teks": "Lebih cepat lagi, klik dua kali kotak kecilnya."
+      "teks": "Lebih cepat lagi, klik dua kali kotak kecilnya.",
+      "narasiDari": "[friendly] Lebih cepat lagi, klik dua kali kotak kecilnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/082.mp3"
     },
     {
       "mulai": 318.08,
       "selesai": 320.84,
-      "teks": "Semua baris di bawahnya langsung terisi."
+      "teks": "Semua baris di bawahnya langsung terisi.",
+      "narasiDari": "[friendly] Semua baris di bawahnya langsung terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/083.mp3"
     },
     {
       "mulai": 321.19,
       "selesai": 325.6,
-      "teks": "Cara ini bisa dipakai di semua kolom, termasuk harga dan diskon."
+      "teks": "Cara ini bisa dipakai di semua kolom, termasuk harga dan diskon.",
+      "narasiDari": "[friendly] Cara ini bisa dipakai di semua kolom, termasuk harga dan diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/084.mp3"
     },
     {
       "mulai": 326.25,
       "selesai": 329.08,
-      "teks": "Lebih suka mengisi di Excel? Bisa banget."
+      "teks": "Lebih suka mengisi di Excel? Bisa banget.",
+      "narasiDari": "[cheerfully] Lebih suka mengisi di Excel? Bisa banget. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/085.mp3"
     },
     {
       "mulai": 329.43,
       "selesai": 332.81,
-      "teks": "Klik Salin tabel, lalu buka Excel di laptop Anda."
+      "teks": "Klik Salin tabel, lalu buka Excel di laptop Anda.",
+      "narasiDari": "[friendly] Klik Salin tabel, lalu buka Excel di laptop Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/086.mp3"
     },
     {
       "mulai": 333.16,
       "selesai": 336.26,
-      "teks": "Klik sel paling kiri atas, lalu tekan Ctrl V."
+      "teks": "Klik sel paling kiri atas, lalu tekan Ctrl V.",
+      "narasiDari": "[warmly] Klik sel paling kiri atas, lalu tekan kontrol V. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/087.mp3"
     },
     {
       "mulai": 336.61,
       "selesai": 340.82,
-      "teks": "Judul kolom, warna, ukuran, dan semua angkanya ikut tersalin."
+      "teks": "Judul kolom, warna, ukuran, dan semua angkanya ikut tersalin.",
+      "narasiDari": "[friendly] Judul kolom, warna, ukuran, dan semua angkanya ikut tersalin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/088.mp3"
     },
     {
       "mulai": 341.17,
       "selesai": 345.24,
-      "teks": "Sekarang Anda bebas mengisinya, termasuk pakai rumus Excel."
+      "teks": "Sekarang Anda bebas mengisinya, termasuk pakai rumus Excel.",
+      "narasiDari": "[friendly] Sekarang Anda bebas mengisinya, termasuk pakai rumus Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/089.mp3"
     },
     {
       "mulai": 345.59,
       "selesai": 349.38,
-      "teks": "Misalnya, kita ganti stoknya sesuai hitungan di gudang."
+      "teks": "Misalnya, kita ganti stoknya sesuai hitungan di gudang.",
+      "narasiDari": "[friendly] Misalnya, kita ganti stoknya sesuai hitungan di gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/090.mp3"
     },
     {
       "mulai": 349.73,
       "selesai": 353.66,
-      "teks": "Baris judul, nama warna, dan ukurannya jangan diubah, ya."
+      "teks": "Baris judul, nama warna, dan ukurannya jangan diubah, ya.",
+      "narasiDari": "[friendly] Baris judul, nama warna, dan ukurannya jangan diubah, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/091.mp3"
     },
     {
       "mulai": 354.01,
       "selesai": 357.39,
-      "teks": "Nama itu yang dipakai untuk mencocokkan barisnya."
+      "teks": "Nama itu yang dipakai untuk mencocokkan barisnya.",
+      "narasiDari": "[friendly] Nama itu yang dipakai untuk mencocokkan barisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/092.mp3"
     },
     {
       "mulai": 358.04,
       "selesai": 362.18,
-      "teks": "Kalau sudah selesai, blok semua tabelnya sampai baris judul."
+      "teks": "Kalau sudah selesai, blok semua tabelnya sampai baris judul.",
+      "narasiDari": "[cheerfully] Kalau sudah selesai, blok semua tabelnya sampai baris judul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/093.mp3"
     },
     {
       "mulai": 362.53,
       "selesai": 364.46,
-      "teks": "Tekan Ctrl C untuk menyalin."
+      "teks": "Tekan Ctrl C untuk menyalin.",
+      "narasiDari": "[friendly] Tekan kontrol C untuk menyalin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/094.mp3"
     },
     {
       "mulai": 364.81,
       "selesai": 368.19,
-      "teks": "Kembali ke Kelolify, lalu klik Tempel dari Excel."
+      "teks": "Kembali ke Kelolify, lalu klik Tempel dari Excel.",
+      "narasiDari": "[friendly] Kembali ke Kelolifai, lalu klik Tempel dari Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/095.mp3"
     },
     {
       "mulai": 368.54,
       "selesai": 370.81,
-      "teks": "Klik kotaknya, lalu tekan Ctrl V."
+      "teks": "Klik kotaknya, lalu tekan Ctrl V.",
+      "narasiDari": "[warmly] Klik kotaknya, lalu tekan kontrol V. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/096.mp3"
     },
     {
       "mulai": 371.16,
       "selesai": 374.27,
-      "teks": "Di bawahnya tertulis berapa baris yang cocok."
+      "teks": "Di bawahnya tertulis berapa baris yang cocok.",
+      "narasiDari": "[friendly] Di bawahnya tertulis berapa baris yang cocok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/097.mp3"
     },
     {
       "mulai": 374.62,
       "selesai": 378.55,
-      "teks": "Ada satu baris yang tidak ditemukan, yaitu Moka ukuran S."
+      "teks": "Ada satu baris yang tidak ditemukan, yaitu Moka ukuran S.",
+      "narasiDari": "[friendly] Ada satu baris yang tidak ditemukan, yaitu Moka ukuran S. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/098.mp3"
     },
     {
       "mulai": 378.9,
       "selesai": 382.28,
-      "teks": "Di produk ini warnanya ditulis Mocca, bukan Moka."
+      "teks": "Di produk ini warnanya ditulis Mocca, bukan Moka.",
+      "narasiDari": "[friendly] Di produk ini warnanya ditulis Mocca, bukan Moka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/099.mp3"
     },
     {
       "mulai": 382.63,
       "selesai": 386.83,
-      "teks": "Betulkan namanya di kotak ini. Sekarang 20 baris cocok semua."
+      "teks": "Betulkan namanya di kotak ini. Sekarang 20 baris cocok semua.",
+      "narasiDari": "[friendly] Betulkan namanya di kotak ini. Sekarang dua puluh baris cocok semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/100.mp3"
     },
     {
       "mulai": 387.18,
       "selesai": 390.29,
-      "teks": "Klik Terapkan, dan stoknya langsung berganti."
+      "teks": "Klik Terapkan, dan stoknya langsung berganti.",
+      "narasiDari": "[friendly] Klik Terapkan, dan stoknya langsung berganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/101.mp3"
     },
     {
       "mulai": 390.64,
       "selesai": 394.43,
-      "teks": "Sel yang kosong di Excel tidak menghapus angka di sini."
+      "teks": "Sel yang kosong di Excel tidak menghapus angka di sini.",
+      "narasiDari": "[friendly] Sel yang kosong di Excel tidak menghapus angka di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/102.mp3"
     },
     {
       "mulai": 394.78,
       "selesai": 399.26,
-      "teks": "Sudah punya daftar harga sendiri di Excel? Bisa langsung dipakai."
+      "teks": "Sudah punya daftar harga sendiri di Excel? Bisa langsung dipakai.",
+      "narasiDari": "[friendly] Sudah punya daftar harga sendiri di Excel? Bisa langsung dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/103.mp3"
     },
     {
       "mulai": 399.61,
       "selesai": 404.37,
-      "teks": "Pastikan ada kolom Warna, Ukuran, dan judul angkanya, misalnya Harga."
+      "teks": "Pastikan ada kolom Warna, Ukuran, dan judul angkanya, misalnya Harga.",
+      "narasiDari": "[friendly] Pastikan ada kolom Warna, Ukuran, dan judul angkanya, misalnya Harga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/104.mp3"
     },
     {
       "mulai": 404.72,
       "selesai": 408.65,
-      "teks": "Urutan barisnya boleh beda, karena dicocokkan lewat nama."
+      "teks": "Urutan barisnya boleh beda, karena dicocokkan lewat nama.",
+      "narasiDari": "[warmly] Urutan barisnya boleh beda, karena dicocokkan lewat nama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/105.mp3"
     },
     {
       "mulai": 409,
       "selesai": 412.93,
-      "teks": "Kolom yang ditempel harus sudah dicentang di daftar atas."
+      "teks": "Kolom yang ditempel harus sudah dicentang di daftar atas.",
+      "narasiDari": "[friendly] Kolom yang ditempel harus sudah dicentang di daftar atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/106.mp3"
     },
     {
       "mulai": 413.28,
       "selesai": 417.42,
-      "teks": "Cuma mau menempel satu kolom angka? Tidak perlu baris judul."
+      "teks": "Cuma mau menempel satu kolom angka? Tidak perlu baris judul.",
+      "narasiDari": "[friendly] Cuma mau menempel satu kolom angka? Tidak perlu baris judul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/107.mp3"
     },
     {
       "mulai": 417.77,
       "selesai": 421.08,
-      "teks": "Klik sel pertamanya di tabel, lalu tekan Ctrl V."
+      "teks": "Klik sel pertamanya di tabel, lalu tekan Ctrl V.",
+      "narasiDari": "[friendly] Klik sel pertamanya di tabel, lalu tekan kontrol V. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/108.mp3"
     },
     {
       "mulai": 421.73,
       "selesai": 424.77,
-      "teks": "Ada dua pilihan lagi di daftar centang tadi."
+      "teks": "Ada dua pilihan lagi di daftar centang tadi.",
+      "narasiDari": "[cheerfully] Ada dua pilihan lagi di daftar centang tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/109.mp3"
     },
     {
       "mulai": 425.12,
       "selesai": 429.46,
-      "teks": "Pertama, modal dari potongan supplier. Pilih % dari harga jual."
+      "teks": "Pertama, modal dari potongan supplier. Pilih % dari harga jual.",
+      "narasiDari": "[friendly] Pertama, modal dari potongan supplier. Pilih persen dari harga jual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/110.mp3"
     },
     {
       "mulai": 429.81,
       "selesai": 433.47,
-      "teks": "Contohnya, Black XL harganya 195 ribu. Isi 30 persen."
+      "teks": "Contohnya, Black XL harganya 195 ribu. Isi 30 persen.",
+      "narasiDari": "[friendly] Contohnya, Black XL harganya seratus sembilan puluh lima ribu. Isi tiga puluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/111.mp3"
     },
     {
       "mulai": 433.82,
       "selesai": 435.96,
-      "teks": "Modalnya otomatis jadi 136.500."
+      "teks": "Modalnya otomatis jadi 136.500.",
+      "narasiDari": "[friendly] Modalnya otomatis jadi seratus tiga puluh enam ribu lima ratus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/112.mp3"
     },
     {
       "mulai": 436.31,
       "selesai": 440.37,
-      "teks": "Untuk gamis ini, kita kembalikan ke Rp dan angka yang tadi."
+      "teks": "Untuk gamis ini, kita kembalikan ke Rp dan angka yang tadi.",
+      "narasiDari": "[friendly] Untuk gamis ini, kita kembalikan ke rupiah dan angka yang tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/113.mp3"
     },
     {
       "mulai": 440.72,
       "selesai": 443,
-      "teks": "Kedua, Harga tambahan bervariasi."
+      "teks": "Kedua, Harga tambahan bervariasi.",
+      "narasiDari": "[warmly] Kedua, Harga tambahan bervariasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/114.mp3"
     },
     {
       "mulai": 443.35,
       "selesai": 447.21,
-      "teks": "Tambahan ini dibayar penuh, jadi tidak ikut kena diskon."
+      "teks": "Tambahan ini dibayar penuh, jadi tidak ikut kena diskon.",
+      "narasiDari": "[friendly] Tambahan ini dibayar penuh, jadi tidak ikut kena diskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/115.mp3"
     },
     {
       "mulai": 447.56,
       "selesai": 450.87,
-      "teks": "Kalau dicentang, muncul kolom Tambahan di tabel."
+      "teks": "Kalau dicentang, muncul kolom Tambahan di tabel.",
+      "narasiDari": "[friendly] Kalau dicentang, muncul kolom Tambahan di tabel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/116.mp3"
     },
     {
       "mulai": 451.22,
       "selesai": 453.71,
-      "teks": "Di contoh ini kita tidak memakainya."
+      "teks": "Di contoh ini kita tidak memakainya.",
+      "narasiDari": "[friendly] Di contoh ini kita tidak memakainya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/117.mp3"
     },
     {
       "mulai": 454.36,
       "selesai": 458.15,
-      "teks": "Sebelum disimpan, cek dulu Status isian di paling atas."
+      "teks": "Sebelum disimpan, cek dulu Status isian di paling atas.",
+      "narasiDari": "[cheerfully] Sebelum disimpan, cek dulu Status isian di paling atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/118.mp3"
     },
     {
       "mulai": 458.5,
       "selesai": 462.22,
-      "teks": "Harga, modal, berat, dan stok harus terisi 20 dari 20."
+      "teks": "Harga, modal, berat, dan stok harus terisi 20 dari 20.",
+      "narasiDari": "[friendly] Harga, modal, berat, dan stok harus terisi dua puluh dari dua puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/119.mp3"
     },
     {
       "mulai": 462.57,
       "selesai": 466.85,
-      "teks": "Kalau ada yang belum, klik nama kolomnya di Hanya yang kosong."
+      "teks": "Kalau ada yang belum, klik nama kolomnya di Hanya yang kosong.",
+      "narasiDari": "[friendly] Kalau ada yang belum, klik nama kolomnya di Hanya yang kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/120.mp3"
     },
     {
       "mulai": 467.2,
       "selesai": 470.58,
-      "teks": "Tabelnya cuma menampilkan baris yang belum diisi."
+      "teks": "Tabelnya cuma menampilkan baris yang belum diisi.",
+      "narasiDari": "[friendly] Tabelnya cuma menampilkan baris yang belum diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/121.mp3"
     },
     {
       "mulai": 470.93,
       "selesai": 475.13,
-      "teks": "Salah ketik juga ketahuan. Misalnya 185 ribu kurang satu nol."
+      "teks": "Salah ketik juga ketahuan. Misalnya 185 ribu kurang satu nol.",
+      "narasiDari": "[friendly] Salah ketik juga ketahuan. Misalnya seratus delapan puluh lima ribu kurang satu nol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/122.mp3"
     },
     {
       "mulai": 475.48,
       "selesai": 479.97,
-      "teks": "Selnya langsung berwarna, dan muncul peringatan di kotak Periksa."
+      "teks": "Selnya langsung berwarna, dan muncul peringatan di kotak Periksa.",
+      "narasiDari": "[warmly] Selnya langsung berwarna, dan muncul peringatan di kotak Periksa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/123.mp3"
     },
     {
       "mulai": 480.32,
       "selesai": 484.25,
-      "teks": "Tekan Ctrl Z, atau klik Urungkan, untuk mengembalikannya."
+      "teks": "Tekan Ctrl Z, atau klik Urungkan, untuk mengembalikannya.",
+      "narasiDari": "[friendly] Tekan kontrol Z, atau klik Urungkan, untuk mengembalikannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/124.mp3"
     },
     {
       "mulai": 484.6,
       "selesai": 488.74,
-      "teks": "Ada varian yang tidak dijual? Hilangkan centang di barisnya."
+      "teks": "Ada varian yang tidak dijual? Hilangkan centang di barisnya.",
+      "narasiDari": "[friendly] Ada varian yang tidak dijual? Hilangkan centang di barisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/125.mp3"
     },
     {
       "mulai": 489.09,
       "selesai": 493.16,
-      "teks": "Tombol Pintasan menampilkan semua tombol cepat di keyboard."
+      "teks": "Tombol Pintasan menampilkan semua tombol cepat di keyboard.",
+      "narasiDari": "[friendly] Tombol Pintasan menampilkan semua tombol cepat di keyboard. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/126.mp3"
     },
     {
       "mulai": 493.81,
       "selesai": 498.01,
-      "teks": "Terakhir, tab Foto. Klik Tambah Foto, lalu pilih dari laptop."
+      "teks": "Terakhir, tab Foto. Klik Tambah Foto, lalu pilih dari laptop.",
+      "narasiDari": "[cheerfully] Terakhir, tab Foto. Klik Tambah Foto, lalu pilih dari laptop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/127.mp3"
     },
     {
       "mulai": 498.36,
       "selesai": 502.09,
-      "teks": "Foto pertama jadi Cover, yang tampil di daftar produk."
+      "teks": "Foto pertama jadi Cover, yang tampil di daftar produk.",
+      "narasiDari": "[friendly] Foto pertama jadi Cover, yang tampil di daftar produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/128.mp3"
     },
     {
       "mulai": 502.44,
       "selesai": 506.78,
-      "teks": "Klik Simpan di kanan atas, dan tunggu fotonya selesai diunggah."
+      "teks": "Klik Simpan di kanan atas, dan tunggu fotonya selesai diunggah.",
+      "narasiDari": "[friendly] Klik Simpan di kanan atas, dan tunggu fotonya selesai diunggah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/129.mp3"
     },
     {
       "mulai": 507.13,
       "selesai": 511.34,
-      "teks": "Kalau sudah muncul tulisan Produk tersimpan, berarti selesai."
+      "teks": "Kalau sudah muncul tulisan Produk tersimpan, berarti selesai.",
+      "narasiDari": "[friendly] Kalau sudah muncul tulisan Produk tersimpan, berarti selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/130.mp3"
     },
     {
       "mulai": 511.69,
       "selesai": 515,
-      "teks": "Sekarang cek di toko. Gamis Zahira sudah tampil."
+      "teks": "Sekarang cek di toko. Gamis Zahira sudah tampil.",
+      "narasiDari": "[friendly] Sekarang cek di toko. Gamis Zahira sudah tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/131.mp3"
     },
     {
       "mulai": 515.35,
       "selesai": 517.69,
-      "teks": "Pilih ukuran S, harganya 185 ribu."
+      "teks": "Pilih ukuran S, harganya 185 ribu.",
+      "narasiDari": "[warmly] Pilih ukuran S, harganya seratus delapan puluh lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/132.mp3"
     },
     {
       "mulai": 518.04,
       "selesai": 520.59,
-      "teks": "Ganti ke XXL, harganya jadi 205 ribu."
+      "teks": "Ganti ke XXL, harganya jadi 205 ribu.",
+      "narasiDari": "[friendly] Ganti ke XXL, harganya jadi dua ratus lima ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/133.mp3"
     },
     {
       "mulai": 520.94,
       "selesai": 523.57,
-      "teks": "Stoknya juga sesuai dengan isian tadi."
+      "teks": "Stoknya juga sesuai dengan isian tadi.",
+      "narasiDari": "[friendly] Stoknya juga sesuai dengan isian tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/134.mp3"
     },
     {
       "mulai": 523.92,
       "selesai": 527.23,
-      "teks": "Produk lama juga bisa diedit dalam bentuk tabel."
+      "teks": "Produk lama juga bisa diedit dalam bentuk tabel.",
+      "narasiDari": "[friendly] Produk lama juga bisa diedit dalam bentuk tabel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/135.mp3"
     },
     {
       "mulai": 527.58,
       "selesai": 531.37,
-      "teks": "Klik Edit di produknya, lalu klik Buka Form Tabel (v2)."
+      "teks": "Klik Edit di produknya, lalu klik Buka Form Tabel (v2).",
+      "narasiDari": "[friendly] Klik Edit di produknya, lalu klik Buka Form Tabel versi dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/136.mp3"
     },
     {
       "mulai": 531.72,
       "selesai": 536.41,
-      "teks": "Simpan dulu perubahan Anda sebelum pindah form, supaya tidak hilang."
+      "teks": "Simpan dulu perubahan Anda sebelum pindah form, supaya tidak hilang.",
+      "narasiDari": "[friendly] Simpan dulu perubahan Anda sebelum pindah form, supaya tidak hilang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/137.mp3"
     },
     {
       "mulai": 537.06,
       "selesai": 540.37,
-      "teks": "Jadi, ada empat cara cepat yang bisa Anda pilih."
+      "teks": "Jadi, ada empat cara cepat yang bisa Anda pilih.",
+      "narasiDari": "[cheerfully] Jadi, ada empat cara cepat yang bisa Anda pilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/138.mp3"
     },
     {
       "mulai": 540.72,
       "selesai": 544.99,
-      "teks": "Isi otomatis, kalau harganya punya pola per ukuran atau warna."
+      "teks": "Isi otomatis, kalau harganya punya pola per ukuran atau warna.",
+      "narasiDari": "[friendly] Isi otomatis, kalau harganya punya pola per ukuran atau warna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/139.mp3"
     },
     {
       "mulai": 545.34,
       "selesai": 549.28,
-      "teks": "Filter, kalau yang diisi cuma ukuran atau warna tertentu."
+      "teks": "Filter, kalau yang diisi cuma ukuran atau warna tertentu.",
+      "narasiDari": "[friendly] Filter, kalau yang diisi cuma ukuran atau warna tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/140.mp3"
     },
     {
       "mulai": 549.63,
       "selesai": 553.07,
-      "teks": "Tarik ke bawah, kalau angkanya sama atau berulang."
+      "teks": "Tarik ke bawah, kalau angkanya sama atau berulang.",
+      "narasiDari": "[warmly] Tarik ke bawah, kalau angkanya sama atau berulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/141.mp3"
     },
     {
       "mulai": 553.42,
       "selesai": 557.01,
-      "teks": "Tempel dari Excel, kalau datanya sudah ada di Excel."
+      "teks": "Tempel dari Excel, kalau datanya sudah ada di Excel.",
+      "narasiDari": "[cheerfully] Tempel dari Excel, kalau datanya sudah ada di Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/142.mp3"
     },
     {
       "mulai": 557.36,
       "selesai": 561.84,
-      "teks": "Coba satu produk dulu, nanti lama-lama terbiasa. Selamat bekerja!"
+      "teks": "Coba satu produk dulu, nanti lama-lama terbiasa. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Coba satu produk dulu, nanti lama-lama terbiasa. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A06-buat-produk-tabel-laptop/143.mp3"
     }
   ],
   "salam": "Selamat bekerja!",
