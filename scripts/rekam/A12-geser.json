@@ -1,8 +1,8 @@
 {
- "05": {"tambah": [{"no": 12.5, "jenis": "sorot", "k": 46, "w": 1.0, "w2": -0.05, "label": "ringkasan belanja", "kotak": {"x": 14, "y": 210, "w": 362, "h": 270}}]},
+ "05": {"4": {"w": 0.1}, "5": {"w": 1.4}, "tambah": [{"no": 12.5, "jenis": "sorot", "k": 46, "w": 1.0, "w2": -0.05, "label": "ringkasan belanja", "kotak": {"x": 14, "y": 210, "w": 362, "h": 270}}]},
  "06": {"7": {"w": 2.7}, "8": {"w": 3.05}, "10": {"w": 0.4}},
  "08": {"11": {"w": 0.3}, "14": {"kotak": {"x": 125.91, "y": 691, "w": 50.98, "h": 27}}},
- "09": {"16": {"w": 0.1}, "tambah": [{"no": 11.5, "jenis": "sorot", "k": 74, "w": "melihat", "w2": -0.05, "label": "semua pelanggan toko", "kotak": {"x": 12, "y": 175, "w": 268, "h": 24}}]},
+ "09": {"2": {"w": 0.5}, "16": {"w": 0.1}, "tambah": [{"no": 11.5, "jenis": "sorot", "k": 74, "w": "melihat", "w2": -0.05, "label": "semua pelanggan toko", "kotak": {"x": 12, "y": 175, "w": 268, "h": 24}}]},
  "10": {"4": {"w": 1.85}},
  "11": {"3": {"w2": -0.3}, "4": {"w": 0.1}, "5": {"w": 0.95}, "8": {"w": "lalu"}},
  "12": {"12": {"w": 0.6}, "14": {"w": "klik#2"}, "tambah": [{"no": 2.5, "jenis": "sorot", "k": 106, "w": "memakai", "w2": "persetujuan,", "label": "Menunggu Approval", "kotak": {"x": 243, "y": 475, "w": 118, "h": 26}}]}
