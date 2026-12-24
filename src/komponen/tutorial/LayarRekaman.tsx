@@ -131,9 +131,9 @@ const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; sesudah?: Ketukan; 
   // halaman bisa berganti begitu ditekan. Ketukan: hilang cepat sesudah ditekan. Sorot: ditahan selama kamera.
   const awal = awalKotak(kt, sebelum); // modal bergulir halus: posisi baru pasti ±0,5 dtk sebelum ketukan
   // Satu kotak pada satu waktu (SOP 5t): sorot selesai sebelum kotak berikutnya mulai.
-  const batas = kt.sorot && sesudah ? sesudah.t + awalKotak(sesudah, kt) - kt.t : Infinity;
+  const batas = Math.min(kt.sorot && sesudah ? sesudah.t + awalKotak(sesudah, kt) - kt.t : Infinity, (kt.tampilSampai ?? Infinity) - kt.t);
   const penuh = kt.sorot ? lamaTahan(kt) : kt.segera ? 0.3 : 0;
-  const pudar = kt.sorot ? (penuh + t > batas ? 0.15 : t) : kt.segera ? 0.12 : 0.06; // layar berganti ±0,07 dtk sesudah klik
+  const pudar = kt.sorot ? (penuh + t > batas ? (kt.tampilSampai ? 0.1 : 0.15) : t) : kt.segera ? 0.12 : 0.06; // layar berganti ±0,07 dtk sesudah klik
   const ekor = Math.min(penuh, batas - pudar);
   if (d < awal || d > ekor + pudar) return null;
   const opasitas = interpolate(d, [awal, awal + 0.12, ekor, ekor + pudar], [0, 1, 1, 0], jepit);
