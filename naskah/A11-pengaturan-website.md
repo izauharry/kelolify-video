@@ -1,6 +1,6 @@
 # A11 · Isi Pengaturan Website (serial tutorial admin)
 
-- **Status:** naskah versi 1 (160 kalimat, 14 langkah) disetujui pemilik 24 Des 2026. Suara Laras 10:25 disetujui pemilik 24 Des 17.52 WIB. Rekaman: `scripts/rekam/A11-langkah.cjs` (setelan toko contoh tidak disimpan).
+- **Status:** naskah versi 1 (160 kalimat, 14 langkah) disetujui pemilik 24 Des 2026. Suara Laras 10:25 disetujui pemilik 24 Des 17.52 WIB. Rekaman: `scripts/rekam/A11-langkah.cjs` (setelan toko contoh tidak disimpan). Pratinjau 1 (10:36) dikirim ke pemilik 24 Des 2026, menunggu persetujuan.
 - **Data:** `naskah/tutorial/A11-pengaturan-website.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** hanya halaman Akun › Pengaturan Website, 17 kartu dalam lima bagian. Rekening, Ekspedisi, dan Tampilan Website jadi episode sendiri.
 
