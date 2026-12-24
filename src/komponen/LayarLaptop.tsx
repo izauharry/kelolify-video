@@ -9,11 +9,12 @@ const RIM = 5;
  * Layar laptop berdimensi tanpa merek (rim logam, bezel, engsel, bayangan berlapis seperti `LayarHP`), berisi
  * jendela browser dengan bilah alamat. Dipakai tutorial yang halamannya hanya ada di laptop (Seller Center, ep11).
  */
-export const LayarLaptop: React.FC<{ children: React.ReactNode; lebar: number; tinggi: number; situs: string }> = ({
+export const LayarLaptop: React.FC<{ children: React.ReactNode; lebar: number; tinggi: number; situs: string; bilah?: number }> = ({
   children,
   lebar,
   tinggi,
   situs,
+  bilah = BILAH_LAPTOP,
 }) => (
   <div style={{ position: "relative", width: lebar, height: tinggi }}>
     <div
@@ -30,7 +31,7 @@ export const LayarLaptop: React.FC<{ children: React.ReactNode; lebar: number; t
         <div style={{ position: "relative", width: "100%", height: "100%", borderRadius: 12, overflow: "hidden", backgroundColor: warna.kertas }}>
           <div
             style={{
-              height: BILAH_LAPTOP,
+              height: bilah,
               display: "flex",
               alignItems: "center",
               gap: 18,
@@ -47,7 +48,7 @@ export const LayarLaptop: React.FC<{ children: React.ReactNode; lebar: number; t
             <span
               style={{
                 flex: 1,
-                height: 46,
+                height: bilah - 24 + (bilah < BILAH_LAPTOP ? 10 : 0),
                 borderRadius: 23,
                 backgroundColor: warna.kertas,
                 border: `1px solid ${tintaPudar(0.15)}`,
@@ -55,7 +56,7 @@ export const LayarLaptop: React.FC<{ children: React.ReactNode; lebar: number; t
                 alignItems: "center",
                 padding: "0 22px",
                 ...gayaBadan,
-                fontSize: 27,
+                fontSize: bilah < BILAH_LAPTOP ? 24 : 27,
                 fontWeight: 600,
                 color: warna.tinta,
                 whiteSpace: "nowrap",

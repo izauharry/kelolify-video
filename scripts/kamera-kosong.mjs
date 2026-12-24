@@ -9,9 +9,9 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
-import { atasSubtitle, BAR_LANGKAH, muatTemplate, potonganLayar } from "./muat-template.mjs";
+import { atasSubtitle, bentukEpisode, muatTemplate, potonganLayar } from "./muat-template.mjs";
 
-const W = 98, H = 212, LAJU = 10;
+const LAJU = 10;
 /** Bilah menu paling bawah bukan isi halaman. */
 const BILAH_MENU = 780;
 /** Di bawah bagian ini (baris berisi ÷ tinggi yang terlihat) layarnya tampak kosong. */
@@ -20,12 +20,16 @@ const KOSONG = 0.16;
 /** Lama layar terlihat kosong sesudah tiap klik, selama elemen berikutnya belum masuk layar: [{ sebelum, kt, mulai, lama }]. */
 export const layarKosong = (nas, rek, M, mp4) => {
   const hasil = [];
-  for (const data of potonganLayar(rek)) {
+  const laptop = rek.bingkai === "laptop";
+  const [W, H] = laptop ? [212, Math.round((212 * rek.tinggi) / rek.lebar)] : [98, 212];
+  const bawahIsi = laptop ? rek.tinggi : BILAH_MENU;
+  for (const bentuk of bentukEpisode(nas)) for (const data of potonganLayar(rek, bentuk)) {
+    const tata = M.tataLayar(data);
     const sk = M.ukuranLayarRekaman(data).skala;
     const jendela = (t) => {
       const { kam, tx, ty, ox, oy } = M.letakKamera(data, t);
       const X = (v) => ((v - tx) / kam.skala - ox) / sk, Y = (v) => ((v - ty) / kam.skala - oy) / sk;
-      return { x0: X(0), x1: X(1080), y0: Y(BAR_LANGKAH), y1: Y(atasSubtitle(nas.kalimat, t)) };
+      return { x0: X(0), x1: X(tata.lebar), y0: Y(tata.barLangkah), y1: Y(atasSubtitle(M, nas.kalimat, t, bentuk)) };
     };
     data.ketukan.forEach((kt, j) => {
       const sebelum = data.ketukan[j - 1];
@@ -41,7 +45,7 @@ export const layarKosong = (nas, rek, M, mp4) => {
         const w = jendela(t);
         if (terlihat(w) || (n + 1) * W * H > b.length) return false;
         const a = (v, maks, satuan) => Math.min(satuan, Math.max(0, Math.round((v / maks) * satuan)));
-        const y0 = a(w.y0, rek.tinggi, H), y1 = a(Math.min(w.y1, BILAH_MENU), rek.tinggi, H), x0 = a(w.x0, rek.lebar, W) + 1, x1 = a(w.x1, rek.lebar, W) - 1;
+        const y0 = a(w.y0, rek.tinggi, H), y1 = a(Math.min(w.y1, bawahIsi), rek.tinggi, H), x0 = a(w.x0, rek.lebar, W) + 1, x1 = a(w.x1, rek.lebar, W) - 1;
         let isi = 0;
         for (let q = y0; q < y1; q++) {
           let tepi = 0;
@@ -71,7 +75,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
     for (const k of rek.ketukan) delete k.kameraSejak;
     for (const { sebelum, kt, mulai, lama } of layarKosong(nas, rek, M, mp4)) {
       if (lama < 0.5) continue;
-      kt.kameraSejak = Math.round((Math.max(mulai, sebelum.t) + 0.15) * 100) / 100;
+      kt.kameraSejak = Math.min(kt.kameraSejak ?? Infinity, Math.round((Math.max(mulai, sebelum.t) + 0.15) * 100) / 100);
       console.log(`${kt.t.toFixed(2)} "${kt.label}": kamera berangkat ${kt.kameraSejak} (layar kosong ${lama.toFixed(1)} dtk sesudah "${sebelum.label}")`);
     }
     // Berkas baru lalu diganti namanya: render yang sedang berjalan tetap memegang berkas lamanya.

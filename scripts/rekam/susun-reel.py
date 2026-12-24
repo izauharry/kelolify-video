@@ -11,18 +11,21 @@ Waktu yang perlu digeser sesudah direkam ditulis di scripts/rekam/<kode>-geser.j
 
 Arti waktu butir: `w` = kata yang diucapkan ("PO#2" = kemunculan kedua) atau detik sejak kalimat `k` mulai; `w2` = kata terakhir, atau
 angka negatif = sebelum kalimat selesai. Klik jatuh di tengah kata itu, gambarnya berganti 0,05 dtk sesudahnya.
-Pergantian: klik = lebur singkat (lembar bawah naik/turun), `diam` = halaman bergeser masuk, `tempat` = berubah di tempat.
+`seret` = tarik dengan tetikus selama `lama` detik mulai awal kata (LAYAR=laptop). Pergantian: klik = lebur singkat (lembar bawah naik/turun), `diam` = halaman bergeser masuk, `tempat` = berubah di tempat.
 """
 import argparse, json, os, re, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from PIL import Image
 
-FPS, W, H = 60, 976, 2112
+FPS = 60
 LEBUR, LEMBAR, GESER, TEMPAT = 0.13, 0.28, 0.42, 0.2   # lama pergantian (detik)
 p = argparse.ArgumentParser(); p.add_argument('id'); p.add_argument('--reel', required=True); p.add_argument('--cek', action='store_true'); p.add_argument('--data', action='store_true')
 p.add_argument('--segmen'); p.add_argument('--keluar', default='public/rekaman'); p.add_argument('--kerja', default='out/reel')
 A = p.parse_args(); KODE = A.id.split('-')[0]
+# Ukuran layar dari perekamnya: HP 390 × 844 (video 976 × 2112) atau laptop 1120 × 640 (2240 × 1280, A06).
+_u = next((json.load(open(f'{A.reel}/{d}/reel.json')) for d in sorted(os.listdir(A.reel)) if os.path.exists(f'{A.reel}/{d}/reel.json')), {'lebar': 390, 'tinggi': 844})
+LCSS, TCSS = _u['lebar'], _u['tinggi']; LAPTOP = LCSS > 600; W, H = (LCSS * 2, TCSS * 2) if LAPTOP else (976, 2112)
 N = json.load(open(f'naskah/tutorial/{A.id}.json')); KATA = json.load(open(f'scripts/rekam/{KODE}-waktu-kata.json')); KAL = N['kalimat']
 G = json.load(open(f)) if os.path.exists(f := f'scripts/rekam/{KODE}-geser.json') else {}
 bulat = lambda t: round(t * FPS) / FPS
@@ -75,9 +78,9 @@ def jadwal(n, seg):
             else: akhir = (K['selesai'] + w2) if w2 <= 0 else K['mulai'] + w2
             x['akhir'] = bulat(akhir)
         elif x['jenis'] == 'klik': x['a'] = t + 3 / FPS; x['b'] = x['a'] + LEBUR
-        elif x['jenis'] == 'gulir': x['a'], x['b'] = t, bulat(t + x['lama'])
+        elif x['jenis'] in ('gulir', 'seret'): x['a'], x['b'] = t, bulat(t + x['lama'])
         elif x['jenis'] == 'ketik': x['a'], x['b'] = t, bulat(t + x['per'] * len(x['bingkai']))
-        elif x.get('tempat'): x['a'], x['b'] = t, bulat(t + TEMPAT)
+        elif x.get('tempat') or LAPTOP: x['a'], x['b'] = t, bulat(t + TEMPAT)
         else: x['a'], x['b'] = bulat(t - GESER + .1), bulat(t + .1)
         hasil.append(x)
     return hasil[:1] + sorted(hasil[1:], key=lambda x: x['t'])
@@ -90,6 +93,7 @@ def buka(f):
 
 def lembar(im):
     """Baris teratas lembar bawah (bottom sheet): tepi kiri gelap di atas (halaman di belakangnya), putih sampai dasar. None = tidak ada."""
+    if LAPTOP: return None
     s = W / 390; kiri = im[:, 6:14].mean((1, 2)); tengah = im[:, W // 2 - 6:W // 2 + 6].mean((1, 2))
     if kiri[int(12 * s):int(24 * s)].mean() > 200: return None
     gelap = np.nonzero(kiri < 200)[0]; y = int(gelap[-1]) + 1
@@ -130,7 +134,7 @@ def ganti(x, A_, B_):
             return
         n = round(LEBUR * FPS)
         for i in range(1, n): yield campur(A_, B_, halus(i / n))
-    elif x.get('tempat'):
+    elif x.get('tempat') or LAPTOP:   # di laptop halaman tidak bergeser masuk seperti di HP
         n = round(TEMPAT * FPS)
         for i in range(1, n): yield campur(A_, B_, halus(i / n))
     else:
@@ -145,7 +149,7 @@ def ganti(x, A_, B_):
 
 
 def beda(a, b, k):
-    s = W / 390; x0, y0, x1, y1 = (int(max(0, v * s)) for v in (k['x'], k['y'], k['x'] + k['w'], k['y'] + k['h']))
+    s = W / LCSS; x0, y0, x1, y1 = (int(max(0, v * s)) for v in (k['x'], k['y'], k['x'] + k['w'], k['y'] + k['h']))
     return np.abs(a[y0:y1:2, x0:x1:2].astype(np.int16) - b[y0:y1:2, x0:x1:2].astype(np.int16)).mean() > 3
 
 
@@ -192,18 +196,20 @@ def kerjakan(arg):
     # Ketukan: kotak hanya tampil selama isinya sudah benar.
     ket = []
     for x in B:
-        if x['jenis'] not in ('klik', 'sorot'): continue
+        if x['jenis'] not in ('klik', 'sorot', 'seret'): continue
         k = x['kotak']; t = x['t']
-        ubah = [(a, b) for a, b, s, d, no, _ in keadaan if not (x['jenis'] == 'klik' and no == x['no']) and beda(s, d, k)]
+        ubah = [(a, b) for a, b, s, d, no, _ in keadaan if not (x['jenis'] in ('klik', 'seret') and no == x['no']) and beda(s, d, k)]
         sejak = max([b for a, b in ubah if a <= t + .02], default=None); habis = min([a for a, b in ubah if a > t + .02], default=None)
         r = {'t': round(t, 3), **k, 'label': x.get('nama') or x['label']}
-        if x['jenis'] == 'klik': r['dahulu'] = .9
+        if x['jenis'] in ('klik', 'seret'):
+            r['dahulu'] = .9
+            if x['jenis'] == 'seret': r['seret'] = {**x['ke'], 'lama': x['lama']}
         else:
             r['sorot'] = True; r['lama'] = round(x['akhir'] - t, 3)
             sejak = max(sejak or 0, t - .25)
             if habis and habis < x['akhir'] + .4: r['tampilSampai'] = round(habis - .02, 3)
         if sejak and sejak > t - (1 if x['jenis'] == 'sorot' else .9): r['tampilSejak'] = round(sejak + .02, 3)
-        if x['jenis'] == 'klik' and ket and ket[-1][0].get('sorot'): r['dahulu'] = round(min(.9, max(.45, t - ket[-1][1]['akhir'] - .02)), 3)
+        if x['jenis'] in ('klik', 'seret') and ket and ket[-1][0].get('sorot'): r['dahulu'] = round(min(.9, max(.45, t - ket[-1][1]['akhir'] - .02)), 3)
         ket.append((r, x))
     return n, ket, [(a, b, no, l) for a, b, _, _, no, l in keadaan], AWAS
 
@@ -244,7 +250,9 @@ def main():
         if i and not k.get('sorot') and not ketukan[i - 1].get('sorot') and k['t'] - ketukan[i - 1]['t'] < .9: awas.append(f"klik {ketukan[i - 1]['label']} lalu {k['label']}: jaraknya {k['t'] - ketukan[i - 1]['t']:.2f} dtk ({k['t']:.2f})")
     print('\n' + '\n'.join('AWAS ' + a for a in awas))
     if A.cek: return
-    data = {'lebar': 390, 'tinggi': 844, 'durasi': akhir, 'langkah': N['langkah'], 'potongan': [{'mulai': s[2], 'selesai': s[3]} for s in S], 'ketukan': ketukan}
+    # Nama situs di bilah alamat: butir bertanda `situs` (halaman toko, lembar Excel); berlaku sampai butir bertanda berikutnya.
+    situs = [{'t': 0 if i == 0 else round(x['t'], 3), 'nama': x['situs']} for i, x in enumerate(x for b in J for x in b if x.get('situs'))]
+    data = {'lebar': LCSS, 'tinggi': TCSS, **({'bingkai': 'laptop', 'penunjuk': 'kursor', 'situs': situs} if LAPTOP else {}), **({'tampilan': N['tataLayar']} if 'tataLayar' in N else {}), 'durasi': akhir, 'langkah': N['langkah'], 'potongan': [{'mulai': s[2], 'selesai': s[3]} for s in S], 'ketukan': ketukan}
     json.dump(data, open(f'{A.keluar}/{A.id}.json', 'w'), ensure_ascii=False, indent=1)
     if A.data: return
     ada = [f'{A.kerja}/{n:02d}.mp4' for n in range(1, len(S) + 1)]
