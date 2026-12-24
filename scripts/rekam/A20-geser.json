@@ -1,0 +1,523 @@
+{
+ "02": {
+  "3": {
+   "w": 1.95
+  }
+ },
+ "04": {
+  "9": {
+   "w": "Shopee?"
+  },
+  "8": {
+   "w2": 1.75,
+   "w": 1.05
+  },
+  "10": {
+   "w": "Itu"
+  },
+  "15": {
+   "w": "stok,"
+  },
+  "5": {
+   "w2": 3.8
+  },
+  "3": {
+   "w": 3.28
+  }
+ },
+ "05": {
+  "10": {
+   "w2": 1.8
+  }
+ },
+ "06": {
+  "16": {
+   "w2": 3.3
+  }
+ },
+ "07": {
+  "tambah": [
+   {
+    "no": 90,
+    "jenis": "sorot",
+    "k": 51,
+    "w": "belum",
+    "kotak": {
+     "x": 26,
+     "y": 286,
+     "w": 334,
+     "h": 62
+    },
+    "label": "belum ada di Shopee",
+    "nama": "belum ada di Shopee"
+   },
+   {
+    "no": 91,
+    "jenis": "sorot",
+    "k": 53,
+    "w": "mengecek",
+    "kotak": {
+     "x": 26,
+     "y": 355,
+     "w": 334,
+     "h": 94
+    },
+    "label": "hasil pengecekan",
+    "nama": "hasil pengecekan"
+   },
+   {
+    "no": 92,
+    "jenis": "sorot",
+    "k": 55,
+    "w": "disebut",
+    "kotak": {
+     "x": 26,
+     "y": 355,
+     "w": 334,
+     "h": 94
+    },
+    "label": "yang perlu dilengkapi",
+    "nama": "yang perlu dilengkapi",
+    "w2": 2.2
+   }
+  ],
+  "15": {
+   "w": 3.1
+  },
+  "23": {
+   "w": "langsung#2"
+  },
+  "28": {
+   "w2": 1.8
+  },
+  "5": {
+   "w2": "Shopee."
+  },
+  "14": {
+   "w": 2.33
+  },
+  "16": {
+   "w": 3.8
+  },
+  "17": {
+   "w": 4.27
+  },
+  "18": {
+   "w": 5.1
+  },
+  "11": {
+   "w": 1.98
+  },
+  "26": {
+   "w": 3.1
+  },
+  "34": {
+   "w": 0.55
+  },
+  "32": {
+   "kotak": {
+    "x": 42,
+    "y": 410.5,
+    "w": 81,
+    "h": 25
+   }
+  }
+ },
+ "08": {
+  "6": {
+   "k": 66,
+   "w": 3.05
+  },
+  "7": {
+   "k": 66,
+   "w": 3.35
+  },
+  "8": {
+   "w": "otomatis."
+  },
+  "10": {
+   "w": "nama",
+   "w2": 2.1
+  },
+  "19": {
+   "w": "disamakan,"
+  },
+  "14": {
+   "w": 0.74
+  }
+ },
+ "09": {
+  "2": {
+   "w2": 2.95
+  },
+  "10": {
+   "w2": 2.05
+  },
+  "13": {
+   "w2": 1.3,
+   "w": 0.59
+  }
+ },
+ "10": {
+  "6": {
+   "w": 0.45
+  },
+  "7": {
+   "w": 1.45
+  },
+  "8": {
+   "w": 1.8
+  },
+  "13": {
+   "w": "baca"
+  },
+  "14": {
+   "w": "disimpan,",
+   "w2": 1.05
+  },
+  "tambah": [
+   {
+    "no": 90,
+    "jenis": "sorot",
+    "k": 85,
+    "w": "sesuaikan",
+    "kotak": {
+     "x": 33,
+     "y": 547.5,
+     "w": 324,
+     "h": 44
+    },
+    "label": "sesuaikan harganya",
+    "nama": "sesuaikan harganya"
+   }
+  ]
+ },
+ "11": {
+  "26": {
+   "w": 0.1
+  },
+  "27": {
+   "w": 1.2
+  },
+  "25": {
+   "w2": 2.5
+  }
+ },
+ "12": {
+  "5": {
+   "w2": 3.3,
+   "w": 1.96
+  },
+  "13": {
+   "w": 0.59
+  },
+  "20": {
+   "w": 0.74
+  }
+ },
+ "13": {
+  "2": {
+   "w": "Pesanan#2"
+  },
+  "tambah": [
+   {
+    "no": 90,
+    "jenis": "sorot",
+    "k": 113,
+    "w": "menunggu",
+    "kotak": {
+     "x": 16,
+     "y": 455,
+     "w": 358,
+     "h": 264
+    },
+    "label": "menunggu diambil kurir",
+    "nama": "menunggu diambil kurir"
+   },
+   {
+    "no": 91,
+    "jenis": "sorot",
+    "k": 115,
+    "w": "pesanan",
+    "kotak": {
+     "x": 16,
+     "y": 455,
+     "w": 358,
+     "h": 266
+    },
+    "label": "pesanan yang bermasalah",
+    "nama": "pesanan yang bermasalah",
+    "w2": 3.1
+   }
+  ]
+ },
+ "16": {
+  "6": {
+   "w": "punya"
+  },
+  "10": {
+   "w": "Salin"
+  },
+  "12": {
+   "kotak": {
+    "x": 28,
+    "y": 588,
+    "w": 337,
+    "h": 33.5
+   }
+  },
+  "13": {
+   "kotak": {
+    "x": 28,
+    "y": 624,
+    "w": 337,
+    "h": 20.5
+   }
+  }
+ },
+ "18": {
+  "tambah": [
+   {
+    "no": 90,
+    "jenis": "sorot",
+    "k": 159,
+    "w": "jangan",
+    "kotak": {
+     "x": 314,
+     "y": 664,
+     "w": 46,
+     "h": 28
+    },
+    "label": "jangan dibatalkan di sini",
+    "nama": "jangan dibatalkan di sini"
+   },
+   {
+    "no": 91,
+    "jenis": "sorot",
+    "k": 155,
+    "w": 0.2,
+    "kotak": {
+     "x": 16,
+     "y": 503,
+     "w": 358,
+     "h": 133
+    },
+    "label": "batal setelah dikemas",
+    "nama": "batal setelah dikemas",
+    "w2": "dikemas."
+   }
+  ],
+  "11": {
+   "w": "Batal#2"
+  }
+ },
+ "20": {
+  "3": {
+   "w": "dulu",
+   "w2": 0.95
+  },
+  "13": {
+   "w": "tombol"
+  },
+  "tambah": [
+   {
+    "no": 90,
+    "jenis": "sorot",
+    "k": 175,
+    "w": "untuk",
+    "kotak": {
+     "x": 16,
+     "y": 499,
+     "w": 358,
+     "h": 54
+    },
+    "label": "scan pesanan di sini",
+    "nama": "scan pesanan di sini"
+   }
+  ]
+ },
+ "24": {
+  "3": {
+   "buang": true
+  },
+  "4": {
+   "w": "Barang,"
+  },
+  "14": {
+   "w": "misalnya"
+  },
+  "5": {
+   "w": "cocokkan"
+  },
+  "tambah": [
+   {
+    "no": 90,
+    "jenis": "sorot",
+    "k": 212,
+    "w": "pembeli",
+    "kotak": {
+     "x": 28,
+     "y": 190,
+     "w": 334,
+     "h": 324.5
+    },
+    "label": "retur pembeli",
+    "nama": "retur pembeli",
+    "w2": "mengembalikan"
+   },
+   {
+    "no": 91,
+    "jenis": "sorot",
+    "k": 212,
+    "w": "dua",
+    "kotak": {
+     "x": 33,
+     "y": 284,
+     "w": 324,
+     "h": 42
+    },
+    "label": "dua gamis",
+    "nama": "dua gamis",
+    "w2": 3.6
+   },
+   {
+    "no": 92,
+    "jenis": "sorot",
+    "k": 215,
+    "w": "kembali",
+    "kotak": {
+     "x": 24.5,
+     "y": 313,
+     "w": 157,
+     "h": 34
+    },
+    "label": "Layak 1",
+    "nama": "Layak 1"
+   }
+  ],
+  "27": {
+   "w": "Sudah#2"
+  },
+  "21": {
+   "w": 0.49
+  }
+ },
+ "25": {
+  "20": {
+   "w": 1.8
+  },
+  "21": {
+   "w": 2.0
+  },
+  "29": {
+   "w": 0.74
+  }
+ },
+ "26": {
+  "tambah": [
+   {
+    "no": 90,
+    "jenis": "sorot",
+    "k": 235,
+    "w": "cocok",
+    "kotak": {
+     "x": 25,
+     "y": 363,
+     "w": 340,
+     "h": 42
+    },
+    "label": "cocok dengan Laba Rugi",
+    "nama": "cocok dengan Laba Rugi"
+   },
+   {
+    "no": 91,
+    "jenis": "sorot",
+    "k": 236,
+    "w": "pesanan",
+    "kotak": {
+     "x": 25,
+     "y": 363,
+     "w": 340,
+     "h": 42
+    },
+    "label": "pesanan yang dikemas",
+    "nama": "pesanan yang dikemas"
+   }
+  ]
+ },
+ "27": {
+  "tambah": [
+   {
+    "no": 90,
+    "jenis": "sorot",
+    "k": 245,
+    "w": "scan",
+    "kotak": {
+     "x": 12,
+     "y": 177,
+     "w": 366,
+     "h": 56
+    },
+    "label": "scan baru ditolak",
+    "nama": "scan baru ditolak"
+   }
+  ],
+  "7": {
+   "k": 246,
+   "w": "diubah,",
+   "nama": "centang lagi"
+  },
+  "6": {
+   "nama": "dinonaktifkan"
+  }
+ },
+ "28": {
+  "tambah": [
+   {
+    "no": 90,
+    "jenis": "sorot",
+    "k": 248,
+    "w": "bereskan",
+    "kotak": {
+     "x": 16,
+     "y": 456,
+     "w": 358,
+     "h": 132
+    },
+    "label": "pesanan yang bermasalah",
+    "nama": "pesanan yang bermasalah"
+   }
+  ],
+  "2": {
+   "w2": 2.35,
+   "w": 1.6
+  },
+  "10": {
+   "w": "cek"
+  },
+  "11": {
+   "w": 2.2
+  },
+  "12": {
+   "w": "Saldo,"
+  },
+  "13": {
+   "w": 3.6
+  }
+ },
+ "21": {
+  "7": {
+   "w": "Batal#2"
+  }
+ },
+ "17": {
+  "6": {
+   "w": 2.76
+  }
+ },
+ "19": {
+  "4": {
+   "w": 0.59
+  }
+ }
+}
