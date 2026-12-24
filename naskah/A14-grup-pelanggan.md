@@ -1,6 +1,6 @@
 # A14 · Grup Pelanggan (serial tutorial admin)
 
-- **Status:** naskah versi 1 (151 kalimat, 15 langkah, ±11,5 menit), DISETUJUI pemilik 24 Des 2026 17.51 WIB. Suara Laras lengkap (151 kalimat), DI-ACC pemilik 24 Des 2026 19.23 WIB. Kalimat 1–40 dari flow IP6VOSYE4zwLONUYVBhJ (akun lama), 41–151 dari flow 1GZgdCYXjZYqkHe6LFyn (akun baru). Rekaman belum dibuat.
+- **Status:** naskah versi 1 (151 kalimat, 15 langkah, ±11,5 menit), DISETUJUI pemilik 24 Des 2026 17.51 WIB. Suara Laras lengkap (151 kalimat), DI-ACC pemilik 24 Des 2026 19.23 WIB. Kalimat 1–40 dari flow IP6VOSYE4zwLONUYVBhJ (akun lama), 41–151 dari flow 1GZgdCYXjZYqkHe6LFyn (akun baru). Rekaman selesai 24 Des. Pratinjau di-OK 24 Des 22.10 WIB. Render penuh selesai 25 Des 00.19 WIB, menunggu OK versi akhir.
 - **Data:** `naskah/tutorial/A14-grup-pelanggan.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** seluruh halaman Akun › Grup Pelanggan (`/admin/reseller-groups`). Fungsi admin handler dan mengubah level satu pelanggan ada di A12; promo di A13.
 - Kata "reseller" tidak diucapkan (SOP 5r); level contohnya Agen dan Distributor.
