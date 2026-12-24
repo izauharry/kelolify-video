@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A16-halaman-pengiriman",
   "potong": {
     "mulai": 0,
-    "selesai": 656.85
+    "selesai": 750.15
   },
   "langkah": [
     {
@@ -21,82 +21,92 @@
     {
       "nomor": 2,
       "judul": "Baca kartu di Dikemas",
-      "mulai": 46.2
+      "mulai": 46.53
     },
     {
       "nomor": 3,
       "judul": "Cari dan Filter paket",
-      "mulai": 93.52
+      "mulai": 95.72
     },
     {
       "nomor": 4,
       "judul": "Isi Detail Pengiriman",
-      "mulai": 120.03
+      "mulai": 117.41
     },
     {
       "nomor": 5,
       "judul": "Set Ongkir",
-      "mulai": 151.03
+      "mulai": 148.41
     },
     {
       "nomor": 6,
       "judul": "Catat Pembayaran Ongkir",
-      "mulai": 203.63
+      "mulai": 202.21
     },
     {
       "nomor": 7,
       "judul": "Ganti Alamat sebelum dikirim",
-      "mulai": 230.42
+      "mulai": 230.0
     },
     {
       "nomor": 8,
       "judul": "Revisi Isi paket",
-      "mulai": 269.32
+      "mulai": 268.9
     },
     {
       "nomor": 9,
-      "judul": "Cetak Alamat dan surat jalan",
-      "mulai": 298.67
+      "judul": "Gabungkan Kiriman",
+      "mulai": 300.25
     },
     {
       "nomor": 10,
-      "judul": "Scan Packing supaya tidak salah isi",
-      "mulai": 336.09
+      "judul": "Pilah paket yang benar-benar dikirim",
+      "mulai": 356.02
     },
     {
       "nomor": 11,
-      "judul": "Gabungkan Kiriman",
-      "mulai": 371.17
+      "judul": "Siap Kirim jadi patokan hari ini",
+      "mulai": 408.11
     },
     {
       "nomor": 12,
-      "judul": "Siap Kirim dan Rekap Produk",
-      "mulai": 422.79
+      "judul": "Scan Packing supaya tidak salah isi",
+      "mulai": 447.41
     },
     {
       "nomor": 13,
-      "judul": "Input Resi & Kirim paketnya",
-      "mulai": 454.79
+      "judul": "Cetak Alamat dan surat jalan",
+      "mulai": 486.25
     },
     {
       "nomor": 14,
-      "judul": "Paket khusus di Pengiriman",
-      "mulai": 515.5
+      "judul": "Tandai paketnya sudah dikirim",
+      "mulai": 522.6
     },
     {
       "nomor": 15,
-      "judul": "Terkirim dan Tertinggal",
-      "mulai": 546.9
+      "judul": "Isi resi belakangan",
+      "mulai": 567.76
     },
     {
       "nomor": 16,
-      "judul": "Batalkan Pengiriman",
-      "mulai": 582.85
+      "judul": "Paket khusus di Pengiriman",
+      "mulai": 600.24
     },
     {
       "nomor": 17,
+      "judul": "Terkirim dan Tertinggal",
+      "mulai": 631.64
+    },
+    {
+      "nomor": 18,
+      "judul": "Batalkan Pengiriman",
+      "mulai": 667.59
+    },
+    {
+      "nomor": 19,
       "judul": "Urutan kerja Pengiriman tiap hari",
-      "mulai": 619.33
+      "mulai": 704.07
     }
   ],
   "kalimat": [
@@ -125,861 +135,975 @@
     },
     {
       "mulai": 18.01,
-      "selesai": 21.06,
-      "teks": "Dikemas isinya paket yang masih Anda siapkan.",
+      "selesai": 21.66,
+      "teks": "Dikemas isinya paket yang masih disiapkan dan dipilah.",
       "sorot": "Dikemas"
     },
     {
-      "mulai": 21.36,
-      "selesai": 25.21,
-      "teks": "Siap Kirim isinya paket yang tinggal diserahkan ke kurir.",
+      "mulai": 21.96,
+      "selesai": 25.54,
+      "teks": "Siap Kirim isinya paket yang sudah pasti mau dikirim.",
       "sorot": "Siap Kirim"
     },
     {
-      "mulai": 25.51,
-      "selesai": 28.56,
+      "mulai": 25.84,
+      "selesai": 28.89,
       "teks": "Sedang Dikirim isinya paket yang sudah jalan.",
       "sorot": "Sedang Dikirim"
     },
     {
-      "mulai": 28.86,
-      "selesai": 32.38,
+      "mulai": 29.19,
+      "selesai": 32.71,
       "teks": "Terkirim isinya paket yang sudah diterima pelanggan.",
       "sorot": "Terkirim"
     },
     {
-      "mulai": 32.68,
-      "selesai": 37.0,
+      "mulai": 33.01,
+      "selesai": 37.33,
       "teks": "Tertinggal isinya barang lunas yang belum masuk paket mana saja.",
       "sorot": "Tertinggal"
     },
     {
-      "mulai": 37.3,
-      "selesai": 41.95,
+      "mulai": 37.63,
+      "selesai": 42.28,
       "teks": "Orderan Saya hanya menampilkan paket dari pelanggan yang Anda pegang.",
       "sorot": "Orderan Saya"
     },
     {
-      "mulai": 42.25,
-      "selesai": 45.5,
+      "mulai": 42.58,
+      "selesai": 45.83,
       "teks": "Mau lihat paket semua admin? Klik Semua Orderan.",
       "sorot": "Semua Orderan",
       "klik": true
     },
     {
-      "mulai": 46.55,
-      "selesai": 50.13,
+      "mulai": 46.88,
+      "selesai": 50.46,
       "teks": "Kita mulai dari Dikemas. Di sini paketnya dibagi dua.",
       "sorot": "Dikemas"
     },
     {
-      "mulai": 50.43,
-      "selesai": 54.35,
+      "mulai": 50.76,
+      "selesai": 54.68,
       "teks": "Ready Lengkap artinya semua barang di paket itu sudah ada.",
       "sorot": "Ready Lengkap"
     },
     {
-      "mulai": 54.65,
-      "selesai": 58.1,
+      "mulai": 54.98,
+      "selesai": 58.43,
       "teks": "Belum Ready artinya masih ada barang yang ditunggu.",
       "sorot": "Belum Ready"
     },
     {
-      "mulai": 58.4,
-      "selesai": 62.18,
+      "mulai": 58.73,
+      "selesai": 62.51,
       "teks": "Satu kartu adalah satu paket. Contohnya paket Salwa ini."
     },
     {
-      "mulai": 62.48,
-      "selesai": 67.13,
+      "mulai": 62.81,
+      "selesai": 67.46,
       "teks": "Di kartunya ada nomor kirim, isi paket, tujuan, ongkir, dan beratnya."
     },
     {
-      "mulai": 67.43,
-      "selesai": 71.81,
+      "mulai": 67.76,
+      "selesai": 72.14,
       "teks": "Label di sebelah namanya menunjukkan paket itu sudah sampai mana."
     },
     {
-      "mulai": 72.11,
-      "selesai": 75.29,
+      "mulai": 72.44,
+      "selesai": 75.62,
       "teks": "Atur Ongkir artinya ongkirnya belum ditentukan.",
       "sorot": "Atur Ongkir"
     },
     {
-      "mulai": 75.59,
-      "selesai": 80.84,
+      "mulai": 75.92,
+      "selesai": 81.17,
       "teks": "Menunggu Bayar Ongkir artinya tagihan ongkirnya sudah ada, tapi belum dibayar.",
       "sorot": "Menunggu Bayar Ongkir"
     },
     {
-      "mulai": 81.14,
-      "selesai": 84.52,
-      "teks": "Siap Packing artinya paketnya sudah boleh dikemas.",
+      "mulai": 81.47,
+      "selesai": 86.72,
+      "teks": "Siap Packing artinya ongkirnya sudah beres, tapi belum tentu dikirim hari ini.",
       "sorot": "Siap Packing"
     },
     {
-      "mulai": 84.82,
-      "selesai": 89.4,
+      "mulai": 87.02,
+      "selesai": 91.6,
       "teks": "Kalau ada tulisan Piutang, paketnya boleh dikirim walau belum lunas.",
       "sorot": "Piutang"
     },
     {
-      "mulai": 89.7,
-      "selesai": 92.82,
+      "mulai": 91.9,
+      "selesai": 95.02,
       "teks": "Di bagian Belum Ready, labelnya Tunggu Barang.",
       "sorot": "Tunggu Barang"
     },
     {
-      "mulai": 93.87,
-      "selesai": 98.25,
+      "mulai": 96.07,
+      "selesai": 100.45,
       "teks": "Paketnya banyak? Ketik nama, nomor HP, nomor kirim, atau resinya.",
       "klik": true
     },
     {
-      "mulai": 98.55,
-      "selesai": 101.8,
+      "mulai": 100.75,
+      "selesai": 104.0,
       "teks": "Mau mencari berdasarkan kondisinya? Klik Filter.",
       "sorot": "Filter",
       "klik": true
     },
     {
-      "mulai": 102.1,
-      "selesai": 107.35,
-      "teks": "Pilih Status, misalnya Siap Packing, untuk melihat yang bisa dikemas sekarang.",
+      "mulai": 104.3,
+      "selesai": 109.55,
+      "teks": "Pilih Status, misalnya Siap Packing, untuk melihat yang ongkirnya sudah beres.",
       "sorot": "Siap Packing",
       "klik": true
     },
     {
-      "mulai": 107.65,
-      "selesai": 110.7,
-      "teks": "Pilih Ekspedisi kalau mau mengemas per kurir.",
+      "mulai": 109.85,
+      "selesai": 113.23,
+      "teks": "Pilih Ekspedisi kalau mau melihat paket per kurir.",
       "sorot": "Ekspedisi"
     },
     {
-      "mulai": 111.0,
-      "selesai": 115.85,
-      "teks": "Di Penanda, pilih Label Belum Dicetak untuk mencari sisa label hari ini.",
-      "sorot": "Label Belum Dicetak"
-    },
-    {
-      "mulai": 116.15,
-      "selesai": 119.33,
+      "mulai": 113.53,
+      "selesai": 116.71,
       "teks": "Di tiap pilihan sudah tertulis jumlah paketnya."
     },
     {
-      "mulai": 120.38,
-      "selesai": 122.83,
+      "mulai": 117.76,
+      "selesai": 120.21,
       "teks": "Sekarang klik Detail di paket Salwa.",
       "sorot": "Detail",
       "klik": true
     },
     {
-      "mulai": 123.13,
-      "selesai": 127.25,
+      "mulai": 120.51,
+      "selesai": 124.63,
       "teks": "Paling atas ada status paket dan petunjuk langkah berikutnya."
     },
     {
-      "mulai": 127.55,
-      "selesai": 132.13,
+      "mulai": 124.93,
+      "selesai": 129.51,
       "teks": "Di bawahnya ada alamat tujuan, isi paket, dan rincian pembayarannya."
     },
     {
-      "mulai": 132.43,
-      "selesai": 136.35,
+      "mulai": 129.81,
+      "selesai": 133.73,
       "teks": "Lalu ada Foto Isi Paket. Boleh diisi, boleh juga dilewati.",
       "sorot": "Foto Isi Paket"
     },
     {
-      "mulai": 136.65,
-      "selesai": 140.9,
+      "mulai": 134.03,
+      "selesai": 138.28,
       "teks": "Fotonya bisa dilihat Salwa, jadi isi paketnya jelas sejak awal."
     },
     {
-      "mulai": 141.2,
-      "selesai": 145.05,
+      "mulai": 138.58,
+      "selesai": 142.43,
       "teks": "Di bawahnya ada ongkir, berat, ekspedisi, dan nomor resi."
     },
     {
-      "mulai": 145.35,
-      "selesai": 150.33,
+      "mulai": 142.73,
+      "selesai": 147.71,
       "teks": "Terakhir, bagian untuk mencetak label dan tombol untuk memproses paketnya."
     },
     {
-      "mulai": 151.38,
-      "selesai": 154.63,
+      "mulai": 148.76,
+      "selesai": 152.01,
       "teks": "Paket Salwa belum punya ongkir. Klik Set Ongkir.",
       "sorot": "Set Ongkir",
       "klik": true
     },
     {
-      "mulai": 154.93,
-      "selesai": 158.51,
-      "teks": "Isi Berat Kiriman. Tiga khimar ini totalnya 600 gram.",
-      "sorot": "Berat Kiriman",
-      "klik": true
+      "mulai": 152.31,
+      "selesai": 157.09,
+      "teks": "Berat Kiriman sudah terisi otomatis. Tiga khimar ini totalnya 600 gram.",
+      "sorot": "Berat Kiriman"
     },
     {
-      "mulai": 158.81,
-      "selesai": 162.86,
+      "mulai": 157.39,
+      "selesai": 161.44,
       "teks": "Klik Cek ongkir, lalu pilih kurirnya. Di sini J&T, Rp12.000.",
       "sorot": "Cek ongkir",
       "klik": true
     },
     {
-      "mulai": 163.16,
-      "selesai": 167.01,
+      "mulai": 161.74,
+      "selesai": 165.59,
       "teks": "Tarifnya tidak muncul? Ongkirnya bisa Anda ketik sendiri."
     },
     {
-      "mulai": 167.31,
-      "selesai": 171.76,
+      "mulai": 165.89,
+      "selesai": 170.34,
       "teks": "Berikutnya, pilih siapa yang membayar ongkirnya. Ada tiga pilihan."
     },
     {
-      "mulai": 172.06,
-      "selesai": 176.44,
+      "mulai": 170.64,
+      "selesai": 175.02,
       "teks": "Terbitkan Tagihan Ongkir, kalau Salwa membayar ongkirnya ke toko.",
       "sorot": "Terbitkan Tagihan Ongkir"
     },
     {
-      "mulai": 176.74,
-      "selesai": 180.92,
+      "mulai": 175.32,
+      "selesai": 179.5,
       "teks": "Dibayarkan Pembeli, kalau Salwa membayar langsung ke kurirnya.",
       "sorot": "Dibayarkan Pembeli"
     },
     {
-      "mulai": 181.22,
-      "selesai": 185.0,
+      "mulai": 179.8,
+      "selesai": 183.58,
       "teks": "Gratis / Tanpa Tagihan, kalau ongkirnya ditanggung toko.",
       "sorot": "Gratis / Tanpa Tagihan"
     },
     {
-      "mulai": 185.3,
-      "selesai": 189.82,
+      "mulai": 183.88,
+      "selesai": 188.4,
       "teks": "Untuk yang gratis, isi biaya kurirnya supaya tercatat di Laba Rugi.",
       "sorot": "Laba Rugi"
     },
     {
-      "mulai": 190.12,
-      "selesai": 195.37,
+      "mulai": 188.7,
+      "selesai": 193.95,
       "teks": "Kali ini pilih Terbitkan Tagihan Ongkir, lalu klik Simpan & Terbitkan Tagihan.",
       "sorot": "Simpan & Terbitkan Tagihan",
       "klik": true
     },
     {
-      "mulai": 195.67,
-      "selesai": 199.65,
+      "mulai": 194.25,
+      "selesai": 198.23,
       "teks": "Label paketnya sekarang berubah jadi Menunggu Bayar Ongkir.",
       "sorot": "Menunggu Bayar Ongkir"
     },
     {
-      "mulai": 199.95,
-      "selesai": 202.93,
+      "mulai": 198.53,
+      "selesai": 201.51,
       "teks": "Kalau salah isi, perbaiki lewat Edit Ongkir.",
       "sorot": "Edit Ongkir"
     },
     {
-      "mulai": 203.98,
-      "selesai": 208.1,
+      "mulai": 202.56,
+      "selesai": 206.68,
       "teks": "Salwa sudah membayar ongkirnya? Klik Catat Pembayaran Ongkir.",
       "sorot": "Catat Pembayaran Ongkir",
       "klik": true
     },
     {
-      "mulai": 208.4,
-      "selesai": 211.72,
-      "teks": "Pilih cara bayarnya, cek nominalnya, lalu simpan.",
+      "mulai": 206.98,
+      "selesai": 211.3,
+      "teks": "Pilih cara bayarnya, cek nominalnya, lalu klik Catat Pembayaran.",
+      "sorot": "Catat Pembayaran",
       "klik": true
     },
     {
-      "mulai": 212.02,
-      "selesai": 215.67,
+      "mulai": 211.6,
+      "selesai": 215.25,
       "teks": "Ongkirnya lunas, dan label paketnya jadi Siap Packing.",
       "sorot": "Siap Packing"
     },
     {
-      "mulai": 215.97,
-      "selesai": 220.22,
+      "mulai": 215.55,
+      "selesai": 219.8,
       "teks": "Kalau Salwa mau bayar belakangan, ada tombol Kirim Tanpa Lunas.",
       "sorot": "Kirim Tanpa Lunas"
     },
     {
-      "mulai": 220.52,
-      "selesai": 225.57,
+      "mulai": 220.1,
+      "selesai": 225.15,
       "teks": "Paketnya langsung Siap Packing, tapi tagihan ongkirnya tetap harus dibayar.",
       "sorot": "Siap Packing"
     },
     {
-      "mulai": 225.87,
-      "selesai": 229.72,
+      "mulai": 225.45,
+      "selesai": 229.3,
       "teks": "Pakai ini hanya untuk pelanggan yang memang Anda izinkan."
     },
     {
-      "mulai": 230.77,
-      "selesai": 234.22,
+      "mulai": 230.35,
+      "selesai": 233.8,
       "teks": "Salwa chat, paketnya minta dikirim ke rumah ibunya."
     },
     {
-      "mulai": 234.52,
-      "selesai": 238.57,
+      "mulai": 234.1,
+      "selesai": 238.15,
       "teks": "Selama paketnya belum dikirim, alamatnya masih bisa diganti."
     },
     {
-      "mulai": 238.87,
-      "selesai": 242.05,
+      "mulai": 238.45,
+      "selesai": 241.63,
       "teks": "Di bagian Tujuan Pengiriman, klik Ganti Alamat.",
       "sorot": "Ganti Alamat",
       "klik": true
     },
     {
-      "mulai": 242.35,
-      "selesai": 246.6,
+      "mulai": 241.93,
+      "selesai": 246.18,
       "teks": "Pilih alamat yang tersimpan, atau tempel alamat baru dari chat.",
       "klik": true
     },
     {
-      "mulai": 246.9,
-      "selesai": 251.42,
-      "teks": "Ongkirnya dihitung ulang. Di sini naik dari Rp12.000 jadi Rp15.000."
+      "mulai": 246.48,
+      "selesai": 251.0,
+      "teks": "Ongkirnya dihitung ulang. Di sini naik dari Rp12.000 jadi Rp18.000."
     },
     {
-      "mulai": 251.72,
-      "selesai": 256.44,
-      "teks": "Selisih Rp3.000 otomatis ditagihkan, dan paketnya tetap boleh dikirim."
+      "mulai": 251.3,
+      "selesai": 256.02,
+      "teks": "Selisih Rp6.000 otomatis ditagihkan, dan paketnya tetap boleh dikirim."
     },
     {
-      "mulai": 256.74,
-      "selesai": 260.59,
+      "mulai": 256.32,
+      "selesai": 260.17,
       "teks": "Kalau ongkirnya turun, kelebihannya masuk ke saldo Salwa."
     },
     {
-      "mulai": 260.89,
-      "selesai": 263.54,
+      "mulai": 260.47,
+      "selesai": 263.12,
       "teks": "Isi alasannya, lalu klik Simpan Alamat.",
       "sorot": "Simpan Alamat",
       "klik": true
     },
     {
-      "mulai": 263.84,
-      "selesai": 268.62,
+      "mulai": 263.42,
+      "selesai": 268.2,
       "teks": "Kalau labelnya sudah dicetak, cetak ulang supaya alamatnya tidak salah."
     },
     {
-      "mulai": 269.67,
-      "selesai": 273.19,
+      "mulai": 269.25,
+      "selesai": 272.77,
       "teks": "Salwa chat lagi. Khimar yang Black mau dititip dulu."
     },
     {
-      "mulai": 273.49,
-      "selesai": 276.01,
+      "mulai": 273.07,
+      "selesai": 275.59,
       "teks": "Di bagian Isi Paket, klik Revisi Isi.",
       "sorot": "Revisi Isi",
       "klik": true
     },
     {
-      "mulai": 276.31,
-      "selesai": 280.43,
+      "mulai": 275.89,
+      "selesai": 280.01,
       "teks": "Kurangi Black dari 1 jadi 0. Barangnya kembali ke Keep Salwa.",
       "klik": true
     },
     {
-      "mulai": 280.73,
-      "selesai": 284.98,
+      "mulai": 280.31,
+      "selesai": 284.56,
       "teks": "Mau menambah barang? Pilih dari pesanan Salwa yang ada di Keep.",
       "sorot": "Keep"
     },
     {
-      "mulai": 285.28,
-      "selesai": 290.13,
+      "mulai": 284.86,
+      "selesai": 289.71,
       "teks": "Kalau sudah pas, klik Simpan Revisi. Salwa otomatis dapat pemberitahuan.",
       "sorot": "Simpan Revisi",
       "klik": true
     },
     {
-      "mulai": 290.43,
-      "selesai": 292.95,
-      "teks": "Ongkirnya tidak ikut berubah sendiri."
+      "mulai": 290.01,
+      "selesai": 294.33,
+      "teks": "Beratnya turun jadi 400 gram, tapi ongkirnya tidak ikut berubah."
     },
     {
-      "mulai": 293.25,
-      "selesai": 297.97,
-      "teks": "Kalau beratnya berubah, klik Hitung Ulang Ongkir, lalu cek selisihnya.",
+      "mulai": 294.63,
+      "selesai": 299.55,
+      "teks": "Kalau perlu dihitung lagi, klik Hitung Ulang Ongkir, lalu cek selisihnya.",
       "sorot": "Hitung Ulang Ongkir"
     },
     {
-      "mulai": 299.02,
-      "selesai": 302.74,
-      "teks": "Isi dan alamatnya sudah benar, sekarang cetak labelnya."
-    },
-    {
-      "mulai": 303.04,
-      "selesai": 307.49,
-      "teks": "Klik Cetak Alamat. Ukurannya 10 kali 10 sentimeter, siap ditempel.",
-      "sorot": "Cetak Alamat",
-      "klik": true
-    },
-    {
-      "mulai": 307.79,
-      "selesai": 312.84,
-      "teks": "Di kartu paketnya muncul tanda Label Dicetak, jadi tidak tercetak dua kali.",
-      "sorot": "Label Dicetak"
-    },
-    {
-      "mulai": 313.14,
-      "selesai": 316.72,
-      "teks": "Kalau perlu daftar isi paket, klik Cetak Surat Jalan.",
-      "sorot": "Cetak Surat Jalan"
-    },
-    {
-      "mulai": 317.02,
-      "selesai": 321.14,
-      "teks": "Sebelum mencetak, pilih kertas A5 atau struk thermal 80 mili."
-    },
-    {
-      "mulai": 321.44,
-      "selesai": 325.49,
-      "teks": "Surat jalannya juga bisa dikirim sebagai PDF lewat WhatsApp."
-    },
-    {
-      "mulai": 325.79,
-      "selesai": 330.51,
-      "teks": "Mau cetak banyak sekaligus? Kembali ke Dikemas, lalu centang paketnya.",
-      "sorot": "Dikemas",
-      "klik": true
-    },
-    {
-      "mulai": 330.81,
-      "selesai": 335.39,
-      "teks": "Di bawah muncul tombol Cetak Label Alamat, lengkap dengan jumlahnya.",
-      "sorot": "Cetak Label Alamat"
-    },
-    {
-      "mulai": 336.44,
-      "selesai": 339.96,
-      "teks": "Barang Anda sudah pakai label QR? Klik Scan Packing.",
-      "sorot": "Scan Packing",
-      "klik": true
-    },
-    {
-      "mulai": 340.26,
-      "selesai": 344.84,
-      "teks": "Arahkan kamera ke label barangnya. Satu kali scan dihitung satu pcs.",
-      "klik": true
-    },
-    {
-      "mulai": 345.14,
-      "selesai": 348.99,
-      "teks": "Hitungannya naik dari 0 sampai 2, sesuai isi paket Salwa."
-    },
-    {
-      "mulai": 349.29,
-      "selesai": 353.21,
-      "teks": "Kalau barangnya salah, muncul tulisan Bukan isi paket ini."
-    },
-    {
-      "mulai": 353.51,
-      "selesai": 358.29,
-      "teks": "Setelah semua discan dan ongkirnya lunas, paketnya otomatis Siap Kirim.",
-      "sorot": "Siap Kirim"
-    },
-    {
-      "mulai": 358.59,
-      "selesai": 363.04,
-      "teks": "Belum pakai label QR? Cocokkan sendiri barangnya dengan isi paket."
-    },
-    {
-      "mulai": 363.34,
-      "selesai": 365.79,
-      "teks": "Setelah itu, klik Tandai Siap Kirim.",
-      "sorot": "Tandai Siap Kirim"
-    },
-    {
-      "mulai": 366.09,
-      "selesai": 370.47,
-      "teks": "Kalau banyak, centang paketnya di Dikemas, lalu tandai sekaligus.",
-      "sorot": "Dikemas"
-    },
-    {
-      "mulai": 371.52,
-      "selesai": 375.57,
+      "mulai": 300.6,
+      "selesai": 304.65,
       "teks": "Sekarang paket Intan. Ada dua paket, padahal alamatnya sama."
     },
     {
-      "mulai": 375.87,
-      "selesai": 378.92,
+      "mulai": 304.95,
+      "selesai": 308.0,
       "teks": "Digabung saja, supaya ongkirnya cukup sekali."
     },
     {
-      "mulai": 379.22,
-      "selesai": 382.74,
+      "mulai": 308.3,
+      "selesai": 311.82,
       "teks": "Centang kedua paketnya, lalu klik Gabungkan Kiriman.",
       "sorot": "Gabungkan Kiriman",
       "klik": true
     },
     {
-      "mulai": 383.04,
-      "selesai": 386.36,
+      "mulai": 312.12,
+      "selesai": 315.44,
       "teks": "Pilih alamatnya, lalu cek berat dan ekspedisinya.",
       "klik": true
     },
     {
-      "mulai": 386.66,
-      "selesai": 391.38,
+      "mulai": 315.74,
+      "selesai": 320.46,
       "teks": "Tadinya dua kali Rp12.000. Setelah digabung, ongkirnya cukup Rp12.000."
     },
     {
-      "mulai": 391.68,
-      "selesai": 396.06,
+      "mulai": 320.76,
+      "selesai": 325.14,
       "teks": "Kelebihan Rp12.000 masuk ke saldo Intan. Centang tanda setujunya.",
       "klik": true
     },
     {
-      "mulai": 396.36,
-      "selesai": 401.88,
+      "mulai": 325.44,
+      "selesai": 330.96,
       "teks": "Kalau ongkir gabungannya lebih mahal, kekurangannya dibuatkan tagihan ongkir baru."
     },
     {
-      "mulai": 402.18,
-      "selesai": 405.23,
-      "teks": "Isi alasannya, lalu klik Gabungkan 2 Kiriman.",
+      "mulai": 331.26,
+      "selesai": 335.31,
+      "teks": "Intan minta dikirim tanggal 28. Tulis di Catatan pengiriman.",
+      "sorot": "Catatan pengiriman",
+      "klik": true
+    },
+    {
+      "mulai": 335.61,
+      "selesai": 338.46,
+      "teks": "Kalau sudah pas, klik Gabungkan 2 Kiriman.",
       "sorot": "Gabungkan 2 Kiriman",
       "klik": true
     },
     {
-      "mulai": 405.53,
-      "selesai": 409.25,
+      "mulai": 338.76,
+      "selesai": 342.48,
       "teks": "Dua paket tadi jadi satu paket dengan nomor kirim baru."
     },
     {
-      "mulai": 409.55,
-      "selesai": 413.93,
+      "mulai": 342.78,
+      "selesai": 347.16,
       "teks": "Paket yang sudah digabung tidak bisa dipisah lagi, jadi cek dulu."
     },
     {
-      "mulai": 414.23,
-      "selesai": 418.61,
+      "mulai": 347.46,
+      "selesai": 351.84,
       "teks": "Yang bisa digabung hanya paket satu pelanggan yang belum dikirim."
     },
     {
-      "mulai": 418.91,
-      "selesai": 422.09,
+      "mulai": 352.14,
+      "selesai": 355.32,
       "teks": "Catatannya bisa dilihat lagi di Riwayat Gabung.",
       "sorot": "Riwayat Gabung"
     },
     {
-      "mulai": 423.14,
-      "selesai": 426.92,
-      "teks": "Sekarang buka Siap Kirim. Paket Salwa sudah ada di sini.",
+      "mulai": 356.37,
+      "selesai": 360.75,
+      "teks": "Label Siap Packing belum tentu artinya paketnya dikirim sekarang.",
+      "sorot": "Siap Packing"
+    },
+    {
+      "mulai": 361.05,
+      "selesai": 364.3,
+      "teks": "Kadang pelanggan minta dikirim tanggal tertentu."
+    },
+    {
+      "mulai": 364.6,
+      "selesai": 369.32,
+      "teks": "Ada juga yang mau menunggu barang lain ready, supaya dikirim sekalian."
+    },
+    {
+      "mulai": 369.62,
+      "selesai": 373.34,
+      "teks": "Jadi sebelum dikemas, paketnya dipilah dulu di Dikemas.",
+      "sorot": "Dikemas"
+    },
+    {
+      "mulai": 373.64,
+      "selesai": 377.96,
+      "teks": "Buka Detail, lalu baca Catatan. Cek juga chat dari pelanggannya.",
+      "sorot": "Catatan",
+      "klik": true
+    },
+    {
+      "mulai": 378.26,
+      "selesai": 381.51,
+      "teks": "Di paket Intan ada Catatan, kirimnya tanggal 28.",
+      "sorot": "Catatan"
+    },
+    {
+      "mulai": 381.81,
+      "selesai": 384.93,
+      "teks": "Berarti paket Intan dibiarkan dulu di Dikemas.",
+      "sorot": "Dikemas"
+    },
+    {
+      "mulai": 385.23,
+      "selesai": 389.48,
+      "teks": "Paket Salwa tidak menunggu apa-apa, jadi bisa dikirim hari ini."
+    },
+    {
+      "mulai": 389.78,
+      "selesai": 393.1,
+      "teks": "Centang paket Salwa, lalu klik Tandai Siap Kirim.",
+      "sorot": "Tandai Siap Kirim",
+      "klik": true
+    },
+    {
+      "mulai": 393.4,
+      "selesai": 398.18,
+      "teks": "Kalau banyak yang mau dikirim, centang semuanya, lalu tandai sekaligus."
+    },
+    {
+      "mulai": 398.48,
+      "selesai": 403.46,
+      "teks": "Yang bisa ditandai hanya paket yang barangnya lengkap dan ongkirnya beres."
+    },
+    {
+      "mulai": 403.76,
+      "selesai": 407.41,
+      "teks": "Sekarang yang dikemas hari ini cukup lihat Siap Kirim.",
+      "sorot": "Siap Kirim"
+    },
+    {
+      "mulai": 408.46,
+      "selesai": 411.84,
+      "teks": "Buka Siap Kirim. Paket Salwa sudah pindah ke sini.",
       "sorot": "Siap Kirim",
       "klik": true
     },
     {
-      "mulai": 427.22,
-      "selesai": 430.74,
-      "teks": "Barangnya belum diambil dari rak? Klik Rekap Produk.",
+      "mulai": 412.14,
+      "selesai": 415.72,
+      "teks": "Paket Intan tidak ada, jadi tidak akan ikut terkirim."
+    },
+    {
+      "mulai": 416.02,
+      "selesai": 419.54,
+      "teks": "Patokan tim gudang adalah Siap Kirim, bukan Dikemas.",
+      "sorot": "Siap Kirim"
+    },
+    {
+      "mulai": 419.84,
+      "selesai": 423.36,
+      "teks": "Mau mengambil barangnya dari rak? Klik Rekap Produk.",
       "sorot": "Rekap Produk",
       "klik": true
     },
     {
-      "mulai": 431.04,
-      "selesai": 435.69,
+      "mulai": 423.66,
+      "selesai": 428.31,
       "teks": "Isinya jumlah barang yang harus diambil untuk semua paket Siap Kirim.",
       "sorot": "Siap Kirim"
     },
     {
-      "mulai": 435.99,
-      "selesai": 440.44,
+      "mulai": 428.61,
+      "selesai": 433.06,
       "teks": "Centang barang yang sudah diambil, supaya tidak ada yang terlewat.",
       "klik": true
     },
     {
-      "mulai": 440.74,
-      "selesai": 445.12,
+      "mulai": 433.36,
+      "selesai": 437.74,
       "teks": "Daftarnya bisa disalin ke WhatsApp atau dicetak untuk tim gudang."
     },
     {
-      "mulai": 445.42,
-      "selesai": 450.34,
+      "mulai": 438.04,
+      "selesai": 442.96,
       "teks": "Ada paket yang belum jadi dikirim? Buka Detail, klik Batalkan Siap Kirim.",
       "sorot": "Batalkan Siap Kirim"
     },
     {
-      "mulai": 450.64,
-      "selesai": 454.09,
+      "mulai": 443.26,
+      "selesai": 446.71,
       "teks": "Paketnya kembali ke Dikemas, dan isinya tetap sama.",
       "sorot": "Dikemas"
     },
     {
-      "mulai": 455.14,
-      "selesai": 459.86,
-      "teks": "Kurirnya sudah datang. Buka paket Salwa, lalu klik Input Resi & Kirim.",
+      "mulai": 447.76,
+      "selesai": 450.61,
+      "teks": "Barangnya sudah diambil, sekarang dikemas."
+    },
+    {
+      "mulai": 450.91,
+      "selesai": 454.43,
+      "teks": "Barang Anda sudah pakai label QR? Klik Scan Packing.",
+      "sorot": "Scan Packing",
+      "klik": true
+    },
+    {
+      "mulai": 454.73,
+      "selesai": 459.31,
+      "teks": "Arahkan kamera ke label barangnya. Satu kali scan dihitung satu pcs.",
+      "klik": true
+    },
+    {
+      "mulai": 459.61,
+      "selesai": 463.46,
+      "teks": "Hitungannya naik dari 0 sampai 2, sesuai isi paket Salwa."
+    },
+    {
+      "mulai": 463.76,
+      "selesai": 467.68,
+      "teks": "Kalau barangnya salah, muncul tulisan Bukan isi paket ini."
+    },
+    {
+      "mulai": 467.98,
+      "selesai": 472.03,
+      "teks": "Kalau sudah lengkap, di kartu paketnya muncul tanda Packing."
+    },
+    {
+      "mulai": 472.33,
+      "selesai": 476.78,
+      "teks": "Belum pakai label QR? Cocokkan sendiri barangnya dengan isi paket."
+    },
+    {
+      "mulai": 477.08,
+      "selesai": 482.0,
+      "teks": "Scan juga bisa dari Dikemas, tapi paketnya otomatis pindah ke Siap Kirim.",
+      "sorot": "Dikemas"
+    },
+    {
+      "mulai": 482.3,
+      "selesai": 485.55,
+      "teks": "Makanya, pilah dulu paketnya sebelum mulai scan."
+    },
+    {
+      "mulai": 486.6,
+      "selesai": 489.92,
+      "teks": "Paketnya sudah dikemas, sekarang cetak alamatnya."
+    },
+    {
+      "mulai": 490.22,
+      "selesai": 494.87,
+      "teks": "Buka Detail, lalu klik Cetak Alamat. Ukurannya 10 kali 10 sentimeter.",
+      "sorot": "Cetak Alamat",
+      "klik": true
+    },
+    {
+      "mulai": 495.17,
+      "selesai": 499.15,
+      "teks": "Tempel di paketnya. Di kartunya muncul tanda Label Dicetak.",
+      "sorot": "Label Dicetak"
+    },
+    {
+      "mulai": 499.45,
+      "selesai": 503.03,
+      "teks": "Kalau perlu daftar isi paket, klik Cetak Surat Jalan.",
+      "sorot": "Cetak Surat Jalan"
+    },
+    {
+      "mulai": 503.33,
+      "selesai": 507.45,
+      "teks": "Sebelum mencetak, pilih kertas A5 atau struk thermal 80 mili."
+    },
+    {
+      "mulai": 507.75,
+      "selesai": 511.8,
+      "teks": "Surat jalannya juga bisa dikirim sebagai PDF lewat WhatsApp."
+    },
+    {
+      "mulai": 512.1,
+      "selesai": 517.02,
+      "teks": "Mau cetak banyak sekaligus? Kembali ke Siap Kirim, lalu centang paketnya.",
+      "sorot": "Siap Kirim",
+      "klik": true
+    },
+    {
+      "mulai": 517.32,
+      "selesai": 521.9,
+      "teks": "Di bawah muncul tombol Cetak Label Alamat, lengkap dengan jumlahnya.",
+      "sorot": "Cetak Label Alamat"
+    },
+    {
+      "mulai": 522.95,
+      "selesai": 527.67,
+      "teks": "Paket sudah dikemas dan alamatnya sudah ditempel? Baru tandai dikirim."
+    },
+    {
+      "mulai": 527.97,
+      "selesai": 532.09,
+      "teks": "Resinya sudah ada? Buka paket Salwa, klik Input Resi & Kirim.",
       "sorot": "Input Resi & Kirim",
       "klik": true
     },
     {
-      "mulai": 460.16,
-      "selesai": 465.14,
+      "mulai": 532.39,
+      "selesai": 537.37,
       "teks": "Isi nomor resinya, cek ekspedisi dan tanggalnya, lalu klik Kirim Sekarang.",
       "sorot": "Kirim Sekarang",
       "klik": true
     },
     {
-      "mulai": 465.44,
-      "selesai": 470.02,
+      "mulai": 537.67,
+      "selesai": 542.25,
       "teks": "Klik Kabari Resi ke WhatsApp, dan pesannya sudah siap di chat Salwa.",
       "sorot": "Kabari Resi ke WhatsApp",
       "klik": true
     },
     {
-      "mulai": 470.32,
-      "selesai": 475.04,
-      "teks": "Resinya belum keluar? Kosongkan saja, dan paketnya tetap bisa dikirim."
+      "mulai": 542.55,
+      "selesai": 546.53,
+      "teks": "Resinya belum keluar? Paketnya tetap bisa ditandai dikirim."
     },
     {
-      "mulai": 475.34,
-      "selesai": 478.66,
-      "teks": "Nanti isi belakangan lewat Input Resi (Menyusul).",
-      "sorot": "Input Resi (Menyusul)"
-    },
-    {
-      "mulai": 478.96,
-      "selesai": 482.61,
-      "teks": "Kalau paketnya banyak, centang semuanya di Siap Kirim.",
+      "mulai": 546.83,
+      "selesai": 551.21,
+      "teks": "Di Siap Kirim, centang semua paket yang sudah ditempel alamatnya.",
       "sorot": "Siap Kirim",
       "klik": true
     },
     {
-      "mulai": 482.91,
-      "selesai": 488.09,
+      "mulai": 551.51,
+      "selesai": 556.69,
       "teks": "Klik Tandai Sedang Dikirim, baca keterangannya, lalu klik Ya, Tandai Dikirim.",
       "sorot": "Tandai Sedang Dikirim",
       "klik": true
     },
     {
-      "mulai": 488.39,
-      "selesai": 492.77,
+      "mulai": 556.99,
+      "selesai": 562.24,
+      "teks": "Paketnya pindah ke Sedang Dikirim, dan pelanggan otomatis dapat pemberitahuan.",
+      "sorot": "Sedang Dikirim"
+    },
+    {
+      "mulai": 562.54,
+      "selesai": 567.06,
+      "teks": "Jadi yang masih ada di Siap Kirim berarti belum selesai dikerjakan.",
+      "sorot": "Siap Kirim"
+    },
+    {
+      "mulai": 568.11,
+      "selesai": 572.49,
       "teks": "Resinya sudah keluar? Buka Sedang Dikirim, lalu centang paketnya.",
       "sorot": "Sedang Dikirim",
       "klik": true
     },
     {
-      "mulai": 493.07,
-      "selesai": 495.99,
+      "mulai": 572.79,
+      "selesai": 575.71,
       "teks": "Klik Isi Resi. Satu baris untuk satu paket.",
       "sorot": "Isi Resi",
       "klik": true
     },
     {
-      "mulai": 496.29,
-      "selesai": 500.74,
-      "teks": "Tempel resinya, lalu tekan Enter untuk pindah ke paket berikutnya.",
+      "mulai": 576.01,
+      "selesai": 580.73,
+      "teks": "Tempel resinya, tekan Enter untuk pindah baris, lalu klik Simpan Resi.",
+      "sorot": "Simpan Resi",
       "klik": true
     },
     {
-      "mulai": 501.04,
-      "selesai": 504.09,
+      "mulai": 581.03,
+      "selesai": 585.48,
+      "teks": "Hanya satu paket? Bisa juga lewat Input Resi (Menyusul) di Detail.",
+      "sorot": "Input Resi (Menyusul)"
+    },
+    {
+      "mulai": 585.78,
+      "selesai": 588.83,
       "teks": "Kalau puluhan paket, lebih cepat lewat Excel."
     },
     {
-      "mulai": 504.39,
-      "selesai": 508.04,
+      "mulai": 589.13,
+      "selesai": 592.78,
       "teks": "Klik Ekspor Excel. Isinya paket yang belum punya resi.",
       "sorot": "Ekspor Excel",
       "klik": true
     },
     {
-      "mulai": 508.34,
-      "selesai": 512.32,
+      "mulai": 593.08,
+      "selesai": 597.06,
       "teks": "Isi kolom Nomor Resi, simpan, lalu unggah lewat Impor Resi.",
       "sorot": "Impor Resi"
     },
     {
-      "mulai": 512.62,
-      "selesai": 514.8,
+      "mulai": 597.36,
+      "selesai": 599.54,
       "teks": "Cek dulu daftarnya, baru simpan."
     },
     {
-      "mulai": 515.85,
-      "selesai": 519.1,
+      "mulai": 600.59,
+      "selesai": 603.84,
       "teks": "Ada beberapa paket yang caranya sedikit berbeda."
     },
     {
-      "mulai": 519.4,
-      "selesai": 523.58,
+      "mulai": 604.14,
+      "selesai": 608.32,
       "teks": "Resi Sendiri artinya pelanggan sudah memesan kurirnya sendiri.",
       "sorot": "Resi Sendiri"
     },
     {
-      "mulai": 523.88,
-      "selesai": 528.13,
+      "mulai": 608.62,
+      "selesai": 612.87,
       "teks": "Cukup cetak label resi dari pelanggan, lalu tempel di paketnya."
     },
     {
-      "mulai": 528.43,
-      "selesai": 532.41,
+      "mulai": 613.17,
+      "selesai": 617.15,
       "teks": "Ambil di Tempat artinya barangnya diambil langsung ke toko.",
       "sorot": "Ambil di Tempat"
     },
     {
-      "mulai": 532.71,
-      "selesai": 536.63,
+      "mulai": 617.45,
+      "selesai": 621.37,
       "teks": "Tidak perlu resi. Kalau sudah diambil, klik Sudah Diambil.",
       "sorot": "Sudah Diambil"
     },
     {
-      "mulai": 536.93,
-      "selesai": 541.85,
+      "mulai": 621.67,
+      "selesai": 626.59,
       "teks": "Dropship artinya nama pengirim di label memakai nama toko pelanggan Anda.",
       "sorot": "Dropship"
     },
     {
-      "mulai": 542.15,
-      "selesai": 546.2,
+      "mulai": 626.89,
+      "selesai": 630.94,
       "teks": "COD artinya ongkirnya dibayar ke kurir saat paketnya sampai.",
       "sorot": "COD"
     },
     {
-      "mulai": 547.25,
-      "selesai": 552.3,
+      "mulai": 631.99,
+      "selesai": 637.04,
       "teks": "Paket Salwa sudah sampai? Salwa bisa mengonfirmasinya sendiri dari akunnya."
     },
     {
-      "mulai": 552.6,
-      "selesai": 556.58,
+      "mulai": 637.34,
+      "selesai": 641.32,
       "teks": "Anda juga bisa membuka paketnya, lalu klik Tandai Diterima.",
       "sorot": "Tandai Diterima",
       "klik": true
     },
     {
-      "mulai": 556.88,
-      "selesai": 560.33,
+      "mulai": 641.62,
+      "selesai": 645.07,
       "teks": "Paketnya pindah ke Terkirim, dan urusannya selesai.",
       "sorot": "Terkirim"
     },
     {
-      "mulai": 560.63,
-      "selesai": 565.15,
+      "mulai": 645.37,
+      "selesai": 649.89,
       "teks": "Kalau banyak, centang di Sedang Dikirim, lalu klik Tandai Terkirim.",
       "sorot": "Tandai Terkirim"
     },
     {
-      "mulai": 565.45,
-      "selesai": 570.1,
+      "mulai": 650.19,
+      "selesai": 654.84,
       "teks": "Terakhir, cek Tertinggal. Isinya barang lunas yang belum masuk paket.",
       "sorot": "Tertinggal",
       "klik": true
     },
     {
-      "mulai": 570.4,
-      "selesai": 573.85,
+      "mulai": 655.14,
+      "selesai": 658.59,
       "teks": "Di tiap barang tertulis sudah berapa hari menunggu."
     },
     {
-      "mulai": 574.15,
-      "selesai": 577.13,
+      "mulai": 658.89,
+      "selesai": 661.87,
       "teks": "Klik namanya untuk melihat cara mengirimnya.",
       "klik": true
     },
     {
-      "mulai": 577.43,
-      "selesai": 582.15,
+      "mulai": 662.17,
+      "selesai": 666.89,
       "teks": "Kalau bisa, kosongkan bagian ini supaya tidak ada barang yang terlupa."
     },
     {
-      "mulai": 583.2,
-      "selesai": 585.85,
+      "mulai": 667.94,
+      "selesai": 670.59,
       "teks": "Bagaimana kalau paketnya batal dikirim?"
     },
     {
-      "mulai": 586.15,
-      "selesai": 590.53,
+      "mulai": 670.89,
+      "selesai": 675.27,
       "teks": "Selama belum dikirim, buka Detail, lalu klik Batalkan Pengiriman.",
       "sorot": "Batalkan Pengiriman",
       "klik": true
     },
     {
-      "mulai": 590.83,
-      "selesai": 594.95,
+      "mulai": 675.57,
+      "selesai": 679.69,
       "teks": "Semua barangnya kembali ke Keep, dan pesanannya tidak hilang.",
       "sorot": "Keep"
     },
     {
-      "mulai": 595.25,
-      "selesai": 598.63,
+      "mulai": 679.99,
+      "selesai": 683.37,
       "teks": "Tagihan ongkir yang belum dibayar ikut dibatalkan."
     },
     {
-      "mulai": 598.93,
-      "selesai": 604.11,
+      "mulai": 683.67,
+      "selesai": 688.85,
       "teks": "Kalau tagihan ongkirnya sudah dibayar, batalkan dulu pelunasannya di Tagihan.",
       "sorot": "Tagihan"
     },
     {
-      "mulai": 604.41,
-      "selesai": 609.19,
+      "mulai": 689.15,
+      "selesai": 693.93,
       "teks": "Sudah ditandai dikirim, padahal belum? Klik Kembalikan ke Siap Packing.",
       "sorot": "Kembalikan ke Siap Packing"
     },
     {
-      "mulai": 609.49,
-      "selesai": 613.81,
+      "mulai": 694.23,
+      "selesai": 698.55,
       "teks": "Isi paket, tagihan, dan resinya tetap, jadi tinggal dilanjutkan."
     },
     {
-      "mulai": 614.11,
-      "selesai": 618.63,
+      "mulai": 698.85,
+      "selesai": 703.37,
       "teks": "Kalau barangnya sudah sampai tapi dikembalikan, pakai Retur Barang.",
       "sorot": "Retur Barang"
     },
     {
-      "mulai": 619.68,
-      "selesai": 623.86,
+      "mulai": 704.42,
+      "selesai": 708.6,
       "teks": "Supaya tidak ada paket terlewat, ikuti urutan ini setiap hari."
     },
     {
-      "mulai": 624.16,
-      "selesai": 628.68,
-      "teks": "Pagi, buka Dikemas. Isi ongkir yang belum ada, lalu cetak labelnya.",
+      "mulai": 708.9,
+      "selesai": 713.62,
+      "teks": "Pertama, buka Dikemas. Isi ongkir yang belum ada, lalu pilah paketnya.",
       "sorot": "Dikemas"
     },
     {
-      "mulai": 628.98,
-      "selesai": 631.96,
-      "teks": "Siang, kemas paketnya dan tandai Siap Kirim.",
+      "mulai": 713.92,
+      "selesai": 717.5,
+      "teks": "Yang benar-benar dikirim hari ini, tandai Siap Kirim.",
       "sorot": "Siap Kirim"
     },
     {
-      "mulai": 632.26,
-      "selesai": 636.31,
-      "teks": "Sore, serahkan ke kurir, isi resinya, lalu kabari pelanggan."
+      "mulai": 717.8,
+      "selesai": 721.98,
+      "teks": "Dari Siap Kirim, ambil barangnya, kemas, lalu cetak alamatnya.",
+      "sorot": "Siap Kirim"
     },
     {
-      "mulai": 636.61,
-      "selesai": 641.73,
+      "mulai": 722.28,
+      "selesai": 726.26,
+      "teks": "Kalau alamatnya sudah ditempel, baru tandai Sedang Dikirim.",
+      "sorot": "Sedang Dikirim"
+    },
+    {
+      "mulai": 726.56,
+      "selesai": 729.61,
+      "teks": "Terakhir, isi resinya, lalu kabari pelanggan."
+    },
+    {
+      "mulai": 729.91,
+      "selesai": 735.03,
       "teks": "Seminggu sekali, cek Tertinggal, dan Paket Belum Diterima di Pusat Tindakan.",
       "sorot": "Paket Belum Diterima"
     },
     {
-      "mulai": 642.03,
-      "selesai": 646.55,
+      "mulai": 735.33,
+      "selesai": 739.85,
       "teks": "Paket Belum Diterima isinya paket yang sudah dikirim 14 hari lebih.",
       "sorot": "Paket Belum Diterima"
     },
     {
-      "mulai": 646.85,
-      "selesai": 650.57,
+      "mulai": 740.15,
+      "selesai": 743.87,
       "teks": "Nah, sekarang semua paket Anda jelas sudah sampai mana."
     },
     {
-      "mulai": 650.87,
-      "selesai": 656.05,
+      "mulai": 744.17,
+      "selesai": 749.35,
       "teks": "Rekening dan ekspedisi toko, kita bahas di video berikutnya. Selamat bekerja!"
     }
   ],
   "ringkasan": [
-    "Satu kartu = satu paket",
-    "Alamat dan isi bisa diubah sebelum dikirim",
-    "Paket satu pelanggan bisa digabung",
+    "Pilah dulu paketnya di Dikemas",
+    "Yang dikemas hari ini hanya yang ada di Siap Kirim",
+    "Sudah dikemas dan ditempel alamatnya, baru tandai dikirim",
     "Resi belum keluar? Isi belakangan",
     "Cek Tertinggal supaya tidak ada yang terlupa"
   ],

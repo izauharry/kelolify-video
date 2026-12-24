@@ -366,3 +366,6 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   otomatis dijaga di antara bar langkah dan subtitle. Kata yang disebut beruntun (harga, modal, diskon, …) memakai satu kotak gabungan lewat `kotak` + `buang`
   di `A06-geser.json`, bukan satu kotak per kata. Urutan perapihan: rapikan-kotak, panjangkan-sorot, bersihkan-garis, tampil-sampai, kamera-kosong.
   Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.
+- **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
+  belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
+  dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
