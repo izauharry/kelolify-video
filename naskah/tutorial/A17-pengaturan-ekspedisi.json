@@ -1,0 +1,788 @@
+{
+  "id": "A17-pengaturan-ekspedisi",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 17",
+  "judul": "Atur ekspedisi dan ongkir",
+  "sorotJudul": "ongkir",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A17-pengaturan-ekspedisi",
+  "potong": {
+    "mulai": 0,
+    "selesai": 628.27
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenapa ekspedisi perlu diatur",
+      "mulai": 0.6
+    },
+    {
+      "nomor": 2,
+      "judul": "Isi lokasi toko",
+      "mulai": 37.93
+    },
+    {
+      "nomor": 3,
+      "judul": "Aktifkan Cek ongkir otomatis",
+      "mulai": 65.61
+    },
+    {
+      "nomor": 4,
+      "judul": "Toleransi berat",
+      "mulai": 96.74
+    },
+    {
+      "nomor": 5,
+      "judul": "Coba lewat Tes ongkir",
+      "mulai": 141.31
+    },
+    {
+      "nomor": 6,
+      "judul": "Kenali daftar Ekspedisi",
+      "mulai": 176.53
+    },
+    {
+      "nomor": 7,
+      "judul": "Sembunyikan yang tidak dipakai",
+      "mulai": 223.92
+    },
+    {
+      "nomor": 8,
+      "judul": "Urutan, nama, dan logonya",
+      "mulai": 269.06
+    },
+    {
+      "nomor": 9,
+      "judul": "Ambil di Tempat dan Ongkir COD",
+      "mulai": 310.25
+    },
+    {
+      "nomor": 10,
+      "judul": "Buat Ekspedisi untuk kargo",
+      "mulai": 333.99
+    },
+    {
+      "nomor": 11,
+      "judul": "Tambah Zona dan tarifnya",
+      "mulai": 372.94
+    },
+    {
+      "nomor": 12,
+      "judul": "Zona Semua wilayah",
+      "mulai": 443.42
+    },
+    {
+      "nomor": 13,
+      "judul": "Cek hasilnya di Uji zona",
+      "mulai": 483.41
+    },
+    {
+      "nomor": 14,
+      "judul": "Kalau punya gudang cabang",
+      "mulai": 524.4
+    },
+    {
+      "nomor": 15,
+      "judul": "Yang perlu diingat",
+      "mulai": 598.47
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.98,
+      "teks": "Halo! Masih cek ongkir satu-satu tiap ada paket mau dikirim?"
+    },
+    {
+      "mulai": 5.33,
+      "selesai": 8.85,
+      "teks": "Yuk, kita atur supaya ongkirnya dihitung otomatis."
+    },
+    {
+      "mulai": 9.2,
+      "selesai": 13.42,
+      "teks": "Dari menu bawah, klik Akun, lalu geser ke bagian Pengaturan."
+    },
+    {
+      "mulai": 13.77,
+      "selesai": 19.05,
+      "teks": "Klik Pengaturan Ekspedisi. Menunya tidak ada? Minta izinnya ke Super Admin."
+    },
+    {
+      "mulai": 19.4,
+      "selesai": 23.98,
+      "teks": "Isinya lokasi toko, gudang, dan daftar ekspedisi yang Anda pakai."
+    },
+    {
+      "mulai": 24.33,
+      "selesai": 28.35,
+      "teks": "Untuk toko baru, ada tiga hal yang perlu dibereskan dulu."
+    },
+    {
+      "mulai": 28.7,
+      "selesai": 33.06,
+      "teks": "Isi lokasi toko, aktifkan cek ongkir, lalu pilih ekspedisinya."
+    },
+    {
+      "mulai": 33.41,
+      "selesai": 37.43,
+      "teks": "Kargo langganan dan gudang cabang bisa diatur belakangan."
+    },
+    {
+      "mulai": 38.08,
+      "selesai": 40.96,
+      "teks": "Mulai dari Asal Pengiriman (Lokasi Toko)."
+    },
+    {
+      "mulai": 41.31,
+      "selesai": 46.52,
+      "teks": "Ongkir dihitung dari sini, jadi pilih kecamatan tempat paket Anda dikirim."
+    },
+    {
+      "mulai": 46.87,
+      "selesai": 51.24,
+      "teks": "Ketik nama kecamatannya, minimal tiga huruf, misalnya Coblong."
+    },
+    {
+      "mulai": 51.59,
+      "selesai": 55.89,
+      "teks": "Nama kecamatan bisa sama, jadi cek juga kota dan provinsinya."
+    },
+    {
+      "mulai": 56.24,
+      "selesai": 60.53,
+      "teks": "Yang ini Coblong, Bandung, Jawa Barat. Klik untuk memilihnya."
+    },
+    {
+      "mulai": 60.88,
+      "selesai": 65.11,
+      "teks": "Kalau gudangnya beda dengan toko, pilih kecamatan gudangnya."
+    },
+    {
+      "mulai": 65.76,
+      "selesai": 70.19,
+      "teks": "Di bawahnya ada saklar Cek ongkir otomatis. Aktifkan saklarnya."
+    },
+    {
+      "mulai": 70.54,
+      "selesai": 75.19,
+      "teks": "Tarif kurir nanti langsung muncul waktu Anda mengisi ongkir paket."
+    },
+    {
+      "mulai": 75.54,
+      "selesai": 80.26,
+      "teks": "Pelanggan juga bisa melihat tarifnya waktu minta barangnya dikirim."
+    },
+    {
+      "mulai": 80.61,
+      "selesai": 85.4,
+      "teks": "Saklarnya tidak bisa aktif? Baca keterangan yang muncul di bawahnya."
+    },
+    {
+      "mulai": 85.75,
+      "selesai": 91.31,
+      "teks": "Syaratnya dua: lokasi toko terisi, dan ada satu ekspedisi otomatis yang tampil."
+    },
+    {
+      "mulai": 91.66,
+      "selesai": 96.24,
+      "teks": "Kalau saklar ini dimatikan, ongkir dari kurir Anda ketik sendiri."
+    },
+    {
+      "mulai": 96.89,
+      "selesai": 101.4,
+      "teks": "Berikutnya Toleransi berat. Bagian ini berpengaruh ke uang Anda."
+    },
+    {
+      "mulai": 101.75,
+      "selesai": 106.39,
+      "teks": "Kurir membulatkan berat ke atas. Paket 1.250 gram dihitung 2 kilo."
+    },
+    {
+      "mulai": 106.74,
+      "selesai": 109.56,
+      "teks": "Misalnya toleransinya Anda isi 250 gram."
+    },
+    {
+      "mulai": 109.91,
+      "selesai": 114.07,
+      "teks": "Paket 1.250 gram tadi jadi dihitung 1 kilo untuk pelanggan."
+    },
+    {
+      "mulai": 114.42,
+      "selesai": 119.13,
+      "teks": "Tapi kurirnya tetap menagih 2 kilo, dan selisihnya ditanggung toko."
+    },
+    {
+      "mulai": 119.48,
+      "selesai": 124.2,
+      "teks": "Belum yakin? Biarkan 0, supaya ongkirnya sama dengan tagihan kurir."
+    },
+    {
+      "mulai": 124.55,
+      "selesai": 128.14,
+      "teks": "Ongkir yang pas juga butuh berat produk yang benar."
+    },
+    {
+      "mulai": 128.49,
+      "selesai": 132.72,
+      "teks": "Produk yang beratnya masih kosong dihitung 500 gram per pcs."
+    },
+    {
+      "mulai": 133.07,
+      "selesai": 135.89,
+      "teks": "Kalau sudah, klik Simpan Setelan Ongkir."
+    },
+    {
+      "mulai": 136.24,
+      "selesai": 140.81,
+      "teks": "Tombol ini menyimpan lokasi toko, saklar, dan toleransi beratnya."
+    },
+    {
+      "mulai": 141.46,
+      "selesai": 145.55,
+      "teks": "Sekarang pastikan tarifnya sudah muncul, lewat Tes ongkir."
+    },
+    {
+      "mulai": 145.9,
+      "selesai": 150.97,
+      "teks": "Simpan dulu setelannya, karena yang dites adalah setelan yang tersimpan."
+    },
+    {
+      "mulai": 151.32,
+      "selesai": 155.76,
+      "teks": "Pilih satu kecamatan tujuan, misalnya Umbulharjo di Yogyakarta."
+    },
+    {
+      "mulai": 156.11,
+      "selesai": 158.92,
+      "teks": "Klik Tes ongkir. Contoh paketnya 1 kilo."
+    },
+    {
+      "mulai": 159.27,
+      "selesai": 163.08,
+      "teks": "Muncul nama kurir, layanan, lama kirim, dan ongkirnya."
+    },
+    {
+      "mulai": 163.43,
+      "selesai": 165.75,
+      "teks": "Urutannya dari yang paling murah."
+    },
+    {
+      "mulai": 166.1,
+      "selesai": 170.11,
+      "teks": "Kurir yang tidak melayani tujuan itu memang tidak muncul."
+    },
+    {
+      "mulai": 170.46,
+      "selesai": 176.03,
+      "teks": "Tidak ada tarif sama sekali? Coba kecamatan lain, lalu cek daftar ekspedisinya."
+    },
+    {
+      "mulai": 176.68,
+      "selesai": 179.07,
+      "teks": "Sekarang geser ke kartu Ekspedisi."
+    },
+    {
+      "mulai": 179.42,
+      "selesai": 184.0,
+      "teks": "Di atasnya ada jumlah ekspedisi otomatis, manual, dan yang aktif."
+    },
+    {
+      "mulai": 184.35,
+      "selesai": 189.42,
+      "teks": "Toko baru sudah dibekali 45 layanan kurir, jadi tidak mulai dari kosong."
+    },
+    {
+      "mulai": 189.77,
+      "selesai": 194.77,
+      "teks": "Ekspedisi Otomatis artinya ongkirnya diambil langsung dari tarif kurir."
+    },
+    {
+      "mulai": 195.12,
+      "selesai": 200.54,
+      "teks": "Tarifnya lewat Biteship, layanan yang menghubungkan Kelolify ke banyak kurir."
+    },
+    {
+      "mulai": 200.89,
+      "selesai": 204.55,
+      "teks": "Ekspedisi Manual artinya tarifnya Anda atur sendiri."
+    },
+    {
+      "mulai": 204.9,
+      "selesai": 209.55,
+      "teks": "Satu baris adalah satu layanan. JNE REG dan JNE YES barisnya beda."
+    },
+    {
+      "mulai": 209.9,
+      "selesai": 214.06,
+      "teks": "Di dalamnya, Kurir berisi nama perusahaannya, misalnya JNE."
+    },
+    {
+      "mulai": 214.41,
+      "selesai": 218.56,
+      "teks": "Layanan berisi jenis kirimannya, misalnya Reguler atau YES."
+    },
+    {
+      "mulai": 218.91,
+      "selesai": 223.42,
+      "teks": "Dua isian ini sudah terisi, jadi biarkan saja kalau sudah cocok."
+    },
+    {
+      "mulai": 224.07,
+      "selesai": 226.74,
+      "teks": "Tidak semua kurir ini Anda pakai, kan?"
+    },
+    {
+      "mulai": 227.09,
+      "selesai": 230.62,
+      "teks": "Misalnya toko Anda tidak pernah kirim lewat Ninja."
+    },
+    {
+      "mulai": 230.97,
+      "selesai": 235.68,
+      "teks": "Klik saklar di bawah namanya, sampai tulisannya jadi Disembunyikan."
+    },
+    {
+      "mulai": 236.03,
+      "selesai": 240.19,
+      "teks": "Ninja tidak lagi ditawarkan, dan tarifnya tidak ikut dicek."
+    },
+    {
+      "mulai": 240.54,
+      "selesai": 245.33,
+      "teks": "Perubahan di daftar ini langsung tersimpan, tidak perlu klik Simpan."
+    },
+    {
+      "mulai": 245.68,
+      "selesai": 249.76,
+      "teks": "Mau dipakai lagi? Klik saklarnya sampai tulisannya Tampil."
+    },
+    {
+      "mulai": 250.11,
+      "selesai": 253.99,
+      "teks": "Perhatikan kurir yang layanannya banyak, contohnya JNE."
+    },
+    {
+      "mulai": 254.34,
+      "selesai": 258.35,
+      "teks": "Mematikan satu baris belum menghilangkan semua tarif JNE."
+    },
+    {
+      "mulai": 258.7,
+      "selesai": 263.21,
+      "teks": "Kalau JNE tidak dipakai sama sekali, sembunyikan semua barisnya."
+    },
+    {
+      "mulai": 263.56,
+      "selesai": 268.56,
+      "teks": "Lebih baik disembunyikan daripada dihapus, supaya gampang dipakai lagi."
+    },
+    {
+      "mulai": 269.21,
+      "selesai": 273.01,
+      "teks": "Kurir yang paling sering dipakai bisa ditaruh di atas."
+    },
+    {
+      "mulai": 273.36,
+      "selesai": 277.94,
+      "teks": "Klik panah naik di sebelah logonya. Panah turun untuk menurunkan."
+    },
+    {
+      "mulai": 278.29,
+      "selesai": 282.58,
+      "teks": "Urutan ini dipakai di pilihan ekspedisi waktu mengirim paket."
+    },
+    {
+      "mulai": 282.93,
+      "selesai": 287.3,
+      "teks": "Namanya mau diganti? Klik ikon pensil, ubah, lalu klik Simpan."
+    },
+    {
+      "mulai": 287.65,
+      "selesai": 291.66,
+      "teks": "Logo kurir otomatis sudah ada, jadi tidak perlu diunggah."
+    },
+    {
+      "mulai": 292.01,
+      "selesai": 296.31,
+      "teks": "Mau memakai logo sendiri? Klik logonya, lalu pilih gambarnya."
+    },
+    {
+      "mulai": 296.66,
+      "selesai": 301.31,
+      "teks": "Ikon tempat sampah untuk menghapus. Pakai kalau memang salah buat."
+    },
+    {
+      "mulai": 301.66,
+      "selesai": 305.81,
+      "teks": "Ada kurir atau layanan baru? Klik Sinkron katalog Biteship."
+    },
+    {
+      "mulai": 306.16,
+      "selesai": 309.75,
+      "teks": "Cukup sesekali, karena daftar kurir jarang berubah."
+    },
+    {
+      "mulai": 310.4,
+      "selesai": 313.92,
+      "teks": "Di atas daftar tadi ada Ekspedisi Khusus (Bawaan)."
+    },
+    {
+      "mulai": 314.27,
+      "selesai": 318.92,
+      "teks": "Ambil di Tempat, untuk pelanggan yang mengambil barangnya ke toko."
+    },
+    {
+      "mulai": 319.27,
+      "selesai": 324.13,
+      "teks": "Ongkir COD, untuk ongkir yang dibayar ke kurir waktu paketnya sampai."
+    },
+    {
+      "mulai": 324.48,
+      "selesai": 328.85,
+      "teks": "Yang dibayar di tempat hanya ongkirnya, bukan harga barangnya."
+    },
+    {
+      "mulai": 329.2,
+      "selesai": 333.49,
+      "teks": "Keduanya selalu tersedia, dan tidak bisa diubah atau dihapus."
+    },
+    {
+      "mulai": 334.14,
+      "selesai": 338.93,
+      "teks": "Bagaimana kalau Anda punya kargo langganan yang tidak ada di daftar?"
+    },
+    {
+      "mulai": 339.28,
+      "selesai": 343.15,
+      "teks": "Selama ini, tiap kirim Anda cari lagi tarifnya di chat."
+    },
+    {
+      "mulai": 343.5,
+      "selesai": 347.03,
+      "teks": "Masukkan saja sekali di sini. Klik Buat Ekspedisi."
+    },
+    {
+      "mulai": 347.38,
+      "selesai": 350.55,
+      "teks": "Isi Nama Ekspedisi, misalnya Kargo Langganan."
+    },
+    {
+      "mulai": 350.9,
+      "selesai": 355.4,
+      "teks": "Kode Kurir Biteship dibiarkan manual, karena tarifnya dari Anda."
+    },
+    {
+      "mulai": 355.75,
+      "selesai": 358.85,
+      "teks": "Pastikan Aktif tercentang, lalu klik Simpan."
+    },
+    {
+      "mulai": 359.2,
+      "selesai": 363.85,
+      "teks": "Kargonya masuk ke bagian Ekspedisi Manual, dan sudah bisa dipilih."
+    },
+    {
+      "mulai": 364.2,
+      "selesai": 368.42,
+      "teks": "Tapi ongkirnya belum ada, jadi masih diisi lewat Set Ongkir."
+    },
+    {
+      "mulai": 368.77,
+      "selesai": 372.44,
+      "teks": "Supaya terhitung sendiri, klik Atur wilayah & tarif."
+    },
+    {
+      "mulai": 373.09,
+      "selesai": 377.95,
+      "teks": "Tarif kargo biasanya beda per daerah. Di sini daerahnya disebut zona."
+    },
+    {
+      "mulai": 378.3,
+      "selesai": 382.24,
+      "teks": "Contohnya kargo ini punya tarif khusus untuk Jawa Barat."
+    },
+    {
+      "mulai": 382.59,
+      "selesai": 386.25,
+      "teks": "Klik Tambah Zona, lalu di Provinsi pilih Jawa Barat."
+    },
+    {
+      "mulai": 386.6,
+      "selesai": 391.39,
+      "teks": "Kabupaten/Kota biarkan di pilihan semua, jadi berlaku satu provinsi."
+    },
+    {
+      "mulai": 391.74,
+      "selesai": 396.81,
+      "teks": "Tarif satu kota berbeda? Pilih kotanya, bahkan bisa sampai kecamatannya."
+    },
+    {
+      "mulai": 397.16,
+      "selesai": 402.02,
+      "teks": "Daerahnya belum ada di pilihan? Cari dulu nama kecamatannya di bawah."
+    },
+    {
+      "mulai": 402.37,
+      "selesai": 406.81,
+      "teks": "Cek tulisan Zona ini akan berlaku untuk, lalu klik Tambah Zona."
+    },
+    {
+      "mulai": 407.16,
+      "selesai": 410.11,
+      "teks": "Sekarang isi tarifnya. Klik Tambah tangga."
+    },
+    {
+      "mulai": 410.46,
+      "selesai": 415.46,
+      "teks": "Satu tangga adalah satu rentang berat, dan beratnya ditulis dalam gram."
+    },
+    {
+      "mulai": 415.81,
+      "selesai": 419.97,
+      "teks": "Dari 0 sampai 10.000 gram, atau 10 kilo, harganya Rp40.000."
+    },
+    {
+      "mulai": 420.32,
+      "selesai": 423.77,
+      "teks": "Itu harga untuk satu paket, bukan harga per kilo."
+    },
+    {
+      "mulai": 424.12,
+      "selesai": 428.84,
+      "teks": "Klik Tambah tangga lagi. Berat awalnya otomatis lanjut dari 10.001."
+    },
+    {
+      "mulai": 429.19,
+      "selesai": 432.15,
+      "teks": "Isi sampai 20.000 gram, harganya Rp70.000."
+    },
+    {
+      "mulai": 432.5,
+      "selesai": 437.35,
+      "teks": "Lalu klik Simpan Tarif. Kalau belum diklik, tarifnya belum tersimpan."
+    },
+    {
+      "mulai": 437.7,
+      "selesai": 442.92,
+      "teks": "Kalau ada rentang yang terlewat atau dobel, muncul peringatan di bawahnya."
+    },
+    {
+      "mulai": 443.57,
+      "selesai": 446.59,
+      "teks": "Bagaimana dengan tujuan di luar Jawa Barat?"
+    },
+    {
+      "mulai": 446.94,
+      "selesai": 451.73,
+      "teks": "Klik Tambah Zona lagi, lalu pilih Semua wilayah (seluruh Indonesia)."
+    },
+    {
+      "mulai": 452.08,
+      "selesai": 455.39,
+      "teks": "Sampai 10 kilo Rp90.000, di atas itu Rp150.000."
+    },
+    {
+      "mulai": 455.74,
+      "selesai": 460.46,
+      "teks": "Di tangga terakhir, batas atasnya dikosongkan. Artinya tanpa batas."
+    },
+    {
+      "mulai": 460.81,
+      "selesai": 463.7,
+      "teks": "Klik Simpan Tarif. Sekarang ada dua zona."
+    },
+    {
+      "mulai": 464.05,
+      "selesai": 468.13,
+      "teks": "Paket ke Bandung cocok dengan keduanya. Mana yang dipakai?"
+    },
+    {
+      "mulai": 468.48,
+      "selesai": 472.99,
+      "teks": "Yang paling khusus. Jadi Bandung tetap memakai tarif Jawa Barat."
+    },
+    {
+      "mulai": 473.34,
+      "selesai": 478.48,
+      "teks": "Kalau kargonya hanya melayani Jawa Barat, jangan buat zona Semua wilayah."
+    },
+    {
+      "mulai": 478.83,
+      "selesai": 482.91,
+      "teks": "Untuk tujuan lain, kargo ini tidak akan muncul di pilihan."
+    },
+    {
+      "mulai": 483.56,
+      "selesai": 486.31,
+      "teks": "Sebelum dipakai, coba dulu di Uji zona."
+    },
+    {
+      "mulai": 486.66,
+      "selesai": 490.39,
+      "teks": "Tujuannya Coblong, Bandung. Beratnya isi 12.000 gram."
+    },
+    {
+      "mulai": 490.74,
+      "selesai": 494.12,
+      "teks": "Hasilnya zona Jawa Barat, Rp70.000. Sudah benar."
+    },
+    {
+      "mulai": 494.47,
+      "selesai": 498.91,
+      "teks": "Ganti tujuannya ke Umbulharjo, Yogyakarta, beratnya 5.000 gram."
+    },
+    {
+      "mulai": 499.26,
+      "selesai": 502.57,
+      "teks": "Yang dipakai zona Semua wilayah, jadi Rp90.000."
+    },
+    {
+      "mulai": 502.92,
+      "selesai": 506.72,
+      "teks": "Sekarang coba Coblong lagi, tapi beratnya 25.000 gram."
+    },
+    {
+      "mulai": 507.07,
+      "selesai": 511.58,
+      "teks": "Muncul peringatan, karena tarif Jawa Barat hanya sampai 20 kilo."
+    },
+    {
+      "mulai": 511.93,
+      "selesai": 515.45,
+      "teks": "Untuk berat ini, kargonya tidak muncul di pilihan."
+    },
+    {
+      "mulai": 515.8,
+      "selesai": 520.87,
+      "teks": "Tambah satu tangga, kosongkan batas atasnya, isi Rp100.000, lalu simpan."
+    },
+    {
+      "mulai": 521.22,
+      "selesai": 523.9,
+      "teks": "Diuji lagi, sekarang keluar Rp100.000."
+    },
+    {
+      "mulai": 524.55,
+      "selesai": 529.55,
+      "teks": "Kalau semua barang dikirim dari satu tempat, bagian ini boleh dilewati."
+    },
+    {
+      "mulai": 529.9,
+      "selesai": 533.84,
+      "teks": "Tapi kalau punya gudang di kota lain, pakai Multigudang."
+    },
+    {
+      "mulai": 534.19,
+      "selesai": 538.63,
+      "teks": "Klik Tambah Gudang, lalu isi namanya, misalnya Gudang Surabaya."
+    },
+    {
+      "mulai": 538.98,
+      "selesai": 542.64,
+      "teks": "Nama ini dilihat pelanggan, di tulisan Dikirim dari."
+    },
+    {
+      "mulai": 542.99,
+      "selesai": 547.29,
+      "teks": "Isi kecamatan gudangnya, karena ongkirnya dihitung dari sana."
+    },
+    {
+      "mulai": 547.64,
+      "selesai": 552.64,
+      "teks": "Alamat lengkap boleh dikosongkan. Kalau diisi, tercetak di Surat Jalan."
+    },
+    {
+      "mulai": 552.99,
+      "selesai": 558.2,
+      "teks": "Saklar Ikut Perhitungan Stok dipakai untuk barang milik toko Anda sendiri."
+    },
+    {
+      "mulai": 558.55,
+      "selesai": 563.83,
+      "teks": "Barangnya milik supplier? Matikan, supaya tidak dihitung sebagai aset toko."
+    },
+    {
+      "mulai": 564.18,
+      "selesai": 567.07,
+      "teks": "Saklar ini hanya bisa diubah Super Admin."
+    },
+    {
+      "mulai": 567.42,
+      "selesai": 572.28,
+      "teks": "Di Ekspedisi tersedia, pilih kurir yang bisa dipakai dari gudang itu."
+    },
+    {
+      "mulai": 572.63,
+      "selesai": 577.13,
+      "teks": "Klik Simpan Gudang, lalu pindahkan produknya dari Daftar Produk."
+    },
+    {
+      "mulai": 577.48,
+      "selesai": 582.98,
+      "teks": "Centang produknya, lalu klik Pindah Gudang. Produk lain tetap di Gudang Utama."
+    },
+    {
+      "mulai": 583.33,
+      "selesai": 587.48,
+      "teks": "Kalau semuanya sudah pas, baru aktifkan saklar Multigudang."
+    },
+    {
+      "mulai": 587.83,
+      "selesai": 592.69,
+      "teks": "Pesanan dari dua gudang ongkirnya dihitung per gudang, lalu dijumlah."
+    },
+    {
+      "mulai": 593.04,
+      "selesai": 597.97,
+      "teks": "Sebelum saklarnya aktif, semua ongkir masih dihitung dari lokasi toko."
+    },
+    {
+      "mulai": 598.62,
+      "selesai": 601.37,
+      "teks": "Jadi, untuk mulai, cukup tiga hal tadi."
+    },
+    {
+      "mulai": 601.72,
+      "selesai": 607.35,
+      "teks": "Isi lokasi toko, aktifkan cek ongkir, lalu sembunyikan kurir yang tidak dipakai."
+    },
+    {
+      "mulai": 607.7,
+      "selesai": 612.21,
+      "teks": "Setelah itu, selalu coba di Tes ongkir sebelum menerima pesanan."
+    },
+    {
+      "mulai": 612.56,
+      "selesai": 617.7,
+      "teks": "Punya kargo langganan? Buat ekspedisi manual, lalu isi zona dan tarifnya."
+    },
+    {
+      "mulai": 618.05,
+      "selesai": 621.99,
+      "teks": "Tarif kargonya berubah? Cukup ubah di sini, lalu simpan."
+    },
+    {
+      "mulai": 622.34,
+      "selesai": 627.27,
+      "teks": "Video berikutnya, kita bahas rekening dan Saldo Bank. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Isi lokasi toko, aktifkan cek ongkir",
+    "Sembunyikan kurir yang tidak dipakai",
+    "Kargo langganan: isi zona dan tarif"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Masih cek ongkir satu-satu? Ini cara mengatur lokasi toko, memilih kurir, dan memasukkan tarif kargo langganan supaya ongkirnya terhitung otomatis.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
