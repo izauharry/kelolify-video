@@ -357,6 +357,9 @@
       "istilah": "Daftar Mitra",
       "tempat": "banner di Akun Saya (di layar: Daftar Mitra / Reseller)"
     },
+    {"istilah": "Kembali ke pesanan", "tempat": "layar berhasil Buat Tagihan + Kirim (dari kode, cek lagi di layar saat rekam)"},
+    {"istilah": "Bayar Semua", "tempat": "kartu ringkas Tagihan Belum Lunas (dari kode, cek lagi di layar saat rekam)"},
+    {"istilah": "Saya Sudah Transfer", "tempat": "tombol halaman Pembayaran (dari kode, cek lagi di layar saat rekam)"},
     { "istilah": "Ready", "tempat": "tab halaman pencarian" },
     { "istilah": "Ukuran", "tempat": "saringan halaman pencarian" },
     { "istilah": "Ukuran 10", "tempat": "saringan terpilih di halaman pencarian" },
@@ -482,7 +485,10 @@
     {
       "istilah": "Alamat Baru",
       "tempat": "tombol Alamat tujuan di Request Kirim (dilihat 23 Des 2026)"
-    }
+    },
+    {"istilah": "Atur Kirim Langsung", "tempat": "kartu tagihan belum lunas di menu Tagihan (dari kode, cek lagi di layar saat rekam)"},
+    {"istilah": "Kirim Request", "tempat": "layar Konfirmasi Request Kirim (dari kode, cek lagi di layar saat rekam)"},
+    {"istilah": "Sudah saya bayar", "tempat": "panel Punya Resi Sendiri"}
   ],
   "kosakata": [
     "tagihan",

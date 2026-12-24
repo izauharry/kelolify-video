@@ -14,7 +14,7 @@
  * Container cloud: set REMOTION_BROWSER_EXECUTABLE (lihat skill qa-visual).
  */
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
 const pilih = process.argv[2];
 const semua = readdirSync("naskah/tutorial")
@@ -39,7 +39,7 @@ const captionUnggahan = (ep) =>
     ep.caption.pembuka,
     ...ep.ringkasan.map((l, i) => `${i + 1}. ${l}`),
     "",
-    "Toko online ini dibuat dengan Kelolify (kelolify.com).",
+    ep.seri === "admin" ? "Halaman admin ini bagian dari Kelolify (kelolify.com)." : "Toko online ini dibuat dengan Kelolify (kelolify.com).",
     "",
     ep.caption.tagar.join(" "),
   ].join("\n");
@@ -60,7 +60,8 @@ for (const ep of daftar) {
     jalankan("npx", ["remotion", "render", komposisi, `${folder}/${nama}.mp4`, "--log=error"]);
     jalankan("node", ["scripts/qa-visual.mjs", `${folder}/${nama}.mp4`, "--jenis=tutorial", "--setiap=6"]);
     rmSync(`${folder}/qa-${nama}`, { recursive: true, force: true });
-    renameSync(`out/qa/${nama}`, `${folder}/qa-${nama}`);
+    // Windows kadang menolak memindah folder yang baru ditulis (EPERM, ep13): salin saja.
+    cpSync(`out/qa/${nama}`, `${folder}/qa-${nama}`, { recursive: true });
   }
   jalankan("npx", ["remotion", "still", `Sampul-${ep.id}`, `${folder}/${ep.id}-sampul.png`, "--log=error"]);
   writeFileSync(`${folder}/${ep.id}-caption.txt`, captionUnggahan(ep) + "\n");

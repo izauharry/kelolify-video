@@ -1,6 +1,6 @@
 # A02 · Isi menu Akun (serial tutorial admin)
 
-- **Status:** naskah DISETUJUI pemilik 24 Des 2026 (178 kalimat, 11 bab, 11:20). Suara Laras selesai, DI-ACC 24 Des 01.30 WIB; rekaman belum dibuat.
+- **Status:** naskah DISETUJUI pemilik 24 Des 2026 (178 kalimat, 11 bab, 11:20). Suara Laras selesai, DI-ACC 24 Des 01.30 WIB; rekaman selesai 24 Des 03.15 WIB, pratinjau 1 disetujui pemilik 24 Des 08.32 WIB, lanjut render penuh.
 - **Data:** `naskah/tutorial/A02-isi-menu-akun.json`. Lanjutan A01; SOP: skill `buat-episode` §9 dan §7b.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda, layar HP tegak 9:16.
 
@@ -26,3 +26,6 @@ Dilihat 24 Des 2026 di contoh.kelolify.com/admin (layar HP) dan kode Kelolify (`
 
 ## Tidak dibahas
 Pengisian langkah demi langkah: menyiapkan toko (A03), pelanggan dan tim (A10), stok (A11), promo (A12), kasir (A13), laporan (A14).
+
+## Teks WA pengantar
+Halo Kak, ini lanjutan video admin: isi menu Akun. Dari data pelanggan, stok, promo, laporan, sampai pengaturan toko, dijelaskan satu per satu. Tonton pelan-pelan saja, dan kalau ada yang belum jelas langsung chat ya.
