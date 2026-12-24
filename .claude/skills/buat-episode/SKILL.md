@@ -307,6 +307,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Lihat semua adegan dengan lembar potret**: `node scripts/potret-lembar.mjs Tutorial-<id> out/lembar.png --geser 3 25:34:12` (12 potret ±6 dtk). Lihat tiap adegan analogi
   dan tiap bagian layar sebelum pratinjau dirender.
 
+- **Pelajaran A07** (24 Des 2026): di langkah rekam, tunggu isi halaman sesudah klik (`muat` = teks yang hanya ada di layar tujuan, lalu tunggu angka saringan dan label kartu terisi).
+  Nama produk ada di daftar dan di detail, jadi tidak cukup sebagai tanda. Potret yang meleset ditukar berkasnya di folder reel lalu `--segmen N`. `w2` berupa angka positif dihitung dari
+  awal kalimat, bukan sesudah kata `w`; pakai `-0.05` untuk "sampai kalimatnya habis". `potong(n)` membuang butir nomor n ke atas.
+
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).
 Satu episode = satu PR (naskah + skrip rekam + daftar episode). MP4 dan rekaman tidak di-commit.
