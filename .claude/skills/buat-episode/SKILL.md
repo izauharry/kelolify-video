@@ -100,7 +100,7 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   sekaligus: bundelnya dipakai bersama.
 - **Cek video jadinya:** `python3 scripts/cek-hasil.py <id> <video.mp4>` sesudah pratinjau dan sesudah render penuh (±1 menit). Skrip ini memindai kedipan di semua
   bingkai (5y), sambungan potongan, dan mencetak potret klik yang berdekatan (5w) untuk dilihat sendiri. Lalu `qa-visual`.
-  Render penuh juga dibandingkan dengan pratinjau yang sudah disetujui (`--banding <pratinjau.mp4>`): gambar atau huruf yang hilang dan warna yang bergeser ketahuan.
+  Render penuh juga dibandingkan dengan pratinjau yang sudah disetujui (`--banding <pratinjau.mp4>`): gambar atau huruf yang hilang, warna yang bergeser, dan suara yang lain ketahuan.
 - **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
 
 ## 7b. Daftar cek wajib sebelum mengirim (pelajaran revisi episode 1, 17–18 Des 2026)
@@ -268,6 +268,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    `/mnt/project-files`, salin lewat akses folder (`device_commit_files`), gabungkan di sana, lalu cocokkan sha256-nya. Folder project menambah penanda di mp3 dan mp4
    (isinya sama, hash-nya beda), jadi kirim zip-nya, bukan berkas media satu per satu. Ikutkan `out/.cek/lolos-<id>-*.txt` (tanda cek-sop 0 GAGAL dari cloud): selama isi
    naskah, rekaman, suara, dan kodenya persis sama, render penuh di PC tidak mengulang cek-sop, yang di sana bisa GAGAL karena ffmpeg-nya mengukur hening lebih panjang.
+   **Memeriksa dan mengambil hasilnya** (A03): begitu Remote Control dimulai di sebuah utas, akses folder utas itu tertutup dan tidak kembali walaupun sesinya sudah
+   dihentikan. Jadi kirim semua aset sebelum Remote Control dimulai, dan periksa hasilnya di PC lewat Remote Control juga: `cek-hasil.py` jalan di Windows (Python yang sudah
+   punya numpy dan Pillow: bawaan ekstensi Windows-MCP). Pemilik di luar rumah dan perlu menontonnya dari HP → render salinannya di cloud (8 menit video ±55 menit).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
