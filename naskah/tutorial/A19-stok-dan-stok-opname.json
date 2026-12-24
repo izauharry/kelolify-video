@@ -1,0 +1,1000 @@
+{
+  "id": "A19-stok-dan-stok-opname",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 19",
+  "judul": "Atur stok dan Stok Opname",
+  "sorotJudul": "Stok Opname",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A19-stok-dan-stok-opname",
+  "potong": {
+    "mulai": 0,
+    "selesai": 697.86
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenapa stok harus dicocokkan",
+      "mulai": 0
+    },
+    {
+      "nomor": 2,
+      "judul": "Buka halaman Stok",
+      "mulai": 29.78
+    },
+    {
+      "nomor": 3,
+      "judul": "Tab Ready Stock dan PO Datang",
+      "mulai": 61.39
+    },
+    {
+      "nomor": 4,
+      "judul": "Baca angka bebas dan dipesan",
+      "mulai": 88.36
+    },
+    {
+      "nomor": 5,
+      "judul": "Tambah stok yang ketinggalan",
+      "mulai": 130.23
+    },
+    {
+      "nomor": 6,
+      "judul": "Kurangi stok yang rusak",
+      "mulai": 154.66
+    },
+    {
+      "nomor": 7,
+      "judul": "Kapan jangan pakai Tambah",
+      "mulai": 177.06
+    },
+    {
+      "nomor": 8,
+      "judul": "Kartu Stok: riwayat barang",
+      "mulai": 213.16
+    },
+    {
+      "nomor": 9,
+      "judul": "Sebelum mulai menghitung",
+      "mulai": 294.91
+    },
+    {
+      "nomor": 10,
+      "judul": "Cara 1: di halaman Stok",
+      "mulai": 324.66
+    },
+    {
+      "nomor": 11,
+      "judul": "Cara 2: buat sesi scan",
+      "mulai": 384.43
+    },
+    {
+      "nomor": 12,
+      "judul": "Hitung barang dengan scan",
+      "mulai": 430.97
+    },
+    {
+      "nomor": 13,
+      "judul": "Periksa laporan, baru terapkan",
+      "mulai": 476.24
+    },
+    {
+      "nomor": 14,
+      "judul": "Cara 3: isi lewat Excel",
+      "mulai": 531.86
+    },
+    {
+      "nomor": 15,
+      "judul": "Salah hitung? Batalkan",
+      "mulai": 601.48
+    },
+    {
+      "nomor": 16,
+      "judul": "Laporan selisih stok",
+      "mulai": 640.93
+    },
+    {
+      "nomor": 17,
+      "judul": "Pilih cara yang pas",
+      "mulai": 672.68
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.25,
+      "teks": "Halo! Di web masih ada 10, tapi di rak tinggal 9?"
+    },
+    {
+      "mulai": 4.6,
+      "selesai": 9.03,
+      "teks": "Pelanggan bisa memesan barang yang sebenarnya sudah tidak ada."
+    },
+    {
+      "mulai": 9.38,
+      "selesai": 13.74,
+      "teks": "Makanya stok di web perlu rutin dicocokkan dengan isi gudang."
+    },
+    {
+      "mulai": 14.09,
+      "selesai": 18.8,
+      "teks": "Yuk, kita urus stoknya, lalu cocokkan lewat tiga cara Stok Opname."
+    },
+    {
+      "mulai": 19.15,
+      "selesai": 24.15,
+      "teks": "Stok opname itu menghitung barang asli, lalu membetulkan angka di web."
+    },
+    {
+      "mulai": 24.5,
+      "selesai": 29.43,
+      "teks": "Contohnya Khimar Hanum: Mocca, Navy, dan Black, masing-masing 10 pcs."
+    },
+    {
+      "mulai": 30.08,
+      "selesai": 32.94,
+      "teks": "Klik menu Akun di bawah, lalu klik Stok."
+    },
+    {
+      "mulai": 33.29,
+      "selesai": 37.93,
+      "teks": "Total Nilai Aset Stok adalah modal yang masih tertanam di barang.",
+      "sorot": "Total Nilai Aset Stok"
+    },
+    {
+      "mulai": 38.28,
+      "selesai": 42.21,
+      "teks": "Hitungannya jumlah barang dikali HPP, bukan harga jual."
+    },
+    {
+      "mulai": 42.56,
+      "selesai": 47.77,
+      "teks": "Varian yang HPP-nya kosong dinilai dengan harga jual, jadi lengkapi dulu."
+    },
+    {
+      "mulai": 48.12,
+      "selesai": 52.62,
+      "teks": "Barang yang sudah lunas tapi belum dikirim tidak ikut dihitung."
+    },
+    {
+      "mulai": 52.97,
+      "selesai": 56.76,
+      "teks": "Kartu ini hanya terlihat oleh admin yang diberi izin."
+    },
+    {
+      "mulai": 57.11,
+      "selesai": 61.04,
+      "teks": "Di sebelahnya ada jumlah Produk, Varian, dan Total Pcs."
+    },
+    {
+      "mulai": 61.69,
+      "selesai": 65.04,
+      "teks": "Tab Ready Stock berisi barang yang siap dijual.",
+      "sorot": "Ready Stock"
+    },
+    {
+      "mulai": 65.39,
+      "selesai": 69.61,
+      "teks": "Tab PO Datang berisi barang PO yang sudah sampai di gudang.",
+      "sorot": "PO Datang"
+    },
+    {
+      "mulai": 69.96,
+      "selesai": 74.24,
+      "teks": "Barang PO itu sudah punya pemesan, tinggal menunggu dikirim."
+    },
+    {
+      "mulai": 74.59,
+      "selesai": 78.59,
+      "teks": "Datang berarti jumlah yang sudah diterima dari supplier.",
+      "sorot": "Datang"
+    },
+    {
+      "mulai": 78.94,
+      "selesai": 82.94,
+      "teks": "Terkirim berarti jumlah yang sudah dikirim ke pelanggan.",
+      "sorot": "Terkirim"
+    },
+    {
+      "mulai": 83.29,
+      "selesai": 88.01,
+      "teks": "Sisanya masih ada di gudang. Angkanya tidak bisa diubah dari sini."
+    },
+    {
+      "mulai": 88.66,
+      "selesai": 93.44,
+      "teks": "Kembali ke Ready Stock, lalu ketik Khimar Hanum di kolom pencarian."
+    },
+    {
+      "mulai": 93.79,
+      "selesai": 97.01,
+      "teks": "Lihat warna Navy: 7 pcs bebas, dan dipesan 3."
+    },
+    {
+      "mulai": 97.36,
+      "selesai": 100.71,
+      "teks": "Bebas artinya masih bisa dibeli pelanggan lain."
+    },
+    {
+      "mulai": 101.06,
+      "selesai": 105.85,
+      "teks": "Dipesan artinya sudah ada yang punya, tapi barangnya belum dikirim."
+    },
+    {
+      "mulai": 106.2,
+      "selesai": 109.2,
+      "teks": "Jadi Navy di gudang tetap 10 pcs, bukan 7."
+    },
+    {
+      "mulai": 109.55,
+      "selesai": 113.69,
+      "teks": "Ingat bedanya, karena nanti dipakai waktu menghitung stok."
+    },
+    {
+      "mulai": 114.04,
+      "selesai": 117.4,
+      "teks": "Untuk melihat siapa yang memesan, klik Pemesan.",
+      "sorot": "Pemesan"
+    },
+    {
+      "mulai": 117.75,
+      "selesai": 120.18,
+      "teks": "Ada nama Wulan, 3 pcs. Tutup lagi."
+    },
+    {
+      "mulai": 120.53,
+      "selesai": 125.24,
+      "teks": "Kalau ada varian yang tidak kelihatan, mungkin variannya nonaktif."
+    },
+    {
+      "mulai": 125.59,
+      "selesai": 129.88,
+      "teks": "Klik Tampilkan untuk melihat varian nonaktif yang stoknya 0.",
+      "sorot": "Tampilkan"
+    },
+    {
+      "mulai": 130.53,
+      "selesai": 134.39,
+      "teks": "Ada 2 pcs Mocca terselip di gudang dan belum tercatat."
+    },
+    {
+      "mulai": 134.74,
+      "selesai": 136.74,
+      "teks": "Di baris Mocca, klik Tambah.",
+      "sorot": "Tambah"
+    },
+    {
+      "mulai": 137.09,
+      "selesai": 138.99,
+      "teks": "Isi Qty dengan 2.",
+      "sorot": "Qty"
+    },
+    {
+      "mulai": 139.34,
+      "selesai": 142.91,
+      "teks": "Di bawahnya langsung terlihat stok menjadi 12 pcs."
+    },
+    {
+      "mulai": 143.26,
+      "selesai": 147.4,
+      "teks": "Catatan wajib diisi, misalnya: tertinggal di rak belakang.",
+      "sorot": "Catatan"
+    },
+    {
+      "mulai": 147.75,
+      "selesai": 151.11,
+      "teks": "Kalau dikosongkan, stoknya tidak bisa disimpan."
+    },
+    {
+      "mulai": 151.46,
+      "selesai": 154.31,
+      "teks": "Klik Tambah Stok. Mocca sekarang 12 pcs.",
+      "sorot": "Tambah Stok"
+    },
+    {
+      "mulai": 154.96,
+      "selesai": 159.39,
+      "teks": "Sekarang kebalikannya: 1 pcs Black sobek dan tidak layak jual."
+    },
+    {
+      "mulai": 159.74,
+      "selesai": 161.81,
+      "teks": "Di baris Black, klik Kurangi.",
+      "sorot": "Kurangi"
+    },
+    {
+      "mulai": 162.16,
+      "selesai": 165.52,
+      "teks": "Isi 1, lalu tulis catatannya: sobek di jahitan."
+    },
+    {
+      "mulai": 165.87,
+      "selesai": 169.44,
+      "teks": "Klik Kurangi Stok. Black berkurang dari 10 jadi 9.",
+      "sorot": "Kurangi Stok"
+    },
+    {
+      "mulai": 169.79,
+      "selesai": 172.58,
+      "teks": "Stok tidak bisa dikurangi sampai minus."
+    },
+    {
+      "mulai": 172.93,
+      "selesai": 176.71,
+      "teks": "Misalnya isi 99, muncul pesan Stok tidak boleh minus."
+    },
+    {
+      "mulai": 177.36,
+      "selesai": 180.79,
+      "teks": "Tambah dan Kurangi hanya mengubah jumlah barang."
+    },
+    {
+      "mulai": 181.14,
+      "selesai": 185.29,
+      "teks": "Uang yang keluar untuk membeli barang tidak ikut tercatat."
+    },
+    {
+      "mulai": 185.64,
+      "selesai": 190.35,
+      "teks": "Jadi kalau barangnya baru dibeli, klik ikon keranjang di barisnya."
+    },
+    {
+      "mulai": 190.7,
+      "selesai": 195.13,
+      "teks": "Anda masuk ke Pembelian Stok, dan uang keluarnya ikut dicatat.",
+      "sorot": "Pembelian Stok"
+    },
+    {
+      "mulai": 195.48,
+      "selesai": 199.19,
+      "teks": "Barang dipakai untuk endorse, giveaway, atau sampel?"
+    },
+    {
+      "mulai": 199.54,
+      "selesai": 203.26,
+      "teks": "Catat lewat Barang Keluar di menu Biaya Operasional.",
+      "sorot": "Barang Keluar"
+    },
+    {
+      "mulai": 203.61,
+      "selesai": 207.32,
+      "teks": "Stoknya berkurang, dan modalnya masuk ke biaya toko."
+    },
+    {
+      "mulai": 207.67,
+      "selesai": 212.81,
+      "teks": "Kalau barang laku, stoknya berkurang sendiri. Tidak perlu diubah manual."
+    },
+    {
+      "mulai": 213.46,
+      "selesai": 218.04,
+      "teks": "Stok berubah, tapi Anda lupa sebabnya? Klik Kartu di baris Navy.",
+      "sorot": "Kartu"
+    },
+    {
+      "mulai": 218.39,
+      "selesai": 221.03,
+      "teks": "Catatan yang paling baru ada di atas."
+    },
+    {
+      "mulai": 221.38,
+      "selesai": 226.02,
+      "teks": "Angka plus berarti barang masuk, dan minus berarti barang keluar."
+    },
+    {
+      "mulai": 226.37,
+      "selesai": 230.01,
+      "teks": "Saldo menunjukkan stok bebas sesudah perubahan itu."
+    },
+    {
+      "mulai": 230.36,
+      "selesai": 235.65,
+      "teks": "Penjualan berarti barang dipesan pelanggan. Ada nama dan nomor pesanannya.",
+      "sorot": "Penjualan"
+    },
+    {
+      "mulai": 236.0,
+      "selesai": 239.86,
+      "teks": "Saldo Awal adalah stok waktu produknya pertama dibuat.",
+      "sorot": "Saldo Awal"
+    },
+    {
+      "mulai": 240.21,
+      "selesai": 243.92,
+      "teks": "Edit Manual berasal dari tombol Tambah atau Kurangi.",
+      "sorot": "Edit Manual"
+    },
+    {
+      "mulai": 244.27,
+      "selesai": 247.91,
+      "teks": "Pembelian berarti barang masuk dari Pembelian Stok.",
+      "sorot": "Pembelian"
+    },
+    {
+      "mulai": 248.26,
+      "selesai": 253.41,
+      "teks": "Retur/Batal berarti barang kembali karena retur atau pesanan dibatalkan.",
+      "sorot": "Retur/Batal"
+    },
+    {
+      "mulai": 253.76,
+      "selesai": 257.83,
+      "teks": "Stok Opname berarti angkanya dibetulkan sesudah dihitung.",
+      "sorot": "Stok Opname"
+    },
+    {
+      "mulai": 258.18,
+      "selesai": 261.68,
+      "teks": "Penyesuaian muncul kalau hasil opname dibatalkan.",
+      "sorot": "Penyesuaian"
+    },
+    {
+      "mulai": 262.03,
+      "selesai": 266.67,
+      "teks": "Barang Keluar berarti barang dipakai toko, misalnya untuk sampel."
+    },
+    {
+      "mulai": 267.02,
+      "selesai": 271.59,
+      "teks": "Keep Pembeli Umum berarti dipesan pembeli yang belum punya akun.",
+      "sorot": "Keep Pembeli Umum"
+    },
+    {
+      "mulai": 271.94,
+      "selesai": 276.37,
+      "teks": "Masuk dari Sisa PO berarti kelebihan barang PO jadi stok toko.",
+      "sorot": "Masuk dari Sisa PO"
+    },
+    {
+      "mulai": 276.72,
+      "selesai": 281.22,
+      "teks": "Pindah ke PO berarti stoknya dipakai untuk memenuhi pesanan PO.",
+      "sorot": "Pindah ke PO"
+    },
+    {
+      "mulai": 281.57,
+      "selesai": 285.5,
+      "teks": "Retur Produksi berarti barang dikembalikan ke supplier.",
+      "sorot": "Retur Produksi"
+    },
+    {
+      "mulai": 285.85,
+      "selesai": 289.99,
+      "teks": "Kalau diawali Batal atau Lepas, barangnya kembali ke stok."
+    },
+    {
+      "mulai": 290.34,
+      "selesai": 294.56,
+      "teks": "Kalau ada angka yang janggal, mulai periksa dari kartu ini."
+    },
+    {
+      "mulai": 295.21,
+      "selesai": 298.49,
+      "teks": "Sekarang bagian pentingnya, yaitu Stok Opname."
+    },
+    {
+      "mulai": 298.84,
+      "selesai": 301.63,
+      "teks": "Hitung semua barang yang ada di gudang."
+    },
+    {
+      "mulai": 301.98,
+      "selesai": 306.19,
+      "teks": "Barang yang sudah dipesan tapi belum dikirim ikut dihitung."
+    },
+    {
+      "mulai": 306.54,
+      "selesai": 311.54,
+      "teks": "Contohnya 3 pcs Navy milik Wulan. Selama masih di gudang, hitung juga."
+    },
+    {
+      "mulai": 311.89,
+      "selesai": 315.25,
+      "teks": "Barang yang sudah dikirim jangan dihitung lagi."
+    },
+    {
+      "mulai": 315.6,
+      "selesai": 319.74,
+      "teks": "Pilih waktu sepi, supaya stok tidak berubah saat dihitung."
+    },
+    {
+      "mulai": 320.09,
+      "selesai": 324.31,
+      "teks": "Barang PO tidak ikut, karena opname ini khusus Ready Stock."
+    },
+    {
+      "mulai": 324.96,
+      "selesai": 329.17,
+      "teks": "Cara pertama cocok kalau barang yang dihitung cuma sedikit."
+    },
+    {
+      "mulai": 329.52,
+      "selesai": 332.45,
+      "teks": "Di halaman Stok, klik tombol Stok Opname."
+    },
+    {
+      "mulai": 332.8,
+      "selesai": 336.16,
+      "teks": "Tiap varian sekarang punya kolom Fisik (total).",
+      "sorot": "Fisik (total)"
+    },
+    {
+      "mulai": 336.51,
+      "selesai": 340.58,
+      "teks": "Mocca dihitung ada 12. Isi 12, dan muncul tulisan sesuai."
+    },
+    {
+      "mulai": 340.93,
+      "selesai": 344.43,
+      "teks": "Navy menurut sistem 10: bebas 7, sudah dipesan 3."
+    },
+    {
+      "mulai": 344.78,
+      "selesai": 348.71,
+      "teks": "Setelah dihitung cuma ada 9. Isi 9, selisihnya minus 1."
+    },
+    {
+      "mulai": 349.06,
+      "selesai": 353.77,
+      "teks": "Jangan isi 6. Kelolify sendiri yang mengurangi barang milik Wulan."
+    },
+    {
+      "mulai": 354.12,
+      "selesai": 358.76,
+      "teks": "Black belum dihitung? Biarkan kosong, stoknya tidak akan berubah."
+    },
+    {
+      "mulai": 359.11,
+      "selesai": 363.47,
+      "teks": "Tulis Catatan opname kalau perlu, misalnya: hitung rak depan."
+    },
+    {
+      "mulai": 363.82,
+      "selesai": 366.68,
+      "teks": "Klik Terapkan Opname, lalu Ya, Terapkan.",
+      "sorot": "Terapkan Opname"
+    },
+    {
+      "mulai": 367.03,
+      "selesai": 370.81,
+      "teks": "Navy sekarang 6 pcs bebas, dan pesanan Wulan tetap 3."
+    },
+    {
+      "mulai": 371.16,
+      "selesai": 374.95,
+      "teks": "Belum yakin? Klik Batal Opname sebelum menerapkannya.",
+      "sorot": "Batal Opname"
+    },
+    {
+      "mulai": 375.3,
+      "selesai": 379.51,
+      "teks": "Sesudah diterapkan, cara ini tidak punya tombol pembatalan."
+    },
+    {
+      "mulai": 379.86,
+      "selesai": 384.08,
+      "teks": "Kalau salah isi, hitung lagi dan masukkan angka yang benar."
+    },
+    {
+      "mulai": 384.73,
+      "selesai": 388.51,
+      "teks": "Barangnya ratusan? Mengetik satu per satu pasti lama."
+    },
+    {
+      "mulai": 388.86,
+      "selesai": 391.51,
+      "teks": "Cara kedua: pindai label tiap barang."
+    },
+    {
+      "mulai": 391.86,
+      "selesai": 395.5,
+      "teks": "Syaratnya, barang sudah ditempeli label berisi SKU."
+    },
+    {
+      "mulai": 395.85,
+      "selesai": 400.71,
+      "teks": "Labelnya dibuat dari menu Cetak Barcode, kita bahas di episode lain.",
+      "sorot": "Cetak Barcode"
+    },
+    {
+      "mulai": 401.06,
+      "selesai": 403.41,
+      "teks": "Klik menu Akun, lalu Stok Opname."
+    },
+    {
+      "mulai": 403.76,
+      "selesai": 407.26,
+      "teks": "Klik Scan Stok Opname, lalu Mulai Sesi Scan Baru.",
+      "sorot": "Scan Stok Opname"
+    },
+    {
+      "mulai": 407.61,
+      "selesai": 410.19,
+      "teks": "Isi Nama sesi, misalnya: Rak Khimar.",
+      "sorot": "Nama sesi"
+    },
+    {
+      "mulai": 410.54,
+      "selesai": 414.04,
+      "teks": "Cakupan menentukan barang mana yang mau dihitung.",
+      "sorot": "Cakupan"
+    },
+    {
+      "mulai": 414.39,
+      "selesai": 418.67,
+      "teks": "Bisa Seluruh toko, Per merek, Per kategori, atau Per produk."
+    },
+    {
+      "mulai": 419.02,
+      "selesai": 423.74,
+      "teks": "Sekarang pilih Per produk, cari Khimar Hanum, lalu klik produknya."
+    },
+    {
+      "mulai": 424.09,
+      "selesai": 428.37,
+      "teks": "Punya gudang cabang? Pilih juga gudang yang sedang dihitung."
+    },
+    {
+      "mulai": 428.72,
+      "selesai": 430.62,
+      "teks": "Klik Mulai Scan.",
+      "sorot": "Mulai Scan"
+    },
+    {
+      "mulai": 431.27,
+      "selesai": 433.56,
+      "teks": "Satu kali pindai dihitung 1 pcs."
+    },
+    {
+      "mulai": 433.91,
+      "selesai": 436.98,
+      "teks": "Jadi 12 pcs Mocca berarti dipindai 12 kali."
+    },
+    {
+      "mulai": 437.33,
+      "selesai": 441.69,
+      "teks": "Pakai alat scanner, atau klik Kamera untuk memakai kamera HP.",
+      "sorot": "Kamera"
+    },
+    {
+      "mulai": 442.04,
+      "selesai": 445.46,
+      "teks": "Labelnya rusak? Ketik SKU-nya, lalu tekan Enter."
+    },
+    {
+      "mulai": 445.81,
+      "selesai": 450.17,
+      "teks": "Kepindai dua kali? Klik Undo untuk membatalkan yang terakhir.",
+      "sorot": "Undo"
+    },
+    {
+      "mulai": 450.52,
+      "selesai": 452.42,
+      "teks": "Navy selesai: 9 pcs."
+    },
+    {
+      "mulai": 452.77,
+      "selesai": 457.41,
+      "teks": "Bunyi menandai setiap pindaian. Klik kalau mau diganti ke Senyap.",
+      "sorot": "Bunyi"
+    },
+    {
+      "mulai": 457.76,
+      "selesai": 461.55,
+      "teks": "Mau dibantu karyawan? Buka sesi yang sama di HP lain."
+    },
+    {
+      "mulai": 461.9,
+      "selesai": 465.83,
+      "teks": "Klik Gabung & Scan. Hitungan semua HP akan dijumlahkan.",
+      "sorot": "Gabung & Scan"
+    },
+    {
+      "mulai": 466.18,
+      "selesai": 470.89,
+      "teks": "Bagi raknya dulu, supaya barang yang sama tidak dihitung dua kali."
+    },
+    {
+      "mulai": 471.24,
+      "selesai": 475.89,
+      "teks": "Internet putus? Jangan tutup halamannya sampai muncul Tersinkron.",
+      "sorot": "Tersinkron"
+    },
+    {
+      "mulai": 476.54,
+      "selesai": 479.68,
+      "teks": "Sudah selesai? Klik Selesai & Lihat Laporan.",
+      "sorot": "Selesai & Lihat Laporan"
+    },
+    {
+      "mulai": 480.03,
+      "selesai": 483.03,
+      "teks": "Sampai di sini, stok di web belum berubah."
+    },
+    {
+      "mulai": 483.38,
+      "selesai": 487.88,
+      "teks": "Terhitung berisi barang yang sudah dipindai beserta selisihnya.",
+      "sorot": "Terhitung"
+    },
+    {
+      "mulai": 488.23,
+      "selesai": 492.44,
+      "teks": "Belum discan berisi barang yang belum dipindai sama sekali.",
+      "sorot": "Belum discan"
+    },
+    {
+      "mulai": 492.79,
+      "selesai": 496.94,
+      "teks": "Belum terpetakan berisi label yang SKU-nya tidak dikenali.",
+      "sorot": "Belum terpetakan"
+    },
+    {
+      "mulai": 497.29,
+      "selesai": 501.29,
+      "teks": "Lihat, Black masih ada di Belum discan. Raknya terlewat."
+    },
+    {
+      "mulai": 501.64,
+      "selesai": 505.92,
+      "teks": "Jangan buru-buru dicentang, karena stoknya akan dijadikan 0."
+    },
+    {
+      "mulai": 506.27,
+      "selesai": 509.77,
+      "teks": "Centang hanya kalau barangnya memang sudah habis."
+    },
+    {
+      "mulai": 510.12,
+      "selesai": 513.12,
+      "teks": "Klik Lanjut Scan, lalu pindai semua Black.",
+      "sorot": "Lanjut Scan"
+    },
+    {
+      "mulai": 513.47,
+      "selesai": 517.33,
+      "teks": "Hasilnya 8 pcs, padahal di sistem 9. Berarti kurang 1."
+    },
+    {
+      "mulai": 517.68,
+      "selesai": 521.18,
+      "teks": "Buka laporannya lagi. Mocca dan Navy sudah cocok."
+    },
+    {
+      "mulai": 521.53,
+      "selesai": 525.74,
+      "teks": "Kalau masih ada SKU asing, periksa labelnya sebelum lanjut."
+    },
+    {
+      "mulai": 526.09,
+      "selesai": 528.45,
+      "teks": "Klik Terapkan, lalu Ya, terapkan."
+    },
+    {
+      "mulai": 528.8,
+      "selesai": 531.51,
+      "teks": "Stok Black sekarang 8, sesuai isi rak."
+    },
+    {
+      "mulai": 532.16,
+      "selesai": 536.88,
+      "teks": "Cara ketiga cocok kalau hitungannya dicatat di kertas atau laptop."
+    },
+    {
+      "mulai": 537.23,
+      "selesai": 541.66,
+      "teks": "Kembali ke Stok Opname, lalu buka Import & Export Stok Opname.",
+      "sorot": "Import & Export Stok Opname"
+    },
+    {
+      "mulai": 542.01,
+      "selesai": 545.86,
+      "teks": "Klik Export Stok untuk mengunduh daftar stok sekarang.",
+      "sorot": "Export Stok"
+    },
+    {
+      "mulai": 546.21,
+      "selesai": 550.5,
+      "teks": "Buka filenya. Ada SKU, nama produk, varian, dan stok sistem."
+    },
+    {
+      "mulai": 550.85,
+      "selesai": 555.35,
+      "teks": "Isi kolom Stok Fisik saja dengan jumlah semua barang di gudang.",
+      "sorot": "Stok Fisik"
+    },
+    {
+      "mulai": 555.7,
+      "selesai": 560.34,
+      "teks": "Kolom SKU jangan diubah, karena dipakai untuk mencocokkan barang."
+    },
+    {
+      "mulai": 560.69,
+      "selesai": 563.48,
+      "teks": "Hapus baris barang yang tidak dihitung."
+    },
+    {
+      "mulai": 563.83,
+      "selesai": 567.47,
+      "teks": "Kalau barangnya habis, tulis 0. Jangan dikosongkan."
+    },
+    {
+      "mulai": 567.82,
+      "selesai": 571.75,
+      "teks": "Contohnya Mocca diisi 11, Navy 9, dan Black lupa diisi."
+    },
+    {
+      "mulai": 572.1,
+      "selesai": 576.1,
+      "teks": "Simpan filenya, lalu klik Pilih File Excel untuk Import."
+    },
+    {
+      "mulai": 576.45,
+      "selesai": 580.31,
+      "teks": "Hasil pemeriksaan muncul dulu, dan stok belum berubah."
+    },
+    {
+      "mulai": 580.66,
+      "selesai": 583.59,
+      "teks": "Mocca masuk Ubah, karena dari 12 jadi 11.",
+      "sorot": "Ubah"
+    },
+    {
+      "mulai": 583.94,
+      "selesai": 587.29,
+      "teks": "Navy masuk Lewati, karena jumlahnya sudah sama.",
+      "sorot": "Lewati"
+    },
+    {
+      "mulai": 587.64,
+      "selesai": 592.21,
+      "teks": "Black masuk Error, karena kolomnya kosong. Stoknya tidak diubah.",
+      "sorot": "Error"
+    },
+    {
+      "mulai": 592.56,
+      "selesai": 596.78,
+      "teks": "Betulkan dulu: isi Black dengan 8, lalu pilih filenya lagi."
+    },
+    {
+      "mulai": 597.13,
+      "selesai": 601.13,
+      "teks": "Kalau sudah benar, klik Terapkan. Mocca sekarang 11 pcs."
+    },
+    {
+      "mulai": 601.78,
+      "selesai": 605.71,
+      "teks": "Eh, 1 pcs Mocca tadi ada di etalase dan belum dihitung."
+    },
+    {
+      "mulai": 606.06,
+      "selesai": 610.2,
+      "teks": "Tidak perlu mengulang. Lihat riwayat di halaman yang sama."
+    },
+    {
+      "mulai": 610.55,
+      "selesai": 615.05,
+      "teks": "Label Import berarti lewat Excel, dan Scan Opname lewat pindai.",
+      "sorot": "Scan Opname"
+    },
+    {
+      "mulai": 615.4,
+      "selesai": 618.97,
+      "teks": "Export hanya mencatat unduhan. Stok tidak berubah.",
+      "sorot": "Export"
+    },
+    {
+      "mulai": 619.32,
+      "selesai": 622.75,
+      "teks": "Diterapkan berarti hasilnya sudah masuk ke stok.",
+      "sorot": "Diterapkan"
+    },
+    {
+      "mulai": 623.1,
+      "selesai": 625.96,
+      "teks": "Klik Batalkan Import, lalu Ya, Batalkan.",
+      "sorot": "Batalkan Import"
+    },
+    {
+      "mulai": 626.31,
+      "selesai": 630.59,
+      "teks": "Mocca kembali jadi 12, dan labelnya berubah jadi Dibatalkan.",
+      "sorot": "Dibatalkan"
+    },
+    {
+      "mulai": 630.94,
+      "selesai": 635.51,
+      "teks": "Hasil scan dibatalkan lewat Batalkan Opname di riwayat ini juga.",
+      "sorot": "Batalkan Opname"
+    },
+    {
+      "mulai": 635.86,
+      "selesai": 640.58,
+      "teks": "Kalau stoknya jadi minus karena sudah laku, pembatalannya ditolak."
+    },
+    {
+      "mulai": 641.23,
+      "selesai": 645.59,
+      "teks": "Berapa kerugian dari barang yang hilang? Lihat di laporannya."
+    },
+    {
+      "mulai": 645.94,
+      "selesai": 649.15,
+      "teks": "Buka Laporan, lalu pilih Laporan Stok Opname.",
+      "sorot": "Laporan Stok Opname"
+    },
+    {
+      "mulai": 649.5,
+      "selesai": 653.36,
+      "teks": "Selisih Kurang adalah barang yang hilang dari catatan.",
+      "sorot": "Selisih Kurang"
+    },
+    {
+      "mulai": 653.71,
+      "selesai": 657.85,
+      "teks": "Selisih Lebih adalah barang yang ada, tapi belum tercatat.",
+      "sorot": "Selisih Lebih"
+    },
+    {
+      "mulai": 658.2,
+      "selesai": 662.56,
+      "teks": "Nilainya dihitung dari modal barang, lalu masuk ke Laba Rugi."
+    },
+    {
+      "mulai": 662.91,
+      "selesai": 666.98,
+      "teks": "Klik salah satu opname untuk melihat selisih tiap varian."
+    },
+    {
+      "mulai": 667.33,
+      "selesai": 672.33,
+      "teks": "Kalau barang yang sama sering kurang, cek cara simpan dan packing-nya."
+    },
+    {
+      "mulai": 672.98,
+      "selesai": 675.76,
+      "teks": "Jadi, cara mana yang sebaiknya dipakai?"
+    },
+    {
+      "mulai": 676.11,
+      "selesai": 680.4,
+      "teks": "Barang sedikit atau belum punya SKU, hitung di halaman Stok."
+    },
+    {
+      "mulai": 680.75,
+      "selesai": 683.96,
+      "teks": "Barang banyak dan sudah berlabel, pakai scan."
+    },
+    {
+      "mulai": 684.31,
+      "selesai": 687.74,
+      "teks": "Hitungannya sudah dicatat, masukkan lewat Excel."
+    },
+    {
+      "mulai": 688.09,
+      "selesai": 693.02,
+      "teks": "Hitung barang laris seminggu sekali, dan semua barang sebulan sekali."
+    },
+    {
+      "mulai": 693.37,
+      "selesai": 697.01,
+      "teks": "Mulai dari satu rak dulu hari ini. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Bebas bisa dijual, dipesan sudah ada pemiliknya",
+    "Barang baru dibeli? Pakai Pembelian Stok",
+    "Hitung semua barang yang masih di gudang",
+    "Periksa selisihnya, baru klik Terapkan",
+    "Salah import atau scan? Bisa dibatalkan"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Stok di web beda dengan isi rak? Ini cara mengatur stok dan mencocokkannya lewat tiga cara Stok Opname.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
