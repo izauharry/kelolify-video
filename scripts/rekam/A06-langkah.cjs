@@ -20,6 +20,7 @@ const xl = (R, nama, ...a) => R.page.evaluate(([n, a]) => window.__xl[n](...a), 
 const sel = (a) => ({ css: `#lembar td[data-s=${a}]` });
 /** Stok hasil hitungan gudang yang diketik di Excel: [baris lembar (0 = judul), angka]. */
 const GUDANG = [[1, '12'], [2, '8'], [8, '9'], [14, '5']];
+const ZAHIRA = '2ef1d86c-7385-43e3-81ae-c9c4876b4e11'; // produk hasil s12b di toko contoh
 const EXCEL = 'Excel', ADMIN = 'contoh.kelolify.com/admin';
 /** Kotak tabel (70% tinggi layar) terlihat utuh sampai baris paling bawahnya. */
 const seluruhTabel = async (R) => { await R.page.evaluate(() => { const e = document.querySelector('main table').parentElement; e.scrollTop = 0; scrollTo(0, scrollY + e.getBoundingClientRect().bottom - 628); }); await R.jeda(300); };
@@ -315,15 +316,15 @@ const L = module.exports = {
     await R.sorot([sel('A2'), sel('B21')], { k: 91, w: 'warna,', w2: -0.05, nama: 'nama warna dan ukuran', tepi: 1 });
     await R.diam({ k: 92, w: 0.1, label: 'nama', ...T });
     await R.sorot([sel('A2'), sel('B21')], { k: 92, w: 'dipakai', w2: -0.05, nama: 'nama pencocok', tepi: 1 });
-    await R.seret(sel(`${akhir}21`), sel('A1'), { k: 93, w: 'blok', lama: 1.7, lurus: false, nama: 'blok tabel', tiap: (u) => xl(R, 'pilih', Math.round(20 * (1 - u)), Math.round((n - 1) * (1 - u)), 20, n - 1) });
-    await xl(R, 'pilih', 0, 0, 20, n - 1, true); await R.diam({ k: 94, w: 'C', label: 'disalin', ...T });
     fs.writeFileSync(path.join(process.env.REEL, 'tempel.json'), JSON.stringify(await page.evaluate(() => window.__xl.d)));
   },
   // 9. Tempel dari Excel.
   s09: async (R) => {
     const { page } = R, D = JSON.parse(fs.readFileSync(path.join(process.env.REEL, 'tempel.json'), 'utf8')), n = D[0].length, akhir = 'ABCDEFGHIJ'[n - 1], tsv = D.map((b) => b.join('\t')).join('\n');
     const te = { css: 'main button', t: 'Tempel dari Excel' }, ko = aria('Tabel yang ditempel'), P = (re) => ({ css: '[role=dialog] p', t: re });
-    await siapXl(R); await sepi(R); await keTabel(R); await xl(R, 'buka', D); await xl(R, 'pilih', 0, 0, 20, n - 1, true); await R.segmen('09');
+    await siapXl(R); await sepi(R); await keTabel(R); await xl(R, 'buka', D); await xl(R, 'pilih', 14, n - 1); await R.segmen('09');
+    await R.seret(sel(`${akhir}21`), sel('A1'), { k: 93, w: 'blok', lama: 1.7, lurus: false, nama: 'blok tabel', tiap: (u) => xl(R, 'pilih', Math.round(20 * (1 - u)), Math.round((n - 1) * (1 - u)), 20, n - 1) });
+    await xl(R, 'pilih', 0, 0, 20, n - 1, true); await R.diam({ k: 94, w: 'C', label: 'disalin', ...T });
     await xl(R, 'tutup'); await R.diam({ k: 95, w: 'Kembali', label: 'kembali', situs: ADMIN });
     await R.klik(te, { k: 95, w: 'Tempel', nama: 'Tempel dari Excel' });
     await R.klik(ko, { k: 96, w: 'kotaknya,', nama: 'kotak tempel' });
@@ -438,7 +439,8 @@ const L = module.exports = {
   // 12. Foto.
   s12: async (R) => {
     const { page } = R, ta = { t: /^Tambah Foto/, naik: 'tombol' }, f = (n) => ({ css: `[data-photo-index="${n}"]` });
-    await R.segmen('12'); let c;
+    await sepi(R); await keTabel(R); await R.segmen('12'); let c;
+    await R.gulir(0, 0, { k: 127, w: 0.1, ms: 700 });
     await R.klik(tab('Foto'), { k: 127, w: 'foto.', nama: 'Foto', muat: { t: /^Tambah Foto/ } });
     await R.klik(ta, { k: 127, w: 'tambah', nama: 'Tambah Foto', aksi: async (h) => { c = await pemilih(R, () => h.click()); await jendela(R, SEMUA); } });
     await R.klik({ css: '#berkas figure[data-n=empat-warna]' }, { k: 127, w: 'pilih', nama: 'foto empat warna' });
@@ -446,5 +448,106 @@ const L = module.exports = {
     await R.klik({ css: '#berkas .buka' }, { k: 127, w: 'laptop.', nama: 'Buka', muat: f(1), aksi: async () => { await tutupJendela(R); await c.setFiles(['empat-warna', 'black'].map(FOTO)); } });
     await R.sorot(f(0), { k: 128, w: 'pertama', w2: -0.05, nama: 'Cover', tepi: 3 });
     await R.foto('intip-12'); await R.teks(3000, 'main');
+  },
+  /** Buang foto produk yang sudah dipasang dan kembali ke tab Harga & Stok (untuk merekam langkah 1, 13, lalu 12). */
+  ulang12: async (R) => {
+    const { page } = R; await atas(R); await R.ketuk(tab('Foto'));
+    for (let i = 0; i < 10; i++) { const b = await page.$('[data-photo-index="0"] button[aria-label^="Hapus"]'); if (!b) break; await b.click(); await R.jeda(200); }
+    await R.teks(200, '[role=tabpanel]'); await R.ketuk(tab('Harga & Stok')); await keTabel(R);
+  },
+  // 1a. Pembuka: tabel yang sudah jadi (direkam sebelum Simpan).
+  s01: async (R) => {
+    const { page } = R, diskon = [aria('Diskon Reseller (%) Black / S'), aria('Diskon Agen (%) Navy / S')];
+    await page.evaluate(() => { document.activeElement?.blur(); document.querySelector('main table').parentElement.scrollTop = 0; }); await sepi(R); await keTabel(R);
+    await R.segmen('01');
+    await R.sorot([harga('Black / S'), harga('Navy / S')], { k: 1, w: 'harganya', w2: -1.9, nama: 'kolom harga', tepi: 1 });
+    await R.sorot(diskon, { k: 1, w: 'Diskonnya', w2: -0.05, nama: 'kolom diskon', tepi: 1 });
+    await R.gulir(stok('Mocca / XXL'), 600, { k: 2, w: 'satu', ms: 1600 });
+    await R.gulir(stok('Black / S'), 430, { k: 3, w: 0.0, ms: 700 });
+    await R.sorot({ t: 'Tambah Produk (v2)' }, { k: 3, w: 'tambah', w2: -0.05, nama: 'Tambah Produk (v2)', tepi: 5 });
+    await R.sorot([jual('Black / S'), stok('Navy / S')], { k: 4, w: 'tabel', w2: 'jadi', nama: 'tabel', tepi: 1 });
+    await R.sorot([{ css: 'main button', t: 'Black' }, { css: 'main button', t: 'Mocca' }], { k: 5, w: 'empat', w2: 'dengan', nama: 'empat warna', tepi: 3 });
+    await R.sorot([{ css: 'main button', t: 'S' }, { css: 'main button', t: 'XXL' }], { k: 5, w: 'lima', w2: -0.05, nama: 'lima ukuran', tepi: 3 });
+    await R.sorot({ t: '20 kombinasi' }, { k: 6, w: '20', w2: 'dan', nama: '20 varian', tepi: 5 });
+    await R.sorot([harga('Black / S'), harga('Black / XXL')], { k: 6, w: 'harganya', w2: -0.05, nama: 'harga tiap ukuran', tepi: 1 });
+  },
+  // 13. Ringkasan empat cara (direkam sebelum Simpan).
+  s13: async (R) => {
+    const { page } = R, B = (t) => ({ css: 'main button', t }), peg = aria('Tarik untuk mengisi ke bawah');
+    await page.evaluate(() => { document.activeElement?.blur(); document.querySelector('main table').parentElement.scrollTop = 0; }); await sepi(R); await keTabel(R);
+    await R.segmen('13');
+    await R.sorot([jual('Black / S'), stok('Navy / S')], { k: 138, w: 'empat', w2: -0.05, nama: 'tabel', tepi: 1 });
+    await R.klik(B('Isi otomatis'), { k: 139, w: 'otomatis', nama: 'Isi otomatis' });
+    await R.sorot({ css: '[role=dialog] section' }, { k: 139, w: 'punya', w2: -0.05, nama: 'tambahan per ukuran', tepi: 3 });
+    await R.ketuk({ css: '[role=dialog] button', t: 'Selesai' }); await sepi(R); await keTabel(R); await R.diam({ k: 140, w: 0.0, label: 'tabel', ...T });
+    await R.sorot([B('Black'), B('Mocca'), B('S'), B('XXL')], { k: 140, w: 'kalau', w2: 'diisi', nama: 'filter', tepi: 3 });
+    await R.klik(B('XXL'), { k: 140, w: 'ukuran', nama: 'XXL' });
+    await R.sorot([jual('Black / XXL'), stok('Mocca / XXL')], { k: 140, w: 'warna', w2: -0.05, nama: 'empat baris', tepi: 1 });
+    await R.ketuk(B('Hapus saringan')); await keTabel(R); await (await R.el(stok('Black / S'))).click(); await R.diam({ k: 141, w: 0.0, label: 'sel aktif', ...T });
+    await R.seret(peg, stok('Black / XXL'), { k: 141, w: 'Tarik', lama: 1.4, tahan: true, nama: 'tarik ke bawah' });
+    await page.keyboard.press('Escape'); await page.mouse.up(); await page.evaluate(() => document.activeElement?.blur()); await R.jeda(200);
+    await R.diam({ k: 142, w: 0.0, label: 'tabel', ...T });
+    await R.klik(B('Tempel dari Excel'), { k: 142, w: 'Excel', nama: 'Tempel dari Excel' });
+    await R.sorot(aria('Tabel yang ditempel'), { k: 142, w: 'datanya', w2: -0.05, nama: 'kotak tempel', tepi: 3 });
+    await R.ketuk({ css: '[role=dialog] button', t: 'Batal' }); await R.diam({ k: 143, w: 0.0, label: 'tabel', ...T });
+    await R.sorot({ css: 'button', t: 'Simpan' }, { k: 143, w: 'satu', w2: 'dulu,', nama: 'Simpan', tepi: 3 });
+    console.log(await page.evaluate(() => [...document.querySelectorAll('[aria-label^="Stok (pcs)"]')].map((e) => e.value).join(',')));
+  },
+  // 12b. (*) Simpan produk: hanya sekali. Potret selama mengunggah diambil berurutan, unggahannya diperlambat supaya sempat terpotret.
+  s12b: async (R) => {
+    const { page } = R, map = path.join(process.env.REEL, '12'), sp = { css: 'button', t: 'Simpan' };
+    if (fs.existsSync(path.join(map, 'simpan.json'))) throw new Error('sudah pernah disimpan');
+    await R.segmen('12', true);
+    await page.route('**/storage/v1/object/**', async (r) => { if (r.request().method() !== 'GET') await new Promise((ok) => setTimeout(ok, 700)); await r.continue(); });
+    const b = await R.kotak(sp), pot = []; await (await R.el(sp)).click(); fs.writeFileSync(path.join(map, 'simpan.json'), '{}');
+    for (let i = 1; i < 70; i++) {
+      const t = await page.evaluate(() => document.body.innerText), f = `simpan-${String(i).padStart(2, '0')}.png`;
+      if (/Produk tersimpan/.test(t)) break;
+      fs.writeFileSync(path.join(map, f), await page.screenshot({ type: 'png', caret: 'hide' })); pot.push(f); await R.jeda(250);
+    }
+    await page.unroute('**/storage/v1/object/**');
+    fs.writeFileSync(path.join(map, 'simpan.json'), JSON.stringify({ kotak: b, pot }));
+    R.tambah({ jenis: 'klik', k: 129, w: 'simpan', label: 'Simpan', kotak: b, gambar: pot[0] });
+    await R.diam({ k: 130, w: 'muncul', label: 'tersimpan', ...T });
+    console.log(R.dialog, page.url(), pot.length); await R.teks(3000, 'main');
+  },
+  // 12c. Potret unggahan, halaman toko, lalu Edit → Buka Form Tabel (v2). Tidak ada yang disimpan.
+  s12c: async (R) => {
+    const { page } = R, ops = (t) => ({ css: 'button', t }), hg = { t: /^Rp (185|205)\.000$/ }, TOKO = 'contoh.kelolify.com';
+    await R.segmen('12', true); R.potong(10); const { pot } = JSON.parse(fs.readFileSync(path.join(process.env.REEL, '12/simpan.json'), 'utf8'));
+    for (const [n, k, w] of [[5, 129, 1.15], [11, 129, 1.6], [16, 129, 2.05], [20, 129, 2.5], [25, 129, 2.95], [33, 129, 3.4], [41, 130, 0.0]]) R.tambah({ jenis: 'diam', k, w, label: `unggah ${n}`, ...T, gambar: pot[n - 1] });
+    R.tambah({ jenis: 'diam', k: 130, w: 'muncul', label: 'tersimpan', ...T, gambar: '010.png' });
+    await R.buka(`/admin/products/${ZAHIRA}/edit-v2`);
+    R.tambah({ jenis: 'sorot', k: 130, w: '"Produk', w2: -0.05, label: 'Produk tersimpan', kotak: { x: 272, y: 113, w: 832, h: 36 } });
+    await R.buka('/product/gamis-zahira'); await R.el('Gamis Zahira'); await R.jeda(3500); await R.diam({ k: 131, w: 0.65, label: 'halaman toko', situs: TOKO });
+    await R.sorot({ t: 'Gamis Zahira' }, { k: 131, w: 'gamis', w2: -0.05, nama: 'Gamis Zahira', tepi: 5 });
+    await R.klik(ops('S'), { k: 132, w: 'S,', nama: 'S' }); await R.sorot(hg, { k: 132, w: 'harganya', w2: -0.05, nama: 'harga S', tepi: 5 });
+    await R.klik(ops('XXL'), { k: 133, w: 'XXL,', nama: 'XXL' }); await R.sorot(hg, { k: 133, w: 'harganya', w2: -0.05, nama: 'harga XXL', tepi: 5 });
+    await R.sorot({ t: /^Stok tersedia/ }, { k: 134, w: 'Stoknya', w2: -0.05, nama: 'stok', tepi: 5 });
+    await R.buka('/admin/products'); await R.ketuk({ css: 'main button', t: /^Ready Stock/ });
+    const kt = { t: 'Gamis Zahira', naik: 'kartu', lebar: 500 }, ed = { css: `a[href="/admin/products/${ZAHIRA}/edit"]` };
+    await (await R.el(ed)).evaluate((e) => scrollTo(0, scrollY + e.getBoundingClientRect().top - 470)); await R.diam({ k: 135, w: 0.05, label: 'daftar produk', situs: ADMIN });
+    await R.sorot(kt, { k: 135, w: 'bisa', w2: -0.05, nama: 'Gamis Zahira', tepi: 1 });
+    await R.klik(ed, { k: 136, w: 'edit', nama: 'Edit', muat: 'Buka Form Tabel (v2)' });
+    const bt = { t: 'Buka Form Tabel (v2)', naik: 'tombol' };
+    await R.tiruDialog('Buka Form Tabel (v2)', 'Perubahan yang belum disimpan di halaman ini TIDAK ikut pindah. Buka form v2 — tabel Harga & Stok?');
+    await R.klik(bt, { k: 136, w: 'form', nama: 'Buka Form Tabel (v2)', muat: { css: '#tiruan p' } });
+    await R.sorot({ css: '#tiruan p' }, { k: 137, w: 'Simpan', w2: 'form,', nama: 'peringatan pindah form', tepi: 4 });
+    await R.klik({ css: '#tiruan button', t: 'Oke' }, { k: 137, w: 'supaya', nama: 'Oke', muat: { t: 'Edit Produk (v2)' } });
+    await R.foto('intip-12');
+  },
+  // 1b. Halaman toko, lalu Dashboard → Produk → Tambah Produk v2.
+  s01b: async (R) => {
+    const { page } = R, v2 = { css: 'main a', t: /^Tambah Produk v2/ }, menu = { css: 'aside a, nav a', t: 'Produk' };
+    await R.segmen('01', true); R.potong(12); const x = R.butir()[0]; x.situs = ADMIN;
+    await R.buka('/product/gamis-zahira'); await R.el('Gamis Zahira'); await R.jeda(3500); await R.diam({ k: 7, w: 'sampai', label: 'halaman toko', situs: 'contoh.kelolify.com' });
+    await R.sorot([{ t: 'Gamis Zahira' }, { t: /^Rp 185\.000$/ }], { k: 7, w: 'produknya', w2: -0.05, nama: 'produk jadi', tepi: 5 });
+    await R.buka('/admin'); await R.diam({ k: 8, w: 0.6, label: 'Dashboard', situs: ADMIN });
+    await R.klik(menu, { k: 9, w: 'produk', nama: 'Produk', muat: v2 });
+    await R.klik(v2, { k: 10, w: 'Versi', nama: 'Tambah Produk v2', muat: tab('General') });
+    await R.sorot([tab('General'), tab('Foto')], { k: 11, w: 'empat', w2: 'dari', nama: 'empat tab', tepi: -1 });
+    await R.sorot(tab('General'), { k: 11, w: 'General', w2: 'sampai', nama: 'General', tepi: -1 });
+    await R.sorot(tab('Foto'), { k: 11, w: 'Foto.', w2: -0.01, nama: 'Foto', tepi: -1 });
+    await R.sorot(tab('Harga & Stok'), { k: 12, w: 'satu', w2: -0.05, nama: 'Harga & Stok', tepi: -1 });
   },
 };

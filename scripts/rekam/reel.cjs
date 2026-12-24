@@ -73,7 +73,7 @@ async function alat(page, akar) {
      * menampilkan tiruan itu; "Oke" menutupnya lalu menjalankan tombol aslinya dengan jawaban OK.
      */
     tiruDialog: async (t, teks) => page.evaluate(([t, teks, host]) => {
-      const b = [...document.querySelectorAll('button')].filter((e) => e.innerText.trim() === t && e.getClientRects().length).at(-1);
+      const b = [...document.querySelectorAll('button,a')].filter((e) => e.innerText.trim() === t && e.getClientRects().length).at(-1);
       const cegat = (ev) => {
         ev.preventDefault(); ev.stopImmediatePropagation();
         const d = document.createElement('div'); d.id = 'tiruan';
@@ -99,6 +99,7 @@ async function alat(page, akar) {
       tambah({ jenis: 'awal', gambar: tulisGambar(await tenang()) });
     },
     /** Buang butir mulai nomor `no` (bagian itu dipotret ulang). */
+    butir: () => butir,
     potong: (no) => { butir = butir.filter((b) => b.no < no); simpan(); },
     /** Layar berganti tanpa klik yang terlihat (mis. pindah halaman di luar kamera, atau pesan yang hilang sendiri). */
     diam: async (o = {}) => tambah({ jenis: 'diam', ...o, gambar: tulisGambar(await tenang()) }),

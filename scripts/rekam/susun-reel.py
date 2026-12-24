@@ -252,7 +252,7 @@ def main():
     if A.cek: return
     # Nama situs di bilah alamat: butir bertanda `situs` (halaman toko, lembar Excel); berlaku sampai butir bertanda berikutnya.
     situs = [{'t': 0 if i == 0 else round(x['t'], 3), 'nama': x['situs']} for i, x in enumerate(x for b in J for x in b if x.get('situs'))]
-    data = {'lebar': LCSS, 'tinggi': TCSS, **({'bingkai': 'laptop', 'penunjuk': 'kursor', 'situs': situs} if LAPTOP else {}), 'durasi': akhir, 'langkah': N['langkah'], 'potongan': [{'mulai': s[2], 'selesai': s[3]} for s in S], 'ketukan': ketukan}
+    data = {'lebar': LCSS, 'tinggi': TCSS, **({'bingkai': 'laptop', 'penunjuk': 'kursor', 'situs': situs} if LAPTOP else {}), **({'tampilan': N['tataLayar']} if 'tataLayar' in N else {}), 'durasi': akhir, 'langkah': N['langkah'], 'potongan': [{'mulai': s[2], 'selesai': s[3]} for s in S], 'ketukan': ketukan}
     json.dump(data, open(f'{A.keluar}/{A.id}.json', 'w'), ensure_ascii=False, indent=1)
     if A.data: return
     ada = [f'{A.kerja}/{n:02d}.mp4' for n in range(1, len(S) + 1)]

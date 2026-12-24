@@ -12,6 +12,15 @@
   "sorotJudul": "seperti Excel",
   "ilustrasi": null,
   "rekaman": "rekaman/A06-buat-produk-tabel-laptop",
+  "tataLayar": {
+    "tegak": {
+      "atas": 500,
+      "zoomDasar": 1.9
+    },
+    "mendatar": {
+      "zoomDasar": 1.5
+    }
+  },
   "potong": {
     "mulai": 0,
     "selesai": 580.95
@@ -34,7 +43,7 @@
     },
     {
       "nomor": 4,
-      "judul": "Harga & Stok: centang yang berbeda",
+      "judul": "Centang angka yang berbeda",
       "mulai": 105.01
     },
     {
