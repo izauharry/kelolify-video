@@ -130,8 +130,16 @@ if (id >= "12") {
   }
 }
 
-// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): muat ±34 huruf.
-if (id >= "13") for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
+// 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): lebar hurufnya diukur, bukan jumlahnya (A05 dan A11, 24 Des 2026:
+// "Tagihan Tanpa ACC dan Mode Tagihan" 34 huruf tetapi terpotong). 17,53 em masih muat, 18,31 em terpotong. Tanpa Python + Pillow
+// lebarnya ditaksir dari jenis hurufnya.
+if (id >= "13") {
+  const taksir = (s) => [...s].reduce((n, c) => n + (/[ iljtfr.,:'I]/.test(c) ? 0.5 : /[mwMW]/.test(c) ? 1.4 : 1), 0);
+  const ukur = "import sys,json;from PIL import ImageFont;f=ImageFont.truetype('public/font/PlusJakartaSans-variable.ttf',100);f.set_variation_by_axes([800]);print(json.dumps([f.getlength(x)/100 for x in json.loads(sys.argv[1])]))";
+  let lebar = null;
+  try { lebar = JSON.parse(execFileSync(process.platform === "win32" ? "python" : "python3", ["-c", ukur, JSON.stringify(nas.langkah.map((l) => l.judul))], { stdio: ["ignore", "pipe", "ignore"] }).toString()); } catch { /* ditaksir */ }
+  nas.langkah.forEach((l, i) => { if (lebar ? lebar[i] > 17.6 : taksir(l.judul) > 28 || l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar${lebar ? ` (${lebar[i].toFixed(1)} em, maks 17,6)` : ""}, terpotong jadi "…" di bar langkah`); });
+}
 
 // 2d. Episode beranalogi (A03, pemilik 24 Des 2026: "Layar kelolify ya tunjukkan juga caranya"; SOP 7c): tiap langkah = analogi dulu, lalu
 // layar yang menyebut apa yang diklik. Langkah terakhir (ringkasan) boleh analogi saja.
@@ -261,8 +269,9 @@ const zoomKetukan = new Map();
     for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) {
       // "Gagal (0)" = nama status di papan PreOrder (chip dan tombolnya), bukan pesan error.
       // "1 baris tidak ditemukan: Moka / S" = isi pratinjau tempel yang memang diterangkan narasi (A06).
+      // "Gagal Produksi", "Batalkan Gagal", dan badge GAGAL di Detail Produksi = fitur barang gagal diproduksi (A07), bukan pesan error.
       // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
-      const m = isi.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").match(POLA);
+      const m = isi.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|(batalkan|tandai) gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }
