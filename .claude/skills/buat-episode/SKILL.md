@@ -296,6 +296,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   langkah di `scripts/rekam/<kode>-langkah.cjs`, lalu `susun-reel.py` menatanya ke waktu kata di suara jadi. Klik dan sorot disebut dengan kata yang
   diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
   Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
+- **Jumlah bingkai hasil gabungan harus sama** dengan yang dicetak `susun-reel.py` ("seharusnya N"). Butir terakhir yang melewati ujung langkah
+  membuat semua langkah sesudahnya terlambat dari suara (A04: 0,2 dtk); skripnya memberi AWAS, majukan butir itu lewat `-geser.json`.
 - **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar
   kotak, jadi di baris yang rapat bisa menimpa tulisan sebelah) → `node scripts/kamera-kosong.mjs <id>` (5af) → cek-sop. Hanya letak atau waktu sorot yang berubah: pakai `--data`, videonya tetap.
 - **Samarkan data lama toko contoh dengan daftar putih**, bukan daftar hitam: hanya nama, nomor, dan email data khusus video yang boleh tampil, sisanya diganti
@@ -328,3 +330,8 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   `/v1/history/<id>/audio` (kunci dummy, `dialogue[0].text` = prompt). Pangkas hening, lalu cocokkan ucapan tiap bab dengan speech-to-text.
 - **Ejaan ucapan hasil uji A02** (24 Des 2026): "AI" dan "ChatGPT" ditulis apa adanya ("ei-ai"/"ji-pi-ti" dibaca berantakan). Huruf sesudah
   "p.o." ditulis kecil ("p.o. datang"); "p.o. Datang" dibaca seperti kalimat baru dengan jeda 0,4 dtk. Tanda "/" jadi "atau", "&" jadi "dan".
+- **Episode mengisi form harus lengkap pilihannya** (pemilik 24 Des 2026, A04: "apa sudah lengkap skenario diskon HPP harga jualnya dsb?"):
+  daftar dulu semua pilihan di tiap tab dari kode dan layar, lalu tiap pilihan disebut kapan dipakai. Yang menghitung uang (harga beda per varian, harga
+  tambahan, diskon persen/rupiah, modal) wajib punya contoh angka dan hasilnya, dan hasilnya dibaca dari form sungguhan, bukan dihitung sendiri.
+  Foto per variasi (Gambar per opsi) punya langkah sendiri, dan hasilnya diperlihatkan di halaman toko (pemilik 24 Des 2026).
+  Pilihan yang sengaja dilewati ditulis di "Tidak dibahas". Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
