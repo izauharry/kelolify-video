@@ -95,9 +95,9 @@ async function alat(page, akar) {
       fs.rmSync(map, { recursive: true, force: true }); fs.mkdirSync(map, { recursive: true }); butir = [];
       tambah({ jenis: 'awal', gambar: tulisGambar(await tenang()) });
     },
-    /** Buang butir mulai nomor `no` (bagian itu dipotret ulang). */
     /** Banyaknya butir yang memenuhi syarat, mis. semua butir sebelum kalimat 44. */
     jumlah: (f) => butir.filter((b) => b.jenis === 'awal' || f(b)).length,
+    /** Buang butir mulai nomor `no` (bagian itu dipotret ulang). */
     potong: (no) => { butir = butir.filter((b) => b.no < no); simpan(); },
     /** Layar berganti tanpa klik yang terlihat (mis. pindah halaman di luar kamera, atau pesan yang hilang sendiri). */
     diam: async (o = {}) => tambah({ jenis: 'diam', ...o, gambar: tulisGambar(await tenang()) }),

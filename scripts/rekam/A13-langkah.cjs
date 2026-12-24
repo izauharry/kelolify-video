@@ -42,11 +42,11 @@ const keTamu = async (R) => {
   for (const f of ['reel-halaman.js', 'A13-samarkan.js']) await c.addInitScript({ path: path.join(__dirname, f) });
   tamu = c; const admin = R.page; await R.pindah(await c.newPage()); return async () => { await c.close(); await R.pindah(admin); };
 };
-/** Tab toko dengan sesi mitra Ratna (A13-siapkan.cjs: masuk). */
 // Tunggu gambar di layar saja; yang di bawah layar dimuat malas.
 const gambar = async (R) => { await R.page.waitForFunction(() => [...document.images].every((i) => { const r = i.getBoundingClientRect(); return r.bottom < 0 || r.top > innerHeight || r.right < 0 || r.left > innerWidth || i.complete; })).catch(() => {}); await R.jeda(1500); };
 /** Peringatan bentrok dengan aturan uji lama milik toko contoh, tidak ada hubungannya dengan contoh di video. */
 const sembunyi = (R) => R.page.evaluate(() => { const f = () => { for (const e of document.querySelectorAll('main div, main p')) if (e.style.display !== 'none' && /^Bentrok dengan aturan “UJI/.test((e.innerText ?? '').trim())) { e.style.setProperty('display', 'none', 'important'); } for (const e of document.querySelectorAll('main section button')) if (/^UJI /.test((e.innerText ?? '').trim())) (e.closest('li') ?? e).style.setProperty('display', 'none', 'important'); }; f(); window.__bentrok ??= setInterval(f, 60); });
+/** Tab toko dengan sesi mitra Ratna (A13-siapkan.cjs: masuk). */
 const keRatna = async (R) => { const admin = R.page, p = await admin.context().newPage(); await R.pindah(p); return async () => { await p.close(); await R.pindah(admin); }; };
 
 const PD = '/admin/promo-diskon', menu = (t) => ({ t, naik: 'tombol' });

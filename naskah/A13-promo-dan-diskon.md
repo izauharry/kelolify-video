@@ -1,6 +1,6 @@
 # A13 · Lima cara promo dan diskon (serial tutorial admin)
 
-- **Status:** naskah disetujui 24 Des 2026 17.51 WIB (142 kalimat, 14 langkah). Suara Laras 10:20 jadi, menunggu ACC pemilik.
+- **Status:** naskah disetujui 24 Des 2026 17.51 WIB (142 kalimat, 14 langkah). Suara Laras 10:20 di-ACC 19.09 WIB. Rekaman 14 langkah selesai 20.00 WIB.
 - **Data:** `naskah/tutorial/A13-promo-dan-diskon.json`. SOP: skill `buat-episode` §7b, §7c (demo cara), §9.
 - **Permintaan pemilik 24 Des 2026, 17.27 WIB:** "promo-diskon ada 5 mode jelaskan semuanya berikan contohnya". Lima mode = isi halaman
   `/admin/promo-diskon`: Promo / Cuci Gudang, Voucher, Bundling, Hadiah Pembelian, Diskon Grosir.
@@ -35,15 +35,20 @@ Tunik Kirana 150.000 (XL 160.000, modal 100.000), Kerudung Kirana 50.000. Level 
 | Grosir 25 pcs (−10.000) | tidak dapat | 125.000 | 117.500 |
 
 Baris promo dibaca dari Pratinjau Dampak (Tunik Alesha, harganya sama). Baris bundling memakai rumus yang dicocokkan dengan pratinjau Tunik Alesha + Scarf
-Samastha (harga kerudungnya beda). Baris voucher dan grosir dihitung dari aturan di kode; cocokkan lagi di layar waktu merekam.
+Samastha (harga kerudungnya beda). Baris voucher (252.000), bundling, dan grosir 12 pcs
+(12 × 135.000 − 60.000 = 1.560.000) sudah cocok dengan layar toko contoh waktu merekam.
 
-## Rencana rekam (sesudah naskah dan suara disetujui)
+## Catatan rekam
 - Data baru khusus video: Tunik Kirana dan Kerudung Kirana, supaya Tunik Alesha (A04) dan Gamis Zahira (A06) tidak ikut berubah harga.
 - Urutan: buat, simpan, perlihatkan di toko, lalu matikan sebelum jenis berikutnya. Promo yang masih aktif membuat tunik tidak dihitung di Diskon Grosir.
 - Toko contoh dipakai utas lain: semua aturan hanya menyasar dua produk Kirana (voucher juga dibatasi ke produk itu), dan dimatikan sesudah direkam.
 - Aturan "Diskon Grosir" lama (semua produk, Hanya Tagihan + Kirim) jangan diubah. Potongannya sama dengan contoh, jadi tidak mengubah angkanya.
 - Diskon grosir di tagihan butuh satu mitra contoh dengan 12 pcs Tunik Kirana. Daftar lama berawalan "UJI" disamarkan.
 - Judul "Cara Berlaku untuk Reseller" tampil di layar; narasi menyebut "mitra" (SOP 5r).
+
+- Data di toko contoh: Tunik Kirana, Kerudung Kirana, mitra Ratna. Lima aturan contoh sudah dimatikan. Ratna punya keep 12 tunik yang tidak ditagih
+  (layar Konfirmasi Buat Tagihan direkam tanpa diajukan), batasnya 31 Des 2026.
+- Halaman toko untuk tamu memakai salinan ±5 menit: harga promo baru terlihat sesudah itu dan satu kunjungan ulang.
 
 ## Tidak dibahas
 Popup, Program Poin, diskon per merek di Grup Pelanggan, Laporan Promo/Voucher/Hadiah secara rinci, promo di Kasir.
