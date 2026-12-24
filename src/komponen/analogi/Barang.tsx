@@ -75,8 +75,8 @@ export const Qr: React.FC<{ sisi: number }> = memo(({ sisi }) => (
 Qr.displayName = "Qr";
 
 /** Stiker barcode ukuran besar, susunannya sama dengan label Kelolify: teks di kiri, QR + SKU di kanan,
- *  nama pemesan tebal di bawah. */
-export const StikerBesar: React.FC<{ produk: string; varian: string; sku: string; nama: string }> = memo(({ produk, varian, sku, nama }) => (
+ *  nama pemesan tebal di bawah. `sorotNama` 0..1 = sapuan stabilo di nama pemesannya. */
+export const StikerBesar: React.FC<{ produk: string; varian: string; sku: string; nama: string; sorotNama?: number }> = memo(({ produk, varian, sku, nama, sorotNama = 0 }) => (
   <div
     style={{
       width: 460,
@@ -96,7 +96,10 @@ export const StikerBesar: React.FC<{ produk: string; varian: string; sku: string
         <div style={{ ...gayaSemiPadat, fontSize: 32 }}>{produk}</div>
         <div style={{ ...gayaBadan, fontSize: 30, marginTop: 4 }}>{varian}</div>
       </div>
-      <div style={{ ...gayaSemiPadat, fontWeight: 800, fontSize: 64, lineHeight: 1 }}>{nama}</div>
+      <div style={{ ...gayaSemiPadat, fontWeight: 800, fontSize: 64, lineHeight: 1, position: "relative", alignSelf: "flex-start" }}>
+        <span style={{ position: "absolute", left: -8, right: -10, top: -4, bottom: -8, backgroundColor: warna.stabilo, transform: `scaleX(${sorotNama})`, transformOrigin: "0 50%" }} />
+        <span style={{ position: "relative" }}>{nama}</span>
+      </div>
     </div>
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
       <Qr sisi={156} />

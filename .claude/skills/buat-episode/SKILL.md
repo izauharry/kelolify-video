@@ -252,8 +252,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
 ## 7c. Episode beranalogi dan demo cara (pemilik 24 Des 2026, A03)
-- **Contoh geraknya dikirim dulu**: analogi yang dianimasikan, tanpa suara, di halaman contoh (`pratinjau/`), bukan render video. Naskah ditulis
-  sesudah alurnya dibahas dengan pemilik.
+- **Contoh geraknya dikirim dulu**: analogi yang dianimasikan, tanpa suara, sebagai halaman yang bisa diputar di HP, bukan render video. Naskah
+  ditulis sesudah alurnya dibahas dengan pemilik. Pembuat halamannya: `git show 5fb285f:pratinjau/a03-analogi/bangun.mjs` (sudah dihapus dari folder kerja).
 - **Bergantian tiap langkah** (pilihan pemilik): analogi bergerak dulu, lalu layar Kelolify untuk hal yang sama. Tiap kalimat di JSON ditandai
   `"tampilan": "analogi"` atau `"layar"`, dan `"adegan"` = id di `src/video/tutorial/analogi/daftar.ts`.
 - **Layar Kelolify menunjukkan caranya, bukan cuma menampilkan halamannya** (pemilik: "Layar kelolify ya tunjukkan juga caranya"): tiap langkah
@@ -272,6 +272,18 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   baru pertama kali dipakai, dan sebutkan menitnya ke pemilik waktu mengirim suara.
 - **Waktu kalimat dari suara asli**: sesudah suara jadi, `mulai`/`selesai` diisi dari panjang mp3 yang sudah dipangkas, dengan sela 0,35 dtk antar kalimat,
   0,5 dtk saat berganti analogi/layar, dan 0,65 dtk di awal langkah. Animasi analogi dan rekaman layar mengikuti waktu itu, bukan sebaliknya.
+- **Rekam per keadaan layar, bukan video** (A03): `scripts/rekam/reel.cjs` memotret tiap keadaan layar (sebelum klik, sesudah klik, tiap isian) memakai
+  langkah di `scripts/rekam/<kode>-langkah.cjs`, lalu `susun-reel.py` menatanya ke waktu kata di suara jadi. Klik dan sorot disebut dengan kata yang
+  diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
+  Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
+- **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar
+  kotak, jadi di baris yang rapat bisa menimpa tulisan sebelah) → cek-sop. Hanya letak atau waktu sorot yang berubah: pakai `--data`, videonya tetap.
+- **Samarkan data lama toko contoh dengan daftar putih**, bukan daftar hitam: hanya nama, nomor, dan email data khusus video yang boleh tampil, sisanya diganti
+  atau disembunyikan (`A03-samarkan.js`). Dialog bawaan peramban dan layar cetak tidak ikut terpotret, jadi dibuat tiruannya di halaman (`reel-halaman.js`).
+- **Benda analogi yang kecil punya bentuk ringkas** (`mini`): kartu, buku, atau rak yang tampil di bawah separuh ukurannya hanya memuat nama besar, karena rincian
+  di bawah 24 px tidak terbaca. Stempel "Lunas" tidak menimpa angka: rinciannya diredupkan dulu. Label dan benda tidak masuk zona tombol TikTok di kanan.
+- **Lihat semua adegan dengan lembar potret**: `node scripts/potret-lembar.mjs Tutorial-<id> out/lembar.png --geser 3 25:34:12` (12 potret ±6 dtk). Lihat tiap adegan analogi
+  dan tiap bagian layar sebelum pratinjau dirender.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).

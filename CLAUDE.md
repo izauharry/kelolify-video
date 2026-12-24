@@ -122,9 +122,9 @@ src/komponen/      potongan siap pakai: Latar, AreaAman, TeksHook, Stabilo, Stem
                    NotifikasiHP, GelembungChat, KartuTagihan, LabelKeterangan, Penghitung, TombolChatWA,
                    Logo, OutroKelolify, ikon, pembantu gerak & rupiah
 src/komponen/analogi/  benda analogi alur order: buku PO, kresek, rak, nota, kardus, orang (dipakai A03)
+src/video/tutorial/analogi/  adegan analogi A03 (waktunya dari kata di suara jadi); dirangkai bergantian oleh Bergantian.tsx
 src/video/         satu berkas per video
 src/Root.tsx       daftar komposisi (id = nama video untuk perintah render)
-pratinjau/         halaman contoh gerak untuk didiskusikan sebelum naskah & suara (bukan render video)
 public/brand/      logo asli + turunannya (scripts/salin-brand.py dari repo Kelolify)
 public/font/       Archivo variable + lisensi OFL
 public/musik/ · public/suara/ · public/screenshot/   lihat README di tiap folder

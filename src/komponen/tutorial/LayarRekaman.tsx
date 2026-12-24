@@ -124,7 +124,7 @@ const awalKotak = (kt: Ketukan, sebelum?: Ketukan) =>
   kt.segera ? 0 : Math.min(-0.13, Math.max(bebasSejak(kt, sebelum) + (kt.sorot && sebelum && !sebelum.sorot ? 0.35 : 0) - kt.t, kt.sorot ? -1.0 : -(kt.dahulu ?? 0.5)));
 
 /** Kotak sorot stabilo di sekeliling elemen yang akan diketuk; satu sorotan pada satu waktu. */
-const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; sesudah?: Ketukan; detik: number; skala: number }> = ({ kt, sebelum, sesudah, detik, skala }) => {
+const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; sesudah?: Ketukan; detik: number; skala: number; lebarLayar: number }> = ({ kt, sebelum, sesudah, detik, skala, lebarLayar }) => {
   const d = detik - kt.t;
   const t = PRESET_GERAK.transisi;
   // Kotak hanya tampil saat koordinatnya benar: ketukan diukur 0,9 dtk sebelum ditekan (sorot 1,2 dtk) dan
@@ -138,13 +138,16 @@ const KotakSorot: React.FC<{ kt: Ketukan; sebelum?: Ketukan; sesudah?: Ketukan; 
   if (d < awal || d > ekor + pudar) return null;
   const opasitas = interpolate(d, [awal, awal + 0.12, ekor, ekor + pudar], [0, 1, 1, 0], jepit);
   const pad = 6;
+  // Elemen yang menempel tepi layar (mis. tab paling kanan): garis kotaknya tetap di dalam layar, tidak terpotong.
+  const kiri = Math.max(0, kt.x * skala - pad);
+  const kanan = Math.min(lebarLayar, (kt.x + kt.w) * skala + pad);
   return (
     <div
       style={{
         position: "absolute",
-        left: kt.x * skala - pad,
+        left: kiri,
         top: kt.y * skala - pad,
-        width: kt.w * skala + pad * 2,
+        width: kanan - kiri,
         height: kt.h * skala + pad * 2,
         border: `6px solid ${warna.stabilo}`,
         borderRadius: 4,
@@ -211,7 +214,7 @@ export const LayarRekaman: React.FC<{
     <div style={{ position: "relative", width: g.lebarLayar, height: g.tinggiVideo }}>
       <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round(geser * fps)} style={{ width: "100%", height: "100%" }} />
       {data.ketukan.map((kt, i) => (
-        <KotakSorot key={`s${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} sesudah={data.ketukan[i + 1]} detik={detik} skala={g.skala} />
+        <KotakSorot key={`s${kt.t}`} kt={kt} sebelum={data.ketukan[i - 1]} sesudah={data.ketukan[i + 1]} detik={detik} skala={g.skala} lebarLayar={g.lebarLayar} />
       ))}
       {data.ketukan.map((kt, i) =>
         kt.sorot ? null : (

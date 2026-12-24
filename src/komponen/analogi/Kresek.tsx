@@ -112,20 +112,20 @@ const KirimDepan: React.FC = memo(() => (
 ));
 KirimDepan.displayName = "KirimDepan";
 
-/** Label alamat di kresek kirim. */
-export const LabelAlamat: React.FC<{ nama: string; alamat: string; resi?: number }> = memo(({ nama, alamat, resi = 0 }) => (
-  <div style={{ width: 256, backgroundColor: warna.kertas, borderRadius: 4, padding: "10px 16px 12px", boxSizing: "border-box", boxShadow: "0 4px 10px rgba(8,6,40,0.25)", color: warna.tinta }}>
-    <div style={{ ...gayaBadan, fontSize: 24, color: tintaPudar(0.65), lineHeight: 1.1 }}>Kepada</div>
-    <div style={{ ...gayaJudul, fontSize: 42, lineHeight: 1.1 }}>{nama}</div>
-    <div style={{ ...gayaBadan, fontSize: 24, lineHeight: 1.2, marginTop: 2 }}>{alamat}</div>
+/** Label alamat di kresek kirim. `mini` = nama dan garis resi saja, untuk paket yang tampil di bawah ukuran aslinya. */
+export const LabelAlamat: React.FC<{ nama: string; alamat: string; resi?: number; mini?: boolean }> = memo(({ nama, alamat, resi = 0, mini = false }) => (
+  <div style={{ width: 256, backgroundColor: warna.kertas, borderRadius: 4, padding: mini ? "16px 16px 20px" : "10px 16px 12px", boxSizing: "border-box", boxShadow: "0 4px 10px rgba(8,6,40,0.25)", color: warna.tinta }}>
+    {mini ? null : <div style={{ ...gayaBadan, fontSize: 24, color: tintaPudar(0.65), lineHeight: 1.1 }}>Kepada</div>}
+    <div style={{ ...gayaJudul, fontSize: mini ? 66 : 42, lineHeight: 1.1 }}>{nama}</div>
+    {mini ? null : <div style={{ ...gayaBadan, fontSize: 24, lineHeight: 1.2, marginTop: 2 }}>{alamat}</div>}
     {resi > 0 ? (
       <div style={{ opacity: resi, marginTop: 8, borderTop: `2px dashed ${tintaPudar(0.4)}`, paddingTop: 8 }}>
-        <svg width="224" height="32" viewBox="0 0 214 34" preserveAspectRatio="none" aria-hidden style={{ display: "block" }}>
+        <svg width="224" height={mini ? 58 : 32} viewBox="0 0 214 34" preserveAspectRatio="none" aria-hidden style={{ display: "block" }}>
           {[0, 7, 11, 18, 26, 30, 38, 47, 51, 58, 66, 73, 77, 86, 92, 99, 104, 112, 120, 124, 131, 140, 146, 150, 159, 166, 171, 180, 186, 193, 199, 207].map((x, i) => (
             <rect key={x} x={x} y="0" width={i % 3 === 0 ? 4.5 : 2.5} height="34" fill={warna.tinta} />
           ))}
         </svg>
-        <div style={{ ...gayaSemiPadat, fontSize: 24, marginTop: 4 }}>Resi KLF20260014</div>
+        {mini ? null : <div style={{ ...gayaSemiPadat, fontSize: 24, marginTop: 4 }}>Resi JP1234567890</div>}
       </div>
     ) : null}
   </div>

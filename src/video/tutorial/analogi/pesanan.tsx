@@ -1,15 +1,12 @@
 import { Lock } from "lucide-react";
-import { gayaJudul, gayaSemiPadat, warna } from "../../../brand";
-import { Stabilo } from "../../../komponen";
+import { warna } from "../../../brand";
 import {
-  Barang,
+  Angka,
   Benda,
   BukuPO,
   Cap,
   ChatMasuk,
-  Kresek,
-  KresekKirim,
-  LabelAlamat,
+  Kalender,
   LabelBenda,
   lintasan,
   maju01,
@@ -21,136 +18,78 @@ import {
   Pena,
   Rekap,
   taruh,
+  titikPcs,
+  titikRekap,
+  Uang,
   type BarisBuku,
+  type Pose,
 } from "../../../komponen/analogi";
-import { DEWI, halus, LANTAI, letakBuku, PRODUK, RINA, RUPA, SARI, type Adegan } from "./bersama";
+import { DEWI, Foto, halus, LANTAI, letakBuku, PRODUK, RINA, RUPA, SARI, type Adegan } from "./bersama";
 
-/** Adegan 0–4: pembuka, buku PO dibuka dan ditutup, nota DP, pesan ke supplier. */
+/** Adegan 1–4: buku PO dibuka dan ditutup, nota DP, pesan ke supplier. */
 
-/** Foto profil bundar pelanggan di chat. */
-const Foto: React.FC<{ siapa: keyof typeof RUPA }> = ({ siapa }) => (
-  <div style={{ width: 96, height: 96, borderRadius: 48, overflow: "hidden", backgroundColor: warna.navyLembut, flexShrink: 0 }}>
-    <div style={{ transform: "scale(0.5) translate(-112px, -118px)", width: 220 }}>
-      <Orang {...RUPA[siapa]} />
-    </div>
-  </div>
-);
+const BUKU = { x: 60, y: 546 } as const;
+const penaDiBuku = (p: { x: number; y: number }) => ({ x: BUKU.x + p.x, y: BUKU.y + p.y });
+/** Tempat pena menunggu: di luar layar, kanan bawah buku. */
+const POJOK: Pose = { x: 1130, y: 1010 };
 
-/** Pesanan lewat chat: beginilah toko sebelum punya website. */
-const CHAT = [
-  { nama: "Rina", pesan: "Kak, Gamis Aisyah masih PO?", jam: "09.12" },
-  { nama: "Sari", pesan: "Aku mau 1 yang Mocca M ya", jam: "09.15" },
-  { nama: "Dewi", pesan: "Pesananku sudah datang, Kak?", jam: "09.21" },
-] as const;
-
-// ─── Pembuka ────────────────────────────────────────────────────────────────────────────────────────
-export const Pembuka: Adegan = ({ t }) => {
-  const jatuh = (mulai: number) => {
-    const p = taruh(t, mulai, 0.5);
-    return { dy: (1 - p) * -260, o: Math.min(1, maju01(t, mulai, 0.18)) };
+/** Gerak pena mencoret jumlah lama lalu menulis jumlah baru di baris ke-`i`. */
+const coretGanti = (i: number, coret: number, ganti: number) => {
+  const j = penaDiBuku(matApcs(i));
+  return {
+    datang: { x: j.x - 14, y: j.y + 8 },
+    titik: [
+      [coret, { x: j.x - 14, y: j.y + 8 }],
+      [coret + 0.26, { x: j.x + 20, y: j.y - 4 }],
+      [ganti, { x: j.x + 30, y: j.y - 4 }],
+      [ganti + 0.32, { x: j.x + 52, y: j.y + 8 }],
+    ] as [number, Pose][],
   };
-  const a = jatuh(4.1);
-  const b = jatuh(5.1);
-  const c = jatuh(6.3);
-  const label = (mulai: number) => maju01(t, mulai + 0.35, 0.25);
-  const chatPergi = maju01(t, 3.5, 0.4, halus);
-  return (
-    <>
-      {chatPergi < 1 ? (
-        <div style={{ position: "absolute", left: 60, top: 606, opacity: 1 - chatPergi, transform: `translateY(${chatPergi * -50}px)` }}>
-          {CHAT.map((c, i) => (
-            <div key={c.nama} style={{ position: "absolute", left: i % 2 ? 150 : 0, top: i * 186, width: 760 }}>
-              <ChatMasuk nama={c.nama} pesan={c.pesan} jam={c.jam} p={taruh(t, 0.7 + i * 0.75, 0.45)} foto={<Foto siapa={c.nama} />} />
-            </div>
-          ))}
-        </div>
-      ) : null}
-      <div style={{ position: "absolute", left: 60, top: 236, width: 900 }}>
-        <div style={{ ...gayaSemiPadat, fontSize: 40, color: "rgba(255,255,255,0.78)" }}>Tutorial admin, episode 3</div>
-        <div style={{ ...gayaJudul, fontSize: 116, color: warna.kertas, marginTop: 26 }}>
-          Fundamental <Stabilo gelap mulai={18} durasi={14}>alur order</Stabilo>
-        </div>
-      </div>
-      <Benda p={{ ...letakBuku(200, LANTAI, 0.56), y: letakBuku(200, LANTAI, 0.56).y + a.dy, o: a.o }} w={900} h={620}>
-        <BukuPO produk={PRODUK} buka={0} baris={[]} />
-      </Benda>
-      <Benda p={{ x: 382, y: LANTAI - 410 * 0.86 + b.dy, s: 0.86, o: b.o }} w={300} h={410} asal="0 0">
-        <Kresek nama="Rina">
-          <Benda p={{ x: 34, y: 146, r: -6 }} w={150} h={180}><Barang warnaKain="olive" nama="Rina" /></Benda>
-          <Benda p={{ x: 116, y: 158, r: 7 }} w={150} h={180}><Barang warnaKain="olive" nama="Rina" /></Benda>
-        </Kresek>
-      </Benda>
-      <Benda p={{ x: 700, y: LANTAI - 470 * 0.76 + c.dy, s: 0.76, o: c.o }} w={330} h={470} asal="0 0">
-        <KresekKirim tutup={1} lakban={1} label={<LabelAlamat nama="Rina" alamat="Melati 12, Bandung" resi={1} />} />
-      </Benda>
-      {(
-        [
-          ["Buku PO", 200, 4.1],
-          ["Kresek pesanan", 511, 5.1],
-          ["Kresek kirim", 825, 6.3],
-        ] as const
-      ).map(([isi, cx, mulai]) => (
-        <div key={isi} style={{ position: "absolute", left: cx - 200, width: 400, top: 736, display: "flex", justifyContent: "center", opacity: label(mulai), transform: `translateY(${(1 - label(mulai)) * 14}px)` }}>
-          <LabelBenda ukuran={36}>{isi}</LabelBenda>
-        </div>
-      ))}
-    </>
-  );
 };
 
 // ─── 1. Open PO ─────────────────────────────────────────────────────────────────────────────────────
-const BUKU = { x: 60, y: 546 } as const;
-const penaDiBuku = (p: { x: number; y: number }) => ({ x: BUKU.x + p.x, y: BUKU.y + p.y });
-
 export const OpenPO: Adegan = ({ t }) => {
-  const buka = maju01(t, 0.5, 1.0, (n) => n * n * (3 - 2 * n));
-  const pRina = maju01(t, 2.0, 2.0, (n) => n);
-  const pSari = maju01(t, 10.4, 2.0, (n) => n);
-  const coret = maju01(t, 5.7, 0.3);
-  const ganti = maju01(t, 6.3, 0.35);
+  const TULIS = { rina: [3.9, 5.1], anda: [9.05, 10.3] } as const;
+  const CORET = 5.42;
+  const GANTI = 5.86;
+  const pRina = maju01(t, TULIS.rina[0], TULIS.rina[1] - TULIS.rina[0], (n) => n);
+  const pSari = maju01(t, TULIS.anda[0], TULIS.anda[1] - TULIS.anda[0], (n) => n);
   const baris: BarisBuku[] = [
-    { ...RINA, tulis: pRina, ralat: { lama: "1", coret, ganti } },
+    { ...RINA, tulis: pRina, ralat: { lama: "1", coret: maju01(t, CORET, 0.26), ganti: maju01(t, GANTI, 0.32) } },
     { ...SARI, tulis: pSari },
   ];
-  const pojok = { x: 1130, y: 1010 };
-  // Pena Rina: menulis, menyingkir, lalu kembali untuk mengubah jumlah.
-  const n0 = penaDiBuku(mataPena(RINA, 0, 0));
-  const nKini = penaDiBuku(mataPena(RINA, 0, pRina));
-  const jumlah = penaDiBuku(matApcs(0));
+  const g = coretGanti(0, CORET, GANTI);
+  const [r0, r1] = TULIS.rina;
   const rina =
-    t < 2.0
-      ? lintasan(t, [[1.4, pojok], [2.0, n0]])
-      : t < 4.0
-        ? nKini
-        : lintasan(t, [
-            [4.0, penaDiBuku(mataPena(RINA, 0, 1))],
-            [4.7, { x: 800, y: 1010 }],
-            [5.1, { x: 800, y: 1010 }],
-            [5.65, { x: jumlah.x - 14, y: jumlah.y + 8 }],
-            [6.0, { x: jumlah.x + 20, y: jumlah.y - 4 }],
-            [6.25, { x: jumlah.x + 30, y: jumlah.y - 4 }],
-            [6.7, { x: jumlah.x + 52, y: jumlah.y + 8 }],
-            [7.5, pojok],
-          ]);
-  const s0 = penaDiBuku(mataPena(SARI, 1, 0));
-  const anda = t < 10.4 ? lintasan(t, [[9.7, pojok], [10.4, s0]]) : t < 12.4 ? penaDiBuku(mataPena(SARI, 1, pSari)) : lintasan(t, [[12.4, penaDiBuku(mataPena(SARI, 1, 1))], [13.2, { x: 800, y: 1040 }]]);
+    t < r0
+      ? lintasan(t, [[r0 - 0.6, POJOK], [r0, penaDiBuku(mataPena(RINA, 0, 0))]])
+      : t < r1
+        ? penaDiBuku(mataPena(RINA, 0, pRina))
+        : lintasan(t, [[r1, penaDiBuku(mataPena(RINA, 0, 1))], ...g.titik, [GANTI + 0.42, g.titik[3][1]], [GANTI + 1.1, POJOK]]);
+  const [a0, a1] = TULIS.anda;
+  const anda =
+    t < a0
+      ? lintasan(t, [[a0 - 0.6, POJOK], [a0, penaDiBuku(mataPena(SARI, 1, 0))]])
+      : t < a1
+        ? penaDiBuku(mataPena(SARI, 1, pSari))
+        : lintasan(t, [[a1, penaDiBuku(mataPena(SARI, 1, 1))], [a1 + 0.55, { x: 800, y: 1010 }]]);
   return (
     <>
       <Benda p={BUKU} w={900} h={620}>
-        <BukuPO produk={PRODUK} buka={buka} baris={baris} />
+        <BukuPO produk={PRODUK} buka={maju01(t, 1.95, 1, halus)} baris={baris} />
       </Benda>
-      {t > 1.4 && t < 7.5 ? (
+      {t > r0 - 0.6 && t < GANTI + 1.1 ? (
         <Benda p={rina} w={0} h={0}>
           <Pena nama="Rina" />
         </Benda>
       ) : null}
-      {t > 9.7 ? (
+      {t > a0 - 0.6 ? (
         <Benda p={anda} w={0} h={0}>
           <Pena nama="Anda" anda />
         </Benda>
       ) : null}
-      <div style={{ position: "absolute", left: 40, top: 508 }}>
-        <ChatMasuk nama="Sari" pesan="Kak, tolong catatkan Gamis Aisyah Mocca M, 1 pcs ya" jam="10.24" p={taruh(t, 8.1, 0.45)} foto={<Foto siapa="Sari" />} />
+      <div style={{ position: "absolute", left: 60, top: 374 }}>
+        <ChatMasuk nama="Sari" pesan="Kak, tolong catatkan Gamis Aisyah Mocca M, 1 pcs ya" jam="10.24" p={taruh(t, 7.5, 0.45)} foto={<Foto siapa="Sari" />} />
       </div>
     </>
   );
@@ -158,50 +97,52 @@ export const OpenPO: Adegan = ({ t }) => {
 
 // ─── 2. Closed PO ───────────────────────────────────────────────────────────────────────────────────
 export const ClosedPO: Adegan = ({ t }) => {
-  const buka = 1 - maju01(t, 0.6, 0.9, halus) + maju01(t, 7.3, 0.8, halus) - maju01(t, 10.3, 0.8, halus);
-  const cap = taruh(t, 1.7, 0.35);
-  const coret = maju01(t, 8.8, 0.3);
-  const ganti = maju01(t, 9.3, 0.35);
-  // Pena Rina mental saat menyentuh sampul yang sudah ditutup.
+  const TUTUP = 1.55;
+  const BUKA_LAGI = 9.1;
+  const CORET = 10.72;
+  const GANTI = 11.2;
+  const buka = 1 - maju01(t, TUTUP, 0.85, halus) + maju01(t, BUKA_LAGI, 0.8, halus);
+  // Pena Rina dua kali mental di sampul yang sudah ditutup: mau menulis, lalu mau mengubah.
+  const TOLAK = [6.42, 7.42];
   const rina = lintasan(t, [
-    [3.7, { x: 1130, y: 700 }],
-    [4.6, { x: 640, y: 852 }],
-    [4.85, { x: 742, y: 790, r: 9 }],
-    [5.15, { x: 716, y: 812, r: 3 }],
-    [5.9, { x: 716, y: 812, r: 3 }],
-    [6.7, { x: 1130, y: 700 }],
+    [5.6, { x: 1130, y: 760 }],
+    [TOLAK[0], { x: 640, y: 852 }],
+    [TOLAK[0] + 0.24, { x: 752, y: 784, r: 10 }],
+    [TOLAK[0] + 0.5, { x: 728, y: 806, r: 4 }],
+    [TOLAK[1] - 0.22, { x: 728, y: 806, r: 4 }],
+    [TOLAK[1], { x: 648, y: 862 }],
+    [TOLAK[1] + 0.24, { x: 772, y: 776, r: 12 }],
+    [TOLAK[1] + 0.55, { x: 750, y: 796, r: 5 }],
+    [8.2, { x: 750, y: 796, r: 5 }],
+    [8.85, { x: 1130, y: 700 }],
   ]);
-  const goyang = t > 4.6 && t < 5.1 ? Math.sin((t - 4.6) * 50) * 1.1 * (5.1 - t) * 2 : 0;
-  const gembok = taruh(t, 4.65, 0.35) * (1 - maju01(t, 6.9, 0.25));
-  const j = penaDiBuku(matApcs(2));
-  const anda = lintasan(t, [
-    [7.7, { x: 1130, y: 1010 }],
-    [8.7, { x: j.x - 14, y: j.y + 8 }],
-    [9.05, { x: j.x + 20, y: j.y - 4 }],
-    [9.3, { x: j.x + 30, y: j.y - 4 }],
-    [9.7, { x: j.x + 52, y: j.y + 8 }],
-    [10.4, { x: 1130, y: 1010 }],
-  ]);
+  const getar = TOLAK.reduce((s, m) => s + (t > m && t < m + 0.5 ? Math.sin((t - m) * 50) * 2.2 * (m + 0.5 - t) : 0), 0);
+  const gembok = taruh(t, TOLAK[0] + 0.02, 0.35) * (1 - maju01(t, BUKA_LAGI - 0.25, 0.25));
+  const g = coretGanti(2, CORET, GANTI);
+  const anda = lintasan(t, [[CORET - 0.85, POJOK], [CORET - 0.1, g.datang], ...g.titik, [GANTI + 0.5, g.titik[3][1]], [GANTI + 1.1, { x: 1010, y: 1000 }]]);
   return (
     <>
-      <Benda p={{ ...BUKU, r: goyang }} w={900} h={620}>
-        <BukuPO produk={PRODUK} buka={buka} cap={{ teks: "Closed PO", p: cap }} baris={[RINA, SARI, { ...DEWI, ralat: { lama: "3", coret, ganti } }]} />
+      <Benda p={{ ...BUKU, r: getar }} w={900} h={620}>
+        <BukuPO produk={PRODUK} buka={buka} cap={{ teks: "Closed PO", p: taruh(t, 3.95, 0.35) }} baris={[RINA, SARI, { ...DEWI, ralat: { lama: "3", coret: maju01(t, CORET, 0.26), ganti: maju01(t, GANTI, 0.32) } }]} />
+      </Benda>
+      <Benda p={{ x: 762, y: 368, r: 3 }} w={190} h={210}>
+        <Kalender kepala="TUTUP PO" kini={{ hari: "31", keterangan: "Desember" }} berikut={{ hari: "1", keterangan: "Januari" }} sobek={maju01(t, 0.72, 0.5, (n) => n * n)} />
       </Benda>
       {gembok > 0 ? (
-        <Benda p={{ x: 450, y: 1034, s: gembok }} w={120} h={120}>
+        <Benda p={{ x: 450, y: 1034, s: gembok * (1 + 0.12 * Math.max(0, 1 - Math.abs(t - TOLAK[1] - 0.1) / 0.2)) }} w={120} h={120}>
           <div style={{ width: 120, height: 120, borderRadius: 60, backgroundColor: warna.kertas, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 16px 34px -10px rgba(8,6,40,0.7)" }}>
             <Lock size={68} strokeWidth={2.4} color={warna.navy} />
           </div>
         </Benda>
       ) : null}
-      {t > 3.7 && t < 6.7 ? (
+      {t > 5.6 && t < 8.85 ? (
         <Benda p={rina} w={0} h={0}>
           <Pena nama="Rina" />
         </Benda>
       ) : null}
-      {t > 7.7 && t < 10.4 ? (
+      {t > CORET - 0.85 ? (
         <Benda p={anda} w={0} h={0}>
-          <Pena nama="Anda" anda />
+          <Pena nama="Anda" anda labelKiri />
         </Benda>
       ) : null}
     </>
@@ -216,33 +157,57 @@ const PEMESAN = [
 ] as const;
 
 export const TagihanDP: Adegan = ({ t }) => {
-  const turun = maju01(t, 2.7, 0.7, halus);
+  const s = 0.8;
+  const buku = letakBuku(510, LANTAI, s);
+  const turun = maju01(t, 3.85, 0.6, halus);
   return (
     <>
-      {/* dipotong di tepi meja: orang dan buku muncul/turun dari balik meja */}
+      {/* dipotong di tepi meja: orang dan buku muncul atau turun dari balik meja */}
       <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: LANTAI + 8, overflow: "hidden" }}>
-      {PEMESAN.map((o, i) => {
-        const naik = taruh(t, 3.0 + i * 0.16, 0.5);
-        return (
-          <Benda key={o.nama} p={{ x: 90 + i * 310, y: LANTAI - 246 + (1 - naik) * 300, o: Math.min(1, naik * 3) }} w={220} h={250}>
-            <Orang {...RUPA[o.nama]} />
-          </Benda>
-        );
-      })}
-      <Benda p={{ ...letakBuku(510, LANTAI, 0.86), y: letakBuku(510, LANTAI, 0.86).y + turun * 620 }} w={900} h={620}>
-        <BukuPO produk={PRODUK} buka={0} cap={{ teks: "Closed PO", p: 1 }} baris={[]} />
-      </Benda>
+        {PEMESAN.map((o, i) => {
+          const naik = taruh(t, 4.2 + i * 0.14, 0.45);
+          return (
+            <Benda key={o.nama} p={{ x: 90 + i * 310, y: LANTAI - 246 + (1 - naik) * 300, o: Math.min(1, naik * 3) }} w={220} h={250}>
+              <Orang {...RUPA[o.nama]} />
+            </Benda>
+          );
+        })}
+        <Benda p={{ ...buku, y: buku.y + turun * 620 }} w={900} h={620}>
+          <BukuPO produk={PRODUK} buka={0} cap={{ teks: "Closed PO", p: 1 }} baris={[]} />
+        </Benda>
       </div>
       {PEMESAN.map((o, i) => {
+        const m = 1.9 + i * 0.4;
+        const terima = 4.62 + i * 0.12;
+        const x = 65 + i * 310;
         const p = lintasan(t, [
-          [0.9 + i * 0.35, { x: 375, y: 760, s: 0.5, o: 0 }],
-          [1.0 + i * 0.35, { x: 375, y: 740, s: 0.55, o: 1 }],
-          [1.7 + i * 0.35, { x: 65 + i * 310, y: 552, r: [-3, 1.5, 3][i] }, 60],
+          [m - 0.1, { x: 375, y: 700, s: 0.5, o: 0 }],
+          [m, { x: 375, y: 680, s: 0.55, o: 1 }],
+          [m + 0.62, { x, y: 392, r: [-3, 1.5, 3][i] }, 50],
+          [terima, { x, y: 392, r: [-3, 1.5, 3][i] }],
+          [terima + 0.45, { x, y: 560, r: [-2, 1, 2][i] }],
         ]);
+        const bayar = 5.75 + i * 0.2;
         return (
-          <Benda key={o.nama} p={p} w={270} h={330}>
-            <NotaDP nama={o.nama} varian={o.varian} nominal={o.dp} lunas={taruh(t, 5.4 + i * 0.4, 0.35)} />
-          </Benda>
+          <div key={o.nama}>
+            <Benda p={p} w={270} h={330}>
+              <NotaDP nama={o.nama} varian={o.varian} nominal={o.dp} lunas={taruh(t, bayar + 0.72, 0.35)} />
+            </Benda>
+            {t > bayar && t < bayar + 0.85 ? (
+              <Benda
+                p={lintasan(t, [
+                  [bayar, { x: x + 25, y: 1010, s: 0.7, o: 0 }],
+                  [bayar + 0.14, { x: x + 25, y: 980, s: 0.85, o: 1 }],
+                  [bayar + 0.66, { x: x + 25, y: 770, s: 0.95, o: 1 }],
+                  [bayar + 0.84, { x: x + 25, y: 760, s: 0.8, o: 0 }],
+                ])}
+                w={220}
+                h={120}
+              >
+                <Uang nominal={o.dp} />
+              </Benda>
+            ) : null}
+          </div>
         );
       })}
     </>
@@ -251,30 +216,83 @@ export const TagihanDP: Adegan = ({ t }) => {
 
 // ─── 4. Pesan ke supplier ───────────────────────────────────────────────────────────────────────────
 export const PesanSupplier: Adegan = ({ t }) => {
-  const jalan = Math.max(0, t - 5.1);
-  const surat = lintasan(t, [
-    [0.6, { x: 60, y: 760, s: 0.4, o: 0 }],
-    [0.75, { x: 60, y: 740, s: 0.45, o: 1 }],
-    [1.5, { x: 74, y: 486, r: -2 }, 40],
-    [3.9, { x: 74, y: 486, r: -2 }],
-    [4.8, { x: 560, y: 610, r: 4, s: 0.42 }, 70],
+  // Buku berskala S berpusat di (510, 620): titik lokal → panggung.
+  const S = 0.8;
+  const BUKU_ATAS: Pose = { x: 60, y: 312, s: S };
+  const diPanggung = (p: { x: number; y: number }) => ({ x: BUKU_ATAS.x + 450 + (p.x - 450) * S, y: BUKU_ATAS.y + 310 + (p.y - 310) * S });
+  const REKAP = { x: 330, y: 836 };
+  // Angka pcs tiap baris terbang ke baris variannya di rekap: "per warna dan ukuran".
+  const hitung = [
+    { dari: 0, ke: 0, pcs: 2, m: 1.62 },
+    { dari: 1, ke: 1, pcs: 1, m: 2.32 },
+    { dari: 2, ke: 1, pcs: 2, m: 3.0 },
+  ];
+  const TERBANG = 0.56;
+  const jumlah = (ke: number) => hitung.reduce((s, h) => s + (h.ke === ke && t >= h.m + TERBANG ? h.pcs : 0), 0);
+  const PINDAH = 4.2;
+  const bukuPergi = maju01(t, PINDAH, 0.5, halus);
+  const rekapMasuk = taruh(t, 0.72, 0.45);
+  const rekap = lintasan(t, [
+    [PINDAH, REKAP],
+    [PINDAH + 0.55, { x: 72, y: 834, r: -2 }],
   ]);
+  const NYALA = 5.72;
+  const jalan = Math.max(0, t - NYALA);
+  const mesinX = 492 + (1 - maju01(t, PINDAH + 0.05, 0.55, halus)) * 640;
+  const isiRekap = <Rekap produk={PRODUK} baris={[{ varian: "Olive M", pcs: jumlah(0) }, { varian: "Mocca M", pcs: jumlah(1) }]} sorotTotal={maju01(t, 5.95, 0.4)} />;
   return (
     <>
-      <Benda p={letakBuku(196, LANTAI, 0.5)} w={900} h={620}>
-        <BukuPO produk={PRODUK} buka={0} cap={{ teks: "Closed PO", p: 1 }} baris={[]} />
+      {bukuPergi < 1 ? (
+        <Benda p={{ ...BUKU_ATAS, x: BUKU_ATAS.x - bukuPergi * 1000 }} w={900} h={620}>
+          <BukuPO produk={PRODUK} buka={1} baris={[RINA, SARI, DEWI]} />
+        </Benda>
+      ) : null}
+      {t > PINDAH ? (
+        <>
+          <Benda p={{ x: mesinX, y: LANTAI - 374 }} w={460} h={380}>
+            <MesinJahit putar={jalan * 260} jarum={jalan > 0 ? (1 - Math.cos(jalan * 18)) / 2 : 0} geserKain={jalan * 70} />
+          </Benda>
+          <div style={{ position: "absolute", left: mesinX, width: 460, top: 1196, display: "flex", justifyContent: "center" }}>
+            <LabelBenda ukuran={40}>Supplier</LabelBenda>
+          </div>
+        </>
+      ) : null}
+      <Benda p={{ ...rekap, y: rekap.y + (1 - rekapMasuk) * 200, o: Math.min(1, rekapMasuk * 2) }} w={380} h={342}>
+        {isiRekap}
       </Benda>
-      <Benda p={{ x: 492, y: LANTAI - 374 }} w={460} h={380}>
-        <MesinJahit putar={jalan * 260} jarum={jalan > 0 ? (1 - Math.cos(jalan * 18)) / 2 : 0} geserKain={jalan * 70} />
-      </Benda>
-      <div style={{ position: "absolute", left: 492, width: 460, top: 1194, display: "flex", justifyContent: "center" }}>
-        <LabelBenda ukuran={40}>Supplier</LabelBenda>
-      </div>
-      <Benda p={surat} w={380} h={400}>
-        <Rekap produk={PRODUK} baris={[{ varian: "Olive M", pcs: 2 }, { varian: "Mocca M", pcs: 3 }]} />
-      </Benda>
-      <div style={{ position: "absolute", left: 90, width: 840, top: 540, display: "flex", justifyContent: "center" }}>
-        <Cap p={taruh(t, 5.2, 0.35)} ukuran={84} terang miring={-5}>
+      {/* salinan rekapnya dikirim ke supplier */}
+      {t > 4.9 && t < NYALA ? (
+        <Benda
+          p={lintasan(t, [
+            [4.9, { x: 72, y: 834, r: -2, s: 1 }],
+            [5.56, { x: 512, y: 690, r: 5, s: 0.42 }, 90],
+            [NYALA, { x: 512, y: 760, r: 5, s: 0.3, o: 0 }],
+          ])}
+          w={380}
+          h={342}
+        >
+          <Rekap produk={PRODUK} baris={[{ varian: "Olive M", pcs: 2 }, { varian: "Mocca M", pcs: 3 }]} />
+        </Benda>
+      ) : null}
+      {hitung.map((h) => {
+        if (t < h.m - 0.25 || t > h.m + TERBANG + 0.12) return null;
+        const a = diPanggung(titikPcs(h.dari));
+        const b = titikRekap(h.ke);
+        const p = lintasan(t, [
+          [h.m - 0.25, { ...a, s: 0.4, o: 0 }],
+          [h.m - 0.08, { ...a, s: 1.1, o: 1 }],
+          [h.m, { ...a, s: 1, o: 1 }],
+          [h.m + TERBANG, { x: REKAP.x + b.x, y: REKAP.y + b.y, s: 0.9, o: 1 }, 26],
+          [h.m + TERBANG + 0.12, { x: REKAP.x + b.x, y: REKAP.y + b.y, s: 0.6, o: 0 }],
+        ]);
+        return (
+          <Benda key={h.dari} p={p} w={0} h={0}>
+            <Angka n={h.pcs} />
+          </Benda>
+        );
+      })}
+      <div style={{ position: "absolute", left: 60, width: 900, top: 520, display: "flex", justifyContent: "center" }}>
+        <Cap p={taruh(t, 6.3, 0.35)} ukuran={92} terang miring={-5}>
           Dalam produksi
         </Cap>
       </div>

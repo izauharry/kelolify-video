@@ -52,7 +52,7 @@ const Tumpukan: React.FC<{ x: number; y: number; warnaKain: WarnaKain; lapis: nu
 /** Rak ready stock, 420 × 640. `stok` = angka di label rak tengah (`sorot` 0..1 membesarkannya sebentar);
  *  `lapisDusty` = isi tumpukan yang diambil. */
 export const UKURAN_RAK = { w: 420, h: 640 } as const;
-export const Rak: React.FC<{ stok: number; lapisDusty: number; sorot?: number }> = memo(({ stok, lapisDusty, sorot = 0 }) => (
+export const Rak: React.FC<{ stok: number; lapisDusty: number; sorot?: number; mini?: boolean }> = memo(({ stok, lapisDusty, sorot = 0, mini = false }) => (
   <div style={{ position: "relative", width: 420, height: 640 }}>
     <svg width="420" height="640" viewBox="0 0 420 640" style={{ position: "absolute", inset: 0, overflow: "visible" }} aria-hidden>
       <ellipse cx="210" cy="636" rx="216" ry="12" fill="rgba(8,6,40,0.4)" />
@@ -80,12 +80,12 @@ export const Rak: React.FC<{ stok: number; lapisDusty: number; sorot?: number }>
       <rect x="6" y="60" width="18" height="574" fill={warna.mailer} />
       <rect x="396" y="60" width="18" height="574" fill={warna.mailer} />
     </svg>
-    <div style={{ ...gayaPadat, position: "absolute", left: 0, right: 0, top: 0, height: 74, display: "flex", alignItems: "center", justifyContent: "center", backgroundColor: warna.kertas, borderRadius: 6, color: warna.navy, fontSize: 44, letterSpacing: "0.03em", boxShadow: "0 8px 18px -8px rgba(8,6,40,0.5)" }}>
-      RAK READY STOCK
+    <div style={{ ...gayaPadat, position: "absolute", left: 0, right: 0, top: 0, height: 74, display: "flex", alignItems: "center", justifyContent: "center", backgroundColor: warna.kertas, borderRadius: 6, color: warna.navy, fontSize: mini ? 74 : 44, letterSpacing: "0.03em", boxShadow: "0 8px 18px -8px rgba(8,6,40,0.5)" }}>
+      {mini ? "RAK" : "RAK READY STOCK"}
     </div>
-    <div style={{ ...gayaSemiPadat, fontWeight: 700, position: "absolute", left: 44, top: 434, fontSize: 32, lineHeight: 1, color: warna.tinta, backgroundColor: warna.kertas, border: `3px solid ${warna.navy}`, borderRadius: 4, padding: "8px 12px 10px", fontVariantNumeric: "tabular-nums", transform: `scale(${1 + 0.45 * sorot})`, transformOrigin: "20% 60%" }}>
+    {mini ? null : <div style={{ ...gayaSemiPadat, fontWeight: 700, position: "absolute", left: 42, top: 432, fontSize: 36, lineHeight: 1, color: warna.tinta, backgroundColor: warna.kertas, border: `3px solid ${warna.navy}`, borderRadius: 4, padding: "8px 12px 10px", fontVariantNumeric: "tabular-nums", transform: `scale(${1 + 0.45 * sorot})`, transformOrigin: "20% 60%" }}>
       Stok {stok}
-    </div>
+    </div>}
   </div>
 ));
 Rak.displayName = "Rak";
@@ -163,6 +163,15 @@ export const MobilKurir: React.FC<{ putar: number; children?: React.ReactNode }>
   </div>
 );
 
+/** Selembar uang bertuliskan nominalnya, 220 × 120 (gambar umum, bukan uang sungguhan). */
+export const UKURAN_UANG = { w: 220, h: 120 } as const;
+export const Uang: React.FC<{ nominal: string }> = memo(({ nominal }) => (
+  <div style={{ width: 220, height: 120, backgroundColor: warna.navyLembut, border: `4px solid ${warna.navyTerang}`, borderRadius: 6, boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center", ...gayaSemiPadat, fontWeight: 700, fontSize: 36, color: warna.navy }}>
+    {nominal}
+  </div>
+));
+Uang.displayName = "Uang";
+
 /** Amplop titipan uang = Saldo pelanggan, 340 × 220. `uang` 0..1 = lembar uang masuk ke amplop. */
 export const UKURAN_AMPLOP = { w: 340, h: 220 } as const;
 export const Amplop: React.FC<{ nama: string; uang: number; nominal: string }> = ({ nama, uang, nominal }) => (
@@ -172,8 +181,8 @@ export const Amplop: React.FC<{ nama: string; uang: number; nominal: string }> =
       <path d="M8 60 L170 -44 L332 60 Z" fill={warna.mailerTua} />
       <rect x="8" y="58" width="324" height="154" rx="6" fill="#B9BED0" />
     </svg>
-    <div style={{ position: "absolute", left: 60, top: -190 + uang * 220, width: 220, height: 120, opacity: Math.min(1, uang * 6), backgroundColor: warna.navyLembut, border: `4px solid ${warna.navyTerang}`, borderRadius: 6, boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center", ...gayaSemiPadat, fontWeight: 700, fontSize: 36, color: warna.navy }}>
-      {nominal}
+    <div style={{ position: "absolute", left: 60, top: -190 + uang * 220, opacity: Math.min(1, uang * 6) }}>
+      <Uang nominal={nominal} />
     </div>
     <svg width="340" height="220" viewBox="0 0 340 220" style={{ position: "absolute", inset: 0, overflow: "visible" }} aria-hidden>
       <path d="M8 60 L170 158 L332 60 L332 206 Q332 212 326 212 L14 212 Q8 212 8 206 Z" fill={warna.kertas} />
@@ -185,18 +194,20 @@ export const Amplop: React.FC<{ nama: string; uang: number; nominal: string }> =
   </div>
 );
 
-/** Kalender sobek untuk tempo tagihan, 190 × 210. `sobek` 0..1 = lembar `kini` terlepas, `berikut` di baliknya. */
-type LembarKalender = { hari: string; keterangan: string };
-export const Kalender: React.FC<{ kini: LembarKalender; berikut?: LembarKalender; sobek?: number }> = ({ kini, berikut, sobek = 0 }) => {
+/** Kalender sobek, 190 × 210: tempo tagihan, tanggal tutup PO, atau minggu yang berlalu (`kepala`).
+ *  `sobek` 0..1 = lembar `kini` terlepas, `berikut` di baliknya. */
+export type LembarKalender = { hari: string; keterangan?: string };
+export const UKURAN_KALENDER = { w: 190, h: 210 } as const;
+export const Kalender: React.FC<{ kepala?: string; kini: LembarKalender; berikut?: LembarKalender; sobek?: number }> = ({ kepala = "TEMPO", kini, berikut, sobek = 0 }) => {
   const lembar = ({ hari: isi, keterangan }: LembarKalender) => (
     <div style={{ width: 190, height: 158, backgroundColor: warna.kertas, borderRadius: "0 0 6px 6px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
       <div style={{ ...gayaSemiPadat, fontWeight: 800, fontSize: isi.length > 2 ? 46 : 88, lineHeight: 1, color: warna.navy }}>{isi}</div>
-      <div style={{ ...gayaBadan, fontSize: 26, color: tintaPudar(0.7), marginTop: 8 }}>{keterangan}</div>
+      {keterangan ? <div style={{ ...gayaBadan, fontSize: 26, color: tintaPudar(0.7), marginTop: 8 }}>{keterangan}</div> : null}
     </div>
   );
   return (
     <div style={{ position: "relative", width: 190, height: 210, borderRadius: 6, boxShadow: "0 20px 40px -18px rgba(8,6,40,0.6)" }}>
-      <div style={{ ...gayaPadat, height: 52, backgroundColor: warna.tinta, color: warna.kertas, borderRadius: "6px 6px 0 0", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 32, letterSpacing: "0.05em" }}>TEMPO</div>
+      <div style={{ ...gayaPadat, height: 52, backgroundColor: warna.tinta, color: warna.kertas, borderRadius: "6px 6px 0 0", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 32, letterSpacing: "0.05em" }}>{kepala}</div>
       <div style={{ position: "absolute", top: 52 }}>{lembar(berikut ?? kini)}</div>
       {sobek < 1 ? (
         <div style={{ position: "absolute", top: 52, transform: `translateY(${sobek * 150}px) rotate(${sobek * 24}deg)`, opacity: 1 - Math.max(0, sobek - 0.5) * 2, transformOrigin: "0 0" }}>{lembar(kini)}</div>
@@ -242,3 +253,27 @@ export const RakDinding: React.FC<{ lebar: number }> = memo(({ lebar }) => (
   </svg>
 ));
 RakDinding.displayName = "RakDinding";
+
+/** Jendela website toko (bentuk umum, tanpa merek peramban), 660 × 560: yang tidak dimiliki toko di awal cerita. */
+export const UKURAN_SITUS = { w: 660, h: 560 } as const;
+export const Situs: React.FC<{ foto: React.ReactNode[] }> = memo(({ foto }) => (
+  <div style={{ width: 660, height: 560, backgroundColor: warna.kertas, borderRadius: 14, overflow: "hidden", boxShadow: "0 40px 70px -30px rgba(8, 6, 40, 0.75)" }}>
+    <div style={{ height: 76, backgroundColor: warna.mailerTua, display: "flex", alignItems: "center", gap: 12, padding: "0 22px" }}>
+      {[0, 1, 2].map((i) => (
+        <span key={i} style={{ width: 18, height: 18, borderRadius: 9, backgroundColor: tintaPudar(0.28) }} />
+      ))}
+      <span style={{ ...gayaBadan, flex: 1, marginLeft: 10, height: 48, borderRadius: 24, backgroundColor: warna.kertas, fontSize: 28, lineHeight: "46px", padding: "0 24px", color: tintaPudar(0.75) }}>website toko Anda</span>
+    </div>
+    <div style={{ height: 104, backgroundColor: warna.navyTerang, display: "flex", alignItems: "center", padding: "0 32px", ...gayaJudul, fontSize: 50, color: warna.kertas }}>Toko Anda</div>
+    <div style={{ display: "flex", gap: 22, padding: "30px 32px" }}>
+      {foto.map((f, i) => (
+        <div key={i} style={{ flex: 1 }}>
+          <div style={{ height: 214, borderRadius: 8, backgroundColor: warna.navyLembut, display: "flex", alignItems: "center", justifyContent: "center" }}>{f}</div>
+          <div style={{ height: 18, width: "84%", borderRadius: 9, backgroundColor: warna.mailerTua, marginTop: 20 }} />
+          <div style={{ height: 18, width: "54%", borderRadius: 9, backgroundColor: warna.navyTerang, marginTop: 14 }} />
+        </div>
+      ))}
+    </div>
+  </div>
+));
+Situs.displayName = "Situs";

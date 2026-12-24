@@ -3,6 +3,8 @@
 
   python3 scripts/rekam/susun-reel.py <id> --reel <folder> --cek            # cetak jadwal + peringatan, tanpa video (±2 dtk)
   python3 scripts/rekam/susun-reel.py <id> --reel <folder> [--segmen 3,4]   # tulis public/rekaman/<id>.mp4 + .json
+  python3 scripts/rekam/susun-reel.py <id> --reel <folder> --data           # hanya .json (letak kotak diubah, videonya tetap)
+Sesudahnya selalu: python3 scripts/rekam/rapikan-kotak.py <id>
 
 <folder>/NN/reel.json + PNG = satu potongan layar (urutan kalimat "tampilan": "layar" di naskah). Waktu kata: scripts/rekam/<kode>-waktu-kata.json.
 Waktu yang perlu digeser sesudah direkam ditulis di scripts/rekam/<kode>-geser.json ({"NN": {"no": {"w": …}, "tambah": [sorot baru]}}); potretnya tidak diubah. `gerak: "lebur"` mematikan gerak lembar bawah.
@@ -18,7 +20,7 @@ from PIL import Image
 
 FPS, W, H = 60, 976, 2112
 LEBUR, LEMBAR, GESER, TEMPAT = 0.13, 0.28, 0.42, 0.2   # lama pergantian (detik)
-p = argparse.ArgumentParser(); p.add_argument('id'); p.add_argument('--reel', required=True); p.add_argument('--cek', action='store_true')
+p = argparse.ArgumentParser(); p.add_argument('id'); p.add_argument('--reel', required=True); p.add_argument('--cek', action='store_true'); p.add_argument('--data', action='store_true')
 p.add_argument('--segmen'); p.add_argument('--keluar', default='public/rekaman'); p.add_argument('--kerja', default='out/reel')
 A = p.parse_args(); KODE = A.id.split('-')[0]
 N = json.load(open(f'naskah/tutorial/{A.id}.json')); KATA = json.load(open(f'scripts/rekam/{KODE}-waktu-kata.json')); KAL = N['kalimat']
@@ -206,7 +208,7 @@ def main():
     # Di sela analogi gambar akhir potongan ditahan, lalu diganti gambar awal potongan berikutnya di tengah sela.
     batas = [0] + [round((S[i][3] + S[i + 1][2]) / 2 * FPS) for i in range(len(S) - 1)] + [round(akhir * FPS)]
     os.makedirs(A.kerja, exist_ok=True); os.makedirs(A.keluar, exist_ok=True)
-    kerja = [(n, J[n - 1], batas[n - 1], batas[n], not A.cek and n in pilih) for n in range(1, len(S) + 1)]
+    kerja = [(n, J[n - 1], batas[n - 1], batas[n], not A.cek and not A.data and n in pilih) for n in range(1, len(S) + 1)]
     kerja.sort(key=lambda x: x[2] - x[3])
     with ProcessPoolExecutor(4) as e: H_ = sorted(e.map(kerjakan, kerja))
     ketukan = []; awas = []
@@ -236,12 +238,14 @@ def main():
         if i and not k.get('sorot') and not ketukan[i - 1].get('sorot') and k['t'] - ketukan[i - 1]['t'] < .9: awas.append(f"klik {ketukan[i - 1]['label']} lalu {k['label']}: jaraknya {k['t'] - ketukan[i - 1]['t']:.2f} dtk ({k['t']:.2f})")
     print('\n' + '\n'.join('AWAS ' + a for a in awas))
     if A.cek: return
+    data = {'lebar': 390, 'tinggi': 844, 'durasi': akhir, 'langkah': N['langkah'], 'potongan': [{'mulai': s[2], 'selesai': s[3]} for s in S], 'ketukan': ketukan}
+    json.dump(data, open(f'{A.keluar}/{A.id}.json', 'w'), ensure_ascii=False, indent=1)
+    if A.data: return
     ada = [f'{A.kerja}/{n:02d}.mp4' for n in range(1, len(S) + 1)]
     if not all(map(os.path.exists, ada)): sys.exit('belum semua potongan ada; jalankan tanpa --segmen')
     open(f'{A.kerja}/daftar.txt', 'w').write(''.join(f"file '{os.path.abspath(f)}'\n" for f in ada))
     mp4 = f'{A.keluar}/{A.id}.mp4'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{A.kerja}/daftar.txt', '-c', 'copy', '-movflags', '+faststart', mp4], check=True)
-    json.dump({'lebar': 390, 'tinggi': 844, 'durasi': akhir, 'langkah': N['langkah'], 'potongan': [{'mulai': s[2], 'selesai': s[3]} for s in S], 'ketukan': ketukan}, open(f'{A.keluar}/{A.id}.json', 'w'), ensure_ascii=False, indent=1)
     q = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=width,height,avg_frame_rate,nb_read_packets,color_space', '-of', 'csv=p=0', mp4], capture_output=True, text=True).stdout.strip()
     print(mp4, q, '| seharusnya', round(akhir * FPS), 'bingkai')
 

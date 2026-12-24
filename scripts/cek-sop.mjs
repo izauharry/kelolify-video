@@ -181,11 +181,13 @@ const zoomKetukan = new Map();
     const [mendekat, sebelum, menjauh] = [0.9, 0.25, 0.6];
     const zb = (k) => k.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(k.w, 1)));
     const titik = [...rek.ketukan].sort((a, b) => a.t - b.t);
+    // Episode bergantian (A03): tiap bagian layar punya kameranya sendiri, jadi kelompoknya putus di antara dua potongan.
+    const bagianLayar = (t) => (rek.potongan ?? []).findIndex((p) => t >= p.mulai && t < p.selesai);
     const kel = [];
     for (const p of titik) {
       const g = kel[kel.length - 1], q = g?.[g.length - 1];
       const tahan = q ? (q.sorot ? (q.lama ?? 2) : 0.7) : 0;
-      if (q && p.t - sebelum - mendekat - (q.t + tahan + menjauh) <= JEDA) g.push(p);
+      if (q && bagianLayar(q.t) === bagianLayar(p.t) && p.t - sebelum - mendekat - (q.t + tahan + menjauh) <= JEDA) g.push(p);
       else kel.push([p]);
     }
     for (const g of kel) {
@@ -229,7 +231,10 @@ const zoomKetukan = new Map();
         kiri: (o) => garis(x + o, y, x + o, y + h), kanan: (o) => garis(x + w + o, y, x + w + o, y + h),
       };
       for (const [nama, f] of Object.entries(tepi)) {
-        const skor = Math.min(f(-3), f(3));
+        // Elemen menempel tepi layar (mis. tab paling kanan): di luarnya tidak ada isi yang bisa terpotong.
+        if ((nama === "kiri" && x <= 1) || (nama === "kanan" && x + w >= W - 1)) continue;
+        // f(0): baris teks yang rapat (stiker barcode, sela 2 px) = tepinya tepat di sela, jadi tidak memotong apa pun.
+        const skor = Math.min(f(-3), f(0), f(3));
         if (skor > 0.02) GAGAL(`${komp(k.t)} dtk "${k.label}": tepi ${nama} kotak memotong isi layar (skor ${skor.toFixed(2)}): kotak tidak pas dengan elemennya, atau elemennya tidak tampil`);
       }
     }
@@ -249,11 +254,38 @@ const zoomKetukan = new Map();
     const dir = execFileSync("mktemp", ["-d"]).toString().trim();
     const a = Math.max(0, nas.potong.mulai), b = nas.potong.selesai;
     execFileSync("ffmpeg", ["-v", "error", "-ss", String(a), "-to", String(b), "-i", mp4, "-vf", "fps=2,format=gray", `${dir}/b%04d.png`]);
+    // Layar yang diam cukup dibaca sekali: buang bingkai yang sama dengan bingkai terakhir yang disimpan (rekaman 8 menit: ±970 → ±270 bingkai).
+    // Bagian analogi (A03) tidak memakai rekaman, jadi bingkainya juga dibuang.
+    {
+      const w = 98, h = 212, n = w * h;
+      const kecil = execFileSync("ffmpeg", ["-v", "error", "-ss", String(a), "-to", String(b), "-i", mp4, "-vf", `fps=2,scale=${w}:${h}:flags=area,format=gray`, "-f", "rawvideo", "-"], { maxBuffer: 4e8 });
+      const buang = [];
+      let simpan = -1;
+      for (let i = 0; i * n < kecil.length; i++) {
+        const t = a + i / 2;
+        let beda = Infinity;
+        if (simpan >= 0) {
+          let terbesar = 0;
+          // Tulisan kecil yang berganti tidak terasa di rata-rata satu layar: bandingkan per petak 14 × 15 titik.
+          for (let py = 0; py < h; py += 15) for (let px = 0; px < w; px += 14) {
+            let j = 0, c = 0;
+            for (let y = py; y < Math.min(h, py + 15); y++) for (let x = px; x < Math.min(w, px + 14); x++) { j += Math.abs(kecil[i * n + y * w + x] - kecil[simpan * n + y * w + x]); c++; }
+            terbesar = Math.max(terbesar, j / c);
+          }
+          beda = terbesar;
+        }
+        const layar = !rek.potongan || rek.potongan.some((p) => t >= p.mulai - 0.5 && t <= p.selesai + 0.5);
+        if (layar && beda > 1.5) simpan = i;
+        else buang.push(`b${String(i + 1).padStart(4, "0")}.png`);
+      }
+      if (buang.length) execFileSync("rm", ["-f", ...buang.map((f) => `${dir}/${f}`)]);
+    }
     const hasil = execFileSync("bash", ["-c", `cd ${dir} && ls b*.png | xargs -P 4 -I{} sh -c 'OMP_THREAD_LIMIT=1 tesseract {} - -l ind 2>/dev/null | tr "\\n" " " | sed "s/^/{}\\t/"; echo'`]).toString();
     const temuan = new Map();
     for (const baris of hasil.split("\n")) {
       const [f, isi] = baris.split("\t");
-      const m = isi?.match(POLA);
+      // "Gagal (0)" = nama status di papan PreOrder (chip dan tombolnya), bukan pesan error.
+      const m = isi?.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").match(POLA);
       if (m) temuan.set(f, m[0]);
     }
     for (const [f, kata] of [...temuan].sort()) {

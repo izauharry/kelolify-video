@@ -29,7 +29,7 @@ LabelOrang.displayName = "LabelOrang";
  * Pena dengan label nama yang memegangnya. Mata pena tepat di (0, 0) wadahnya. `anda` = admin toko:
  * labelnya kuning di sepanjang episode, supaya penonton langsung tahu mana bagian mereka.
  */
-export const Pena: React.FC<{ nama: string; anda?: boolean }> = memo(({ nama, anda = false }) => (
+export const Pena: React.FC<{ nama: string; anda?: boolean; labelKiri?: boolean }> = memo(({ nama, anda = false, labelKiri = false }) => (
   <div style={{ position: "relative", width: 0, height: 0 }}>
     <svg width="190" height="190" viewBox="0 -190 190 190" style={{ position: "absolute", left: 0, top: -190, overflow: "visible" }} aria-hidden>
       <g transform="rotate(42)">
@@ -42,7 +42,7 @@ export const Pena: React.FC<{ nama: string; anda?: boolean }> = memo(({ nama, an
       </g>
     </svg>
     {/* label di bawah mata pena: baris di bawahnya selalu masih kosong, dan label tetap di zona aman */}
-    <div style={{ position: "absolute", left: -30, top: 28 }}>
+    <div style={{ position: "absolute", ...(labelKiri ? { right: 6 } : { left: -30 }), top: 28 }}>
       <LabelOrang nama={nama} anda={anda} />
     </div>
   </div>
@@ -214,3 +214,43 @@ export const LabelBenda: React.FC<{ children: React.ReactNode; ukuran?: number; 
     {children}
   </div>
 );
+
+/** Angka di lingkaran navy, berpusat di (0, 0) wadahnya: hitungan barang atau angka yang dijumlahkan. */
+export const Angka: React.FC<{ n: number | string; ukuran?: number }> = memo(({ n, ukuran = 68 }) => (
+  <div style={{ ...gayaSemiPadat, fontWeight: 800, position: "absolute", left: -ukuran / 2, top: -ukuran / 2, width: ukuran, height: ukuran, borderRadius: ukuran / 2, boxSizing: "border-box", border: `4px solid ${warna.kertas}`, backgroundColor: warna.navy, color: warna.kertas, fontSize: ukuran * 0.56, lineHeight: `${ukuran - 9}px`, textAlign: "center", boxShadow: "0 8px 18px -4px rgba(8, 6, 40, 0.6)" }}>
+    {n}
+  </div>
+));
+Angka.displayName = "Angka";
+
+/** Silang besar "tidak lewat sini", digambar dua goresan (`p` 0..1). */
+export const Silang: React.FC<{ p: number; sisi: number }> = ({ p, sisi }) => {
+  const satu = Math.min(1, p * 2);
+  const dua = Math.max(0, p * 2 - 1);
+  const goresan = (x1: number, y1: number, x2: number, y2: number, u: number, tebal: number, isi: string) =>
+    u > 0 ? <path d={`M${x1} ${y1} L${x1 + (x2 - x1) * u} ${y1 + (y2 - y1) * u}`} stroke={isi} strokeWidth={tebal} strokeLinecap="round" /> : null;
+  return (
+    <svg width={sisi} height={sisi} viewBox="0 0 100 100" style={{ display: "block", overflow: "visible" }} aria-hidden>
+      {([[13, warna.navyGelap], [8, warna.kertas]] as const).map(([tebal, isi]) => (
+        <g key={isi}>
+          {goresan(8, 8, 92, 92, satu, tebal, isi)}
+          {goresan(92, 8, 8, 92, dua, tebal, isi)}
+        </g>
+      ))}
+    </svg>
+  );
+};
+
+/** Titik klik seperti di rekaman layar, berpusat di (0, 0): menekan pada detik `klik`, lalu riaknya melebar. */
+export const TitikKlik: React.FC<{ t: number; klik: number }> = ({ t, klik }) => {
+  const d = t - klik;
+  if (d < -0.5 || d > 0.4) return null;
+  const riak = Math.max(0, d / 0.4);
+  const tekan = 1 - 0.18 * Math.max(0, 1 - Math.abs(d) / 0.12);
+  return (
+    <>
+      {d >= 0 ? <div style={{ position: "absolute", left: -30 * (1 + riak * 1.6), top: -30 * (1 + riak * 1.6), width: 60 * (1 + riak * 1.6), height: 60 * (1 + riak * 1.6), borderRadius: "50%", boxSizing: "border-box", border: `5px solid ${warna.kertas}`, opacity: 1 - riak }} /> : null}
+      <div style={{ position: "absolute", left: -30, top: -30, width: 60, height: 60, borderRadius: 30, boxSizing: "border-box", backgroundColor: "rgba(39, 34, 143, 0.4)", border: `5px solid ${warna.kertas}`, boxShadow: "0 6px 14px rgba(8, 6, 40, 0.5)", opacity: Math.min(1, (d + 0.5) / 0.12, Math.max(0, (0.32 - d) / 0.15)), transform: `scale(${tekan})` }} />
+    </>
+  );
+};

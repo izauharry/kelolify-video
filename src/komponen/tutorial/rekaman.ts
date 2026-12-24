@@ -59,7 +59,14 @@ export type DataRekaman = {
   situs?: { t: number; nama: string }[];
   /** Warna bilah status HP mengikuti layar (mis. layar utama berwarna). Mulai `t`, melebur 0,28 dtk. Kosong = putih. */
   bilahStatus?: { t: number; latar: string; teks: string }[];
+  /** Potongan layar di episode yang bergantian dengan analogi (A03); di luarnya gambar rekaman hanya ditahan. */
+  potongan?: { mulai: number; selesai: number }[];
+  /** Detik potongan ini berganti ke bagian lain: kamera tidak menjauh lagi bila sisa waktunya < `SISA_MENJAUH`. */
+  akhir?: number;
 };
+
+/** Sisa waktu terpendek (detik) sesudah kamera selesai menahan supaya masih pantas menjauh sebelum bagiannya berganti. */
+export const SISA_MENJAUH = 2;
 
 /** Kalimat narasi/subtitle. `mulai`/`selesai` dalam detik rekaman. */
 export type Kalimat = {
@@ -70,6 +77,12 @@ export type Kalimat = {
   selesai: number;
   /** Berkas narasi kalimat ini di `public/` (mis. `suara/tutorial/00-contoh/01.mp3`). */
   narasi?: string;
+  /** Episode bergantian (A03): kalimat ini tampil di atas adegan analogi atau layar Kelolify. Kosong = layar. */
+  tampilan?: "analogi" | "layar";
+  /** Kelompok langkahnya; untuk analogi = id di `src/video/tutorial/analogi/daftar.ts`. */
+  adegan?: string;
+  /** Chat pelanggan yang tampil di atas layar HP (detik sejak kalimat ini mulai). */
+  chat?: { nama: string; pesan: string; jam: string; mulai: number; lama: number };
 };
 
 /** Tempo kamera (detik relatif terhadap ketukan). */
@@ -188,7 +201,8 @@ export const kameraPada = (detik: number, data: DataRekaman): Kamera => {
     // Mendekat sebelum ketukan pertama, tetap dekat sampai ketukan terakhir, lalu menahan + menjauh.
     // (Dulu Math.max(kemajuan(min(detik, awal.t)), …) bernilai 1 selamanya sesudah kelompok lewat: kamera
     // tersangkut di tombol terakhir kelompok pertama yang lewat; ketahuan di pratinjau ep3 18 Des.)
-    const k = detik < awal.t ? kemajuanKamera(detik, awal.t, 0) : detik <= akhir.t ? 1 : kemajuanKamera(detik, akhir.t, akhir.tahan);
+    const mepet = g === kel[kel.length - 1] && data.akhir !== undefined && data.akhir - (akhir.t + akhir.tahan) < SISA_MENJAUH;
+    const k = detik < awal.t ? kemajuanKamera(detik, awal.t, 0) : detik <= akhir.t || mepet ? 1 : kemajuanKamera(detik, akhir.t, akhir.tahan);
     if (k <= 0) continue;
     // Titik aktif: geser dari titik sebelumnya ke titik berikutnya selama `mendekat` detik sebelum ketukannya.
     let p = awal;

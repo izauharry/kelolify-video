@@ -16,7 +16,7 @@
     {
       "nomor": 1,
       "judul": "Open PO: buku masih dibuka",
-      "mulai": 0.4
+      "mulai": 25.018
     },
     {
       "nomor": 2,
@@ -197,6 +197,13 @@
       "teks": "Sekarang kita catat pesanan Sari yang masuk lewat WhatsApp.",
       "tampilan": "layar",
       "adegan": "open-po",
+      "chat": {
+        "nama": "Sari",
+        "pesan": "Kak, tolong catatkan Gamis Aisyah Mocca M, 1 pcs ya",
+        "jam": "10.24",
+        "mulai": 0.9,
+        "lama": 2.95
+      },
       "narasiDari": "[friendly] Sekarang kita catat pesanan Sari yang masuk lewat WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A03-fundamental-alur-order/013.mp3"
     },
@@ -552,7 +559,7 @@
       "selesai": 204.783,
       "teks": "Sekarang tiap barang ditempeli stiker nama pemesannya.",
       "tampilan": "analogi",
-      "adegan": "po-datang",
+      "adegan": "stiker",
       "narasiDari": "[cheerfully] Sekarang tiap barang ditempeli stiker nama pemesannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A03-fundamental-alur-order/050.mp3"
     },
@@ -561,7 +568,7 @@
       "selesai": 208.627,
       "teks": "Jadi barangnya tidak tertukar waktu dibagi ke pelanggan.",
       "tampilan": "analogi",
-      "adegan": "po-datang",
+      "adegan": "stiker",
       "narasiDari": "[friendly] Jadi barangnya tidak tertukar waktu dibagi ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A03-fundamental-alur-order/051.mp3"
     },
@@ -723,6 +730,13 @@
       "teks": "Kalau pesannya lewat WhatsApp, Anda yang mencatat. Misalnya, pesanan Dewi.",
       "tampilan": "layar",
       "adegan": "ready-stock",
+      "chat": {
+        "nama": "Dewi",
+        "pesan": "Kak, aku mau Hijab Voal warna Dusty, 1 ya",
+        "jam": "14.10",
+        "mulai": 0.7,
+        "lama": 4.0
+      },
       "narasiDari": "[friendly] Kalau pesannya lewat WhatsApp, Anda yang mencatat. Misalnya, pesanan Dewi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A03-fundamental-alur-order/068.mp3"
     },

@@ -1,8 +1,10 @@
+import { warna } from "../../../brand";
 import {
   Benda,
   Kresek,
   lintasan,
   masukWadah,
+  Orang,
   UKURAN_BAJU,
   UKURAN_HIJAB,
   type BarisBuku,
@@ -14,7 +16,9 @@ import {
 
 /**
  * Bahan bersama adegan analogi episode A03 "Fundamental alur order": toko online tanpa website, dengan
- * buku pesanan PO, kresek pesanan, dan kresek kirim. Tiap adegan menerima `t` = detik sejak adegannya mulai.
+ * buku pesanan PO, kresek pesanan, dan kresek kirim. Tiap adegan menerima `t` = detik sejak kalimat pertamanya
+ * mulai (sedikit di bawah 0 dan sedikit lewat akhirnya selama layar bergeser). Angka detik di adegan diambil
+ * dari waktu kata di suara jadinya (`scripts/rekam/A03-waktu-kata.json`), jadi geraknya jatuh di kata yang disebut.
  *
  * Data fiktif, sama dari awal sampai akhir supaya ceritanya nyambung:
  * PO Gamis Aisyah: Rina 2 Olive M, Sari 1 Mocca M, Dewi 2 Mocca M (5 pcs), yang datang baru 4 pcs.
@@ -38,6 +42,30 @@ export const RUPA: Record<"Rina" | "Sari" | "Dewi", { warnaKain: WarnaKain; baju
 };
 
 export const halus = (n: number) => n * n * (3 - 2 * n);
+
+/** Sekali 0 → 1 → 0: benda yang sedang disebut membesar sebentar. */
+export const denyut = (t: number, mulai: number, lama = 0.6) => (t <= mulai || t >= mulai + lama ? 0 : Math.sin((Math.PI * (t - mulai)) / lama));
+
+/** Goyang kecil dua kali: "barang ini yang dimaksud". */
+export const goyang = (t: number, mulai: number, lama = 1) => (t < mulai || t > mulai + lama ? 0 : Math.sin(((t - mulai) / lama) * Math.PI * 4) * 4 * (1 - (t - mulai) / lama));
+
+/** Foto profil bundar pelanggan di chat. */
+export const Foto: React.FC<{ siapa: keyof typeof RUPA }> = ({ siapa }) => (
+  <div style={{ width: 96, height: 96, borderRadius: 48, overflow: "hidden", backgroundColor: warna.navyLembut, flexShrink: 0 }}>
+    <div style={{ transform: "scale(0.5) translate(-112px, -118px)", width: 220 }}>
+      <Orang {...RUPA[siapa]} />
+    </div>
+  </div>
+);
+
+/** Panah yang digambar bertahap di panggung. `ujung` = letak dan arah kepala panah (derajat, 0 = kanan). */
+export const Panah: React.FC<{ d: string; panjang: number; p: number; ujung: { x: number; y: number; arah: number }; isi?: string }> = ({ d, panjang, p, ujung, isi = warna.stabilo }) =>
+  p <= 0 ? null : (
+    <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: "absolute", left: 0, top: 0 }} aria-hidden>
+      <path d={d} fill="none" stroke={isi} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" strokeDasharray={panjang} strokeDashoffset={panjang * (1 - p)} />
+      <path d="M-20 -18 L4 0 L-20 18" transform={`translate(${ujung.x} ${ujung.y}) rotate(${ujung.arah})`} fill="none" stroke={isi} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" opacity={p > 0.9 ? 1 : 0} />
+    </svg>
+  );
 
 /** Buku tertutup berskala `s`: tengahnya di `cx`, alasnya di `alas`. */
 export const letakBuku = (cx: number, alas: number, s: number): Pose => ({ x: cx - 450, y: alas - 310 - 310 * s, s });
