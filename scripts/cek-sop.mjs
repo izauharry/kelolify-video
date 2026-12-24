@@ -131,6 +131,9 @@ if (id >= "12") {
 }
 
 // 2c. Judul langkah tidak boleh terpotong "..." di bar langkah (ep13): muat ±34 huruf.
+// Jumlah huruf saja meloloskan judul 33 huruf yang lebar hurufnya melebihi bar (A05, 24 Des 2026): hitung kira-kira lebarnya.
+const lebarJudul = (s) => [...s].reduce((n, c) => n + (/[ iljtfr.,:'I]/.test(c) ? 0.5 : /[mwMW]/.test(c) ? 1.4 : 1), 0);
+if (id >= "A05") for (const l of nas.langkah) if (lebarJudul(l.judul) > 28) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar, terpotong jadi "…" di bar langkah`);
 if (id >= "13") for (const l of nas.langkah) if (l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": ${l.judul.length} huruf, terpotong di bar langkah (maks 34)`);
 
 // 2d. Episode beranalogi (A03, pemilik 24 Des 2026: "Layar kelolify ya tunjukkan juga caranya"; SOP 7c): tiap langkah = analogi dulu, lalu
@@ -260,8 +263,10 @@ const zoomKetukan = new Map();
     const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b|\bme(ncari|nghitung|meriksa|mproses|nyimpan|nyiapkan|ngirim|mbuat|nerbitkan)( \w+)? ?(\.{2,3}|…)/i;
     for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) {
       // "Gagal (0)" = nama status di papan PreOrder (chip dan tombolnya), bukan pesan error.
+      // "Gagal Produksi", "Batalkan Gagal", dan badge GAGAL di Detail Produksi = fitur barang gagal diproduksi (A07), bukan pesan error.
+      // "tandai ready, gagal produksi" di keterangan izin admin dan "gagal kirim" di daftar Log Aktivitas (A15) juga nama fitur.
       // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
-      const m = isi.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
+      const m = isi.replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }

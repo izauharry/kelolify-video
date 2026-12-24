@@ -255,6 +255,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5af. **Kamera tidak menunggu di layar kosong** (A03, 24 Des 2026): sesudah klik yang mengganti halaman, tempat yang tadi diklik sering kosong, padahal kameranya
    baru berangkat ±1,2 dtk sebelum elemen berikutnya. Di A03 layarnya putih sampai 1,8 dtk saat narasi sudah membahas hasilnya; lolos dari potret per klik karena
    terjadi di antara dua klik. `node scripts/kamera-kosong.mjs <id>` membuat kameranya langsung berangkat. Diperiksa cek-sop 4o (maks 0,9 dtk).
+5ag. **Judul langkah utuh, kata tidak terbelah** (A05, 24 Des 2026): judul yang terlalu lebar terpotong jadi "…" di bar langkah (dihitung `cek-sop.mjs`),
+  dan "DP-nya" atau "dua-duanya" tidak boleh terbelah di ujung baris subtitle (`SubtitleKalimat` memakai tanda hubung tak terputus). Lihat juga tanggal
+  dan angka contoh di pembuka: harus sama dengan yang diisi di langkah-langkahnya.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
    PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
@@ -296,6 +299,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   langkah di `scripts/rekam/<kode>-langkah.cjs`, lalu `susun-reel.py` menatanya ke waktu kata di suara jadi. Klik dan sorot disebut dengan kata yang
   diucapkan (`"w": "Tandai"`), jadi tidak ada jeda memuat, tidak ada kedipan halaman, dan rekaman tidak perlu diulang saat waktunya digeser.
   Langkah yang mengubah data hanya bisa dipotret sekali: catat mana saja, dan jangan jalankan ulang.
+- **Sorot menunggu gulirnya selesai** (A15, 24 Des 2026): sorot yang waktunya jatuh saat layar masih bergulir dianggap "isinya berganti" oleh `tampil-sampai.py`, jadi
+  kotaknya cuma tampil 0,1 dtk. Mulai sorot ±0,12 dtk sesudah gulir berhenti (lihat `tampilSejak` di keluaran `--cek`). Sesudah kotaknya rapi, gambar semua kotak di atas
+  rekaman jadi dan lihat satu per satu. Kode internal di layar (mis. "(mig 4330)") dihapus dari potretnya, lalu dilaporkan sebagai temuan aplikasi.
 - **Jumlah bingkai hasil gabungan harus sama** dengan yang dicetak `susun-reel.py` ("seharusnya N"). Butir terakhir yang melewati ujung langkah
   membuat semua langkah sesudahnya terlambat dari suara (A04: 0,2 dtk); skripnya memberi AWAS, majukan butir itu lewat `-geser.json`.
 - **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar

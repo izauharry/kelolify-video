@@ -1,6 +1,6 @@
 # A15 · Atur admin dan izinnya (serial tutorial admin)
 
-- **Status:** naskah versi 1 (168 kalimat, 15 langkah) DISETUJUI pemilik 24 Des 2026 17.51 WIB. Suara Laras 168 kalimat (10:57) selesai 24 Des 19.20 WIB, menunggu ACC pemilik.
+- **Status:** naskah versi 1 (168 kalimat, 15 langkah) DISETUJUI pemilik 24 Des 2026 17.51 WIB. Suara Laras 168 kalimat (10:57) selesai 24 Des 19.20 WIB, di-ACC pemilik 19.23 WIB.
 - **Data:** `naskah/tutorial/A15-manajemen-admin.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Manajemen Admin (`/admin/settings/admin-management`), empat tab, plus halaman Edit Akun.
 - **Batas dengan episode lain:** A12 menjelaskan fungsi admin handler dan mengubah handler satu pelanggan; A14 mengatur handler otomatis di Grup Pelanggan. Di sini langkah 11 membagi mitra dari halaman Pelanggan (Edit dan Aksi Masal), tanpa memakai tab Assignment.
