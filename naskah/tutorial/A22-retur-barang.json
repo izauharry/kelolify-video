@@ -1,0 +1,984 @@
+{
+  "id": "A22-retur-barang",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu mengikuti suara yang di-ACC pemilik 25 Des 2026.",
+  "label": "Tutorial admin · Episode 22",
+  "judul": "Barang balik? Catat returnya",
+  "sorotJudul": "Catat returnya",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A22-retur-barang",
+  "potong": {
+    "mulai": 0,
+    "selesai": 497.74
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kapan retur dicatat",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Buka lewat Retur Barang",
+      "mulai": 29.82
+    },
+    {
+      "nomor": 3,
+      "judul": "Buka Retur dari menu Akun",
+      "mulai": 56.291
+    },
+    {
+      "nomor": 4,
+      "judul": "Baca kartu barang yang diretur",
+      "mulai": 77.201
+    },
+    {
+      "nomor": 5,
+      "judul": "Tukar ukuran / model",
+      "mulai": 104.902
+    },
+    {
+      "nomor": 6,
+      "judul": "Cek dulu di Konfirmasi Retur",
+      "mulai": 142.052
+    },
+    {
+      "nomor": 7,
+      "judul": "Buat Pesanan Pengganti",
+      "mulai": 172.192
+    },
+    {
+      "nomor": 8,
+      "judul": "Bayar pakai Potong Saldo",
+      "mulai": 200.852
+    },
+    {
+      "nomor": 9,
+      "judul": "Barang rusak/cacat",
+      "mulai": 232.392
+    },
+    {
+      "nomor": 10,
+      "judul": "Barang PO yang diretur",
+      "mulai": 268.172
+    },
+    {
+      "nomor": 11,
+      "judul": "Hitungan Refund ke saldo",
+      "mulai": 302.172
+    },
+    {
+      "nomor": 12,
+      "judul": "Riwayat retur pelanggan",
+      "mulai": 339.033
+    },
+    {
+      "nomor": 13,
+      "judul": "Retur Produksi: siapkan barangnya",
+      "mulai": 368.733
+    },
+    {
+      "nomor": 14,
+      "judul": "Retur Produksi ke supplier",
+      "mulai": 398.963
+    },
+    {
+      "nomor": 15,
+      "judul": "Saldo Merek dan Batalkan",
+      "mulai": 436.263
+    },
+    {
+      "nomor": 16,
+      "judul": "Retur yang rapi, ringkasnya",
+      "mulai": 467.263
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.49,
+      "teks": "Halo! Ada paket balik karena ukurannya tidak pas atau barangnya cacat?",
+      "narasiDari": "[cheerfully] Halo! Ada paket balik karena ukurannya tidak pas atau barangnya cacat? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/001.mp3"
+    },
+    {
+      "mulai": 5.79,
+      "selesai": 9.68,
+      "teks": "Kalau cuma dicatat di chat, stok dan uangnya gampang selisih.",
+      "narasiDari": "[friendly] Kalau cuma dicatat di chat, stok dan uangnya gampang selisih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/002.mp3"
+    },
+    {
+      "mulai": 9.98,
+      "selesai": 13.23,
+      "teks": "Di Kelolify, retur dicatat di satu halaman.",
+      "narasiDari": "[friendly] Di Kelolify, retur dicatat di satu halaman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/003.mp3"
+    },
+    {
+      "mulai": 13.53,
+      "selesai": 17.42,
+      "teks": "Stoknya kembali, dan uang pelanggan masuk ke saldonya.",
+      "narasiDari": "[warmly] Stoknya kembali, dan uang pelanggan masuk ke saldonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/004.mp3"
+    },
+    {
+      "mulai": 17.72,
+      "selesai": 22.41,
+      "teks": "Contohnya pesanan Winda: empat Gamis Sabrina ukuran M, sudah lunas.",
+      "narasiDari": "[friendly] Contohnya pesanan Winda: empat Gamis Sabrina ukuran M, sudah lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/005.mp3"
+    },
+    {
+      "mulai": 22.71,
+      "selesai": 27.76,
+      "teks": "Satu kekecilan, satu kena noda, dan satu lagi jahitannya lepas.",
+      "narasiDari": "[cheerfully] Satu kekecilan, satu kena noda, dan satu lagi jahitannya lepas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/006.mp3"
+    },
+    {
+      "mulai": 28.06,
+      "selesai": 29.72,
+      "teks": "Yuk, kita urus satu per satu.",
+      "narasiDari": "[friendly] Yuk, kita urus satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/007.mp3"
+    },
+    {
+      "mulai": 30.17,
+      "selesai": 32.27,
+      "teks": "Ada dua jalan ke halaman Retur.",
+      "narasiDari": "[cheerfully] Ada dua jalan ke halaman Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/008.mp3"
+    },
+    {
+      "mulai": 32.57,
+      "selesai": 37.35,
+      "teks": "Pertama, dari paketnya. Klik Keep & Kirim, lalu Pengiriman.",
+      "narasiDari": "[warmly] Pertama, dari paketnya. Klik kip dan Kirim, lalu Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/009.mp3"
+    },
+    {
+      "mulai": 37.65,
+      "selesai": 40.6,
+      "teks": "Buka tab Terkirim, lalu klik paket Winda.",
+      "narasiDari": "[friendly] Buka tab Terkirim, lalu klik paket Winda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/010.mp3"
+    },
+    {
+      "mulai": 40.9,
+      "selesai": 43.74,
+      "teks": "Gulir ke bawah, lalu klik Retur Barang.",
+      "sorot": "Retur Barang",
+      "narasiDari": "[cheerfully] Gulir ke bawah, lalu klik Retur Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/011.mp3"
+    },
+    {
+      "mulai": 44.04,
+      "selesai": 47.04,
+      "teks": "Halaman Retur langsung berisi barang milik Winda.",
+      "narasiDari": "[friendly] Halaman Retur langsung berisi barang milik Winda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/012.mp3"
+    },
+    {
+      "mulai": 47.34,
+      "selesai": 51.521,
+      "teks": "Tombol ini muncul kalau paketnya sudah dikirim atau sudah diterima.",
+      "narasiDari": "[friendly] Tombol ini muncul kalau paketnya sudah dikirim atau sudah diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/013.mp3"
+    },
+    {
+      "mulai": 51.821,
+      "selesai": 56.191,
+      "teks": "Barangnya belum dikirim? Pakai Cancel Produk di Keep, bukan Retur.",
+      "narasiDari": "[warmly] Barangnya belum dikirim? Pakai Cancel Produk di kip, bukan Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/014.mp3"
+    },
+    {
+      "mulai": 56.641,
+      "selesai": 60.131,
+      "teks": "Jalan kedua, klik Akun, lalu klik Retur.",
+      "narasiDari": "[cheerfully] Jalan kedua, klik Akun, lalu klik Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/015.mp3"
+    },
+    {
+      "mulai": 60.431,
+      "selesai": 62.371,
+      "teks": "Di atas ada dua pilihan.",
+      "narasiDari": "[cheerfully] Di atas ada dua pilihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/016.mp3"
+    },
+    {
+      "mulai": 62.671,
+      "selesai": 65.951,
+      "teks": "Retur Pelanggan untuk barang yang dikembalikan pelanggan ke Anda.",
+      "sorot": "Retur Pelanggan",
+      "narasiDari": "[friendly] Retur Pelanggan untuk barang yang dikembalikan pelanggan ke Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/017.mp3"
+    },
+    {
+      "mulai": 66.251,
+      "selesai": 69.661,
+      "teks": "Retur Produksi untuk barang yang Anda kembalikan ke supplier.",
+      "sorot": "Retur Produksi",
+      "narasiDari": "[friendly] Retur Produksi untuk barang yang Anda kembalikan ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/018.mp3"
+    },
+    {
+      "mulai": 69.961,
+      "selesai": 72.311,
+      "teks": "Kita mulai dari Retur Pelanggan.",
+      "sorot": "Retur Pelanggan",
+      "narasiDari": "[warmly] Kita mulai dari Retur Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/019.mp3"
+    },
+    {
+      "mulai": 72.611,
+      "selesai": 77.101,
+      "teks": "Ketik nama, nama toko, atau nomor HP, lalu pilih Winda.",
+      "narasiDari": "[friendly] Ketik nama, nama toko, atau nomor hapé, lalu pilih Winda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/020.mp3"
+    },
+    {
+      "mulai": 77.551,
+      "selesai": 81.801,
+      "teks": "Barangnya dikelompokkan per kiriman, lengkap dengan tanggal dan resinya.",
+      "narasiDari": "[cheerfully] Barangnya dikelompokkan per kiriman, lengkap dengan tanggal dan resinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/021.mp3"
+    },
+    {
+      "mulai": 82.101,
+      "selesai": 86.321,
+      "teks": "Jadi kalau Winda sering belanja, Anda tahu ini dari paket mana.",
+      "narasiDari": "[friendly] Jadi kalau Winda sering belanja, Anda tahu ini dari paket mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/022.mp3"
+    },
+    {
+      "mulai": 86.621,
+      "selesai": 92.552,
+      "teks": "Label Ready artinya barang ready stock, dan PO artinya barang preorder.",
+      "narasiDari": "[friendly] Label redi artinya barang redi stok, dan p.o. artinya barang preorder. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/023.mp3"
+    },
+    {
+      "mulai": 92.852,
+      "selesai": 96.492,
+      "teks": "Dikirim 4 pcs adalah jumlah yang dulu Anda kirim.",
+      "narasiDari": "[warmly] Dikirim empat pis adalah jumlah yang dulu Anda kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/024.mp3"
+    },
+    {
+      "mulai": 96.792,
+      "selesai": 99.862,
+      "teks": "Sisa 4 adalah jumlah yang masih bisa diretur.",
+      "narasiDari": "[friendly] Sisa empat adalah jumlah yang masih bisa diretur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/025.mp3"
+    },
+    {
+      "mulai": 100.162,
+      "selesai": 104.802,
+      "teks": "Kalau barangnya banyak, scan atau ketik SKU-nya, lalu klik Cari.",
+      "narasiDari": "[cheerfully] Kalau barangnya banyak, scan atau ketik s.k.u.-nya, lalu klik Cari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/026.mp3"
+    },
+    {
+      "mulai": 105.252,
+      "selesai": 109.022,
+      "teks": "Kita mulai dari yang kekecilan. Winda mau tukar ke ukuran L.",
+      "narasiDari": "[cheerfully] Kita mulai dari yang kekecilan. Winda mau tukar ke ukuran L. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/027.mp3"
+    },
+    {
+      "mulai": 109.322,
+      "selesai": 113.282,
+      "teks": "Di Gamis Sabrina ukuran M, klik tambah sampai angkanya 1.",
+      "narasiDari": "[friendly] Di Gamis Sabrina ukuran M, klik tambah sampai angkanya satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/028.mp3"
+    },
+    {
+      "mulai": 113.582,
+      "selesai": 119.052,
+      "teks": "Di sebelahnya muncul Rp150.000. Itu uang yang kembali ke Winda.",
+      "narasiDari": "[warmly] Di sebelahnya muncul seratus lima puluh ribu rupiah. Itu uang yang kembali ke Winda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/029.mp3"
+    },
+    {
+      "mulai": 119.352,
+      "selesai": 122.912,
+      "teks": "Di Alasan retur, pilih Tukar ukuran / model.",
+      "sorot": "Tukar ukuran / model",
+      "narasiDari": "[friendly] Di Alasan retur, pilih Tukar ukuran atau model. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/030.mp3"
+    },
+    {
+      "mulai": 123.212,
+      "selesai": 126.912,
+      "teks": "Alasannya tidak ada di pilihan? Ketik sendiri di Alasan lain.",
+      "narasiDari": "[cheerfully] Alasannya tidak ada di pilihan? Ketik sendiri di Alasan lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/031.mp3"
+    },
+    {
+      "mulai": 127.212,
+      "selesai": 132.462,
+      "teks": "Catatan internal boleh diisi, misalnya: barang sudah dicek, masih bagus.",
+      "narasiDari": "[friendly] Catatan internal boleh diisi, misalnya: barang sudah dicek, masih bagus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/032.mp3"
+    },
+    {
+      "mulai": 132.762,
+      "selesai": 136.702,
+      "teks": "Sekarang lihat Nasib barang. Yang terpilih Kembali ke stok.",
+      "sorot": "Kembali ke stok",
+      "narasiDari": "[friendly] Sekarang lihat Nasib barang. Yang terpilih Kembali ke stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/033.mp3"
+    },
+    {
+      "mulai": 137.002,
+      "selesai": 140.242,
+      "teks": "Artinya, gamis ini bisa langsung dijual lagi.",
+      "narasiDari": "[warmly] Artinya, gamis ini bisa langsung dijual lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/034.mp3"
+    },
+    {
+      "mulai": 140.542,
+      "selesai": 142.062,
+      "teks": "Klik Proses Retur.",
+      "sorot": "Proses Retur",
+      "narasiDari": "[friendly] Klik Proses Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/035.mp3"
+    },
+    {
+      "mulai": 142.402,
+      "selesai": 146.482,
+      "teks": "Di Konfirmasi Retur, cek barang, jumlah, dan uangnya.",
+      "sorot": "Konfirmasi Retur",
+      "narasiDari": "[cheerfully] Di Konfirmasi Retur, cek barang, jumlah, dan uangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/036.mp3"
+    },
+    {
+      "mulai": 146.782,
+      "selesai": 151.752,
+      "teks": "Refund ke saldo Rp150.000, dan stok 1 pcs kembali ke gudang.",
+      "narasiDari": "[friendly] Refund ke saldo seratus lima puluh ribu rupiah, dan stok satu pis kembali ke gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/037.mp3"
+    },
+    {
+      "mulai": 152.052,
+      "selesai": 156.122,
+      "teks": "Teliti dulu, karena Retur Pelanggan tidak punya tombol batal.",
+      "sorot": "Retur Pelanggan",
+      "narasiDari": "[friendly] Teliti dulu, karena Retur Pelanggan tidak punya tombol batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/038.mp3"
+    },
+    {
+      "mulai": 156.422,
+      "selesai": 159.432,
+      "teks": "Barangnya juga harus sudah Anda terima dan periksa.",
+      "narasiDari": "[warmly] Barangnya juga harus sudah Anda terima dan periksa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/039.mp3"
+    },
+    {
+      "mulai": 159.732,
+      "selesai": 162.892,
+      "teks": "Kalau sudah cocok, klik Ya, Proses Retur.",
+      "sorot": "Proses Retur",
+      "narasiDari": "[friendly] Kalau sudah cocok, klik Ya, Proses Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/040.mp3"
+    },
+    {
+      "mulai": 163.192,
+      "selesai": 169.252,
+      "teks": "Selesai. Stok ukuran M bertambah, dan saldo Winda terisi Rp150.000.",
+      "narasiDari": "[cheerfully] Selesai. Stok ukuran M bertambah, dan saldo Winda terisi seratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/041.mp3"
+    },
+    {
+      "mulai": 169.552,
+      "selesai": 172.092,
+      "teks": "Winda juga dapat pemberitahuan di akunnya.",
+      "narasiDari": "[friendly] Winda juga dapat pemberitahuan di akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/042.mp3"
+    },
+    {
+      "mulai": 172.542,
+      "selesai": 177.142,
+      "teks": "Karena alasannya tukar, ada tombol Buat Pesanan Pengganti. Klik itu.",
+      "sorot": "Buat Pesanan Pengganti",
+      "narasiDari": "[cheerfully] Karena alasannya tukar, ada tombol Buat Pesanan Pengganti. Klik itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/043.mp3"
+    },
+    {
+      "mulai": 177.442,
+      "selesai": 181.132,
+      "teks": "Cari Gamis Sabrina, lalu isi 1 di ukuran L.",
+      "narasiDari": "[warmly] Cari Gamis Sabrina, lalu isi satu di ukuran L. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/044.mp3"
+    },
+    {
+      "mulai": 181.432,
+      "selesai": 184.852,
+      "teks": "Klik Buat Pesanan, dan barangnya masuk ke Keep Winda.",
+      "narasiDari": "[friendly] Klik Buat Pesanan, dan barangnya masuk ke kip Winda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/045.mp3"
+    },
+    {
+      "mulai": 185.152,
+      "selesai": 189.172,
+      "teks": "Lanjut klik Buat Tagihan + Kirim, lalu klik Lanjut.",
+      "sorot": "Buat Tagihan + Kirim",
+      "narasiDari": "[cheerfully] Lanjut klik Buat Tagihan plus Kirim, lalu klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/046.mp3"
+    },
+    {
+      "mulai": 189.472,
+      "selesai": 193.172,
+      "teks": "Cek alamatnya, pilih ekspedisinya, lalu klik Lanjut.",
+      "narasiDari": "[friendly] Cek alamatnya, pilih ekspedisinya, lalu klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/047.mp3"
+    },
+    {
+      "mulai": 193.472,
+      "selesai": 197.852,
+      "teks": "Di sini tertulis Winda punya saldo Rp150.000.",
+      "narasiDari": "[friendly] Di sini tertulis Winda punya saldo seratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/048.mp3"
+    },
+    {
+      "mulai": 198.152,
+      "selesai": 200.752,
+      "teks": "Klik Terbitkan Tagihan + Kirim.",
+      "narasiDari": "[warmly] Klik Terbitkan Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/049.mp3"
+    },
+    {
+      "mulai": 201.202,
+      "selesai": 206.172,
+      "teks": "Tagihannya sudah jadi. Klik Catat Pembayaran, lalu pilih Potong Saldo.",
+      "sorot": "Potong Saldo",
+      "narasiDari": "[cheerfully] Tagihannya sudah jadi. Klik Catat Pembayaran, lalu pilih Potong Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/050.mp3"
+    },
+    {
+      "mulai": 206.472,
+      "selesai": 212.432,
+      "teks": "Nominalnya terisi sendiri, Rp150.000. Harga gamisnya sudah tertutup saldo.",
+      "narasiDari": "[cheerfully] Nominalnya terisi sendiri, seratus lima puluh ribu rupiah. Harga gamisnya sudah tertutup saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/051.mp3"
+    },
+    {
+      "mulai": 212.732,
+      "selesai": 215.342,
+      "teks": "Yang tersisa tinggal ongkir kirim ulangnya.",
+      "narasiDari": "[friendly] Yang tersisa tinggal ongkir kirim ulangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/052.mp3"
+    },
+    {
+      "mulai": 215.642,
+      "selesai": 219.472,
+      "teks": "Klik Tambah metode lain, lalu pilih rekening tujuan transfernya.",
+      "narasiDari": "[friendly] Klik Tambah metode lain, lalu pilih rekening tujuan transfernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/053.mp3"
+    },
+    {
+      "mulai": 219.772,
+      "selesai": 224.892,
+      "teks": "Isi sebesar ongkirnya, cek statusnya Lunas, lalu klik Catat Pembayaran.",
+      "narasiDari": "[warmly] Isi sebesar ongkirnya, cek statusnya Lunas, lalu klik Catat Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/054.mp3"
+    },
+    {
+      "mulai": 225.192,
+      "selesai": 228.302,
+      "teks": "Gamis ukuran L sekarang siap dikemas untuk Winda.",
+      "narasiDari": "[friendly] Gamis ukuran L sekarang siap dikemas untuk Winda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/055.mp3"
+    },
+    {
+      "mulai": 228.602,
+      "selesai": 232.292,
+      "teks": "Penggantinya lebih mahal? Winda tinggal membayar selisihnya.",
+      "narasiDari": "[cheerfully] Penggantinya lebih mahal? Winda tinggal membayar selisihnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/056.mp3"
+    },
+    {
+      "mulai": 232.742,
+      "selesai": 236.902,
+      "teks": "Lanjut ke gamis yang kena noda. Ini tidak bisa dijual lagi.",
+      "narasiDari": "[cheerfully] Lanjut ke gamis yang kena noda. Ini tidak bisa dijual lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/057.mp3"
+    },
+    {
+      "mulai": 237.202,
+      "selesai": 241.242,
+      "teks": "Kembali ke halaman Retur, pilih Winda, lalu isi 1.",
+      "narasiDari": "[friendly] Kembali ke halaman Retur, pilih Winda, lalu isi satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/058.mp3"
+    },
+    {
+      "mulai": 241.542,
+      "selesai": 245.982,
+      "teks": "Kartunya sekarang menulis diretur 1, dan sisanya tinggal 3.",
+      "narasiDari": "[warmly] Kartunya sekarang menulis diretur satu, dan sisanya tinggal tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/059.mp3"
+    },
+    {
+      "mulai": 246.282,
+      "selesai": 249.502,
+      "teks": "Di Alasan retur, pilih Barang rusak/cacat.",
+      "sorot": "Barang rusak/cacat",
+      "narasiDari": "[friendly] Di Alasan retur, pilih Barang rusak atau cacat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/060.mp3"
+    },
+    {
+      "mulai": 249.802,
+      "selesai": 254.312,
+      "teks": "Nasib barang otomatis pindah ke Tidak dijual lagi (rusak).",
+      "sorot": "Tidak dijual lagi (rusak)",
+      "narasiDari": "[cheerfully] Nasib barang otomatis pindah ke Tidak dijual lagi, rusak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/061.mp3"
+    },
+    {
+      "mulai": 254.612,
+      "selesai": 258.422,
+      "teks": "Uang Winda tetap kembali, tapi stoknya tidak bertambah.",
+      "narasiDari": "[friendly] Uang Winda tetap kembali, tapi stoknya tidak bertambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/062.mp3"
+    },
+    {
+      "mulai": 258.722,
+      "selesai": 263.052,
+      "teks": "Modalnya tetap dihitung, jadi kerugiannya terbaca di Laba Rugi.",
+      "narasiDari": "[friendly] Modalnya tetap dihitung, jadi kerugiannya terbaca di Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/063.mp3"
+    },
+    {
+      "mulai": 263.352,
+      "selesai": 268.072,
+      "teks": "Klik Proses Retur, cek sekali lagi, lalu Ya, Proses Retur.",
+      "sorot": "Proses Retur",
+      "narasiDari": "[warmly] Klik Proses Retur, cek sekali lagi, lalu Ya, Proses Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/064.mp3"
+    },
+    {
+      "mulai": 268.522,
+      "selesai": 272.032,
+      "teks": "Barang preorder juga bisa diretur, caranya sama.",
+      "narasiDari": "[cheerfully] Barang preorder juga bisa diretur, caranya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/065.mp3"
+    },
+    {
+      "mulai": 272.332,
+      "selesai": 276.782,
+      "teks": "Contohnya Khimar Sabrina, barang PO Winda yang salah kirim warna.",
+      "narasiDari": "[cheerfully] Contohnya Khimar Sabrina, barang p.o. Winda yang salah kirim warna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/066.mp3"
+    },
+    {
+      "mulai": 277.082,
+      "selesai": 281.162,
+      "teks": "Isi 1, pilih Salah kirim, lalu klik Proses Retur.",
+      "sorot": "Proses Retur",
+      "narasiDari": "[friendly] Isi satu, pilih Salah kirim, lalu klik Proses Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/067.mp3"
+    },
+    {
+      "mulai": 281.462,
+      "selesai": 285.602,
+      "teks": "Bedanya ada di sini: barang PO pindah ke Ready Stok.",
+      "sorot": "Ready Stok",
+      "narasiDari": "[friendly] Bedanya ada di sini: barang p.o. pindah ke redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/068.mp3"
+    },
+    {
+      "mulai": 285.902,
+      "selesai": 287.772,
+      "teks": "Klik Ya, Proses Retur.",
+      "sorot": "Proses Retur",
+      "narasiDari": "[warmly] Klik Ya, Proses Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/069.mp3"
+    },
+    {
+      "mulai": 288.072,
+      "selesai": 291.552,
+      "teks": "Tulisan Masuk Ready Stok menunjukkan nama produk penerimanya.",
+      "sorot": "Ready Stok",
+      "narasiDari": "[friendly] Tulisan Masuk redi stok menunjukkan nama produk penerimanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/070.mp3"
+    },
+    {
+      "mulai": 291.852,
+      "selesai": 294.992,
+      "teks": "Klik tulisannya kalau mau mengecek harga dan stoknya.",
+      "narasiDari": "[cheerfully] Klik tulisannya kalau mau mengecek harga dan stoknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/071.mp3"
+    },
+    {
+      "mulai": 295.292,
+      "selesai": 298.692,
+      "teks": "Di toko lain, barangnya bisa tertahan dulu di Sisa PO.",
+      "narasiDari": "[friendly] Di toko lain, barangnya bisa tertahan dulu di Sisa p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/072.mp3"
+    },
+    {
+      "mulai": 298.992,
+      "selesai": 302.072,
+      "teks": "Itu tergantung setelan Sisa PO di Pengaturan Website.",
+      "narasiDari": "[friendly] Itu tergantung setelan Sisa p.o. di Pengaturan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/073.mp3"
+    },
+    {
+      "mulai": 302.522,
+      "selesai": 305.962,
+      "teks": "Uang yang kembali dihitung dari harga barang yang sudah dibayar.",
+      "narasiDari": "[cheerfully] Uang yang kembali dihitung dari harga barang yang sudah dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/074.mp3"
+    },
+    {
+      "mulai": 306.262,
+      "selesai": 308.012,
+      "teks": "Ongkir tidak ikut dihitung.",
+      "narasiDari": "[friendly] Ongkir tidak ikut dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/075.mp3"
+    },
+    {
+      "mulai": 308.312,
+      "selesai": 312.302,
+      "teks": "Kalau ongkirnya mau diganti, pakai Refund ongkir di halaman Saldo.",
+      "sorot": "Refund ongkir",
+      "narasiDari": "[cheerfully] Kalau ongkirnya mau diganti, pakai Refund ongkir di halaman Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/076.mp3"
+    },
+    {
+      "mulai": 312.602,
+      "selesai": 317.422,
+      "teks": "Sekarang contoh lain. Pesanan Vina sudah dikirim, tapi belum dibayar.",
+      "narasiDari": "[friendly] Sekarang contoh lain. Pesanan Vina sudah dikirim, tapi belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/077.mp3"
+    },
+    {
+      "mulai": 317.722,
+      "selesai": 321.782,
+      "teks": "Waktu barangnya diretur, Refund ke saldo tertulis Rp0.",
+      "narasiDari": "[friendly] Waktu barangnya diretur, Refund ke saldo tertulis nol rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/078.mp3"
+    },
+    {
+      "mulai": 322.082,
+      "selesai": 325.453,
+      "teks": "Ingat, total tagihan Vina tidak berkurang sendiri.",
+      "narasiDari": "[warmly] Ingat, total tagihan Vina tidak berkurang sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/079.mp3"
+    },
+    {
+      "mulai": 325.753,
+      "selesai": 330.073,
+      "teks": "Jadi klik Edit Tagihan, lalu beri diskon sebesar harga barangnya.",
+      "sorot": "Edit Tagihan",
+      "narasiDari": "[friendly] Jadi klik Edit Tagihan, lalu beri diskon sebesar harga barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/080.mp3"
+    },
+    {
+      "mulai": 330.373,
+      "selesai": 334.393,
+      "teks": "Pembeli umum tidak punya saldo, karena belanja tanpa akun.",
+      "narasiDari": "[cheerfully] Pembeli umum tidak punya saldo, karena belanja tanpa akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/081.mp3"
+    },
+    {
+      "mulai": 334.693,
+      "selesai": 338.933,
+      "teks": "Uangnya tercatat di Dana Perlu Dikembalikan, lalu Anda transfer sendiri.",
+      "sorot": "Dana Perlu Dikembalikan",
+      "narasiDari": "[friendly] Uangnya tercatat di Dana Perlu Dikembalikan, lalu Anda transfer sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/082.mp3"
+    },
+    {
+      "mulai": 339.383,
+      "selesai": 342.193,
+      "teks": "Semua retur tersimpan. Klik Riwayat.",
+      "sorot": "Riwayat",
+      "narasiDari": "[cheerfully] Semua retur tersimpan. Klik Riwayat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/083.mp3"
+    },
+    {
+      "mulai": 342.493,
+      "selesai": 347.713,
+      "teks": "Ada nama barang, pelanggan, tanggal, alasan, dan uang yang kembali.",
+      "narasiDari": "[warmly] Ada nama barang, pelanggan, tanggal, alasan, dan uang yang kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/084.mp3"
+    },
+    {
+      "mulai": 348.013,
+      "selesai": 351.693,
+      "teks": "Stok kembali artinya barangnya bisa dijual lagi.",
+      "narasiDari": "[friendly] Stok kembali artinya barangnya bisa dijual lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/085.mp3"
+    },
+    {
+      "mulai": 351.993,
+      "selesai": 355.823,
+      "teks": "Tidak dijual lagi artinya barangnya sudah dicatat rusak.",
+      "narasiDari": "[cheerfully] Tidak dijual lagi artinya barangnya sudah dicatat rusak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/086.mp3"
+    },
+    {
+      "mulai": 356.123,
+      "selesai": 360.383,
+      "teks": "Mau cari satu retur? Ketik nama produk, pelanggan, atau alasannya.",
+      "narasiDari": "[friendly] Mau cari satu retur? Ketik nama produk, pelanggan, atau alasannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/087.mp3"
+    },
+    {
+      "mulai": 360.683,
+      "selesai": 364.523,
+      "teks": "Returnya juga terlihat di tagihan lama Winda, di bagian Retur.",
+      "narasiDari": "[friendly] Returnya juga terlihat di tagihan lama Winda, di bagian Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/088.mp3"
+    },
+    {
+      "mulai": 364.823,
+      "selesai": 368.633,
+      "teks": "Total tagihannya tetap, karena uangnya sudah masuk ke saldo.",
+      "narasiDari": "[warmly] Total tagihannya tetap, karena uangnya sudah masuk ke saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/089.mp3"
+    },
+    {
+      "mulai": 369.083,
+      "selesai": 372.833,
+      "teks": "Tinggal gamis yang jahitannya lepas. Ini salah produksi.",
+      "narasiDari": "[cheerfully] Tinggal gamis yang jahitannya lepas. Ini salah produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/090.mp3"
+    },
+    {
+      "mulai": 373.133,
+      "selesai": 377.293,
+      "teks": "Supplier mau menerimanya, jadi jangan ditanggung toko sendiri.",
+      "narasiDari": "[cheerfully] Supplier mau menerimanya, jadi jangan ditanggung toko sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/091.mp3"
+    },
+    {
+      "mulai": 377.593,
+      "selesai": 381.463,
+      "teks": "Barangnya harus masuk stok dulu, baru bisa dikembalikan ke supplier.",
+      "narasiDari": "[friendly] Barangnya harus masuk stok dulu, baru bisa dikembalikan ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/092.mp3"
+    },
+    {
+      "mulai": 381.763,
+      "selesai": 386.143,
+      "teks": "Di retur Winda, isi 1, lalu pilih Barang rusak/cacat.",
+      "sorot": "Barang rusak/cacat",
+      "narasiDari": "[friendly] Di retur Winda, isi satu, lalu pilih Barang rusak atau cacat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/093.mp3"
+    },
+    {
+      "mulai": 386.443,
+      "selesai": 390.373,
+      "teks": "Kali ini, ganti Nasib barang jadi Kembali ke stok.",
+      "sorot": "Kembali ke stok",
+      "narasiDari": "[warmly] Kali ini, ganti Nasib barang jadi Kembali ke stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/094.mp3"
+    },
+    {
+      "mulai": 390.673,
+      "selesai": 394.343,
+      "teks": "Klik Proses Retur, lalu Ya, Proses Retur.",
+      "sorot": "Proses Retur",
+      "narasiDari": "[friendly] Klik Proses Retur, lalu Ya, Proses Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/095.mp3"
+    },
+    {
+      "mulai": 394.643,
+      "selesai": 398.863,
+      "teks": "Lanjutkan saat itu juga, supaya barang cacatnya tidak dibeli orang.",
+      "narasiDari": "[cheerfully] Lanjutkan saat itu juga, supaya barang cacatnya tidak dibeli orang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/096.mp3"
+    },
+    {
+      "mulai": 399.313,
+      "selesai": 402.883,
+      "teks": "Klik Retur Produksi, lalu cari Gamis Sabrina.",
+      "sorot": "Retur Produksi",
+      "narasiDari": "[cheerfully] Klik Retur Produksi, lalu cari Gamis Sabrina. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/097.mp3"
+    },
+    {
+      "mulai": 403.183,
+      "selesai": 406.813,
+      "teks": "Yang muncul hanya barang yang ada stoknya dan sudah punya merek.",
+      "narasiDari": "[friendly] Yang muncul hanya barang yang ada stoknya dan sudah punya merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/098.mp3"
+    },
+    {
+      "mulai": 407.113,
+      "selesai": 411.243,
+      "teks": "Kalau daftarnya panjang, saring dengan Pre-Order atau Ready Stock.",
+      "narasiDari": "[warmly] Kalau daftarnya panjang, saring dengan pre-order atau redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/099.mp3"
+    },
+    {
+      "mulai": 411.543,
+      "selesai": 413.523,
+      "teks": "Di ukuran M, isi 1.",
+      "narasiDari": "[friendly] Di ukuran M, isi satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/100.mp3"
+    },
+    {
+      "mulai": 413.823,
+      "selesai": 418.453,
+      "teks": "Nilai per pcs otomatis dari HPP, yaitu Rp90.000.",
+      "narasiDari": "[cheerfully] Nilai per pis otomatis dari h.p.p., yaitu sembilan puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/101.mp3"
+    },
+    {
+      "mulai": 418.753,
+      "selesai": 422.213,
+      "teks": "Supplier menggantinya dengan harga lain? Ubah angkanya di sini.",
+      "narasiDari": "[friendly] Supplier menggantinya dengan harga lain? Ubah angkanya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/102.mp3"
+    },
+    {
+      "mulai": 422.513,
+      "selesai": 426.023,
+      "teks": "Pilih alasannya, Barang cacat/rusak dari pabrik.",
+      "narasiDari": "[friendly] Pilih alasannya, Barang cacat atau rusak dari pabrik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/103.mp3"
+    },
+    {
+      "mulai": 426.323,
+      "selesai": 431.013,
+      "teks": "Klik Retur ke Merek, cek nilainya, lalu Ya, Retur ke Merek.",
+      "sorot": "Retur ke Merek",
+      "narasiDari": "[warmly] Klik Retur ke Merek, cek nilainya, lalu Ya, Retur ke Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/104.mp3"
+    },
+    {
+      "mulai": 431.313,
+      "selesai": 436.163,
+      "teks": "Stoknya berkurang 1, dan Saldo Merek bertambah Rp90.000.",
+      "sorot": "Saldo Merek",
+      "narasiDari": "[friendly] Stoknya berkurang satu, dan Saldo Merek bertambah sembilan puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/105.mp3"
+    },
+    {
+      "mulai": 436.613,
+      "selesai": 440.373,
+      "teks": "Saldo Merek itu catatan uang Anda yang ada di supplier.",
+      "sorot": "Saldo Merek",
+      "narasiDari": "[cheerfully] Saldo Merek itu catatan uang Anda yang ada di supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/106.mp3"
+    },
+    {
+      "mulai": 440.673,
+      "selesai": 445.713,
+      "teks": "Klik Akun, Biaya Produksi, Saldo Merek, lalu pilih Naura Daily.",
+      "sorot": "Saldo Merek",
+      "narasiDari": "[friendly] Klik Akun, Biaya Produksi, Saldo Merek, lalu pilih Naura Daily. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/107.mp3"
+    },
+    {
+      "mulai": 446.013,
+      "selesai": 449.753,
+      "teks": "Rp90.000 dari retur tadi sudah masuk di sini.",
+      "narasiDari": "[friendly] Sembilan puluh ribu rupiah dari retur tadi sudah masuk di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/108.mp3"
+    },
+    {
+      "mulai": 450.053,
+      "selesai": 453.933,
+      "teks": "Saldonya bisa dipakai waktu membayar biaya produksi merek itu.",
+      "narasiDari": "[warmly] Saldonya bisa dipakai waktu membayar biaya produksi merek itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/109.mp3"
+    },
+    {
+      "mulai": 454.233,
+      "selesai": 458.583,
+      "teks": "Salah mengisi? Buka Riwayat di Retur Produksi, lalu klik Batalkan.",
+      "sorot": "Retur Produksi",
+      "narasiDari": "[friendly] Salah mengisi? Buka Riwayat di Retur Produksi, lalu klik Batalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/110.mp3"
+    },
+    {
+      "mulai": 458.883,
+      "selesai": 462.493,
+      "teks": "Stoknya kembali, dan saldo mereknya ditarik lagi.",
+      "narasiDari": "[cheerfully] Stoknya kembali, dan saldo mereknya ditarik lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/111.mp3"
+    },
+    {
+      "mulai": 462.793,
+      "selesai": 467.163,
+      "teks": "Tapi kalau saldonya sudah terpakai, returnya tidak bisa dibatalkan.",
+      "narasiDari": "[friendly] Tapi kalau saldonya sudah terpakai, returnya tidak bisa dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/112.mp3"
+    },
+    {
+      "mulai": 467.613,
+      "selesai": 473.243,
+      "teks": "Jadi, urutannya begini. Terima barangnya, periksa, baru catat returnya.",
+      "narasiDari": "[cheerfully] Jadi, urutannya begini. Terima barangnya, periksa, baru catat returnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/113.mp3"
+    },
+    {
+      "mulai": 473.543,
+      "selesai": 476.483,
+      "teks": "Masih bagus, pilih Kembali ke stok.",
+      "sorot": "Kembali ke stok",
+      "narasiDari": "[warmly] Masih bagus, pilih Kembali ke stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/114.mp3"
+    },
+    {
+      "mulai": 476.783,
+      "selesai": 480.263,
+      "teks": "Rusak dan ditanggung toko, pilih Tidak dijual lagi.",
+      "narasiDari": "[friendly] Rusak dan ditanggung toko, pilih Tidak dijual lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/115.mp3"
+    },
+    {
+      "mulai": 480.563,
+      "selesai": 485.023,
+      "teks": "Rusak dari supplier, masukkan stok, lalu lanjut ke Retur Produksi.",
+      "sorot": "Retur Produksi",
+      "narasiDari": "[cheerfully] Rusak dari supplier, masukkan stok, lalu lanjut ke Retur Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/116.mp3"
+    },
+    {
+      "mulai": 485.323,
+      "selesai": 489.323,
+      "teks": "Mau tukar ukuran, lanjutkan dengan Buat Pesanan Pengganti.",
+      "sorot": "Buat Pesanan Pengganti",
+      "narasiDari": "[friendly] Mau tukar ukuran, lanjutkan dengan Buat Pesanan Pengganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/117.mp3"
+    },
+    {
+      "mulai": 489.623,
+      "selesai": 493.023,
+      "teks": "Catat setiap retur di hari yang sama, supaya tidak lupa.",
+      "narasiDari": "[friendly] Catat setiap retur di hari yang sama, supaya tidak lupa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/118.mp3"
+    },
+    {
+      "mulai": 493.323,
+      "selesai": 496.943,
+      "teks": "Stok cocok, uang pelanggan jelas. Selamat bekerja!",
+      "narasiDari": "[warmly] Stok cocok, uang pelanggan jelas. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A22-retur-barang/119.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Periksa barangnya dulu, baru catat returnya",
+    "Uang pelanggan masuk ke saldonya",
+    "Barang rusak: pilih Tidak dijual lagi",
+    "Tukar ukuran: Buat Pesanan Pengganti",
+    "Cacat dari supplier: lanjut Retur Produksi"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Ada barang balik dari pelanggan? Ini cara mencatat retur, tukar ukuran, sampai mengembalikan barang cacat ke supplier.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
