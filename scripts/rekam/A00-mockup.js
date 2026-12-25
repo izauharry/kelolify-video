@@ -25,14 +25,15 @@ window.siap = async (svg, jadwal) => {
 ${home('homeA', 'a')}
 <div class="l" id="chrome"><div class="ub"><div class="ur" id="urA"><span id="hint">Telusuri atau ketik URL</span>${ic('lock', 15, '#555', 2.3)}<span class="al1"></span><span class="ket" id="ketA"></span></div><div class="tt" id="titikA">${ic('ellipsis-vertical', 23, '#222', 2.6)}</div></div>
  <div class="baru" id="baruA" style="top:52px;bottom:0"><div class="sar">${ic('globe', 22, '#27228F')}<div><span class="al1b"></span><small>Buka alamat ini</small></div></div></div>
- <img class="pg" style="top:52px" src="${P}chrome.jpg"><div id="judulA" style="position:absolute;left:80px;top:223px;width:149px;height:33px"></div><img class="pg" id="tokoA" style="top:52px" src="${P}toko.jpg"><div id="popup"><img src="${P}chrome-popup.jpg"></div><div id="ppA" style="position:absolute;left:12px;top:607px;width:366px;height:135px"></div><div id="namaA" style="position:absolute;left:74px;top:618px;width:154px;height:24px"></div><div id="pasang" style="position:absolute;left:25px;top:693px;width:340px;height:36px"></div>
+ <img class="pg" style="top:52px" src="${P}chrome.jpg"><div id="judulA" style="position:absolute;left:80px;top:223px;width:149px;height:33px"></div><img class="pg" id="tokoA" style="top:52px" src="${P}toko.jpg"><img class="pg" id="pembeliA" style="top:52px" src="${P}pembeli.jpg"><div id="judulPembeli" style="position:absolute;left:${J.tut.judulPembeli[0]}px;top:${J.tut.judulPembeli[1] + 52}px;width:${J.tut.judulPembeli[2]}px;height:${J.tut.judulPembeli[3] - 9}px"></div><div id="popup"><img src="${P}chrome-popup.jpg"></div><div id="ppA" style="position:absolute;left:12px;top:607px;width:366px;height:135px"></div><div id="namaA" style="position:absolute;left:74px;top:618px;width:154px;height:24px"></div><div id="pasang" style="position:absolute;left:25px;top:693px;width:340px;height:36px"></div>
  ${papan}<div style="position:absolute;bottom:0;left:0;right:0;height:22px;background:#fff"><div class="gb"></div></div>
  <div class="mn" id="menu">${mi('plus', 'Tab baru')}${mi('history', 'Histori')}${mi('download', 'Download')}${mi('star', 'Bookmark')}${mi('share-2', 'Bagikan...')}${mi('search', 'Cari di halaman')}<div style="position:relative">${mi('smartphone', 'Instal dan buat pintasan', 'mi1')}<div style="position:absolute;inset:0;background:#fff" id="ganti">${mi('smartphone', 'Tambahkan ke layar utama', 'mi2')}</div></div>${mi('monitor', 'Situs desktop')}${mi('settings', 'Setelan')}</div>
  <div class="tag" id="tagA" style="right:284px;top:334px">HP lain</div>
  <div class="redup" id="redupA" style="z-index:5"></div>
  <div id="dlg"><h3>Instal aplikasi</h3>${idn(52)}<div class="bt"><span>Batal</span><span id="instal">Instal</span></div></div>
 </div>
-<div class="l" id="appA"><img class="pg" id="grA"><img class="pg" id="isiA">${[['fNo', 41, 294, 308, 44], ['fSandi', 41, 371, 308, 44], ['mata', 311, 375, 35, 35], ['lupa', 248, 422, 105, 24], ['masuk', 41, 457, 308, 48], ['jdDash', 11, 34, 119, 25], ['nav', 7, 752, 376, 57]].map((k) => `<div id="${k[0]}" style="position:absolute;left:${k[1]}px;top:${k[2]}px;width:${k[3]}px;height:${k[4]}px"></div>`).join('')}<div style="position:absolute;bottom:0;left:0;right:0;height:22px;background:#fff"><div class="gb"></div></div><div class="spl" id="splA"><img src="${IKON}"></div></div>
+<div class="l" id="appA"><img class="pg" id="grA"><img class="pg" id="isiA"><img class="pg" id="dlB"><img class="pg" id="dlA"><img id="ptA">${[['fNo', 41, 294, 308, 44], ['fSandi', 41, 371, 308, 44], ['mata', 311, 375, 35, 35], ['lupa', 248, 422, 105, 24], ['masuk', 41, 457, 308, 48], ['jdDash', 11, 34, 119, 25], ['nav', 7, 752, 376, 57], ['duaJudul', 14, 449, 362, 58], ['kepala', 8, 12, 374, 50], ['navAkun', ...J.tut.navAkun], ['barisVideo', ...J.tut.barisVideo], ['kartu1', ...J.tut.kartu1], ['tut', ...J.tut.tutDash], ['judulPutar', ...J.tut['po-putarJudul']]].map((k) => `<div id="${k[0]}" style="position:absolute;left:${k[1]}px;top:${k[2]}px;width:${k[3]}px;height:${k[4]}px"></div>`).join('')}<div style="position:absolute;bottom:0;left:0;right:0;height:22px;background:#fff"><div class="gb"></div></div><div class="spl" id="splA"><img src="${IKON}"></div></div>
+<div class="l" id="chatA"><div class="kpA">${ic('arrow-left', 23)}<div class="avA">${ic('user', 21, '#fff')}</div><b>Bu Rina</b></div><div id="obr"><div class="hrA">Hari ini</div><div class="bbA">Assalamualaikum, Kak</div><div class="bbA aku">Waalaikumsalam, Bu</div><div class="bbA">Cara ordernya gimana ya, Kak?</div><div class="bbA aku" id="balasA">Ada videonya di sini ya, Bu<span class="lk"><span id="lkS">contoh.kelolify.com/tutorial</span></span></div></div><div class="tlsA"><div>Ketik pesan</div><u>${ic('send', 20, '#fff')}</u></div><div class="gb"></div></div>
 <div class="l" id="saf"><img class="pg" src="${P}safari.jpg"><div class="baru" id="baruB" style="top:0;bottom:74px;padding-top:24px"><div class="sar">${ic('globe', 22, '#27228F')}<div>contoh.kelolify.com/admin<small>Buka alamat ini</small></div></div></div>
  <div class="sbw"><div class="bul">${ic('chevron-left', 23)}</div><div class="pil">${ic('lock', 14, '#555', 2.4)}<span class="al2"></span></div><div class="bul" id="titikB">${ic('ellipsis', 24, '#222', 2.6)}</div></div>
  <div class="mn" id="msaf">${mi('share', 'Bagikan', 'bagiB')}${mi('bookmark', 'Tambah Penanda')}${mi('layers', 'Semua Tab')}${mi('plus', 'Tab Baru')}</div></div>
@@ -46,6 +47,11 @@ ${home('homeB', 'b')}`;
   for (let i = 0; i <= 40; i++) { const im = new Image(); im.src = `${P}dash-${String(i).padStart(2, '0')}.jpg`; await im.decode(); window.gb.push(im); }
   window.isian = [];
   for (let i = 0; i <= 24; i++) { const im = new Image(); im.src = `${P}isi-${String(i).padStart(2, '0')}.jpg`; await im.decode(); window.isian.push(im); }
+  window.dl = {};
+  const muat = async (n) => { const im = new Image(); im.src = P + n + '.jpg'; await im.decode(); window.dl[n] = im.src; (window.simpan ??= []).push(im); };
+  const dua = (i) => String(i).padStart(2, '0');
+  await Promise.all(['video', 'video-putar', 'po', 'po-putar', 'update', 'dash-00', ...Array.from({ length: 41 }, (_, i) => 'akun-' + dua(i)), ...[1, 7].flatMap((v) => Array.from({ length: 90 }, (_, i) => `putar${v}-${dua(i + 1)}`))].map(muat));
+  { const b = J.tut['po-putarBingkai']; Object.assign($('#ptA').style, { position: 'absolute', left: b[0] + 'px', top: b[1] + 'px', width: b[2] + 'px', height: b[3] + 'px' }); }
   await Promise.all([...document.images].filter((i) => i.src).map((i) => i.decode()));
   await document.fonts.ready;
 };
@@ -72,7 +78,7 @@ window.gambar = (t) => {
   // Alamat: contoh.kelolify.com, lalu "/", lalu "admin"; sesudah dibuka Chrome menulis alamat halamannya (/admin/login).
   const ketikan = huruf('contoh.kelolify.com', E.ketikA, 1.1) + huruf('/', E.garis, 0.05) + huruf('admin', E.kataAdmin, 0.45);
   const diToko = t >= E.tokoMulai && t < E.tokoSelesai;
-  tulis('.al1', t < E.halA ? ketikan : diToko ? 'contoh.kelolify.com' : 'contoh.kelolify.com/admin/login'); tulis('.al1b', ketikan);
+  tulis('.al1', t < E.halA ? ketikan : t >= E.pembeli ? 'contoh.kelolify.com/tutorial' : diToko ? 'contoh.kelolify.com' : 'contoh.kelolify.com/admin/login'); tulis('.al1b', ketikan);
   tulis('.al2', huruf('contoh.kelolify.com/admin', E.ketikB, 1.1));
   set('#hint', { display: ketikan ? 'none' : 'inline' }); set('#urA svg', { display: ketikan ? 'block' : 'none' });
   set('#ketA', { visibility: t >= E.kolom && t < E.halA ? 'visible' : 'hidden' });
@@ -80,6 +86,7 @@ window.gambar = (t) => {
   set('#baruA .sar', { visibility: ketikan ? 'visible' : 'hidden' });
   set('#baruA', { opacity: r(1 - halus((t - E.halA) / 0.25)) }); set('#baruB', { opacity: r(1 - halus((t - E.halB) / 0.25)) });
   set('#tokoA', { opacity: r(halus((t - E.tokoMulai) / 0.2) * (1 - halus((t - E.tokoSelesai) / 0.2))) });
+  set('#pembeliA', { opacity: t >= E.pembeli ? 1 : 0 });
   const pp = t < E.tutupPopup ? keluar((t - E.popup) / 0.4) : 0;
   set('#popup', { opacity: r(pp) });
   const menu = halus((t - E.menuA) / 0.2) * (1 - halus((t - E.dlg2) / 0.18));
@@ -89,7 +96,16 @@ window.gambar = (t) => {
   set('#dlg', { opacity: r(d), transform: `scale(${r(0.93 + 0.07 * d)})`, visibility: d > 0 ? 'visible' : 'hidden' }); set('#redupA', { opacity: r(d * 0.45) });
   // Aplikasi: layar pembuka lalu beranda bergulir
   const gulir = (sel, a, l, dari, ke) => { const n = Math.round(dari + (ke - dari) * halus((t - a) / l)); const s = window.gb[n].src, el = $(sel); if (el.src !== s) el.src = s; kunci.push(n); };
-  gulir('#grA', E.gulirA, 2.2, 0, 40);
+  t < E.gulirZ - 0.5 ? gulir('#grA', E.gulirA, 2.2, 0, 40) : gulir('#grA', E.gulirZ, 1.6, 0, 40);
+  // Layar lain di dalam aplikasi: yang baru memudar masuk di atas yang lama.
+  { const D = E.dalam; let q = D.length - 1; while (q > 0 && D[q].t > t) q--;
+    const nama = (d) => d.id === 'dash' ? null : d.id === 'dash0' ? 'dash-00' : d.id === 'akun' ? 'akun-' + String(Math.round(40 * halus((t - E.gulirAkun) / 1.4))).padStart(2, '0') : d.id;
+    const pasang = (sel, d, o) => { const n = d && nama(d); set(sel, { opacity: n ? r(o) : 0 }); if (n) { const el = $(sel); if (el.src !== window.dl[n]) el.src = window.dl[n]; kunci.push(n); } };
+    const v = halus((t - D[q].t) / 0.25), pudar = D[q].id === 'dash' && q > 0;
+    pasang('#dlB', v < 1 && q > 0 ? D[q - 1] : null, pudar ? 1 - v : 1); pasang('#dlA', D[q], v);
+    const f = D[q].putar ? Math.floor((t - D[q].t - 0.45) * 15) + 1 : 0;
+    set('#ptA', { opacity: f > 0 ? 1 : 0 }); if (f > 0) { const s = window.dl[`putar${D[q].putar}-${String(Math.min(90, f)).padStart(2, '0')}`], el = $('#ptA'); if (el.src !== s) el.src = s; kunci.push('p' + Math.min(90, f)); } }
+  { const v = (t - E.balas) / 0.3; set('#balasA', { opacity: r(jepit(v * 2)), transform: `translateY(${r(14 * (1 - keluar(v)))}px)` }); }
   // Isian login: nomor lalu password, satu potret per huruf; hilang sesudah masuk.
   const nIsi = Math.floor(t < E.ketikNo ? 0 : t < E.ketikSandi ? 1 + 12 * jepit((t - E.ketikNo) / 1.2) : 14 + 10 * jepit((t - E.ketikSandi) / 0.8));
   { const s = window.isian[nIsi].src, el = $('#isiA'); if (el.src !== s) el.src = s; kunci.push('i' + nIsi); }

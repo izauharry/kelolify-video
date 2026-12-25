@@ -350,6 +350,8 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Id** `A01-<slug>`, `A02-…`, dengan `"seri": "admin"` di naskahnya. Nama tombol dari `naskah/tutorial/kamus-istilah-admin.json`.
 - **Pelajaran A01** (24 Des 2026): rekam per bab, lalu `--gabung`, lalu geser garis kotak yang memotong tulisan (`A01-rapikan-kotak.py`, sekaligus `tampil-sampai.py`), baru cek-sop.
   ffmpeg di PC mengukur hening lebih panjang (sampai 0,28 dtk) dan cek-sop di sana bisa GAGAL: bawa tanda lolos dari cloud (8a). Foto bukti transfer toko contoh bertulisan "UJI": ganti di perekam.
+- **Ajak menonton Video Tutorial** (A00, revisi pemilik 25 Des 2026): episode login/pengenalan ditutup dengan tiga hal: Akun › Video Tutorial, tombol
+  "Tutorial" di kanan atas tiap halaman yang sudah punya video, dan link `alamat-toko/tutorial` untuk pembeli yang tanya cara order.
 - **Folder hasil sendiri** (permintaan pemilik): `out/tutorial-admin/<id>/` di PC, `/mnt/project-files/video/tutorial-admin/<id>/` di project.
 - **Layar HP tegak 9:16** (pilihan pemilik 24 Des 2026). Fitur khusus laptop (Kasir) memakai `bingkai: "laptop"`.
 - **Durasi boleh lebih dari 5 menit**; tiap tab dijelaskan satu per satu. Salam penutup "Selamat bekerja!".

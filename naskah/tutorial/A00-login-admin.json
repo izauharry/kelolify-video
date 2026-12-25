@@ -2,7 +2,7 @@
   "id": "A00-login-admin",
   "status": "disetujui",
   "seri": "admin",
-  "catatan": "Episode 0 serial admin: buka alamat toko + /admin di Google Chrome, install aplikasi admin, lalu login dari aplikasinya (permintaan pemilik 25 Des 2026, naskah disetujui hari itu). Halaman admin = contoh.kelolify.com; Chrome dan layar utama HP = mockup ep6. Bagian iPhone ditambahkan atas pilihan pemilik di kartu persetujuan 25 Des 2026. Tidak dibahas: langkah lupa password (cukup disebut), akun bukan admin.",
+  "catatan": "Episode 0 serial admin: buka alamat toko + /admin di Google Chrome, install aplikasi admin, lalu login dari aplikasinya (permintaan pemilik 25 Des 2026, naskah disetujui hari itu). Halaman admin = contoh.kelolify.com; Chrome dan layar utama HP = mockup ep6. Bagian iPhone ditambahkan atas pilihan pemilik di kartu persetujuan 25 Des 2026. Tidak dibahas: langkah lupa password (cukup disebut), akun bukan admin. Kalimat 37 sampai 48 (Video Tutorial, tombol Tutorial di tiap halaman, link /tutorial untuk pembeli) ditambahkan atas permintaan pemilik 25 Des 2026 14.17 dan 14.22 WIB sesudah pratinjau 1.",
   "label": "Tutorial admin · Episode 0",
   "judul": "Cara login sebagai admin",
   "sorotJudul": "login",
@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A00-login-admin",
   "potong": {
     "mulai": 0,
-    "selesai": 144.87
+    "selesai": 192.2
   },
   "langkah": [
     {
@@ -37,6 +37,11 @@
       "nomor": 5,
       "judul": "Masuk ke Panel Admin",
       "mulai": 106.28
+    },
+    {
+      "nomor": 6,
+      "judul": "Tonton video tutorial",
+      "mulai": 135.66
     }
   ],
   "kalimat": [
@@ -307,25 +312,112 @@
       "narasi": "suara/tutorial/A00-login-admin/036.mp3"
     },
     {
-      "mulai": 135.41,
-      "selesai": 139.23,
-      "teks": "Besok tinggal buka aplikasinya, tidak perlu ketik alamat lagi.",
-      "narasiDari": "[friendly] Besok tinggal buka aplikasinya, tidak perlu ketik alamat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 135.66,
+      "selesai": 138.99,
+      "teks": "Sebelum mulai, tonton dulu video tutorialnya, ya.",
+      "narasiDari": "[warmly] Sebelum mulai, tonton dulu video tutorialnya, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A00-login-admin/037.mp3"
     },
     {
-      "mulai": 139.38,
-      "selesai": 143.05,
-      "teks": "Di episode berikutnya, kita kenalan dengan semua menunya.",
-      "narasiDari": "[friendly] Di episode berikutnya, kita kenalan dengan semua menunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 139.14,
+      "selesai": 141.36,
+      "teks": "Klik Akun di kanan bawah layar.",
+      "sorot": "Akun",
+      "narasiDari": "[friendly] Klik Akun di kanan bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A00-login-admin/038.mp3"
     },
     {
-      "mulai": 143.2,
-      "selesai": 144.7,
+      "mulai": 141.51,
+      "selesai": 144.79,
+      "teks": "Geser ke bawah, lalu klik Video Tutorial.",
+      "sorot": "Video Tutorial",
+      "narasiDari": "[friendly] Geser ke bawah, lalu klik Video Tutorial. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/039.mp3"
+    },
+    {
+      "mulai": 144.94,
+      "selesai": 149.19,
+      "teks": "Di sini ada video cara memakai panel admin, urut per episode.",
+      "narasiDari": "[friendly] Di sini ada video cara memakai panel admin, urut per episode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/040.mp3"
+    },
+    {
+      "mulai": 149.34,
+      "selesai": 153.82,
+      "teks": "Mulai dari Episode 1. Klik gambarnya, videonya langsung diputar.",
+      "narasiDari": "[friendly] Mulai dari episode satu. Klik gambarnya, videonya langsung diputar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/041.mp3"
+    },
+    {
+      "mulai": 154.22,
+      "selesai": 157.62,
+      "teks": "Di tiap halaman juga ada link tutorial yang terkait.",
+      "narasiDari": "[cheerfully] Di tiap halaman juga ada link tutorial yang terkait. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/042.mp3"
+    },
+    {
+      "mulai": 157.77,
+      "selesai": 161.89,
+      "teks": "Contohnya di halaman PreOrder. Klik Tutorial di kanan atas.",
+      "sorot": "Tutorial",
+      "narasiDari": "[friendly] Contohnya di halaman pri-order. Klik Tutorial di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/043.mp3"
+    },
+    {
+      "mulai": 162.04,
+      "selesai": 164.78,
+      "teks": "Yang muncul langsung video tentang PreOrder.",
+      "narasiDari": "[friendly] Yang muncul langsung video tentang pri-order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/044.mp3"
+    },
+    {
+      "mulai": 164.93,
+      "selesai": 169.55,
+      "teks": "Tombolnya tidak ada? Berarti video untuk halaman itu belum tersedia.",
+      "narasiDari": "[warmly] Tombolnya tidak ada? Berarti video untuk halaman itu belum tersedia. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/045.mp3"
+    },
+    {
+      "mulai": 169.95,
+      "selesai": 174.18,
+      "teks": "Kalau ada pembeli tanya cara order, kasih saja link tutorial toko Anda.",
+      "narasiDari": "[friendly] Kalau ada pembeli tanya cara order, kasih saja link tutorial toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/046.mp3"
+    },
+    {
+      "mulai": 174.33,
+      "selesai": 179.22,
+      "teks": "Alamatnya website toko Anda, tambahkan garis miring, lalu tutorial.",
+      "narasiDari": "[friendly] Alamatnya website toko Anda, tambahkan garis miring, lalu tutorial. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/047.mp3"
+    },
+    {
+      "mulai": 179.37,
+      "selesai": 182.34,
+      "teks": "Isinya video tutorial khusus untuk pembeli.",
+      "narasiDari": "[cheerfully] Isinya video tutorial khusus untuk pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/048.mp3"
+    },
+    {
+      "mulai": 182.74,
+      "selesai": 186.56,
+      "teks": "Besok tinggal buka aplikasinya, tidak perlu ketik alamat lagi.",
+      "narasiDari": "[friendly] Besok tinggal buka aplikasinya, tidak perlu ketik alamat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/049.mp3"
+    },
+    {
+      "mulai": 186.71,
+      "selesai": 190.38,
+      "teks": "Di episode berikutnya, kita kenalan dengan semua menunya.",
+      "narasiDari": "[friendly] Di episode berikutnya, kita kenalan dengan semua menunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/050.mp3"
+    },
+    {
+      "mulai": 190.53,
+      "selesai": 192.03,
       "teks": "Selamat bekerja!",
       "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A00-login-admin/039.mp3"
+      "narasi": "suara/tutorial/A00-login-admin/051.mp3"
     }
   ],
   "ringkasan": [

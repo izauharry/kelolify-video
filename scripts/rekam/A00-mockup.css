@@ -8,3 +8,11 @@
 .bk{display:flex;gap:6px;flex:1;padding:0 2px}.bk i{flex:1;font-style:normal;font-size:20px;background:#fff;border-radius:7px;display:grid;place-items:center;box-shadow:0 1px 0 #0003}
 .bk .lb{flex:1.5;background:#C9CED8;font-size:15px}#enter{background:#1F5FBF!important}
 #homeA .gr,#homeB .gr{row-gap:22px}
+/* chat pembeli (link /tutorial) */
+#chatA{background:#ECE7DF}.kpA{position:absolute;top:0;left:0;right:0;height:62px;background:#fff;display:flex;align-items:center;gap:12px;padding:0 14px;font-size:17px;border-bottom:1px solid #0001}
+.avA{width:40px;height:40px;border-radius:50%;background:#27228F;display:grid;place-items:center}#obr{position:absolute;top:84px;left:0;right:0;padding:0 14px}
+.hrA{margin:6px auto 20px;width:max-content;background:#fffc;border-radius:9px;padding:5px 13px;font-size:13px;font-weight:600;color:#222126b3}
+.bbA{width:max-content;max-width:316px;background:#fff;border-radius:4px 16px 16px 16px;padding:11px 15px;margin-bottom:14px;font-size:17px;line-height:1.45;box-shadow:0 1px 1px #0002}
+.bbA.aku{margin-left:auto;background:#D7F0D2;border-radius:16px 4px 16px 16px}.lk{display:block;margin-top:7px;color:#1558C0;font-weight:600;text-decoration:underline}.lk span{display:inline-block}
+.tlsA{position:absolute;bottom:0;left:0;right:0;height:78px;padding:8px 12px;display:flex;gap:9px}.tlsA div{flex:1;height:44px;border-radius:22px;background:#fff;padding:12px 18px;font-size:15px;color:#22212680}
+.tlsA u{width:44px;height:44px;border-radius:50%;background:#27228F;display:grid;place-items:center}

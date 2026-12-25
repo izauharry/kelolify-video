@@ -21,7 +21,7 @@ const N = WK.length;
 const b2 = (v) => Math.round(v * 100) / 100;
 
 // --- Jadwal kalimat: panjang suara + sela (detik) sebelum tiap kalimat; awal langkah 0,65 ---
-const SELA = { 9: 0.6, 11: 0.6, 15: 0.5, 16: 0.6, 17: 0.6, 19: 0.45, 20: 0.5, 22: 0.6, 23: 0.45, 24: 0.6, 25: 0.6, 28: 0.6, 29: 0.6, 31: 0.6, 36: 0.6 };
+const SELA = { 9: 0.6, 11: 0.6, 15: 0.5, 16: 0.6, 17: 0.6, 19: 0.45, 20: 0.5, 22: 0.6, 23: 0.45, 24: 0.6, 25: 0.6, 28: 0.6, 29: 0.6, 31: 0.6, 36: 0.6, 37: 0.6, 42: 0.6, 46: 0.6, 49: 0.6 };
 const K = {};
 let jam = 0.3;
 for (const w of WK) { if (w.n > 1) jam += SELA[w.n] ?? 0.35; K[w.n] = { m: b2(jam), a: b2(jam + w.durasi) }; jam += w.durasi; }
@@ -35,6 +35,7 @@ const k = {
   menuTambah: kata(20, 'utama') + 0.15, instal2: K[21].a - 0.05,
   titikB: kata(23, 'tiga') + 0.3, bagiB: K[23].a + 0.05, bagiL: kata(24, 'Bagikan') + 0.2, tlu: K[25].a + 0.05, tambah: K[27].a - 0.05,
   bukaA: K[30].a + 0.15, no: kata(31, 'WhatsApp') + 0.1, sandi: K[32].a - 0.15, masuk: K[35].a - 0.05,
+  akun: kata(38, 'Akun') + 0.75, video: K[39].a - 0.1, putar1: kata(41, 'gambarnya') + 0.05, tut: kata(43, 'Tutorial') + 0.75, bukaLagi: kata(49, 'aplikasinya') + 0.2,
 };
 /** Safari baru tampil di kata "iPhone": ikon di layar utama Android sempat terlihat dulu. */
 const saf = kata(22, 'iPhone', 'start');
@@ -45,7 +46,14 @@ const e = {
   ketikB: saf + 0.4, halB: Math.max(kata(22, 'Safari') - 0.1, saf + 1.7), menuB: k.titikB + 0.1, bagi1: k.bagiB + 0.1, tutupBagi1: K[24].m - 0.1, bagi2: k.bagiL + 0.1,
   gulirBagi: K[25].m + 0.15, tutupBagi2: k.tlu + 0.25, tmb: k.tlu + 0.15, tutupTmb: k.tambah + 0.15,
   splA: k.bukaA + 0.75, ketikNo: k.no + 0.12, ketikSandi: k.sandi + 0.12, masuk: k.masuk + 0.35, gulirA: K[37].m + 0.4,
+  gulirAkun: kata(39, 'Geser') + 0.05, balas: kata(46, 'kasih') + 0.1, pembeli: K[48].m - 0.2, gulirZ: K[50].m + 0.3,
 };
+/** Layar di dalam aplikasi sesudah masuk; `putar` = cuplikan video episode yang berjalan di pemutarnya. */
+e.dalam = [
+  { id: 'dash', t: 0 }, { id: 'akun', t: k.akun + 0.15 }, { id: 'video', t: k.video + 0.15 }, { id: 'video-putar', t: k.putar1 + 0.15, putar: 1 }, { id: 'dash0', t: K[42].m - 0.2 },
+  { id: 'po', t: K[43].m - 0.1 }, { id: 'po-putar', t: k.tut + 0.15, putar: 7 }, { id: 'update', t: K[45].m - 0.2 }, { id: 'dash', t: K[46].m + 1 },
+];
+const TUT = JSON.parse(fs.readFileSync(path.join(AKAR, 'public/rekaman/A00-potret/kotak-tutorial.json')));
 const h1 = k.instal1 + 0.25, h2 = k.instal2 + 0.25, h3 = k.tambah + 0.3, h4 = K[29].m - 0.2;
 e.munculA = [{ adegan: h1, t: h1 + 0.4 }, { adegan: h2, t: h2 + 0.35 }, { adegan: h4, t: h4 - 1 }];
 e.munculB = [{ adegan: h3, t: h3 + 0.4 }];
@@ -53,6 +61,7 @@ const adegan = [
   { id: 'homeA', t: 0 }, { id: 'catatan', t: K[3].m - 0.2 }, { id: 'homeA', t: K[4].m - 0.2 }, { id: 'chrome', t: k.chrome + 0.08, cara: 'buka' },
   { id: 'homeA', t: h1 }, { id: 'chrome', t: K[17].m - 0.2 }, { id: 'homeA', t: h2 }, { id: 'saf', t: saf }, { id: 'lama', t: K[24].m + 0.1 },
   { id: 'homeB', t: h3 }, { id: 'homeA', t: h4 }, { id: 'appA', t: k.bukaA + 0.08, cara: 'buka' },
+  { id: 'chatA', t: K[46].m - 0.2 }, { id: 'chrome', t: e.pembeli }, { id: 'homeA', t: K[49].m - 0.2 }, { id: 'appA', t: k.bukaLagi + 0.08, cara: 'buka' },
 ];
 /** Kotak sorot tampil tepat `dari`–`sampai`. */
 const sorot = (dari, sampai, sel, label) => ({ t: dari + 0.6, sorot: true, lama: b2(sampai - dari - 0.6), tampilSejak: b2(dari), tampilSampai: b2(sampai), sel, label });
@@ -73,7 +82,12 @@ const ketukan = [
   sorot(kata(30, 'tulisan', 'start'), kata(30, 'supaya', 'start') + 0.4, '#homeA .toko', 'Aplikasi Contoh Admin'), klik(k.bukaA, '#homeA .toko', 'Contoh Admin (buka aplikasinya)'),
   klik(k.no, '#fNo', 'Nomor WhatsApp atau Email'), klik(k.sandi, '#fSandi', 'Password'), sorot(kata(33, 'gambar', 'start'), K[33].a, '#mata', 'Gambar mata'),
   sorot(kata(34, 'Lupa', 'start', 0) - 0.1, K[34].a, '#lupa', 'Lupa password?'), klik(k.masuk, '#masuk', 'Masuk ke Panel Admin'),
-  sorot(Math.max(kata(36, 'Ini', 'start'), e.masuk + 0.3), K[36].a, '#jdDash', 'Dashboard'), sorot(kata(38, 'kita', 'start'), K[38].a, '#nav', 'Menu admin'),
+  sorot(Math.max(kata(36, 'Ini', 'start'), e.masuk + 0.3), K[36].a, '#jdDash', 'Dashboard'), klik(k.akun, '#navAkun', 'Akun'), klik(k.video, '#barisVideo', 'Video Tutorial'), sorot(kata(40, 'video', 'start') + 0.1, K[40].a, '#duaJudul', 'Daftar video per episode'),
+  klik(k.putar1, '#kartu1', 'Gambar Episode 1'), sorot(kata(42, 'link', 'start'), K[42].a, '#tut', 'Tutorial'), klik(k.tut, '#tut', 'Tutorial'),
+  sorot(kata(44, 'video', 'start'), K[44].a, '#judulPutar', 'Judul video PreOrder'), sorot(kata(45, 'Tombolnya', 'start') + 0.15, kata(45, 'ada') + 0.4, '#kepala', 'Halaman tanpa tombol Tutorial'),
+  sorot(kata(46, 'link', 'start') + 0.1, K[46].a, '#balasA', 'Link tutorial pembeli'), sorot(kata(47, 'website', 'start'), K[47].a, '#lkS', 'contoh.kelolify.com/tutorial'),
+  sorot(kata(48, 'video', 'start'), K[48].a, '#judulPembeli', 'Video cara belanja'), klik(k.bukaLagi, '#homeA .toko', 'Contoh Admin (buka lagi)'),
+  sorot(kata(50, 'kita', 'start'), K[50].a, '#nav', 'Menu admin'),
 ].map((x) => ({ ...x, t: b2(x.t) }));
 
 const ikon = {};
@@ -89,7 +103,7 @@ for (const f of new Set(fs.readFileSync(path.join(__dirname, 'A00-mockup.js'), '
 
 (async () => {
   const br = await chromium.launch();
-  const J = { e, adegan, ketukan, kotakIkon: {} };
+  const J = { e, adegan, ketukan, kotakIkon: {}, tut: TUT };
   const buka = async () => {
     const p = await (await br.newContext({ timezoneId: "Asia/Jakarta", viewport: { width: 390, height: 844 }, deviceScaleFactor: 3 })).newPage();
     p.on('pageerror', (x) => { console.error('GALAT halaman:', x.message); process.exitCode = 1; });
@@ -110,13 +124,14 @@ for (const f of new Set(fs.readFileSync(path.join(__dirname, 'A00-mockup.js'), '
 
   // Bilah status mengikuti layar di bawahnya (gelap di layar utama, meredup saat lembar iPhone terbuka).
   const st = (t, latar, teks) => ({ t: b2(t), latar, teks });
-  const PUTIH = ['#FFFFFF', '#222126'], A = ['#3F628A', '#FFFFFF'], B = ['#C98A78', '#FFFFFF'], REDUP = ['#999999', '#222126'], GELAP = ['#8C8C8C', '#222126'], ABU = ['#F5F5F5', '#222126'], ROSA = ['#FFF9FA', '#222126'];
-  const bilahStatus = [st(0, ...A), st(K[3].m - 0.2, ...PUTIH), st(K[4].m - 0.2, ...A), st(k.chrome + 0.12, ...PUTIH), st(e.dlg1, ...GELAP), st(h1, ...A), st(K[17].m - 0.2, ...PUTIH), st(e.dlg2 + 0.08, ...GELAP), st(h2, ...A), st(saf, ...PUTIH), st(e.halB, ...ABU), st(e.bagi1, ...REDUP), st(e.tutupBagi1, ...ABU), st(e.bagi2, ...REDUP), st(h3, ...B), st(h4, ...A), st(k.bukaA + 0.12, ...PUTIH), st(e.splA, ...ABU), st(e.masuk, ...ROSA)];
+  const PUTIH = ['#FFFFFF', '#222126'], A = ['#3F628A', '#FFFFFF'], B = ['#C98A78', '#FFFFFF'], REDUP = ['#999999', '#222126'], GELAP = ['#8C8C8C', '#222126'], ABU = ['#F5F5F5', '#222126'], ROSA = ['#FFF9FA', '#222126'], LEMBAR = ['#4C4A4B', '#FFFFFF'];
+  const bilahStatus = [st(0, ...A), st(K[3].m - 0.2, ...PUTIH), st(K[4].m - 0.2, ...A), st(k.chrome + 0.12, ...PUTIH), st(e.dlg1, ...GELAP), st(h1, ...A), st(K[17].m - 0.2, ...PUTIH), st(e.dlg2 + 0.08, ...GELAP), st(h2, ...A), st(saf, ...PUTIH), st(e.halB, ...ABU), st(e.bagi1, ...REDUP), st(e.tutupBagi1, ...ABU), st(e.bagi2, ...REDUP), st(h3, ...B), st(h4, ...A), st(k.bukaA + 0.12, ...PUTIH), st(e.splA, ...ABU), st(e.masuk, ...ROSA),
+    ...[[k.putar1, K[42].m - 0.2], [k.tut, K[45].m - 0.2]].flatMap(([a, z]) => [st(a + 0.2, ...LEMBAR), st(z + 0.05, ...ROSA)]), st(K[46].m - 0.2, ...PUTIH), st(K[49].m - 0.2, ...A), st(k.bukaLagi + 0.12, ...ROSA)];
 
   const n = JSON.parse(fs.readFileSync(fNas, 'utf8'));
   n.kalimat.forEach((q, i) => { const { m, a } = K[i + 1]; q.mulai = m; q.narasi = `suara/tutorial/${ID}/${String(i + 1).padStart(3, '0')}.mp3`; q.selesai = b2(Math.min((K[i + 2]?.m ?? DUR) - 0.02, Math.max(a + 0.2, m + 1.5))); });
   n.potong = { mulai: 0, selesai: DUR };
-  const mulai = [K[1].m, K[11].m, K[17].m, K[22].m, K[29].m];
+  const mulai = [K[1].m, K[11].m, K[17].m, K[22].m, K[29].m, K[37].m];
   n.langkah.forEach((l, i) => { l.mulai = mulai[i]; });
   const data = { lebar: 390, tinggi: 844, durasi: DUR, langkah: n.langkah, ketukan: kt, bilahStatus };
   fs.writeFileSync(REK + '.json', JSON.stringify(data, null, 1));
