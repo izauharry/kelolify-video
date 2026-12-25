@@ -1,6 +1,6 @@
 # A33 · Buka PO dulu, harga menyusul (serial tutorial admin)
 
-- **Status:** naskah versi 1, MENUNGGU persetujuan pemilik. Suara dan rekaman belum dibuat.
+- **Status:** naskah versi 1 DISETUJUI pemilik 25 Des 2026 23.03 WIB. Suara Laras sedang dibuat bertahap (batas harian ElevenLabs), rekaman belum.
 - **Data:** `naskah/tutorial/A33-produk-cepat-harga-menyusul.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan (pemilik 25 Des 2026):** Buat Produk Cepat, simulasi saat Atur Harga, apa yang terjadi selama harga menyusul, dampak dan keuntungannya. Penontonnya online shop yang tiap hari buka ±20 PO baru; harga sarimbit banyak dan rumit; tidak semua produk ada yang pesan.
 - **Batas dengan episode lain:** A05 tidak diubah (sudah 13 menit). A05 = form lengkap + cara Atur Harga (menit 10:13–12:38); A33 = simulasi, dampak, untung, risiko.
@@ -15,7 +15,7 @@ Dicoba di layar contoh.kelolify.com 25 Des 2026 malam, kecuali yang ditandai (ko
 - Harga yang jauh dari varian lain (lebih dari 3 kali atau kurang dari sepertiga) memunculkan "Harganya sudah benar?" dengan Perbaiki / Tetap Simpan.
 - Pusat Tindakan › Harga Belum Diisi hanya memuat barang PO yang sudah ready tapi harganya kosong.
 - Harga Perkiraan ada di Edit › Katalog Instagram, tampil "Perkiraan Rp 285.000" di halaman produk (dicoba di layar 25 Des 23.00 WIB). Baru muncul ±5–7 menit sesudah disimpan: isi lebih dulu sebelum merekam. Pesanan tetap harga menyusul (kode).
-- (kode, `backfillUnitPrice.ts`) Harga yang diisi belakangan tidak dipotong promo. WAJIB dicoba di layar sebelum suara dibuat.
+- Harga yang diisi belakangan tidak dipotong promo. Dicoba di layar 25 Des 23.06 WIB: promo 50% berjalan di produk harga menyusul ("kampanye tidak berlaku di produk ini"), harga diisi 200.000, pesanan Reseller tetap 180.000 (`backfillUnitPrice.ts`).
 
 ## Angka contoh
 | Pelanggan | Hitungan | Hasil |
