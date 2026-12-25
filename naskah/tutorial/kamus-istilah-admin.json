@@ -1402,10 +1402,6 @@
       "tempat": "admin, Tagihan, detail tagihan"
     },
     {
-      "istilah": "Catat Pembayaran",
-      "tempat": "admin, Tagihan, detail tagihan"
-    },
-    {
       "istilah": "Batalkan Pembayaran",
       "tempat": "admin, Tagihan, detail tagihan"
     },
@@ -1415,10 +1411,6 @@
     },
     {
       "istilah": "Tunai",
-      "tempat": "admin, Tagihan, Catat Pembayaran"
-    },
-    {
-      "istilah": "Potong Saldo",
       "tempat": "admin, Tagihan, Catat Pembayaran"
     },
     {
@@ -2926,6 +2918,122 @@
       "tempat": "admin, Promo & Diskon, Pilih yang mana?"
     },
     {
+      "istilah": "Daftar Biaya",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Kategori Biaya",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Anggaran",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Aset Tetap & Penyusutan",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Aset Tetap",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Prive",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Setoran Modal",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Saldo Ekspedisi",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Simpan Biaya",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Sumber Dana (bayar dari)",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Bukti / Nota",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Tambah Biaya Rutin",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Tambah Anggaran",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Pembelian Aset",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Catat Prive",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Laba Rugi",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Penjualan Bersih",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Modal Barang Terjual",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Laba Kotor",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Laba Bersih",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Uang Masuk (Kas)",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Penjualan vs Uang Masuk",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Tutup Buku",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Modal produk belum lengkap",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Analisa Laba per Produk",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Laba per Tagihan Lunas",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Piutang",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Arus Kas",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Neraca",
+      "tempat": "admin, Laporan"
+    },
+    {
       "istilah": "Pembeli Umum",
       "tempat": "admin, Kasir"
     },
@@ -3738,6 +3846,26 @@
       "tempat": "admin, Manajemen Admin"
     },
     {
+      "istilah": "Admin Panel",
+      "tempat": "admin, halaman login (/admin/login, dilihat 25 Des 2026)"
+    },
+    {
+      "istilah": "Masuk ke Panel Admin",
+      "tempat": "admin, halaman login (/admin/login, dilihat 25 Des 2026)"
+    },
+    {
+      "istilah": "Lupa password?",
+      "tempat": "admin, halaman login (/admin/login, dilihat 25 Des 2026)"
+    },
+    {
+      "istilah": "Video Tutorial",
+      "tempat": "menu Akun › Langganan & Data, daftar video cara memakai panel admin (/admin/settings/tutorial)"
+    },
+    {
+      "istilah": "Tutorial",
+      "tempat": "tombol di kanan atas halaman admin; hanya ada bila halaman itu sudah punya video"
+    },
+    {
       "istilah": "Warna Tema",
       "tempat": "admin, Tampilan Website"
     },
@@ -3916,6 +4044,594 @@
     {
       "istilah": "Nyalakan",
       "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Link Media Sosial & Marketplace",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Tampil",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Simpan Media Sosial",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Simpan Marketplace",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Bio singkat",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Warna Toko",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Kertas Krem",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Teks terang",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Tombol",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pilih",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pesan otomatis",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Banner Promo",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Media Sosial",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Atur jadwal tampil",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Tampil mulai",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pratinjau",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Simpan Draft",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Publikasikan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Batalkan perubahan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Salin link",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Statistik",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Total ketukan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pengunjung yang mengetuk",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Cara mendapatkan kode akses",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Kode akses dari Meta",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Sambungkan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Posting otomatis ke Instagram",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Posting otomatis ke Facebook",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Ganti kode akses",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Putuskan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Katalog Instagram",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Posting ke Instagram",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Posting ulang",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Belum diposting",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Sudah di Instagram",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Threads",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Sambungkan Threads",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Topik Threads",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pixel Iklan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Meta Pixel ID",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "TikTok Pixel ID",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Server-side",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Access Token",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Kirim Event Uji",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Link Kampanye",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Nama kampanye",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Halaman tujuan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Buat QR",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Banner Privasi",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Laporan Iklan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Status WhatsApp",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Kode akses",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Semua pengguna",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Per admin handler",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Orang tertentu",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Penerima valid",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Judul",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Isi",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Link tujuan",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Tandai Penting",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Kirim",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Jadwalkan",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Riwayat Broadcast",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Terjadwal",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Dibatalkan",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Batalkan",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Kirim Ulang",
+      "tempat": "admin, Broadcast"
+    },
+    {
+      "istilah": "Buat Popup",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Nama Popup",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Unggah Gambar Popup",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Gambar diklik ke",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Tambah Teks",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Tebal",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Hitung Mundur",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Target Waktu",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Teks di atas",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Teks saat waktu habis",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Tambah Tombol",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Tulisan Tombol",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Pilih",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "URL Manual",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Kondisi Muncul",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Semua pengunjung",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Belum login",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Sudah login",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Muncul di Halaman",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Sekali per sesi",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Sekali per hari",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Setiap membuka halaman",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Jeda tampil",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Mulai tampil",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Berakhir",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Pratinjau",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Simpan Popup",
+      "tempat": "admin, Buat Popup"
+    },
+    {
+      "istilah": "Bagikan & Katalog",
+      "tempat": "admin, Template WhatsApp"
+    },
+    {
+      "istilah": "Kabar resi paket",
+      "tempat": "admin, Template WhatsApp"
+    },
+    {
+      "istilah": "perlu dibetulkan",
+      "tempat": "admin, Template WhatsApp"
+    },
+    {
+      "istilah": "diubah",
+      "tempat": "admin, Template WhatsApp"
+    },
+    {
+      "istilah": "Pakai Teks Bawaan",
+      "tempat": "admin, Template WhatsApp"
+    },
+    {
+      "istilah": "Label Resi",
+      "tempat": "admin, A21, Buka Pengaturan Print"
+    },
+    {
+      "istilah": "Surat Jalan",
+      "tempat": "admin, A21, Buka Pengaturan Print"
+    },
+    {
+      "istilah": "Struk Kasir",
+      "tempat": "admin, A21, Buka Pengaturan Print"
+    },
+    {
+      "istilah": "Detail Tagihan",
+      "tempat": "admin, A21, Buka Pengaturan Print"
+    },
+    {
+      "istilah": "Tambah Template",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Nama Template",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Lebar Kertas",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Lebar Label",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Jumlah Kolom",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Jarak Antar Label",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Margin Isi Label",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Harga produk",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Kode tempel",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Ukuran QR",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Ukuran Huruf",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Dipakai",
+      "tempat": "admin, A21, Cetak Contoh, baru Simpan"
+    },
+    {
+      "istilah": "Mode Cetak Bawaan",
+      "tempat": "admin, A21, Atur Surat Jalan"
+    },
+    {
+      "istilah": "Printer Thermal",
+      "tempat": "admin, A21, Atur Surat Jalan"
+    },
+    {
+      "istilah": "QR nomor paket",
+      "tempat": "admin, A21, Atur Surat Jalan"
+    },
+    {
+      "istilah": "Margin Kanan",
+      "tempat": "admin, A21, Atur kertas struk thermal"
+    },
+    {
+      "istilah": "Margin Kiri",
+      "tempat": "admin, A21, Atur kertas struk thermal"
+    },
+    {
+      "istilah": "Kop",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Kaki",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Landscape",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Portrait",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Zoom Cetak",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Lihat Contoh PDF",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Stasiun Cetak",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Nyalakan Stasiun",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Cara menyiapkan PC",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Kirim ke Stasiun Cetak",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Kirim Cetak Tes",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Cetak Ulang",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Hanya stok tersedia",
+      "tempat": "admin, A21, Pilih barang di Cetak Barcode"
+    },
+    {
+      "istilah": "= Stok",
+      "tempat": "admin, A21, Atur jumlah, lalu Cetak"
+    },
+    {
+      "istilah": "= 1",
+      "tempat": "admin, A21, Atur jumlah, lalu Cetak"
+    },
+    {
+      "istilah": "Perlu dipacking",
+      "tempat": "admin, A21, Buka paket di Scan Packing"
+    },
+    {
+      "istilah": "Lengkap",
+      "tempat": "admin, A21, Buka paket di Scan Packing"
+    },
+    {
+      "istilah": "Reset scan paket",
+      "tempat": "admin, A21, Salah scan atau label rusak"
+    },
+    {
+      "istilah": "Ketik manual",
+      "tempat": "admin, A21, Salah scan atau label rusak"
+    },
+    {
+      "istilah": "Cetak Label QR",
+      "tempat": "admin, A21, Salah scan atau label rusak"
+    },
+    {
+      "istilah": "Paket lengkap",
+      "tempat": "admin, A21, Paket lengkap: foto dan cetak"
+    },
+    {
+      "istilah": "Cetak Label Resi",
+      "tempat": "admin, A21, Paket lengkap: foto dan cetak"
+    },
+    {
+      "istilah": "Selesai & Kirim",
+      "tempat": "admin, A21, Selesai & Kirim"
+    },
+    {
+      "istilah": "Bukan isi paket ini",
+      "tempat": "admin, A21, Scan isi paket"
+    },
+    {
+      "istilah": "Sudah lengkap",
+      "tempat": "admin, A21, Scan isi paket"
+    },
+    {
+      "istilah": "Buka Scan Packing",
+      "tempat": "admin, A21, Scan isi paket"
+    },
+    {
+      "istilah": "Riwayat scan",
+      "tempat": "admin, A21, Scan isi paket"
     },
     {
       "istilah": "Retur Barang",

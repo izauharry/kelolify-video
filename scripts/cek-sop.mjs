@@ -141,7 +141,9 @@ if (id >= "13") {
   // A20 (25 Des 2026): sorotan 22 huruf tidak bisa membungkus, jadi judulnya terpotong di tepi kanan.
   if ((nas.sorotJudul ?? "").length > 18) GAGAL(`sorotJudul "${nas.sorotJudul}" ${nas.sorotJudul.length} huruf (maks 18): terpotong di tepi kanan kartu judul dan sampul`);
   if (nas.sorotJudul && !nas.judul.includes(nas.sorotJudul)) GAGAL(`sorotJudul "${nas.sorotJudul}" tidak ada di judul`);
-  nas.langkah.forEach((l, i) => { if (lebar ? lebar[i] > 17.6 : taksir(l.judul) > 28 || l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar${lebar ? ` (${lebar[i].toFixed(1)} em, maks 17,6)` : ""}, terpotong jadi "…" di bar langkah`); });
+  // A00 (25 Des 2026): dengan ≤ 5 langkah semua lingkaran nomornya digambar, jadi ruang judulnya lebih sempit (5 langkah = 11,4 em).
+  const maksJudul = nas.langkah.length > 5 ? 17.6 : Math.min(17.6, (846 - 64 * nas.langkah.length) / 46);
+  nas.langkah.forEach((l, i) => { if (lebar ? lebar[i] > maksJudul : taksir(l.judul) > (28 * maksJudul) / 17.6 || l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar${lebar ? ` (${lebar[i].toFixed(1)} em, maks ${maksJudul.toFixed(1)})` : ""}, terpotong jadi "…" di bar langkah`); });
 }
 
 // 2d. Episode beranalogi (A03, pemilik 24 Des 2026: "Layar kelolify ya tunjukkan juga caranya"; SOP 7c): tiap langkah = analogi dulu, lalu
@@ -181,7 +183,9 @@ for (const { k, akhir } of urut) {
   const lama = akhir - k.mulai;
   const ucap = k.mulai + 0.1 + ((lama - 0.35) * (k.teks.indexOf(k.sorot) + k.sorot.length)) / k.teks.length;
   const klik = rek.ketukan.find((t) => !t.sorot && t.t >= k.mulai - 0.2 && t.t <= akhir + 1.5 && t.label.toLowerCase().includes(k.sorot.toLowerCase()));
-  if (klik && klik.t - ucap > 1.0)
+  // Namanya sudah disorot tepat saat disebut dan kliknya baru diminta di kalimat berikutnya ("Tombol, untuk …" lalu "Klik Tombol"): bukan terlambat.
+  const disorot = rek.ketukan.some((t) => t.sorot && t.t >= k.mulai - 0.2 && t.t - ucap <= 1.0 && t.t <= akhir && t.label.toLowerCase().includes(k.sorot.toLowerCase()));
+  if (klik && klik.t - ucap > 1.0 && !(disorot && klik.t > akhir))
     GAGAL(`${komp(klik.t)} dtk "${klik.label}": klik ${(klik.t - ucap).toFixed(1)} dtk sesudah namanya disebut (maks 1,0): majukan dengan geser-klik.mjs`);
 }
 
@@ -282,8 +286,9 @@ const zoomKetukan = new Map();
       // "Dikonfirmasi  Ditolak  Gagal" = deretan saringan di tab Pembeli umum, (A09), bukan pesan error.
       // "Gagal bila saldo merek sudah terpakai" = keterangan tetap di lembar Batalkan Retur Produksi, dibahas narasi (A22).
       // Keterangan tetap di form promo, voucher ongkir, bundling, dan kolom cari Diskon Grosir (A13), bukan pesan error.
+      // "pratinjau tidak memuat katalog", isi panduan kode akses Meta, dan status Gagal yang diterangkan narasi (A28), bukan pesan error.
       const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(bila|kalau) tinjauan gagal|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/halaman tidak ditemukan(?=\s*alamat ini tidak ada)/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
-          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|gagal bila saldo merek/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
+          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|gagal bila saldo merek|masih\s+memuat|memuat\s+(lebih banyak|alamat penerima)|memuat\s+katalog\.|memuat halaman dan akun instagram|portofolio bisnis yang\s+memuat|kini memuat ketiga aset|kalau gagal|gagal\s+foto produk ini tidak bisa/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }
@@ -406,7 +411,7 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
     const oy = atas + bezel + bilah;
     for (const t of rek.ketukan) {
       const s = zoomKetukan.get(t) ?? t.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(t.w, 1)));
-      const py = oy + (t.y + t.h / 2) * sk;
+      const py = oy + (t.fokusY ?? t.y + t.h / 2) * sk;
       let ty = (1 - s) * py + (pusatY - py);
       const [a0, a1] = [atas, atas + tinggiHP];
       const [mn, mx] = s * (a1 - a0) <= H ? [-s * a0, H - s * a1] : [H - s * a1, -s * a0];

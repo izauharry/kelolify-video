@@ -15,12 +15,15 @@ const B = 'https://contoh.kelolify.com', PORT = Number(process.env.PORT_CDP || 9
 const LAPTOP = process.env.LAYAR === 'laptop', VIEW = LAPTOP ? { width: 1120, height: 640 } : { width: 390, height: 844 }, DPR = LAPTOP ? 2 : 3;
 const DILARANG = /\/admin\/(langganan|backup|reset-data)/;
 
+// Salinan lokal: tanpa ini peramban tetap lewat proxy dan membuka situs ASLI walaupun alamatnya sudah dipetakan (terjadi di A28).
+const TANPA_PROXY = `${process.env.NO_PROXY || ''},contoh.kelolify.com,kelolify.com`;
 async function bukaPeramban() {
-  const c = await chromium.launchPersistentContext(process.env.PROFIL, { headless: true, args: [`--remote-debugging-port=${PORT}`, '--lang=id-ID', `--force-device-scale-factor=${DPR}`],
-    env: { ...process.env, LANG: 'id_ID.UTF-8', LANGUAGE: 'id' }, viewport: VIEW, deviceScaleFactor: DPR, isMobile: !LAPTOP, hasTouch: !LAPTOP, locale: 'id-ID', timezoneId: 'Asia/Jakarta' });
+  const c = await chromium.launchPersistentContext(process.env.PROFIL, { headless: true, args: [`--remote-debugging-port=${PORT}`, '--lang=id-ID', `--force-device-scale-factor=${DPR}`, ...(process.env.ARG_TAMBAHAN ? JSON.parse(process.env.ARG_TAMBAHAN) : [])], // ARG_TAMBAHAN: salinan aplikasi lokal (A28)
+    env: { ...process.env, LANG: 'id_ID.UTF-8', LANGUAGE: 'id', ...(process.env.ARG_TAMBAHAN ? { NO_PROXY: TANPA_PROXY, no_proxy: TANPA_PROXY } : {}) }, ...(process.env.ARG_TAMBAHAN ? { serviceWorkers: 'block' } : {}), viewport: VIEW, deviceScaleFactor: DPR, isMobile: !LAPTOP, hasTouch: !LAPTOP, locale: 'id-ID', timezoneId: 'Asia/Jakarta' });
   if (process.env.SESI) await c.addCookies(JSON.parse(fs.readFileSync(process.env.SESI, 'utf8')).cookies);
   const p = c.pages()[0] || (await c.newPage());
-  await p.goto(process.env.AWAL || `${B}/admin/preorder`, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch((e) => console.log(e.message));
+  const AWAL = process.env.AWAL || '/admin/preorder'; // alamat penuh (about:blank) atau rute toko contoh
+  await p.goto(AWAL.startsWith('/') ? `${B}${AWAL}` : AWAL, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch((e) => console.log(e.message));
   console.log('siap'); setInterval(() => {}, 1e6);
 }
 
@@ -51,8 +54,13 @@ async function alat(page, akar) {
       await jeda(100);
     }
   }
+  // Baris tabel yang bisa digeser menyamping lebih lebar daripada layar: kotaknya dipotong di tepi wadahnya.
+  const potongTepi = async (h) => {
+    const b = await h.boundingBox(), t = await h.evaluate((e) => { let a = 0, z = innerWidth; for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) if (/(auto|scroll|hidden|clip)/.test(getComputedStyle(p).overflowX)) { const q = p.getBoundingClientRect(); if (q.width > 1) { a = Math.max(a, q.left); z = Math.min(z, q.right); } } return [a, z]; });
+    const x = Math.max(b.x, t[0]), z = Math.min(b.x + b.width, t[1]); return z - x > 4 ? { ...b, x, width: z - x } : b;
+  };
   const kotak = async (ds, tepi = 0) => {
-    const bs = []; for (const d of Array.isArray(ds) ? ds : [ds]) bs.push(await (await el(d)).boundingBox());
+    const bs = []; for (const d of Array.isArray(ds) ? ds : [ds]) bs.push(await potongTepi(await el(d)));
     const x = Math.min(...bs.map((b) => b.x)) - tepi, y = Math.min(...bs.map((b) => b.y)) - tepi;
     const r = (v) => Math.round(v * 100) / 100;
     return { x: r(x), y: r(y), w: r(Math.max(...bs.map((b) => b.x + b.width)) + tepi - x), h: r(Math.max(...bs.map((b) => b.y + b.height)) + tepi - y) };
@@ -72,7 +80,7 @@ async function alat(page, akar) {
      * Jendela `confirm()` bawaan browser tidak ikut terpotret, jadi digambar tiruannya (teksnya sama persis). Tombol `t` yang diklik
      * menampilkan tiruan itu; "Oke" menutupnya lalu menjalankan tombol aslinya dengan jawaban OK.
      */
-    tiruDialog: async (t, teks) => page.evaluate(([t, teks, host]) => {
+    tiruDialog: async (t, teks, ok = 'Oke') => page.evaluate(([t, teks, host, ok]) => {
       const b = [...document.querySelectorAll('button,a')].filter((e) => e.innerText.trim() === t && e.getClientRects().length).at(-1);
       const cegat = (ev) => {
         ev.preventDefault(); ev.stopImmediatePropagation();
@@ -80,12 +88,12 @@ async function alat(page, akar) {
         d.innerHTML = `<style>#tiruan{position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,.52);display:flex;align-items:center;justify-content:center;font-family:Inter,Roboto,sans-serif}
           #tiruan>div{width:314px;background:#fff;border-radius:24px;padding:24px 22px 14px;color:#222126}#tiruan b{display:block;font-size:17px;font-weight:600;margin-bottom:12px}#tiruan p{font-size:15.5px;line-height:1.45;margin:0;white-space:pre-line}
           #tiruan footer{display:flex;justify-content:flex-end;gap:6px;margin-top:18px}#tiruan button{border:0;background:none;color:#2F5BB7;font:600 15.5px Inter,Roboto,sans-serif;padding:11px 16px;border-radius:20px}</style>
-          <div><b></b><p></p><footer><button type="button">Batal</button><button type="button">Oke</button></footer></div>`;
+          <div><b></b><p></p><footer><button type="button">Batal</button><button type="button">${ok}</button></footer></div>`;
         d.querySelector('b').textContent = `${host} menyatakan`; d.querySelector('p').textContent = teks; document.body.appendChild(d);
         d.querySelectorAll('button')[1].addEventListener('click', () => { d.remove(); b.removeEventListener('click', cegat, true); window.confirm = (x) => { window.__ditanya = x; return true; }; b.click(); });
       };
       b.addEventListener('click', cegat, true);
-    }, [t, teks, new URL(B).host]),
+    }, [t, teks, new URL(B).host, ok]),
     /** Buka alamat admin tanpa kamera. */
     buka: async (u) => { if (DILARANG.test(u)) throw new Error(`rute dilarang: ${u}`); await page.goto(B + u, { waitUntil: 'domcontentloaded', timeout: 60000 }); await tenang(); if (/not a robot|bukan robot/i.test(await page.evaluate(() => document.body.innerText))) throw new Error('CAPTCHA pelindung situs: berhenti, tunggu, lalu lanjut dengan SATU peramban'); },
     /** Ketuk tanpa kamera (menyiapkan data). */

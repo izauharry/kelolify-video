@@ -38,6 +38,8 @@ export type Ketukan = {
   dahulu?: number;
   /** Kamera berangkat ke sini mulai detik ini, lebih awal dari biasanya: tempat sebelumnya sudah kosong; diisi scripts/kamera-kosong.mjs. */
   kameraSejak?: number;
+  /** Pusat pandang kamera (px CSS layar) bila bukan tengah kotak: benda di atas/bawah kotak ikut terlihat (label barang di atas hasil scan, A21). */
+  fokusY?: number;
   /** Lama tahan sorotan (detik) untuk `sorot`. Bawaan 2. */
   lama?: number;
   /** Tarik (mis. isi ke bawah seperti Excel): kursor menekan di elemen ini saat `t`, lalu bergerak ke titik ini selama `lama` detik. */
@@ -214,7 +216,7 @@ export const kelompokKamera = (data: DataRekaman): TitikKamera[][] => {
       tahan: lamaTahan(kt),
       z: kt.zoom ?? zoomBawaan(kt, data.lebar),
       x: kt.x + kt.w / 2,
-      y: kt.y + kt.h / 2,
+      y: kt.fokusY ?? kt.y + kt.h / 2,
       w: kt.w,
       h: kt.h,
       sorot: kt.sorot,

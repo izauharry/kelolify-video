@@ -84,10 +84,10 @@ def jadwal(n, seg):
         else: x['a'], x['b'] = bulat(t - GESER + .1), bulat(t + .1)
         hasil.append(x)
     urut = sorted(hasil[1:], key=lambda x: x['t'])
-    # Klik/gulir/ketik wajib seurut rekamannya; kata kembar ("Manajemen Admin, bagian Perizinan Admin") pernah membalik dua klik (A18).
-    ubah = [x for x in urut if x['jenis'] != 'sorot' and 'gambar' in x or 'bingkai' in x]
+    # Layar berganti sesuai urutan rekaman; kata pemicu yang terbalik membuat layar mundur sekejap.
+    ubah = [x for x in urut if x['jenis'] != 'sorot' and ('gambar' in x or 'bingkai' in x)]
     for p_, q in zip(ubah, ubah[1:]):
-        if p_['no'] > q['no']: sys.exit(f'potongan {n}: butir {p_["no"]} ({p_.get("label", p_["jenis"])}) mendahului butir {q["no"]} ({q.get("label", q["jenis"])}); periksa kata pemicunya')
+        if p_['no'] > q['no']: sys.exit(f'potongan {n}: butir {p_["no"]} (k{p_["k"]} {p_["w"]}) mendahului butir {q["no"]} (k{q["k"]} {q["w"]}); periksa kata pemicunya')
     return hasil[:1] + urut
 
 
@@ -213,6 +213,7 @@ def kerjakan(arg):
             r['sorot'] = True; r['lama'] = round(x['akhir'] - t, 3)
             sejak = max(sejak or 0, t - .25)
             if habis and habis < x['akhir'] + .4: r['tampilSampai'] = round(habis - .02, 3)
+        if 'fokusY' in x: r['fokusY'] = x['fokusY']  # kamera berpusat di sini, bukan di tengah kotak
         if sejak and sejak > t - (1 if x['jenis'] == 'sorot' else .9): r['tampilSejak'] = round(sejak + .02, 3)
         if x['jenis'] in ('klik', 'seret') and ket and ket[-1][0].get('sorot'): r['dahulu'] = round(min(.9, max(.45, t - ket[-1][1]['akhir'] - .02)), 3)
         ket.append((r, x))

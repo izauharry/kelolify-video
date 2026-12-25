@@ -95,7 +95,8 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   sebelum klik terakhir di selanya), lalu cek ulang tiap narasi muat.
 - **Pratinjau dulu:** render versi ringan (`--scale=0.5 --props='{"pratinjau":true}'` = tanpa motion blur) untuk dicek pemilik sebelum
   render penuh. Render penuh hanya satu versi, selalu bernarasi.
-  Episode panjang: `node scripts/render-potongan.mjs <id> --pratinjau` merender per bagian lalu menyambungnya; sesudah revisi cukup `--ulang 3,14` (nomor dari `--daftar`),
+  Episode panjang: `node scripts/render-potongan.mjs <id> --pratinjau` merender per bagian lalu menyambungnya; sesudah revisi cukup `--ulang 3,14` (nomor dari `--daftar`), tetapi
+  jumlah langkah atau kalimat berubah = `--ulang semua` (A00: potongan lama tersambung dan penutup lama muncul di tengah video),
   bagian lain dan suaranya tidak dirender lagi. Tanpa `--pratinjau` = render penuh, lengkap dengan bahan QA, sampul, dan caption. Jangan menjalankan dua
   sekaligus: bundelnya dipakai bersama.
 - **Cek video jadinya:** `python3 scripts/cek-hasil.py <id> <video.mp4>` sesudah pratinjau dan sesudah render penuh (±1 menit). Skrip ini memindai kedipan di semua
@@ -250,6 +251,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5ad. **Kotak sorot tampil minimal ±0,6 dtk** (A02, 24 Des 2026): sesudah `rapikan-kotak.py <id>` jalankan `python3 scripts/rekam/panjangkan-sorot.py <id>`; yang tercetak SISA < 0,6 digabung jadi satu
    kotak atau babnya direkam ulang. Tiga sorot beruntun dalam satu kalimat pendek = satu kotak gabungan. Data asli di layar dicari dengan `python3 scripts/rekam/baca-layar.py <rekaman.mp4>` (OCR tiap layar berbeda).
    Halaman berat (Stok): isi sudah ada di DOM tetapi gambarnya bisa tertinggal di rekaman; lihat lembar `lihat-sorot.py`, jangan percaya pencarian elemen saja.
+5ae-2. **Benda yang dibicarakan ikut terlihat** (A21, 25 Des 2026): saat kotak menyorot hasil di bawah layar (kartu hasil scan), kamera yang berpusat di
+   kotak mendorong label yang sedang discan ke bawah bar langkah. Isi `fokusY` (px CSS) butir itu di `<kode>-geser.json` supaya keduanya terlihat; cek potretnya.
+5ae-3. **Cek kotak memakai kamera yang sebenarnya** (A21, 25 Des 2026): `potonganLayar` dulu memutus kamera di tiap potongan walaupun rendernya bersambung, jadi 4n
+   meloloskan kotak yang tepi atasnya masuk ke bawah bar langkah 2 detik. Potongan bersambung kini digabung di `muat-template.mjs`; jalankan cek-sop lagi sesudah menggabungkan main.
 5ae. **Kotak sorot tidak boleh terseret kamera** (A03, 24 Des 2026): kotak yang masih tampil waktu kamera bergeser ikut masuk ke bawah bar langkah atau subtitle. Template sekarang
    menghilangkan kotak begitu kamera pergi, kamera menunggu kotaknya sempat dibaca, dan kotak baru menunggu kameranya hampir sampai (`rentangKotak`, `tungguKamera` di `rekaman.ts`).
    Diperiksa cek-sop 4n di setiap bingkai, memakai kode template yang sebenarnya. Garis kotaknya juga diberi sela ±2 px dari tulisan sebelah (`bersihkan-garis.py`); ikon di depan
@@ -257,7 +262,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5af. **Kamera tidak menunggu di layar kosong** (A03, 24 Des 2026): sesudah klik yang mengganti halaman, tempat yang tadi diklik sering kosong, padahal kameranya
    baru berangkat ±1,2 dtk sebelum elemen berikutnya. Di A03 layarnya putih sampai 1,8 dtk saat narasi sudah membahas hasilnya; lolos dari potret per klik karena
    terjadi di antara dua klik. `node scripts/kamera-kosong.mjs <id>` membuat kameranya langsung berangkat. Diperiksa cek-sop 4o (maks 0,9 dtk).
-5ag. **Judul langkah utuh, kata tidak terbelah** (A05, 24 Des 2026): judul yang terlalu lebar terpotong jadi "…" di bar langkah (dihitung `cek-sop.mjs`),
+5ag. **Judul langkah utuh, kata tidak terbelah** (A05, 24 Des 2026): judul yang terlalu lebar terpotong jadi "…" di bar langkah (dihitung `cek-sop.mjs`).
+  Dengan ≤ 5 langkah ruangnya lebih sempit, ±20 huruf (A00, 25 Des 2026),
   dan "DP-nya" atau "dua-duanya" tidak boleh terbelah di ujung baris subtitle (`SubtitleKalimat` memakai tanda hubung tak terputus). Lihat juga tanggal
   dan angka contoh di pembuka: harus sama dengan yang diisi di langkah-langkahnya.
    Judul pembuka juga dilihat di potret detik 2: tiap baris di `judul` paling lebar 900 px (±15 huruf), supaya tidak lewat zona aman kanan (A13: "promo dan diskon"
@@ -279,12 +285,16 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    punya numpy dan Pillow: bawaan ekstensi Windows-MCP). Pemilik di luar rumah dan perlu menontonnya dari HP → render salinannya di cloud (8 menit video ±55 menit).
    **Zip aset** (A05): ikutkan juga suara jadi `out/.render/<id>-suara-*` (.wav atau .flac; PC tidak membuat ulang, hemat ±9 menit) dan pratinjaunya untuk `--banding`. Komponen bersama
    berubah sesudah pratinjau → render ulang semua potongan yang terkena, supaya `--banding` tidak GAGAL karena baris subtitle berbeda.
-   **Tab render di PC: `--serentak 4`** (A10, 24 Des 2026): dengan 8 tab, render penuh gagal kehabisan memori walaupun RAM bebas 7 GB; dengan 4 tab, episode 8,5 menit
-   selesai ±27 menit. Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
-   **Memori PC tetap bisa habis dengan 4 tab** (A12, 24 Des 2026: kode 0xC000012D, gagal tiga kali karena aplikasi Android/WSA dan Chrome terbuka): cek sisa commit
-   Windows sebelum mulai; di bawah ±4 GB pakai `--serentak 2` dan `--cache-video 300` (A15: 12 bingkai/dtk, episode 11 menit selesai 54 menit tanpa gagal). Jalankan ulang perintah yang sama: potongan yang jadi dipakai lagi.
+   **Tab render di PC: jangan isi `--serentak` dan `--cache-video`** (25 Des 2026, RAM 32 GB): `render-potongan.mjs` memilih sendiri dari sisa memori Windows:
+   ≥ 14 GB → 8 tab / 3000 MB, ≥ 8 GB → 4 / 600, di bawahnya 2 / 300. Diukur pada 600 bingkai A23: 4 tab 19,0 bingkai/dtk, 6 tab 21,6, 8 tab 22,0, 12 tab 22,2;
+   di 8 tab CPU 85% dan RAM masih bebas 14 GB, jadi menambah tab, cache, atau dua render berjajar tidak menolong. PC sedang dipakai kerja → `--serentak 6`.
+   Gagal karena memori (0xC000012D, "Compositor quit"): jalankan ulang perintah yang sama, potongan yang jadi dipakai lagi. `remotion render` biasa (Reels):
+   `--concurrency=8`. Perangkat berubah → ukur lagi dengan `scripts/ukur-render.mjs` saat tidak ada render lain.
+   Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
    **Antrean di PC dipasang terlepas dari sesi** (A19, 25 Des 2026): sesi PC bisa dijeda saat menganggur dan penantian di dalamnya ikut berhenti. Pakai `antre.ps1` di `out/kirim-<id>`
    yang menunggu mp4 episode sebelumnya, lalu merender dan mengulang sendiri kalau gagal (A19 gagal dua kali karena memori walaupun `--serentak 2`, lolos di ulangan ketiga).
+   **RAM PC 32 GB sejak 25 Des 2026:** `--serentak 4 --cache-video 600` lancar (A23, 16–19 bingkai/dtk). PC mati di tengah render: cek jumlah bingkai tiap potongan, lalu jalankan ulang.
+   **Tanda lolos dibuat sesudah commit terakhir:** kuncinya ikut berubah bila `scripts/rekam/` berubah, jadi jalankan cek-sop pada commit yang dikirim ke PC, baru bungkus asetnya.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
@@ -324,6 +334,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
   MutationObserver: disapu berkala, lalu tiap potret dibaca OCR. Awal langkah harus sama dengan akhir langkah sebelumnya (saklar dan isian yang sudah diubah).
+- **Data tiruan dipasang di SETIAP proses rekam** (A21, 25 Des 2026: satu langkah dijalankan terpisah tanpa pencegat, jadi Simpan dan Pakai Ini benar-benar mengubah
+  Pengaturan Print toko contoh). Fungsi penyambung langkah wajib berhenti dengan galat bila tiruannya belum terpasang (`sambung` di `A21-langkah.cjs`). Terlanjur tersimpan:
+  pulihkan saat itu juga, cek ke data, catat di memory, dan beri tahu pemilik.
 - **Jumlah bingkai hasil gabungan harus sama** dengan yang dicetak `susun-reel.py` ("seharusnya N"). Butir terakhir yang melewati ujung langkah
   membuat semua langkah sesudahnya terlambat dari suara (A04: 0,2 dtk); skripnya memberi AWAS, majukan butir itu lewat `-geser.json`.
 - **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar
@@ -353,6 +366,8 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Id** `A01-<slug>`, `A02-…`, dengan `"seri": "admin"` di naskahnya. Nama tombol dari `naskah/tutorial/kamus-istilah-admin.json`.
 - **Pelajaran A01** (24 Des 2026): rekam per bab, lalu `--gabung`, lalu geser garis kotak yang memotong tulisan (`A01-rapikan-kotak.py`, sekaligus `tampil-sampai.py`), baru cek-sop.
   ffmpeg di PC mengukur hening lebih panjang (sampai 0,28 dtk) dan cek-sop di sana bisa GAGAL: bawa tanda lolos dari cloud (8a). Foto bukti transfer toko contoh bertulisan "UJI": ganti di perekam.
+- **Ajak menonton Video Tutorial** (A00, revisi pemilik 25 Des 2026): episode login/pengenalan ditutup dengan tiga hal: Akun › Video Tutorial, tombol
+  "Tutorial" di kanan atas tiap halaman yang sudah punya video, dan link `alamat-toko/tutorial` untuk pembeli yang tanya cara order.
 - **Folder hasil sendiri** (permintaan pemilik): `out/tutorial-admin/<id>/` di PC, `/mnt/project-files/video/tutorial-admin/<id>/` di project.
 - **Layar HP tegak 9:16** (pilihan pemilik 24 Des 2026). Fitur khusus laptop (Kasir) memakai `bingkai: "laptop"`.
 - **Durasi boleh lebih dari 5 menit**; tiap tab dijelaskan satu per satu. Salam penutup "Selamat bekerja!".
@@ -402,6 +417,17 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   sendiri. Direkam lewat tengah malam → jam halaman digeser ke siang, kalau tidak "Hari Ini" kosong. Setelan yang disimpan di satu langkah ikut dibawa ke langkah
   berikutnya. Teks ber-huruf besar dari gaya (`uppercase`) dicari dengan RegExp `/i`. Sorot tidak dimulai saat guliran belum berhenti (`cek-sop` membacanya sebagai garis memotong tulisan).
   Kata pemicu klik yang muncul dua kali dalam satu kalimat ("Manajemen Admin, bagian Perizinan Admin") ditulis `Admin#2` atau dengan detik; `susun-reel.py` berhenti kalau urutan kliknya terbalik.
+- **Pelajaran A23** (25 Des 2026): (a) situs contoh menampilkan "bukan robot" saat beberapa utas merekam: jangan dilewati. Episode yang datanya sepenuhnya
+  tiruan direkam dari salinan aplikasi (`scripts/rekam/lokal/siapkan.sh` + `peramban.cjs`), **wajib** bersama `*-tiruan.cjs` yang memblokir semua tulisan.
+  Peramban butuh `LANG=id_ID.UTF-8`, kalau tidak kolom tanggal tampil mm/dd/yyyy. (b) Kartu angka di laporan disorot satu kartu penuh, bukan judulnya saja.
+  (c) Tabel yang bisa digeser menyamping: geser dulu sampai kolom yang disebut terlihat; `reel.cjs` memotong kotak baris di tepi wadahnya.
+  (d) Kalimat yang dibuat ulang sesudah suara disetujui disebut menitnya saat mengirim pratinjau, supaya pemilik bisa mendengarnya.
 - **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
   belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
   dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+- **Link Bio dibuka dari untungnya** (pemilik 25 Des 2026, A28): tidak perlu Linktree atau sejenisnya yang ada iklannya, cukup buat sendiri di website toko,
+  gratis dan tanpa iklan. Di seri admin tetap sapaan Anda. Tulis "kadang ada iklannya": iklan Linktree hanya di versi gratis dan masih uji terbatas.
+- **Merekam dari salinan aplikasi di container** (A28, 25 Des 2026): repo Kelolify disalin ke `/tmp`, di-build, lalu dibuka lewat TLS lokal (`scripts/rekam/salinan-app/`;
+  sertifikat dibuat sendiri, jangan di-commit), jadi tidak perlu giliran antarutas dan tidak kena cek robot. `NO_PROXY` untuk contoh.kelolify.com **wajib**
+  (`--proxy-bypass-list` tidak berlaku bila proxy datang dari env), dan perekam berhenti sendiri bila jawabannya tidak bertanda `x-salinan`. Tulisan tetap dicegat tiruan.
+  Pesan hijau yang hilang sesudah beberapa detik ditahan dulu (s07), dan status yang tingginya berbeda diberi ruang di bawah supaya kartunya tidak melompat (s12).

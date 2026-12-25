@@ -1,0 +1,1404 @@
+{
+  "id": "A21-cetak-label-dan-scan-packing",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan. klik = kalimat yang disertai klik atau isian di layar.",
+  "label": "Tutorial admin · Episode 21",
+  "judul": "Cetak label barang dan Scan Packing",
+  "sorotJudul": "Scan Packing",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A21-cetak-label-dan-scan-packing",
+  "potong": {
+    "mulai": 0,
+    "selesai": 674.31
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenapa barang perlu label?",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Buka Pengaturan Print",
+      "mulai": 25.91
+    },
+    {
+      "nomor": 3,
+      "judul": "Ukuran kertas label barang",
+      "mulai": 57.08
+    },
+    {
+      "nomor": 4,
+      "judul": "Atur isi labelnya",
+      "mulai": 107.99
+    },
+    {
+      "nomor": 5,
+      "judul": "Cetak Contoh, baru Simpan",
+      "mulai": 144.27
+    },
+    {
+      "nomor": 6,
+      "judul": "Atur Label Resi",
+      "mulai": 171.67
+    },
+    {
+      "nomor": 7,
+      "judul": "Atur Surat Jalan",
+      "mulai": 209.47
+    },
+    {
+      "nomor": 8,
+      "judul": "Atur kertas struk thermal",
+      "mulai": 245.68
+    },
+    {
+      "nomor": 9,
+      "judul": "Struk Kasir dan Detail Tagihan",
+      "mulai": 274.761
+    },
+    {
+      "nomor": 10,
+      "judul": "HP tidak bisa cetak struk?",
+      "mulai": 307.271
+    },
+    {
+      "nomor": 11,
+      "judul": "Pilih barang di Cetak Barcode",
+      "mulai": 353.791
+    },
+    {
+      "nomor": 12,
+      "judul": "Atur jumlah, lalu Cetak",
+      "mulai": 391.041
+    },
+    {
+      "nomor": 13,
+      "judul": "Cetak label dari halaman lain",
+      "mulai": 429.501
+    },
+    {
+      "nomor": 14,
+      "judul": "Buka paket di Scan Packing",
+      "mulai": 445.911
+    },
+    {
+      "nomor": 15,
+      "judul": "Scan barang satu per satu",
+      "mulai": 480.451
+    },
+    {
+      "nomor": 16,
+      "judul": "Salah scan atau label rusak",
+      "mulai": 522.462
+    },
+    {
+      "nomor": 17,
+      "judul": "Paket lengkap: foto dan cetak",
+      "mulai": 558.362
+    },
+    {
+      "nomor": 18,
+      "judul": "Selesai & Kirim",
+      "mulai": 588.312
+    },
+    {
+      "nomor": 19,
+      "judul": "Kalau pelanggan komplain",
+      "mulai": 611.562
+    },
+    {
+      "nomor": 20,
+      "judul": "Izin untuk tim gudang",
+      "mulai": 632.592
+    },
+    {
+      "nomor": 21,
+      "judul": "Urutan kerja dari label ke paket",
+      "mulai": 648.132
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.69,
+      "teks": "Halo! Pernah ada pelanggan komplain isi paketnya kurang atau salah warna?",
+      "narasiDari": "[cheerfully] Halo! Pernah ada pelanggan komplain isi paketnya kurang atau salah warna? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/001.mp3"
+    },
+    {
+      "mulai": 5.99,
+      "selesai": 10.12,
+      "teks": "Kalau paketnya puluhan, mencocokkan pakai mata gampang keliru.",
+      "narasiDari": "[cheerfully] Kalau paketnya puluhan, mencocokkan pakai mata gampang keliru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/002.mp3"
+    },
+    {
+      "mulai": 10.42,
+      "selesai": 15.29,
+      "teks": "Solusinya, tiap barang ditempeli label, lalu di-scan sebelum dus ditutup.",
+      "narasiDari": "[friendly] Solusinya, tiap barang ditempeli label, lalu di-scan sebelum dus ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/003.mp3"
+    },
+    {
+      "mulai": 15.59,
+      "selesai": 20.19,
+      "teks": "Kali ini kita bahas semuanya, dari kertas sampai paket dikirim.",
+      "narasiDari": "[friendly] Kali ini kita bahas semuanya, dari kertas sampai paket dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/004.mp3"
+    },
+    {
+      "mulai": 20.49,
+      "selesai": 25.81,
+      "teks": "Contohnya Khimar Aisha: Dusty, Black, dan Navy, masing-masing 10 pcs.",
+      "narasiDari": "[friendly] Contohnya Khimar Aisha: Dusty, Black, dan Navy, masing-masing sepuluh pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/005.mp3"
+    },
+    {
+      "mulai": 26.26,
+      "selesai": 30.5,
+      "teks": "Kita mulai dari kertasnya. Klik Akun, lalu Pengaturan Print.",
+      "sorot": "Pengaturan Print",
+      "klik": true,
+      "narasiDari": "[cheerfully] Kita mulai dari kertasnya. Klik Akun, lalu Pengaturan Print. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/006.mp3"
+    },
+    {
+      "mulai": 30.8,
+      "selesai": 33.78,
+      "teks": "Di Jenis dokumen, ada lima yang bisa diatur.",
+      "narasiDari": "[friendly] Di Jenis dokumen, ada lima yang bisa diatur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/007.mp3"
+    },
+    {
+      "mulai": 34.08,
+      "selesai": 37.53,
+      "teks": "Barcode, untuk label kecil yang ditempel di tiap barang.",
+      "sorot": "Barcode",
+      "narasiDari": "[friendly] Barcode, untuk label kecil yang ditempel di tiap barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/008.mp3"
+    },
+    {
+      "mulai": 37.83,
+      "selesai": 40.71,
+      "teks": "Label Resi, untuk alamat yang ditempel di paket.",
+      "sorot": "Label Resi",
+      "narasiDari": "[friendly] Label Resi, untuk alamat yang ditempel di paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/009.mp3"
+    },
+    {
+      "mulai": 41.01,
+      "selesai": 43.25,
+      "teks": "Surat Jalan, untuk daftar isi paket.",
+      "sorot": "Surat Jalan",
+      "narasiDari": "[friendly] Surat Jalan, untuk daftar isi paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/010.mp3"
+    },
+    {
+      "mulai": 43.55,
+      "selesai": 46.82,
+      "teks": "Struk Kasir, untuk pelanggan yang belanja langsung di toko.",
+      "sorot": "Struk Kasir",
+      "narasiDari": "[friendly] Struk Kasir, untuk pelanggan yang belanja langsung di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/011.mp3"
+    },
+    {
+      "mulai": 47.12,
+      "selesai": 51.98,
+      "teks": "Detail Tagihan, untuk tagihan yang dicetak atau dikirim sebagai PDF.",
+      "sorot": "Detail Tagihan",
+      "narasiDari": "[friendly] Detail Tagihan, untuk tagihan yang dicetak atau dikirim sebagai pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/012.mp3"
+    },
+    {
+      "mulai": 52.28,
+      "selesai": 56.98,
+      "teks": "Di tiap jenis ada tulisan Dipakai di, jadi jelas tombolnya di mana.",
+      "narasiDari": "[friendly] Di tiap jenis ada tulisan Dipakai di, jadi jelas tombolnya di mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/013.mp3"
+    },
+    {
+      "mulai": 57.43,
+      "selesai": 60.11,
+      "teks": "Klik Barcode, lalu klik Tambah Template.",
+      "sorot": "Tambah Template",
+      "klik": true,
+      "narasiDari": "[cheerfully] Klik Barcode, lalu klik Tambah Template. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/014.mp3"
+    },
+    {
+      "mulai": 60.41,
+      "selesai": 64.31,
+      "teks": "Isi Nama Template, misalnya A4 tiga kolom.",
+      "sorot": "Nama Template",
+      "klik": true,
+      "narasiDari": "[warmly] Isi Nama Template, misalnya A empat tiga kolom. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/015.mp3"
+    },
+    {
+      "mulai": 64.61,
+      "selesai": 68.97,
+      "teks": "Ukur kertas Anda pakai penggaris, lalu isi angkanya dalam milimeter.",
+      "narasiDari": "[friendly] Ukur kertas Anda pakai penggaris, lalu isi angkanya dalam milimeter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/016.mp3"
+    },
+    {
+      "mulai": 69.27,
+      "selesai": 73.16,
+      "teks": "Lebar Kertas dan Tinggi Kertas adalah ukuran satu lembar penuh.",
+      "sorot": "Lebar Kertas",
+      "narasiDari": "[friendly] Lebar Kertas dan Tinggi Kertas adalah ukuran satu lembar penuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/017.mp3"
+    },
+    {
+      "mulai": 73.46,
+      "selesai": 77.21,
+      "teks": "Lebar Label dan Tinggi Label adalah ukuran satu stikernya.",
+      "sorot": "Lebar Label",
+      "narasiDari": "[friendly] Lebar Label dan Tinggi Label adalah ukuran satu stikernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/018.mp3"
+    },
+    {
+      "mulai": 77.51,
+      "selesai": 81.41,
+      "teks": "Jumlah Kolom berarti berapa stiker yang berjajar ke samping.",
+      "sorot": "Jumlah Kolom",
+      "narasiDari": "[friendly] Jumlah Kolom berarti berapa stiker yang berjajar ke samping. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/019.mp3"
+    },
+    {
+      "mulai": 81.71,
+      "selesai": 85.64,
+      "teks": "Jarak Antar Label diisi kalau ada celah di antara stikernya.",
+      "sorot": "Jarak Antar Label",
+      "narasiDari": "[friendly] Jarak Antar Label diisi kalau ada celah di antara stikernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/020.mp3"
+    },
+    {
+      "mulai": 85.94,
+      "selesai": 92.03,
+      "teks": "Contoh ini kertas A4, stikernya 64 kali 34 milimeter, tiga kolom.",
+      "narasiDari": "[friendly] Contoh ini kertas A empat, stikernya enam puluh empat kali tiga puluh empat milimeter, tiga kolom. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/021.mp3"
+    },
+    {
+      "mulai": 92.33,
+      "selesai": 96.49,
+      "teks": "Di bawah langsung kelihatan, satu halaman muat 24 label.",
+      "narasiDari": "[friendly] Di bawah langsung kelihatan, satu halaman muat dua puluh empat label. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/022.mp3"
+    },
+    {
+      "mulai": 96.79,
+      "selesai": 101.0,
+      "teks": "Pakai printer label gulungan? Samakan ukuran kertas dengan ukuran labelnya.",
+      "narasiDari": "[friendly] Pakai printer label gulungan? Samakan ukuran kertas dengan ukuran labelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/023.mp3"
+    },
+    {
+      "mulai": 101.3,
+      "selesai": 107.89,
+      "teks": "Misalnya kertas 40 kali 25, label 40 kali 25, kolomnya satu.",
+      "narasiDari": "[warmly] Misalnya kertas empat puluh kali dua puluh lima, label empat puluh kali dua puluh lima, kolomnya satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/024.mp3"
+    },
+    {
+      "mulai": 108.34,
+      "selesai": 111.88,
+      "teks": "Margin Isi Label adalah ruang kosong di dalam stiker.",
+      "sorot": "Margin Isi Label",
+      "narasiDari": "[cheerfully] Margin Isi Label adalah ruang kosong di dalam stiker. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/025.mp3"
+    },
+    {
+      "mulai": 112.18,
+      "selesai": 115.19,
+      "teks": "Biarkan 0 supaya jaraknya diatur otomatis.",
+      "narasiDari": "[friendly] Biarkan nol supaya jaraknya diatur otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/026.mp3"
+    },
+    {
+      "mulai": 115.49,
+      "selesai": 119.88,
+      "teks": "Harga produk bisa dicetak, bisa juga tidak. Hilangkan centangnya di sini.",
+      "sorot": "centangnya",
+      "klik": true,
+      "narasiDari": "[friendly] Harga produk bisa dicetak, bisa juga tidak. Hilangkan centangnya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/027.mp3"
+    },
+    {
+      "mulai": 120.18,
+      "selesai": 124.39,
+      "teks": "Barangnya dijual lagi oleh mitra? Sebaiknya harga tidak ikut dicetak.",
+      "narasiDari": "[friendly] Barangnya dijual lagi oleh mitra? Sebaiknya harga tidak ikut dicetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/028.mp3"
+    },
+    {
+      "mulai": 124.69,
+      "selesai": 128.09,
+      "teks": "Kode tempel adalah nomor urut kecil di atas QR.",
+      "sorot": "Kode tempel",
+      "narasiDari": "[friendly] Kode tempel adalah nomor urut kecil di atas ki-er. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/029.mp3"
+    },
+    {
+      "mulai": 128.39,
+      "selesai": 131.63,
+      "teks": "Nomornya mulai dari 1 setiap kali Anda mencetak.",
+      "narasiDari": "[friendly] Nomornya mulai dari satu setiap kali Anda mencetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/030.mp3"
+    },
+    {
+      "mulai": 131.93,
+      "selesai": 137.21,
+      "teks": "Gunanya untuk bagi tugas: Andi nomor 1 sampai 15, Sari sisanya.",
+      "narasiDari": "[friendly] Gunanya untuk bagi tugas: Andi nomor satu sampai lima belas, Sari sisanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/031.mp3"
+    },
+    {
+      "mulai": 137.51,
+      "selesai": 141.08,
+      "teks": "QR-nya susah di-scan? Geser Ukuran QR ke kanan.",
+      "sorot": "Ukuran QR",
+      "narasiDari": "[friendly] Ki-er-nya susah di-scan? Geser Ukuran ki-er ke kanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/032.mp3"
+    },
+    {
+      "mulai": 141.38,
+      "selesai": 144.17,
+      "teks": "Tulisannya kekecilan? Geser Ukuran Huruf.",
+      "sorot": "Ukuran Huruf",
+      "narasiDari": "[warmly] Tulisannya kekecilan? Geser Ukuran Huruf. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/033.mp3"
+    },
+    {
+      "mulai": 144.62,
+      "selesai": 147.17,
+      "teks": "Sebelum disimpan, klik Cetak Contoh.",
+      "sorot": "Cetak Contoh",
+      "klik": true,
+      "narasiDari": "[cheerfully] Sebelum disimpan, klik Cetak Contoh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/034.mp3"
+    },
+    {
+      "mulai": 147.47,
+      "selesai": 151.95,
+      "teks": "Tempelkan hasilnya di atas kertas stiker. Garisnya pas atau meleset?",
+      "narasiDari": "[friendly] Tempelkan hasilnya di atas kertas stiker. Garisnya pas atau meleset? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/035.mp3"
+    },
+    {
+      "mulai": 152.25,
+      "selesai": 156.23,
+      "teks": "Kalau meleset, betulkan angkanya, lalu cetak contoh lagi.",
+      "narasiDari": "[friendly] Kalau meleset, betulkan angkanya, lalu cetak contoh lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/036.mp3"
+    },
+    {
+      "mulai": 156.53,
+      "selesai": 158.66,
+      "teks": "Kalau sudah pas, klik Simpan.",
+      "sorot": "Simpan",
+      "klik": true,
+      "narasiDari": "[friendly] Kalau sudah pas, klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/037.mp3"
+    },
+    {
+      "mulai": 158.96,
+      "selesai": 163.13,
+      "teks": "Punya beberapa template? Klik Pakai Ini di yang paling sering dipakai.",
+      "sorot": "Pakai Ini",
+      "klik": true,
+      "narasiDari": "[friendly] Punya beberapa template? Klik Pakai Ini di yang paling sering dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/038.mp3"
+    },
+    {
+      "mulai": 163.43,
+      "selesai": 167.58,
+      "teks": "Nanti template bertanda Dipakai otomatis terpilih waktu mencetak.",
+      "sorot": "Dipakai",
+      "narasiDari": "[friendly] Nanti template bertanda Dipakai otomatis terpilih waktu mencetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/039.mp3"
+    },
+    {
+      "mulai": 167.88,
+      "selesai": 171.57,
+      "teks": "Perlu ukuran yang mirip? Klik Duplikat, lalu ganti angkanya.",
+      "sorot": "Duplikat",
+      "narasiDari": "[friendly] Perlu ukuran yang mirip? Klik Duplikat, lalu ganti angkanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/040.mp3"
+    },
+    {
+      "mulai": 172.02,
+      "selesai": 173.99,
+      "teks": "Sekarang klik Label Resi.",
+      "sorot": "Label Resi",
+      "klik": true,
+      "narasiDari": "[cheerfully] Sekarang klik Label Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/041.mp3"
+    },
+    {
+      "mulai": 174.29,
+      "selesai": 178.64,
+      "teks": "Kalau belum diatur, ukurannya sudah 10 kali 10 sentimeter.",
+      "narasiDari": "[warmly] Kalau belum diatur, ukurannya sudah sepuluh kali sepuluh sentimeter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/042.mp3"
+    },
+    {
+      "mulai": 178.94,
+      "selesai": 183.69,
+      "teks": "Kertas Anda 10 kali 15? Klik Tambah Template, lalu pilih ukurannya.",
+      "sorot": "Tambah Template",
+      "klik": true,
+      "narasiDari": "[friendly] Kertas Anda sepuluh kali lima belas? Klik Tambah Template, lalu pilih ukurannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/043.mp3"
+    },
+    {
+      "mulai": 183.99,
+      "selesai": 188.5,
+      "teks": "Margin Cetak untuk printer label biasanya 3 sampai 5 milimeter.",
+      "sorot": "Margin Cetak",
+      "narasiDari": "[friendly] Margin Cetak untuk printer label biasanya tiga sampai lima milimeter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/044.mp3"
+    },
+    {
+      "mulai": 188.8,
+      "selesai": 191.92,
+      "teks": "Di bawahnya, centang bagian yang mau dicetak.",
+      "narasiDari": "[friendly] Di bawahnya, centang bagian yang mau dicetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/045.mp3"
+    },
+    {
+      "mulai": 192.22,
+      "selesai": 196.71,
+      "teks": "Ada isi paket, pengirim, QR nomor resi, dan catatan.",
+      "narasiDari": "[friendly] Ada isi paket, pengirim, ki-er nomor resi, dan catatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/046.mp3"
+    },
+    {
+      "mulai": 197.01,
+      "selesai": 201.09,
+      "teks": "Berat dan biaya ongkir awalnya tidak dicetak. Centang kalau perlu.",
+      "narasiDari": "[friendly] Berat dan biaya ongkir awalnya tidak dicetak. Centang kalau perlu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/047.mp3"
+    },
+    {
+      "mulai": 201.39,
+      "selesai": 205.93,
+      "teks": "Hati-hati, di paket dropship ongkirnya ikut terbaca pembeli mitra Anda.",
+      "narasiDari": "[friendly] Hati-hati, di paket dropship ongkirnya ikut terbaca pembeli mitra Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/048.mp3"
+    },
+    {
+      "mulai": 206.23,
+      "selesai": 209.37,
+      "teks": "Cek hasilnya lewat Contoh Alamat dan Contoh Resi.",
+      "sorot": "Contoh Alamat",
+      "klik": true,
+      "narasiDari": "[friendly] Cek hasilnya lewat Contoh Alamat dan Contoh Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/049.mp3"
+    },
+    {
+      "mulai": 209.82,
+      "selesai": 213.93,
+      "teks": "Klik Surat Jalan. Yang pertama, pilih Mode Cetak Bawaan.",
+      "sorot": "Mode Cetak Bawaan",
+      "klik": true,
+      "narasiDari": "[cheerfully] Klik Surat Jalan. Yang pertama, pilih Mode Cetak Bawaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/050.mp3"
+    },
+    {
+      "mulai": 214.23,
+      "selesai": 217.73,
+      "teks": "Printer Biasa memakai kertas A5 atau A4.",
+      "sorot": "Printer Biasa",
+      "narasiDari": "[warmly] Printer Biasa memakai kertas A lima atau A empat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/051.mp3"
+    },
+    {
+      "mulai": 218.03,
+      "selesai": 220.8,
+      "teks": "Printer Thermal memakai kertas struk gulungan.",
+      "sorot": "Printer Thermal",
+      "narasiDari": "[friendly] Printer Thermal memakai kertas struk gulungan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/052.mp3"
+    },
+    {
+      "mulai": 221.1,
+      "selesai": 225.32,
+      "teks": "Ini cuma pilihan awal. Waktu mencetak, Anda tetap bisa ganti.",
+      "narasiDari": "[friendly] Ini cuma pilihan awal. Waktu mencetak, Anda tetap bisa ganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/053.mp3"
+    },
+    {
+      "mulai": 225.62,
+      "selesai": 228.68,
+      "teks": "Klik Tambah Template untuk memilih kertas dan isinya.",
+      "sorot": "Tambah Template",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Tambah Template untuk memilih kertas dan isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/054.mp3"
+    },
+    {
+      "mulai": 228.98,
+      "selesai": 234.47,
+      "teks": "Ada rincian tagihan, logo, berat, harga, tanda tangan, dan catatan.",
+      "narasiDari": "[friendly] Ada rincian tagihan, logo, berat, harga, tanda tangan, dan catatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/055.mp3"
+    },
+    {
+      "mulai": 234.77,
+      "selesai": 238.86,
+      "teks": "Kolom centang packer dipakai kalau barangnya dicek pakai pulpen.",
+      "sorot": "Kolom centang packer",
+      "narasiDari": "[friendly] Kolom centang packer dipakai kalau barangnya dicek pakai pulpen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/056.mp3"
+    },
+    {
+      "mulai": 239.16,
+      "selesai": 242.21,
+      "teks": "Pastikan QR nomor paket tetap dicentang.",
+      "sorot": "QR nomor paket",
+      "narasiDari": "[friendly] Pastikan ki-er nomor paket tetap dicentang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/057.mp3"
+    },
+    {
+      "mulai": 242.51,
+      "selesai": 245.58,
+      "teks": "QR ini yang nanti di-scan untuk membuka paketnya.",
+      "narasiDari": "[friendly] Ki-er ini yang nanti di-scan untuk membuka paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/058.mp3"
+    },
+    {
+      "mulai": 246.03,
+      "selesai": 249.9,
+      "teks": "Untuk struk, klik Printer Thermal, lalu Tambah Template.",
+      "sorot": "Printer Thermal",
+      "klik": true,
+      "narasiDari": "[cheerfully] Untuk struk, klik Printer Thermal, lalu Tambah Template. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/059.mp3"
+    },
+    {
+      "mulai": 250.2,
+      "selesai": 254.721,
+      "teks": "Pilih lebar kertasnya, 58 atau 80 milimeter.",
+      "narasiDari": "[warmly] Pilih lebar kertasnya, lima puluh delapan atau delapan puluh milimeter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/060.mp3"
+    },
+    {
+      "mulai": 255.021,
+      "selesai": 258.341,
+      "teks": "Tulisannya kecil atau pudar? Besarkan Ukuran Huruf.",
+      "sorot": "Ukuran Huruf",
+      "narasiDari": "[friendly] Tulisannya kecil atau pudar? Besarkan Ukuran Huruf. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/061.mp3"
+    },
+    {
+      "mulai": 258.641,
+      "selesai": 261.421,
+      "teks": "Bagian kanan terpotong? Tambah Margin Kanan.",
+      "sorot": "Margin Kanan",
+      "narasiDari": "[friendly] Bagian kanan terpotong? Tambah Margin Kanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/062.mp3"
+    },
+    {
+      "mulai": 261.721,
+      "selesai": 264.391,
+      "teks": "Bagian kiri terpotong? Tambah Margin Kiri.",
+      "sorot": "Margin Kiri",
+      "narasiDari": "[friendly] Bagian kiri terpotong? Tambah Margin Kiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/063.mp3"
+    },
+    {
+      "mulai": 264.691,
+      "selesai": 268.861,
+      "teks": "Cetak Contoh punya garis ukur, jadi angkanya tidak perlu ditebak.",
+      "sorot": "Cetak Contoh",
+      "narasiDari": "[friendly] Cetak Contoh punya garis ukur, jadi angkanya tidak perlu ditebak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/064.mp3"
+    },
+    {
+      "mulai": 269.161,
+      "selesai": 274.661,
+      "teks": "Paket dropship tetap aman. Logo, harga, dan tagihannya otomatis disembunyikan.",
+      "narasiDari": "[friendly] Paket dropship tetap aman. Logo, harga, dan tagihannya otomatis disembunyikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/065.mp3"
+    },
+    {
+      "mulai": 275.111,
+      "selesai": 279.481,
+      "teks": "Klik Struk Kasir. Pilihan kertas dan marginnya sama seperti tadi.",
+      "sorot": "Struk Kasir",
+      "klik": true,
+      "narasiDari": "[cheerfully] Klik Struk Kasir. Pilihan kertas dan marginnya sama seperti tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/066.mp3"
+    },
+    {
+      "mulai": 279.781,
+      "selesai": 284.221,
+      "teks": "Kop dicetak di bawah nama toko, misalnya alamat dan nomor WA.",
+      "sorot": "Kop",
+      "narasiDari": "[friendly] Kop dicetak di bawah nama toko, misalnya alamat dan nomor w.a. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/067.mp3"
+    },
+    {
+      "mulai": 284.521,
+      "selesai": 288.231,
+      "teks": "Kaki dicetak paling bawah, misalnya ucapan terima kasih.",
+      "sorot": "Kaki",
+      "narasiDari": "[friendly] Kaki dicetak paling bawah, misalnya ucapan terima kasih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/068.mp3"
+    },
+    {
+      "mulai": 288.531,
+      "selesai": 292.411,
+      "teks": "Lalu klik Detail Tagihan. Kertasnya selalu A4.",
+      "sorot": "Detail Tagihan",
+      "klik": true,
+      "narasiDari": "[warmly] Lalu klik Detail Tagihan. Kertasnya selalu A empat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/069.mp3"
+    },
+    {
+      "mulai": 292.711,
+      "selesai": 296.011,
+      "teks": "Landscape lebih lega untuk nama varian yang panjang.",
+      "sorot": "Landscape",
+      "narasiDari": "[friendly] Landscape lebih lega untuk nama varian yang panjang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/070.mp3"
+    },
+    {
+      "mulai": 296.311,
+      "selesai": 299.591,
+      "teks": "Portrait memuat lebih banyak baris dalam satu halaman.",
+      "sorot": "Portrait",
+      "narasiDari": "[friendly] Portrait memuat lebih banyak baris dalam satu halaman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/071.mp3"
+    },
+    {
+      "mulai": 299.891,
+      "selesai": 303.601,
+      "teks": "Zoom Cetak membesarkan atau mengecilkan seluruh isinya.",
+      "sorot": "Zoom Cetak",
+      "narasiDari": "[friendly] Zoom Cetak membesarkan atau mengecilkan seluruh isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/072.mp3"
+    },
+    {
+      "mulai": 303.901,
+      "selesai": 307.171,
+      "teks": "Klik Lihat Contoh PDF untuk mengecek hasilnya.",
+      "sorot": "Lihat Contoh PDF",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Lihat Contoh pe de ef untuk mengecek hasilnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/073.mp3"
+    },
+    {
+      "mulai": 307.621,
+      "selesai": 312.661,
+      "teks": "Ada HP yang tidak mengenal kertas struk 58 atau 80 milimeter.",
+      "narasiDari": "[cheerfully] Ada hapé yang tidak mengenal kertas struk lima puluh delapan atau delapan puluh milimeter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/074.mp3"
+    },
+    {
+      "mulai": 312.961,
+      "selesai": 317.751,
+      "teks": "Jalan keluarnya, struk dikirim dari HP, lalu PC yang mencetak.",
+      "narasiDari": "[friendly] Jalan keluarnya, struk dikirim dari hapé, lalu pi-si yang mencetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/075.mp3"
+    },
+    {
+      "mulai": 318.051,
+      "selesai": 320.351,
+      "teks": "Di atas, klik Stasiun Cetak.",
+      "sorot": "Stasiun Cetak",
+      "klik": true,
+      "narasiDari": "[friendly] Di atas, klik Stasiun Cetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/076.mp3"
+    },
+    {
+      "mulai": 320.651,
+      "selesai": 324.561,
+      "teks": "Buka halaman ini di PC Windows yang tersambung ke printer thermal.",
+      "narasiDari": "[friendly] Buka halaman ini di pi-si Windows yang tersambung ke printer thermal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/077.mp3"
+    },
+    {
+      "mulai": 324.861,
+      "selesai": 330.591,
+      "teks": "Isi nama stasiunnya, misalnya PC Gudang, lalu klik Nyalakan Stasiun.",
+      "sorot": "Nyalakan Stasiun",
+      "klik": true,
+      "narasiDari": "[warmly] Isi nama stasiunnya, misalnya pi-si Gudang, lalu klik Nyalakan Stasiun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/078.mp3"
+    },
+    {
+      "mulai": 330.891,
+      "selesai": 335.021,
+      "teks": "Cara menyiapkan PC-nya tertulis lengkap di sini. Cukup sekali saja.",
+      "sorot": "Cara menyiapkan PC",
+      "klik": true,
+      "narasiDari": "[friendly] Cara menyiapkan pi-si-nya tertulis lengkap di sini. Cukup sekali saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/079.mp3"
+    },
+    {
+      "mulai": 335.321,
+      "selesai": 338.711,
+      "teks": "Lalu di HP, pilih Kirim ke Stasiun Cetak.",
+      "sorot": "Kirim ke Stasiun Cetak",
+      "klik": true,
+      "narasiDari": "[friendly] Lalu di hapé, pilih Kirim ke Stasiun Cetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/080.mp3"
+    },
+    {
+      "mulai": 339.011,
+      "selesai": 342.171,
+      "teks": "Klik Kirim Cetak Tes untuk memastikan struknya keluar.",
+      "sorot": "Kirim Cetak Tes",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Kirim Cetak Tes untuk memastikan struknya keluar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/081.mp3"
+    },
+    {
+      "mulai": 342.471,
+      "selesai": 345.911,
+      "teks": "Biarkan halaman di PC tetap terbuka selama jam kerja.",
+      "narasiDari": "[friendly] Biarkan halaman di pi-si tetap terbuka selama jam kerja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/082.mp3"
+    },
+    {
+      "mulai": 346.211,
+      "selesai": 349.831,
+      "teks": "Struk yang menunggu lebih dari 3 menit tidak jadi dicetak.",
+      "narasiDari": "[friendly] Struk yang menunggu lebih dari tiga menit tidak jadi dicetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/083.mp3"
+    },
+    {
+      "mulai": 350.131,
+      "selesai": 353.691,
+      "teks": "Kalau itu terjadi, klik Cetak Ulang di Antrean toko.",
+      "sorot": "Cetak Ulang",
+      "narasiDari": "[friendly] Kalau itu terjadi, klik Cetak Ulang di Antrean toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/084.mp3"
+    },
+    {
+      "mulai": 354.141,
+      "selesai": 358.151,
+      "teks": "Kertasnya beres. Sekarang kita buat label untuk Khimar Aisha.",
+      "narasiDari": "[cheerfully] Kertasnya beres. Sekarang kita buat label untuk Khimar Aisha. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/085.mp3"
+    },
+    {
+      "mulai": 358.451,
+      "selesai": 361.311,
+      "teks": "Kembali ke Akun, lalu klik Cetak Barcode.",
+      "sorot": "Cetak Barcode",
+      "klik": true,
+      "narasiDari": "[friendly] Kembali ke Akun, lalu klik Cetak Barcode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/086.mp3"
+    },
+    {
+      "mulai": 361.611,
+      "selesai": 364.051,
+      "teks": "Ketik nama produknya di kolom pencarian.",
+      "klik": true,
+      "narasiDari": "[warmly] Ketik nama produknya di kolom pencarian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/087.mp3"
+    },
+    {
+      "mulai": 364.351,
+      "selesai": 367.261,
+      "teks": "Yang tampil hanya barang yang stoknya masih ada.",
+      "narasiDari": "[friendly] Yang tampil hanya barang yang stoknya masih ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/088.mp3"
+    },
+    {
+      "mulai": 367.561,
+      "selesai": 372.801,
+      "teks": "Stoknya masih 0? Hilangkan centang Hanya stok tersedia, lalu isi jumlahnya.",
+      "sorot": "Hanya stok tersedia",
+      "narasiDari": "[friendly] Stoknya masih nol? Hilangkan centang Hanya stok tersedia, lalu isi jumlahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/089.mp3"
+    },
+    {
+      "mulai": 373.101,
+      "selesai": 376.901,
+      "teks": "Klik Pilih semua, atau centang warnanya satu per satu.",
+      "sorot": "Pilih semua",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Pilih semua, atau centang warnanya satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/090.mp3"
+    },
+    {
+      "mulai": 377.201,
+      "selesai": 381.691,
+      "teks": "Jumlah labelnya otomatis mengikuti stok. Di sini 10 per warna.",
+      "narasiDari": "[friendly] Jumlah labelnya otomatis mengikuti stok. Di sini sepuluh per warna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/091.mp3"
+    },
+    {
+      "mulai": 381.991,
+      "selesai": 385.721,
+      "teks": "Boleh lanjut cari produk lain. Pilihan yang tadi tidak hilang.",
+      "narasiDari": "[friendly] Boleh lanjut cari produk lain. Pilihan yang tadi tidak hilang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/092.mp3"
+    },
+    {
+      "mulai": 386.021,
+      "selesai": 390.941,
+      "teks": "Kalau muncul tulisan Tanpa SKU, isi dulu SKU-nya di Edit Produk.",
+      "sorot": "Tanpa SKU",
+      "narasiDari": "[friendly] Kalau muncul tulisan Tanpa s.k.u., isi dulu s.k.u.-nya di Edit Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/093.mp3"
+    },
+    {
+      "mulai": 391.391,
+      "selesai": 394.451,
+      "teks": "Klik Daftar untuk melihat semua yang mau dicetak.",
+      "sorot": "Daftar",
+      "klik": true,
+      "narasiDari": "[cheerfully] Klik Daftar untuk melihat semua yang mau dicetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/094.mp3"
+    },
+    {
+      "mulai": 394.751,
+      "selesai": 398.501,
+      "teks": "Tombol = Stok mengisi jumlah label sesuai stok.",
+      "sorot": "= Stok",
+      "narasiDari": "[friendly] Tombol sama dengan Stok mengisi jumlah label sesuai stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/095.mp3"
+    },
+    {
+      "mulai": 398.801,
+      "selesai": 402.961,
+      "teks": "Tombol = 1 mencetak satu label saja untuk tiap warna.",
+      "sorot": "= 1",
+      "narasiDari": "[warmly] Tombol sama dengan satu mencetak satu label saja untuk tiap warna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/096.mp3"
+    },
+    {
+      "mulai": 403.261,
+      "selesai": 407.811,
+      "teks": "Kurang satu atau dua label? Atur sendiri lewat tombol plus dan minus.",
+      "narasiDari": "[friendly] Kurang satu atau dua label? Atur sendiri lewat tombol plus dan minus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/097.mp3"
+    },
+    {
+      "mulai": 408.111,
+      "selesai": 411.941,
+      "teks": "Tutup daftarnya, pilih templatenya, lalu klik Cetak.",
+      "sorot": "Cetak",
+      "klik": true,
+      "narasiDari": "[friendly] Tutup daftarnya, pilih templatenya, lalu klik Cetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/098.mp3"
+    },
+    {
+      "mulai": 412.241,
+      "selesai": 416.361,
+      "teks": "Totalnya 30 label, jadi butuh dua lembar A4.",
+      "narasiDari": "[friendly] Totalnya tiga puluh label, jadi butuh dua lembar A empat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/099.mp3"
+    },
+    {
+      "mulai": 416.661,
+      "selesai": 421.401,
+      "teks": "Di labelnya ada nama produk, warna, SKU, dan QR.",
+      "narasiDari": "[friendly] Di labelnya ada nama produk, warna, s.k.u., dan ki-er. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/100.mp3"
+    },
+    {
+      "mulai": 421.701,
+      "selesai": 425.671,
+      "teks": "Tempel satu label di tiap barang, bukan satu per kantong.",
+      "narasiDari": "[friendly] Tempel satu label di tiap barang, bukan satu per kantong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/101.mp3"
+    },
+    {
+      "mulai": 425.971,
+      "selesai": 429.401,
+      "teks": "Label ini juga dipakai untuk Stok Opname dan Kasir.",
+      "narasiDari": "[friendly] Label ini juga dipakai untuk Stok Opname dan Kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/102.mp3"
+    },
+    {
+      "mulai": 429.851,
+      "selesai": 433.061,
+      "teks": "Label juga bisa dicetak tanpa membuka menu ini.",
+      "narasiDari": "[cheerfully] Label juga bisa dicetak tanpa membuka menu ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/103.mp3"
+    },
+    {
+      "mulai": 433.361,
+      "selesai": 437.631,
+      "teks": "Barang PO yang baru datang? Buka detail produksinya, lalu klik Barcode.",
+      "sorot": "Barcode",
+      "narasiDari": "[friendly] Barang p.o. yang baru datang? Buka detail produksinya, lalu klik Barcode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/104.mp3"
+    },
+    {
+      "mulai": 437.931,
+      "selesai": 442.311,
+      "teks": "Di labelnya tertulis nama pemesan, jadi barangnya gampang dibagi.",
+      "narasiDari": "[warmly] Di labelnya tertulis nama pemesan, jadi barangnya gampang dibagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/105.mp3"
+    },
+    {
+      "mulai": 442.611,
+      "selesai": 445.811,
+      "teks": "Label satu barang rusak? Cetak lagi dari halaman Stok.",
+      "sorot": "Stok",
+      "narasiDari": "[friendly] Label satu barang rusak? Cetak lagi dari halaman Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/106.mp3"
+    },
+    {
+      "mulai": 446.261,
+      "selesai": 449.621,
+      "teks": "Barangnya sudah berlabel. Sekarang waktunya packing.",
+      "narasiDari": "[cheerfully] Barangnya sudah berlabel. Sekarang waktunya packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/107.mp3"
+    },
+    {
+      "mulai": 449.921,
+      "selesai": 452.571,
+      "teks": "Klik Akun, lalu Scan Packing.",
+      "sorot": "Scan Packing",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Akun, lalu Scan Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/108.mp3"
+    },
+    {
+      "mulai": 452.871,
+      "selesai": 455.701,
+      "teks": "Di sini ada semua paket yang belum dikirim.",
+      "narasiDari": "[friendly] Di sini ada semua paket yang belum dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/109.mp3"
+    },
+    {
+      "mulai": 456.001,
+      "selesai": 459.341,
+      "teks": "Perlu dipacking berisi paket yang belum selesai di-scan.",
+      "sorot": "Perlu dipacking",
+      "narasiDari": "[friendly] Perlu dipacking berisi paket yang belum selesai di-scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/110.mp3"
+    },
+    {
+      "mulai": 459.641,
+      "selesai": 462.811,
+      "teks": "Lengkap berisi paket yang isinya sudah pas.",
+      "sorot": "Lengkap",
+      "narasiDari": "[friendly] Lengkap berisi paket yang isinya sudah pas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/111.mp3"
+    },
+    {
+      "mulai": 463.111,
+      "selesai": 467.251,
+      "teks": "Cara tercepat membuka paket adalah scan QR di surat jalannya.",
+      "narasiDari": "[friendly] Cara tercepat membuka paket adalah scan ki-er di surat jalannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/112.mp3"
+    },
+    {
+      "mulai": 467.551,
+      "selesai": 471.241,
+      "teks": "Tidak ada surat jalan? Cari namanya, lalu klik paketnya.",
+      "klik": true,
+      "narasiDari": "[friendly] Tidak ada surat jalan? Cari namanya, lalu klik paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/113.mp3"
+    },
+    {
+      "mulai": 471.541,
+      "selesai": 475.351,
+      "teks": "Dari halaman Pengiriman, tombolnya juga ada di tiap paket.",
+      "narasiDari": "[warmly] Dari halaman Pengiriman, tombolnya juga ada di tiap paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/114.mp3"
+    },
+    {
+      "mulai": 475.651,
+      "selesai": 480.351,
+      "teks": "Kita buka paket Ratih. Isinya Dusty 2 pcs dan Black 1 pcs.",
+      "narasiDari": "[friendly] Kita buka paket Ratih. Isinya Dusty dua pis dan Black satu pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/115.mp3"
+    },
+    {
+      "mulai": 480.801,
+      "selesai": 484.261,
+      "teks": "Klik Kamera, lalu arahkan HP ke label barangnya.",
+      "sorot": "Kamera",
+      "klik": true,
+      "narasiDari": "[cheerfully] Klik Kamera, lalu arahkan hapé ke label barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/116.mp3"
+    },
+    {
+      "mulai": 484.561,
+      "selesai": 488.651,
+      "teks": "Punya alat scanner? Langsung scan saja, tidak perlu membuka kamera.",
+      "narasiDari": "[friendly] Punya alat scanner? Langsung scan saja, tidak perlu membuka kamera. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/117.mp3"
+    },
+    {
+      "mulai": 488.951,
+      "selesai": 492.791,
+      "teks": "Dusty pertama masuk. Tulisannya 1 dari 2 pcs.",
+      "klik": true,
+      "narasiDari": "[friendly] Dusty pertama masuk. Tulisannya satu dari dua pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/118.mp3"
+    },
+    {
+      "mulai": 493.091,
+      "selesai": 496.661,
+      "teks": "Scan Dusty yang kedua. Satu barang, satu kali scan.",
+      "klik": true,
+      "narasiDari": "[friendly] Scan Dusty yang kedua. Satu barang, satu kali scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/119.mp3"
+    },
+    {
+      "mulai": 496.961,
+      "selesai": 500.041,
+      "teks": "Sekarang coba Navy, yang tidak dipesan Ratih.",
+      "klik": true,
+      "narasiDari": "[friendly] Sekarang coba Navy, yang tidak dipesan Ratih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/120.mp3"
+    },
+    {
+      "mulai": 500.341,
+      "selesai": 504.522,
+      "teks": "Muncul peringatan merah: Bukan isi paket ini. Kembalikan ke rak.",
+      "sorot": "Bukan isi paket ini",
+      "narasiDari": "[friendly] Muncul peringatan merah: Bukan isi paket ini. Kembalikan ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/121.mp3"
+    },
+    {
+      "mulai": 504.822,
+      "selesai": 508.462,
+      "teks": "Kalau Dusty di-scan lagi, muncul tulisan Sudah lengkap.",
+      "sorot": "Sudah lengkap",
+      "klik": true,
+      "narasiDari": "[friendly] Kalau Dusty di-scan lagi, muncul tulisan Sudah lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/122.mp3"
+    },
+    {
+      "mulai": 508.762,
+      "selesai": 513.182,
+      "teks": "Jadi salah warna dan kelebihan barang ketahuan sebelum dusnya ditutup.",
+      "narasiDari": "[warmly] Jadi salah warna dan kelebihan barang ketahuan sebelum dusnya ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/123.mp3"
+    },
+    {
+      "mulai": 513.482,
+      "selesai": 517.212,
+      "teks": "Tersinkron artinya semua hasil scan sudah tersimpan.",
+      "sorot": "Tersinkron",
+      "narasiDari": "[friendly] Tersinkron artinya semua hasil scan sudah tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/124.mp3"
+    },
+    {
+      "mulai": 517.512,
+      "selesai": 522.362,
+      "teks": "Internet putus? Jangan tutup halamannya sampai tulisan Tersinkron muncul lagi.",
+      "narasiDari": "[friendly] Internet putus? Jangan tutup halamannya sampai tulisan Tersinkron muncul lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/125.mp3"
+    },
+    {
+      "mulai": 522.812,
+      "selesai": 527.792,
+      "teks": "Barangnya tidak jadi dimasukkan? Klik Batalkan, dan hitungannya berkurang satu.",
+      "sorot": "Batalkan",
+      "klik": true,
+      "narasiDari": "[cheerfully] Barangnya tidak jadi dimasukkan? Klik Batalkan, dan hitungannya berkurang satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/126.mp3"
+    },
+    {
+      "mulai": 528.092,
+      "selesai": 531.482,
+      "teks": "Mau mengulang dari nol? Pakai Reset scan paket di bawah.",
+      "sorot": "Reset scan paket",
+      "narasiDari": "[friendly] Mau mengulang dari nol? Pakai Reset scan paket di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/127.mp3"
+    },
+    {
+      "mulai": 531.782,
+      "selesai": 537.642,
+      "teks": "Labelnya rusak? Centang Ketik manual, lalu ketik SKU di bawah QR-nya.",
+      "sorot": "Ketik manual",
+      "klik": true,
+      "narasiDari": "[friendly] Labelnya rusak? Centang Ketik manual, lalu ketik s.k.u. di bawah ki-er-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/128.mp3"
+    },
+    {
+      "mulai": 537.942,
+      "selesai": 541.242,
+      "teks": "Barangnya belum berlabel? Klik Cetak Label QR.",
+      "sorot": "Cetak Label QR",
+      "klik": true,
+      "narasiDari": "[friendly] Barangnya belum berlabel? Klik Cetak Label ki-er. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/129.mp3"
+    },
+    {
+      "mulai": 541.542,
+      "selesai": 544.632,
+      "teks": "Jumlahnya otomatis sebanyak barang yang belum di-scan.",
+      "narasiDari": "[friendly] Jumlahnya otomatis sebanyak barang yang belum di-scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/130.mp3"
+    },
+    {
+      "mulai": 544.932,
+      "selesai": 549.572,
+      "teks": "Barang tanpa SKU tidak bisa di-scan, jadi pakai Centang manual.",
+      "sorot": "Centang manual",
+      "narasiDari": "[friendly] Barang tanpa s.k.u. tidak bisa di-scan, jadi pakai Centang manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/131.mp3"
+    },
+    {
+      "mulai": 549.872,
+      "selesai": 554.372,
+      "teks": "Ada tulisan Menunggu barang? Berarti sebagian isinya belum datang.",
+      "sorot": "Menunggu barang",
+      "narasiDari": "[warmly] Ada tulisan Menunggu barang? Berarti sebagian isinya belum datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/132.mp3"
+    },
+    {
+      "mulai": 554.672,
+      "selesai": 558.262,
+      "teks": "Paket itu belum bisa dikirim sampai barangnya ditandai ready.",
+      "narasiDari": "[friendly] Paket itu belum bisa dikirim sampai barangnya ditandai redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/133.mp3"
+    },
+    {
+      "mulai": 558.712,
+      "selesai": 562.182,
+      "teks": "Scan Black milik Ratih, dan muncul Paket lengkap.",
+      "sorot": "Paket lengkap",
+      "klik": true,
+      "narasiDari": "[cheerfully] Scan Black milik Ratih, dan muncul Paket lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/134.mp3"
+    },
+    {
+      "mulai": 562.482,
+      "selesai": 565.272,
+      "teks": "Sebelum dus ditutup, klik Foto Isi Paket.",
+      "sorot": "Foto Isi Paket",
+      "klik": true,
+      "narasiDari": "[friendly] Sebelum dus ditutup, klik Foto Isi Paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/135.mp3"
+    },
+    {
+      "mulai": 565.572,
+      "selesai": 569.832,
+      "teks": "Boleh dilewati, tapi fotonya berguna kalau ada yang komplain.",
+      "narasiDari": "[friendly] Boleh dilewati, tapi fotonya berguna kalau ada yang komplain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/136.mp3"
+    },
+    {
+      "mulai": 570.132,
+      "selesai": 572.712,
+      "teks": "Satu paket bisa diisi sampai 5 foto.",
+      "narasiDari": "[friendly] Satu paket bisa diisi sampai lima foto. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/137.mp3"
+    },
+    {
+      "mulai": 573.012,
+      "selesai": 575.992,
+      "teks": "Pelanggan yang punya akun juga bisa melihat fotonya.",
+      "narasiDari": "[friendly] Pelanggan yang punya akun juga bisa melihat fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/138.mp3"
+    },
+    {
+      "mulai": 576.292,
+      "selesai": 579.732,
+      "teks": "Fotonya terhapus otomatis sebulan setelah paket diterima.",
+      "narasiDari": "[friendly] Fotonya terhapus otomatis sebulan setelah paket diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/139.mp3"
+    },
+    {
+      "mulai": 580.032,
+      "selesai": 583.162,
+      "teks": "Klik Cetak Label Resi, lalu tempel di dusnya.",
+      "sorot": "Cetak Label Resi",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Cetak Label Resi, lalu tempel di dusnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/140.mp3"
+    },
+    {
+      "mulai": 583.462,
+      "selesai": 588.212,
+      "teks": "Resinya belum ada? Labelnya tetap bisa dicetak, hanya tanpa nomor resi.",
+      "narasiDari": "[warmly] Resinya belum ada? Labelnya tetap bisa dicetak, hanya tanpa nomor resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/141.mp3"
+    },
+    {
+      "mulai": 588.662,
+      "selesai": 591.822,
+      "teks": "Dusnya sudah ditutup? Klik Selesai & Kirim.",
+      "sorot": "Selesai & Kirim",
+      "klik": true,
+      "narasiDari": "[cheerfully] Dusnya sudah ditutup? Klik Selesai dan Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/142.mp3"
+    },
+    {
+      "mulai": 592.122,
+      "selesai": 596.152,
+      "teks": "Paketnya pindah ke Sedang Dikirim, dan Ratih langsung dapat kabar.",
+      "sorot": "Sedang Dikirim",
+      "narasiDari": "[friendly] Paketnya pindah ke Sedang Dikirim, dan Ratih langsung dapat kabar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/143.mp3"
+    },
+    {
+      "mulai": 596.452,
+      "selesai": 599.792,
+      "teks": "Nomor resinya bisa diisi belakangan di halaman Pengiriman.",
+      "sorot": "Pengiriman",
+      "narasiDari": "[friendly] Nomor resinya bisa diisi belakangan di halaman Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/144.mp3"
+    },
+    {
+      "mulai": 600.092,
+      "selesai": 604.042,
+      "teks": "Tombolnya tidak muncul? Biasanya ongkirnya belum dibayar.",
+      "narasiDari": "[friendly] Tombolnya tidak muncul? Biasanya ongkirnya belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/145.mp3"
+    },
+    {
+      "mulai": 604.342,
+      "selesai": 607.652,
+      "teks": "Paketnya mau dikirim besok? Jangan klik tombol itu dulu.",
+      "narasiDari": "[friendly] Paketnya mau dikirim besok? Jangan klik tombol itu dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/146.mp3"
+    },
+    {
+      "mulai": 607.952,
+      "selesai": 611.462,
+      "teks": "Paket yang lengkap dan ongkirnya beres menunggu di Siap Kirim.",
+      "sorot": "Siap Kirim",
+      "narasiDari": "[friendly] Paket yang lengkap dan ongkirnya beres menunggu di Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/147.mp3"
+    },
+    {
+      "mulai": 611.912,
+      "selesai": 615.552,
+      "teks": "Seminggu kemudian Ratih bilang, khimarnya kurang satu.",
+      "narasiDari": "[cheerfully] Seminggu kemudian Ratih bilang, khimarnya kurang satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/148.mp3"
+    },
+    {
+      "mulai": 615.852,
+      "selesai": 619.472,
+      "teks": "Buka Detail paketnya, lalu klik Buka Scan Packing.",
+      "sorot": "Buka Scan Packing",
+      "klik": true,
+      "narasiDari": "[friendly] Buka Detail paketnya, lalu klik Buka Scan Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/149.mp3"
+    },
+    {
+      "mulai": 619.772,
+      "selesai": 623.552,
+      "teks": "Di Riwayat scan ada jam tiap barang dan nama adminnya.",
+      "sorot": "Riwayat scan",
+      "klik": true,
+      "narasiDari": "[warmly] Di Riwayat scan ada jam tiap barang dan nama adminnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/150.mp3"
+    },
+    {
+      "mulai": 623.852,
+      "selesai": 628.122,
+      "teks": "Cocokkan dengan foto isi paketnya, jadi jawabannya punya bukti.",
+      "narasiDari": "[friendly] Cocokkan dengan foto isi paketnya, jadi jawabannya punya bukti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/151.mp3"
+    },
+    {
+      "mulai": 628.422,
+      "selesai": 632.492,
+      "teks": "Hasil scan dan fotonya tidak bisa diubah lagi setelah paket dikirim.",
+      "narasiDari": "[friendly] Hasil scan dan fotonya tidak bisa diubah lagi setelah paket dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/152.mp3"
+    },
+    {
+      "mulai": 632.942,
+      "selesai": 635.902,
+      "teks": "Tim gudang tidak perlu bisa membuka semua menu.",
+      "narasiDari": "[cheerfully] Tim gudang tidak perlu bisa membuka semua menu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/153.mp3"
+    },
+    {
+      "mulai": 636.202,
+      "selesai": 639.502,
+      "teks": "Di Manajemen Admin, beri izin Scan packing pengiriman.",
+      "sorot": "Manajemen Admin",
+      "klik": true,
+      "narasiDari": "[friendly] Di Manajemen Admin, beri izin Scan packing pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/154.mp3"
+    },
+    {
+      "mulai": 639.802,
+      "selesai": 644.182,
+      "teks": "Kalau mereka juga mencetak label, tambahkan Cetak dokumen pesanan.",
+      "sorot": "Cetak dokumen pesanan",
+      "narasiDari": "[friendly] Kalau mereka juga mencetak label, tambahkan Cetak dokumen pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/155.mp3"
+    },
+    {
+      "mulai": 644.482,
+      "selesai": 648.032,
+      "teks": "Dengan izin itu, menu Scan Packing sudah muncul di akunnya.",
+      "narasiDari": "[friendly] Dengan izin itu, menu Scan Packing sudah muncul di akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/156.mp3"
+    },
+    {
+      "mulai": 648.482,
+      "selesai": 650.982,
+      "teks": "Kita ulang singkat supaya gampang diingat.",
+      "narasiDari": "[cheerfully] Kita ulang singkat supaya gampang diingat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/157.mp3"
+    },
+    {
+      "mulai": 651.282,
+      "selesai": 656.352,
+      "teks": "Pertama, atur ukuran kertas sekali saja, dan selalu Cetak Contoh dulu.",
+      "sorot": "Cetak Contoh",
+      "narasiDari": "[friendly] Pertama, atur ukuran kertas sekali saja, dan selalu Cetak Contoh dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/158.mp3"
+    },
+    {
+      "mulai": 656.652,
+      "selesai": 660.792,
+      "teks": "Barang datang, cetak labelnya, lalu tempel di tiap barang.",
+      "narasiDari": "[warmly] Barang datang, cetak labelnya, lalu tempel di tiap barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/159.mp3"
+    },
+    {
+      "mulai": 661.092,
+      "selesai": 665.532,
+      "teks": "Ada pesanan, buka paketnya di Scan Packing, lalu scan satu per satu.",
+      "sorot": "Scan Packing",
+      "narasiDari": "[friendly] Ada pesanan, buka paketnya di Scan Packing, lalu scan satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/160.mp3"
+    },
+    {
+      "mulai": 665.832,
+      "selesai": 669.932,
+      "teks": "Sudah lengkap, foto isinya, tempel label resi, lalu kirim.",
+      "narasiDari": "[cheerfully] Sudah lengkap, foto isinya, tempel label resi, lalu kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/161.mp3"
+    },
+    {
+      "mulai": 670.232,
+      "selesai": 673.512,
+      "teks": "Mulai dari satu produk terlaris dulu. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Mulai dari satu produk terlaris dulu. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A21-cetak-label-dan-scan-packing/162.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Atur kertas sekali, selalu Cetak Contoh dulu",
+    "Tempel satu label di tiap barang",
+    "Scan semua barang sebelum dus ditutup",
+    "Foto isi paket untuk bukti",
+    "Selesai & Kirim kalau dusnya sudah ditutup"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Sering ada komplain salah warna atau isi paket kurang? Ini cara mencetak label barang, mengatur kertasnya, lalu scan isi paket sebelum dikirim.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
