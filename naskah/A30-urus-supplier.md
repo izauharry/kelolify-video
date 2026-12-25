@@ -1,6 +1,6 @@
 # A30 · Patokan admin urus supplier (serial tutorial admin)
 
-- **Status:** naskah versi 2 (152 kalimat, 18 langkah, perkiraan ±11 menit). Versi 1 disetujui pemilik 25 Des 2026 22.24 WIB dengan tambahan: dua arti setor, dua mode Biaya Produksi, dan Cetak Barcode. Tambahannya menunggu dibaca pemilik. Suara dan layar belum dibuat.
+- **Status:** naskah versi 3 (186 kalimat, 21 langkah, perkiraan ±14 menit). Versi 1 disetujui pemilik 25 Des 2026 22.24 WIB dengan tambahan (dua arti setor, dua mode Biaya Produksi, Cetak Barcode); 22.35 WIB ditambah tambahan stok, pembagiannya, dan riwayatnya. Semua tambahan menunggu dibaca pemilik. Suara dan layar belum dibuat.
 - **Data:** `naskah/tutorial/A30-urus-supplier.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Penonton:** admin yang mengurus supplier. Permintaan pemilik 25 Des 2026: patokan belum disetor, belum ready, datang sebagian, catat DP dan riwayatnya, ditambah Pusat Tindakan untuk barang yang lewat estimasi.
 - **Batas dengan episode lain:** A07 = cara kerja halaman PreOrder; A29 = Biaya Produksi lengkap (Saldo Merek, tagihan supplier, ongkir, HPP). Di sini hanya di mana mengeceknya dan apa yang langsung dicatat.
@@ -15,6 +15,9 @@
 | Lewat estimasi | Pusat Tindakan › PO Lewat Estimasi Ready | Tanya supplier, Ubah Estimasi Ready |
 | Brand, dijahit di konveksi | Detail Produksi › Barcode › Cetak Semua | Titip label ke konveksi |
 | Barang datang, mau dibagi | Detail Produksi › Barcode › Hanya yang Sudah Ready | Tempel per variasi, sortir per admin, bagi per pelanggan |
+| Pesan lebih untuk stok toko | Detail Produksi › Tambahan stok › Atur (atau jendela Submit ke Produksi di Detail PO) | Kirim ulang rekap ke supplier |
+| Tambahan stok datang | Detail Produksi › Tandai Ready | Isi semua yang datang; pelanggan dulu, sisanya ke Ready Stok |
+| Riwayat tambahan stok | Atur › Riwayat, kartu Sisa PO › Riwayat, Stok › Kartu | Cek siapa menambah dan ke mana masuknya |
 | DP dan riwayatnya | Detail Produksi › Biaya Produksi, Laporan Biaya Produksi | Catat di DP 1, DP 2, Pelunasan |
 | Kapan barang datang | Detail Produksi › Riwayat › Produksi & barang | Cocokkan dengan surat jalan |
 | Lengkap, belum lunas | Produksi › Ready, saringan Belum Lunas | Catat Pelunasan |
@@ -36,17 +39,24 @@ Dari kode Kelolify `04e85f1` dan dilihat (tanpa mengubah data) di toko contoh 25
 - Barcode massal di daftar Produksi tidak punya pilihan sudah/belum ready (`BulkBarcodeModal.tsx`).
 - Serah terima dengan A31 dan A32: gudang menempel dan menyortir per nama admin, admin pembeli membagi per nama pelanggan.
 - Biaya Produksi dan laporannya butuh izin Biaya produksi & HPP. Laporan tidak menampilkan produk yang sudah ready dan lunas.
+- Tambahan stok (dibaca dari kode, belum dicoba di layar untuk A30): diatur per varian lewat Atur › Simpan Tambahan, atau dengan menaikkan jumlah di jendela Submit ke Produksi di Detail PO. Submit massal dari daftar Closed PO tidak punya isian jumlah. Ikut Pesan ke Supplier, rekap WA/PDF, dan taksiran biaya; tidak membuat tagihan. Pesanan baru di varian itu memakai jatahnya dulu (`poStockExtraScreen.ts`, `PoStockExtraSection.tsx`).
+- Pembagian saat Tandai Ready: per varian, pesanan pelanggan dipenuhi dulu menurut waktu pesan (`readyAllocation.ts`), kelebihannya ke Ready Stok bila saklar "Sisa PO Otomatis Jadi Ready Stok" menyala (bawaan). Kalau mati atau gagal pindah, menunggu di kartu Sisa PO (Pindahkan / Pindahkan Otomatis).
+- Kiriman di atas pesanan + tambahan tetap diterima, masuk stok, dan ikut dihitung di Pesan ke Supplier.
+- Riwayat tambahan: Atur › Riwayat menulis varian, sebelum → sesudah, tanggal, nama admin. Kalau tambahan sudah datang semua, tombol Atur hilang dan riwayatnya tampil di baris Tambahan stok. Kartu Stok menulis "Masuk dari Sisa PO" (`stockMovementLabel`).
+- Belum pasti: apakah pcs tambahan ikut tertulis di "Barang datang" pada tab Riwayat. Tidak dijanjikan di naskah; dicek saat uji alur.
 
 ## Angka contoh
 | Produk (merek Aluna Daily) | Keadaan | Angka |
 |---|---|---|
 | Gamis Aluna | Closed PO, lalu disubmit | 20 pcs |
+| Gamis Aluna Hitam L | pesanan 8 + tambahan 5 = 13 | datang 10: 8 pelanggan, 2 Ready Stok, 3 tambahan ditunggu |
 | Outer Aluna | tutup 5 hari, belum disubmit | 8 pcs |
 | Tunik Aluna | Dalam Produksi, catat DP 1 | 12 × 70.000 = 840.000, DP 300.000, kurang 540.000 |
 | Rok Aluna | datang sebagian | 6 dari 10 pcs, kurang 4 |
 | Khimar Aluna | estimasi Awal Desember 2026, belum datang | 15 pcs |
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
+- Rekam Gamis Aluna urut: submit 20, Atur +5, cetak 20 label, lalu Tandai Ready 10. Saklar Sisa PO Otomatis hanya dilihat, tidak diubah.
 - Merek, lima produk, dan pelanggan contoh dibuat baru. Data A07 (Safira, Nabila) dan A29 (seri Raisa, Naura Daily) tidak dipakai.
 - Tanggal tutup Outer Aluna diatur supaya umurnya lima hari saat direkam. Data lain di Pusat Tindakan disamarkan.
 - WhatsApp hanya diperlihatkan sampai isi pesan, tidak dikirim. Alur dicoba dulu di layar sebelum suara dibuat, termasuk Admin Handler, submit, dan Ubah Estimasi Ready.
@@ -54,7 +64,7 @@ Dari kode Kelolify `04e85f1` dan dilihat (tanpa mengubah data) di toko contoh 25
 - Pelanggan contoh diberi admin handler supaya nama admin tercetak. Jendela cetak ditiru; Pengaturan Print dan Setelan Biaya Produksi tidak disimpan.
 
 ## Tidak dibahas
-- Tambahan stok, barang gagal produksi, batal submit, dan membagi barang datang ke pelanggan (A07).
+- Barang gagal produksi, batal submit, dan memindahkan barang ready antar pelanggan (A07).
 - Pelunasan massal, Saldo Merek, ongkir, HPP, setelan biaya (A29). Retur ke supplier (A22).
 
 ## Teks WA pengantar

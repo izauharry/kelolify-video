@@ -4912,6 +4912,18 @@
     {
       "istilah": "Setelan Biaya Produksi",
       "tempat": "admin, menu Akun, Biaya Produksi"
+    },
+    {
+      "istilah": "Simpan Tambahan",
+      "tempat": "admin, Produksi, Atur Tambahan Stok"
+    },
+    {
+      "istilah": "Sisa PO",
+      "tempat": "admin, Detail Produksi, kartu Sisa PO"
+    },
+    {
+      "istilah": "Pindahkan Otomatis",
+      "tempat": "admin, Detail Produksi, kartu Sisa PO"
     }
   ]
 }
