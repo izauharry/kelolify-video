@@ -21,6 +21,8 @@ const buka = async (R, u, d) => { await R.buka(u); await R.el(d, 25000); await R
 const daftar = async (R, s, d, siapa = 'Semua Orderan') => { await R.buka(LIST(s)); await tap(R, tb(siapa), 1500); if (d) await R.el(d, 25000); await R.jeda(1200); await R.tenang(); };
 /** Bingkai pertama potongan ini = bingkai terakhir potongan sebelumnya, supaya sambungannya mulus. */
 const sambung = async (R, n) => {
+  // Tanpa tiruan, tombol Simpan mengubah toko contoh sungguhan (pernah terjadi 25 Des): langkah yang bersambung dijalankan dalam satu panggilan (s03 s04 s05).
+  if (!R.D) throw Error('data tiruan belum dipasang');
   await R.segmen(n); const A = process.env.REEL, l = String(+n - 1).padStart(2, '0'), x = JSON.parse(fs.readFileSync(path.join(A, l, 'reel.json'), 'utf8')).butir.filter((b) => b.gambar || b.bingkai).at(-1);
   fs.copyFileSync(path.join(A, l, x.gambar ?? x.bingkai.at(-1)), path.join(A, n, '001.png'));
 };
@@ -29,7 +31,7 @@ const simpanan = async (R, n, sorot) => { await R.foto(`simpan-${n}`); const k =
 const pasang = (R, seg, n, o) => { fs.copyFileSync(path.join(process.env.REEL, `simpan-${n}.png`), path.join(process.env.REEL, seg, `s-${n}.png`)); R.tambah({ jenis: 'diam', label: n, ...o, gambar: `s-${n}.png` }); return JSON.parse(fs.readFileSync(path.join(process.env.REEL, `simpan-${n}.json`), 'utf8')); };
 /** Elemen di lembar yang sedang terbuka (halaman di belakangnya punya teks yang sama). */
 const L = (t, naik = 0, n = 0) => ({ t, naik, n, dalam: { css: '.fixed.inset-0' } }), JADI = !!process.env.JADI;
-const NAMA = process.env.NAMA || 'Khimar Aisha', tiruan = require('./A21-tiruan.cjs'), { A4, ROLL } = tiruan;
+const NAMA = process.env.NAMA || 'Khimar Aisha', tiruan = require('./A21-tiruan.cjs'), { A4, ROLL, T } = tiruan, RESI = T(3, 'shipping_label', 'Label Resi 10 × 15', { is_default: true, paper_width_mm: 100, paper_height_mm: 150, label_width_mm: 100, label_height_mm: 150, columns: 1, margin_top_mm: 5, margin_right_mm: 5, margin_bottom_mm: 5, margin_left_mm: 5 });
 const PP = '/admin/settings/print', ST = `${PP}/stasiun`, AKUN = '/admin/account', BC = '/admin/barcode', Y = 380;
 /** Sorot ringkas: d, kalimat, kata, nama, tepi, w2. */
 const so = (R, d, k, w, nama, tepi = 4, w2) => R.sorot(d, { k, w, nama, tepi, ...(w2 === undefined ? {} : { w2 }) });
@@ -48,13 +50,14 @@ const bukaCetak = (R) => async () => { await R.el(tutupCetak, 15000); await R.je
 const stiker = (R, dx = 0, dy = 0) => R.page.evaluate(([dx, dy]) => { const t = document.querySelector('#cetak iframe').contentDocument; t.querySelectorAll('.stiker').forEach((e) => e.remove()); for (const g of t.querySelectorAll('.page')) { g.style.position = 'relative'; const L = g.querySelector('.labels'), s = L.cloneNode(false); s.className = 'labels stiker'; s.style.cssText = 'position:absolute;left:0;top:0'; for (const _ of L.children) { const i = t.createElement('i'); i.style.cssText = 'display:block;height:34mm;border:.5mm solid #8C93B8;border-radius:2mm;box-sizing:border-box'; s.appendChild(i); } L.style.position = 'relative'; L.style.left = `${dx}mm`; L.style.top = `${dy}mm`; g.prepend(s); } }, [dx, dy]);
 const isiKet = async (R, d, teks, k, w, nama, per = 0.07, w3) => { await R.klik(d, { k, w, nama }); await (await R.el(d)).evaluate((e) => e.select()); await R.page.keyboard.press('Backspace'); await R.ketik(teks, { k, w: w3, per }); };
 const SCAN = '/admin/orders/pengiriman/scan', RATIH = process.env.RATIH || '', ASET = path.join(__dirname, 'aset/A21');
+const URL_SCAN = `/admin/orders/pengiriman/${RATIH}/scan`;
 /** Antrean Scan Packing: paket Ratih + beberapa baris contoh (isi aslinya paket uji). */
 const CONTOH = [['Salma', 'Kota Bandung', 6, 0], ['Nadia', 'Kota Bekasi', 4, 2], ['Farah', 'Kabupaten Sleman', 8, 0], ['Winda', 'Kota Surabaya', 3, 3]];
 const antrean = (j) => { const a = Array.isArray(j) ? j : j.rows ?? j.items, r = a.find((x) => x.id === RATIH), lain = a.filter((x) => x.id !== RATIH).slice(0, 4); const baru = lain.map((x, i) => { const [n, k, q, s] = CONTOH[i]; return { ...x, resellerName: n, recipientName: n, city: k, required: q, scanned: s, extra: 0, complete: s === q, started: s > 0, lastScanAt: s ? new Date(Date.now() - 9e5).toISOString() : null, lastScanByName: s ? 'Sari Wijaya' : null, readyToShipAt: s === q ? new Date(Date.now() - 9e5).toISOString() : null }; }); const h = r ? [baru[0], r, ...baru.slice(1)] : baru; return Array.isArray(j) ? h : { ...j, [j.rows ? 'rows' : 'items']: h }; };
 const kam = async (R, n, ms = 700) => { await R.page.evaluate((n) => __kam(n), n); await R.jeda(ms); };
 /** Angkat label dulu (meja kosong), lalu arahkan ke label berikutnya: aplikasi menunggu label sebelumnya lepas dari kamera. */
 const scan = async (R, n) => { await kam(R, 'meja', 2600); await kam(R, n, 1600); };
-const siapScan = async (R, u = `${SCAN}/${RATIH}`) => { await pakaiTiruan(R, { print: [A4, ROLL], tulis: true, ubah: { admin_packing_queue: antrean } }); await tiruan.kamera(R.page, ASET); if (u) await R.buka(u); };
+const siapScan = async (R, u = URL_SCAN) => { await pakaiTiruan(R, { print: [A4, ROLL, RESI], tulis: true, ubah: { admin_packing_queue: antrean } }); await tiruan.kamera(R.page, ASET); if (u) await R.buka(u); };
 const lapis = (R, html) => R.page.evaluate((h) => { document.getElementById('lapis')?.remove(); if (!h) return; const d = document.createElement('div'); d.id = 'lapis'; d.style.cssText = 'position:fixed;inset:0;z-index:2147483600;font-family:Inter,Roboto,sans-serif'; d.innerHTML = h; document.body.appendChild(d); }, html);
 const dataUrl = (f) => `data:image/jpeg;base64,${fs.readFileSync(path.join(ASET, f)).toString('base64')}`;
 /** Sesudah Selesai & Kirim: Sedang Dikirim (143–144), potret tombol (145–146), potret Siap Kirim (147). */
@@ -170,8 +173,8 @@ module.exports = {
     await so(R, KT, 29, 'Kode', 'Kode tempel', 5); const ket = { t: /^Kode tempel memberi/ }; await so(R, ket, 30, 'mulai', 'mulai dari 1', 5);
     await so(R, { css: 'main span', t: /^Andi 1/ }, 31, 'Andi', 'bagi tugas', 4);
     const q = { css: 'main input[type=range]', n: 0 }, f = { css: 'main input[type=range]', n: 1 }; await gu(R, q, Y, 32);
-    await so(R, [{ t: /^Ukuran QR/ }, q], 32, 1.2, 'Ukuran QR', 5, 'QR'); await geserKe(R, q, 1.2); await di2(R, 32, 'kanan', 'QR lebih besar');
-    await so(R, [{ t: /^Ukuran Huruf/ }, f], 33, 'Tulisannya', 'Ukuran Huruf', 5, 'Geser'); await geserKe(R, f, 1.2); await di2(R, 33, 'Ukuran', 'huruf lebih besar'); await so(R, [{ t: /^Ukuran Huruf/ }, f], 33, 'Huruf', 'Ukuran Huruf', 5);
+    await so(R, [{ t: /^Ukuran QR/ }, q], 32, 1.2, 'Ukuran QR', 5, 'QR'); await geserKe(R, q, 1.1); await di2(R, 32, 'kanan', 'QR lebih besar');
+    await so(R, [{ t: /^Ukuran Huruf/ }, f], 33, 'Tulisannya', 'Ukuran Huruf', 5, 'Geser'); await geserKe(R, f, 1.1); await di2(R, 33, 'Ukuran', 'huruf lebih besar'); await so(R, [{ t: /^Ukuran Huruf/ }, f], 33, 'Huruf', 'Ukuran Huruf', 5);
   },
   s05: async (R) => {
     await sambung(R, '05'); const c = { css: 'main button', t: 'Cetak Contoh' }; await gu(R, c, Y, 34);
@@ -215,7 +218,8 @@ module.exports = {
     const br = (t) => ({ t, naik: 1 }), plus = (t) => ({ css: `button[aria-label="Tambah margin ${t}"]` }); await gu(R, br('Kanan'), Y, 62, 0, 500);
     await so(R, br('Kanan'), 62, 'kanan', 'Margin Kanan', 5, 'terpotong'); await kl(R, plus('kanan'), 62, 'Kanan#2', 'Tambah Margin Kanan');
     await so(R, br('Kiri'), 63, 'kiri', 'Margin Kiri', 5, 'terpotong'); await kl(R, plus('kiri'), 63, 'Kiri#2', 'Tambah Margin Kiri');
-    const c = { css: 'main button', t: /^Cetak Contoh/ }, kd = { t: /^Pada kiriman dropship/ }; await gu(R, c, 440, 64, 0, 800); await kl(R, c, 64, 'Contoh', 'Cetak Contoh', bukaCetak(R)); await R.foto('th');
+    const c = { css: 'main button', t: /^Cetak Contoh/ }, kd = { t: /^Pada kiriman dropship/ }; await gu(R, c, 440, 64, 0, 800); await kl(R, c, 64, 'Contoh', 'Cetak Contoh', async () => { await bukaCetak(R)(); await R.page.evaluate(() => __besarkan(4, 0, 0)); await R.jeda(400); }); await R.foto('th'); await soCetak(R, '.ruler, [class*=ruler]', 64, 'garis', 'garis ukur');
+    await R.ketuk(tutupCetak); await R.jeda(400); await keY(R, kd, 380); await di2(R, 65, 0, 'kiriman dropship'); await so(R, kd, 65, 'Logo', 'otomatis disembunyikan', 5);
   },
   s09: async (R) => {
     if (!R.D) await pakaiTiruan(R, { print: [A4, ROLL] }, PP); await sambung(R, '09'); await R.buka(PP); await di2(R, 66, 0, 'Pengaturan Print');
@@ -236,7 +240,7 @@ module.exports = {
     await so(R, tab, 75, 'dikirim', 'Stasiun Cetak'); const J = { t: 'Jadikan perangkat ini Stasiun Cetak' }; await kl(R, tab, 76, 'Stasiun', 'Stasiun Cetak', J);
     await so(R, { t: /^Untuk PC Windows/ }, 77, 'PC', 'PC Windows', 5); const n = kolom('mis. PC Gudang'); await kl(R, n, 78, 'nama', 'nama stasiun'); await R.ketik('PC Gudang', { k: 78, w: 'PC', per: .08 }); await lepas(R);
     await kl(R, tb('Nyalakan Stasiun'), 78, 'Stasiun', 'Nyalakan Stasiun', { t: /^Menyala — menunggu/ });
-    const cara = { css: 'summary', t: /^Cara menyiapkan/ }; await gu(R, cara, 300, 79, 0, 450); await kl(R, cara, 79, 'menyiapkan', 'Cara menyiapkan PC'); await so(R, { css: 'details ol' }, 79, 'lengkap', 'cara menyiapkan', 3);
+    const cara = { css: 'summary', t: /^Cara menyiapkan/ }; await gu(R, cara, 300, 79, 0, 450); await kl(R, cara, 79, 'menyiapkan', 'Cara menyiapkan PC'); await so(R, { css: 'details ol li', n: 0 }, 79, 'lengkap', 'cara menyiapkan', 5);
     const ks = { css: 'button[role=radio]', t: /^Kirim ke Stasiun Cetak/ }; await R.gulir(0, 0, { k: 80, w: 0, ms: 600 }); await kl(R, ks, 80, 'Kirim', 'Kirim ke Stasiun Cetak');
     const tes = tb('Kirim Cetak Tes'); await gu(R, tes, Y, 81, 0, 500); await kl(R, tes, 81, 'Tes', 'Kirim Cetak Tes'); await so(R, { t: /^Menyala — menunggu/ }, 82, 'tetap', 'halaman tetap terbuka', 5);
     const br = { css: 'main li', t: /^Surat Jalan · Ratih/ }; await gu(R, br, Y, 83, 0, 800); await so(R, br, 83, 'menunggu', 'struk yang kedaluwarsa', 3); await so(R, { t: 'Cetak Ulang', naik: 'tombol', dalam: br }, 84, 'Cetak', 'Cetak Ulang');
@@ -269,13 +273,12 @@ module.exports = {
   },
   s13: async (R) => {
     if (!R.D) await pakaiTiruan(R, { print: [A4, ROLL] }, AKUN); await sambung(R, '13'); await R.buka('/admin/orders/produksi/3d73c512-dd35-4038-ac20-a456d9f2d05c'); const B = R.btn('Barcode'); await R.el(B, 25000); await R.jeda(900); await di2(R, 103, 0, 'detail produksi');
-    await so(R, { css: 'h1, main h2', n: 0 }, 104, 'detail', 'detail produksi', 5); const C = { css: '.fixed button', t: /^Cetak \d+ Label/ }; await kl(R, B, 104, 'Barcode', 'Barcode', C); await so(R, { css: '.fixed summary', t: /^Siapa dapat/ }, 105, 0, 'daftar pemesan', 2);
-    await R.ketuk(C); await bukaCetak(R)(); await R.page.evaluate(() => { const N = ['Bunga', 'Dewi', 'Maya', 'Siska', 'Lina'], p = {}; let i = 0; for (const e of document.querySelector('#cetak iframe').contentDocument.querySelectorAll('.l-reseller-name')) e.textContent = p[e.textContent] ??= N[i++ % N.length]; __besarkan(2.6, 0, 0); });
+    await so(R, { css: 'h1, main h2', n: 0 }, 104, 'detail', 'detail produksi', 5); const C = { css: '.fixed button', t: /^Cetak \d+ Label/ }; await kl(R, B, 104, 'Barcode', 'Barcode', C); await kl(R, C, 105, 0, 'Cetak 6 Label', bukaCetak(R)); await R.page.evaluate(() => __besarkan(2.6, 0, 0));
     await R.jeda(300); await di2(R, 105, 'labelnya', 'label barang PO'); await soCetak(R, '.l-reseller', 105, 'nama', 'nama pemesan');
-    await R.buka('/admin/stock'); const c = kolom('Cari produk, varian, atau SKU…'); await isi(R, c, 'khimar aisha'); await R.el('Dusty', 25000); await lepas(R); await R.jeda(900); const i = { css: 'a[aria-label="Cetak barcode"]', n: 0 }; await keY(R, i, Y); await di2(R, 106, 0, 'halaman Stok'); await so(R, i, 106, 'Cetak', 'cetak barcode', 3);
+    await R.buka('/admin/stok'); const c = kolom('Cari produk, varian, atau SKU…'); await isi(R, c, 'khimar aisha'); await R.el('Dusty', 25000); await lepas(R); await R.jeda(900); const i = { css: 'a[aria-label="Cetak barcode"]', n: 0 }; await keY(R, i, Y); await di2(R, 106, 0, 'halaman Stok'); await so(R, i, 106, 'Cetak', 'cetak barcode', 3);
   },
   s14: async (R) => {
-    await siapScan(R, null); await sambung(R, '14'); await kl(R, R.nav('Akun'), 108, 'Akun', 'Akun', 'Akun Saya');
+    await siapScan(R, '/admin/stok'); await sambung(R, '14'); await kl(R, R.nav('Akun'), 108, 'Akun', 'Akun', 'Akun Saya');
     const m = { css: 'main a', t: /^Scan Packing/ }; await gu(R, m, Y, 108, 1.05, 500); const daf = { css: 'main li a', t: /Ratih/ };
     await kl(R, m, 108, 'Packing', 'Scan Packing', daf); await gu(R, { css: 'main ul' }, 470, 109, .3, 500); await so(R, { css: 'main p', t: /paket perlu dipacking/ }, 109, 'semua', 'paket yang belum dikirim', 5);
     const F = (t) => ({ css: 'main button', t }); await so(R, F('Perlu dipacking'), 110, 'Perlu', 'Perlu dipacking', 3); await kl(R, F('Lengkap'), 111, 'Lengkap', 'Lengkap');
@@ -283,7 +286,7 @@ module.exports = {
     const c = kolom('Cari no. pengiriman / nama reseller / kota…'); await gu(R, c, 300, 113, 0, 450); await kl(R, c, 113, 'Cari', 'Cari namanya'); await R.ketik('ratih', { k: 113, w: 'namanya', per: .07 }); await lepas(R);
     await so(R, daf, 113, 'klik', 'paket Ratih', 0);
     await daftar(R, 'dikemas', kp(RATIH)); await keY(R, di(RATIH, /^Scan Packing|^Packing/), Y); await R.diam({ k: 114, w: .15, label: 'halaman Pengiriman' }); await so(R, di(RATIH, /^Scan Packing|^Packing/, 'tombol'), 114, 'tombolnya', 'Scan Packing');
-    await R.buka(`${SCAN}/${RATIH}`); await R.el('Kamera'); await R.jeda(700); await R.diam({ k: 115, w: .2, label: 'paket Ratih' }); await so(R, kt(/^#/), 115, 'Ratih', 'paket Ratih', 0, 'Ratih');
+    await R.buka(URL_SCAN); await R.el('Kamera'); await R.jeda(700); await R.diam({ k: 115, w: .2, label: 'paket Ratih' }); await so(R, kt(/^#/), 115, 'Ratih', 'paket Ratih', 0, 'Ratih');
     const b = (t) => ({ css: 'main li', t: new RegExp(t) }); await gu(R, b('Dusty'), 400, 115, 'Isinya', 400); await so(R, [b('Dusty'), b('Black')], 115, 'Dusty', 'isi paket', 3);
   },
   s15: async (R) => {
@@ -299,38 +302,49 @@ module.exports = {
     await R.page.evaluate(() => { Object.defineProperty(navigator, 'onLine', { configurable: true, get: () => false }); dispatchEvent(new Event('offline')); }); await R.jeda(300); await di2(R, 125, 'putus', 'internet putus'); await so(R, { t: /^Jaringan putus/ }, 125, 'Jangan', 'jangan tutup halaman', 4);
     await R.page.evaluate(() => { Object.defineProperty(navigator, 'onLine', { configurable: true, get: () => true }); dispatchEvent(new Event('online')); }); await R.jeda(900); await di2(R, 125, 'sampai', 'tersambung lagi'); await so(R, T, 125, 'Tersinkron', 'Tersinkron', 4);
   },
+  /** Kosongkan hasil scan paket Ratih supaya potongan 15–17 bisa direkam ulang (hanya sebelum Selesai & Kirim). */
+  siapReset: async (R) => {
+    await R.buka(URL_SCAN); await R.el('Kamera', 25000); await R.jeda(800); await R.ketuk(tb('Reset scan paket')); await R.jeda(900); await R.foto('reset'); await R.ketuk({ css: '.fixed button', t: /^Ya, reset/ }); await R.jeda(3000); console.log('ketik manual', await R.page.evaluate(() => { const c = document.querySelector('main label input[type=checkbox]'); if (c.checked) c.click(); return c.checked; })); await R.jeda(600); await R.teks(200, 'main');
+  },
+  /** Hapus foto dan batalkan scan Black supaya potongan 17 bisa direkam ulang. */
+  siapUlang17: async (R) => {
+    await R.buka(URL_SCAN); await R.el('Kamera', 25000); await R.jeda(2500); await R.page.evaluate(() => { window.confirm = () => true; }); const x = await R.page.$('main section button[aria-label*="apus"], main button[aria-label*="apus foto"]'); console.log('foto', !!x); if (x) { await x.scrollIntoViewIfNeeded(); await x.tap(); await R.jeda(3500); }
+    await R.ketuk(tb('Batalkan')); await R.jeda(900); if (await R.page.evaluate(() => /Ya, batalkan/.test(document.body.innerText))) await R.ketuk(tb('Ya, batalkan')); await R.jeda(3500); console.log(await R.page.evaluate(() => document.body.innerText.match(/\d\s*\/ 3 pcs terscan|\d\/5/g)));
+  },
   s16: async (R) => {
     if (!R.D) await siapScan(R); await sambung(R, '16'); await R.page.evaluate(() => scrollTo(0, 0)); const hit = { css: 'main p', t: /pcs terscan$/ };
     await kl(R, tb('Batalkan'), 126, 'Batalkan', 'Batalkan', async () => { await R.el('Scan dibatalkan'); await R.jeda(700); }); await so(R, hit, 126, 'hitungannya', 'hitungan berkurang', 5);
     const rs = tb('Reset scan paket'); await gu(R, rs, 440, 127, 0, 900); await so(R, rs, 127, 'Reset', 'Reset scan paket');
     const kt2 = tb(/^Ketik manual/), inp = kolom('Scan label / ketik SKU lalu Enter…'); await gu(R, kt2, 440, 128, 0, 800); await kl(R, kt2, 128, 'Ketik', 'Ketik manual');
-    await kl(R, inp, 128, 'ketik#2', 'ketik SKU'); await R.ketik('KHMRK1', { k: 128, w: 'SKU', per: .1 }); await R.page.keyboard.press('Enter'); await R.jeda(1500); await lepas(R); await di2(R, 128, 'bawah', 'SKU masuk');
+    await kl(R, inp, 128, 'ketik#2', 'ketik SKU'); await R.ketik('KHMRK1', { k: 128, w: 'SKU', per: .1 }); await R.page.keyboard.press('Enter'); await R.jeda(3500); await lepas(R); await di2(R, 128, 'bawah', 'SKU masuk');
     await R.ketuk(kt2); const ql = tb('Cetak Label QR'); await gu(R, ql, Y, 129, 0, 500); await kl(R, ql, 129, 'Cetak', 'Cetak Label QR', { css: '[role=dialog]' }); await R.jeda(600);
     await so(R, { css: '[role=dialog] li', t: /Black/ }, 130, 'otomatis', 'yang belum di-scan', 3);
     // Contoh barang tanpa SKU dan barang yang belum datang: hanya di jawaban yang dibaca layar ini.
-    R.D.ubah.admin_packing_state = (j) => { const b = j.items.find((x) => /Black/.test(x.variantName)); if (b) { b.sku = null; delete b.lineKey; } return j; }; await R.buka(`${SCAN}/${RATIH}`); const cm = tb('Centang manual 1 pcs'); await R.el(cm); await keY(R, cm, Y); await di2(R, 131, 0, 'barang tanpa SKU');
+    R.D.ubah.admin_packing_state = (j) => { const b = j.items.find((x) => /Black/.test(x.variantName)); if (b) { b.sku = null; delete b.lineKey; } return j; }; await R.buka(URL_SCAN); const cm = tb('Centang manual 1 pcs'); await R.el(cm); await keY(R, cm, Y); await di2(R, 131, 0, 'barang tanpa SKU');
     await so(R, { t: /tanpa SKU$/ }, 131, 'tanpa', 'tanpa SKU', 4, 'SKU'); await so(R, cm, 131, 'Centang', 'Centang manual');
-    R.D.ubah.admin_packing_state = (j) => { j.waiting = [{ orderItemId: 'a21', productId: null, productName: 'Gamis Nayra', isManual: false, variantName: 'Mocca / M', qty: 1 }]; j.summary = { ...j.summary, waitingPcs: 1 }; return j; }; await R.buka(`${SCAN}/${RATIH}`); const mb = kt(/^Menunggu barang/); await R.el(mb); await keY(R, mb, Y); await di2(R, 132, 0, 'Menunggu barang');
+    R.D.ubah.admin_packing_state = (j) => { j.waiting = [{ orderItemId: 'a21', productId: null, productName: 'Gamis Nayra', isManual: false, variantName: 'Mocca / M', qty: 1 }]; j.summary = { ...j.summary, waitingPcs: 1 }; return j; }; await R.buka(URL_SCAN); const mb = kt(/^Menunggu barang/); await R.el(mb); await keY(R, mb, Y); await di2(R, 132, 0, 'Menunggu barang');
     await so(R, mb, 132, 'Menunggu', 'Menunggu barang', 0); await so(R, { t: /^Belum ada di gudang/ }, 133, 'belum', 'belum bisa dikirim', 5); delete R.D.ubah.admin_packing_state;
   },
   s17: async (R) => {
-    if (!R.D) await siapScan(R, null); await sambung(R, '17'); await R.buka(`${SCAN}/${RATIH}`); await kam(R, 'meja', 100); await R.ketuk(tb('Kamera')); await R.jeda(1500); await di2(R, 134, 0, 'kamera'); await scan(R, 'black'); await di2(R, 134, 'Black', 'Black masuk'); await R.foto('kam2');
+    if (!R.D) await siapScan(R, null); await sambung(R, '17'); await R.buka(URL_SCAN); await kam(R, 'meja', 100); await R.ketuk(tb('Kamera')); await R.jeda(1500); await di2(R, 134, 0, 'kamera'); await scan(R, 'black'); await di2(R, 134, 'Black', 'Black masuk'); await R.foto('kam2');
     await R.ketuk({ css: '.fixed button[aria-label="Tutup kamera"]', n: -1 }); await R.page.evaluate(() => scrollTo(0, 0)); await R.jeda(900); await di2(R, 134, 'muncul', 'Paket lengkap'); const FI = tb('Foto Isi Paket'); await so(R, { css: 'main p', t: /^Paket lengkap|lengkap ✓/ }, 134, 'Paket', 'Paket lengkap', 5);
     const pf = R.page.waitForEvent('filechooser', { timeout: 20000 }); let ch; await kl(R, FI, 135, 'Foto', 'Foto Isi Paket', async () => { ch = await pf; await lapis(R, `<div style="position:absolute;inset:0;background:#000"></div><img src="${dataUrl('dus34.jpg')}" style="position:absolute;left:0;top:170px;width:390px"><i id="rana" style="position:absolute;left:159px;top:690px;width:72px;height:72px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px #000,0 0 0 8px #fff"></i>`); await R.jeda(300); });
     await di2(R, 136, 0, 'foto isi dus'); await so(R, { css: '#lapis img' }, 136, 'dilewati', 'foto isi dus', -8); await kl(R, { css: '#rana' }, 136, 'fotonya', 'jepret', async () => { await ch.setFiles({ name: 'isi-paket.jpg', mimeType: 'image/jpeg', buffer: fs.readFileSync(path.join(ASET, 'dus34.jpg')) }); await lapis(R, ''); await R.el({ t: '1/5' }, 40000); await R.jeda(1500); await keY(R, { t: '1/5' }, 300); });
     await so(R, { t: '1/5' }, 137, 'sampai', 'maksimal 5 foto', 5); await R.teks(2500, 'main'); await so(R, { css: 'main section img, main figure img, main img', n: -1 }, 138, 'melihat', 'foto isi paket', 2);
-    await so(R, { css: 'main p', t: /terhapus otomatis|dihapus otomatis|1 bulan/ }, 139, 'terhapus', 'hapus otomatis', 5);
+    await so(R, { css: 'main p, main span, main figcaption', t: /^\d+ \w+ \d\d\.\d\d · / }, 139, 'terhapus', 'tanggal foto', 5);
     await R.gulir(0, 0, { k: 140, w: 0, ms: 500 }); await kl(R, tb('Cetak Label Resi'), 140, 'Label', 'Cetak Label Resi', bukaCetak(R)); await R.foto('resi'); await R.diam({ k: 141, w: 0, label: 'label resi', tempat: true });
   },
   s18: async (R) => {
     if (!process.env.YA) throw Error('Selesai & Kirim hanya sekali: jalankan dengan YA=1');
     // Potret Siap Kirim diambil selagi paket Ratih masih menunggu di sana (dipakai kalimat 147).
     if (!R.D) await siapScan(R, null); await daftar(R, 'siap-kirim', kp(RATIH)); await keY(R, kp(RATIH), 400); await simpanan(R, 'siapkirim', [[kp(RATIH), 0]]);
-    await sambung(R, '18'); await R.buka(`${SCAN}/${RATIH}`); const SK = { css: 'main button', t: /^Selesai & Kirim/, n: 0 }; await R.el(SK, 25000); await R.jeda(900); await di2(R, 142, 0, 'paket lengkap'); await simpanan(R, 'kirim', [[SK, 4]]);
+    await sambung(R, '18'); await R.buka(URL_SCAN); const SK = { css: 'main button', t: /^Selesai & Kirim/, n: 0 }; await R.el(SK, 25000); await R.jeda(900); await di2(R, 142, 0, 'paket lengkap'); await simpanan(R, 'kirim', [[SK, 4]]);
     await kl(R, SK, 142, 'Selesai', 'Selesai & Kirim', async () => { await R.jeda(6000); await R.foto('sesudah-kirim'); }); await R.teks(500, 'main'); await s18b(R);
   },
+  /** Potret ulang Sedang Dikirim (potongan 18, gambar 4–6) tanpa menekan Selesai & Kirim lagi: salin 18c ke 18. */
+  s18c: async (R) => { await siapScan(R, null); await R.segmen('18c'); await daftar(R, 'dikirim', kp(RATIH)); await keY(R, kp(RATIH), 400); await di2(R, 143, 0, 'Sedang Dikirim'); await so(R, kp(RATIH), 143, 'Ratih', 'paket Ratih', 0); await so(R, di(RATIH, /^(No\. )?Resi/), 144, 'resinya', 'resi diisi belakangan', 5); },
   s19: async (R) => {
-    if (!R.D) await siapScan(R, null); await sambung(R, '19'); await daftar(R, 'dikirim', kp(RATIH)); await keY(R, kp(RATIH), 400); await di2(R, 148, 0, 'Sedang Dikirim'); await so(R, kp(RATIH), 148, 'Ratih', 'paket Ratih', 0);
+    if (!R.D) await siapScan(R, null); /* riwayat hanya scan yang berlaku: percobaan rekam yang dibatalkan tidak ikut tampil */ R.D.ubah.admin_packing_state = (j) => { const x = new Set(j.events.map((e) => e.undoOfScanId).filter(Boolean)); j.events = j.events.filter((e) => e.qty > 0 && !x.has(e.scanId)); return j; }; await sambung(R, '19'); await daftar(R, 'dikirim', kp(RATIH)); await keY(R, kp(RATIH), 400); await di2(R, 148, 0, 'Sedang Dikirim'); await so(R, kp(RATIH), 148, 'Ratih', 'paket Ratih', 0);
     const li = { t: /^Buka Scan Packing · jam/ }; await kl(R, di(RATIH, 'Detail', 'tombol'), 149, 'Detail', 'Detail', li); await gu(R, li, Y, 149, 'lalu', 450); const RW = { css: 'main button', t: /^Riwayat scan/ };
     await kl(R, li, 149, 'Buka#2', 'Buka Scan Packing', RW); await gu(R, RW, 300, 150, 0, 450); await kl(R, RW, 150, 'Riwayat', 'Riwayat scan'); const br = { css: 'main ul li', t: /KHMRK\d/ };
     await so(R, { ...br, n: -1 }, 150, 'jam', 'jam dan nama admin', 3); const ft = { css: 'main section img, main figure img, main img', n: -1 }; await gu(R, ft, Y, 151, 0, 500); await so(R, ft, 151, 'foto', 'foto isi paket', 3); await so(R, RW, 152, 'scan', 'hasil scan', 3);
@@ -345,7 +359,7 @@ module.exports = {
   siapMenu: async (R) => { await pakaiTiruan(R, { print: [A4, ROLL] }, AKUN); const m = { css: 'main a', t: /^Scan Packing/ }; await R.el(m); await keY(R, m, Y); await simpanan(R, 'menu', [[m, 0]]); },
   /** Rangkuman: potret layar yang sudah direkam di potongan lain (tanpa membuka toko lagi) dan foto dus. */
   s21: async (R) => {
-    await sambung(R, '21'); const dari = (n, i, o) => { const f = path.join(process.env.REEL, n), x = JSON.parse(fs.readFileSync(path.join(f, 'reel.json'), 'utf8')).butir.find((b) => b.label === i && (b.gambar || b.bingkai)); if (!x) throw Error(`potongan ${n}: "${i}" tidak ada`); const g = x.gambar ?? x.bingkai.at(-1); fs.copyFileSync(path.join(f, g), path.join(process.env.REEL, '21', `r-${n}-${g}`)); R.tambah({ jenis: 'diam', label: i, ...o, tempat: true, gambar: `r-${n}-${g}` }); };
+    R.D ??= {}; /* hanya menyalin potret, tidak menyentuh toko */ await sambung(R, '21'); const dari = (n, i, o) => { const f = path.join(process.env.REEL, n), x = JSON.parse(fs.readFileSync(path.join(f, 'reel.json'), 'utf8')).butir.find((b) => b.label === i && (b.gambar || b.bingkai)); if (!x) throw Error(`potongan ${n}: "${i}" tidak ada`); const g = x.gambar ?? x.bingkai.at(-1); fs.copyFileSync(path.join(f, g), path.join(process.env.REEL, '21', `r-${n}-${g}`)); R.tambah({ jenis: 'diam', label: i, ...o, tempat: true, gambar: `r-${n}-${g}` }); };
     dari('05', 'di atas kertas stiker', { k: 158, w: 0 }); dari('12', 'satu label', { k: 159, w: 0 }); dari('14', 'paket Ratih', { k: 160, w: 0 }); dari('15', 'Dusty pertama', { k: 160, w: 'lalu' }); dari('17', 'foto isi dus', { k: 161, w: 0 }); dari('17', 'label resi', { k: 161, w: 'tempel' }); dari('18', 'Sedang Dikirim', { k: 161, w: 'kirim' }); dari('11', 'Khimar Aisha', { k: 162, w: 0 });
   },
   /** Pembuka: foto dus, layar scan, label, dan produk contoh; direkam terakhir (memakai potongan 12 dan 15), berakhir di layar awal potongan 02. */

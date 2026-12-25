@@ -315,6 +315,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
   MutationObserver: disapu berkala, lalu tiap potret dibaca OCR. Awal langkah harus sama dengan akhir langkah sebelumnya (saklar dan isian yang sudah diubah).
+- **Data tiruan dipasang di SETIAP proses rekam** (A21, 25 Des 2026: satu langkah dijalankan terpisah tanpa pencegat, jadi Simpan dan Pakai Ini benar-benar mengubah
+  Pengaturan Print toko contoh). Fungsi penyambung langkah wajib berhenti dengan galat bila tiruannya belum terpasang (`sambung` di `A21-langkah.cjs`). Terlanjur tersimpan:
+  pulihkan saat itu juga, cek ke data, catat di memory, dan beri tahu pemilik.
 - **Jumlah bingkai hasil gabungan harus sama** dengan yang dicetak `susun-reel.py` ("seharusnya N"). Butir terakhir yang melewati ujung langkah
   membuat semua langkah sesudahnya terlambat dari suara (A04: 0,2 dtk); skripnya memberi AWAS, majukan butir itu lewat `-geser.json`.
 - **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar

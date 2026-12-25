@@ -11,7 +11,7 @@ def navy(im):
     r, g, b = im.split(); biru = Image.merge('RGB', (r.point(lambda v: min(255, int(v * 1.0 + 10))), g.point(lambda v: min(255, int(v * 1.08 + 20))), b.point(lambda v: min(255, int(v * 1.2 + 62))))); return Image.composite(biru, im, ImageChops.multiply(m, gelap))
 def simpan(n, im, label=None):
     if label and os.path.exists(f := f'{A}/label-{label}.png'):
-        l = Image.open(f).convert('RGB'); l = l.resize((640, round(l.height * 640 / l.width)), Image.LANCZOS); t = Image.new('RGB', (l.width + 28, l.height + 28), 'white'); t.paste(l, (14, 14))
+        l = Image.open(f).convert('RGB'); l = l.resize((500, round(l.height * 500 / l.width)), Image.LANCZOS); t = Image.new('RGB', (l.width + 28, l.height + 28), 'white'); t.paste(l, (14, 14))
         b = Image.new('L', im.size, 0); x, y = (1080 - t.width) // 2, (1440 - t.height) // 2; b.paste(110, (x + 6, y + 12, x + t.width + 6, y + t.height + 12)); b = b.filter(ImageFilter.GaussianBlur(14))
         im = Image.composite(Image.new('RGB', im.size, 'black'), im, b); im.paste(t, (x, y))
     im.save(f'{A}/kam-{n}.jpg', quality=90)

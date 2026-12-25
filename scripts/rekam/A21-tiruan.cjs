@@ -5,7 +5,7 @@
  */
 const id = (n) => `21a21a21-0000-4000-8000-${String(n).padStart(12, '0')}`;
 const T = (n, kind, name, x = {}) => ({ id: id(n), kind, name, paper_width_mm: 210, paper_height_mm: 297, label_width_mm: 64, label_height_mm: 34, columns: 3, gap_mm: 0, margin_top_mm: 0, margin_right_mm: 0, margin_bottom_mm: 0, margin_left_mm: 0, options: {}, is_default: false, ...x });
-const A4 = T(1, 'barcode', 'A4 tiga kolom', { is_default: true }), ROLL = T(2, 'barcode', 'Label 40 × 25', { paper_width_mm: 40, paper_height_mm: 25, label_width_mm: 40, label_height_mm: 25, columns: 1 });
+const A4 = T(1, 'barcode', 'A4 tiga kolom', { is_default: true, options: { showPrice: false, qrScale: 1.1, fontScale: 1.1 } }), ROLL = T(2, 'barcode', 'Label 40 × 25', { paper_width_mm: 40, paper_height_mm: 25, label_width_mm: 40, label_height_mm: 25, columns: 1 });
 
 /** Pengganti jendela cetak: dokumen aplikasi di iframe, diperkecil supaya selebar layar HP. */
 const LAYAR_CETAK = () => {
@@ -48,7 +48,9 @@ const KAMERA = (G) => {
   for (const [n, s] of Object.entries(G)) { im[n] = new Image(); im[n].src = s; }
   const gambar = () => { const i = im[kini]; if (i?.complete && i.naturalWidth) x.drawImage(i, 0, 0, 1080, 1440); }; setInterval(gambar, 80);
   window.__kam = (n) => { kini = n; gambar(); };
-  const arus = () => { gambar(); return c.captureStream(12); };
+  const arus = () => { gambar(); const s = c.captureStream(12); for (const t of s.getTracks()) Object.defineProperty(t, 'label', { value: 'camera 0, facing back' }); return s; };
+  // Pil "Label sama masih terlihat" di aplikasi meleset ke kanan layar 390 px; diletakkan di tengah supaya terbaca utuh.
+  const g = document.createElement('style'); g.textContent = '.fixed p.bg-amber-300{left:50%!important;right:auto!important;margin:0!important;transform:translateX(-50%)}'; document.addEventListener('DOMContentLoaded', () => document.head.appendChild(g));
   Object.defineProperty(navigator, 'mediaDevices', { configurable: true, value: { getUserMedia: async () => arus(), enumerateDevices: async () => [], addEventListener() {}, removeEventListener() {} } });
 };
 const fs = require('fs'), path = require('path'), os = require('os'), { execFileSync } = require('child_process');
@@ -89,7 +91,17 @@ module.exports = async function tiruan(page, awal = {}) {
         return jawab(r, null, { status: m === 'POST' ? 201 : 200 });
       }
       if (rpc && D.ubah?.[t]) { const h = await r.fetch(); return r.fulfill({ response: h, body: JSON.stringify(D.ubah[t](await h.json())) }); }
-      if (D.tanpaSku) { const h = await r.fetch(), b = await h.text(); return r.fulfill({ response: h, body: b.replaceAll(`"${D.tanpaSku}"`, 'null') }); }
+      // Stok Khimar Aisha ditampilkan 10 per warna seperti di narasi (sesudah pesanan Ratih stok aslinya 8, 9, 10); `tanpaSku` = contoh varian tanpa SKU.
+      if (!D.tulis && m === 'GET' && /product/.test(t)) {
+        const h = await r.fetch(); let b = await h.text();
+        if (b.includes('"KHMRK')) { const isi = (x) => { if (Array.isArray(x)) x.forEach(isi); else if (x && typeof x === 'object') { if (/^KHMRK/.test(x.sku ?? '') && 'stock' in x) x.stock = 10; Object.values(x).forEach(isi); } return x; }; b = JSON.stringify(isi(JSON.parse(b))); if (D.tanpaSku) b = b.replaceAll(`"${D.tanpaSku}"`, 'null'); }
+        return r.fulfill({ response: h, body: b });
+      }
+      // Alamat Ratih ditempel tanpa nama; di video tampil dengan nama dan nomor contoh, nomor WA toko contoh juga diganti (hanya tampilan).
+      if (D.tulis && !/photo/.test(t)) {
+        const h = await r.fetch(), b = await h.text(); if (!/Jl\. Kenanga No\. 7|85159987081/.test(b)) return r.fulfill({ response: h, body: b });
+        return r.fulfill({ response: h, body: b.replace(/"recipient_name": ?(null|"Jl[^"]*")/g, '"recipient_name":"Ratih"').replace(/"recipient_phone": ?null/g, '"recipient_phone":"081200007788"').replace(/(62|0)85159987081|(62|0)?85159987081/g, '081200001234') });
+      }
       if (D.tulis) return r.fallback();
       if (rpc && /^(log_|admin_(set|save|update|delete|create|packing_(push|reset|finish))|set_|save_|update_|delete_|create_|mark_)/.test(t)) { console.log(`  DIBLOKIR rpc ${t}`); return jawab(r, null); }
       if (!rpc && m !== 'GET' && m !== 'HEAD') { console.log(`  DIBLOKIR ${m} ${t}`); return jawab(r, []); }
