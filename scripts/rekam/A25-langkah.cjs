@@ -160,9 +160,9 @@ module.exports = {
     await R.sorot(tab('Halaman'), { k: 33, w: 'Halaman,', w2: 'membuka', nama: 'Halaman' });
     await R.gulir({ css: '.fixed button', t: /^Cari Mitra/ }, 560, { k: 33, w: 'menu', ms: 450 });
     await R.sorot({ css: '.fixed button', t: /^Cari Mitra/ }, { k: 33, w: 'misalnya', nama: 'Cari Mitra', tepi: 0 });
-    await R.klik(tab('Produk'), { k: 34, w: 'Produk,', nama: 'Produk', muat: isian });
+    await R.klik(tab('Produk'), { k: 34, w: 'Produk,', nama: 'Produk', muat: () => R.el({ css: '.fixed button', t: /^Gamis Zahira/ }, 20000) });
     await (await R.el(isian)).evaluate((e) => e.focus({ preventScroll: true }));
-    await R.ketik('zahira', { k: 34, w: 'Ketik', per: 0.12, label: 'cari produk' });
+    await R.ketik('zahira', { k: 34, w: 'Ketik', per: 0.12, tunggu: true, label: 'cari produk' });
     await R.sorot({ css: '.fixed button', t: /^Gamis Zahira/ }, { k: 34, w: 'lalu', nama: 'Gamis Zahira', tepi: 0 });
     await R.klik(tab('Kategori'), { k: 35, w: 'Kategori', nama: 'Kategori' });
     await R.klik(tab('Merek'), { k: 35, w: 'Merek,', nama: 'Merek' });
@@ -203,7 +203,7 @@ module.exports = {
     await R.klik(tb('Ready Stock'), { k: 53, w: 'Ready', nama: 'Ready Stock' });
     await R.sorot(tb('Ready Stock'), { k: 54, w: 'pakai', w2: 'Stock.', nama: 'Ready Stock', tepi: 0 });
     await SK(R, { k: 54, w: 'Simpan' });
-    await kata(R, { css: 'article p', t: /^Kolom yang terbuka/ }, 'katalog', { k: 55, w: 'katalog', nama: 'katalog mitra' });
+    await kata(R, { css: 'article p', t: /^Kolom yang terbuka/ }, 'katalog reseller', { k: 55, w: 'katalog', nama: 'katalog mitra' });
   },
   s07: async (R) => {
     await siap(R, { warna: HIJAU, banners: DUA(), kolom: 'ready_stock' }); await tw(R, kepala('Susunan Beranda'), 300); await R.segmen('07');

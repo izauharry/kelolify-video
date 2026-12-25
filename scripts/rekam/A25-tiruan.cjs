@@ -101,7 +101,8 @@ module.exports = async function tiruan(page, awal = {}) {
       if (Array.isArray(b)) b = b.filter((x) => (x.slug ? BOLEH.has(x.slug) : lolosNama(x.name)));
       return r.fulfill({ response: h, json: b });
     }
-    if (/^(brands|product_brands|product_categories|categories)$/.test(t) && m === 'GET') { const h = await r.fetch(); const b = await h.json().catch(() => null); return r.fulfill({ response: h, json: Array.isArray(b) ? b.filter((x) => lolosNama(x.name)) : b }); }
+    // daftar merek berisi nama merek sungguhan: tampilkan tiga merek toko contoh saja
+    if (/^(brands|product_brands|product_categories|categories)$/.test(t) && m === 'GET') { const h = await r.fetch(); const b = await h.json().catch(() => null); return r.fulfill({ response: h, json: Array.isArray(b) ? b.filter((x) => lolosNama(x.name) && (!/brands/.test(t) || !x.name || /^(Lokal|Nadheera|Naura Daily)$/.test(x.name))) : b }); }
     return r.fallback();
   });
   return D;

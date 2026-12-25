@@ -147,11 +147,12 @@ async function alat(page, akar) {
       for (let i = 1; i <= 90; i++) { const f = `${String(no).padStart(3, '0')}-${String(i).padStart(3, '0')}.png`; fs.writeFileSync(berkas(f), await jepret()); bingkai.push(f); if (await sudah()) break; await jeda(20); }
       tambah({ jenis: 'gulir', jauh: 1, ...o, bingkai });
     },
-    /** Ketik huruf demi huruf di kolom yang sedang aktif (atau kolom d). */
+    /** Ketik huruf demi huruf di kolom yang sedang aktif. `tunggu` = tiap huruf dipotret sesudah "Memuat…" hilang. */
     ketik: async (teks, o) => {
       const no = butir.length + 1, bingkai = [];
       for (const [i, h] of [...teks].entries()) {
         await page.keyboard.type(h); await jeda(90);
+        if (o.tunggu) { await jeda(450); await page.waitForFunction(() => !/Memuat|Mencari/.test(document.body.innerText), null, { timeout: 8000 }).catch(() => {}); }
         const f = `${String(no).padStart(3, '0')}-${String(i + 1).padStart(3, '0')}.png`; const buf = i === teks.length - 1 ? await tenang() : await jepret();
         fs.writeFileSync(berkas(f), buf); bingkai.push(f); terakhir = buf;
       }
