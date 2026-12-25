@@ -1,0 +1,1167 @@
+{
+  "id": "A09-halaman-tagihan",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda).",
+  "label": "Tutorial admin · Episode 9",
+  "judul": "Halaman Tagihan",
+  "sorotJudul": "Tagihan",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A09-halaman-tagihan",
+  "potong": {
+    "mulai": 0,
+    "selesai": 591.87
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenalan dengan halaman Tagihan",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Tagihan: baca kartu pelanggan",
+      "mulai": 28.66
+    },
+    {
+      "nomor": 3,
+      "judul": "Label Perlu ACC dan Lewat tempo",
+      "mulai": 71.59
+    },
+    {
+      "nomor": 4,
+      "judul": "Perlu ACC: cek pengajuannya",
+      "mulai": 106.801
+    },
+    {
+      "nomor": 5,
+      "judul": "Konfirmasi: cek bukti transfer",
+      "mulai": 146.011
+    },
+    {
+      "nomor": 6,
+      "judul": "Buat Tagihan dari halaman ini",
+      "mulai": 197.092
+    },
+    {
+      "nomor": 7,
+      "judul": "Isi satu tagihan",
+      "mulai": 239.602
+    },
+    {
+      "nomor": 8,
+      "judul": "Bagikan Tagihan ke WhatsApp",
+      "mulai": 283.782
+    },
+    {
+      "nomor": 9,
+      "judul": "Terbuka: belum lunas",
+      "mulai": 305.092
+    },
+    {
+      "nomor": 10,
+      "judul": "Tagih via WhatsApp",
+      "mulai": 332.822
+    },
+    {
+      "nomor": 11,
+      "judul": "Gabung beberapa tagihan jadi satu",
+      "mulai": 353.932
+    },
+    {
+      "nomor": 12,
+      "judul": "Catat Pembayaran sendiri",
+      "mulai": 389.882
+    },
+    {
+      "nomor": 13,
+      "judul": "Edit atau Batalkan Tagihan",
+      "mulai": 448.792
+    },
+    {
+      "nomor": 14,
+      "judul": "Lewat tempo: batal otomatis",
+      "mulai": 486.642
+    },
+    {
+      "nomor": 15,
+      "judul": "Riwayat dan Aktivitas",
+      "mulai": 511.483
+    },
+    {
+      "nomor": 16,
+      "judul": "Pembeli umum: order tanpa akun",
+      "mulai": 540.483
+    },
+    {
+      "nomor": 17,
+      "judul": "Ringkasnya",
+      "mulai": 570.173
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.34,
+      "teks": "Halo! Mau tahu pelanggan mana saja yang belum bayar?",
+      "narasiDari": "[cheerfully] Halo! Mau tahu pelanggan mana saja yang belum bayar? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/001.mp3"
+    },
+    {
+      "mulai": 4.64,
+      "selesai": 8.69,
+      "teks": "Semuanya bisa dilihat di satu tempat, yaitu menu Tagihan.",
+      "narasiDari": "[cheerfully] Semuanya bisa dilihat di satu tempat, yaitu menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/002.mp3"
+    },
+    {
+      "mulai": 8.99,
+      "selesai": 11.96,
+      "teks": "Di video sebelumnya, kita sudah bahas halaman Keep.",
+      "narasiDari": "[friendly] Di video sebelumnya, kita sudah bahas halaman kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/003.mp3"
+    },
+    {
+      "mulai": 12.26,
+      "selesai": 16.17,
+      "teks": "Setelah barangnya dibuatkan tagihan, urusan bayarnya pindah ke sini.",
+      "narasiDari": "[friendly] Setelah barangnya dibuatkan tagihan, urusan bayarnya pindah ke sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/004.mp3"
+    },
+    {
+      "mulai": 16.47,
+      "selesai": 21.44,
+      "teks": "Kita bahas dari baca kartunya, terima pembayaran, sampai tagihannya lunas.",
+      "narasiDari": "[friendly] Kita bahas dari baca kartunya, terima pembayaran, sampai tagihannya lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/005.mp3"
+    },
+    {
+      "mulai": 21.74,
+      "selesai": 26.0,
+      "teks": "Contohnya pakai tiga pelanggan: Maya, Wulan, dan Ratna.",
+      "narasiDari": "[warmly] Contohnya pakai tiga pelanggan: Maya, Wulan, dan Ratna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/006.mp3"
+    },
+    {
+      "mulai": 26.3,
+      "selesai": 28.56,
+      "teks": "Yuk mulai. Klik menu Tagihan di bawah.",
+      "klik": true,
+      "narasiDari": "[friendly] Yuk mulai. Klik menu Tagihan di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/007.mp3"
+    },
+    {
+      "mulai": 29.01,
+      "selesai": 32.73,
+      "teks": "Di halaman ini, satu kartu berarti satu pelanggan.",
+      "narasiDari": "[cheerfully] Di halaman ini, satu kartu berarti satu pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/008.mp3"
+    },
+    {
+      "mulai": 33.03,
+      "selesai": 36.71,
+      "teks": "Di kanan namanya ada level pelanggan dan admin yang memegangnya.",
+      "narasiDari": "[friendly] Di kanan namanya ada level pelanggan dan admin yang memegangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/009.mp3"
+    },
+    {
+      "mulai": 37.01,
+      "selesai": 41.79,
+      "teks": "Lalu ada tiga jenis tagihan. Tagihan Barang untuk barang yang dipesan.",
+      "narasiDari": "[friendly] Lalu ada tiga jenis tagihan. Tagihan Barang untuk barang yang dipesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/010.mp3"
+    },
+    {
+      "mulai": 42.09,
+      "selesai": 44.38,
+      "teks": "Tagihan DP untuk uang muka PO.",
+      "narasiDari": "[friendly] Tagihan dé-pé untuk uang muka p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/011.mp3"
+    },
+    {
+      "mulai": 44.68,
+      "selesai": 47.1,
+      "teks": "Tagihan Ongkir untuk ongkos kirim paketnya.",
+      "narasiDari": "[friendly] Tagihan Ongkir untuk ongkos kirim paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/012.mp3"
+    },
+    {
+      "mulai": 47.4,
+      "selesai": 51.27,
+      "teks": "Angkanya menghitung tagihan yang belum lunas, bukan jumlah barangnya.",
+      "narasiDari": "[friendly] Angkanya menghitung tagihan yang belum lunas, bukan jumlah barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/013.mp3"
+    },
+    {
+      "mulai": 51.57,
+      "selesai": 55.62,
+      "teks": "Belum ditagihkan artinya barangnya belum dibuatkan tagihan.",
+      "narasiDari": "[friendly] Belum ditagihkan artinya barangnya belum dibuatkan tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/014.mp3"
+    },
+    {
+      "mulai": 55.92,
+      "selesai": 59.62,
+      "teks": "Angka merah di kanan bawah adalah total yang belum dibayar.",
+      "narasiDari": "[warmly] Angka merah di kanan bawah adalah total yang belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/015.mp3"
+    },
+    {
+      "mulai": 59.92,
+      "selesai": 63.39,
+      "teks": "Kalau tulisannya Lunas semua, tidak ada yang perlu ditagih.",
+      "narasiDari": "[friendly] Kalau tulisannya Lunas semua, tidak ada yang perlu ditagih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/016.mp3"
+    },
+    {
+      "mulai": 63.69,
+      "selesai": 68.03,
+      "teks": "Tulisan Saldo di bawah kartu artinya pelanggan punya uang titipan.",
+      "narasiDari": "[friendly] Tulisan Saldo di bawah kartu artinya pelanggan punya uang titipan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/017.mp3"
+    },
+    {
+      "mulai": 68.33,
+      "selesai": 71.49,
+      "teks": "Uang itu bisa dipakai untuk membayar tagihannya.",
+      "narasiDari": "[friendly] Uang itu bisa dipakai untuk membayar tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/018.mp3"
+    },
+    {
+      "mulai": 71.94,
+      "selesai": 75.311,
+      "teks": "Di bawah nama pelanggan, kadang ada label berwarna.",
+      "narasiDari": "[cheerfully] Di bawah nama pelanggan, kadang ada label berwarna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/019.mp3"
+    },
+    {
+      "mulai": 75.611,
+      "selesai": 80.721,
+      "teks": "Perlu ACC artinya pelanggan mengajukan tagihan dan menunggu jawaban Anda.",
+      "narasiDari": "[friendly] Perlu a.c.c. artinya pelanggan mengajukan tagihan dan menunggu jawaban Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/020.mp3"
+    },
+    {
+      "mulai": 81.021,
+      "selesai": 85.861,
+      "teks": "Pembayaran Perlu Dikonfirmasi artinya pelanggan sudah kirim bukti transfer.",
+      "narasiDari": "[friendly] Pembayaran Perlu Dikonfirmasi artinya pelanggan sudah kirim bukti transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/021.mp3"
+    },
+    {
+      "mulai": 86.161,
+      "selesai": 90.051,
+      "teks": "Lewat tempo artinya batas waktu bayarnya sudah lewat.",
+      "narasiDari": "[friendly] Lewat témpo artinya batas waktu bayarnya sudah lewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/022.mp3"
+    },
+    {
+      "mulai": 90.351,
+      "selesai": 94.921,
+      "teks": "Kartu yang berlabel selalu tampil paling atas, jadi kerjakan dari atas.",
+      "narasiDari": "[friendly] Kartu yang berlabel selalu tampil paling atas, jadi kerjakan dari atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/023.mp3"
+    },
+    {
+      "mulai": 95.221,
+      "selesai": 98.191,
+      "teks": "Orderan Saya menampilkan pelanggan yang Anda pegang.",
+      "narasiDari": "[warmly] Orderan Saya menampilkan pelanggan yang Anda pegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/024.mp3"
+    },
+    {
+      "mulai": 98.491,
+      "selesai": 102.051,
+      "teks": "Kalau mau lihat pelanggan semua admin, klik Semua Orderan.",
+      "klik": true,
+      "narasiDari": "[friendly] Kalau mau lihat pelanggan semua admin, klik Semua Orderan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/025.mp3"
+    },
+    {
+      "mulai": 102.351,
+      "selesai": 106.701,
+      "teks": "Cari satu orang? Ketik nama, nomor HP, atau nomor tagihannya.",
+      "narasiDari": "[friendly] Cari satu orang? Ketik nama, nomor hapé, atau nomor tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/026.mp3"
+    },
+    {
+      "mulai": 107.151,
+      "selesai": 111.301,
+      "teks": "Kita mulai dari Maya. Dia mengajukan tagihan untuk 2 gamis.",
+      "narasiDari": "[cheerfully] Kita mulai dari Maya. Dia mengajukan tagihan untuk dua gamis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/027.mp3"
+    },
+    {
+      "mulai": 111.601,
+      "selesai": 115.201,
+      "teks": "Klik kartunya. Tagihannya ada di tab Perlu Tindakan.",
+      "klik": true,
+      "narasiDari": "[friendly] Klik kartunya. Tagihannya ada di tab Perlu Tindakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/028.mp3"
+    },
+    {
+      "mulai": 115.501,
+      "selesai": 117.951,
+      "teks": "Lalu klik Lihat detail & aksi.",
+      "klik": true,
+      "narasiDari": "[friendly] Lalu klik Lihat detail dan aksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/029.mp3"
+    },
+    {
+      "mulai": 118.251,
+      "selesai": 121.781,
+      "teks": "Cek dulu barang, jumlah, harga, dan diskonnya.",
+      "narasiDari": "[friendly] Cek dulu barang, jumlah, harga, dan diskonnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/030.mp3"
+    },
+    {
+      "mulai": 122.081,
+      "selesai": 125.131,
+      "teks": "Kalau ada yang kurang pas, bisa langsung diubah di sini.",
+      "narasiDari": "[friendly] Kalau ada yang kurang pas, bisa langsung diubah di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/031.mp3"
+    },
+    {
+      "mulai": 125.431,
+      "selesai": 128.751,
+      "teks": "Mau kasih potongan lagi? Pakai Tambah Diskon / Promo.",
+      "narasiDari": "[friendly] Mau kasih potongan lagi? Pakai Tambah Diskon atau Promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/032.mp3"
+    },
+    {
+      "mulai": 129.051,
+      "selesai": 133.311,
+      "teks": "Potong Saldo Pelanggan dipakai kalau Maya mau bayar pakai saldonya.",
+      "narasiDari": "[warmly] Potong Saldo Pelanggan dipakai kalau Maya mau bayar pakai saldonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/033.mp3"
+    },
+    {
+      "mulai": 133.611,
+      "selesai": 137.171,
+      "teks": "Kalau sudah cocok, klik ACC — Terbitkan Tagihan.",
+      "klik": true,
+      "narasiDari": "[friendly] Kalau sudah cocok, klik a.c.c., Terbitkan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/034.mp3"
+    },
+    {
+      "mulai": 137.471,
+      "selesai": 141.581,
+      "teks": "Sekarang statusnya Belum dibayar, dan Maya sudah bisa bayar.",
+      "narasiDari": "[friendly] Sekarang statusnya Belum dibayar, dan Maya sudah bisa bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/035.mp3"
+    },
+    {
+      "mulai": 141.881,
+      "selesai": 145.911,
+      "teks": "Kalau pengajuannya tidak cocok, pilih Tolak dan tulis alasannya.",
+      "narasiDari": "[friendly] Kalau pengajuannya tidak cocok, pilih Tolak dan tulis alasannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/036.mp3"
+    },
+    {
+      "mulai": 146.361,
+      "selesai": 150.841,
+      "teks": "Berikutnya Wulan. Dia sudah transfer untuk tagihan Rp200.000.",
+      "narasiDari": "[cheerfully] Berikutnya Wulan. Dia sudah transfer untuk tagihan dua ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/037.mp3"
+    },
+    {
+      "mulai": 151.141,
+      "selesai": 154.621,
+      "teks": "Buka kartunya, lalu klik Lihat detail & aksi.",
+      "klik": true,
+      "narasiDari": "[friendly] Buka kartunya, lalu klik Lihat detail dan aksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/038.mp3"
+    },
+    {
+      "mulai": 154.921,
+      "selesai": 158.281,
+      "teks": "Di atas ada foto bukti transfer dan rekening tujuannya.",
+      "narasiDari": "[friendly] Di atas ada foto bukti transfer dan rekening tujuannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/039.mp3"
+    },
+    {
+      "mulai": 158.581,
+      "selesai": 161.681,
+      "teks": "Klik Buka ukuran penuh kalau tulisannya kurang jelas.",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Buka ukuran penuh kalau tulisannya kurang jelas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/040.mp3"
+    },
+    {
+      "mulai": 161.981,
+      "selesai": 166.001,
+      "teks": "Jangan cuma lihat fotonya. Cocokkan juga dengan mutasi bank Anda.",
+      "narasiDari": "[friendly] Jangan cuma lihat fotonya. Cocokkan juga dengan mutasi bank Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/041.mp3"
+    },
+    {
+      "mulai": 166.301,
+      "selesai": 169.161,
+      "teks": "Kalau uangnya sudah masuk, klik Konfirmasi.",
+      "klik": true,
+      "narasiDari": "[warmly] Kalau uangnya sudah masuk, klik Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/042.mp3"
+    },
+    {
+      "mulai": 169.461,
+      "selesai": 173.531,
+      "teks": "Cek nominalnya, sesuaikan dengan uang yang benar-benar Anda terima.",
+      "narasiDari": "[friendly] Cek nominalnya, sesuaikan dengan uang yang benar-benar Anda terima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/043.mp3"
+    },
+    {
+      "mulai": 173.831,
+      "selesai": 176.971,
+      "teks": "Lalu klik tombol Konfirmasi yang ada nominalnya.",
+      "klik": true,
+      "narasiDari": "[friendly] Lalu klik tombol Konfirmasi yang ada nominalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/044.mp3"
+    },
+    {
+      "mulai": 177.271,
+      "selesai": 181.452,
+      "teks": "Tagihan Wulan langsung Lunas, dan barangnya di Keep ikut lunas.",
+      "narasiDari": "[friendly] Tagihan Wulan langsung Lunas, dan barangnya di kip ikut lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/045.mp3"
+    },
+    {
+      "mulai": 181.752,
+      "selesai": 185.402,
+      "teks": "Kalau uangnya kurang, statusnya jadi Dibayar sebagian.",
+      "narasiDari": "[friendly] Kalau uangnya kurang, statusnya jadi Dibayar sebagian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/046.mp3"
+    },
+    {
+      "mulai": 185.702,
+      "selesai": 189.472,
+      "teks": "Kalau transfernya lebih, kelebihannya masuk ke saldo pelanggan.",
+      "narasiDari": "[friendly] Kalau transfernya lebih, kelebihannya masuk ke saldo pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/047.mp3"
+    },
+    {
+      "mulai": 189.772,
+      "selesai": 192.762,
+      "teks": "Kalau uangnya tidak ada di mutasi, pilih Tolak.",
+      "narasiDari": "[friendly] Kalau uangnya tidak ada di mutasi, pilih Tolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/048.mp3"
+    },
+    {
+      "mulai": 193.062,
+      "selesai": 196.992,
+      "teks": "Tulis alasannya, supaya Wulan tahu dan bisa kirim bukti lagi.",
+      "narasiDari": "[friendly] Tulis alasannya, supaya Wulan tahu dan bisa kirim bukti lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/049.mp3"
+    },
+    {
+      "mulai": 197.442,
+      "selesai": 201.912,
+      "teks": "Sekarang Ratna. Barangnya sudah ada di Keep, tapi belum ditagih.",
+      "narasiDari": "[cheerfully] Sekarang Ratna. Barangnya sudah ada di kip, tapi belum ditagih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/050.mp3"
+    },
+    {
+      "mulai": 202.212,
+      "selesai": 205.622,
+      "teks": "Selain dari Keep, tagihannya juga bisa dibuat dari sini.",
+      "narasiDari": "[warmly] Selain dari kip, tagihannya juga bisa dibuat dari sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/051.mp3"
+    },
+    {
+      "mulai": 205.922,
+      "selesai": 208.942,
+      "teks": "Klik Buat Tagihan, lalu ketik nama Ratna.",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Buat Tagihan, lalu ketik nama Ratna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/052.mp3"
+    },
+    {
+      "mulai": 209.242,
+      "selesai": 213.692,
+      "teks": "Barang yang belum dibayar langsung muncul. Ada Ready dan Belum Ready.",
+      "narasiDari": "[friendly] Barang yang belum dibayar langsung muncul. Ada redi dan Belum redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/053.mp3"
+    },
+    {
+      "mulai": 213.992,
+      "selesai": 218.752,
+      "teks": "Centang barang yang mau ditagih. Perkiraan totalnya Rp150.000.",
+      "klik": true,
+      "narasiDari": "[friendly] Centang barang yang mau ditagih. Perkiraan totalnya seratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/054.mp3"
+    },
+    {
+      "mulai": 219.052,
+      "selesai": 223.342,
+      "teks": "Mau sekalian dikirim? Buka bagian Kirim Barang (Tagihan + Kirim).",
+      "narasiDari": "[friendly] Mau sekalian dikirim? Buka bagian Kirim Barang, Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/055.mp3"
+    },
+    {
+      "mulai": 223.642,
+      "selesai": 227.272,
+      "teks": "Kali ini tagihannya saja. Klik Masukkan ke Tagihan.",
+      "klik": true,
+      "narasiDari": "[friendly] Kali ini tagihannya saja. Klik Masukkan ke Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/056.mp3"
+    },
+    {
+      "mulai": 227.572,
+      "selesai": 231.282,
+      "teks": "Tagihannya jadi, dan halaman detailnya langsung tampil.",
+      "narasiDari": "[friendly] Tagihannya jadi, dan halaman detailnya langsung tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/057.mp3"
+    },
+    {
+      "mulai": 231.582,
+      "selesai": 234.982,
+      "teks": "Kalau barangnya sudah berlabel, pilih Scan SKU.",
+      "narasiDari": "[friendly] Kalau barangnya sudah berlabel, pilih Scan s.k.u. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/058.mp3"
+    },
+    {
+      "mulai": 235.282,
+      "selesai": 239.502,
+      "teks": "Scan label tiap barang, jadi tidak perlu mencentang satu per satu.",
+      "narasiDari": "[friendly] Scan label tiap barang, jadi tidak perlu mencentang satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/059.mp3"
+    },
+    {
+      "mulai": 239.952,
+      "selesai": 242.522,
+      "teks": "Kita lihat isi tagihan Ratna dari atas.",
+      "narasiDari": "[cheerfully] Kita lihat isi tagihan Ratna dari atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/060.mp3"
+    },
+    {
+      "mulai": 242.822,
+      "selesai": 246.492,
+      "teks": "Di bawah namanya ada tanggal dibuat dan Jatuh tempo.",
+      "narasiDari": "[friendly] Di bawah namanya ada tanggal dibuat dan Jatuh témpo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/061.mp3"
+    },
+    {
+      "mulai": 246.792,
+      "selesai": 250.922,
+      "teks": "Tagihan saja artinya barangnya belum diatur pengirimannya.",
+      "narasiDari": "[friendly] Tagihan saja artinya barangnya belum diatur pengirimannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/062.mp3"
+    },
+    {
+      "mulai": 251.222,
+      "selesai": 255.302,
+      "teks": "Kalau Tagihan + Kirim, paketnya langsung disiapkan setelah lunas.",
+      "narasiDari": "[friendly] Kalau Tagihan plus Kirim, paketnya langsung disiapkan setelah lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/063.mp3"
+    },
+    {
+      "mulai": 255.602,
+      "selesai": 259.322,
+      "teks": "Rincian berisi barang, harga, dan diskon tiap pcs.",
+      "narasiDari": "[friendly] Rincian berisi barang, harga, dan diskon tiap pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/064.mp3"
+    },
+    {
+      "mulai": 259.622,
+      "selesai": 264.312,
+      "teks": "Ringkasan Pembayaran menunjukkan total, yang sudah dibayar, dan sisanya.",
+      "narasiDari": "[friendly] Ringkasan Pembayaran menunjukkan total, yang sudah dibayar, dan sisanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/065.mp3"
+    },
+    {
+      "mulai": 264.612,
+      "selesai": 268.562,
+      "teks": "Transfer ke bank kadang beda beberapa rupiah karena kode unik.",
+      "narasiDari": "[friendly] Transfer ke bank kadang beda beberapa rupiah karena kode unik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/066.mp3"
+    },
+    {
+      "mulai": 268.862,
+      "selesai": 272.302,
+      "teks": "Kode ini membantu Anda mengenali transfer dari siapa.",
+      "narasiDari": "[friendly] Kode ini membantu Anda mengenali transfer dari siapa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/067.mp3"
+    },
+    {
+      "mulai": 272.602,
+      "selesai": 276.862,
+      "teks": "Cek HPP menghitung laba tagihan ini. Pelanggan tidak bisa melihatnya.",
+      "narasiDari": "[friendly] Cek h.p.p. menghitung laba tagihan ini. Pelanggan tidak bisa melihatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/068.mp3"
+    },
+    {
+      "mulai": 277.162,
+      "selesai": 280.462,
+      "teks": "Kalau mau langsung kirim barangnya, pakai Atur Pengiriman.",
+      "narasiDari": "[warmly] Kalau mau langsung kirim barangnya, pakai Atur Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/069.mp3"
+    },
+    {
+      "mulai": 280.762,
+      "selesai": 283.682,
+      "teks": "Ada pesan khusus? Simpan di Catatan Tagihan.",
+      "narasiDari": "[friendly] Ada pesan khusus? Simpan di Catatan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/070.mp3"
+    },
+    {
+      "mulai": 284.132,
+      "selesai": 287.362,
+      "teks": "Tagihannya sudah jadi. Sekarang kirim ke Ratna.",
+      "narasiDari": "[cheerfully] Tagihannya sudah jadi. Sekarang kirim ke Ratna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/071.mp3"
+    },
+    {
+      "mulai": 287.662,
+      "selesai": 290.782,
+      "teks": "Paling gampang, klik Bagikan Tagihan ke WhatsApp.",
+      "klik": true,
+      "narasiDari": "[friendly] Paling gampang, klik Bagikan Tagihan ke WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/072.mp3"
+    },
+    {
+      "mulai": 291.082,
+      "selesai": 294.582,
+      "teks": "WhatsApp langsung dibuka dengan rincian dan link tagihannya.",
+      "narasiDari": "[friendly] WhatsApp langsung dibuka dengan rincian dan link tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/073.mp3"
+    },
+    {
+      "mulai": 294.882,
+      "selesai": 298.142,
+      "teks": "Mau kirim berkasnya? Pakai Kirim PDF ke WhatsApp.",
+      "narasiDari": "[friendly] Mau kirim berkasnya? Pakai Kirim pe de ef ke WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/074.mp3"
+    },
+    {
+      "mulai": 298.442,
+      "selesai": 302.172,
+      "teks": "Kalau perlu kertasnya, pilih dulu Printer Biasa atau Thermal.",
+      "narasiDari": "[friendly] Kalau perlu kertasnya, pilih dulu Printer Biasa atau Thermal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/075.mp3"
+    },
+    {
+      "mulai": 302.472,
+      "selesai": 304.992,
+      "teks": "Setelah itu, klik Cetak Tagihan.",
+      "narasiDari": "[friendly] Setelah itu, klik Cetak Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/076.mp3"
+    },
+    {
+      "mulai": 305.442,
+      "selesai": 308.922,
+      "teks": "Kembali ke halaman Ratna, lalu klik tab Terbuka.",
+      "klik": true,
+      "narasiDari": "[cheerfully] Kembali ke halaman Ratna, lalu klik tab Terbuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/077.mp3"
+    },
+    {
+      "mulai": 309.222,
+      "selesai": 312.302,
+      "teks": "Isinya semua tagihan Ratna yang belum lunas.",
+      "narasiDari": "[warmly] Isinya semua tagihan Ratna yang belum lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/078.mp3"
+    },
+    {
+      "mulai": 312.602,
+      "selesai": 316.692,
+      "teks": "Di atas ada Total tagihan, Dibayar, dan Belum lunas.",
+      "narasiDari": "[friendly] Di atas ada Total tagihan, Dibayar, dan Belum lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/079.mp3"
+    },
+    {
+      "mulai": 316.992,
+      "selesai": 322.492,
+      "teks": "Di bawahnya, pilih mau lihat Tagihan Barang, DP, Ongkir, atau Semua.",
+      "narasiDari": "[friendly] Di bawahnya, pilih mau lihat Tagihan Barang, dé-pé, Ongkir, atau Semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/080.mp3"
+    },
+    {
+      "mulai": 322.792,
+      "selesai": 327.382,
+      "teks": "Kalau DP-nya sudah lunas tapi barangnya belum ready, kartunya tetap di sini.",
+      "narasiDari": "[friendly] Kalau dé-pé-nya sudah lunas tapi barangnya belum redi, kartunya tetap di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/081.mp3"
+    },
+    {
+      "mulai": 327.682,
+      "selesai": 332.722,
+      "teks": "Tenang, itu bukan utang. DP-nya nanti dipotong dari tagihan barang.",
+      "narasiDari": "[friendly] Tenang, itu bukan utang. Dé-pé-nya nanti dipotong dari tagihan barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/082.mp3"
+    },
+    {
+      "mulai": 333.172,
+      "selesai": 337.572,
+      "teks": "Selain yang tadi, Ratna masih punya tagihan lama Rp100.000.",
+      "narasiDari": "[cheerfully] Selain yang tadi, Ratna masih punya tagihan lama seratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/083.mp3"
+    },
+    {
+      "mulai": 337.872,
+      "selesai": 340.682,
+      "teks": "Mau mengingatkan sekaligus? Centang dua-duanya.",
+      "klik": true,
+      "narasiDari": "[friendly] Mau mengingatkan sekaligus? Centang dua-duanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/084.mp3"
+    },
+    {
+      "mulai": 340.982,
+      "selesai": 343.032,
+      "teks": "Lalu klik Tagih via WhatsApp.",
+      "klik": true,
+      "narasiDari": "[friendly] Lalu klik Tagih via WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/085.mp3"
+    },
+    {
+      "mulai": 343.332,
+      "selesai": 347.312,
+      "teks": "Pesannya sudah dibuatkan, lengkap dengan rincian dan link bayar.",
+      "narasiDari": "[friendly] Pesannya sudah dibuatkan, lengkap dengan rincian dan link bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/086.mp3"
+    },
+    {
+      "mulai": 347.612,
+      "selesai": 350.122,
+      "teks": "Isi pesannya boleh Anda ubah dulu.",
+      "narasiDari": "[warmly] Isi pesannya boleh Anda ubah dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/087.mp3"
+    },
+    {
+      "mulai": 350.422,
+      "selesai": 353.832,
+      "teks": "Kalau sudah pas, klik Buka WhatsApp, lalu kirim.",
+      "narasiDari": "[friendly] Kalau sudah pas, klik Buka WhatsApp, lalu kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/088.mp3"
+    },
+    {
+      "mulai": 354.282,
+      "selesai": 357.912,
+      "teks": "Kalau Ratna maunya satu tagihan saja, bisa digabung.",
+      "narasiDari": "[cheerfully] Kalau Ratna maunya satu tagihan saja, bisa digabung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/089.mp3"
+    },
+    {
+      "mulai": 358.212,
+      "selesai": 361.302,
+      "teks": "Centang lagi dua tagihannya, lalu klik Gabung.",
+      "klik": true,
+      "narasiDari": "[friendly] Centang lagi dua tagihannya, lalu klik Gabung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/090.mp3"
+    },
+    {
+      "mulai": 361.602,
+      "selesai": 369.202,
+      "teks": "Cek rincian dan totalnya. Rp150.000 ditambah Rp100.000 jadi Rp250.000.",
+      "narasiDari": "[friendly] Cek rincian dan totalnya. Seratus lima puluh ribu rupiah ditambah seratus ribu rupiah jadi dua ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/091.mp3"
+    },
+    {
+      "mulai": 369.502,
+      "selesai": 374.002,
+      "teks": "Pastikan dulu, karena setelah digabung tidak bisa dipisah lagi.",
+      "narasiDari": "[warmly] Pastikan dulu, karena setelah digabung tidak bisa dipisah lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/092.mp3"
+    },
+    {
+      "mulai": 374.302,
+      "selesai": 377.482,
+      "teks": "Kalau sudah benar, klik Gabungkan 2 Tagihan.",
+      "klik": true,
+      "narasiDari": "[friendly] Kalau sudah benar, klik Gabungkan dua Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/093.mp3"
+    },
+    {
+      "mulai": 377.782,
+      "selesai": 382.182,
+      "teks": "Tagihan lamanya berlabel Digabung, jadi Ratna cukup bayar yang baru.",
+      "narasiDari": "[friendly] Tagihan lamanya berlabel Digabung, jadi Ratna cukup bayar yang baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/094.mp3"
+    },
+    {
+      "mulai": 382.482,
+      "selesai": 385.372,
+      "teks": "Batas waktu bayarnya juga dihitung dari awal lagi.",
+      "narasiDari": "[friendly] Batas waktu bayarnya juga dihitung dari awal lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/095.mp3"
+    },
+    {
+      "mulai": 385.672,
+      "selesai": 389.782,
+      "teks": "Yang bisa digabung hanya Tagihan Barang milik pelanggan yang sama.",
+      "narasiDari": "[warmly] Yang bisa digabung hanya Tagihan Barang milik pelanggan yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/096.mp3"
+    },
+    {
+      "mulai": 390.232,
+      "selesai": 395.012,
+      "teks": "Ratna bayar langsung ke toko Rp100.000, jadi tidak ada bukti transfer.",
+      "narasiDari": "[cheerfully] Ratna bayar langsung ke toko seratus ribu rupiah, jadi tidak ada bukti transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/097.mp3"
+    },
+    {
+      "mulai": 395.312,
+      "selesai": 398.552,
+      "teks": "Buka tagihannya, lalu klik Catat Pembayaran.",
+      "klik": true,
+      "narasiDari": "[friendly] Buka tagihannya, lalu klik Catat Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/098.mp3"
+    },
+    {
+      "mulai": 398.852,
+      "selesai": 403.112,
+      "teks": "Pilih metodenya. Ada Transfer, Tunai, dan Potong Saldo.",
+      "klik": true,
+      "narasiDari": "[friendly] Pilih metodenya. Ada Transfer, Tunai, dan Potong Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/099.mp3"
+    },
+    {
+      "mulai": 403.412,
+      "selesai": 407.112,
+      "teks": "Potong Saldo dipakai kalau pelanggan bayar dengan saldonya.",
+      "narasiDari": "[friendly] Potong Saldo dipakai kalau pelanggan bayar dengan saldonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/100.mp3"
+    },
+    {
+      "mulai": 407.412,
+      "selesai": 411.252,
+      "teks": "Sisa saldonya langsung kelihatan, dan tidak perlu bukti transfer.",
+      "narasiDari": "[friendly] Sisa saldonya langsung kelihatan, dan tidak perlu bukti transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/101.mp3"
+    },
+    {
+      "mulai": 411.552,
+      "selesai": 416.172,
+      "teks": "Ratna bayar tunai, jadi pilih Tunai dan isi Rp100.000.",
+      "klik": true,
+      "narasiDari": "[friendly] Ratna bayar tunai, jadi pilih Tunai dan isi seratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/102.mp3"
+    },
+    {
+      "mulai": 416.472,
+      "selesai": 421.352,
+      "teks": "Setelah Dicatat menunjukkan sisa tagihannya, yaitu Rp150.000.",
+      "narasiDari": "[friendly] Setelah Dicatat menunjukkan sisa tagihannya, yaitu seratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/103.mp3"
+    },
+    {
+      "mulai": 421.652,
+      "selesai": 424.492,
+      "teks": "Kalau sudah cocok, klik Catat Pembayaran.",
+      "klik": true,
+      "narasiDari": "[friendly] Kalau sudah cocok, klik Catat Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/104.mp3"
+    },
+    {
+      "mulai": 424.792,
+      "selesai": 429.192,
+      "teks": "Statusnya jadi Dibayar sebagian. Sisanya bisa dicatat belakangan.",
+      "narasiDari": "[warmly] Statusnya jadi Dibayar sebagian. Sisanya bisa dicatat belakangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/105.mp3"
+    },
+    {
+      "mulai": 429.492,
+      "selesai": 432.822,
+      "teks": "Waktu Ratna melunasi, buka lagi Catat Pembayaran.",
+      "klik": true,
+      "narasiDari": "[friendly] Waktu Ratna melunasi, buka lagi Catat Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/106.mp3"
+    },
+    {
+      "mulai": 433.122,
+      "selesai": 436.632,
+      "teks": "Klik Lunasi, dan nominal sisanya langsung terisi.",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Lunasi, dan nominal sisanya langsung terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/107.mp3"
+    },
+    {
+      "mulai": 436.932,
+      "selesai": 440.932,
+      "teks": "Bayar separuh tunai, separuh transfer? Pakai Tambah metode lain.",
+      "narasiDari": "[friendly] Bayar separuh tunai, separuh transfer? Pakai Tambah metode lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/108.mp3"
+    },
+    {
+      "mulai": 441.232,
+      "selesai": 444.402,
+      "teks": "Salah catat? Klik Batalkan Pembayaran di tagihannya.",
+      "narasiDari": "[friendly] Salah catat? Klik Batalkan Pembayaran di tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/109.mp3"
+    },
+    {
+      "mulai": 444.702,
+      "selesai": 448.692,
+      "teks": "Cek pilihannya dulu, karena uangnya bisa masuk ke saldo pelanggan.",
+      "narasiDari": "[friendly] Cek pilihannya dulu, karena uangnya bisa masuk ke saldo pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/110.mp3"
+    },
+    {
+      "mulai": 449.142,
+      "selesai": 453.362,
+      "teks": "Sekarang kembali ke Maya. Dia minta potongan Rp20.000.",
+      "narasiDari": "[cheerfully] Sekarang kembali ke Maya. Dia minta potongan dua puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/111.mp3"
+    },
+    {
+      "mulai": 453.662,
+      "selesai": 456.622,
+      "teks": "Buka tagihannya, lalu klik Edit Tagihan.",
+      "klik": true,
+      "narasiDari": "[friendly] Buka tagihannya, lalu klik Edit Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/112.mp3"
+    },
+    {
+      "mulai": 456.922,
+      "selesai": 461.462,
+      "teks": "Di sini Anda bisa ubah jumlah, harga, atau tambah biaya lain.",
+      "narasiDari": "[friendly] Di sini Anda bisa ubah jumlah, harga, atau tambah biaya lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/113.mp3"
+    },
+    {
+      "mulai": 461.762,
+      "selesai": 466.002,
+      "teks": "Klik Tambah Diskon / Promo, lalu isi Rp20.000.",
+      "klik": true,
+      "narasiDari": "[warmly] Klik Tambah Diskon atau Promo, lalu isi dua puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/114.mp3"
+    },
+    {
+      "mulai": 466.302,
+      "selesai": 470.912,
+      "teks": "Totalnya jadi Rp280.000. Klik Simpan Perubahan.",
+      "klik": true,
+      "narasiDari": "[friendly] Totalnya jadi dua ratus delapan puluh ribu rupiah. Klik Simpan Perubahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/115.mp3"
+    },
+    {
+      "mulai": 471.212,
+      "selesai": 474.612,
+      "teks": "Besoknya, Maya bilang belum jadi ambil bulan ini.",
+      "narasiDari": "[friendly] Besoknya, Maya bilang belum jadi ambil bulan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/116.mp3"
+    },
+    {
+      "mulai": 474.912,
+      "selesai": 478.552,
+      "teks": "Tagihannya bisa dibatalkan. Klik Batalkan Tagihan.",
+      "klik": true,
+      "narasiDari": "[friendly] Tagihannya bisa dibatalkan. Klik Batalkan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/117.mp3"
+    },
+    {
+      "mulai": 478.852,
+      "selesai": 482.632,
+      "teks": "Yang batal cuma tagihannya. Barangnya masih ada di Keep Maya.",
+      "narasiDari": "[friendly] Yang batal cuma tagihannya. Barangnya masih ada di kip Maya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/118.mp3"
+    },
+    {
+      "mulai": 482.932,
+      "selesai": 486.542,
+      "teks": "Kalau sudah ada pembayaran masuk, batalkan dulu pembayarannya.",
+      "narasiDari": "[friendly] Kalau sudah ada pembayaran masuk, batalkan dulu pembayarannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/119.mp3"
+    },
+    {
+      "mulai": 486.992,
+      "selesai": 490.982,
+      "teks": "Tagihan juga punya batas waktu bayar, bawaannya 3 hari.",
+      "narasiDari": "[cheerfully] Tagihan juga punya batas waktu bayar, bawaannya tiga hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/120.mp3"
+    },
+    {
+      "mulai": 491.282,
+      "selesai": 495.852,
+      "teks": "Kalau lewat dan belum dibayar sama sekali, tagihannya bisa batal otomatis.",
+      "narasiDari": "[friendly] Kalau lewat dan belum dibayar sama sekali, tagihannya bisa batal otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/121.mp3"
+    },
+    {
+      "mulai": 496.152,
+      "selesai": 499.222,
+      "teks": "Barang ready stock-nya bisa dijual lagi ke pelanggan lain.",
+      "narasiDari": "[friendly] Barang redi-stoknya bisa dijual lagi ke pelanggan lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/122.mp3"
+    },
+    {
+      "mulai": 499.522,
+      "selesai": 503.092,
+      "teks": "Kalau barang PO, barangnya tetap ada di Keep pelanggan.",
+      "narasiDari": "[warmly] Kalau barang p.o., barangnya tetap ada di kip pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/123.mp3"
+    },
+    {
+      "mulai": 503.392,
+      "selesai": 506.562,
+      "teks": "Tagihan yang sudah dibayar sebagian tidak ikut batal.",
+      "narasiDari": "[friendly] Tagihan yang sudah dibayar sebagian tidak ikut batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/124.mp3"
+    },
+    {
+      "mulai": 506.862,
+      "selesai": 511.383,
+      "teks": "Lamanya diatur di Pengaturan Website, bagian Tempo Bayar Tagihan.",
+      "narasiDari": "[friendly] Lamanya diatur di Pengaturan Website, bagian Témpo Bayar Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/125.mp3"
+    },
+    {
+      "mulai": 511.833,
+      "selesai": 514.773,
+      "teks": "Tagihan yang sudah selesai pindah ke tab Riwayat.",
+      "narasiDari": "[cheerfully] Tagihan yang sudah selesai pindah ke tab Riwayat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/126.mp3"
+    },
+    {
+      "mulai": 515.073,
+      "selesai": 517.743,
+      "teks": "Klik Riwayat, lalu pilih bulannya.",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Riwayat, lalu pilih bulannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/127.mp3"
+    },
+    {
+      "mulai": 518.043,
+      "selesai": 520.903,
+      "teks": "Lunas artinya sudah dibayar penuh.",
+      "narasiDari": "[friendly] Lunas artinya sudah dibayar penuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/128.mp3"
+    },
+    {
+      "mulai": 521.203,
+      "selesai": 525.483,
+      "teks": "Dibatalkan dan Ditolak artinya tagihannya tidak berlaku lagi.",
+      "narasiDari": "[friendly] Dibatalkan dan Ditolak artinya tagihannya tidak berlaku lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/129.mp3"
+    },
+    {
+      "mulai": 525.783,
+      "selesai": 528.973,
+      "teks": "Kalau tahu nomor tagihannya, ketik saja di kotak cari.",
+      "narasiDari": "[friendly] Kalau tahu nomor tagihannya, ketik saja di kotak cari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/130.mp3"
+    },
+    {
+      "mulai": 529.273,
+      "selesai": 532.663,
+      "teks": "Sekarang kembali ke daftar, lalu klik Aktivitas.",
+      "klik": true,
+      "narasiDari": "[friendly] Sekarang kembali ke daftar, lalu klik Aktivitas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/131.mp3"
+    },
+    {
+      "mulai": 532.963,
+      "selesai": 536.103,
+      "teks": "Di sini terlihat tagihan baru yang dibuat pelanggan.",
+      "narasiDari": "[warmly] Di sini terlihat tagihan baru yang dibuat pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/132.mp3"
+    },
+    {
+      "mulai": 536.403,
+      "selesai": 540.383,
+      "teks": "Pilih Semua pembuat untuk melihat yang dibuat admin dan otomatis.",
+      "klik": true,
+      "narasiDari": "[friendly] Pilih Semua pembuat untuk melihat yang dibuat admin dan otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/133.mp3"
+    },
+    {
+      "mulai": 540.833,
+      "selesai": 544.973,
+      "teks": "Kalau toko Anda menerima order tanpa akun, ada tab Pembeli umum.",
+      "narasiDari": "[cheerfully] Kalau toko Anda menerima order tanpa akun, ada tab Pembeli umum. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/134.mp3"
+    },
+    {
+      "mulai": 545.273,
+      "selesai": 549.373,
+      "teks": "Klik Pembeli umum. Pesanan barunya ada di Perlu Konfirmasi.",
+      "klik": true,
+      "narasiDari": "[friendly] Klik Pembeli umum. Pesanan barunya ada di Perlu Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/135.mp3"
+    },
+    {
+      "mulai": 549.673,
+      "selesai": 553.543,
+      "teks": "Cek bukti transfernya, lalu pilih Konfirmasi atau Tolak.",
+      "narasiDari": "[friendly] Cek bukti transfernya, lalu pilih Konfirmasi atau Tolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/136.mp3"
+    },
+    {
+      "mulai": 553.843,
+      "selesai": 556.893,
+      "teks": "Setelah dikonfirmasi, tagihannya langsung lunas.",
+      "narasiDari": "[friendly] Setelah dikonfirmasi, tagihannya langsung lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/137.mp3"
+    },
+    {
+      "mulai": 557.193,
+      "selesai": 561.893,
+      "teks": "Kadang uangnya harus dikembalikan, misalnya barangnya gagal diproduksi.",
+      "narasiDari": "[friendly] Kadang uangnya harus dikembalikan, misalnya barangnya gagal diproduksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/138.mp3"
+    },
+    {
+      "mulai": 562.193,
+      "selesai": 565.793,
+      "teks": "Daftarnya ada di Dana pembeli umum perlu dikembalikan.",
+      "narasiDari": "[friendly] Daftarnya ada di Dana pembeli umum perlu dikembalikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/139.mp3"
+    },
+    {
+      "mulai": 566.093,
+      "selesai": 570.073,
+      "teks": "Transfer dulu uangnya, baru klik Tandai Sudah Dikembalikan.",
+      "narasiDari": "[friendly] Transfer dulu uangnya, baru klik Tandai Sudah Dikembalikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/140.mp3"
+    },
+    {
+      "mulai": 570.523,
+      "selesai": 573.883,
+      "teks": "Jadi, setiap hari cukup buka menu Tagihan.",
+      "narasiDari": "[cheerfully] Jadi, setiap hari cukup buka menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/141.mp3"
+    },
+    {
+      "mulai": 574.183,
+      "selesai": 578.453,
+      "teks": "Pertama, selesaikan Perlu ACC dan bukti transfer yang masuk.",
+      "narasiDari": "[friendly] Pertama, selesaikan Perlu a.c.c. dan bukti transfer yang masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/142.mp3"
+    },
+    {
+      "mulai": 578.753,
+      "selesai": 581.903,
+      "teks": "Setelah itu, tagih yang Lewat tempo lewat WhatsApp.",
+      "narasiDari": "[friendly] Setelah itu, tagih yang Lewat témpo lewat WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/143.mp3"
+    },
+    {
+      "mulai": 582.203,
+      "selesai": 586.463,
+      "teks": "Jangan lupa cocokkan uangnya dengan mutasi sebelum klik Konfirmasi.",
+      "narasiDari": "[cheerfully] Jangan lupa cocokkan uangnya dengan mutasi sebelum klik Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/144.mp3"
+    },
+    {
+      "mulai": 586.763,
+      "selesai": 591.073,
+      "teks": "Di video berikutnya, kita bahas halaman Saldo. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Di video berikutnya, kita bahas halaman Saldo. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A09-halaman-tagihan/145.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Perlu ACC: cek barang dan harga, lalu ACC",
+    "Bukti transfer: cocokkan mutasi, Konfirmasi",
+    "Belum bayar: Tagih via WhatsApp",
+    "Bayar langsung ke toko: Catat Pembayaran",
+    "Dua tagihan bisa digabung jadi satu"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Siapa yang belum bayar dan siapa yang sudah transfer, semua ada di menu Tagihan. Ini cara pakainya dari ACC sampai lunas.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}

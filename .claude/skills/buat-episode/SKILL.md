@@ -260,6 +260,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5ag. **Judul langkah utuh, kata tidak terbelah** (A05, 24 Des 2026): judul yang terlalu lebar terpotong jadi "…" di bar langkah (dihitung `cek-sop.mjs`),
   dan "DP-nya" atau "dua-duanya" tidak boleh terbelah di ujung baris subtitle (`SubtitleKalimat` memakai tanda hubung tak terputus). Lihat juga tanggal
   dan angka contoh di pembuka: harus sama dengan yang diisi di langkah-langkahnya.
+   Judul pembuka juga dilihat di potret detik 2: tiap baris di `judul` paling lebar 900 px (±15 huruf), supaya tidak lewat zona aman kanan (A13: "promo dan diskon"
+   lewat 38 px dan baru ketahuan sesudah render penuh).
 5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
   potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
@@ -365,6 +367,10 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Pelajaran A08** (24 Des 2026): nama tombol bisa berubah menurut data ("Buat Pesanan" jadi "Tambahkan ke Pesanan" kalau barangnya sudah ada di Keep):
   coba alurnya dengan data contoh yang sama persis sebelum suara dibuat. Potret layar yang nanti berubah (Batas keep, lembar Filter, lembar Cancel) disimpan dulu
   sebagai titipan sebelum langkah pertama yang mengubah data. Nama pelanggan di layar titipan harus sama dengan nama yang diucapkan (menit 7:12: narasi Tika, layar Nisa). Kotak pada label ber-ikon diukur dari labelnya, bukan teksnya, supaya ikonnya tidak terpotong.
+- **Pelajaran A09** (24 Des 2026): (a) kotak yang membungkus beberapa kartu sering memotong tepi kartu atau masuk ke bawah subtitle: sorot satu kartu, atau hanya
+  angka dan baris yang disebut narasinya. (b) Foto atau pesan setinggi layar tidak disorot utuh; sorot nominalnya saja. (c) Waktu klik diatur lewat `<kode>-geser.json`
+  dengan `w` positif, karena angka negatif berarti sebelum kalimatnya mulai. (d) Gulir melewati daftar kartu yang mirip ditandai "kedipan" oleh `cek-hasil.py`: lihat
+  `kedipan.png` dulu sebelum mengubah apa pun. (e) Nama tombol ikut status: "Batalkan Pembayaran" jadi "Batalkan Pelunasan" sesudah lunas; siapkan tagihan yang baru dibayar sebagian.
 - **Episode cara cepat mendemokan semua jalan pintasnya** (pemilik 24 Des 2026, A06: tempel Excel, filter, dan tarik ke bawah diminta menyusul satu per
   satu): fitur yang dijanjikan "seperti Excel" didemokan tiap caranya dengan data yang sama, masing-masing langkah sendiri, lalu ditutup kapan memakai yang
   mana. Coba tiap cara di toko contoh dulu, termasuk yang gagal (nama tidak cocok). Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
