@@ -318,6 +318,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Sorot menunggu gulirnya selesai** (A15, 24 Des 2026): sorot yang waktunya jatuh saat layar masih bergulir dianggap "isinya berganti" oleh `tampil-sampai.py`, jadi
   kotaknya cuma tampil 0,1 dtk. Mulai sorot ±0,12 dtk sesudah gulir berhenti (lihat `tampilSejak` di keluaran `--cek`). Sesudah kotaknya rapi, gambar semua kotak di atas
   rekaman jadi dan lihat satu per satu. Kode internal di layar (mis. "(mig 4330)") dihapus dari potretnya, lalu dilaporkan sebagai temuan aplikasi.
+- **Episode dua bentuk: kotak sorot dilihat di tegak DAN mendatar** (A24, 25 Des 2026): `cek-ketukan.mjs <id>` lalu `cek-ketukan.mjs <id> --mendatar`. Di tegak, baris
+  selebar layar tidak muat dan gambar di bawah tengah tertutup subtitle, padahal cek-sop lolos. Persempit kotaknya ke bagian yang dibahas lewat `-geser.json`.
+  Sorot baru di `"tambah"` memakai `no` pecahan (2.5); nomor yang sama dengan butir lain tercampur isinya. Sorot di atas gambar yang baru berganti mulai ±0,2 dtk sesudahnya.
+- **Transaksi yang sudah dibatalkan atau dibayar tidak bisa direkam ulang**: siapkan cara memotret "sebelum" di berkas langkahnya (`SEBELUM=<nomor struk>` di `A24-langkah.cjs`).
 - `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
@@ -392,6 +396,11 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   otomatis dijaga di antara bar langkah dan subtitle. Kata yang disebut beruntun (harga, modal, diskon, …) memakai satu kotak gabungan lewat `kotak` + `buang`
   di `A06-geser.json`, bukan satu kotak per kata. Urutan perapihan: rapikan-kotak, panjangkan-sorot, bersihkan-garis, tampil-sampai, kamera-kosong.
   Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.
+- **Pelajaran A25** (25 Des 2026): (a) situs contoh menolak dengan pelindung bot kalau terlalu banyak permintaan (`ctx.route` mematikan cache). Rekam dari salinan aplikasi di mesin
+  sendiri: clone repo Kelolify ke folder lain, `next build` + `next start -p 3100`, lalu `lokal()` di `A25-tiruan.cjs` menjawab `https://contoh.kelolify.com` dari sana
+  (`AWAL=about:blank`). Halaman setelan yang disimpan ke server dicegat dan dijawab tiruan yang ingat isinya. (b) Kolom cari yang memuat ulang tiap huruf: `ketik(…, { tunggu: true })`, dan `muat`
+  menunggu baris hasilnya, bukan kolomnya, supaya "Memuat…" tidak terpotret. (c) Daftar pilihan (merek, kategori) bisa berisi nama merek sungguhan: saring di tiruan. (d) `w` yang katanya diucapkan dua kali
+  mengenai yang pertama: pakai `kata#2` atau angka.
 - **Halaman uang: semua data tiruan, jam ikut digeser** (A18, 25 Des 2026): Pengaturan Rekening dan Saldo Bank toko contoh tidak boleh berubah, jadi saldo dan
   riwayatnya dihitung `A18-tiruan.cjs` dari satu daftar kejadian (`kejadian: 0–6`), sehingga angka antarlangkah selalu nyambung dan tiap langkah bisa direkam ulang
   sendiri. Direkam lewat tengah malam → jam halaman digeser ke siang, kalau tidak "Hari Ini" kosong. Setelan yang disimpan di satu langkah ikut dibawa ke langkah
@@ -400,3 +409,9 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
   belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
   dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+- **Link Bio dibuka dari untungnya** (pemilik 25 Des 2026, A28): tidak perlu Linktree atau sejenisnya yang ada iklannya, cukup buat sendiri di website toko,
+  gratis dan tanpa iklan. Di seri admin tetap sapaan Anda. Tulis "kadang ada iklannya": iklan Linktree hanya di versi gratis dan masih uji terbatas.
+- **Merekam dari salinan aplikasi di container** (A28, 25 Des 2026): repo Kelolify disalin ke `/tmp`, di-build, lalu dibuka lewat TLS lokal (`scripts/rekam/salinan-app/`;
+  sertifikat dibuat sendiri, jangan di-commit), jadi tidak perlu giliran antarutas dan tidak kena cek robot. `NO_PROXY` untuk contoh.kelolify.com **wajib**
+  (`--proxy-bypass-list` tidak berlaku bila proxy datang dari env), dan perekam berhenti sendiri bila jawabannya tidak bertanda `x-salinan`. Tulisan tetap dicegat tiruan.
+  Pesan hijau yang hilang sesudah beberapa detik ditahan dulu (s07), dan status yang tingginya berbeda diberi ruang di bawah supaya kartunya tidak melompat (s12).

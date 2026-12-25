@@ -2926,6 +2926,62 @@
       "tempat": "admin, Promo & Diskon, Pilih yang mana?"
     },
     {
+      "istilah": "Pembeli Umum",
+      "tempat": "admin, Kasir"
+    },
+    {
+      "istilah": "Item Manual",
+      "tempat": "admin, Kasir"
+    },
+    {
+      "istilah": "Tahan",
+      "tempat": "admin, Kasir"
+    },
+    {
+      "istilah": "Parkir",
+      "tempat": "admin, Kasir"
+    },
+    {
+      "istilah": "Lanjutkan",
+      "tempat": "admin, Kasir, Transaksi Ditahan"
+    },
+    {
+      "istilah": "Bayar Campuran (Split)",
+      "tempat": "admin, Kasir"
+    },
+    {
+      "istilah": "Tambah Porsi",
+      "tempat": "admin, Kasir, Bayar Campuran"
+    },
+    {
+      "istilah": "Uang Pas",
+      "tempat": "admin, Kasir, Tunai"
+    },
+    {
+      "istilah": "Cetak Struk",
+      "tempat": "admin, Kasir, transaksi berhasil"
+    },
+    {
+      "istilah": "Transaksi Baru",
+      "tempat": "admin, Kasir, transaksi berhasil"
+    },
+    {
+      "istilah": "Buka Keep & Buat Tagihan",
+      "tempat": "admin, Kasir, pelanggan punya pesanan"
+    },
+    {
+      "istilah": "Cetak Ulang Struk",
+      "tempat": "admin, Riwayat Kasir, detail"
+    },
+    {
+      "istilah": "Ya, Batalkan",
+      "tempat": "admin, Riwayat Kasir, detail"
+    },
+    {
+      "istilah": "Kasir",
+      "tempat": "admin, Kasir"
+    },
+    {
       "istilah": "TikTok Shop",
       "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
     },
@@ -3700,6 +3756,394 @@
     {
       "istilah": "Tutorial",
       "tempat": "tombol di kanan atas halaman admin; hanya ada bila halaman itu sudah punya video"
+    },
+    {
+      "istilah": "Warna Tema",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Simpan Warna",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Reset ke Bawaan",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Banner Beranda",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Tambah Banner",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Simpan Banner",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Pilih Tujuan Link",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Halaman",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "URL Manual",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Pakai Link Ini",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Kolom Awal Beranda",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Simpan Kolom Awal",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Susunan Beranda",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Strip Program Poin",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Rail Promo",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Bundling Hemat",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Tile Kategori",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Chip Merek",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Rail PO Segera Ditutup",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Rail Terakhir Dilihat",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Rail Produk Terbaru",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Logo Media Sosial & Marketplace",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Simpan Susunan",
+      "tempat": "admin, Tampilan Website"
+    },
+    {
+      "istilah": "Buat Rail Baru",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Nama rail",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Alamat halaman",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Keterangan",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Isi Rail",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Produk tertentu",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Kategori tertentu",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Merek tertentu",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Tampil di kolom",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Keduanya",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Urutan produk",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Urutan pilihan saya",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Terbaru",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "PO segera ditutup",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Jumlah produk di beranda",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Pratinjau Isi Rail",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Rail aktif",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Simpan Rail",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Tampil di beranda",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Disembunyikan di beranda",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Lihat",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Nyalakan",
+      "tempat": "admin, Rail Custom Beranda"
+    },
+    {
+      "istilah": "Link Media Sosial & Marketplace",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Tampil",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Simpan Media Sosial",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Simpan Marketplace",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Bio singkat",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Warna Toko",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Kertas Krem",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Teks terang",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Tombol",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pilih",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pesan otomatis",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Banner Promo",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Media Sosial",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Atur jadwal tampil",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Tampil mulai",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pratinjau",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Simpan Draft",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Publikasikan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Batalkan perubahan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Salin link",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Statistik",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Total ketukan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pengunjung yang mengetuk",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Cara mendapatkan kode akses",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Kode akses dari Meta",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Sambungkan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Posting otomatis ke Instagram",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Posting otomatis ke Facebook",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Ganti kode akses",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Putuskan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Katalog Instagram",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Posting ke Instagram",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Posting ulang",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Belum diposting",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Sudah di Instagram",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Threads",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Sambungkan Threads",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Topik Threads",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Pixel Iklan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Meta Pixel ID",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "TikTok Pixel ID",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Server-side",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Access Token",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Kirim Event Uji",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Link Kampanye",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Nama kampanye",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Halaman tujuan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Buat QR",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Banner Privasi",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Laporan Iklan",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Status WhatsApp",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
+    },
+    {
+      "istilah": "Kode akses",
+      "tempat": "admin, Media Sosial & Marketplace (A28)"
     }
   ]
 }

@@ -1,0 +1,1410 @@
+{
+  "id": "A28-link-bio-posting-pixel",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan.",
+  "label": "Tutorial admin · Episode 28",
+  "judul": "Link Bio, Posting, & Pixel",
+  "sorotJudul": "Link Bio",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A28-link-bio-posting-pixel",
+  "potong": {
+    "mulai": 0,
+    "selesai": 682.77
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Media Sosial & Marketplace",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Isi link media sosial toko",
+      "mulai": 37.09
+    },
+    {
+      "nomor": 3,
+      "judul": "Link Bio: isi profil",
+      "mulai": 70.29
+    },
+    {
+      "nomor": 4,
+      "judul": "Link Bio: atur tampilan",
+      "mulai": 116.651
+    },
+    {
+      "nomor": 5,
+      "judul": "Link Bio: isi dengan blok",
+      "mulai": 152.012
+    },
+    {
+      "nomor": 6,
+      "judul": "Link Bio: urutan dan jadwal",
+      "mulai": 224.802
+    },
+    {
+      "nomor": 7,
+      "judul": "Link Bio: publikasikan",
+      "mulai": 252.044
+    },
+    {
+      "nomor": 8,
+      "judul": "Link Bio: baca statistiknya",
+      "mulai": 287.534
+    },
+    {
+      "nomor": 9,
+      "judul": "Posting Otomatis: persiapan",
+      "mulai": 318.834
+    },
+    {
+      "nomor": 10,
+      "judul": "Buat kode akses dari Meta",
+      "mulai": 363.434
+    },
+    {
+      "nomor": 11,
+      "judul": "Sambungkan dan nyalakan",
+      "mulai": 425.514
+    },
+    {
+      "nomor": 12,
+      "judul": "Cek hasil dan produk lama",
+      "mulai": 467.435
+    },
+    {
+      "nomor": 13,
+      "judul": "Sambungkan Threads",
+      "mulai": 500.165
+    },
+    {
+      "nomor": 14,
+      "judul": "Pixel Iklan: Meta dan TikTok",
+      "mulai": 530.745
+    },
+    {
+      "nomor": 15,
+      "judul": "Pixel Iklan: Google & server",
+      "mulai": 577.545
+    },
+    {
+      "nomor": 16,
+      "judul": "Buat Link Kampanye",
+      "mulai": 615.595
+    },
+    {
+      "nomor": 17,
+      "judul": "Banner privasi, lalu simpan",
+      "mulai": 649.025
+    },
+    {
+      "nomor": 18,
+      "judul": "Mulai dari Link Bio",
+      "mulai": 665.905
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.71,
+      "teks": "Halo! Link di bio Instagram toko Anda sekarang mengarah ke mana?",
+      "narasiDari": "[cheerfully] Halo! Link di bio Instagram toko Anda sekarang mengarah ke mana? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/001.mp3"
+    },
+    {
+      "mulai": 5.01,
+      "selesai": 9.65,
+      "teks": "Kelolify punya tiga alat supaya orang dari media sosial sampai ke toko.",
+      "sorot": "Kelolify",
+      "narasiDari": "[cheerfully] Kelolifai punya tiga alat supaya orang dari media sosial sampai ke toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/002.mp3"
+    },
+    {
+      "mulai": 9.95,
+      "selesai": 13.58,
+      "teks": "Ada Link Bio, Posting Otomatis, dan Pixel Iklan.",
+      "sorot": "Link Bio",
+      "narasiDari": "[friendly] Ada Link Bio, Posting Otomatis, dan Pixel Iklan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/003.mp3"
+    },
+    {
+      "mulai": 13.88,
+      "selesai": 17.43,
+      "teks": "Link Bio mengumpulkan semua link toko di satu halaman.",
+      "sorot": "Link Bio",
+      "narasiDari": "[friendly] Link Bio mengumpulkan semua link toko di satu halaman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/004.mp3"
+    },
+    {
+      "mulai": 17.73,
+      "selesai": 22.41,
+      "teks": "Posting Otomatis mengirim produk baru ke Instagram, Facebook, dan Threads.",
+      "sorot": "Posting Otomatis",
+      "narasiDari": "[friendly] Posting Otomatis mengirim produk baru ke Instagram, Facebook, dan Threads. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/005.mp3"
+    },
+    {
+      "mulai": 22.71,
+      "selesai": 26.01,
+      "teks": "Pixel Iklan mencatat hasil iklan yang Anda pasang.",
+      "sorot": "Pixel Iklan",
+      "narasiDari": "[warmly] Pixel Iklan mencatat hasil iklan yang Anda pasang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/006.mp3"
+    },
+    {
+      "mulai": 26.31,
+      "selesai": 29.24,
+      "teks": "Untuk membukanya, klik Akun di kanan bawah.",
+      "sorot": "Akun",
+      "narasiDari": "[friendly] Untuk membukanya, klik Akun di kanan bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/007.mp3"
+    },
+    {
+      "mulai": 29.54,
+      "selesai": 32.42,
+      "teks": "Lalu klik Media Sosial & Marketplace.",
+      "sorot": "Media Sosial & Marketplace",
+      "narasiDari": "[friendly] Lalu klik Media Sosial dan Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/008.mp3"
+    },
+    {
+      "mulai": 32.72,
+      "selesai": 36.99,
+      "teks": "Kalau menunya tidak ada, minta izin Pengaturan Website ke pemilik toko.",
+      "sorot": "Pengaturan Website",
+      "narasiDari": "[friendly] Kalau menunya tidak ada, minta izin Pengaturan Website ke pemilik toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/009.mp3"
+    },
+    {
+      "mulai": 37.44,
+      "selesai": 41.12,
+      "teks": "Sebelum membuat Link Bio, isi dulu link media sosialnya.",
+      "narasiDari": "[cheerfully] Sebelum membuat Link Bio, isi dulu link media sosialnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/010.mp3"
+    },
+    {
+      "mulai": 41.42,
+      "selesai": 44.0,
+      "teks": "Klik Link Media Sosial & Marketplace.",
+      "sorot": "Link Media Sosial & Marketplace",
+      "narasiDari": "[friendly] Klik Link Media Sosial dan Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/011.mp3"
+    },
+    {
+      "mulai": 44.3,
+      "selesai": 48.97,
+      "teks": "Misalnya Instagram. Centang Tampil, lalu tempel link profil toko.",
+      "sorot": "Tampil",
+      "narasiDari": "[friendly] Misalnya Instagram. Centang Tampil, lalu tempel link profil toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/012.mp3"
+    },
+    {
+      "mulai": 49.27,
+      "selesai": 53.17,
+      "teks": "Untuk WhatsApp, cukup isi nomornya. Link-nya dibuat otomatis.",
+      "sorot": "WhatsApp",
+      "narasiDari": "[friendly] Untuk WhatsApp, cukup isi nomornya. Linknya dibuat otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/013.mp3"
+    },
+    {
+      "mulai": 53.47,
+      "selesai": 56.26,
+      "teks": "Kalau sudah, klik Simpan Media Sosial.",
+      "sorot": "Simpan Media Sosial",
+      "narasiDari": "[friendly] Kalau sudah, klik Simpan Media Sosial. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/014.mp3"
+    },
+    {
+      "mulai": 56.56,
+      "selesai": 61.17,
+      "teks": "Di bawahnya ada link Shopee, TikTok Shop, Tokopedia, dan lainnya.",
+      "sorot": "Shopee",
+      "narasiDari": "[warmly] Di bawahnya ada link Shopee, TikTok Shop, Tokopedia, dan lainnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/015.mp3"
+    },
+    {
+      "mulai": 61.47,
+      "selesai": 65.55,
+      "teks": "Bagian ini punya tombol sendiri, yaitu Simpan Marketplace.",
+      "sorot": "Simpan Marketplace",
+      "narasiDari": "[friendly] Bagian ini punya tombol sendiri, yaitu Simpan Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/016.mp3"
+    },
+    {
+      "mulai": 65.85,
+      "selesai": 70.19,
+      "teks": "Logonya otomatis tampil di beranda toko, dan bisa dipakai di Link Bio.",
+      "sorot": "Link Bio",
+      "narasiDari": "[friendly] Logonya otomatis tampil di beranda toko, dan bisa dipakai di Link Bio. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/017.mp3"
+    },
+    {
+      "mulai": 70.64,
+      "selesai": 73.52,
+      "teks": "Sekarang kembali, lalu klik Link Bio.",
+      "sorot": "Link Bio",
+      "narasiDari": "[cheerfully] Sekarang kembali, lalu klik Link Bio. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/018.mp3"
+    },
+    {
+      "mulai": 73.82,
+      "selesai": 77.27,
+      "teks": "Anda tidak perlu lagi pakai Linktree atau yang sejenisnya.",
+      "narasiDari": "[friendly] Anda tidak perlu lagi pakai Linktree atau yang sejenisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/019.mp3"
+    },
+    {
+      "mulai": 77.57,
+      "selesai": 82.5,
+      "teks": "Yang gratis kadang ada iklannya, dan alamatnya bukan alamat toko Anda.",
+      "narasiDari": "[friendly] Yang gratis kadang ada iklannya, dan alamatnya bukan alamat toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/020.mp3"
+    },
+    {
+      "mulai": 82.8,
+      "selesai": 86.15,
+      "teks": "Di sini Anda bisa buat sendiri, di website toko Anda.",
+      "narasiDari": "[friendly] Di sini Anda bisa buat sendiri, di website toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/021.mp3"
+    },
+    {
+      "mulai": 86.45,
+      "selesai": 88.76,
+      "teks": "Gratis, dan tanpa iklan.",
+      "narasiDari": "[friendly] Gratis, dan tanpa iklan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/022.mp3"
+    },
+    {
+      "mulai": 89.06,
+      "selesai": 94.18,
+      "teks": "Alamatnya juga gampang diingat: alamat toko Anda, ditambah garis miring bio.",
+      "narasiDari": "[friendly] Alamatnya juga gampang diingat: alamat toko Anda, ditambah garis miring bio. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/023.mp3"
+    },
+    {
+      "mulai": 94.48,
+      "selesai": 97.99,
+      "teks": "Mulai dari Profil. Nama tampilan boleh dikosongkan.",
+      "sorot": "Profil",
+      "narasiDari": "[warmly] Mulai dari Profil. Nama tampilan boleh dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/024.mp3"
+    },
+    {
+      "mulai": 98.29,
+      "selesai": 101.27,
+      "teks": "Kalau kosong, yang dipakai nama toko Anda.",
+      "narasiDari": "[friendly] Kalau kosong, yang dipakai nama toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/025.mp3"
+    },
+    {
+      "mulai": 101.57,
+      "selesai": 104.42,
+      "teks": "Di Bio singkat, tulis apa yang Anda jual.",
+      "sorot": "Bio singkat",
+      "narasiDari": "[friendly] Di Bio singkat, tulis apa yang Anda jual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/026.mp3"
+    },
+    {
+      "mulai": 104.72,
+      "selesai": 108.81,
+      "teks": "Misalnya, grosir gamis dan hijab, kirim ke seluruh Indonesia.",
+      "narasiDari": "[friendly] Misalnya, grosir gamis dan hijab, kirim ke seluruh Indonesia. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/027.mp3"
+    },
+    {
+      "mulai": 109.11,
+      "selesai": 113.291,
+      "teks": "Logonya diambil dari logo toko, jadi tidak perlu diunggah lagi.",
+      "narasiDari": "[friendly] Logonya diambil dari logo toko, jadi tidak perlu diunggah lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/028.mp3"
+    },
+    {
+      "mulai": 113.591,
+      "selesai": 116.551,
+      "teks": "Bentuknya bisa bulat, atau kotak membulat.",
+      "sorot": "bulat",
+      "narasiDari": "[friendly] Bentuknya bisa bulat, atau kotak membulat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/029.mp3"
+    },
+    {
+      "mulai": 117.001,
+      "selesai": 120.391,
+      "teks": "Lanjut ke Tampilan. Ada enam template siap pakai.",
+      "sorot": "Tampilan",
+      "narasiDari": "[cheerfully] Lanjut ke Tampilan. Ada enam template siap pakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/030.mp3"
+    },
+    {
+      "mulai": 120.691,
+      "selesai": 123.331,
+      "teks": "Warna Toko mengikuti warna website Anda.",
+      "sorot": "Warna Toko",
+      "narasiDari": "[friendly] Warna Toko mengikuti warna website Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/031.mp3"
+    },
+    {
+      "mulai": 123.631,
+      "selesai": 126.971,
+      "teks": "Mau yang kalem untuk busana muslim? Coba Kertas Krem.",
+      "sorot": "Kertas Krem",
+      "narasiDari": "[friendly] Mau yang kalem untuk busana muslim? Coba Kertas Krem. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/032.mp3"
+    },
+    {
+      "mulai": 127.271,
+      "selesai": 131.081,
+      "teks": "Klik templatenya, lalu klik OK di pertanyaan yang muncul.",
+      "narasiDari": "[warmly] Klik templatenya, lalu klik OK di pertanyaan yang muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/033.mp3"
+    },
+    {
+      "mulai": 131.381,
+      "selesai": 134.991,
+      "teks": "Yang berubah hanya warna, font, dan bentuk logo.",
+      "narasiDari": "[friendly] Yang berubah hanya warna, font, dan bentuk logo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/034.mp3"
+    },
+    {
+      "mulai": 135.291,
+      "selesai": 137.531,
+      "teks": "Tombol dan isinya tetap aman.",
+      "narasiDari": "[friendly] Tombol dan isinya tetap aman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/035.mp3"
+    },
+    {
+      "mulai": 137.831,
+      "selesai": 142.482,
+      "teks": "Mau atur sendiri? Latarnya bisa warna polos, gradient, atau gambar.",
+      "sorot": "gambar",
+      "narasiDari": "[friendly] Mau atur sendiri? Latarnya bisa warna polos, gradient, atau gambar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/036.mp3"
+    },
+    {
+      "mulai": 142.782,
+      "selesai": 146.552,
+      "teks": "Kalau latarnya gelap, pilih Teks terang supaya tetap terbaca.",
+      "sorot": "Teks terang",
+      "narasiDari": "[friendly] Kalau latarnya gelap, pilih Teks terang supaya tetap terbaca. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/037.mp3"
+    },
+    {
+      "mulai": 146.852,
+      "selesai": 151.912,
+      "teks": "Gaya tombol, sudut tombol, warna, dan font juga bisa diganti.",
+      "narasiDari": "[friendly] Gaya tombol, sudut tombol, warna, dan font juga bisa diganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/038.mp3"
+    },
+    {
+      "mulai": 152.362,
+      "selesai": 155.852,
+      "teks": "Isi halamannya disusun dari blok. Ada enam jenis.",
+      "sorot": "blok",
+      "narasiDari": "[cheerfully] Isi halamannya disusun dari blok. Ada enam jenis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/039.mp3"
+    },
+    {
+      "mulai": 156.152,
+      "selesai": 159.472,
+      "teks": "Tombol, untuk membuka halaman atau link apa saja.",
+      "sorot": "Tombol",
+      "narasiDari": "[friendly] Tombol, untuk membuka halaman atau link apa saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/040.mp3"
+    },
+    {
+      "mulai": 159.772,
+      "selesai": 164.452,
+      "teks": "Klik Tombol, lalu isi namanya, misalnya Lihat Semua Produk.",
+      "sorot": "Tombol",
+      "narasiDari": "[friendly] Klik Tombol, lalu isi namanya, misalnya Lihat Semua Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/041.mp3"
+    },
+    {
+      "mulai": 164.752,
+      "selesai": 168.602,
+      "teks": "Di sebelah kotak link, klik Pilih untuk memilih halaman toko.",
+      "sorot": "Pilih",
+      "narasiDari": "[warmly] Di sebelah kotak link, klik Pilih untuk memilih halaman toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/042.mp3"
+    },
+    {
+      "mulai": 168.902,
+      "selesai": 173.742,
+      "teks": "Bisa ke Beranda, produk tertentu, kategori, merek, atau Daftar.",
+      "sorot": "Beranda",
+      "narasiDari": "[friendly] Bisa ke Beranda, produk tertentu, kategori, merek, atau Daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/043.mp3"
+    },
+    {
+      "mulai": 174.042,
+      "selesai": 177.612,
+      "teks": "Kalau mau ke website lain, tempel link lengkapnya di kotak itu.",
+      "narasiDari": "[friendly] Kalau mau ke website lain, tempel link lengkapnya di kotak itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/044.mp3"
+    },
+    {
+      "mulai": 177.912,
+      "selesai": 180.502,
+      "teks": "Lalu pilih gambar kecil untuk tombolnya.",
+      "narasiDari": "[friendly] Lalu pilih gambar kecil untuk tombolnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/045.mp3"
+    },
+    {
+      "mulai": 180.802,
+      "selesai": 185.302,
+      "teks": "Berikutnya WhatsApp. Pilih nomor toko, atau nomor salah satu admin.",
+      "sorot": "WhatsApp",
+      "narasiDari": "[friendly] Berikutnya WhatsApp. Pilih nomor toko, atau nomor salah satu admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/046.mp3"
+    },
+    {
+      "mulai": 185.602,
+      "selesai": 190.312,
+      "teks": "Isi juga Pesan otomatis, misalnya: Halo Kak, saya mau tanya grosir.",
+      "sorot": "Pesan otomatis",
+      "narasiDari": "[friendly] Isi juga Pesan otomatis, misalnya: Halo Kak, saya mau tanya grosir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/047.mp3"
+    },
+    {
+      "mulai": 190.612,
+      "selesai": 194.422,
+      "teks": "Jadi pelanggan tinggal klik kirim, tidak perlu mengetik dari awal.",
+      "narasiDari": "[friendly] Jadi pelanggan tinggal klik kirim, tidak perlu mengetik dari awal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/048.mp3"
+    },
+    {
+      "mulai": 194.722,
+      "selesai": 198.582,
+      "teks": "Katalog Produk menampilkan barang jualan Anda langsung di Link Bio.",
+      "sorot": "Katalog Produk",
+      "narasiDari": "[friendly] Katalog Produk menampilkan barang jualan Anda langsung di Link Bio. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/049.mp3"
+    },
+    {
+      "mulai": 198.882,
+      "selesai": 204.342,
+      "teks": "Isinya bisa produk terbaru, kategori tertentu, etalase pilihan, atau semuanya.",
+      "narasiDari": "[friendly] Isinya bisa produk terbaru, kategori tertentu, etalase pilihan, atau semuanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/050.mp3"
+    },
+    {
+      "mulai": 204.642,
+      "selesai": 208.662,
+      "teks": "Anda juga bisa pilih hanya Pre-Order, atau hanya Ready Stock.",
+      "sorot": "Ready Stock",
+      "narasiDari": "[warmly] Anda juga bisa pilih hanya pri-order, atau hanya redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/051.mp3"
+    },
+    {
+      "mulai": 208.962,
+      "selesai": 212.252,
+      "teks": "Jumlahnya bebas, paling banyak 24 produk.",
+      "narasiDari": "[friendly] Jumlahnya bebas, paling banyak dua puluh empat produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/052.mp3"
+    },
+    {
+      "mulai": 212.552,
+      "selesai": 216.012,
+      "teks": "Media Sosial menampilkan link yang tadi sudah kita isi.",
+      "sorot": "Media Sosial",
+      "narasiDari": "[friendly] Media Sosial menampilkan link yang tadi sudah kita isi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/053.mp3"
+    },
+    {
+      "mulai": 216.312,
+      "selesai": 220.792,
+      "teks": "Banner Promo untuk satu gambar besar, misalnya promo akhir bulan.",
+      "sorot": "Banner Promo",
+      "narasiDari": "[friendly] Banner Promo untuk satu gambar besar, misalnya promo akhir bulan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/054.mp3"
+    },
+    {
+      "mulai": 221.092,
+      "selesai": 224.702,
+      "teks": "Dan Teks, untuk info singkat seperti minimal pembelian.",
+      "sorot": "Teks",
+      "narasiDari": "[friendly] Dan Teks, untuk info singkat seperti minimal pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/055.mp3"
+    },
+    {
+      "mulai": 225.152,
+      "selesai": 228.523,
+      "teks": "Urutan bloknya bisa diubah dengan panah naik dan turun.",
+      "narasiDari": "[cheerfully] Urutan bloknya bisa diubah dengan panah naik dan turun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/056.mp3"
+    },
+    {
+      "mulai": 228.823,
+      "selesai": 232.133,
+      "teks": "Taruh yang paling penting di atas, misalnya WhatsApp.",
+      "sorot": "WhatsApp",
+      "narasiDari": "[friendly] Taruh yang paling penting di atas, misalnya WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/057.mp3"
+    },
+    {
+      "mulai": 232.433,
+      "selesai": 235.463,
+      "teks": "Mau disembunyikan sebentar? Hilangkan centang Tampil.",
+      "sorot": "Tampil",
+      "narasiDari": "[friendly] Mau disembunyikan sebentar? Hilangkan centang Tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/058.mp3"
+    },
+    {
+      "mulai": 235.763,
+      "selesai": 239.134,
+      "teks": "Tombol merah bergambar tempat sampah untuk menghapus bloknya.",
+      "narasiDari": "[friendly] Tombol merah bergambar tempat sampah untuk menghapus bloknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/059.mp3"
+    },
+    {
+      "mulai": 239.434,
+      "selesai": 243.424,
+      "teks": "Untuk promo yang ada batas waktunya, klik Atur jadwal tampil.",
+      "sorot": "Atur jadwal tampil",
+      "narasiDari": "[warmly] Untuk promo yang ada batas waktunya, klik Atur jadwal tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/060.mp3"
+    },
+    {
+      "mulai": 243.724,
+      "selesai": 248.114,
+      "teks": "Isi Tampil mulai dan Sampai, dengan waktu WIB.",
+      "sorot": "Tampil mulai",
+      "narasiDari": "[friendly] Isi Tampil mulai dan Sampai, dengan waktu we-i-be. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/061.mp3"
+    },
+    {
+      "mulai": 248.414,
+      "selesai": 251.944,
+      "teks": "Setelah waktunya lewat, bloknya hilang sendiri dari halaman.",
+      "narasiDari": "[friendly] Setelah waktunya lewat, bloknya hilang sendiri dari halaman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/062.mp3"
+    },
+    {
+      "mulai": 252.394,
+      "selesai": 255.044,
+      "teks": "Sebelum tayang, cek dulu di Pratinjau.",
+      "sorot": "Pratinjau",
+      "narasiDari": "[cheerfully] Sebelum tayang, cek dulu di Pratinjau. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/063.mp3"
+    },
+    {
+      "mulai": 255.344,
+      "selesai": 259.134,
+      "teks": "Belum selesai? Klik Simpan Draft, lalu lanjutkan kapan saja.",
+      "sorot": "Simpan Draft",
+      "narasiDari": "[friendly] Belum selesai? Klik Simpan Draft, lalu lanjutkan kapan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/064.mp3"
+    },
+    {
+      "mulai": 259.434,
+      "selesai": 262.794,
+      "teks": "Selama masih draft, pengunjung belum melihat perubahannya.",
+      "narasiDari": "[friendly] Selama masih draft, pengunjung belum melihat perubahannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/065.mp3"
+    },
+    {
+      "mulai": 263.094,
+      "selesai": 265.604,
+      "teks": "Kalau sudah pas, klik Publikasikan.",
+      "sorot": "Publikasikan",
+      "narasiDari": "[friendly] Kalau sudah pas, klik Publikasikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/066.mp3"
+    },
+    {
+      "mulai": 265.904,
+      "selesai": 269.684,
+      "teks": "Perubahan Anda otomatis disimpan, lalu langsung tayang.",
+      "narasiDari": "[friendly] Perubahan Anda otomatis disimpan, lalu langsung tayang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/067.mp3"
+    },
+    {
+      "mulai": 269.984,
+      "selesai": 273.254,
+      "teks": "Berubah pikiran sebelum tayang? Klik Batalkan perubahan.",
+      "sorot": "Batalkan perubahan",
+      "narasiDari": "[friendly] Berubah pikiran sebelum tayang? Klik Batalkan perubahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/068.mp3"
+    },
+    {
+      "mulai": 273.554,
+      "selesai": 276.384,
+      "teks": "Isinya kembali ke versi yang terakhir tayang.",
+      "narasiDari": "[warmly] Isinya kembali ke versi yang terakhir tayang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/069.mp3"
+    },
+    {
+      "mulai": 276.684,
+      "selesai": 278.614,
+      "teks": "Sekarang klik Salin link.",
+      "sorot": "Salin link",
+      "narasiDari": "[friendly] Sekarang klik Salin link. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/070.mp3"
+    },
+    {
+      "mulai": 278.914,
+      "selesai": 283.784,
+      "teks": "Buka profil Instagram toko, klik Edit profil, lalu tempel di bagian link.",
+      "narasiDari": "[friendly] Buka profil Instagram toko, klik Edit profil, lalu tempel di bagian link. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/071.mp3"
+    },
+    {
+      "mulai": 284.084,
+      "selesai": 287.434,
+      "teks": "Link yang sama bisa dipasang di TikTok dan status WhatsApp.",
+      "narasiDari": "[friendly] Link yang sama bisa dipasang di TikTok dan status WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/072.mp3"
+    },
+    {
+      "mulai": 287.884,
+      "selesai": 291.054,
+      "teks": "Sudah dipasang? Hasilnya ada di tab Statistik.",
+      "sorot": "Statistik",
+      "narasiDari": "[cheerfully] Sudah dipasang? Hasilnya ada di tab Statistik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/073.mp3"
+    },
+    {
+      "mulai": 291.354,
+      "selesai": 295.334,
+      "teks": "Pilih 7 hari, 30 hari, atau 90 hari.",
+      "sorot": "30 hari",
+      "narasiDari": "[friendly] Pilih tujuh hari, tiga puluh hari, atau sembilan puluh hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/074.mp3"
+    },
+    {
+      "mulai": 295.634,
+      "selesai": 298.744,
+      "teks": "Pengunjung adalah orang yang membuka Link Bio Anda.",
+      "sorot": "Pengunjung",
+      "narasiDari": "[friendly] Pengunjung adalah orang yang membuka Link Bio Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/075.mp3"
+    },
+    {
+      "mulai": 299.044,
+      "selesai": 302.074,
+      "teks": "Total ketukan menghitung semua klik di tombolnya.",
+      "sorot": "Total ketukan",
+      "narasiDari": "[friendly] Total ketukan menghitung semua klik di tombolnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/076.mp3"
+    },
+    {
+      "mulai": 302.374,
+      "selesai": 305.984,
+      "teks": "Pengunjung yang mengetuk dihitung sekali per orang setiap hari.",
+      "sorot": "Pengunjung yang mengetuk",
+      "narasiDari": "[friendly] Pengunjung yang mengetuk dihitung sekali per orang setiap hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/077.mp3"
+    },
+    {
+      "mulai": 306.284,
+      "selesai": 310.234,
+      "teks": "Di bawahnya kelihatan tombol dan produk yang paling sering diklik.",
+      "narasiDari": "[warmly] Di bawahnya kelihatan tombol dan produk yang paling sering diklik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/078.mp3"
+    },
+    {
+      "mulai": 310.534,
+      "selesai": 314.524,
+      "teks": "Ada juga asalnya, misalnya dari Instagram atau TikTok.",
+      "narasiDari": "[friendly] Ada juga asalnya, misalnya dari Instagram atau TikTok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/079.mp3"
+    },
+    {
+      "mulai": 314.824,
+      "selesai": 318.734,
+      "teks": "Tombol yang jarang diklik bisa diganti, atau dipindah ke atas.",
+      "narasiDari": "[friendly] Tombol yang jarang diklik bisa diganti, atau dipindah ke atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/080.mp3"
+    },
+    {
+      "mulai": 319.184,
+      "selesai": 321.514,
+      "teks": "Berikutnya, Posting Otomatis.",
+      "sorot": "Posting Otomatis",
+      "narasiDari": "[cheerfully] Berikutnya, Posting Otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/081.mp3"
+    },
+    {
+      "mulai": 321.814,
+      "selesai": 326.194,
+      "teks": "Biasanya setiap ada produk baru, fotonya diunggah lagi ke Instagram.",
+      "narasiDari": "[friendly] Biasanya setiap ada produk baru, fotonya diunggah lagi ke Instagram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/082.mp3"
+    },
+    {
+      "mulai": 326.494,
+      "selesai": 330.584,
+      "teks": "Nama, harga, dan link-nya juga ditulis ulang satu per satu.",
+      "narasiDari": "[friendly] Nama, harga, dan linknya juga ditulis ulang satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/083.mp3"
+    },
+    {
+      "mulai": 330.884,
+      "selesai": 333.934,
+      "teks": "Dengan ini, cukup simpan produknya di Kelolify.",
+      "sorot": "Kelolify",
+      "narasiDari": "[friendly] Dengan ini, cukup simpan produknya di Kelolifai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/084.mp3"
+    },
+    {
+      "mulai": 334.234,
+      "selesai": 339.254,
+      "teks": "Foto, nama, harga, link, dan deskripsinya diposting otomatis.",
+      "narasiDari": "[friendly] Foto, nama, harga, link, dan deskripsinya diposting otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/085.mp3"
+    },
+    {
+      "mulai": 339.554,
+      "selesai": 343.374,
+      "teks": "Penyiapannya agak panjang, tapi cukup dikerjakan sekali.",
+      "narasiDari": "[friendly] Penyiapannya agak panjang, tapi cukup dikerjakan sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/086.mp3"
+    },
+    {
+      "mulai": 343.674,
+      "selesai": 347.514,
+      "teks": "Lebih enak lewat laptop, karena banyak halaman Meta yang dibuka.",
+      "narasiDari": "[warmly] Lebih enak lewat laptop, karena banyak halaman Meta yang dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/087.mp3"
+    },
+    {
+      "mulai": 347.814,
+      "selesai": 351.734,
+      "teks": "Pertama, akun Instagram toko harus akun profesional.",
+      "narasiDari": "[friendly] Pertama, akun Instagram toko harus akun profesional. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/088.mp3"
+    },
+    {
+      "mulai": 352.034,
+      "selesai": 355.874,
+      "teks": "Kedua, punya Halaman Facebook yang tersambung ke Instagram itu.",
+      "narasiDari": "[friendly] Kedua, punya Halaman Facebook yang tersambung ke Instagram itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/089.mp3"
+    },
+    {
+      "mulai": 356.174,
+      "selesai": 359.924,
+      "teks": "Ketiga, keduanya ada di satu portofolio bisnis Meta.",
+      "narasiDari": "[friendly] Ketiga, keduanya ada di satu portofolio bisnis Meta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/090.mp3"
+    },
+    {
+      "mulai": 360.224,
+      "selesai": 363.334,
+      "teks": "Anda juga perlu akses admin penuh di portofolio itu.",
+      "narasiDari": "[friendly] Anda juga perlu akses admin penuh di portofolio itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/091.mp3"
+    },
+    {
+      "mulai": 363.784,
+      "selesai": 367.374,
+      "teks": "Di halaman ini, klik Cara mendapatkan kode akses.",
+      "sorot": "Cara mendapatkan kode akses",
+      "narasiDari": "[cheerfully] Di halaman ini, klik Cara mendapatkan kode akses. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/092.mp3"
+    },
+    {
+      "mulai": 367.674,
+      "selesai": 371.744,
+      "teks": "Panduannya lengkap dengan gambar, jadi buka sambil mengerjakan.",
+      "narasiDari": "[friendly] Panduannya lengkap dengan gambar, jadi buka sambil mengerjakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/093.mp3"
+    },
+    {
+      "mulai": 372.044,
+      "selesai": 375.684,
+      "teks": "Langkah 1, buat aplikasi di Meta for Developers.",
+      "narasiDari": "[friendly] Langkah satu, buat aplikasi di Meta for Developers. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/094.mp3"
+    },
+    {
+      "mulai": 375.984,
+      "selesai": 380.154,
+      "teks": "Pilih Kelola pesan & konten di Instagram, sesuai gambar di panduan.",
+      "narasiDari": "[friendly] Pilih Kelola pesan dan konten di Instagram, sesuai gambar di panduan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/095.mp3"
+    },
+    {
+      "mulai": 380.454,
+      "selesai": 385.724,
+      "teks": "Langkah 2, tambahkan enam izin yang tertulis di tabel, lalu terbitkan aplikasinya.",
+      "narasiDari": "[warmly] Langkah dua, tambahkan enam izin yang tertulis di tabel, lalu terbitkan aplikasinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/096.mp3"
+    },
+    {
+      "mulai": 386.024,
+      "selesai": 389.704,
+      "teks": "Langkah 3, buat Pengguna Sistem di Pengaturan Bisnis.",
+      "narasiDari": "[friendly] Langkah tiga, buat Pengguna Sistem di Pengaturan Bisnis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/097.mp3"
+    },
+    {
+      "mulai": 390.004,
+      "selesai": 393.404,
+      "teks": "Anggap saja ini karyawan khusus yang tugasnya memposting.",
+      "narasiDari": "[friendly] Anggap saja ini karyawan khusus yang tugasnya memposting. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/098.mp3"
+    },
+    {
+      "mulai": 393.704,
+      "selesai": 397.514,
+      "teks": "Langkah 4, beri Pengguna Sistem itu akses ke tiga hal.",
+      "narasiDari": "[friendly] Langkah empat, beri Pengguna Sistem itu akses ke tiga hal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/099.mp3"
+    },
+    {
+      "mulai": 397.814,
+      "selesai": 401.844,
+      "teks": "Halaman Facebook, akun Instagram, dan aplikasi yang tadi dibuat.",
+      "narasiDari": "[friendly] Halaman Facebook, akun Instagram, dan aplikasi yang tadi dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/100.mp3"
+    },
+    {
+      "mulai": 402.144,
+      "selesai": 405.824,
+      "teks": "Langkah 5, klik Buat token. Inilah kode aksesnya.",
+      "narasiDari": "[friendly] Langkah lima, klik Buat token. Inilah kode aksesnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/101.mp3"
+    },
+    {
+      "mulai": 406.124,
+      "selesai": 409.174,
+      "teks": "Di pilihan masa berlaku, pilih Jangan pernah.",
+      "narasiDari": "[friendly] Di pilihan masa berlaku, pilih Jangan pernah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/102.mp3"
+    },
+    {
+      "mulai": 409.474,
+      "selesai": 413.934,
+      "teks": "Kalau pilih 60 hari, kodenya harus dibuat ulang setiap dua bulan.",
+      "narasiDari": "[friendly] Kalau pilih enam puluh hari, kodenya harus dibuat ulang setiap dua bulan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/103.mp3"
+    },
+    {
+      "mulai": 414.234,
+      "selesai": 417.344,
+      "teks": "Centang enam izinnya, lalu salin kodenya.",
+      "narasiDari": "[friendly] Centang enam izinnya, lalu salin kodenya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/104.mp3"
+    },
+    {
+      "mulai": 417.644,
+      "selesai": 421.554,
+      "teks": "Kode ini hanya tampil sekali, jadi langsung ditempel, ya.",
+      "narasiDari": "[warmly] Kode ini hanya tampil sekali, jadi langsung ditempel, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/105.mp3"
+    },
+    {
+      "mulai": 421.854,
+      "selesai": 425.414,
+      "teks": "Jangan kirim kodenya ke orang lain, termasuk lewat WhatsApp.",
+      "narasiDari": "[friendly] Jangan kirim kodenya ke orang lain, termasuk lewat WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/106.mp3"
+    },
+    {
+      "mulai": 425.864,
+      "selesai": 430.244,
+      "teks": "Kembali ke Posting Otomatis, lalu tempel di Kode akses dari Meta.",
+      "sorot": "Kode akses dari Meta",
+      "narasiDari": "[cheerfully] Kembali ke Posting Otomatis, lalu tempel di Kode akses dari Meta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/107.mp3"
+    },
+    {
+      "mulai": 430.544,
+      "selesai": 433.074,
+      "teks": "Klik Sambungkan, dan tunggu sebentar.",
+      "sorot": "Sambungkan",
+      "narasiDari": "[friendly] Klik Sambungkan, dan tunggu sebentar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/108.mp3"
+    },
+    {
+      "mulai": 433.374,
+      "selesai": 436.924,
+      "teks": "Kalau muncul beberapa akun, pilih akun Instagram toko ini.",
+      "narasiDari": "[friendly] Kalau muncul beberapa akun, pilih akun Instagram toko ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/109.mp3"
+    },
+    {
+      "mulai": 437.224,
+      "selesai": 441.374,
+      "teks": "Berhasil kalau tulisannya berubah jadi Tersambung ke akun Anda.",
+      "narasiDari": "[friendly] Berhasil kalau tulisannya berubah jadi Tersambung ke akun Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/110.mp3"
+    },
+    {
+      "mulai": 441.674,
+      "selesai": 444.434,
+      "teks": "Lalu nyalakan Posting otomatis ke Instagram.",
+      "sorot": "Posting otomatis ke Instagram",
+      "narasiDari": "[friendly] Lalu nyalakan Posting otomatis ke Instagram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/111.mp3"
+    },
+    {
+      "mulai": 444.734,
+      "selesai": 447.484,
+      "teks": "Untuk Facebook ada saklarnya sendiri di bawahnya.",
+      "narasiDari": "[friendly] Untuk Facebook ada saklarnya sendiri di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/112.mp3"
+    },
+    {
+      "mulai": 447.784,
+      "selesai": 451.554,
+      "teks": "Mulai sekarang, produk baru yang Anda simpan langsung diposting.",
+      "narasiDari": "[friendly] Mulai sekarang, produk baru yang Anda simpan langsung diposting. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/113.mp3"
+    },
+    {
+      "mulai": 451.854,
+      "selesai": 456.035,
+      "teks": "Syaratnya, produknya tampil di toko dan sudah ada fotonya.",
+      "narasiDari": "[warmly] Syaratnya, produknya tampil di toko dan sudah ada fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/114.mp3"
+    },
+    {
+      "mulai": 456.335,
+      "selesai": 458.845,
+      "teks": "Produk hasil impor tidak ikut diposting.",
+      "narasiDari": "[friendly] Produk hasil impor tidak ikut diposting. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/115.mp3"
+    },
+    {
+      "mulai": 459.145,
+      "selesai": 463.585,
+      "teks": "Kalau kodenya bermasalah, klik Ganti kode akses, bukan Putuskan.",
+      "sorot": "Ganti kode akses",
+      "narasiDari": "[friendly] Kalau kodenya bermasalah, klik Ganti kode akses, bukan Putuskan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/116.mp3"
+    },
+    {
+      "mulai": 463.885,
+      "selesai": 467.335,
+      "teks": "Putuskan akan membatalkan produk yang masih menunggu diposting.",
+      "sorot": "Putuskan",
+      "narasiDari": "[friendly] Putuskan akan membatalkan produk yang masih menunggu diposting. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/117.mp3"
+    },
+    {
+      "mulai": 467.785,
+      "selesai": 470.505,
+      "teks": "Bagaimana dengan produk yang sudah ada sebelumnya?",
+      "narasiDari": "[cheerfully] Bagaimana dengan produk yang sudah ada sebelumnya? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/118.mp3"
+    },
+    {
+      "mulai": 470.805,
+      "selesai": 474.795,
+      "teks": "Buka produknya, klik Edit, lalu cari Katalog Instagram.",
+      "sorot": "Katalog Instagram",
+      "narasiDari": "[friendly] Buka produknya, klik Edit, lalu cari Katalog Instagram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/119.mp3"
+    },
+    {
+      "mulai": 475.095,
+      "selesai": 478.575,
+      "teks": "Klik Posting ke Instagram, atau Posting ke Facebook.",
+      "sorot": "Posting ke Instagram",
+      "narasiDari": "[friendly] Klik Posting ke Instagram, atau Posting ke Facebook. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/120.mp3"
+    },
+    {
+      "mulai": 478.875,
+      "selesai": 480.605,
+      "teks": "Di situ juga ada statusnya.",
+      "narasiDari": "[friendly] Di situ juga ada statusnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/121.mp3"
+    },
+    {
+      "mulai": 480.905,
+      "selesai": 484.925,
+      "teks": "Belum diposting, artinya produk ini belum pernah dikirim.",
+      "sorot": "Belum diposting",
+      "narasiDari": "[friendly] Belum diposting, artinya produk ini belum pernah dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/122.mp3"
+    },
+    {
+      "mulai": 485.225,
+      "selesai": 488.365,
+      "teks": "Menunggu, artinya sedang diproses.",
+      "sorot": "Menunggu",
+      "narasiDari": "[warmly] Menunggu, artinya sedang diproses. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/123.mp3"
+    },
+    {
+      "mulai": 488.665,
+      "selesai": 492.205,
+      "teks": "Sudah di Instagram, artinya postingannya sudah tayang.",
+      "sorot": "Sudah di Instagram",
+      "narasiDari": "[friendly] Sudah di Instagram, artinya postingannya sudah tayang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/124.mp3"
+    },
+    {
+      "mulai": 492.505,
+      "selesai": 497.105,
+      "teks": "Kalau Gagal, baca alasannya, perbaiki, lalu klik Coba lagi.",
+      "sorot": "Gagal",
+      "narasiDari": "[friendly] Kalau Gagal, baca alasannya, perbaiki, lalu klik Coba lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/125.mp3"
+    },
+    {
+      "mulai": 497.405,
+      "selesai": 500.065,
+      "teks": "Mau diposting sekali lagi? Klik Posting ulang.",
+      "sorot": "Posting ulang",
+      "narasiDari": "[friendly] Mau diposting sekali lagi? Klik Posting ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/126.mp3"
+    },
+    {
+      "mulai": 500.515,
+      "selesai": 504.105,
+      "teks": "Threads ada di kartu paling bawah, dan kodenya berbeda.",
+      "sorot": "Threads",
+      "narasiDari": "[cheerfully] Threads ada di kartu paling bawah, dan kodenya berbeda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/127.mp3"
+    },
+    {
+      "mulai": 504.405,
+      "selesai": 508.295,
+      "teks": "Buat aplikasi Meta baru khusus Threads, jangan pakai yang tadi.",
+      "sorot": "Threads",
+      "narasiDari": "[friendly] Buat aplikasi Meta baru khusus Threads, jangan pakai yang tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/128.mp3"
+    },
+    {
+      "mulai": 508.595,
+      "selesai": 512.135,
+      "teks": "Caranya ada di Cara mendapatkan kode akses Threads.",
+      "sorot": "Cara mendapatkan kode akses Threads",
+      "narasiDari": "[friendly] Caranya ada di Cara mendapatkan kode akses Threads. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/129.mp3"
+    },
+    {
+      "mulai": 512.435,
+      "selesai": 516.955,
+      "teks": "Akun Threads-nya harus sama dengan Instagram toko, dan profilnya publik.",
+      "narasiDari": "[friendly] Akun Threadsnya harus sama dengan Instagram toko, dan profilnya publik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/130.mp3"
+    },
+    {
+      "mulai": 517.255,
+      "selesai": 521.425,
+      "teks": "Tempel kodenya, klik Sambungkan Threads, lalu nyalakan saklarnya.",
+      "sorot": "Sambungkan Threads",
+      "narasiDari": "[friendly] Tempel kodenya, klik Sambungkan Threads, lalu nyalakan saklarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/131.mp3"
+    },
+    {
+      "mulai": 521.725,
+      "selesai": 526.135,
+      "teks": "Kode Threads diperpanjang otomatis, jadi tidak perlu diganti berkala.",
+      "narasiDari": "[warmly] Kode Threads diperpanjang otomatis, jadi tidak perlu diganti berkala. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/132.mp3"
+    },
+    {
+      "mulai": 526.435,
+      "selesai": 530.645,
+      "teks": "Kalau mau, isi juga Topik Threads, misalnya Gamis Grosir.",
+      "sorot": "Topik Threads",
+      "narasiDari": "[friendly] Kalau mau, isi juga Topik Threads, misalnya Gamis Grosir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/133.mp3"
+    },
+    {
+      "mulai": 531.095,
+      "selesai": 535.545,
+      "teks": "Yang ketiga, Pixel Iklan. Ini untuk Anda yang pasang iklan.",
+      "sorot": "Pixel Iklan",
+      "narasiDari": "[cheerfully] Yang ketiga, Pixel Iklan. Ini untuk Anda yang pasang iklan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/134.mp3"
+    },
+    {
+      "mulai": 535.845,
+      "selesai": 539.725,
+      "teks": "Pernah bayar iklan, tapi tidak tahu ada yang pesan atau tidak?",
+      "narasiDari": "[friendly] Pernah bayar iklan, tapi tidak tahu ada yang pesan atau tidak? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/135.mp3"
+    },
+    {
+      "mulai": 540.025,
+      "selesai": 543.705,
+      "teks": "Pixel mencatat apa yang dilakukan orang di website toko Anda.",
+      "narasiDari": "[friendly] Pixel mencatat apa yang dilakukan orang di website toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/136.mp3"
+    },
+    {
+      "mulai": 544.005,
+      "selesai": 547.005,
+      "teks": "Dari melihat produk, sampai membuat pesanan.",
+      "narasiDari": "[friendly] Dari melihat produk, sampai membuat pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/137.mp3"
+    },
+    {
+      "mulai": 547.305,
+      "selesai": 551.985,
+      "teks": "Catatannya dikirim ke akun iklan Anda, tanpa nama dan nomor HP pelanggan.",
+      "narasiDari": "[friendly] Catatannya dikirim ke akun iklan Anda, tanpa nama dan nomor hapé pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/138.mp3"
+    },
+    {
+      "mulai": 552.285,
+      "selesai": 555.835,
+      "teks": "Untuk iklan Facebook dan Instagram, isi Meta Pixel ID.",
+      "sorot": "Meta Pixel ID",
+      "narasiDari": "[friendly] Untuk iklan Facebook dan Instagram, isi Meta Pixel aidi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/139.mp3"
+    },
+    {
+      "mulai": 556.135,
+      "selesai": 561.065,
+      "teks": "Ambil nomornya di Meta Events Manager, isinya 15 atau 16 angka.",
+      "narasiDari": "[friendly] Ambil nomornya di Meta Events Manager, isinya lima belas atau enam belas angka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/140.mp3"
+    },
+    {
+      "mulai": 561.365,
+      "selesai": 565.755,
+      "teks": "Untuk iklan TikTok, isi TikTok Pixel ID dari TikTok Ads Manager.",
+      "sorot": "TikTok Pixel ID",
+      "narasiDari": "[warmly] Untuk iklan TikTok, isi TikTok Pixel aidi dari TikTok Ads Manager. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/141.mp3"
+    },
+    {
+      "mulai": 566.055,
+      "selesai": 569.785,
+      "teks": "Kalau formatnya salah, muncul tulisan merah di bawah kotaknya.",
+      "narasiDari": "[friendly] Kalau formatnya salah, muncul tulisan merah di bawah kotaknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/142.mp3"
+    },
+    {
+      "mulai": 570.085,
+      "selesai": 572.765,
+      "teks": "Tidak pasang iklan di sana? Kosongkan saja.",
+      "narasiDari": "[friendly] Tidak pasang iklan di sana? Kosongkan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/143.mp3"
+    },
+    {
+      "mulai": 573.065,
+      "selesai": 577.445,
+      "teks": "Pixel ini tidak berjalan di Katalog Pelanggan, hanya di website toko.",
+      "sorot": "Katalog Pelanggan",
+      "narasiDari": "[friendly] Pixel ini tidak berjalan di Katalog Pelanggan, hanya di website toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/144.mp3"
+    },
+    {
+      "mulai": 577.895,
+      "selesai": 581.525,
+      "teks": "Di bawahnya ada Google Analytics 4 dan Tag Manager.",
+      "narasiDari": "[cheerfully] Di bawahnya ada Google Analytics empat dan Tag Manager. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/145.mp3"
+    },
+    {
+      "mulai": 581.825,
+      "selesai": 586.125,
+      "teks": "Kalau Google Analytics sudah dipasang lewat Tag Manager, isi salah satu saja.",
+      "narasiDari": "[friendly] Kalau Google Analytics sudah dipasang lewat Tag Manager, isi salah satu saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/146.mp3"
+    },
+    {
+      "mulai": 586.425,
+      "selesai": 589.575,
+      "teks": "Kalau dua-duanya diisi, hitungannya bisa dobel.",
+      "narasiDari": "[friendly] Kalau dua-duanya diisi, hitungannya bisa dobel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/147.mp3"
+    },
+    {
+      "mulai": 589.875,
+      "selesai": 593.055,
+      "teks": "Lalu ada bagian Server-side. Ini tidak wajib.",
+      "sorot": "Server-side",
+      "narasiDari": "[friendly] Lalu ada bagian Server-side. Ini tidak wajib. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/148.mp3"
+    },
+    {
+      "mulai": 593.355,
+      "selesai": 598.285,
+      "teks": "Gunanya supaya pesanan tetap tercatat walau pixel diblokir browser pelanggan.",
+      "narasiDari": "[friendly] Gunanya supaya pesanan tetap tercatat walau pixel diblokir browser pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/149.mp3"
+    },
+    {
+      "mulai": 598.585,
+      "selesai": 603.345,
+      "teks": "Untuk memakainya, isi dulu Pixel ID-nya, lalu tempel Access Token.",
+      "sorot": "Access Token",
+      "narasiDari": "[warmly] Untuk memakainya, isi dulu Pixel aidinya, lalu tempel Access Token. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/150.mp3"
+    },
+    {
+      "mulai": 603.645,
+      "selesai": 608.465,
+      "teks": "Mau dicoba dulu? Isi kode test, simpan, lalu klik Kirim Event Uji.",
+      "sorot": "Kirim Event Uji",
+      "narasiDari": "[friendly] Mau dicoba dulu? Isi kode test, simpan, lalu klik Kirim Event Uji. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/151.mp3"
+    },
+    {
+      "mulai": 608.765,
+      "selesai": 611.575,
+      "teks": "Selesai mencoba, kosongkan lagi kode test-nya.",
+      "narasiDari": "[friendly] Selesai mencoba, kosongkan lagi kode testnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/152.mp3"
+    },
+    {
+      "mulai": 611.875,
+      "selesai": 615.495,
+      "teks": "Kalau tidak, pesanan sungguhan ikut dianggap percobaan.",
+      "narasiDari": "[friendly] Kalau tidak, pesanan sungguhan ikut dianggap percobaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/153.mp3"
+    },
+    {
+      "mulai": 615.945,
+      "selesai": 620.675,
+      "teks": "Sekarang Link Kampanye. Ini berguna walau Anda tidak pasang iklan.",
+      "sorot": "Link Kampanye",
+      "narasiDari": "[cheerfully] Sekarang Link Kampanye. Ini berguna walau Anda tidak pasang iklan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/154.mp3"
+    },
+    {
+      "mulai": 620.975,
+      "selesai": 624.605,
+      "teks": "Gunanya supaya kelihatan pengunjung datang dari link yang mana.",
+      "narasiDari": "[friendly] Gunanya supaya kelihatan pengunjung datang dari link yang mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/155.mp3"
+    },
+    {
+      "mulai": 624.905,
+      "selesai": 628.175,
+      "teks": "Contohnya, Anda mau promo lewat status WhatsApp.",
+      "narasiDari": "[friendly] Contohnya, Anda mau promo lewat status WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/156.mp3"
+    },
+    {
+      "mulai": 628.475,
+      "selesai": 630.095,
+      "teks": "Pilih kanal Status WhatsApp.",
+      "sorot": "Status WhatsApp",
+      "narasiDari": "[friendly] Pilih kanal Status WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/157.mp3"
+    },
+    {
+      "mulai": 630.395,
+      "selesai": 633.155,
+      "teks": "Di Nama kampanye, tulis promo-januari.",
+      "sorot": "Nama kampanye",
+      "narasiDari": "[friendly] Di Nama kampanye, tulis promo januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/158.mp3"
+    },
+    {
+      "mulai": 633.455,
+      "selesai": 637.265,
+      "teks": "Halaman tujuan boleh dikosongkan, berarti ke beranda toko.",
+      "sorot": "Halaman tujuan",
+      "narasiDari": "[warmly] Halaman tujuan boleh dikosongkan, berarti ke beranda toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/159.mp3"
+    },
+    {
+      "mulai": 637.565,
+      "selesai": 641.125,
+      "teks": "Klik Salin Link, lalu pasang link itu di status Anda.",
+      "sorot": "Salin Link",
+      "narasiDari": "[friendly] Klik Salin Link, lalu pasang link itu di status Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/160.mp3"
+    },
+    {
+      "mulai": 641.425,
+      "selesai": 644.815,
+      "teks": "Untuk brosur atau label paket, klik Buat QR.",
+      "sorot": "Buat QR",
+      "narasiDari": "[friendly] Untuk brosur atau label paket, klik Buat QR. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/161.mp3"
+    },
+    {
+      "mulai": 645.115,
+      "selesai": 648.925,
+      "teks": "Hasilnya bisa dilihat di menu Laporan, di Laporan Iklan.",
+      "sorot": "Laporan Iklan",
+      "narasiDari": "[friendly] Hasilnya bisa dilihat di menu Laporan, di Laporan Iklan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/162.mp3"
+    },
+    {
+      "mulai": 649.375,
+      "selesai": 651.715,
+      "teks": "Paling bawah ada Banner Privasi.",
+      "sorot": "Banner Privasi",
+      "narasiDari": "[cheerfully] Paling bawah ada Banner Privasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/163.mp3"
+    },
+    {
+      "mulai": 652.015,
+      "selesai": 655.635,
+      "teks": "Ini pemberitahuan ke pengunjung bahwa website memakai pixel.",
+      "narasiDari": "[friendly] Ini pemberitahuan ke pengunjung bahwa website memakai pixel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/164.mp3"
+    },
+    {
+      "mulai": 655.935,
+      "selesai": 659.465,
+      "teks": "Nyalakan saklarnya, dan teks bawaannya sudah tersedia.",
+      "narasiDari": "[friendly] Nyalakan saklarnya, dan teks bawaannya sudah tersedia. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/165.mp3"
+    },
+    {
+      "mulai": 659.765,
+      "selesai": 662.145,
+      "teks": "Terakhir, klik Simpan Setelan.",
+      "sorot": "Simpan Setelan",
+      "narasiDari": "[friendly] Terakhir, klik Simpan Setelan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/166.mp3"
+    },
+    {
+      "mulai": 662.445,
+      "selesai": 665.805,
+      "teks": "Tunggu sekitar 5 menit sampai pixelnya aktif di website.",
+      "narasiDari": "[friendly] Tunggu sekitar lima menit sampai pixelnya aktif di website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/167.mp3"
+    },
+    {
+      "mulai": 666.255,
+      "selesai": 670.655,
+      "teks": "Bingung mulai dari mana? Buat Link Bio dulu, paling cepat jadinya.",
+      "sorot": "Link Bio",
+      "narasiDari": "[cheerfully] Bingung mulai dari mana? Buat Link Bio dulu, paling cepat jadinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/168.mp3"
+    },
+    {
+      "mulai": 670.955,
+      "selesai": 674.915,
+      "teks": "Setelah itu, siapkan Posting Otomatis waktu Anda sedang luang.",
+      "sorot": "Posting Otomatis",
+      "narasiDari": "[friendly] Setelah itu, siapkan Posting Otomatis waktu Anda sedang luang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/169.mp3"
+    },
+    {
+      "mulai": 675.215,
+      "selesai": 678.795,
+      "teks": "Pixel Iklan menyusul kalau Anda mulai pasang iklan.",
+      "sorot": "Pixel Iklan",
+      "narasiDari": "[cheerfully] Pixel Iklan menyusul kalau Anda mulai pasang iklan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/170.mp3"
+    },
+    {
+      "mulai": 679.095,
+      "selesai": 681.965,
+      "teks": "Selamat mencoba, dan selamat bekerja!",
+      "narasiDari": "[cheerfully] Selamat mencoba, dan selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A28-link-bio-posting-pixel/171.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Link Bio: susun blok, lalu Publikasikan",
+    "Posting Otomatis: sambungkan sekali",
+    "Pixel Iklan: isi ID dari akun iklan",
+    "Link Kampanye: tahu asal pengunjung"
+  ],
+  "salam": "Selamat mencoba!",
+  "caption": {
+    "pembuka": "Tidak perlu Linktree lagi. Buat Link Bio sendiri di website toko, aktifkan Posting Otomatis, lalu pasang Pixel Iklan.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#linkbio"
+    ]
+  }
+}
