@@ -50,6 +50,9 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
 - Id `R01-<slug>`, naskah `naskah/R01-<slug>.md`. Hasil di `out/konten-reels/<id>/` pada AlbizaynPC
   (`D:\kelolify-video\out\konten-reels`): video, sampul, caption. Jangan render di komputer GUDANG.
 - Urutan: naskah disetujui, suara di-ACC, pratinjau ringan, lalu render penuh. Naskah memuat fakta yang dicek ke repo Kelolify.
+- Suara: satu kali buat untuk seluruh episode (nada menyambung, hemat batas 1.000 suara per hari), lalu jeda 0,45 dtk
+  disisipkan di tiap pergantian adegan. Kalimat yang berakhir "d.p." diakhiri "dé-pé!" dan kalimat berikutnya jadi paragraf
+  baru; tanpa itu "ditagih d.p. Sari hitung" terbaca tanpa jeda. Cocokkan hasilnya dengan `transkrip-whisper.mjs`.
 - Susunan: hook (0–3 dtk) → kerepotan Sari → balik arah → caranya di Kelolify → hasil → ajakan → outro.
 - **Bahasa gerak "meja kerja kertas":** satu panggung (meja Sari dari atas), benda kertas dari `src/komponen/analogi/`.
   Masalah: gerak cepat dan menumpuk. Solusi: gerak tenang dan rapi. Benda masuk melambat ke tempatnya, status memakai
