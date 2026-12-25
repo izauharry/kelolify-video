@@ -1,0 +1,888 @@
+{
+  "id": "A27-pembelian-stok",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 27",
+  "judul": "Belanja stok dari supplier",
+  "sorotJudul": "Belanja stok",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A27-pembelian-stok",
+  "potong": {
+    "mulai": 0,
+    "selesai": 603.52
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenapa belanja harus dicatat",
+      "mulai": 0.75
+    },
+    {
+      "nomor": 2,
+      "judul": "Barang mana yang dicatat di sini",
+      "mulai": 36.63
+    },
+    {
+      "nomor": 3,
+      "judul": "Buka Pembelian Stok",
+      "mulai": 65.34
+    },
+    {
+      "nomor": 4,
+      "judul": "Isi tanggal dan supplier",
+      "mulai": 82.0
+    },
+    {
+      "nomor": 5,
+      "judul": "Pilih barang yang dibeli",
+      "mulai": 109.67
+    },
+    {
+      "nomor": 6,
+      "judul": "Isi ongkir dari supplier",
+      "mulai": 155.18
+    },
+    {
+      "nomor": 7,
+      "judul": "Perbarui HPP atau tidak",
+      "mulai": 177.35
+    },
+    {
+      "nomor": 8,
+      "judul": "Pilih uangnya dari mana",
+      "mulai": 209.5
+    },
+    {
+      "nomor": 9,
+      "judul": "Tambah catatan dan bukti",
+      "mulai": 259.97
+    },
+    {
+      "nomor": 10,
+      "judul": "Cek hasilnya",
+      "mulai": 281.51
+    },
+    {
+      "nomor": 11,
+      "judul": "Tempel label barang baru",
+      "mulai": 318.27
+    },
+    {
+      "nomor": 12,
+      "judul": "Barang kurang? Edit saja",
+      "mulai": 348.01
+    },
+    {
+      "nomor": 13,
+      "judul": "Cara cepat dari halaman Stok",
+      "mulai": 402.25
+    },
+    {
+      "nomor": 14,
+      "judul": "Tidak jadi beli? Batalkan",
+      "mulai": 436.4
+    },
+    {
+      "nomor": 15,
+      "judul": "Belanja banyak lewat Excel",
+      "mulai": 482.38
+    },
+    {
+      "nomor": 16,
+      "judul": "Lihat laporan belanja",
+      "mulai": 526.92
+    },
+    {
+      "nomor": 17,
+      "judul": "Belanja stok bukan rugi",
+      "mulai": 554.32
+    },
+    {
+      "nomor": 18,
+      "judul": "Kebiasaan yang bikin rapi",
+      "mulai": 575.38
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.8,
+      "selesai": 5.34,
+      "teks": "Halo! Barang baru datang dari supplier, sudah dicatat belum?"
+    },
+    {
+      "mulai": 5.69,
+      "selesai": 10.92,
+      "teks": "Kalau cuma stoknya yang ditambah, uang belanjanya tidak ikut tercatat."
+    },
+    {
+      "mulai": 11.27,
+      "selesai": 15.87,
+      "teks": "Akibatnya, saldo di catatan beda dengan uang yang sebenarnya."
+    },
+    {
+      "mulai": 16.22,
+      "selesai": 20.48,
+      "teks": "Pakai Pembelian Stok, sekali catat, semuanya ikut beres.",
+      "sorot": "Pembelian Stok"
+    },
+    {
+      "mulai": 20.83,
+      "selesai": 25.79,
+      "teks": "Stok bertambah, uang keluar tercatat, dan modal barang diperbarui."
+    },
+    {
+      "mulai": 26.14,
+      "selesai": 31.36,
+      "teks": "Contohnya Khimar Medina. Stoknya tinggal Mocca 2, Navy 1, dan Black 6."
+    },
+    {
+      "mulai": 31.71,
+      "selesai": 35.98,
+      "teks": "Anda belanja lagi 10 Mocca dan 10 Navy dari Naura Daily."
+    },
+    {
+      "mulai": 36.68,
+      "selesai": 39.9,
+      "teks": "Menu ini khusus untuk barang ready stock."
+    },
+    {
+      "mulai": 40.25,
+      "selesai": 43.27,
+      "teks": "Barang PreOrder tidak dicatat di sini.",
+      "sorot": "PreOrder"
+    },
+    {
+      "mulai": 43.62,
+      "selesai": 49.06,
+      "teks": "Uang untuk supplier PO dicatat di Biaya Produksi, ada episodenya sendiri.",
+      "sorot": "Biaya Produksi"
+    },
+    {
+      "mulai": 49.41,
+      "selesai": 54.36,
+      "teks": "Barangnya belum pernah dijual? Buat dulu produknya, stoknya isi 0."
+    },
+    {
+      "mulai": 54.71,
+      "selesai": 60.28,
+      "teks": "Setelah itu baru catat belanjanya, supaya stoknya tidak terhitung dua kali."
+    },
+    {
+      "mulai": 60.63,
+      "selesai": 64.69,
+      "teks": "Catat waktu barangnya sudah datang dan sudah dibayar."
+    },
+    {
+      "mulai": 65.39,
+      "selesai": 68.89,
+      "teks": "Klik Akun di bawah, lalu klik Pembelian Stok.",
+      "sorot": "Pembelian Stok"
+    },
+    {
+      "mulai": 69.24,
+      "selesai": 73.57,
+      "teks": "Di atas ada Total Belanja, Total Pcs, dan jumlah Tagihan.",
+      "sorot": "Total Belanja"
+    },
+    {
+      "mulai": 73.92,
+      "selesai": 78.94,
+      "teks": "Mau lihat bulan tertentu? Pilih Bulan Ini, Bulan Lalu, atau Kustom."
+    },
+    {
+      "mulai": 79.29,
+      "selesai": 81.35,
+      "teks": "Sekarang klik Beli Stok.",
+      "sorot": "Beli Stok"
+    },
+    {
+      "mulai": 82.05,
+      "selesai": 85.21,
+      "teks": "Tanggal Pembelian sudah terisi hari ini.",
+      "sorot": "Tanggal Pembelian"
+    },
+    {
+      "mulai": 85.56,
+      "selesai": 89.27,
+      "teks": "Kalau belanjanya kemarin, ganti dulu tanggalnya."
+    },
+    {
+      "mulai": 89.62,
+      "selesai": 92.16,
+      "teks": "Di Supplier, pilih Naura Daily.",
+      "sorot": "Supplier"
+    },
+    {
+      "mulai": 92.51,
+      "selesai": 95.66,
+      "teks": "Nama supplier diambil dari Daftar Merek.",
+      "sorot": "Daftar Merek"
+    },
+    {
+      "mulai": 96.01,
+      "selesai": 99.79,
+      "teks": "Kalau belum ada, tambahkan dulu mereknya di sana."
+    },
+    {
+      "mulai": 100.14,
+      "selesai": 104.47,
+      "teks": "Belanja di pasar atau grosir? Boleh pilih Tanpa Supplier.",
+      "sorot": "Tanpa Supplier"
+    },
+    {
+      "mulai": 104.82,
+      "selesai": 109.02,
+      "teks": "Sumber Dana kita isi nanti, setelah totalnya kelihatan.",
+      "sorot": "Sumber Dana"
+    },
+    {
+      "mulai": 109.72,
+      "selesai": 113.84,
+      "teks": "Turun ke Produk yang Dibeli, lalu ketik Khimar Medina.",
+      "sorot": "Produk yang Dibeli"
+    },
+    {
+      "mulai": 114.19,
+      "selesai": 117.35,
+      "teks": "Bisa juga dicari dari SKU atau mereknya."
+    },
+    {
+      "mulai": 117.7,
+      "selesai": 122.65,
+      "teks": "Yang muncul hanya barang ready stock, lengkap dengan sisa stoknya."
+    },
+    {
+      "mulai": 123.0,
+      "selesai": 126.44,
+      "teks": "Klik Mocca. Barangnya langsung masuk daftar."
+    },
+    {
+      "mulai": 126.79,
+      "selesai": 128.39,
+      "teks": "Isi jumlahnya 10."
+    },
+    {
+      "mulai": 128.74,
+      "selesai": 133.41,
+      "teks": "Harga beli terisi sendiri dari modal terakhir, yaitu Rp50.000."
+    },
+    {
+      "mulai": 133.76,
+      "selesai": 137.61,
+      "teks": "Sekarang supplier naik harga, jadi ganti Rp52.000."
+    },
+    {
+      "mulai": 137.96,
+      "selesai": 141.12,
+      "teks": "Ini harga per pcs, bukan harga semuanya."
+    },
+    {
+      "mulai": 141.47,
+      "selesai": 144.63,
+      "teks": "Cari Khimar Medina lagi, lalu klik Navy."
+    },
+    {
+      "mulai": 144.98,
+      "selesai": 147.79,
+      "teks": "Isi 10 juga, dengan harga Rp52.000."
+    },
+    {
+      "mulai": 148.14,
+      "selesai": 150.61,
+      "teks": "Subtotal tiap warna Rp520.000.",
+      "sorot": "Subtotal"
+    },
+    {
+      "mulai": 150.96,
+      "selesai": 154.53,
+      "teks": "Salah pilih barang? Klik gambar tempat sampah."
+    },
+    {
+      "mulai": 155.23,
+      "selesai": 159.63,
+      "teks": "Ada ongkir dari supplier ke toko? Isi di Ongkir Pembelian.",
+      "sorot": "Ongkir Pembelian"
+    },
+    {
+      "mulai": 159.98,
+      "selesai": 161.69,
+      "teks": "Contohnya Rp60.000."
+    },
+    {
+      "mulai": 162.04,
+      "selesai": 166.17,
+      "teks": "Total Belanja di bawah jadi Rp1.100.000, untuk 20 pcs.",
+      "sorot": "Total Belanja"
+    },
+    {
+      "mulai": 166.52,
+      "selesai": 170.99,
+      "teks": "Ongkir ini masuk Laba Rugi dengan nama Ongkir Barang Masuk.",
+      "sorot": "Ongkir Barang Masuk"
+    },
+    {
+      "mulai": 171.34,
+      "selesai": 176.7,
+      "teks": "Jadi jangan dicatat lagi di Biaya Operasional, nanti terhitung dua kali.",
+      "sorot": "Biaya Operasional"
+    },
+    {
+      "mulai": 177.4,
+      "selesai": 180.84,
+      "teks": "Naik lagi ke atas. Ada centang Perbarui HPP.",
+      "sorot": "Perbarui HPP"
+    },
+    {
+      "mulai": 181.19,
+      "selesai": 185.24,
+      "teks": "HPP itu modal per pcs, dipakai untuk menghitung laba."
+    },
+    {
+      "mulai": 185.59,
+      "selesai": 189.58,
+      "teks": "Kalau dicentang, modal Mocca dan Navy jadi Rp52.000."
+    },
+    {
+      "mulai": 189.93,
+      "selesai": 194.53,
+      "teks": "Stok lama yang modalnya Rp50.000 juga ikut dihitung Rp52.000."
+    },
+    {
+      "mulai": 194.88,
+      "selesai": 199.28,
+      "teks": "Harga supplier memang sudah naik? Biarkan tetap dicentang."
+    },
+    {
+      "mulai": 199.63,
+      "selesai": 204.31,
+      "teks": "Kalau cuma dapat harga promo sekali ini, hilangkan centangnya."
+    },
+    {
+      "mulai": 204.66,
+      "selesai": 208.85,
+      "teks": "Kali ini harganya memang naik, jadi biarkan tercentang."
+    },
+    {
+      "mulai": 209.55,
+      "selesai": 214.23,
+      "teks": "Sekarang Sumber Dana, yaitu uang belanjanya diambil dari mana.",
+      "sorot": "Sumber Dana"
+    },
+    {
+      "mulai": 214.58,
+      "selesai": 219.46,
+      "teks": "Bayar dari satu tempat? Pilih Tunai / Kas Toko, atau rekeningnya.",
+      "sorot": "Tunai / Kas Toko"
+    },
+    {
+      "mulai": 219.81,
+      "selesai": 224.76,
+      "teks": "Kalau saldonya tidak cukup, muncul peringatan saldonya jadi minus."
+    },
+    {
+      "mulai": 225.11,
+      "selesai": 229.86,
+      "teks": "Belanja ini dibayar dua kali: sebagian tunai, sisanya transfer."
+    },
+    {
+      "mulai": 230.21,
+      "selesai": 233.16,
+      "teks": "Klik Bayar dari beberapa sumber dana.",
+      "sorot": "Bayar dari beberapa sumber dana"
+    },
+    {
+      "mulai": 233.51,
+      "selesai": 237.84,
+      "teks": "Di sumber pertama, pilih Tunai / Kas Toko, isi Rp500.000.",
+      "sorot": "Tunai / Kas Toko"
+    },
+    {
+      "mulai": 238.19,
+      "selesai": 241.63,
+      "teks": "Di bawahnya tertulis masih kurang Rp600.000."
+    },
+    {
+      "mulai": 241.98,
+      "selesai": 245.62,
+      "teks": "Di sumber kedua, pilih BCA, lalu klik Isi sisa.",
+      "sorot": "Isi sisa"
+    },
+    {
+      "mulai": 245.97,
+      "selesai": 250.57,
+      "teks": "Nominalnya terisi Rp600.000, dan tulisannya berubah jadi Pas.",
+      "sorot": "Pas"
+    },
+    {
+      "mulai": 250.92,
+      "selesai": 254.77,
+      "teks": "Kalau belum pas, pembeliannya belum bisa disimpan."
+    },
+    {
+      "mulai": 255.12,
+      "selesai": 259.32,
+      "teks": "Kurang? Klik Tambah sumber dana, paling banyak sepuluh.",
+      "sorot": "Tambah sumber dana"
+    },
+    {
+      "mulai": 260.02,
+      "selesai": 263.59,
+      "teks": "Di Catatan, tulis nomor tagihan dari supplier.",
+      "sorot": "Catatan"
+    },
+    {
+      "mulai": 263.94,
+      "selesai": 267.99,
+      "teks": "Nanti gampang dicari kalau ada yang perlu ditanyakan."
+    },
+    {
+      "mulai": 268.34,
+      "selesai": 271.09,
+      "teks": "Di Bukti Belanja, klik Pilih File.",
+      "sorot": "Bukti Belanja"
+    },
+    {
+      "mulai": 271.44,
+      "selesai": 275.7,
+      "teks": "Pilih foto struk atau bukti transfernya. Boleh juga PDF."
+    },
+    {
+      "mulai": 276.05,
+      "selesai": 280.86,
+      "teks": "Cek sekali lagi jumlah dan harganya, lalu klik Simpan Pembelian.",
+      "sorot": "Simpan Pembelian"
+    },
+    {
+      "mulai": 281.56,
+      "selesai": 285.62,
+      "teks": "Pembeliannya tersimpan. Ini halaman Detail Pembelian.",
+      "sorot": "Detail Pembelian"
+    },
+    {
+      "mulai": 285.97,
+      "selesai": 289.89,
+      "teks": "Nilai Barang Rp1.040.000, ditambah Ongkir Rp60.000.",
+      "sorot": "Nilai Barang"
+    },
+    {
+      "mulai": 290.24,
+      "selesai": 294.15,
+      "teks": "Uangnya tercatat Tunai Rp500.000 dan BCA Rp600.000."
+    },
+    {
+      "mulai": 294.5,
+      "selesai": 297.87,
+      "teks": "Sekarang cek stoknya. Buka Akun, lalu Stok.",
+      "sorot": "Stok"
+    },
+    {
+      "mulai": 298.22,
+      "selesai": 301.79,
+      "teks": "Mocca dari 2 jadi 12, dan Navy dari 1 jadi 11."
+    },
+    {
+      "mulai": 302.14,
+      "selesai": 304.33,
+      "teks": "Klik Kartu di baris Mocca.",
+      "sorot": "Kartu"
+    },
+    {
+      "mulai": 304.68,
+      "selesai": 309.02,
+      "teks": "Ada tulisan Pembelian, plus 10, beserta nama suppliernya.",
+      "sorot": "Pembelian"
+    },
+    {
+      "mulai": 309.37,
+      "selesai": 313.97,
+      "teks": "Di Saldo Bank / Kas, uang tunai dan BCA juga sudah berkurang.",
+      "sorot": "Saldo Bank / Kas"
+    },
+    {
+      "mulai": 314.32,
+      "selesai": 317.62,
+      "teks": "Jadi tidak perlu mencatat Kas Keluar lagi.",
+      "sorot": "Kas Keluar"
+    },
+    {
+      "mulai": 318.32,
+      "selesai": 322.72,
+      "teks": "Barang baru belum punya label? Buka lagi Detail Pembelian.",
+      "sorot": "Detail Pembelian"
+    },
+    {
+      "mulai": 323.07,
+      "selesai": 324.78,
+      "teks": "Klik Cetak Barcode.",
+      "sorot": "Cetak Barcode"
+    },
+    {
+      "mulai": 325.13,
+      "selesai": 329.87,
+      "teks": "Jumlah labelnya sudah sama dengan barang yang dibeli: 20 label."
+    },
+    {
+      "mulai": 330.22,
+      "selesai": 334.62,
+      "teks": "Ada barang yang sudah berlabel? Kurangi jumlahnya di sini."
+    },
+    {
+      "mulai": 334.97,
+      "selesai": 338.68,
+      "teks": "Pilih template kertas, lalu klik Cetak 20 Label.",
+      "sorot": "Cetak 20 Label"
+    },
+    {
+      "mulai": 339.03,
+      "selesai": 342.88,
+      "teks": "Mau simpan rincian belanjanya? Klik Cetak Tagihan.",
+      "sorot": "Cetak Tagihan"
+    },
+    {
+      "mulai": 343.23,
+      "selesai": 347.36,
+      "teks": "Untuk membuka foto struknya, klik Lihat Bukti Belanja.",
+      "sorot": "Lihat Bukti Belanja"
+    },
+    {
+      "mulai": 348.06,
+      "selesai": 351.7,
+      "teks": "Setelah dihitung lagi, Navy yang datang cuma 8."
+    },
+    {
+      "mulai": 352.05,
+      "selesai": 356.72,
+      "teks": "Supplier mengembalikan uang untuk 2 pcs lewat transfer ke BCA."
+    },
+    {
+      "mulai": 357.07,
+      "selesai": 362.09,
+      "teks": "Jangan kurangi stoknya dari halaman Stok, uangnya jadi tidak cocok."
+    },
+    {
+      "mulai": 362.44,
+      "selesai": 366.36,
+      "teks": "Klik Edit Pembelian, lalu ubah Navy dari 10 jadi 8.",
+      "sorot": "Edit Pembelian"
+    },
+    {
+      "mulai": 366.71,
+      "selesai": 370.77,
+      "teks": "Lihat Ringkasan Perubahan. Stok Navy berkurang 2 pcs.",
+      "sorot": "Ringkasan Perubahan"
+    },
+    {
+      "mulai": 371.12,
+      "selesai": 375.1,
+      "teks": "Total belanja turun dari Rp1.100.000 jadi Rp996.000."
+    },
+    {
+      "mulai": 375.45,
+      "selesai": 378.89,
+      "teks": "Sumber dananya sekarang kelebihan Rp104.000."
+    },
+    {
+      "mulai": 379.24,
+      "selesai": 383.29,
+      "teks": "Uangnya kembali ke BCA, jadi ubah BCA jadi Rp496.000."
+    },
+    {
+      "mulai": 383.64,
+      "selesai": 386.73,
+      "teks": "Kalau sudah pas, klik Simpan Perubahan.",
+      "sorot": "Simpan Perubahan"
+    },
+    {
+      "mulai": 387.08,
+      "selesai": 391.69,
+      "teks": "Stok Navy sekarang 9, dan saldo BCA bertambah lagi Rp104.000."
+    },
+    {
+      "mulai": 392.04,
+      "selesai": 396.78,
+      "teks": "Salah harga, ongkir, atau supplier? Dibetulkan lewat Edit juga.",
+      "sorot": "Edit"
+    },
+    {
+      "mulai": 397.13,
+      "selesai": 401.6,
+      "teks": "Jumlahnya cuma bisa dikurangi sebanyak stok yang masih ada."
+    },
+    {
+      "mulai": 402.3,
+      "selesai": 406.43,
+      "teks": "Ada cara yang lebih cepat, langsung dari halaman Stok.",
+      "sorot": "Stok"
+    },
+    {
+      "mulai": 406.78,
+      "selesai": 410.69,
+      "teks": "Black tinggal 6. Klik gambar keranjang di barisnya."
+    },
+    {
+      "mulai": 411.04,
+      "selesai": 415.1,
+      "teks": "Form pembelian terbuka, dan Black sudah masuk daftar."
+    },
+    {
+      "mulai": 415.45,
+      "selesai": 419.71,
+      "teks": "Isi jumlahnya 5. Supplier lagi promo, harganya Rp45.000."
+    },
+    {
+      "mulai": 420.06,
+      "selesai": 423.91,
+      "teks": "Karena cuma promo, hilangkan centang Perbarui HPP.",
+      "sorot": "Perbarui HPP"
+    },
+    {
+      "mulai": 424.26,
+      "selesai": 427.76,
+      "teks": "Modal Black tetap Rp50.000, tidak ikut turun."
+    },
+    {
+      "mulai": 428.11,
+      "selesai": 432.03,
+      "teks": "Pilih Tunai / Kas Toko, lalu klik Simpan Pembelian.",
+      "sorot": "Simpan Pembelian"
+    },
+    {
+      "mulai": 432.38,
+      "selesai": 435.75,
+      "teks": "Totalnya Rp225.000, dan stok Black jadi 11."
+    },
+    {
+      "mulai": 436.45,
+      "selesai": 441.12,
+      "teks": "Black-nya cacat semua, dan supplier mau mengembalikan uangnya."
+    },
+    {
+      "mulai": 441.47,
+      "selesai": 446.29,
+      "teks": "Buka pembeliannya, turun ke bawah, lalu klik Batalkan Pembelian.",
+      "sorot": "Batalkan Pembelian"
+    },
+    {
+      "mulai": 446.64,
+      "selesai": 450.35,
+      "teks": "Baca dulu keterangannya, lalu klik Ya, Batalkan.",
+      "sorot": "Ya, Batalkan"
+    },
+    {
+      "mulai": 450.7,
+      "selesai": 455.44,
+      "teks": "Stok Black kembali jadi 6, dan uang tunainya kembali Rp225.000."
+    },
+    {
+      "mulai": 455.79,
+      "selesai": 460.05,
+      "teks": "Catatannya tetap ada di daftar, dengan label Dibatalkan.",
+      "sorot": "Dibatalkan"
+    },
+    {
+      "mulai": 460.4,
+      "selesai": 463.84,
+      "teks": "Total Belanja juga tidak menghitungnya lagi.",
+      "sorot": "Total Belanja"
+    },
+    {
+      "mulai": 464.19,
+      "selesai": 469.21,
+      "teks": "Kalau stoknya tidak cukup karena sudah laku, pembatalannya ditolak."
+    },
+    {
+      "mulai": 469.56,
+      "selesai": 472.37,
+      "teks": "Yang tidak ikut kembali adalah HPP.",
+      "sorot": "HPP"
+    },
+    {
+      "mulai": 472.72,
+      "selesai": 477.26,
+      "teks": "Kalau tadi HPP-nya diperbarui, betulkan lagi di Edit Produk.",
+      "sorot": "Edit Produk"
+    },
+    {
+      "mulai": 477.61,
+      "selesai": 481.73,
+      "teks": "Cuma sebagian barang yang cacat? Pakai Retur Produksi.",
+      "sorot": "Retur Produksi"
+    },
+    {
+      "mulai": 482.43,
+      "selesai": 486.35,
+      "teks": "Belanja puluhan barang sekaligus? Bisa lewat Excel."
+    },
+    {
+      "mulai": 486.7,
+      "selesai": 489.65,
+      "teks": "Buka Akun, lalu Import & Export Data.",
+      "sorot": "Import & Export Data"
+    },
+    {
+      "mulai": 490.0,
+      "selesai": 493.16,
+      "teks": "Cari Pembelian Stok, lalu klik Template.",
+      "sorot": "Template"
+    },
+    {
+      "mulai": 493.51,
+      "selesai": 497.91,
+      "teks": "Isi SKU, jumlah, harga beli, supplier, dan sumber dananya."
+    },
+    {
+      "mulai": 498.26,
+      "selesai": 503.01,
+      "teks": "Sumber dana ditulis Tunai, atau nama rekeningnya, misalnya BCA."
+    },
+    {
+      "mulai": 503.36,
+      "selesai": 506.31,
+      "teks": "Kolom Update HPP diisi Ya atau Tidak.",
+      "sorot": "Update HPP"
+    },
+    {
+      "mulai": 506.66,
+      "selesai": 510.37,
+      "teks": "Simpan, lalu klik Pilih File Excel untuk Import.",
+      "sorot": "Pilih File Excel untuk Import"
+    },
+    {
+      "mulai": 510.72,
+      "selesai": 514.98,
+      "teks": "Hasil pemeriksaannya muncul dulu, stoknya belum berubah."
+    },
+    {
+      "mulai": 515.33,
+      "selesai": 518.49,
+      "teks": "Kalau sudah benar, klik Import Sekarang.",
+      "sorot": "Import Sekarang"
+    },
+    {
+      "mulai": 518.84,
+      "selesai": 521.38,
+      "teks": "Satu baris jadi satu pembelian."
+    },
+    {
+      "mulai": 521.73,
+      "selesai": 526.27,
+      "teks": "Jangan impor file yang sama dua kali, belanjanya jadi dobel."
+    },
+    {
+      "mulai": 526.97,
+      "selesai": 530.88,
+      "teks": "Sebulan ini belanja ke supplier mana paling banyak?"
+    },
+    {
+      "mulai": 531.23,
+      "selesai": 535.63,
+      "teks": "Buka Akun, lalu Laporan, dan pilih Laporan Pembelian Stok.",
+      "sorot": "Laporan Pembelian Stok"
+    },
+    {
+      "mulai": 535.98,
+      "selesai": 540.8,
+      "teks": "Nilai Barang Rp936.000 untuk 18 pcs. Ongkir tidak ikut dihitung.",
+      "sorot": "Nilai Barang"
+    },
+    {
+      "mulai": 541.15,
+      "selesai": 545.41,
+      "teks": "Per Supplier menunjukkan total belanja ke tiap supplier.",
+      "sorot": "Per Supplier"
+    },
+    {
+      "mulai": 545.76,
+      "selesai": 549.88,
+      "teks": "Per Sumber Dana menunjukkan uangnya diambil dari mana.",
+      "sorot": "Per Sumber Dana"
+    },
+    {
+      "mulai": 550.23,
+      "selesai": 553.67,
+      "teks": "Perlu dikirim atau dicetak? Klik Export PDF.",
+      "sorot": "Export PDF"
+    },
+    {
+      "mulai": 554.37,
+      "selesai": 557.94,
+      "teks": "Belanja Rp996.000, apa labanya langsung turun?"
+    },
+    {
+      "mulai": 558.29,
+      "selesai": 561.79,
+      "teks": "Tidak. Uangnya berubah jadi barang di gudang."
+    },
+    {
+      "mulai": 562.14,
+      "selesai": 565.65,
+      "teks": "Modalnya baru dihitung waktu barang itu laku."
+    },
+    {
+      "mulai": 566.0,
+      "selesai": 570.26,
+      "teks": "Yang langsung masuk Laba Rugi hanya ongkirnya, Rp60.000.",
+      "sorot": "Laba Rugi"
+    },
+    {
+      "mulai": 570.61,
+      "selesai": 574.73,
+      "teks": "Jadi jangan catat belanja barang di Biaya Operasional.",
+      "sorot": "Biaya Operasional"
+    },
+    {
+      "mulai": 575.43,
+      "selesai": 579.49,
+      "teks": "Mau karyawan yang mencatat? Beri izin Pembelian stok.",
+      "sorot": "Pembelian stok"
+    },
+    {
+      "mulai": 579.84,
+      "selesai": 583.89,
+      "teks": "Tempatnya di Manajemen Admin, bagian Perizinan Admin.",
+      "sorot": "Perizinan Admin"
+    },
+    {
+      "mulai": 584.24,
+      "selesai": 587.95,
+      "teks": "Hitung barangnya dulu, baru simpan pembeliannya."
+    },
+    {
+      "mulai": 588.3,
+      "selesai": 592.5,
+      "teks": "Selalu lampirkan foto struk, supaya gampang dicek lagi."
+    },
+    {
+      "mulai": 592.85,
+      "selesai": 596.56,
+      "teks": "Catat di hari barangnya datang, jangan ditumpuk."
+    },
+    {
+      "mulai": 596.91,
+      "selesai": 600.27,
+      "teks": "Coba mulai dari satu belanja terakhir Anda."
+    },
+    {
+      "mulai": 600.62,
+      "selesai": 602.22,
+      "teks": "Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Barang baru datang? Klik Beli Stok",
+    "Harga promo? Hilangkan centang Perbarui HPP",
+    "Bayar campur? Bagi sumber dananya sampai Pas",
+    "Jumlahnya keliru? Klik Edit Pembelian",
+    "Tidak jadi beli? Klik Batalkan Pembelian"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Barang datang dari supplier, stok ditambah, tapi uangnya lupa dicatat? Ini cara mencatat belanja stok supaya barang, modal, dan uangnya cocok.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
