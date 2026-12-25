@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A30-urus-supplier",
   "potong": {
     "mulai": 0,
-    "selesai": 862.62
+    "selesai": 860.7
   },
   "langkah": [
     {
@@ -111,12 +111,12 @@
     {
       "nomor": 20,
       "judul": "Lengkap, tapi Belum Lunas?",
-      "mulai": 817.85
+      "mulai": 815.93
     },
     {
       "nomor": 21,
       "judul": "Urutan cek dari Closed PO",
-      "mulai": 836.88
+      "mulai": 834.96
     }
   ],
   "kalimat": [
@@ -1045,86 +1045,86 @@
     },
     {
       "mulai": 792.77,
-      "selesai": 798.09,
-      "teks": "Tertulis Hitam L dari 0 jadi 5 pcs. Tanggal dan nama adminnya juga ada."
+      "selesai": 796.95,
+      "teks": "Tertulis Hitam L dari 0 jadi 5 pcs, plus nama adminnya."
     },
     {
-      "mulai": 798.39,
-      "selesai": 803.35,
-      "teks": "Lalu yang 2 pcs tadi masuk ke mana? Buka Riwayat di kartu Sisa PO.",
+      "mulai": 797.25,
+      "selesai": 801.43,
+      "teks": "Yang 2 pcs tadi ke mana? Buka Riwayat di kartu Sisa PO.",
       "sorot": "Sisa PO"
     },
     {
-      "mulai": 803.65,
-      "selesai": 807.4,
+      "mulai": 801.73,
+      "selesai": 805.48,
       "teks": "Jumlah yang masuk dan tujuannya tertulis di situ."
     },
     {
-      "mulai": 807.7,
-      "selesai": 812.74,
+      "mulai": 805.78,
+      "selesai": 810.82,
       "teks": "Bisa juga dicek dari halaman Stok. Cari barangnya, lalu klik Kartu.",
       "sorot": "Stok"
     },
     {
-      "mulai": 813.04,
-      "selesai": 817.5,
+      "mulai": 811.12,
+      "selesai": 815.58,
       "teks": "Tulisan Masuk dari Sisa PO artinya stok itu datang dari PO.",
       "sorot": "Masuk dari Sisa PO"
     },
     {
-      "mulai": 818.2,
-      "selesai": 822.52,
+      "mulai": 816.28,
+      "selesai": 820.6,
       "teks": "Semua barang sudah datang? Produknya ada di bagian Ready.",
       "sorot": "Ready"
     },
     {
-      "mulai": 822.82,
-      "selesai": 826.93,
+      "mulai": 820.9,
+      "selesai": 825.01,
       "teks": "Sebelum ditinggal, klik Belum Lunas di atas daftarnya.",
       "sorot": "Belum Lunas"
     },
     {
-      "mulai": 827.23,
-      "selesai": 831.27,
+      "mulai": 825.31,
+      "selesai": 829.35,
       "teks": "Yang muncul berarti masih ada kekurangan ke supplier."
     },
     {
-      "mulai": 831.57,
-      "selesai": 836.53,
+      "mulai": 829.65,
+      "selesai": 834.61,
       "teks": "Cocokkan jumlah barangnya dulu, baru bayar dan catat di Pelunasan.",
       "sorot": "Pelunasan"
     },
     {
-      "mulai": 837.23,
-      "selesai": 841.84,
+      "mulai": 835.31,
+      "selesai": 839.92,
       "teks": "Jadi tiap pagi, mulai dari Closed PO. Ada yang belum disetor?",
       "sorot": "Closed PO"
     },
     {
-      "mulai": 842.14,
-      "selesai": 847.18,
+      "mulai": 840.22,
+      "selesai": 845.26,
       "teks": "Lanjut ke Pusat Tindakan. Ada yang telat atau baru datang sebagian?",
       "sorot": "Pusat Tindakan"
     },
     {
-      "mulai": 847.48,
-      "selesai": 850.8,
+      "mulai": 845.56,
+      "selesai": 848.88,
       "teks": "Habis setor, submit. Habis transfer, catat."
     },
     {
-      "mulai": 851.1,
-      "selesai": 855.21,
+      "mulai": 849.18,
+      "selesai": 853.29,
       "teks": "Paket datang, tandai ready, lalu tempel label Barcode.",
       "sorot": "Barcode"
     },
     {
-      "mulai": 855.51,
-      "selesai": 860.12,
+      "mulai": 853.59,
+      "selesai": 858.2,
       "teks": "Coba buka Closed PO Anda sekarang, masih ada yang tertinggal?"
     },
     {
-      "mulai": 860.42,
-      "selesai": 862.02,
+      "mulai": 858.5,
+      "selesai": 860.1,
       "teks": "Selamat bekerja!"
     }
   ],
