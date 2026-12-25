@@ -1,0 +1,710 @@
+{
+  "id": "A30-urus-supplier",
+  "status": "menunggu persetujuan",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton admin yang mengurus supplier (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 30",
+  "judul": "Patokan admin urus supplier",
+  "sorotJudul": "urus supplier",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A30-urus-supplier",
+  "potong": {
+    "mulai": 0,
+    "selesai": 503.9
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Belum disetor, belum datang?",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Pegang Merek Anda dulu",
+      "mulai": 40.19
+    },
+    {
+      "nomor": 3,
+      "judul": "Belum disetor ada di Closed PO",
+      "mulai": 79.38
+    },
+    {
+      "nomor": 4,
+      "judul": "Kirim pesanan dari Closed PO",
+      "mulai": 104.1
+    },
+    {
+      "nomor": 5,
+      "judul": "Sudah setor? Submit ke Produksi",
+      "mulai": 127.4
+    },
+    {
+      "nomor": 6,
+      "judul": "Cek PO Menunggu Produksi",
+      "mulai": 165.27
+    },
+    {
+      "nomor": 7,
+      "judul": "Belum ready ada di Produksi",
+      "mulai": 208.63
+    },
+    {
+      "nomor": 8,
+      "judul": "Catat DP 1 ke supplier",
+      "mulai": 247.5
+    },
+    {
+      "nomor": 9,
+      "judul": "Lihat riwayat DP dan Pelunasan",
+      "mulai": 278.25
+    },
+    {
+      "nomor": 10,
+      "judul": "Datang sebagian? Tandai Ready",
+      "mulai": 319.03
+    },
+    {
+      "nomor": 11,
+      "judul": "Cari sisa di Ready Sebagian",
+      "mulai": 353.7
+    },
+    {
+      "nomor": 12,
+      "judul": "PO Lewat Estimasi Ready",
+      "mulai": 395.84
+    },
+    {
+      "nomor": 13,
+      "judul": "Cek tanggal datang di Riwayat",
+      "mulai": 438.11
+    },
+    {
+      "nomor": 14,
+      "judul": "Lengkap, tapi Belum Lunas?",
+      "mulai": 461.54
+    },
+    {
+      "nomor": 15,
+      "judul": "Urutan cek dari Closed PO",
+      "mulai": 480.57
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.36,
+      "teks": "Halo! Anda yang pegang urusan supplier di toko?"
+    },
+    {
+      "mulai": 4.66,
+      "selesai": 10.34,
+      "teks": "Tiap hari pasti ditanya: PO ini sudah dipesan belum? Barangnya kapan datang?"
+    },
+    {
+      "mulai": 10.64,
+      "selesai": 15.03,
+      "teks": "Jawabannya bisa dilihat di Kelolify, asal tahu patokannya."
+    },
+    {
+      "mulai": 15.33,
+      "selesai": 18.87,
+      "teks": "Belum disetor ke supplier? Lihat di Closed PO.",
+      "sorot": "Closed PO"
+    },
+    {
+      "mulai": 19.17,
+      "selesai": 23.78,
+      "teks": "Setor di sini artinya mengirim daftar pesanannya ke supplier."
+    },
+    {
+      "mulai": 24.08,
+      "selesai": 26.69,
+      "teks": "Sudah disetor? Lihat di Produksi.",
+      "sorot": "Produksi"
+    },
+    {
+      "mulai": 26.99,
+      "selesai": 30.88,
+      "teks": "Barangnya baru datang sebagian? Ada di Belum Ready.",
+      "sorot": "Belum Ready"
+    },
+    {
+      "mulai": 31.18,
+      "selesai": 35.36,
+      "teks": "Kalau ada yang telat atau terlewat, cek Pusat Tindakan.",
+      "sorot": "Pusat Tindakan"
+    },
+    {
+      "mulai": 35.66,
+      "selesai": 39.84,
+      "teks": "Kita coba satu per satu pakai contoh merek Aluna Daily."
+    },
+    {
+      "mulai": 40.54,
+      "selesai": 44.43,
+      "teks": "Di toko, biasanya satu supplier membuat satu merek."
+    },
+    {
+      "mulai": 44.73,
+      "selesai": 48.48,
+      "teks": "Jadi tentukan dulu siapa yang mengurus merek itu."
+    },
+    {
+      "mulai": 48.78,
+      "selesai": 52.24,
+      "teks": "Buka Akun, klik Merek, lalu klik Aluna Daily.",
+      "sorot": "Merek"
+    },
+    {
+      "mulai": 52.54,
+      "selesai": 56.5,
+      "teks": "Di Admin Handler, pilih nama Anda, lalu klik Simpan.",
+      "sorot": "Admin Handler"
+    },
+    {
+      "mulai": 56.8,
+      "selesai": 60.76,
+      "teks": "Admin Handler artinya admin yang mengurus merek itu."
+    },
+    {
+      "mulai": 61.06,
+      "selesai": 66.81,
+      "teks": "Kalau mereknya sudah dipegang admin lain, minta Super Admin yang memindahkan."
+    },
+    {
+      "mulai": 67.11,
+      "selesai": 70.65,
+      "teks": "Sekarang buka PreOrder, lalu pilih Merek Saya.",
+      "sorot": "Merek Saya"
+    },
+    {
+      "mulai": 70.95,
+      "selesai": 74.91,
+      "teks": "Yang muncul cuma produk dari merek yang Anda pegang."
+    },
+    {
+      "mulai": 75.21,
+      "selesai": 79.03,
+      "teks": "Mau lihat punya admin lain juga? Klik Semua Merek.",
+      "sorot": "Semua Merek"
+    },
+    {
+      "mulai": 79.73,
+      "selesai": 83.19,
+      "teks": "Klik Closed PO. Isinya PO yang sudah ditutup.",
+      "sorot": "Closed PO"
+    },
+    {
+      "mulai": 83.49,
+      "selesai": 88.38,
+      "teks": "Selama produknya masih di sini, anggap belum disetor ke supplier."
+    },
+    {
+      "mulai": 88.68,
+      "selesai": 92.93,
+      "teks": "Yang ditutup paling lama ada di atas. Kerjakan itu dulu."
+    },
+    {
+      "mulai": 93.23,
+      "selesai": 98.41,
+      "teks": "Produknya banyak? Ketik nama produk atau mereknya di kolom pencarian."
+    },
+    {
+      "mulai": 98.71,
+      "selesai": 103.75,
+      "teks": "Ada tulisan pcs belum disubmit? Artinya baru sebagian yang disetor.",
+      "sorot": "belum disubmit"
+    },
+    {
+      "mulai": 104.45,
+      "selesai": 108.63,
+      "teks": "Contohnya Gamis Aluna, totalnya 20 pcs. Klik produknya."
+    },
+    {
+      "mulai": 108.93,
+      "selesai": 113.68,
+      "teks": "Rekap Per Varian sudah menghitung jumlah tiap warna dan ukuran.",
+      "sorot": "Rekap Per Varian"
+    },
+    {
+      "mulai": 113.98,
+      "selesai": 118.02,
+      "teks": "Klik Salin & Kirim WA, lalu pilih kontak suppliernya.",
+      "sorot": "Salin & Kirim WA"
+    },
+    {
+      "mulai": 118.32,
+      "selesai": 122,
+      "teks": "Isinya cuma jumlah barang, tanpa nama pelanggan."
+    },
+    {
+      "mulai": 122.3,
+      "selesai": 127.05,
+      "teks": "Minta dalam bentuk file? Klik Download PDF, lalu kirim filenya.",
+      "sorot": "Download PDF"
+    },
+    {
+      "mulai": 127.75,
+      "selesai": 132.57,
+      "teks": "Supplier sudah menerima pesanannya? Masih ada satu langkah lagi."
+    },
+    {
+      "mulai": 132.87,
+      "selesai": 136.48,
+      "teks": "Kembali ke Closed PO, lalu centang Gamis Aluna."
+    },
+    {
+      "mulai": 136.78,
+      "selesai": 141.74,
+      "teks": "Klik Submit ke Produksi, cek jumlahnya, lalu klik Submit 1 Produk.",
+      "sorot": "Submit ke Produksi"
+    },
+    {
+      "mulai": 142.04,
+      "selesai": 147.65,
+      "teks": "Setor beberapa produk sekaligus? Centang semuanya, lalu submit sekali saja."
+    },
+    {
+      "mulai": 147.95,
+      "selesai": 151.06,
+      "teks": "Gamis Aluna sekarang pindah ke Produksi."
+    },
+    {
+      "mulai": 151.36,
+      "selesai": 155.18,
+      "teks": "Biasakan submit di hari yang sama. Jangan ditunda."
+    },
+    {
+      "mulai": 155.48,
+      "selesai": 159.44,
+      "teks": "Jadi isi Closed PO selalu yang memang belum disetor."
+    },
+    {
+      "mulai": 159.74,
+      "selesai": 164.92,
+      "teks": "Kalau lupa, admin lain bisa mengira belum dipesan, lalu memesan lagi."
+    },
+    {
+      "mulai": 165.62,
+      "selesai": 170.23,
+      "teks": "Takut ada yang terlewat? Buka Akun, lalu klik Pusat Tindakan.",
+      "sorot": "Pusat Tindakan"
+    },
+    {
+      "mulai": 170.53,
+      "selesai": 174.57,
+      "teks": "Di bagian Produksi & Stok, klik PO Menunggu Produksi.",
+      "sorot": "PO Menunggu Produksi"
+    },
+    {
+      "mulai": 174.87,
+      "selesai": 178.98,
+      "teks": "Pilih Orderan Saya supaya yang muncul cuma merek Anda.",
+      "sorot": "Orderan Saya"
+    },
+    {
+      "mulai": 179.28,
+      "selesai": 184.24,
+      "teks": "Outer Aluna ternyata sudah ditutup lima hari, tapi belum disubmit."
+    },
+    {
+      "mulai": 184.54,
+      "selesai": 189.15,
+      "teks": "Klik Submit ke Produksi di Detail PO untuk membuka produknya.",
+      "sorot": "Submit ke Produksi di Detail PO"
+    },
+    {
+      "mulai": 189.45,
+      "selesai": 194.41,
+      "teks": "Pastikan dulu pesanannya sudah dikirim ke supplier, baru disubmit."
+    },
+    {
+      "mulai": 194.71,
+      "selesai": 199.53,
+      "teks": "Label Lewat jadwal tutup beda lagi. PO-nya memang belum ditutup.",
+      "sorot": "Lewat jadwal tutup"
+    },
+    {
+      "mulai": 199.83,
+      "selesai": 204.94,
+      "teks": "Mau siap-siap untuk besok? Buka Closed PO Hari Ini, lalu klik Besok.",
+      "sorot": "Closed PO Hari Ini"
+    },
+    {
+      "mulai": 205.24,
+      "selesai": 208.28,
+      "teks": "Di situ ada daftar PO yang tutup besok."
+    },
+    {
+      "mulai": 208.98,
+      "selesai": 214.23,
+      "teks": "Sekarang barang yang sudah disetor. Buka PreOrder, lalu klik Produksi.",
+      "sorot": "Produksi"
+    },
+    {
+      "mulai": 214.53,
+      "selesai": 219.49,
+      "teks": "Dalam Produksi berisi barang yang sudah dipesan dan belum lengkap.",
+      "sorot": "Dalam Produksi"
+    },
+    {
+      "mulai": 219.79,
+      "selesai": 223.61,
+      "teks": "Di kartunya ada tanggal submit dan Estimasi Ready.",
+      "sorot": "Estimasi Ready"
+    },
+    {
+      "mulai": 223.91,
+      "selesai": 227.73,
+      "teks": "Estimasi Ready itu perkiraan kapan barangnya jadi."
+    },
+    {
+      "mulai": 228.03,
+      "selesai": 232.64,
+      "teks": "Masih kosong? Tanya supplier, buka produknya, lalu klik Edit."
+    },
+    {
+      "mulai": 232.94,
+      "selesai": 238.55,
+      "teks": "Di Estimasi Ready, pilih Awal, Tengah, atau Akhir, lalu bulan dan tahunnya.",
+      "sorot": "Awal"
+    },
+    {
+      "mulai": 238.85,
+      "selesai": 243.24,
+      "teks": "Awal dihitung sampai tanggal 10, Tengah sampai tanggal 20."
+    },
+    {
+      "mulai": 243.54,
+      "selesai": 247.15,
+      "teks": "Kalau Akhir, sampai hari terakhir di bulan itu."
+    },
+    {
+      "mulai": 247.85,
+      "selesai": 252.6,
+      "teks": "Supplier minta DP? Habis transfer, langsung catat di produknya."
+    },
+    {
+      "mulai": 252.9,
+      "selesai": 256.51,
+      "teks": "Klik Tunik Aluna, lalu turun ke Biaya Produksi.",
+      "sorot": "Biaya Produksi"
+    },
+    {
+      "mulai": 256.81,
+      "selesai": 259.2,
+      "teks": "Klik DP 1, lalu isi Rp300.000.",
+      "sorot": "DP 1"
+    },
+    {
+      "mulai": 259.5,
+      "selesai": 264.75,
+      "teks": "Pilih Sumber Dana, lampirkan bukti transfernya, lalu klik Simpan DP 1.",
+      "sorot": "Sumber Dana"
+    },
+    {
+      "mulai": 265.05,
+      "selesai": 269.09,
+      "teks": "Tadinya kurang Rp840.000, sekarang tinggal Rp540.000."
+    },
+    {
+      "mulai": 269.39,
+      "selesai": 272.71,
+      "teks": "Bayar DP lagi? Catat di DP 2, caranya sama.",
+      "sorot": "DP 2"
+    },
+    {
+      "mulai": 273.01,
+      "selesai": 277.9,
+      "teks": "Pelunasan, ongkir, dan Saldo Merek dibahas lengkap di episode 29."
+    },
+    {
+      "mulai": 278.6,
+      "selesai": 282.56,
+      "teks": "Supplier bilang DP-nya belum masuk? Buka catatannya."
+    },
+    {
+      "mulai": 282.86,
+      "selesai": 287.18,
+      "teks": "Klik lagi DP 1. Riwayat pembayarannya muncul di bawahnya.",
+      "sorot": "DP 1"
+    },
+    {
+      "mulai": 287.48,
+      "selesai": 291.8,
+      "teks": "Ada tanggal, nominal, sumber dana, dan bukti transfernya."
+    },
+    {
+      "mulai": 292.1,
+      "selesai": 295.35,
+      "teks": "Mau lihat semua produk dari satu supplier?"
+    },
+    {
+      "mulai": 295.65,
+      "selesai": 299.83,
+      "teks": "Buka Akun, Biaya Produksi, lalu Laporan Biaya Produksi.",
+      "sorot": "Laporan Biaya Produksi"
+    },
+    {
+      "mulai": 300.13,
+      "selesai": 303.02,
+      "teks": "Ketik Aluna Daily di kolom pencarian."
+    },
+    {
+      "mulai": 303.32,
+      "selesai": 308.36,
+      "teks": "DP yang sudah dibayar dan Kekurangan tiap produk kelihatan di sini.",
+      "sorot": "Kekurangan"
+    },
+    {
+      "mulai": 308.66,
+      "selesai": 313.77,
+      "teks": "Mau dicocokkan dengan catatan supplier? Klik PDF untuk mengunduhnya.",
+      "sorot": "PDF"
+    },
+    {
+      "mulai": 314.07,
+      "selesai": 318.68,
+      "teks": "Menunya tidak ada? Minta izin Biaya Produksi ke pemilik toko."
+    },
+    {
+      "mulai": 319.38,
+      "selesai": 322.84,
+      "teks": "Sekarang paketnya datang, tapi baru sebagian."
+    },
+    {
+      "mulai": 323.14,
+      "selesai": 326.6,
+      "teks": "Rok Aluna dipesan 10 pcs. Yang datang baru 6."
+    },
+    {
+      "mulai": 326.9,
+      "selesai": 330.01,
+      "teks": "Hitung dulu isinya, baru klik produknya."
+    },
+    {
+      "mulai": 330.31,
+      "selesai": 335.42,
+      "teks": "Di Rekap Varian, centang varian yang datang, lalu klik Tandai Ready.",
+      "sorot": "Rekap Varian"
+    },
+    {
+      "mulai": 335.72,
+      "selesai": 340.76,
+      "teks": "Isi jumlah yang datang. Nomor paketnya tulis di Catatan kedatangan.",
+      "sorot": "Catatan kedatangan"
+    },
+    {
+      "mulai": 341.06,
+      "selesai": 344.6,
+      "teks": "Klik Tandai Ready sekali lagi untuk menyimpan.",
+      "sorot": "Tandai Ready"
+    },
+    {
+      "mulai": 344.9,
+      "selesai": 348.44,
+      "teks": "Rok Aluna sekarang muncul juga di Belum Ready.",
+      "sorot": "Belum Ready"
+    },
+    {
+      "mulai": 348.74,
+      "selesai": 353.35,
+      "teks": "Di kartunya tertulis Ready 6/10 pcs. Jadi masih kurang 4 pcs."
+    },
+    {
+      "mulai": 354.05,
+      "selesai": 358.8,
+      "teks": "Yang kurang warna apa? Klik produknya, lalu lihat Rekap Varian."
+    },
+    {
+      "mulai": 359.1,
+      "selesai": 363.35,
+      "teks": "Klik Sebagian untuk varian yang datangnya belum lengkap.",
+      "sorot": "Sebagian"
+    },
+    {
+      "mulai": 363.65,
+      "selesai": 367.76,
+      "teks": "Klik Belum untuk varian yang belum datang sama sekali.",
+      "sorot": "Belum"
+    },
+    {
+      "mulai": 368.06,
+      "selesai": 373.52,
+      "teks": "Mau mengecek semua produk? Buka Pusat Tindakan, lalu klik Ready Sebagian.",
+      "sorot": "Ready Sebagian"
+    },
+    {
+      "mulai": 373.82,
+      "selesai": 378.5,
+      "teks": "Varian yang kurang langsung disebut, lengkap dengan jumlahnya."
+    },
+    {
+      "mulai": 378.8,
+      "selesai": 382.34,
+      "teks": "Jumlah pelanggan yang masih menunggu juga ada."
+    },
+    {
+      "mulai": 382.64,
+      "selesai": 386.25,
+      "teks": "Mau menagih sisanya? Klik Buka Detail Produksi.",
+      "sorot": "Buka Detail Produksi"
+    },
+    {
+      "mulai": 386.55,
+      "selesai": 390.3,
+      "teks": "Klik Salin & Kirim WA, lalu kirim ke suppliernya.",
+      "sorot": "Salin & Kirim WA"
+    },
+    {
+      "mulai": 390.6,
+      "selesai": 395.49,
+      "teks": "Di pesannya sudah tertulis berapa yang datang dari total pesanan."
+    },
+    {
+      "mulai": 396.19,
+      "selesai": 399.3,
+      "teks": "Lalu bagaimana dengan barang yang telat?"
+    },
+    {
+      "mulai": 399.6,
+      "selesai": 403.28,
+      "teks": "Di Pusat Tindakan, klik PO Lewat Estimasi Ready.",
+      "sorot": "PO Lewat Estimasi Ready"
+    },
+    {
+      "mulai": 403.58,
+      "selesai": 408.62,
+      "teks": "Khimar Aluna estimasinya awal Desember, tapi belum datang satu pun."
+    },
+    {
+      "mulai": 408.92,
+      "selesai": 412.38,
+      "teks": "Di kartunya tertulis sudah lewat berapa hari."
+    },
+    {
+      "mulai": 412.68,
+      "selesai": 417.72,
+      "teks": "Yang datang sebagian juga masuk sini kalau estimasinya sudah lewat."
+    },
+    {
+      "mulai": 418.02,
+      "selesai": 420.56,
+      "teks": "Tanya dulu kabarnya ke supplier."
+    },
+    {
+      "mulai": 420.86,
+      "selesai": 424.75,
+      "teks": "Kalau dapat tanggal baru, klik Ubah Estimasi Ready.",
+      "sorot": "Ubah Estimasi Ready"
+    },
+    {
+      "mulai": 425.05,
+      "selesai": 428.23,
+      "teks": "Ganti periode atau bulannya, lalu simpan."
+    },
+    {
+      "mulai": 428.53,
+      "selesai": 432.78,
+      "teks": "Produk tanpa Estimasi Ready tidak pernah muncul di sini."
+    },
+    {
+      "mulai": 433.08,
+      "selesai": 437.76,
+      "teks": "Makanya, tiap habis submit, cek estimasinya sudah diisi belum."
+    },
+    {
+      "mulai": 438.46,
+      "selesai": 442.5,
+      "teks": "Supplier merasa sudah kirim, tapi hitungan Anda beda?"
+    },
+    {
+      "mulai": 442.8,
+      "selesai": 447.55,
+      "teks": "Buka produknya, klik tab Riwayat, lalu pilih Produksi & barang.",
+      "sorot": "Riwayat"
+    },
+    {
+      "mulai": 447.85,
+      "selesai": 452.31,
+      "teks": "Cari tulisan Barang datang. Jumlah tiap varian ada di situ.",
+      "sorot": "Barang datang"
+    },
+    {
+      "mulai": 452.61,
+      "selesai": 456.57,
+      "teks": "Tanggal, jam, dan nama admin yang mencatat juga ada."
+    },
+    {
+      "mulai": 456.87,
+      "selesai": 461.19,
+      "teks": "Jadi gampang dicocokkan dengan surat jalan dari supplier."
+    },
+    {
+      "mulai": 461.89,
+      "selesai": 466.21,
+      "teks": "Semua barang sudah datang? Produknya ada di bagian Ready.",
+      "sorot": "Ready"
+    },
+    {
+      "mulai": 466.51,
+      "selesai": 470.62,
+      "teks": "Sebelum ditinggal, klik Belum Lunas di atas daftarnya.",
+      "sorot": "Belum Lunas"
+    },
+    {
+      "mulai": 470.92,
+      "selesai": 474.96,
+      "teks": "Yang muncul berarti masih ada kekurangan ke supplier."
+    },
+    {
+      "mulai": 475.26,
+      "selesai": 480.22,
+      "teks": "Cocokkan jumlah barangnya dulu, baru bayar dan catat di Pelunasan.",
+      "sorot": "Pelunasan"
+    },
+    {
+      "mulai": 480.92,
+      "selesai": 485.53,
+      "teks": "Jadi tiap pagi, mulai dari Closed PO. Ada yang belum disetor?",
+      "sorot": "Closed PO"
+    },
+    {
+      "mulai": 485.83,
+      "selesai": 490.87,
+      "teks": "Lanjut ke Pusat Tindakan. Ada yang telat atau baru datang sebagian?",
+      "sorot": "Pusat Tindakan"
+    },
+    {
+      "mulai": 491.17,
+      "selesai": 496.49,
+      "teks": "Habis setor, submit. Habis transfer, catat. Paket datang, tandai ready."
+    },
+    {
+      "mulai": 496.79,
+      "selesai": 501.4,
+      "teks": "Coba buka Closed PO Anda sekarang, masih ada yang tertinggal?"
+    },
+    {
+      "mulai": 501.7,
+      "selesai": 503.3,
+      "teks": "Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Belum disetor? Lihat di Closed PO",
+    "Sudah disetor? Langsung Submit ke Produksi",
+    "Datang sebagian? Lihat di Belum Ready",
+    "Telat? Lihat PO Lewat Estimasi Ready",
+    "Sudah transfer? Catat di DP 1, DP 2, atau Pelunasan"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "PO ini sudah disetor ke supplier belum? Barangnya kapan datang? Ini patokan untuk admin yang mengurus supplier: harus cek di mana, dan apa yang dicatat.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#preorder"
+    ]
+  }
+}

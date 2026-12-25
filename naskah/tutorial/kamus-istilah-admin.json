@@ -4832,6 +4832,62 @@
     {
       "istilah": "Refund ke saldo",
       "tempat": "admin, Retur"
+    },
+    {
+      "istilah": "belum disubmit",
+      "tempat": "admin, PreOrder, Closed PO, kartu"
+    },
+    {
+      "istilah": "PO Menunggu Produksi",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "PO Lewat Estimasi Ready",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Ready Sebagian",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Closed PO Hari Ini",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Submit ke Produksi di Detail PO",
+      "tempat": "admin, Pusat Tindakan, PO Menunggu Produksi"
+    },
+    {
+      "istilah": "Lewat jadwal tutup",
+      "tempat": "admin, Pusat Tindakan, PO Menunggu Produksi"
+    },
+    {
+      "istilah": "Buka Detail Produksi",
+      "tempat": "admin, Pusat Tindakan"
+    },
+    {
+      "istilah": "Ubah Estimasi Ready",
+      "tempat": "admin, Pusat Tindakan, PO Lewat Estimasi Ready"
+    },
+    {
+      "istilah": "Laporan Biaya Produksi",
+      "tempat": "admin, menu Akun, Biaya Produksi"
+    },
+    {
+      "istilah": "Barang datang",
+      "tempat": "admin, Detail Produksi, tab Riwayat"
+    },
+    {
+      "istilah": "Awal",
+      "tempat": "admin, Edit Produk, Estimasi Ready"
+    },
+    {
+      "istilah": "Belum",
+      "tempat": "admin, Detail Produksi, Rekap Varian"
+    },
+    {
+      "istilah": "DP 2",
+      "tempat": "admin, Detail Produksi, Biaya Produksi"
     }
   ]
 }
