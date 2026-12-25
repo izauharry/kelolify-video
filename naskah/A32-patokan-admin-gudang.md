@@ -19,7 +19,7 @@
 7. Ritme harian dari pemilik: pagi balas chat, siang menyiapkan pesanan, sore kurir datang.
 
 ## Fakta yang dipegang naskah
-Dibaca dari kode aplikasi 25 Des 2026 (commit 04e85f1), belum dicoba di layar. Dicoba dulu di toko contoh sebelum suara dibuat.
+Dibaca dari kode aplikasi (commit 04e85f1), lalu dicoba di toko contoh 25 Des 2026 22.50 WIB dengan data contoh di bawah: tombol, tulisan, dan angkanya sama dengan naskah. Tandai Sedang Dikirim dicoba sampai lembar konfirmasinya saja.
 - Nama di layar: **Rekap Produk**, tombolnya di Pengiriman › Siap Kirim (`OrderBoard.tsx`). "Rekap Barang" adalah tombol lain di Keep pelanggan (pesan WhatsApp).
 - Isi rekap hanya paket Siap Kirim, mengikuti pilihan Orderan Saya / Semua Orderan (`ShipmentProductRecapClient.tsx`).
 - Centang di Semua Orderan dibagi antar-admin dengan nama dan jam; di Orderan Saya hanya di perangkat itu. Hapus Centang di Semua Orderan menghapus centang semua admin.
@@ -46,7 +46,9 @@ Awal: 3 paket, 10 pcs (6 + 1 + 3). Di rak Black hanya 5, cukup untuk Vera (2) da
 - Data baru khusus A32: produk Khimar Adiba dan Tunik Adiba, pelanggan Vera, Desi, Rosa, Tami. Data episode lain tidak dipakai.
 - Tandai siap berurutan Vera, Desi, Rosa supaya sarannya sama dengan narasi. Tami ditandai sesudah Mocca dicentang.
 - Paket episode lain di Siap Kirim disaring dari layar rekaman, supaya angkanya tetap 3 paket dan 10 pcs.
-- Cek saat latihan: pilihan paket masih tercentang sesudah Cetak Label Alamat.
+- Pilihan paket tetap tercentang sesudah Cetak Label Alamat (sudah dicek).
+- Data sudah dibuat: Khimar Adiba bc97457e (Black KHMRT1, Mocca KHMRT2), Tunik Adiba 13f0bfcc (Navy TNKDB1); paket Vera 2b000ad8, Desi 569d3c24, Rosa 8646722f, Tami b5e1d667, semuanya lunas, ongkir Gratis, menunggu di Dikemas.
+- Saring dari layar: paket "UJI S17 1125 Dina" (609a9c39) di Siap Kirim dan Rekap Produk, badge "Label Dicetak" sebelum langkah cetak, nomor HP toko di label alamat.
 - Scan paket Vera: Black, lalu Mocca (ditolak), Black, Navy sampai Paket lengkap. Kamera ditiru seperti A21. Pcs yang sudah di-scan hilang dari Rekap Produk, jadi rekam langkah 3 sampai 7 dulu.
 - Hanya disorot: Selesai & Kirim, Hapus Centang, Stok Opname, Perizinan Admin. Jendela cetak dan WhatsApp ditiru.
 
