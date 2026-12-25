@@ -1,6 +1,6 @@
 # A29 · Catat uang untuk supplier PO (serial tutorial admin)
 
-- **Status:** naskah versi 1 (128 kalimat, 18 langkah, perkiraan ±10 menit) DISETUJUI pemilik 25 Des 2026 21.22 WIB. Suara belum dibuat, layar belum direkam.
+- **Status:** naskah versi 1 (128 kalimat, 18 langkah, perkiraan ±10 menit) DISETUJUI pemilik 25 Des 2026 21.22 WIB. Suara Laras dibuat 25 Des malam (9:06), menunggu persetujuan; layar belum direkam.
 - **Data:** `naskah/tutorial/A29-biaya-produksi.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** kartu Biaya Produksi di PreOrder › Produksi, Invoice Supplier, Rincian Biaya, Bayar sekaligus, Laporan dan Setelan Biaya Produksi.
 - **Batas dengan episode lain:** A07 = halaman PreOrder; A22 = Retur Produksi (asal Saldo Merek); A23 = Laba Rugi dan Biaya Operasional; A27 = belanja barang ready stock.
