@@ -1,6 +1,6 @@
 # A25 · Atur Tampilan Website dan Rail Custom Beranda (serial tutorial admin)
 
-- **Status:** naskah versi 1 (154 kalimat, 20 langkah, perkiraan ±11 menit), menunggu persetujuan pemilik (25 Des 2026).
+- **Status:** naskah versi 1 (154 kalimat, 20 langkah, perkiraan ±11 menit), DISETUJUI pemilik 25 Des 2026 07.25 WIB.
 - **Data:** `naskah/tutorial/A25-tampilan-website-dan-rail.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Pengaturan › Tampilan Website (empat kartu) dan Akun › Katalog › Rail Custom Beranda. Rail ditambahkan atas permintaan pemilik 25 Des 2026.
 - **Batas dengan episode lain:** nama toko, logo, dan SEO ada di A11; membuat promo dan bundling di A13.
