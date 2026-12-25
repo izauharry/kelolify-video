@@ -1,0 +1,1133 @@
+{
+  "id": "A25-tampilan-website-dan-rail",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan, diisi dari suara asli.",
+  "label": "Tutorial admin · Episode 25",
+  "judul": "Atur Tampilan Website",
+  "sorotJudul": "Tampilan",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A25-tampilan-website-dan-rail",
+  "potong": {
+    "mulai": 0,
+    "selesai": 685.99
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Warna, banner, dan susunan",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Warna Tema: ganti warna toko",
+      "mulai": 38.81
+    },
+    {
+      "nomor": 3,
+      "judul": "Banner Beranda: pasang gambar",
+      "mulai": 93.72
+    },
+    {
+      "nomor": 4,
+      "judul": "Banner: isi link tujuan",
+      "mulai": 133.25
+    },
+    {
+      "nomor": 5,
+      "judul": "Banner: urutan, aktif, dan hapus",
+      "mulai": 178.39
+    },
+    {
+      "nomor": 6,
+      "judul": "Kolom Awal Beranda",
+      "mulai": 217.21
+    },
+    {
+      "nomor": 7,
+      "judul": "Susunan Beranda: arti tiap baris",
+      "mulai": 247.89
+    },
+    {
+      "nomor": 8,
+      "judul": "Susunan Beranda: atur urutannya",
+      "mulai": 298.3
+    },
+    {
+      "nomor": 9,
+      "judul": "Rail Custom Beranda: untuk apa",
+      "mulai": 338.6
+    },
+    {
+      "nomor": 10,
+      "judul": "Rail Baru: nama dan alamatnya",
+      "mulai": 371.45
+    },
+    {
+      "nomor": 11,
+      "judul": "Isi Rail: pilih produknya",
+      "mulai": 406.41
+    },
+    {
+      "nomor": 12,
+      "judul": "Isi Rail: kategori atau merek",
+      "mulai": 433.52
+    },
+    {
+      "nomor": 13,
+      "judul": "Rail tampil di kolom mana",
+      "mulai": 459.56
+    },
+    {
+      "nomor": 14,
+      "judul": "Urutan dan jumlah produknya",
+      "mulai": 483.29
+    },
+    {
+      "nomor": 15,
+      "judul": "Pratinjau, lalu Simpan Rail",
+      "mulai": 518.18
+    },
+    {
+      "nomor": 16,
+      "judul": "Lihat hasilnya di toko",
+      "mulai": 545.43
+    },
+    {
+      "nomor": 17,
+      "judul": "Naikkan rail ke atas",
+      "mulai": 571.61
+    },
+    {
+      "nomor": 18,
+      "judul": "Banner yang membuka rail",
+      "mulai": 593.58
+    },
+    {
+      "nomor": 19,
+      "judul": "Sembunyikan, matikan, atau hapus",
+      "mulai": 622.45
+    },
+    {
+      "nomor": 20,
+      "judul": "Yang perlu diingat",
+      "mulai": 663.94
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.15,
+      "teks": "Halo! Toko Anda sudah jadi, tapi tampilannya masih standar?",
+      "narasiDari": "[cheerfully] Halo! Toko Anda sudah jadi, tapi tampilannya masih standar? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 5.45,
+      "selesai": 10.63,
+      "teks": "Yuk, kita ganti warnanya, pasang banner, dan rapikan halaman depannya.",
+      "narasiDari": "[friendly] Yuk, kita ganti warnanya, pasang banner, dan rapikan halaman depannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 10.93,
+      "selesai": 16.4,
+      "teks": "Di bagian akhir, kita buat baris produk sendiri, misalnya Koleksi Lebaran.",
+      "narasiDari": "[friendly] Di bagian akhir, kita buat baris produk sendiri, misalnya Koleksi Lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 16.7,
+      "selesai": 19.13,
+      "teks": "Klik Akun di kanan bawah layar.",
+      "sorot": "Akun",
+      "narasiDari": "[friendly] Klik Akun di kanan bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 19.43,
+      "selesai": 23.69,
+      "teks": "Geser ke kelompok Pengaturan, lalu klik Tampilan Website.",
+      "sorot": "Tampilan Website",
+      "narasiDari": "[friendly] Geser ke kelompok Pengaturan, lalu klik Tampilan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 23.99,
+      "selesai": 28.82,
+      "teks": "Isinya empat bagian, dan tiap bagian punya tombol simpan sendiri.",
+      "narasiDari": "[warmly] Isinya empat bagian, dan tiap bagian punya tombol simpan sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 29.12,
+      "selesai": 33.74,
+      "teks": "Jadi setiap selesai mengubah satu bagian, langsung simpan, ya.",
+      "narasiDari": "[friendly] Jadi setiap selesai mengubah satu bagian, langsung simpan, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 34.04,
+      "selesai": 38.51,
+      "teks": "Kalau menunya tidak ada, minta izinnya ke pemilik toko dulu.",
+      "narasiDari": "[friendly] Kalau menunya tidak ada, minta izinnya ke pemilik toko dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 39.16,
+      "selesai": 41.31,
+      "teks": "Kita mulai dari Warna Tema.",
+      "sorot": "Warna Tema",
+      "narasiDari": "[cheerfully] Kita mulai dari Warna Tema. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 41.61,
+      "selesai": 46.23,
+      "teks": "Cukup pilih satu warna. Tombol dan label di toko ikut berubah.",
+      "narasiDari": "[friendly] Cukup pilih satu warna. Tombol dan label di toko ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 46.53,
+      "selesai": 51.29,
+      "teks": "Di sini ada delapan warna siap pakai. Misalnya kita pilih hijau.",
+      "narasiDari": "[friendly] Di sini ada delapan warna siap pakai. Misalnya kita pilih hijau. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 51.59,
+      "selesai": 55.92,
+      "teks": "Contohnya langsung terlihat di bawah, sebelum Anda simpan.",
+      "narasiDari": "[friendly] Contohnya langsung terlihat di bawah, sebelum Anda simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 56.22,
+      "selesai": 61.33,
+      "teks": "Punya warna merek sendiri? Klik kotak warna ini, lalu pilih warnanya.",
+      "narasiDari": "[friendly] Punya warna merek sendiri? Klik kotak warna ini, lalu pilih warnanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 61.63,
+      "selesai": 65.89,
+      "teks": "Kalau tahu kode warnanya, ketik saja di kolom sebelahnya.",
+      "narasiDari": "[friendly] Kalau tahu kode warnanya, ketik saja di kolom sebelahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 66.19,
+      "selesai": 71.16,
+      "teks": "Hindari warna yang terlalu muda, karena tulisan di tombolnya putih.",
+      "narasiDari": "[warmly] Hindari warna yang terlalu muda, karena tulisan di tombolnya putih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 71.46,
+      "selesai": 74.32,
+      "teks": "Kalau sudah cocok, klik Simpan Warna.",
+      "sorot": "Simpan Warna",
+      "narasiDari": "[friendly] Kalau sudah cocok, klik Simpan Warna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 74.62,
+      "selesai": 79.09,
+      "teks": "Tunggu sekitar 2 menit, lalu muat ulang halaman toko Anda.",
+      "narasiDari": "[friendly] Tunggu sekitar dua menit, lalu muat ulang halaman toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 79.39,
+      "selesai": 83.94,
+      "teks": "Warna tokonya sudah ganti. Tombol di halaman admin juga ikut.",
+      "narasiDari": "[friendly] Warna tokonya sudah ganti. Tombol di halaman admin juga ikut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 84.24,
+      "selesai": 87.87,
+      "teks": "Mau kembali ke warna awal? Klik Reset ke Bawaan.",
+      "sorot": "Reset ke Bawaan",
+      "narasiDari": "[friendly] Mau kembali ke warna awal? Klik Reset ke Bawaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 88.17,
+      "selesai": 93.42,
+      "teks": "Tombol ini langsung menyimpan, jadi jangan diklik kalau cuma coba-coba.",
+      "narasiDari": "[warmly] Tombol ini langsung menyimpan, jadi jangan diklik kalau cuma coba-coba. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 94.07,
+      "selesai": 96.22,
+      "teks": "Berikutnya, Banner Beranda.",
+      "sorot": "Banner Beranda",
+      "narasiDari": "[cheerfully] Berikutnya, Banner Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 96.52,
+      "selesai": 100.86,
+      "teks": "Banner itu gambar lebar di bagian atas halaman depan toko.",
+      "narasiDari": "[friendly] Banner itu gambar lebar di bagian atas halaman depan toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 101.16,
+      "selesai": 105.21,
+      "teks": "Cocok untuk koleksi baru, promo, atau info libur toko.",
+      "narasiDari": "[friendly] Cocok untuk koleksi baru, promo, atau info libur toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 105.51,
+      "selesai": 112.45,
+      "teks": "Siapkan gambarnya dulu. Bentuknya memanjang, misalnya 1500 x 600 piksel.",
+      "narasiDari": "[friendly] Siapkan gambarnya dulu. Bentuknya memanjang, misalnya seribu lima ratus kali enam ratus piksel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 112.75,
+      "selesai": 116.87,
+      "teks": "Kalau bentuknya lain, pinggir gambarnya bisa terpotong.",
+      "narasiDari": "[friendly] Kalau bentuknya lain, pinggir gambarnya bisa terpotong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 117.17,
+      "selesai": 120.73,
+      "teks": "Jadi taruh tulisan pentingnya di tengah gambar.",
+      "narasiDari": "[friendly] Jadi taruh tulisan pentingnya di tengah gambar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 121.03,
+      "selesai": 124.17,
+      "teks": "Klik Tambah Banner, lalu pilih gambarnya.",
+      "sorot": "Tambah Banner",
+      "narasiDari": "[friendly] Klik Tambah Banner, lalu pilih gambarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 124.47,
+      "selesai": 128.45,
+      "teks": "Gambarnya masuk ke daftar, tapi belum tampil di toko.",
+      "narasiDari": "[friendly] Gambarnya masuk ke daftar, tapi belum tampil di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 128.75,
+      "selesai": 132.95,
+      "teks": "Klik Simpan Banner dulu, baru pelanggan bisa melihatnya.",
+      "sorot": "Simpan Banner",
+      "narasiDari": "[friendly] Klik Simpan Banner dulu, baru pelanggan bisa melihatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 133.6,
+      "selesai": 138.14,
+      "teks": "Banner juga bisa diklik pelanggan, asal link tujuannya diisi.",
+      "narasiDari": "[cheerfully] Banner juga bisa diklik pelanggan, asal link tujuannya diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 138.44,
+      "selesai": 142.21,
+      "teks": "Klik tombol bergambar rantai di sebelah gambarnya.",
+      "narasiDari": "[friendly] Klik tombol bergambar rantai di sebelah gambarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 142.51,
+      "selesai": 146.78,
+      "teks": "Muncul Pilih Tujuan Link, dengan lima pilihan di atasnya.",
+      "sorot": "Pilih Tujuan Link",
+      "narasiDari": "[friendly] Muncul Pilih Tujuan Link, dengan lima pilihan di atasnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 147.08,
+      "selesai": 151.13,
+      "teks": "Halaman, untuk membuka menu toko, misalnya Cari Mitra.",
+      "sorot": "Halaman",
+      "narasiDari": "[friendly] Halaman, untuk membuka menu toko, misalnya Cari Mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 151.43,
+      "selesai": 155.97,
+      "teks": "Produk, untuk membuka satu barang. Ketik namanya, lalu pilih.",
+      "sorot": "Produk",
+      "narasiDari": "[friendly] Produk, untuk membuka satu barang. Ketik namanya, lalu pilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 156.27,
+      "selesai": 160.19,
+      "teks": "Kategori dan Merek, untuk membuka sekumpulan barang.",
+      "sorot": "Kategori",
+      "narasiDari": "[friendly] Kategori dan Merek, untuk membuka sekumpulan barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 160.49,
+      "selesai": 164.68,
+      "teks": "URL Manual, untuk link lain, misalnya Instagram toko.",
+      "sorot": "URL Manual",
+      "narasiDari": "[friendly] u.r.l. Manual, untuk link lain, misalnya Instagram toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 164.98,
+      "selesai": 169.67,
+      "teks": "Banner ini tentang gamis, jadi klik Kategori, lalu pilih Gamis.",
+      "sorot": "Kategori",
+      "narasiDari": "[friendly] Banner ini tentang gamis, jadi klik Kategori, lalu pilih Gamis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 169.97,
+      "selesai": 173.6,
+      "teks": "Linknya terisi sendiri. Klik Simpan Banner lagi.",
+      "sorot": "Simpan Banner",
+      "narasiDari": "[friendly] Linknya terisi sendiri. Klik Simpan Banner lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 173.9,
+      "selesai": 178.09,
+      "teks": "Kalau linknya dikosongkan, bannernya cuma jadi pajangan.",
+      "narasiDari": "[warmly] Kalau linknya dikosongkan, bannernya cuma jadi pajangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 178.74,
+      "selesai": 182.51,
+      "teks": "Bannernya boleh lebih dari satu, maksimal delapan.",
+      "narasiDari": "[friendly] Bannernya boleh lebih dari satu, maksimal delapan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 182.81,
+      "selesai": 186.3,
+      "teks": "Misalnya, kita tambah satu lagi untuk Lebaran.",
+      "narasiDari": "[friendly] Misalnya, kita tambah satu lagi untuk Lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 186.6,
+      "selesai": 190.8,
+      "teks": "Di toko, gambarnya bergantian sendiri setiap 5 detik.",
+      "narasiDari": "[friendly] Di toko, gambarnya bergantian sendiri setiap lima detik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 191.1,
+      "selesai": 194.8,
+      "teks": "Urutannya diatur dengan panah atas dan bawah ini.",
+      "narasiDari": "[friendly] Urutannya diatur dengan panah atas dan bawah ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 195.1,
+      "selesai": 198.87,
+      "teks": "Yang paling atas di daftar tampil pertama di toko.",
+      "narasiDari": "[friendly] Yang paling atas di daftar tampil pertama di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 199.17,
+      "selesai": 202.66,
+      "teks": "Promonya sudah lewat? Hilangkan centang Aktif.",
+      "sorot": "Aktif",
+      "narasiDari": "[friendly] Promonya sudah lewat? Hilangkan centang Aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 202.96,
+      "selesai": 207.71,
+      "teks": "Bannernya tidak tampil, tapi masih tersimpan untuk dipakai lagi.",
+      "narasiDari": "[friendly] Bannernya tidak tampil, tapi masih tersimpan untuk dipakai lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 208.01,
+      "selesai": 212.42,
+      "teks": "Kalau memang tidak dipakai lagi, klik gambar tempat sampah.",
+      "narasiDari": "[friendly] Kalau memang tidak dipakai lagi, klik gambar tempat sampah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 212.72,
+      "selesai": 216.91,
+      "teks": "Setiap selesai mengubah, jangan lupa klik Simpan Banner.",
+      "sorot": "Simpan Banner",
+      "narasiDari": "[friendly] Setiap selesai mengubah, jangan lupa klik Simpan Banner. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 217.56,
+      "selesai": 220.84,
+      "teks": "Sekarang bagian ketiga, Kolom Awal Beranda.",
+      "sorot": "Kolom Awal Beranda",
+      "narasiDari": "[cheerfully] Sekarang bagian ketiga, Kolom Awal Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 221.14,
+      "selesai": 225.62,
+      "teks": "Halaman depan toko punya dua kolom: Pre-Order dan Ready Stock.",
+      "narasiDari": "[friendly] Halaman depan toko punya dua kolom: pri-order dan redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 225.92,
+      "selesai": 229.69,
+      "teks": "Di sini Anda pilih kolom mana yang terbuka duluan.",
+      "narasiDari": "[friendly] Di sini Anda pilih kolom mana yang terbuka duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 229.99,
+      "selesai": 233.97,
+      "teks": "Kalau lebih banyak jualan PO, biarkan di Pre-Order.",
+      "sorot": "Pre-Order",
+      "narasiDari": "[friendly] Kalau lebih banyak jualan p.o., biarkan di pri-order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 234.27,
+      "selesai": 238.46,
+      "teks": "Kalau barangnya kebanyakan sudah ready, pilih Ready Stock.",
+      "sorot": "Ready Stock",
+      "narasiDari": "[friendly] Kalau barangnya kebanyakan sudah ready, pilih redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 238.76,
+      "selesai": 242.96,
+      "teks": "Contoh ini kita pakai Ready Stock. Klik Simpan Kolom Awal.",
+      "sorot": "Simpan Kolom Awal",
+      "narasiDari": "[friendly] Contoh ini kita pakai redi stok. Klik Simpan Kolom Awal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 243.26,
+      "selesai": 247.59,
+      "teks": "Pilihan ini berlaku juga di link katalog milik mitra Anda.",
+      "narasiDari": "[friendly] Pilihan ini berlaku juga di link katalog milik mitra Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 248.24,
+      "selesai": 250.74,
+      "teks": "Bagian keempat, Susunan Beranda.",
+      "sorot": "Susunan Beranda",
+      "narasiDari": "[cheerfully] Bagian keempat, Susunan Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 251.04,
+      "selesai": 255.73,
+      "teks": "Halaman depan toko tersusun dari beberapa baris. Ini daftarnya.",
+      "narasiDari": "[friendly] Halaman depan toko tersusun dari beberapa baris. Ini daftarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 256.03,
+      "selesai": 260.44,
+      "teks": "Strip Program Poin, info program poin yang sedang berjalan.",
+      "sorot": "Strip Program Poin",
+      "narasiDari": "[friendly] Strip Program Poin, info program poin yang sedang berjalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 260.74,
+      "selesai": 264.44,
+      "teks": "Rail Promo, barang-barang yang sedang kena promo.",
+      "sorot": "Rail Promo",
+      "narasiDari": "[friendly] Rail Promo, barang-barang yang sedang kena promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 264.74,
+      "selesai": 268.65,
+      "teks": "Bundling Hemat, paket bundling yang sedang berjalan.",
+      "sorot": "Bundling Hemat",
+      "narasiDari": "[friendly] Bundling Hemat, paket bundling yang sedang berjalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 268.95,
+      "selesai": 273.64,
+      "teks": "Tile Kategori dan Chip Merek, jalan cepat untuk mencari barang.",
+      "sorot": "Tile Kategori",
+      "narasiDari": "[friendly] Tile Kategori dan Chip Merek, jalan cepat untuk mencari barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 273.94,
+      "selesai": 278.27,
+      "teks": "Rail PO Segera Ditutup, hanya tampil di kolom Pre-Order.",
+      "sorot": "Rail PO Segera Ditutup",
+      "narasiDari": "[friendly] Rail p.o. Segera Ditutup, hanya tampil di kolom pri-order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 278.57,
+      "selesai": 283.47,
+      "teks": "Rail Terakhir Dilihat, barang yang baru saja dibuka pelanggan itu.",
+      "sorot": "Rail Terakhir Dilihat",
+      "narasiDari": "[friendly] Rail Terakhir Dilihat, barang yang baru saja dibuka pelanggan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 283.77,
+      "selesai": 287.75,
+      "teks": "Rail Produk Terbaru, barang yang baru Anda tambahkan.",
+      "sorot": "Rail Produk Terbaru",
+      "narasiDari": "[friendly] Rail Produk Terbaru, barang yang baru Anda tambahkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 288.05,
+      "selesai": 293.09,
+      "teks": "Logo Media Sosial & Marketplace, link ke akun Anda di tempat lain.",
+      "sorot": "Logo Media Sosial & Marketplace",
+      "narasiDari": "[friendly] Logo Media Sosial dan Marketplace, link ke akun Anda di tempat lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 293.39,
+      "selesai": 298.0,
+      "teks": "Promo, bundling, dan logo tidak tampil kalau isinya belum ada.",
+      "narasiDari": "[warmly] Promo, bundling, dan logo tidak tampil kalau isinya belum ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 298.65,
+      "selesai": 301.65,
+      "teks": "Urutan barisnya bisa Anda ubah sendiri.",
+      "narasiDari": "[friendly] Urutan barisnya bisa Anda ubah sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 301.95,
+      "selesai": 306.57,
+      "teks": "Misalnya, Produk Terbaru mau kita taruh di atas Tile Kategori.",
+      "sorot": "Tile Kategori",
+      "narasiDari": "[friendly] Misalnya, Produk Terbaru mau kita taruh di atas Tile Kategori. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 306.87,
+      "selesai": 311.34,
+      "teks": "Klik panah atas di Rail Produk Terbaru, sampai naik ke sana.",
+      "sorot": "Rail Produk Terbaru",
+      "narasiDari": "[friendly] Klik panah atas di Rail Produk Terbaru, sampai naik ke sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 311.64,
+      "selesai": 315.34,
+      "teks": "Ada baris yang tidak perlu? Hilangkan centangnya.",
+      "narasiDari": "[friendly] Ada baris yang tidak perlu? Hilangkan centangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 315.64,
+      "selesai": 320.4,
+      "teks": "Misalnya toko Anda cuma jual satu merek. Chip Merek tidak perlu.",
+      "sorot": "Chip Merek",
+      "narasiDari": "[friendly] Misalnya toko Anda cuma jual satu merek. Chip Merek tidak perlu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 320.7,
+      "selesai": 325.32,
+      "teks": "Strip Program Poin tidak bisa digeser, karena posisinya tetap.",
+      "sorot": "Strip Program Poin",
+      "narasiDari": "[friendly] Strip Program Poin tidak bisa digeser, karena posisinya tetap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 325.62,
+      "selesai": 329.46,
+      "teks": "Daftar Rekomendasi juga selalu ada di paling bawah.",
+      "narasiDari": "[friendly] Daftar Rekomendasi juga selalu ada di paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 329.76,
+      "selesai": 333.32,
+      "teks": "Kalau urutannya sudah pas, klik Simpan Susunan.",
+      "sorot": "Simpan Susunan",
+      "narasiDari": "[friendly] Kalau urutannya sudah pas, klik Simpan Susunan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 333.62,
+      "selesai": 338.3,
+      "teks": "Kita cek di toko. Produk Terbaru sekarang ada di atas Kategori.",
+      "narasiDari": "[friendly] Kita cek di toko. Produk Terbaru sekarang ada di atas Kategori. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 338.95,
+      "selesai": 342.37,
+      "teks": "Nah, sekarang kita buat baris produk sendiri.",
+      "narasiDari": "[cheerfully] Nah, sekarang kita buat baris produk sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 342.67,
+      "selesai": 346.3,
+      "teks": "Isi baris yang tadi diatur otomatis oleh sistem.",
+      "narasiDari": "[friendly] Isi baris yang tadi diatur otomatis oleh sistem. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 346.6,
+      "selesai": 350.87,
+      "teks": "Padahal ada kalanya Anda mau menonjolkan barang tertentu.",
+      "narasiDari": "[friendly] Padahal ada kalanya Anda mau menonjolkan barang tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 351.17,
+      "selesai": 356.14,
+      "teks": "Misalnya koleksi Lebaran, barang terlaris, atau satu merek andalan.",
+      "narasiDari": "[friendly] Misalnya koleksi Lebaran, barang terlaris, atau satu merek andalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 356.44,
+      "selesai": 359.15,
+      "teks": "Untuk itu, ada Rail Custom Beranda.",
+      "sorot": "Rail Custom Beranda",
+      "narasiDari": "[friendly] Untuk itu, ada Rail Custom Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 359.45,
+      "selesai": 363.43,
+      "teks": "Rail itu sebaris produk yang bisa digeser ke samping.",
+      "narasiDari": "[friendly] Rail itu sebaris produk yang bisa digeser ke samping. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 363.73,
+      "selesai": 367.36,
+      "teks": "Kembali ke Akun, lalu geser ke kelompok Katalog.",
+      "sorot": "Akun",
+      "narasiDari": "[friendly] Kembali ke Akun, lalu geser ke kelompok Katalog. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 367.66,
+      "selesai": 371.15,
+      "teks": "Klik Rail Custom Beranda, lalu Buat Rail Baru.",
+      "sorot": "Buat Rail Baru",
+      "narasiDari": "[friendly] Klik Rail Custom Beranda, lalu Buat Rail Baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 371.8,
+      "selesai": 375.22,
+      "teks": "Isi Nama rail dulu, misalnya Koleksi Lebaran.",
+      "sorot": "Nama rail",
+      "narasiDari": "[friendly] Isi Nama rail dulu, misalnya Koleksi Lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 375.52,
+      "selesai": 379.01,
+      "teks": "Nama ini jadi judul barisnya di halaman depan.",
+      "narasiDari": "[friendly] Nama ini jadi judul barisnya di halaman depan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 379.31,
+      "selesai": 383.08,
+      "teks": "Alamat halaman langsung terisi, mengikuti namanya.",
+      "sorot": "Alamat halaman",
+      "narasiDari": "[friendly] Alamat halaman langsung terisi, mengikuti namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 383.38,
+      "selesai": 388.28,
+      "teks": "Setiap rail punya halaman sendiri, jadi linknya bisa Anda bagikan.",
+      "narasiDari": "[friendly] Setiap rail punya halaman sendiri, jadi linknya bisa Anda bagikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 388.58,
+      "selesai": 393.41,
+      "teks": "Kalau linknya sudah dibagikan, alamatnya jangan diganti lagi, ya.",
+      "narasiDari": "[warmly] Kalau linknya sudah dibagikan, alamatnya jangan diganti lagi, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 393.71,
+      "selesai": 397.27,
+      "teks": "Soalnya, link yang lama jadi tidak bisa dibuka.",
+      "narasiDari": "[friendly] Soalnya, link yang lama jadi tidak bisa dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 397.57,
+      "selesai": 402.18,
+      "teks": "Keterangan boleh dikosongkan. Tampilnya hanya di halaman rail.",
+      "sorot": "Keterangan",
+      "narasiDari": "[friendly] Keterangan boleh dikosongkan. Tampilnya hanya di halaman rail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 402.48,
+      "selesai": 406.11,
+      "teks": "Lalu pilih gambar kecil untuk di depan judulnya.",
+      "narasiDari": "[friendly] Lalu pilih gambar kecil untuk di depan judulnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 406.76,
+      "selesai": 410.11,
+      "teks": "Turun ke Isi Rail. Ada tiga cara mengisinya.",
+      "sorot": "Isi Rail",
+      "narasiDari": "[cheerfully] Turun ke Isi Rail. Ada tiga cara mengisinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 410.41,
+      "selesai": 414.96,
+      "teks": "Pertama, Produk tertentu. Barangnya Anda pilih satu per satu.",
+      "sorot": "Produk tertentu",
+      "narasiDari": "[friendly] Pertama, Produk tertentu. Barangnya Anda pilih satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 415.26,
+      "selesai": 418.96,
+      "teks": "Ketik namanya di kolom cari, lalu klik produknya.",
+      "narasiDari": "[friendly] Ketik namanya di kolom cari, lalu klik produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 419.26,
+      "selesai": 424.58,
+      "teks": "Kita masukkan Gamis Zahira, Gamis Zahra, Tunik Kirana, dan Khimar Hanum.",
+      "narasiDari": "[friendly] Kita masukkan Gamis Zahira, Gamis Zahra, Tunik Kirana, dan Khimar Hanum. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 424.88,
+      "selesai": 428.65,
+      "teks": "Salah pilih? Klik tanda silang di sebelah namanya.",
+      "narasiDari": "[friendly] Salah pilih? Klik tanda silang di sebelah namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 428.95,
+      "selesai": 433.22,
+      "teks": "Cara ini pas untuk barang pilihan yang jumlahnya sedikit.",
+      "narasiDari": "[friendly] Cara ini pas untuk barang pilihan yang jumlahnya sedikit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 433.87,
+      "selesai": 437.43,
+      "teks": "Kedua, Kategori tertentu. Misalnya pilih Gamis.",
+      "sorot": "Kategori tertentu",
+      "narasiDari": "[friendly] Kedua, Kategori tertentu. Misalnya pilih Gamis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 437.73,
+      "selesai": 441.07,
+      "teks": "Semua produk di kategori itu langsung masuk.",
+      "narasiDari": "[friendly] Semua produk di kategori itu langsung masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 441.37,
+      "selesai": 445.92,
+      "teks": "Ketiga, Merek tertentu. Caranya sama, tinggal pilih mereknya.",
+      "sorot": "Merek tertentu",
+      "narasiDari": "[friendly] Ketiga, Merek tertentu. Caranya sama, tinggal pilih mereknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 446.22,
+      "selesai": 449.57,
+      "teks": "Kategori dan mereknya boleh lebih dari satu.",
+      "narasiDari": "[friendly] Kategori dan mereknya boleh lebih dari satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 449.87,
+      "selesai": 454.84,
+      "teks": "Enaknya, barang baru di kategori atau merek itu ikut masuk sendiri.",
+      "narasiDari": "[warmly] Enaknya, barang baru di kategori atau merek itu ikut masuk sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 455.14,
+      "selesai": 459.26,
+      "teks": "Untuk Koleksi Lebaran, kita kembali ke Produk tertentu.",
+      "sorot": "Produk tertentu",
+      "narasiDari": "[friendly] Untuk Koleksi Lebaran, kita kembali ke Produk tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 459.91,
+      "selesai": 464.39,
+      "teks": "Lanjut ke Penempatan di Beranda. Mulai dari Tampil di kolom.",
+      "sorot": "Tampil di kolom",
+      "narasiDari": "[friendly] Lanjut ke Penempatan di Beranda. Mulai dari Tampil di kolom. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 464.69,
+      "selesai": 469.09,
+      "teks": "Keduanya, barisnya muncul di kolom Pre-Order dan Ready Stock.",
+      "sorot": "Keduanya",
+      "narasiDari": "[friendly] Keduanya, barisnya muncul di kolom pri-order dan redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 469.39,
+      "selesai": 473.94,
+      "teks": "Pre-Order, isinya hanya barang PO, di kolom Pre-Order saja.",
+      "sorot": "Pre-Order",
+      "narasiDari": "[friendly] Pri-order, isinya hanya barang p.o., di kolom pri-order saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 474.24,
+      "selesai": 478.85,
+      "teks": "Ready Stock, isinya hanya barang ready, di kolom Ready Stock saja.",
+      "sorot": "Ready Stock",
+      "narasiDari": "[friendly] Redi stok, isinya hanya barang ready, di kolom redi stok saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 479.15,
+      "selesai": 482.99,
+      "teks": "Barang kita tadi ready semua, jadi pilih Ready Stock.",
+      "sorot": "Ready Stock",
+      "narasiDari": "[friendly] Barang kita tadi ready semua, jadi pilih redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 483.64,
+      "selesai": 486.43,
+      "teks": "Urutan produk juga ada tiga pilihan.",
+      "sorot": "Urutan produk",
+      "narasiDari": "[friendly] Urutan produk juga ada tiga pilihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 486.73,
+      "selesai": 491.42,
+      "teks": "Urutan pilihan saya, sesuai urutan Anda memilih produknya tadi.",
+      "sorot": "Urutan pilihan saya",
+      "narasiDari": "[friendly] Urutan pilihan saya, sesuai urutan Anda memilih produknya tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 491.72,
+      "selesai": 496.12,
+      "teks": "Mau diubah? Hapus produknya, lalu pilih lagi sesuai urutan.",
+      "narasiDari": "[friendly] Mau diubah? Hapus produknya, lalu pilih lagi sesuai urutan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 496.42,
+      "selesai": 499.56,
+      "teks": "Pilihan ini khusus untuk Produk tertentu.",
+      "sorot": "Produk tertentu",
+      "narasiDari": "[friendly] Pilihan ini khusus untuk Produk tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 499.86,
+      "selesai": 503.77,
+      "teks": "Terbaru, barang yang baru ditambahkan tampil duluan.",
+      "sorot": "Terbaru",
+      "narasiDari": "[friendly] Terbaru, barang yang baru ditambahkan tampil duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 504.07,
+      "selesai": 508.4,
+      "teks": "PO segera ditutup, PO yang hampir tutup tampil duluan.",
+      "sorot": "PO segera ditutup",
+      "narasiDari": "[friendly] p.o. segera ditutup, p.o. yang hampir tutup tampil duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 508.7,
+      "selesai": 513.11,
+      "teks": "Jumlah produk di beranda bisa diisi 1 sampai 50.",
+      "sorot": "Jumlah produk di beranda",
+      "narasiDari": "[friendly] Jumlah produk di beranda bisa diisi satu sampai lima puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 513.41,
+      "selesai": 517.88,
+      "teks": "10 saja sudah cukup. Sisanya tetap ada di halaman rail.",
+      "narasiDari": "[friendly] Sepuluh saja sudah cukup. Sisanya tetap ada di halaman rail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 518.53,
+      "selesai": 522.02,
+      "teks": "Sebelum disimpan, cek dulu Pratinjau Isi Rail.",
+      "sorot": "Pratinjau Isi Rail",
+      "narasiDari": "[friendly] Sebelum disimpan, cek dulu Pratinjau Isi Rail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 522.32,
+      "selesai": 525.88,
+      "teks": "Di sini terlihat contoh barang yang akan masuk.",
+      "narasiDari": "[friendly] Di sini terlihat contoh barang yang akan masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 526.18,
+      "selesai": 530.66,
+      "teks": "PO yang sudah ditutup dan produk nonaktif tidak akan ikut.",
+      "narasiDari": "[warmly] p.o. yang sudah ditutup dan produk nonaktif tidak akan ikut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 530.96,
+      "selesai": 535.43,
+      "teks": "Kalau isinya kosong, barisnya tidak muncul di halaman depan.",
+      "narasiDari": "[friendly] Kalau isinya kosong, barisnya tidak muncul di halaman depan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 535.73,
+      "selesai": 540.14,
+      "teks": "Pastikan Rail aktif sudah dicentang, lalu klik Simpan Rail.",
+      "sorot": "Simpan Rail",
+      "narasiDari": "[friendly] Pastikan Rail aktif sudah dicentang, lalu klik Simpan Rail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 540.44,
+      "selesai": 545.13,
+      "teks": "Koleksi Lebaran sudah masuk daftar, labelnya Tampil di beranda.",
+      "sorot": "Tampil di beranda",
+      "narasiDari": "[friendly] Koleksi Lebaran sudah masuk daftar, labelnya Tampil di beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 545.78,
+      "selesai": 549.2,
+      "teks": "Tunggu beberapa menit, lalu kita cek di toko.",
+      "narasiDari": "[cheerfully] Tunggu beberapa menit, lalu kita cek di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 549.5,
+      "selesai": 553.13,
+      "teks": "Ini dia, Koleksi Lebaran ada di kolom Ready Stock.",
+      "sorot": "Ready Stock",
+      "narasiDari": "[friendly] Ini dia, Koleksi Lebaran ada di kolom redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 553.43,
+      "selesai": 558.04,
+      "teks": "Pelanggan bisa menggesernya ke samping, atau klik Lihat Semua.",
+      "sorot": "Lihat Semua",
+      "narasiDari": "[friendly] Pelanggan bisa menggesernya ke samping, atau klik Lihat Semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 558.34,
+      "selesai": 562.39,
+      "teks": "Ini halaman rail tadi, isinya lengkap semua produknya.",
+      "narasiDari": "[friendly] Ini halaman rail tadi, isinya lengkap semua produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 562.69,
+      "selesai": 567.17,
+      "teks": "Dari halaman admin, Anda bisa membukanya lewat tombol Lihat.",
+      "sorot": "Lihat",
+      "narasiDari": "[friendly] Dari halaman admin, Anda bisa membukanya lewat tombol Lihat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 567.47,
+      "selesai": 571.31,
+      "teks": "Salin linknya, lalu bagikan ke grup WA pelanggan.",
+      "narasiDari": "[friendly] Salin linknya, lalu bagikan ke grup w.a. pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 571.96,
+      "selesai": 575.45,
+      "teks": "Rail baru selalu masuk di urutan paling bawah.",
+      "narasiDari": "[friendly] Rail baru selalu masuk di urutan paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 575.75,
+      "selesai": 579.8,
+      "teks": "Supaya cepat terlihat, naikkan lewat Tampilan Website.",
+      "sorot": "Tampilan Website",
+      "narasiDari": "[friendly] Supaya cepat terlihat, naikkan lewat Tampilan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 580.1,
+      "selesai": 584.16,
+      "teks": "Di Susunan Beranda, sekarang ada Rail: Koleksi Lebaran.",
+      "sorot": "Susunan Beranda",
+      "narasiDari": "[friendly] Di Susunan Beranda, sekarang ada Rail Koleksi Lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 584.46,
+      "selesai": 588.16,
+      "teks": "Klik panah atasnya sampai ada di atas Rail Promo.",
+      "sorot": "Rail Promo",
+      "narasiDari": "[friendly] Klik panah atasnya sampai ada di atas Rail Promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 588.46,
+      "selesai": 593.28,
+      "teks": "Lalu klik Simpan Susunan. Sekarang barisnya terlihat paling dulu.",
+      "sorot": "Simpan Susunan",
+      "narasiDari": "[friendly] Lalu klik Simpan Susunan. Sekarang barisnya terlihat paling dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 593.93,
+      "selesai": 596.93,
+      "teks": "Banner dan rail juga bisa disambungkan.",
+      "narasiDari": "[friendly] Banner dan rail juga bisa disambungkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 597.23,
+      "selesai": 601.92,
+      "teks": "Klik tombol rantai di banner Lebaran, lalu pilih URL Manual.",
+      "sorot": "URL Manual",
+      "narasiDari": "[friendly] Klik tombol rantai di banner Lebaran, lalu pilih u.r.l. Manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 602.22,
+      "selesai": 608.31,
+      "teks": "Ketik alamat railnya: /rail/koleksi-lebaran",
+      "narasiDari": "[friendly] Ketik alamat railnya: garis miring, rail, garis miring, lalu koleksi strip lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 608.61,
+      "selesai": 611.68,
+      "teks": "Klik Pakai Link Ini, lalu Simpan Banner.",
+      "sorot": "Pakai Link Ini",
+      "narasiDari": "[friendly] Klik Pakai Link Ini, lalu Simpan Banner. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 611.98,
+      "selesai": 617.37,
+      "teks": "Jadi kalau bannernya diklik, pelanggan langsung melihat semua koleksinya.",
+      "narasiDari": "[friendly] Jadi kalau bannernya diklik, pelanggan langsung melihat semua koleksinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 617.67,
+      "selesai": 622.15,
+      "teks": "Banner dan rail tampil di toko Anda, tidak di katalog mitra.",
+      "narasiDari": "[warmly] Banner dan rail tampil di toko Anda, tidak di katalog mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 622.8,
+      "selesai": 626.71,
+      "teks": "Lebaran sudah lewat? Ada tiga pilihan untuk railnya.",
+      "narasiDari": "[cheerfully] Lebaran sudah lewat? Ada tiga pilihan untuk railnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 627.01,
+      "selesai": 631.62,
+      "teks": "Pertama, hilangkan centangnya di Susunan Beranda, lalu simpan.",
+      "sorot": "Susunan Beranda",
+      "narasiDari": "[friendly] Pertama, hilangkan centangnya di Susunan Beranda, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 631.92,
+      "selesai": 636.89,
+      "teks": "Barisnya hilang dari halaman depan, tapi linknya masih bisa dibuka.",
+      "narasiDari": "[friendly] Barisnya hilang dari halaman depan, tapi linknya masih bisa dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 637.19,
+      "selesai": 641.32,
+      "teks": "Di daftar rail, labelnya jadi Disembunyikan di beranda.",
+      "sorot": "Disembunyikan di beranda",
+      "narasiDari": "[friendly] Di daftar rail, labelnya jadi Disembunyikan di beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 641.62,
+      "selesai": 646.02,
+      "teks": "Kedua, klik Matikan di daftar rail. Labelnya jadi Nonaktif.",
+      "sorot": "Matikan",
+      "narasiDari": "[friendly] Kedua, klik Matikan di daftar rail. Labelnya jadi Nonaktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 646.32,
+      "selesai": 650.58,
+      "teks": "Barisnya hilang, dan linknya juga tidak bisa dibuka lagi.",
+      "narasiDari": "[friendly] Barisnya hilang, dan linknya juga tidak bisa dibuka lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 650.88,
+      "selesai": 655.15,
+      "teks": "Tahun depan, klik Nyalakan, lalu ganti isinya lewat Edit.",
+      "sorot": "Nyalakan",
+      "narasiDari": "[friendly] Tahun depan, klik Nyalakan, lalu ganti isinya lewat Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 655.45,
+      "selesai": 659.57,
+      "teks": "Ketiga, Hapus, kalau railnya memang tidak dipakai lagi.",
+      "sorot": "Hapus",
+      "narasiDari": "[friendly] Ketiga, Hapus, kalau railnya memang tidak dipakai lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 659.87,
+      "selesai": 663.64,
+      "teks": "Yang terhapus cuma barisnya. Produknya tetap aman.",
+      "narasiDari": "[friendly] Yang terhapus cuma barisnya. Produknya tetap aman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 664.29,
+      "selesai": 666.23,
+      "teks": "Kita ulang sebentar, ya.",
+      "narasiDari": "[cheerfully] Kita ulang sebentar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 666.53,
+      "selesai": 671.15,
+      "teks": "Ganti warna dan pasang banner, supaya toko punya ciri sendiri.",
+      "narasiDari": "[friendly] Ganti warna dan pasang banner, supaya toko punya ciri sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 671.45,
+      "selesai": 674.52,
+      "teks": "Taruh baris yang paling penting di atas.",
+      "narasiDari": "[friendly] Taruh baris yang paling penting di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 674.82,
+      "selesai": 678.52,
+      "teks": "Pakai rail untuk barang yang sedang Anda jagokan.",
+      "narasiDari": "[friendly] Pakai rail untuk barang yang sedang Anda jagokan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 678.82,
+      "selesai": 683.29,
+      "teks": "Sesudah disimpan, buka toko dari HP Anda dan cek hasilnya.",
+      "narasiDari": "[friendly] Sesudah disimpan, buka toko dari hapé Anda dan cek hasilnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 683.59,
+      "selesai": 685.19,
+      "teks": "Selamat bekerja!",
+      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    }
+  ],
+  "ringkasan": [
+    "Pilih satu warna, simpan",
+    "Banner memanjang, isi linknya",
+    "Baris terpenting taruh di atas",
+    "Barang jagoan? Buat rail sendiri",
+    "Tiap bagian punya tombol simpan"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Tampilan toko masih standar? Ini cara mengganti warna, memasang banner, dan membuat baris produk pilihan sendiri di halaman depan.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
