@@ -1,13 +1,13 @@
 # A29 · Catat uang untuk supplier PO (serial tutorial admin)
 
-- **Status:** draf versi 1 (127 kalimat, 18 langkah, perkiraan ±10 menit), menunggu persetujuan pemilik. Suara belum dibuat, layar belum direkam.
+- **Status:** naskah versi 1 (128 kalimat, 18 langkah, perkiraan ±10 menit) DISETUJUI pemilik 25 Des 2026 21.22 WIB. Suara belum dibuat, layar belum direkam.
 - **Data:** `naskah/tutorial/A29-biaya-produksi.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** kartu Biaya Produksi di PreOrder › Produksi, Invoice Supplier, Rincian Biaya, Bayar sekaligus, Laporan dan Setelan Biaya Produksi.
 - **Batas dengan episode lain:** A07 = halaman PreOrder; A22 = Retur Produksi (asal Saldo Merek); A23 = Laba Rugi dan Biaya Operasional; A27 = belanja barang ready stock.
 
 ## Fakta yang dipegang naskah
 Dari kode Kelolify `adedc82` (`ProductionDetailClient.tsx`, `ProductionCostEntryForms.tsx`, `ProductionSupplierInvoiceClient.tsx`, `SupplierInvoiceExtraCharges.tsx`,
-`ProductionBulkPayModal.tsx`, `ProductionCostDetailClient.tsx`, `ProductionCostReportClient.tsx`, `AdminProductionCostSettings.tsx`). BELUM dicoba di layar; dicoba sebelum suara dibuat.
+`ProductionBulkPayModal.tsx`, `ProductionCostDetailClient.tsx`, `ProductionCostReportClient.tsx`, `AdminProductionCostSettings.tsx`). SUDAH dicoba di layar 25 Des 21.45 WIB, cocok; dicoba sebelum suara dibuat.
 - Pembayaran dicatat di produknya. Menu Akun › Biaya Produksi hanya berisi Laporan, Saldo Merek, dan Setelan.
 - Total Produksi = estimasi HPP × pcs, bisa diganti manual (pensil), kembali lewat Pakai Estimasi.
 - Sudah Dibayarkan = DP 1 + DP 2 + DP 3 + Pelunasan. Ongkir di luar HPP.

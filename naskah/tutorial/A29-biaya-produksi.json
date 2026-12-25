@@ -1,6 +1,6 @@
 {
   "id": "A29-biaya-produksi",
-  "status": "draf",
+  "status": "disetujui",
   "seri": "admin",
   "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
   "label": "Tutorial admin · Episode 29",
@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A29-biaya-produksi",
   "potong": {
     "mulai": 0,
-    "selesai": 591.9
+    "selesai": 598.47
   },
   "langkah": [
     {
@@ -81,27 +81,27 @@
     {
       "nomor": 14,
       "judul": "Hitung modal per pcs",
-      "mulai": 437.52
+      "mulai": 437.78
     },
     {
       "nomor": 15,
       "judul": "Lihat semua kekurangan",
-      "mulai": 475.32
+      "mulai": 475.58
     },
     {
       "nomor": 16,
       "judul": "Atur sesuai cara Anda",
-      "mulai": 513.95
+      "mulai": 520.52
     },
     {
       "nomor": 17,
       "judul": "Masuk ke Laba Rugi",
-      "mulai": 536.38
+      "mulai": 542.95
     },
     {
       "nomor": 18,
       "judul": "Kebiasaan yang bikin rapi",
-      "mulai": 572.18
+      "mulai": 578.75
     }
   ],
   "kalimat": [
@@ -109,763 +109,897 @@
       "mulai": 0.75,
       "selesai": 5.03,
       "teks": "Halo! DP ke supplier sudah ditransfer, sudah dicatat belum?",
-      "narasiDari": "[cheerfully] Halo! DP ke supplier sudah ditransfer, sudah dicatat belum?"
+      "narasiDari": "[cheerfully] Halo! Dé-pé ke supplier sudah ditransfer, sudah dicatat belum? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/001.mp3"
     },
     {
       "mulai": 5.38,
       "selesai": 10.53,
       "teks": "Kalau belum, nanti bingung waktu barangnya jadi. Kurang bayarnya berapa?",
-      "narasiDari": "[friendly] Kalau belum, nanti bingung waktu barangnya jadi. Kurang bayarnya berapa?"
+      "narasiDari": "[cheerfully] Kalau belum, nanti bingung waktu barangnya jadi. Kurang bayarnya berapa? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/002.mp3"
     },
     {
       "mulai": 10.88,
       "selesai": 15.03,
       "teks": "Catat saja di Biaya Produksi. Sisanya langsung kelihatan.",
-      "narasiDari": "[friendly] Catat saja di Biaya Produksi. Sisanya langsung kelihatan."
+      "narasiDari": "[friendly] Catat saja di Biaya Produksi. Sisanya langsung kelihatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/003.mp3"
     },
     {
       "mulai": 15.38,
       "selesai": 18.87,
       "teks": "Uang di Saldo Bank juga ikut berkurang sendiri.",
-      "narasiDari": "[friendly] Uang di Saldo Bank juga ikut berkurang sendiri."
+      "narasiDari": "[friendly] Uang di Saldo Bank juga ikut berkurang sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/004.mp3"
     },
     {
       "mulai": 19.22,
       "selesai": 22.83,
       "teks": "Tenang, pelanggan tidak bisa melihat catatan ini.",
-      "narasiDari": "[friendly] Tenang, pelanggan tidak bisa melihat catatan ini."
+      "narasiDari": "[friendly] Tenang, pelanggan tidak bisa melihat catatan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/005.mp3"
     },
     {
       "mulai": 23.78,
       "selesai": 29.0,
       "teks": "Belanja barang ready stock dicatat di Pembelian Stok, seperti episode 27.",
-      "narasiDari": "[friendly] Belanja barang ready stock dicatat di Pembelian Stok, seperti episode 27."
+      "narasiDari": "[cheerfully] Belanja barang redi stok dicatat di Pembelian Stok, seperti episode dua puluh tujuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/006.mp3"
     },
     {
       "mulai": 29.35,
       "selesai": 34.57,
       "teks": "Kalau barangnya PreOrder, uang suppliernya dicatat di produknya langsung.",
-      "narasiDari": "[friendly] Kalau barangnya PreOrder, uang suppliernya dicatat di produknya langsung."
+      "narasiDari": "[friendly] Kalau barangnya pri-order, uang suppliernya dicatat di produknya langsung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/007.mp3"
     },
     {
       "mulai": 34.92,
       "selesai": 39.4,
       "teks": "Pilih salah satu saja, supaya uangnya tidak tercatat dua kali.",
-      "narasiDari": "[friendly] Pilih salah satu saja, supaya uangnya tidak tercatat dua kali."
+      "narasiDari": "[friendly] Pilih salah satu saja, supaya uangnya tidak tercatat dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/008.mp3"
     },
     {
       "mulai": 39.75,
       "selesai": 44.83,
       "teks": "Contohnya Gamis Raisa dari Naura Daily. Supplier sedang membuat 20 pcs.",
-      "narasiDari": "[friendly] Contohnya Gamis Raisa dari Naura Daily. Supplier sedang membuat 20 pcs."
+      "narasiDari": "[friendly] Contohnya Gamis Raisa dari Naura Daily. Supplier sedang membuat dua puluh pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/009.mp3"
     },
     {
       "mulai": 45.78,
       "selesai": 49.07,
       "teks": "Klik PreOrder di bawah, lalu pilih Produksi.",
-      "narasiDari": "[friendly] Klik PreOrder di bawah, lalu pilih Produksi."
+      "narasiDari": "[cheerfully] Klik pri-order di bawah, lalu pilih Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/010.mp3"
     },
     {
       "mulai": 49.42,
       "selesai": 51.3,
       "teks": "Klik kartu Gamis Raisa.",
-      "narasiDari": "[friendly] Klik kartu Gamis Raisa."
+      "narasiDari": "[friendly] Klik kartu Gamis Raisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/011.mp3"
     },
     {
       "mulai": 51.65,
       "selesai": 54.6,
       "teks": "Turun sedikit ke bagian Biaya Produksi.",
-      "narasiDari": "[friendly] Turun sedikit ke bagian Biaya Produksi."
+      "narasiDari": "[friendly] Turun sedikit ke bagian Biaya Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/012.mp3"
     },
     {
       "mulai": 54.95,
       "selesai": 59.5,
       "teks": "Di sini ada dua pilihan: Belanja Supplier dan Produksi Sendiri.",
-      "narasiDari": "[friendly] Di sini ada dua pilihan: Belanja Supplier dan Produksi Sendiri."
+      "narasiDari": "[friendly] Di sini ada dua pilihan: Belanja Supplier dan Produksi Sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/013.mp3"
     },
     {
       "mulai": 59.85,
       "selesai": 63.73,
       "teks": "Barangnya dibuatkan supplier? Pakai Belanja Supplier.",
-      "narasiDari": "[friendly] Barangnya dibuatkan supplier? Pakai Belanja Supplier."
+      "narasiDari": "[friendly] Barangnya dibuatkan supplier? Pakai Belanja Supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/014.mp3"
     },
     {
       "mulai": 64.08,
       "selesai": 69.77,
       "teks": "Beli kain lalu bayar penjahit sendiri? Pakai Produksi Sendiri. Nanti kita bahas.",
-      "narasiDari": "[friendly] Beli kain lalu bayar penjahit sendiri? Pakai Produksi Sendiri. Nanti kita bahas."
+      "narasiDari": "[warmly] Beli kain lalu bayar penjahit sendiri? Pakai Produksi Sendiri. Nanti kita bahas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/015.mp3"
     },
     {
       "mulai": 70.72,
       "selesai": 74.77,
       "teks": "Total Produksi Gamis Raisa Rp1.800.000.",
-      "narasiDari": "[friendly] Total Produksi Gamis Raisa Rp1.800.000."
+      "narasiDari": "[cheerfully] Total Produksi Gamis Raisa satu juta delapan ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/016.mp3"
     },
     {
       "mulai": 75.12,
       "selesai": 80.23,
       "teks": "Dari HPP Rp90.000 dikali 20 pcs. HPP itu modal per pcs.",
-      "narasiDari": "[friendly] Dari HPP Rp90.000 dikali 20 pcs. HPP itu modal per pcs."
+      "narasiDari": "[friendly] Dari h.p.p. sembilan puluh ribu rupiah dikali dua puluh pis. H.p.p. itu modal per pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/017.mp3"
     },
     {
       "mulai": 80.58,
       "selesai": 87.27,
       "teks": "Sudah Dibayarkan masih Rp0, jadi Kekurangan masih Rp1.800.000.",
-      "narasiDari": "[friendly] Sudah Dibayarkan masih Rp0, jadi Kekurangan masih Rp1.800.000."
+      "narasiDari": "[friendly] Sudah Dibayarkan masih nol rupiah, jadi Kekurangan masih satu juta delapan ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/018.mp3"
     },
     {
       "mulai": 87.62,
       "selesai": 92.7,
       "teks": "Supplier memberi harga borongan? Klik gambar pensil, lalu isi totalnya.",
-      "narasiDari": "[friendly] Supplier memberi harga borongan? Klik gambar pensil, lalu isi totalnya."
+      "narasiDari": "[friendly] Supplier memberi harga borongan? Klik gambar pensil, lalu isi totalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/019.mp3"
     },
     {
       "mulai": 93.05,
       "selesai": 96.73,
       "teks": "Mau kembali ke hitungan awal? Klik Pakai Estimasi.",
-      "narasiDari": "[friendly] Mau kembali ke hitungan awal? Klik Pakai Estimasi."
+      "narasiDari": "[friendly] Mau kembali ke hitungan awal? Klik Pakai Estimasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/020.mp3"
     },
     {
       "mulai": 97.68,
       "selesai": 102.27,
       "teks": "Hari ini Anda transfer DP Rp600.000. Klik DP 1.",
-      "narasiDari": "[friendly] Hari ini Anda transfer DP Rp600.000. Klik DP 1."
+      "narasiDari": "[cheerfully] Hari ini Anda transfer d.p. enam ratus ribu rupiah. Klik d.p. satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/021.mp3"
     },
     {
       "mulai": 102.62,
       "selesai": 105.77,
       "teks": "Isi nominalnya, lalu cek tanggal bayarnya.",
-      "narasiDari": "[friendly] Isi nominalnya, lalu cek tanggal bayarnya."
+      "narasiDari": "[friendly] Isi nominalnya, lalu cek tanggal bayarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/022.mp3"
     },
     {
       "mulai": 106.12,
       "selesai": 109.73,
       "teks": "Kalau transfernya kemarin, ganti dulu tanggalnya.",
-      "narasiDari": "[friendly] Kalau transfernya kemarin, ganti dulu tanggalnya."
+      "narasiDari": "[friendly] Kalau transfernya kemarin, ganti dulu tanggalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/023.mp3"
     },
     {
       "mulai": 110.08,
       "selesai": 114.63,
       "teks": "Di Sumber Dana, pilih uangnya diambil dari mana. Contohnya BCA.",
-      "narasiDari": "[friendly] Di Sumber Dana, pilih uangnya diambil dari mana. Contohnya BCA."
+      "narasiDari": "[warmly] Di Sumber Dana, pilih uangnya diambil dari mana. Contohnya BCA. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/024.mp3"
     },
     {
       "mulai": 114.98,
       "selesai": 117.73,
       "teks": "Bayar pakai uang tunai? Pilih Tunai.",
-      "narasiDari": "[friendly] Bayar pakai uang tunai? Pilih Tunai."
+      "narasiDari": "[friendly] Bayar pakai uang tunai? Pilih Tunai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/025.mp3"
     },
     {
       "mulai": 118.08,
       "selesai": 122.83,
       "teks": "Klik Lampirkan bukti transfer, lalu pilih fotonya. Boleh juga PDF.",
-      "narasiDari": "[friendly] Klik Lampirkan bukti transfer, lalu pilih fotonya. Boleh juga PDF."
+      "narasiDari": "[friendly] Klik Lampirkan bukti transfer, lalu pilih fotonya. Boleh juga pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/026.mp3"
     },
     {
       "mulai": 123.18,
       "selesai": 125.33,
       "teks": "Terakhir, klik Simpan DP 1.",
-      "narasiDari": "[friendly] Terakhir, klik Simpan DP 1."
+      "narasiDari": "[friendly] Terakhir, klik Simpan dé-pé satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/027.mp3"
     },
     {
       "mulai": 125.68,
       "selesai": 129.8,
       "teks": "Kekurangan sekarang tinggal Rp1.200.000.",
-      "narasiDari": "[friendly] Kekurangan sekarang tinggal Rp1.200.000."
+      "narasiDari": "[friendly] Kekurangan sekarang tinggal satu juta dua ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/028.mp3"
     },
     {
       "mulai": 130.15,
       "selesai": 136.0,
       "teks": "Saldo BCA juga berkurang Rp600.000, jadi tidak perlu dicatat lagi.",
-      "narasiDari": "[friendly] Saldo BCA juga berkurang Rp600.000, jadi tidak perlu dicatat lagi."
+      "narasiDari": "[friendly] Saldo BCA juga berkurang enam ratus ribu rupiah, jadi tidak perlu dicatat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/029.mp3"
     },
     {
       "mulai": 136.95,
       "selesai": 141.73,
       "teks": "Minggu depannya, supplier minta DP lagi Rp500.000.",
-      "narasiDari": "[friendly] Minggu depannya, supplier minta DP lagi Rp500.000."
+      "narasiDari": "[cheerfully] Minggu depannya, supplier minta d.p. lagi lima ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/030.mp3"
     },
     {
       "mulai": 142.08,
       "selesai": 146.63,
       "teks": "Di episode 22, Anda pernah mengembalikan barang ke Naura Daily.",
-      "narasiDari": "[friendly] Di episode 22, Anda pernah mengembalikan barang ke Naura Daily."
+      "narasiDari": "[friendly] Di episode dua puluh dua, Anda pernah mengembalikan barang ke Naura Daily. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/031.mp3"
     },
     {
       "mulai": 146.98,
       "selesai": 153.17,
       "teks": "Jadi masih ada uang Anda Rp90.000 di supplier. Itu namanya Saldo Merek.",
-      "narasiDari": "[friendly] Jadi masih ada uang Anda Rp90.000 di supplier. Itu namanya Saldo Merek."
+      "narasiDari": "[friendly] Jadi masih ada uang Anda sembilan puluh ribu rupiah di supplier. Itu namanya Saldo Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/032.mp3"
     },
     {
       "mulai": 153.52,
       "selesai": 159.03,
       "teks": "Klik DP 2, isi Rp500.000, lalu pilih Saldo Merek Naura Daily.",
-      "narasiDari": "[friendly] Klik DP 2, isi Rp500.000, lalu pilih Saldo Merek Naura Daily."
+      "narasiDari": "[warmly] Klik d.p. dua, isi lima ratus ribu rupiah, lalu pilih Saldo Merek Naura Daily. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/033.mp3"
     },
     {
       "mulai": 159.38,
       "selesai": 164.63,
       "teks": "Klik Simpan DP 2. Muncul tulisan saldonya hanya Rp90.000.",
-      "narasiDari": "[friendly] Klik Simpan DP 2. Muncul tulisan saldonya hanya Rp90.000."
+      "narasiDari": "[friendly] Klik Simpan dé-pé dua. Muncul tulisan saldonya hanya sembilan puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/034.mp3"
     },
     {
       "mulai": 164.98,
       "selesai": 169.7,
       "teks": "Mau pakai Rp90.000 itu dulu? Klik Bayar Sebagian.",
-      "narasiDari": "[friendly] Mau pakai Rp90.000 itu dulu? Klik Bayar Sebagian."
+      "narasiDari": "[friendly] Mau pakai sembilan puluh ribu rupiah itu dulu? Klik Bayar Sebagian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/035.mp3"
     },
     {
       "mulai": 170.05,
       "selesai": 174.33,
       "teks": "Mau langsung lengkap? Klik Kombinasikan dengan sumber lain.",
-      "narasiDari": "[friendly] Mau langsung lengkap? Klik Kombinasikan dengan sumber lain."
+      "narasiDari": "[friendly] Mau langsung lengkap? Klik Kombinasikan dengan sumber lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/036.mp3"
     },
     {
       "mulai": 174.68,
       "selesai": 181.17,
       "teks": "Sumber pertama terisi Rp90.000, dan sumber kedua Rp410.000.",
-      "narasiDari": "[friendly] Sumber pertama terisi Rp90.000, dan sumber kedua Rp410.000."
+      "narasiDari": "[friendly] Sumber pertama terisi sembilan puluh ribu rupiah, dan sumber kedua empat ratus sepuluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/037.mp3"
     },
     {
       "mulai": 181.52,
       "selesai": 185.13,
       "teks": "Di sumber kedua pilih BCA, lalu klik Simpan DP 2.",
-      "narasiDari": "[friendly] Di sumber kedua pilih BCA, lalu klik Simpan DP 2."
+      "narasiDari": "[friendly] Di sumber kedua pilih BCA, lalu klik Simpan dé-pé dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/038.mp3"
     },
     {
       "mulai": 185.48,
       "selesai": 189.47,
       "teks": "Kekurangan sekarang tinggal Rp700.000.",
-      "narasiDari": "[friendly] Kekurangan sekarang tinggal Rp700.000."
+      "narasiDari": "[friendly] Kekurangan sekarang tinggal tujuh ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/039.mp3"
     },
     {
       "mulai": 189.82,
       "selesai": 194.23,
       "teks": "Bayar setengah tunai setengah transfer? Klik Bayar kombinasi.",
-      "narasiDari": "[friendly] Bayar setengah tunai setengah transfer? Klik Bayar kombinasi."
+      "narasiDari": "[friendly] Bayar setengah tunai setengah transfer? Klik Bayar kombinasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/040.mp3"
     },
     {
       "mulai": 194.58,
       "selesai": 197.27,
       "teks": "Sumber dananya bisa sampai sepuluh.",
-      "narasiDari": "[friendly] Sumber dananya bisa sampai sepuluh."
+      "narasiDari": "[friendly] Sumber dananya bisa sampai sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/041.mp3"
     },
     {
       "mulai": 198.22,
       "selesai": 202.83,
       "teks": "Salah nominal atau salah rekening? Catatannya tidak bisa diedit.",
-      "narasiDari": "[friendly] Salah nominal atau salah rekening? Catatannya tidak bisa diedit."
+      "narasiDari": "[cheerfully] Salah nominal atau salah rekening? Catatannya tidak bisa diedit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/042.mp3"
     },
     {
       "mulai": 203.18,
       "selesai": 207.2,
       "teks": "Klik gambar tempat sampah di barisnya, lalu klik Yakin.",
-      "narasiDari": "[friendly] Klik gambar tempat sampah di barisnya, lalu klik Yakin."
+      "narasiDari": "[friendly] Klik gambar tempat sampah di barisnya, lalu klik Yakin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/043.mp3"
     },
     {
       "mulai": 207.55,
       "selesai": 212.3,
       "teks": "Uangnya kembali ke Saldo Bank. Setelah itu, catat lagi yang benar.",
-      "narasiDari": "[friendly] Uangnya kembali ke Saldo Bank. Setelah itu, catat lagi yang benar."
+      "narasiDari": "[friendly] Uangnya kembali ke Saldo Bank. Setelah itu, catat lagi yang benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/044.mp3"
     },
     {
       "mulai": 212.65,
       "selesai": 217.0,
       "teks": "Lupa melampirkan bukti? Tidak usah dihapus, klik Bukti saja.",
-      "narasiDari": "[friendly] Lupa melampirkan bukti? Tidak usah dihapus, klik Bukti saja."
+      "narasiDari": "[friendly] Lupa melampirkan bukti? Tidak usah dihapus, klik Bukti saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/045.mp3"
     },
     {
       "mulai": 217.95,
       "selesai": 221.83,
       "teks": "Barang hampir jadi, dan supplier mengirim tagihannya.",
-      "narasiDari": "[friendly] Barang hampir jadi, dan supplier mengirim tagihannya."
+      "narasiDari": "[cheerfully] Barang hampir jadi, dan supplier mengirim tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/046.mp3"
     },
     {
       "mulai": 222.18,
       "selesai": 225.13,
       "teks": "Di bawah Kekurangan, klik Lihat Detail.",
-      "narasiDari": "[friendly] Di bawah Kekurangan, klik Lihat Detail."
+      "narasiDari": "[friendly] Di bawah Kekurangan, klik Lihat Detail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/047.mp3"
     },
     {
       "mulai": 225.48,
       "selesai": 228.9,
       "teks": "Di sini kelihatan jumlah dan harga tiap warna.",
-      "narasiDari": "[friendly] Di sini kelihatan jumlah dan harga tiap warna."
+      "narasiDari": "[friendly] Di sini kelihatan jumlah dan harga tiap warna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/048.mp3"
     },
     {
       "mulai": 229.25,
       "selesai": 234.17,
       "teks": "Mocca 12 pcs, Navy 8 pcs, totalnya sama Rp1.800.000.",
-      "narasiDari": "[friendly] Mocca 12 pcs, Navy 8 pcs, totalnya sama Rp1.800.000."
+      "narasiDari": "[friendly] Mocca dua belas pis, Navy delapan pis, totalnya sama satu juta delapan ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/049.mp3"
     },
     {
       "mulai": 234.52,
       "selesai": 238.53,
       "teks": "Harganya beda dengan tagihan supplier? Klik Edit Harga.",
-      "narasiDari": "[friendly] Harganya beda dengan tagihan supplier? Klik Edit Harga."
+      "narasiDari": "[friendly] Harganya beda dengan tagihan supplier? Klik Edit Harga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/050.mp3"
     },
     {
       "mulai": 238.88,
       "selesai": 242.9,
       "teks": "Mau dikirim ke supplier untuk dicek? Klik Download PDF.",
-      "narasiDari": "[friendly] Mau dikirim ke supplier untuk dicek? Klik Download PDF."
+      "narasiDari": "[warmly] Mau dikirim ke supplier untuk dicek? Klik Download pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/051.mp3"
     },
     {
       "mulai": 243.85,
       "selesai": 249.63,
       "teks": "Ternyata 2 pcs minta ukuran besar, ada tambahan Rp10.000 per pcs.",
-      "narasiDari": "[friendly] Ternyata 2 pcs minta ukuran besar, ada tambahan Rp10.000 per pcs."
+      "narasiDari": "[cheerfully] Ternyata dua pis minta ukuran besar, ada tambahan sepuluh ribu rupiah per pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/052.mp3"
     },
     {
       "mulai": 249.98,
       "selesai": 253.6,
       "teks": "Klik Tambah Biaya Lain, lalu pilih Tambahan size.",
-      "narasiDari": "[friendly] Klik Tambah Biaya Lain, lalu pilih Tambahan size."
+      "narasiDari": "[friendly] Klik Tambah Biaya Lain, lalu pilih Tambahan size. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/053.mp3"
     },
     {
       "mulai": 253.95,
       "selesai": 259.53,
       "teks": "Isi jumlahnya 2 dan harganya Rp10.000, lalu klik Simpan Biaya.",
-      "narasiDari": "[friendly] Isi jumlahnya 2 dan harganya Rp10.000, lalu klik Simpan Biaya."
+      "narasiDari": "[friendly] Isi jumlahnya dua dan harganya sepuluh ribu rupiah, lalu klik Simpan Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/054.mp3"
     },
     {
       "mulai": 259.88,
       "selesai": 264.8,
       "teks": "Ongkir dari supplier Rp80.000. Klik Ongkir Produksi.",
-      "narasiDari": "[friendly] Ongkir dari supplier Rp80.000. Klik Ongkir Produksi."
+      "narasiDari": "[friendly] Ongkir dari supplier delapan puluh ribu rupiah. Klik Ongkir Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/055.mp3"
     },
     {
       "mulai": 265.15,
       "selesai": 268.5,
       "teks": "Ada pertanyaan, siapa yang menagih ongkirnya?",
-      "narasiDari": "[friendly] Ada pertanyaan, siapa yang menagih ongkirnya?"
+      "narasiDari": "[friendly] Ada pertanyaan, siapa yang menagih ongkirnya? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/056.mp3"
     },
     {
       "mulai": 268.85,
       "selesai": 273.0,
       "teks": "Kalau ongkirnya ikut di tagihan supplier, pilih Supplier.",
-      "narasiDari": "[friendly] Kalau ongkirnya ikut di tagihan supplier, pilih Supplier."
+      "narasiDari": "[friendly] Kalau ongkirnya ikut di tagihan supplier, pilih Supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/057.mp3"
     },
     {
       "mulai": 273.35,
       "selesai": 277.17,
       "teks": "Kalau Anda bayar langsung ke kurir, pilih Ekspedisi.",
-      "narasiDari": "[friendly] Kalau Anda bayar langsung ke kurir, pilih Ekspedisi."
+      "narasiDari": "[friendly] Kalau Anda bayar langsung ke kurir, pilih Ekspedisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/058.mp3"
     },
     {
       "mulai": 277.52,
       "selesai": 283.63,
       "teks": "Kali ini supplier yang menagih. Isi Rp80.000, lalu klik Simpan Ongkir.",
-      "narasiDari": "[friendly] Kali ini supplier yang menagih. Isi Rp80.000, lalu klik Simpan Ongkir."
+      "narasiDari": "[friendly] Kali ini supplier yang menagih. Isi delapan puluh ribu rupiah, lalu klik Simpan Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/059.mp3"
     },
     {
       "mulai": 283.98,
       "selesai": 290.73,
       "teks": "Total Tagihan Supplier jadi Rp1.900.000, dan sisanya Rp800.000.",
-      "narasiDari": "[friendly] Total Tagihan Supplier jadi Rp1.900.000, dan sisanya Rp800.000."
+      "narasiDari": "[warmly] Total Tagihan Supplier jadi satu juta sembilan ratus ribu rupiah, dan sisanya delapan ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/060.mp3"
     },
     {
       "mulai": 291.68,
       "selesai": 296.03,
       "teks": "Barang sudah jadi, waktunya melunasi. Klik Catat Pembayaran.",
-      "narasiDari": "[friendly] Barang sudah jadi, waktunya melunasi. Klik Catat Pembayaran."
+      "narasiDari": "[cheerfully] Barang sudah jadi, waktunya melunasi. Klik Catat Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/061.mp3"
     },
     {
       "mulai": 296.38,
       "selesai": 302.5,
       "teks": "Pilih Pelunasan. Ada tombol usulan Rp720.000, yaitu sisa tanpa ongkir.",
-      "narasiDari": "[friendly] Pilih Pelunasan. Ada tombol usulan Rp720.000, yaitu sisa tanpa ongkir."
+      "narasiDari": "[friendly] Pilih Pelunasan. Ada tombol usulan tujuh ratus dua puluh ribu rupiah, yaitu sisa tanpa ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/062.mp3"
     },
     {
       "mulai": 302.85,
       "selesai": 306.07,
       "teks": "Klik usulannya, nominalnya langsung terisi.",
-      "narasiDari": "[friendly] Klik usulannya, nominalnya langsung terisi."
+      "narasiDari": "[friendly] Klik usulannya, nominalnya langsung terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/063.mp3"
     },
     {
       "mulai": 306.42,
       "selesai": 309.63,
       "teks": "Pilih BCA, lampirkan buktinya, lalu simpan.",
-      "narasiDari": "[friendly] Pilih BCA, lampirkan buktinya, lalu simpan."
+      "narasiDari": "[friendly] Pilih BCA, lampirkan buktinya, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/064.mp3"
     },
     {
       "mulai": 309.98,
       "selesai": 315.23,
       "teks": "Sekarang pilih Ongkir, klik usulan Rp80.000, lalu simpan.",
-      "narasiDari": "[friendly] Sekarang pilih Ongkir, klik usulan Rp80.000, lalu simpan."
+      "narasiDari": "[friendly] Sekarang pilih Ongkir, klik usulan delapan puluh ribu rupiah, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/065.mp3"
     },
     {
       "mulai": 315.58,
       "selesai": 319.4,
       "teks": "Ongkir dipisah karena masuknya ke Laba Rugi berbeda.",
-      "narasiDari": "[friendly] Ongkir dipisah karena masuknya ke Laba Rugi berbeda."
+      "narasiDari": "[friendly] Ongkir dipisah karena masuknya ke Laba Rugi berbeda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/066.mp3"
     },
     {
       "mulai": 319.75,
       "selesai": 323.3,
       "teks": "Kalau semua sudah dibayar, muncul tulisan Lunas.",
-      "narasiDari": "[friendly] Kalau semua sudah dibayar, muncul tulisan Lunas."
+      "narasiDari": "[friendly] Kalau semua sudah dibayar, muncul tulisan Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/067.mp3"
     },
     {
       "mulai": 324.25,
       "selesai": 329.2,
       "teks": "Sekali transfer untuk beberapa produk? Tidak perlu dicatat satu-satu.",
-      "narasiDari": "[friendly] Sekali transfer untuk beberapa produk? Tidak perlu dicatat satu-satu."
+      "narasiDari": "[cheerfully] Sekali transfer untuk beberapa produk? Tidak perlu dicatat satu-satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/068.mp3"
     },
     {
       "mulai": 329.55,
       "selesai": 333.9,
       "teks": "Kembali ke Produksi, lalu centang Tunik Raisa dan Rok Raisa.",
-      "narasiDari": "[friendly] Kembali ke Produksi, lalu centang Tunik Raisa dan Rok Raisa."
+      "narasiDari": "[warmly] Kembali ke Produksi, lalu centang Tunik Raisa dan Rok Raisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/069.mp3"
     },
     {
       "mulai": 334.25,
       "selesai": 335.93,
       "teks": "Klik Bayar di bawah.",
-      "narasiDari": "[friendly] Klik Bayar di bawah."
+      "narasiDari": "[friendly] Klik Bayar di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/070.mp3"
     },
     {
       "mulai": 336.28,
       "selesai": 342.03,
       "teks": "Tunik kurang Rp700.000 dan Rok kurang Rp520.000.",
-      "narasiDari": "[friendly] Tunik kurang Rp700.000 dan Rok kurang Rp520.000."
+      "narasiDari": "[friendly] Tunik kurang tujuh ratus ribu rupiah dan Rok kurang lima ratus dua puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/071.mp3"
     },
     {
       "mulai": 342.38,
       "selesai": 346.93,
       "teks": "Produk yang sudah lunas atau belum punya HPP otomatis dilewati.",
-      "narasiDari": "[friendly] Produk yang sudah lunas atau belum punya HPP otomatis dilewati."
+      "narasiDari": "[friendly] Produk yang sudah lunas atau belum punya h.p.p. otomatis dilewati. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/072.mp3"
     },
     {
       "mulai": 347.28,
       "selesai": 351.37,
       "teks": "Pilih BCA. Saldonya harus cukup untuk membayar semuanya.",
-      "narasiDari": "[friendly] Pilih BCA. Saldonya harus cukup untuk membayar semuanya."
+      "narasiDari": "[friendly] Pilih BCA. Saldonya harus cukup untuk membayar semuanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/073.mp3"
     },
     {
       "mulai": 351.72,
       "selesai": 356.37,
       "teks": "Lampirkan buktinya, lalu klik Bayar Rp1.220.000.",
-      "narasiDari": "[friendly] Lampirkan buktinya, lalu klik Bayar Rp1.220.000."
+      "narasiDari": "[friendly] Lampirkan buktinya, lalu klik Bayar satu juta dua ratus dua puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/074.mp3"
     },
     {
       "mulai": 356.72,
       "selesai": 360.6,
       "teks": "Dua produk langsung lunas dengan satu bukti transfer.",
-      "narasiDari": "[friendly] Dua produk langsung lunas dengan satu bukti transfer."
+      "narasiDari": "[friendly] Dua produk langsung lunas dengan satu bukti transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/075.mp3"
     },
     {
       "mulai": 360.95,
       "selesai": 366.17,
       "teks": "Cara ini untuk melunasi. Kalau baru DP, catat di produknya masing-masing.",
-      "narasiDari": "[friendly] Cara ini untuk melunasi. Kalau baru DP, catat di produknya masing-masing."
+      "narasiDari": "[friendly] Cara ini untuk melunasi. Kalau baru d.p., catat di produknya masing-masing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/076.mp3"
     },
     {
       "mulai": 367.12,
       "selesai": 371.33,
       "teks": "Sekarang Khimar Raisa. Anda beli kainnya, lalu dijahitkan.",
-      "narasiDari": "[friendly] Sekarang Khimar Raisa. Anda beli kainnya, lalu dijahitkan."
+      "narasiDari": "[cheerfully] Sekarang Khimar Raisa. Anda beli kainnya, lalu dijahitkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/077.mp3"
     },
     {
       "mulai": 371.68,
       "selesai": 374.97,
       "teks": "Buka produknya, lalu pilih Produksi Sendiri.",
-      "narasiDari": "[friendly] Buka produknya, lalu pilih Produksi Sendiri."
+      "narasiDari": "[warmly] Buka produknya, lalu pilih Produksi Sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/078.mp3"
     },
     {
       "mulai": 375.32,
       "selesai": 379.8,
       "teks": "Klik Ya, pindah. Pilihan ini hanya berlaku untuk Khimar Raisa.",
-      "narasiDari": "[friendly] Klik Ya, pindah. Pilihan ini hanya berlaku untuk Khimar Raisa."
+      "narasiDari": "[friendly] Klik Ya, pindah. Pilihan ini hanya berlaku untuk Khimar Raisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/079.mp3"
     },
     {
       "mulai": 380.15,
       "selesai": 385.63,
       "teks": "Kolomnya berubah jadi Bahan Baku, Aksesoris, Produksi, Lain-lain, dan Ongkir.",
-      "narasiDari": "[friendly] Kolomnya berubah jadi Bahan Baku, Aksesoris, Produksi, Lain-lain, dan Ongkir."
+      "narasiDari": "[friendly] Kolomnya berubah jadi Bahan Baku, Aksesoris, Produksi, Lain-lain, dan Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/080.mp3"
     },
     {
       "mulai": 385.98,
       "selesai": 390.13,
       "teks": "Kain masuk Bahan Baku. Kancing dan label masuk Aksesoris.",
-      "narasiDari": "[friendly] Kain masuk Bahan Baku. Kancing dan label masuk Aksesoris."
+      "narasiDari": "[friendly] Kain masuk Bahan Baku. Kancing dan label masuk Aksesoris. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/081.mp3"
     },
     {
       "mulai": 390.48,
       "selesai": 392.83,
       "teks": "Bayar penjahit masuk Produksi.",
-      "narasiDari": "[friendly] Bayar penjahit masuk Produksi."
+      "narasiDari": "[friendly] Bayar penjahit masuk Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/082.mp3"
     },
     {
       "mulai": 393.18,
       "selesai": 398.3,
       "teks": "Upah jahitnya Rp130.000. Klik Produksi, isi nominalnya.",
-      "narasiDari": "[friendly] Upah jahitnya Rp130.000. Klik Produksi, isi nominalnya."
+      "narasiDari": "[friendly] Upah jahitnya seratus tiga puluh ribu rupiah. Klik Produksi, isi nominalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/083.mp3"
     },
     {
       "mulai": 398.65,
       "selesai": 400.67,
       "teks": "Pilih Tunai, lalu simpan.",
-      "narasiDari": "[friendly] Pilih Tunai, lalu simpan."
+      "narasiDari": "[friendly] Pilih Tunai, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/084.mp3"
     },
     {
       "mulai": 401.62,
       "selesai": 405.7,
       "teks": "Kainnya dibeli per meter? Biar aplikasi yang menghitung.",
-      "narasiDari": "[friendly] Kainnya dibeli per meter? Biar aplikasi yang menghitung."
+      "narasiDari": "[cheerfully] Kainnya dibeli per meter? Biar aplikasi yang menghitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/085.mp3"
     },
     {
       "mulai": 406.05,
-      "selesai": 410.13,
-      "teks": "Klik Rincian biaya, lalu klik Tambah Item di Bahan Baku.",
-      "narasiDari": "[friendly] Klik Rincian biaya, lalu klik Tambah Item di Bahan Baku."
+      "selesai": 410.4,
+      "teks": "Klik Rincian biaya, pilih Bahan Baku, lalu klik Tambah Item.",
+      "narasiDari": "[friendly] Klik Rincian biaya, pilih Bahan Baku, lalu klik Tambah Item. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/086.mp3"
     },
     {
-      "mulai": 410.48,
-      "selesai": 415.6,
+      "mulai": 410.75,
+      "selesai": 415.87,
       "teks": "Tulis Kain voal, jumlahnya 10 meter, harganya Rp22.000.",
-      "narasiDari": "[friendly] Tulis Kain voal, jumlahnya 10 meter, harganya Rp22.000."
+      "narasiDari": "[warmly] Tulis Kain voal, jumlahnya sepuluh meter, harganya dua puluh dua ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/087.mp3"
     },
     {
-      "mulai": 415.95,
-      "selesai": 419.73,
+      "mulai": 416.22,
+      "selesai": 420.0,
       "teks": "Subtotalnya Rp220.000. Klik Tambah.",
-      "narasiDari": "[friendly] Subtotalnya Rp220.000. Klik Tambah."
+      "narasiDari": "[friendly] Subtotalnya dua ratus dua puluh ribu rupiah. Klik Tambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/088.mp3"
     },
     {
-      "mulai": 420.08,
-      "selesai": 423.63,
+      "mulai": 420.35,
+      "selesai": 423.9,
       "teks": "Ini baru rincian, uangnya belum tercatat keluar.",
-      "narasiDari": "[friendly] Ini baru rincian, uangnya belum tercatat keluar."
+      "narasiDari": "[friendly] Ini baru rincian, uangnya belum tercatat keluar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/089.mp3"
     },
     {
-      "mulai": 423.98,
-      "selesai": 428.5,
+      "mulai": 424.25,
+      "selesai": 428.77,
       "teks": "Klik tombol Catat Rp220.000 ke Biaya Produksi.",
-      "narasiDari": "[friendly] Klik tombol Catat Rp220.000 ke Biaya Produksi."
+      "narasiDari": "[friendly] Klik tombol Catat dua ratus dua puluh ribu rupiah ke Biaya Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/090.mp3"
     },
     {
-      "mulai": 428.85,
-      "selesai": 431.73,
+      "mulai": 429.12,
+      "selesai": 432.0,
       "teks": "Pilih Tunai, lalu klik Catat Sekarang.",
-      "narasiDari": "[friendly] Pilih Tunai, lalu klik Catat Sekarang."
+      "narasiDari": "[friendly] Pilih Tunai, lalu klik Catat Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/091.mp3"
     },
     {
-      "mulai": 432.08,
-      "selesai": 436.57,
+      "mulai": 432.35,
+      "selesai": 436.83,
       "teks": "Mau pakai daftar bahan yang sama? Klik Salin dari Produk Lain.",
-      "narasiDari": "[friendly] Mau pakai daftar bahan yang sama? Klik Salin dari Produk Lain."
+      "narasiDari": "[friendly] Mau pakai daftar bahan yang sama? Klik Salin dari Produk Lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/092.mp3"
     },
     {
-      "mulai": 437.52,
-      "selesai": 443.43,
+      "mulai": 437.78,
+      "selesai": 443.7,
       "teks": "Total biayanya Rp350.000 untuk 10 khimar. Berapa modal satu khimar?",
-      "narasiDari": "[friendly] Total biayanya Rp350.000 untuk 10 khimar. Berapa modal satu khimar?"
+      "narasiDari": "[friendly] Total biayanya tiga ratus lima puluh ribu rupiah untuk sepuluh khimar. Berapa modal satu khimar? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/093.mp3"
     },
     {
-      "mulai": 443.78,
-      "selesai": 447.33,
+      "mulai": 444.05,
+      "selesai": 447.6,
       "teks": "Kembali ke Biaya Produksi, lalu klik Hitung HPP.",
-      "narasiDari": "[friendly] Kembali ke Biaya Produksi, lalu klik Hitung HPP."
+      "narasiDari": "[friendly] Kembali ke Biaya Produksi, lalu klik Hitung h.p.p. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/094.mp3"
     },
     {
-      "mulai": 447.68,
-      "selesai": 450.87,
+      "mulai": 447.95,
+      "selesai": 451.13,
       "teks": "Hasilnya Rp35.000 per pcs.",
-      "narasiDari": "[friendly] Hasilnya Rp35.000 per pcs."
+      "narasiDari": "[friendly] Hasilnya tiga puluh lima ribu rupiah per pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/095.mp3"
     },
     {
-      "mulai": 451.22,
-      "selesai": 457.57,
+      "mulai": 451.48,
+      "selesai": 457.83,
       "teks": "Dijual Rp60.000, jadi untungnya sekitar Rp25.000 per pcs.",
-      "narasiDari": "[friendly] Dijual Rp60.000, jadi untungnya sekitar Rp25.000 per pcs."
+      "narasiDari": "[warmly] Dijual enam puluh ribu rupiah, jadi untungnya sekitar dua puluh lima ribu rupiah per pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/096.mp3"
     },
     {
-      "mulai": 457.92,
-      "selesai": 461.27,
+      "mulai": 458.18,
+      "selesai": 461.53,
       "teks": "Modal tiap warna beda? Ubah angkanya di sini.",
-      "narasiDari": "[friendly] Modal tiap warna beda? Ubah angkanya di sini."
+      "narasiDari": "[friendly] Modal tiap warna beda? Ubah angkanya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/097.mp3"
     },
     {
-      "mulai": 461.62,
-      "selesai": 464.83,
+      "mulai": 461.88,
+      "selesai": 465.1,
       "teks": "Kalau sudah benar, klik Terapkan ke Varian.",
-      "narasiDari": "[friendly] Kalau sudah benar, klik Terapkan ke Varian."
+      "narasiDari": "[friendly] Kalau sudah benar, klik Terapkan ke Varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/098.mp3"
     },
     {
-      "mulai": 465.18,
-      "selesai": 470.07,
+      "mulai": 465.45,
+      "selesai": 470.33,
       "teks": "Jangan dilewati. Tanpa HPP, laba di laporan kelihatan terlalu besar.",
-      "narasiDari": "[friendly] Jangan dilewati. Tanpa HPP, laba di laporan kelihatan terlalu besar."
+      "narasiDari": "[friendly] Jangan dilewati. Tanpa h.p.p., laba di laporan kelihatan terlalu besar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/099.mp3"
     },
     {
-      "mulai": 470.42,
-      "selesai": 474.37,
+      "mulai": 470.68,
+      "selesai": 474.63,
       "teks": "Tunggu semua biaya tercatat dulu, baru hitung HPP-nya.",
-      "narasiDari": "[friendly] Tunggu semua biaya tercatat dulu, baru hitung HPP-nya."
+      "narasiDari": "[friendly] Tunggu semua biaya tercatat dulu, baru hitung h.p.p.-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/100.mp3"
     },
     {
-      "mulai": 475.32,
-      "selesai": 478.4,
+      "mulai": 475.58,
+      "selesai": 478.67,
       "teks": "Mau tahu semua supplier yang belum lunas?",
-      "narasiDari": "[friendly] Mau tahu semua supplier yang belum lunas?"
+      "narasiDari": "[cheerfully] Mau tahu semua supplier yang belum lunas? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/101.mp3"
     },
     {
-      "mulai": 478.75,
-      "selesai": 482.77,
+      "mulai": 479.02,
+      "selesai": 483.03,
       "teks": "Buka Akun, Biaya Produksi, lalu Laporan Biaya Produksi.",
-      "narasiDari": "[friendly] Buka Akun, Biaya Produksi, lalu Laporan Biaya Produksi."
+      "narasiDari": "[friendly] Buka Akun, Biaya Produksi, lalu Laporan Biaya Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/102.mp3"
     },
     {
-      "mulai": 483.12,
-      "selesai": 487.53,
+      "mulai": 483.38,
+      "selesai": 487.8,
       "teks": "Pilih bulannya. Di atas kelihatan uang yang keluar bulan itu.",
-      "narasiDari": "[friendly] Pilih bulannya. Di atas kelihatan uang yang keluar bulan itu."
+      "narasiDari": "[friendly] Pilih bulannya. Di atas kelihatan uang yang keluar bulan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/103.mp3"
     },
     {
-      "mulai": 487.88,
-      "selesai": 492.17,
+      "mulai": 488.15,
+      "selesai": 492.43,
       "teks": "Produksi dan Ongkir dipisah, lengkap dengan sumber dananya.",
-      "narasiDari": "[friendly] Produksi dan Ongkir dipisah, lengkap dengan sumber dananya."
+      "narasiDari": "[friendly] Produksi dan Ongkir dipisah, lengkap dengan sumber dananya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/104.mp3"
     },
     {
-      "mulai": 492.52,
-      "selesai": 494.8,
+      "mulai": 492.78,
+      "selesai": 495.07,
       "teks": "Turun ke Posisi di luar toko.",
-      "narasiDari": "[friendly] Turun ke Posisi di luar toko."
+      "narasiDari": "[warmly] Turun ke Posisi di luar toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/105.mp3"
     },
     {
-      "mulai": 495.15,
-      "selesai": 499.9,
-      "teks": "Isinya produk yang belum lunas, atau barangnya belum datang semua.",
-      "narasiDari": "[friendly] Isinya produk yang belum lunas, atau barangnya belum datang semua."
+      "mulai": 495.42,
+      "selesai": 500.77,
+      "teks": "Isinya produk yang sudah mulai dibayar, tapi belum lunas atau belum datang.",
+      "narasiDari": "[friendly] Isinya produk yang sudah mulai dibayar, tapi belum lunas atau belum datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/106.mp3"
     },
     {
-      "mulai": 500.25,
-      "selesai": 504.33,
+      "mulai": 501.12,
+      "selesai": 505.2,
       "teks": "Total Kekurangan itu uang yang masih harus Anda siapkan.",
-      "narasiDari": "[friendly] Total Kekurangan itu uang yang masih harus Anda siapkan."
+      "narasiDari": "[friendly] Total Kekurangan itu uang yang masih harus Anda siapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/107.mp3"
     },
     {
-      "mulai": 504.68,
-      "selesai": 509.1,
+      "mulai": 505.55,
+      "selesai": 510.9,
+      "teks": "Produk yang belum dibayar sama sekali dicek di Produksi, label Belum Lunas.",
+      "narasiDari": "[friendly] Produk yang belum dibayar sama sekali dicek di Produksi, label Belum Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/108.mp3"
+    },
+    {
+      "mulai": 511.25,
+      "selesai": 515.67,
       "teks": "Ada tulisan Perlu HPP? Klik Atur HPP, lalu lengkapi modalnya.",
-      "narasiDari": "[friendly] Ada tulisan Perlu HPP? Klik Atur HPP, lalu lengkapi modalnya."
+      "narasiDari": "[friendly] Ada tulisan Perlu h.p.p.? Klik Atur h.p.p., lalu lengkapi modalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/109.mp3"
     },
     {
-      "mulai": 509.45,
-      "selesai": 513.0,
+      "mulai": 516.02,
+      "selesai": 519.57,
       "teks": "Perlu dicetak atau dikirim? Klik PDF atau Excel.",
-      "narasiDari": "[friendly] Perlu dicetak atau dikirim? Klik PDF atau Excel."
+      "narasiDari": "[friendly] Perlu dicetak atau dikirim? Klik pe de ef atau Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/110.mp3"
     },
     {
-      "mulai": 513.95,
-      "selesai": 518.17,
+      "mulai": 520.52,
+      "selesai": 524.73,
       "teks": "Semua barang dijahit sendiri? Buka Setelan Biaya Produksi.",
-      "narasiDari": "[friendly] Semua barang dijahit sendiri? Buka Setelan Biaya Produksi."
+      "narasiDari": "[cheerfully] Semua barang dijahit sendiri? Buka Setelan Biaya Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/111.mp3"
     },
     {
-      "mulai": 518.52,
-      "selesai": 522.47,
+      "mulai": 525.08,
+      "selesai": 529.03,
       "teks": "Pilih Produksi Sendiri. Pilihannya langsung tersimpan.",
-      "narasiDari": "[friendly] Pilih Produksi Sendiri. Pilihannya langsung tersimpan."
+      "narasiDari": "[friendly] Pilih Produksi Sendiri. Pilihannya langsung tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/112.mp3"
     },
     {
-      "mulai": 522.82,
-      "selesai": 526.5,
+      "mulai": 529.38,
+      "selesai": 533.07,
       "teks": "Produk yang belum diatur sendiri ikut pilihan ini.",
-      "narasiDari": "[friendly] Produk yang belum diatur sendiri ikut pilihan ini."
+      "narasiDari": "[friendly] Produk yang belum diatur sendiri ikut pilihan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/113.mp3"
     },
     {
-      "mulai": 526.85,
-      "selesai": 530.47,
+      "mulai": 533.42,
+      "selesai": 537.03,
       "teks": "Di Kategori Biaya, nama kategorinya bisa diganti.",
-      "narasiDari": "[friendly] Di Kategori Biaya, nama kategorinya bisa diganti."
+      "narasiDari": "[warmly] Di Kategori Biaya, nama kategorinya bisa diganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/114.mp3"
     },
     {
-      "mulai": 530.82,
-      "selesai": 535.43,
+      "mulai": 537.38,
+      "selesai": 542.0,
       "teks": "Ada biaya sablon? Klik Tambah Kategori, lalu tulis Biaya Sablon.",
-      "narasiDari": "[friendly] Ada biaya sablon? Klik Tambah Kategori, lalu tulis Biaya Sablon."
+      "narasiDari": "[friendly] Ada biaya sablon? Klik Tambah Kategori, lalu tulis Biaya Sablon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/115.mp3"
     },
     {
-      "mulai": 536.38,
-      "selesai": 540.67,
+      "mulai": 542.95,
+      "selesai": 547.23,
       "teks": "Sudah bayar jutaan ke supplier, apa labanya langsung turun?",
-      "narasiDari": "[friendly] Sudah bayar jutaan ke supplier, apa labanya langsung turun?"
+      "narasiDari": "[cheerfully] Sudah bayar jutaan ke supplier, apa labanya langsung turun? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/116.mp3"
     },
     {
-      "mulai": 541.02,
-      "selesai": 545.17,
+      "mulai": 547.58,
+      "selesai": 551.73,
       "teks": "Tidak. Biaya produksi baru dihitung waktu barangnya laku.",
-      "narasiDari": "[friendly] Tidak. Biaya produksi baru dihitung waktu barangnya laku."
+      "narasiDari": "[friendly] Tidak. Biaya produksi baru dihitung waktu barangnya laku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/117.mp3"
     },
     {
-      "mulai": 545.52,
-      "selesai": 548.93,
+      "mulai": 552.08,
+      "selesai": 555.5,
       "teks": "Yang langsung masuk Laba Rugi hanya ongkirnya.",
-      "narasiDari": "[friendly] Yang langsung masuk Laba Rugi hanya ongkirnya."
+      "narasiDari": "[friendly] Yang langsung masuk Laba Rugi hanya ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/118.mp3"
     },
     {
-      "mulai": 549.28,
-      "selesai": 552.7,
+      "mulai": 555.85,
+      "selesai": 559.27,
       "teks": "Jadi jangan dicatat lagi di Biaya Operasional.",
-      "narasiDari": "[friendly] Jadi jangan dicatat lagi di Biaya Operasional."
+      "narasiDari": "[friendly] Jadi jangan dicatat lagi di Biaya Operasional. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/119.mp3"
     },
     {
-      "mulai": 553.05,
-      "selesai": 557.87,
+      "mulai": 559.62,
+      "selesai": 564.43,
       "teks": "Di sana memang ada Biaya Produksi juga, tapi untuk foto dan sampel.",
-      "narasiDari": "[friendly] Di sana memang ada Biaya Produksi juga, tapi untuk foto dan sampel."
+      "narasiDari": "[friendly] Di sana memang ada Biaya Produksi juga, tapi untuk foto dan sampel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/120.mp3"
     },
     {
-      "mulai": 558.22,
-      "selesai": 562.63,
+      "mulai": 564.78,
+      "selesai": 569.2,
       "teks": "Mau karyawan yang mencatat? Beri izin Biaya produksi dan HPP.",
-      "narasiDari": "[friendly] Mau karyawan yang mencatat? Beri izin Biaya produksi dan HPP."
+      "narasiDari": "[friendly] Mau karyawan yang mencatat? Beri izin Biaya produksi dan h.p.p. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/121.mp3"
     },
     {
-      "mulai": 562.98,
-      "selesai": 566.87,
+      "mulai": 569.55,
+      "selesai": 573.43,
       "teks": "Tempatnya di Manajemen Admin, bagian Perizinan Admin.",
-      "narasiDari": "[friendly] Tempatnya di Manajemen Admin, bagian Perizinan Admin."
+      "narasiDari": "[friendly] Tempatnya di Manajemen Admin, bagian Perizinan Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/122.mp3"
     },
     {
-      "mulai": 567.22,
-      "selesai": 571.23,
+      "mulai": 573.78,
+      "selesai": 577.8,
       "teks": "Tanpa izin itu, karyawan tidak bisa melihat modal Anda.",
-      "narasiDari": "[friendly] Tanpa izin itu, karyawan tidak bisa melihat modal Anda."
+      "narasiDari": "[warmly] Tanpa izin itu, karyawan tidak bisa melihat modal Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/123.mp3"
     },
     {
-      "mulai": 572.18,
-      "selesai": 576.13,
+      "mulai": 578.75,
+      "selesai": 582.7,
       "teks": "Habis transfer, langsung catat dan lampirkan buktinya.",
-      "narasiDari": "[warmly] Habis transfer, langsung catat dan lampirkan buktinya."
+      "narasiDari": "[cheerfully] Habis transfer, langsung catat dan lampirkan buktinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/124.mp3"
     },
     {
-      "mulai": 576.48,
-      "selesai": 580.3,
+      "mulai": 583.05,
+      "selesai": 586.87,
       "teks": "Sebelum melunasi, cocokkan dulu tagihan suppliernya.",
-      "narasiDari": "[friendly] Sebelum melunasi, cocokkan dulu tagihan suppliernya."
+      "narasiDari": "[friendly] Sebelum melunasi, cocokkan dulu tagihan suppliernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/125.mp3"
     },
     {
-      "mulai": 580.65,
-      "selesai": 585.0,
+      "mulai": 587.22,
+      "selesai": 591.57,
       "teks": "Seminggu sekali, lihat Total Kekurangan supaya uangnya siap.",
-      "narasiDari": "[friendly] Seminggu sekali, lihat Total Kekurangan supaya uangnya siap."
+      "narasiDari": "[friendly] Seminggu sekali, lihat Total Kekurangan supaya uangnya siap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/126.mp3"
     },
     {
-      "mulai": 585.35,
-      "selesai": 589.1,
+      "mulai": 591.92,
+      "selesai": 595.67,
       "teks": "Coba mulai dari satu produk yang sedang diproduksi.",
-      "narasiDari": "[friendly] Coba mulai dari satu produk yang sedang diproduksi."
+      "narasiDari": "[cheerfully] Coba mulai dari satu produk yang sedang diproduksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/127.mp3"
     },
     {
-      "mulai": 589.45,
-      "selesai": 591.05,
+      "mulai": 596.02,
+      "selesai": 597.62,
       "teks": "Selamat bekerja!",
-      "narasiDari": "[cheerfully] Selamat bekerja!"
+      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A29-biaya-produksi/128.mp3"
     }
   ],
   "ringkasan": [
