@@ -141,7 +141,9 @@ if (id >= "13") {
   // A20 (25 Des 2026): sorotan 22 huruf tidak bisa membungkus, jadi judulnya terpotong di tepi kanan.
   if ((nas.sorotJudul ?? "").length > 18) GAGAL(`sorotJudul "${nas.sorotJudul}" ${nas.sorotJudul.length} huruf (maks 18): terpotong di tepi kanan kartu judul dan sampul`);
   if (nas.sorotJudul && !nas.judul.includes(nas.sorotJudul)) GAGAL(`sorotJudul "${nas.sorotJudul}" tidak ada di judul`);
-  nas.langkah.forEach((l, i) => { if (lebar ? lebar[i] > 17.6 : taksir(l.judul) > 28 || l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar${lebar ? ` (${lebar[i].toFixed(1)} em, maks 17,6)` : ""}, terpotong jadi "…" di bar langkah`); });
+  // A00 (25 Des 2026): dengan ≤ 5 langkah semua lingkaran nomornya digambar, jadi ruang judulnya lebih sempit (5 langkah = 11,4 em).
+  const maksJudul = nas.langkah.length > 5 ? 17.6 : Math.min(17.6, (846 - 64 * nas.langkah.length) / 46);
+  nas.langkah.forEach((l, i) => { if (lebar ? lebar[i] > maksJudul : taksir(l.judul) > (28 * maksJudul) / 17.6 || l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar${lebar ? ` (${lebar[i].toFixed(1)} em, maks ${maksJudul.toFixed(1)})` : ""}, terpotong jadi "…" di bar langkah`); });
 }
 
 // 2d. Episode beranalogi (A03, pemilik 24 Des 2026: "Layar kelolify ya tunjukkan juga caranya"; SOP 7c): tiap langkah = analogi dulu, lalu

@@ -2,7 +2,7 @@
   "id": "A00-login-admin",
   "status": "disetujui",
   "seri": "admin",
-  "catatan": "Episode 0 serial admin: buka alamat toko + /admin di Google Chrome, install aplikasi admin, lalu login dari aplikasinya (permintaan pemilik 25 Des 2026, naskah disetujui hari itu). Waktu masih perkiraan. Halaman admin = contoh.kelolify.com; Chrome dan layar utama HP = mockup ep6. Bagian iPhone ditambahkan atas pilihan pemilik di kartu persetujuan 25 Des 2026. Tidak dibahas: langkah lupa password (cukup disebut), akun bukan admin.",
+  "catatan": "Episode 0 serial admin: buka alamat toko + /admin di Google Chrome, install aplikasi admin, lalu login dari aplikasinya (permintaan pemilik 25 Des 2026, naskah disetujui hari itu). Halaman admin = contoh.kelolify.com; Chrome dan layar utama HP = mockup ep6. Bagian iPhone ditambahkan atas pilihan pemilik di kartu persetujuan 25 Des 2026. Tidak dibahas: langkah lupa password (cukup disebut), akun bukan admin.",
   "label": "Tutorial admin · Episode 0",
   "judul": "Cara login sebagai admin",
   "sorotJudul": "login",
@@ -15,7 +15,7 @@
   "langkah": [
     {
       "nomor": 1,
-      "judul": "Buka alamat admin di Chrome",
+      "judul": "Buka alamat admin",
       "mulai": 0.3
     },
     {
@@ -25,12 +25,12 @@
     },
     {
       "nomor": 3,
-      "judul": "Lewat menu Chrome: Instal",
+      "judul": "Lewat menu Chrome",
       "mulai": 64.89
     },
     {
       "nomor": 4,
-      "judul": "iPhone: Tambah ke Layar Utama",
+      "judul": "Khusus iPhone",
       "mulai": 81.69
     },
     {
