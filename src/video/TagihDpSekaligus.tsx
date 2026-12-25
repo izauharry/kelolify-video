@@ -298,7 +298,7 @@ const UTAMA = 17; // Butik Aisyah
 const KISI = { x: 60, y: 480, kolom: 5, w: 180, h: 126 } as const;
 const LEMBAR40 = NAMA40.map((nama, i) => ({
   nama,
-  pcs: nama === "Butik Aisyah" ? 5 : 2 + Math.floor(random(`pcs${i}`) * 7),
+  pcs: ORANG.find(([n]) => n === nama)?.[1] ?? 2 + Math.floor(random(`pcs${i}`) * 7),
   x: KISI.x + (i % KISI.kolom) * KISI.w + 4,
   y: KISI.y + Math.floor(i / KISI.kolom) * KISI.h + 5,
   terbang: 26.2 + i * 0.042,

@@ -62,6 +62,7 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
   `src/video/RekapPoDariChat.tsx`. Narasi di `public/suara/konten/` (tidak di-commit, salin dari folder project sebelum render).
   Benda yang jatuh datang dari samping, tidak melewati judul. Pratinjau `--scale=0.6` (0,667 ditolak: ukuran tidak bulat).
   Judul, meja, chat besar, tombol HP, dan efek suara bersama ada di `src/video/reels/bersama.tsx`; `qa-visual.mjs` mengenali `R01-…` (maks 60 dtk).
+  Angka milik satu nama harus sama di semua adegan: ambil dari satu daftar, jangan diacak ulang (R02: pcs dan DP pernah berbeda).
 - Skill: `viral-hooks` (hook), `explainer-video` (susunan), `motion-art-direction` dan `animation-principles` (gerak).
 - Bahan ide: konsep foto lama pemilik, ambil konteksnya saja. Cek ulang klaimnya ke repo Kelolify.
 
