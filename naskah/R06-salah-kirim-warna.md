@@ -1,8 +1,8 @@
 # R06 · Salah kirim warna
 
-- **Status:** naskah menunggu persetujuan pemilik (25 Des 2026)
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara di-ACC 25 Des 19.06 WIB; selesai, versi penuh di-OK pemilik 25 Des 20.12 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 6 (konten Reels dan TikTok, maksimal 1 menit)
-- **Komposisi:** `SalahKirimWarna` (belum dibuat)
+- **Komposisi:** `SalahKirimWarna`
 - **Durasi:** perkiraan 50 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
@@ -27,7 +27,7 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | 1 | Pernah salah kirim warna? | sama |
 | 2 | Paketnya sudah sampai di luar kota. Waktu dibuka, isinya Navy. Padahal yang dipesan Black. | sama |
 | 3 | Harus kirim ulang, bayar ongkir lagi, dan pelanggannya sudah telanjur kesal. | sama |
-| 4 | Di Kelolify, tiap barang discan dulu sebelum masuk dus. Bisa pakai kamera HP. | Di Kelolifai, tiap barang discan dulu sebelum masuk dus. Bisa pakai kamera hapé. |
+| 4 | Di Kelolify, tiap barang discan dulu sebelum masuk dus. Bisa pakai kamera HP. | Di Kelolifai, tiap barang di-scan dulu sebelum masuk dus. Bisa pakai kamera hapé. |
 | 5 | Kalau barangnya benar, hitungannya naik. Kalau salah warna, langsung bunyi. Bukan isi paket ini. | sama |
 | 6 | Sari ganti dengan yang Black, scan lagi, paket lengkap. Baru dusnya dilakban. | sama |
 | 7 | Salahnya ketahuan di meja Sari, sebelum paketnya berangkat. | sama |
