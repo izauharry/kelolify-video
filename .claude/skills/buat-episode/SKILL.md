@@ -279,10 +279,12 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    punya numpy dan Pillow: bawaan ekstensi Windows-MCP). Pemilik di luar rumah dan perlu menontonnya dari HP → render salinannya di cloud (8 menit video ±55 menit).
    **Zip aset** (A05): ikutkan juga suara jadi `out/.render/<id>-suara-*` (.wav atau .flac; PC tidak membuat ulang, hemat ±9 menit) dan pratinjaunya untuk `--banding`. Komponen bersama
    berubah sesudah pratinjau → render ulang semua potongan yang terkena, supaya `--banding` tidak GAGAL karena baris subtitle berbeda.
-   **Tab render di PC: `--serentak 4`** (A10, 24 Des 2026): dengan 8 tab, render penuh gagal kehabisan memori walaupun RAM bebas 7 GB; dengan 4 tab, episode 8,5 menit
-   selesai ±27 menit. Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
-   **Memori PC tetap bisa habis dengan 4 tab** (A12, 24 Des 2026: kode 0xC000012D, gagal tiga kali karena aplikasi Android/WSA dan Chrome terbuka): cek sisa commit
-   Windows sebelum mulai; di bawah ±4 GB pakai `--serentak 2` dan `--cache-video 300` (A15: 12 bingkai/dtk, episode 11 menit selesai 54 menit tanpa gagal). Jalankan ulang perintah yang sama: potongan yang jadi dipakai lagi.
+   **Tab render di PC: jangan isi `--serentak` dan `--cache-video`** (25 Des 2026, RAM 32 GB): `render-potongan.mjs` memilih sendiri dari sisa memori Windows:
+   ≥ 14 GB → 8 tab / 3000 MB, ≥ 8 GB → 4 / 600, di bawahnya 2 / 300. Diukur pada 600 bingkai A23: 4 tab 19,0 bingkai/dtk, 6 tab 21,6, 8 tab 22,0, 12 tab 22,2;
+   di 8 tab CPU 85% dan RAM masih bebas 14 GB, jadi menambah tab, cache, atau dua render berjajar tidak menolong. PC sedang dipakai kerja → `--serentak 6`.
+   Gagal karena memori (0xC000012D, "Compositor quit"): jalankan ulang perintah yang sama, potongan yang jadi dipakai lagi. `remotion render` biasa (Reels):
+   `--concurrency=8`. Perangkat berubah → ukur lagi dengan `scripts/ukur-render.mjs` saat tidak ada render lain.
+   Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
    **Antrean di PC dipasang terlepas dari sesi** (A19, 25 Des 2026): sesi PC bisa dijeda saat menganggur dan penantian di dalamnya ikut berhenti. Pakai `antre.ps1` di `out/kirim-<id>`
    yang menunggu mp4 episode sebelumnya, lalu merender dan mengulang sendiri kalau gagal (A19 gagal dua kali karena memori walaupun `--serentak 2`, lolos di ulangan ketiga).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
