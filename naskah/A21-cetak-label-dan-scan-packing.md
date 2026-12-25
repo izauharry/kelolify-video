@@ -1,6 +1,6 @@
 # A21 · Cetak label barang dan Scan Packing (serial tutorial admin)
 
-- **Status:** draf versi 1, menunggu persetujuan pemilik (25 Des 2026).
+- **Status:** versi 1 disetujui pemilik 25 Des 2026, 07.21 WIB.
 - **Data:** `naskah/tutorial/A21-cetak-label-dan-scan-packing.json` (21 langkah, 162 kalimat, perkiraan 12,5 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda.
 - **Topik:** ditafsirkan dari usulan urutan di episode 16 (barcode, Pengaturan Print, Scan Packing); belum dikonfirmasi pemilik.
@@ -8,7 +8,8 @@
 
 ## Fakta yang dipegang naskah
 Dilihat di layar contoh.kelolify.com 25 Des 2026, tanpa menyimpan apa pun: Cetak Barcode, Daftar Cetak, form template di lima jenis dokumen (surat jalan dilihat
-di format thermal), Stasiun Cetak, antrean Scan Packing, layar scan satu paket. Sisanya dibaca dari kode aplikasi, belum dijalankan.
+di format thermal), Stasiun Cetak, antrean Scan Packing, layar scan satu paket. Alur scan, foto, label resi, dan Selesai & Kirim dijalankan dengan paket percobaan
+25 Des 2026: hasil layarnya sama dengan naskah, tidak ada kalimat yang berubah. Sisanya dibaca dari kode aplikasi.
 - Template barcode bawaan form: A4 210 × 297, label 64 × 34, 3 kolom, jarak 0 = 24 label per halaman (terbaca di form). 30 label = 2 lembar.
 - Kode tempel mulai dari 1 tiap kali cetak. Label Resi bawaan 100 × 100 mm; berat dan ongkir bawaannya tidak dicetak.
 - Ongkir di label dropship ikut terbaca pembeli akhir (keterangan di form). Struk surat jalan thermal dropship menyembunyikan logo, harga, dan tagihan.
@@ -22,7 +23,9 @@ di format thermal), Stasiun Cetak, antrean Scan Packing, layar scan satu paket. 
 
 ## Rencana rekam (sesudah naskah disetujui)
 - Data baru khusus A21: produk **Khimar Aisha** (Dusty, Black, Navy, stok 10) dan pelanggan **Ratih** dengan satu paket Dusty 2 + Black 1, ongkir beres.
-- Coba alur scan, foto, dan Selesai & Kirim dengan paket percobaan dulu, sebelum suara dibuat. Kalau tulisannya berbeda, naskah disesuaikan.
+- Urutan: Cetak Barcode (langkah 11–12, 10 per warna = 30 label) direkam SEBELUM pesanan Ratih dibuat, karena jumlah label mengikuti stok.
+- "Batalkan" membatalkan scan benar yang terakhir, walau scan sesudahnya ditolak. Rekam dengan urutan yang tidak membingungkan.
+- Data dibuat lewat `scripts/rekam/A21-langkah.cjs`. Paket percobaan "UJI A21 …" tidak boleh tampil di video.
 - Selesai & Kirim hanya bisa direkam sekali per paket.
 - Pengaturan Print toko contoh tidak disimpan: tombol Simpan dan Pakai Ini dijawab tiruan (pola `A11-samarkan.js`). Stasiun Cetak juga tiruan.
 - Kamera dan jendela cetak tidak ikut terpotret: dibuat tiruannya di halaman, dengan label asli dari pembuat label aplikasi.
