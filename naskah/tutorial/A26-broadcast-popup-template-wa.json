@@ -1,0 +1,1055 @@
+{
+  "id": "A26-broadcast-popup-template-wa",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan.",
+  "label": "Tutorial admin · Episode 26",
+  "judul": "Kirim kabar ke pelanggan sekaligus",
+  "sorotJudul": "sekaligus",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A26-broadcast-popup-template-wa",
+  "potong": {
+    "mulai": 0,
+    "selesai": 696.375
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Tiga cara menyapa pelanggan",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Broadcast: pilih penerima",
+      "mulai": 31.389
+    },
+    {
+      "nomor": 3,
+      "judul": "Tulis Judul dan Isi",
+      "mulai": 88.911
+    },
+    {
+      "nomor": 4,
+      "judul": "Link tujuan dan Tandai Penting",
+      "mulai": 109.551
+    },
+    {
+      "nomor": 5,
+      "judul": "Kirim broadcast",
+      "mulai": 152.717
+    },
+    {
+      "nomor": 6,
+      "judul": "Jadwalkan broadcast",
+      "mulai": 190.04
+    },
+    {
+      "nomor": 7,
+      "judul": "Riwayat Broadcast",
+      "mulai": 221.309
+    },
+    {
+      "nomor": 8,
+      "judul": "Popup Toko: nama dan gambar",
+      "mulai": 261.306
+    },
+    {
+      "nomor": 9,
+      "judul": "Isi popup: teks",
+      "mulai": 303.414
+    },
+    {
+      "nomor": 10,
+      "judul": "Hitung Mundur dan tombol",
+      "mulai": 323.701
+    },
+    {
+      "nomor": 11,
+      "judul": "Kondisi Muncul",
+      "mulai": 375.382
+    },
+    {
+      "nomor": 12,
+      "judul": "Muncul di Halaman",
+      "mulai": 404.611
+    },
+    {
+      "nomor": 13,
+      "judul": "Frekuensi dan Periode Tampil",
+      "mulai": 430.955
+    },
+    {
+      "nomor": 14,
+      "judul": "Pratinjau dan Simpan Popup",
+      "mulai": 472.642
+    },
+    {
+      "nomor": 15,
+      "judul": "Atur daftar popup",
+      "mulai": 499.406
+    },
+    {
+      "nomor": 16,
+      "judul": "Kenalan dengan Template WhatsApp",
+      "mulai": 538.488
+    },
+    {
+      "nomor": 17,
+      "judul": "Ubah isi pesan",
+      "mulai": 586.37
+    },
+    {
+      "nomor": 18,
+      "judul": "Jaga tulisan kurung siku",
+      "mulai": 617.217
+    },
+    {
+      "nomor": 19,
+      "judul": "Pakai yang mana?",
+      "mulai": 664.395
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.116,
+      "teks": "Halo! Mau kasih kabar ke pelanggan, tapi capek chat satu-satu?"
+    },
+    {
+      "mulai": 5.466,
+      "selesai": 9.621,
+      "teks": "Di Kelolify ada tiga cara, dan hari ini kita coba semuanya."
+    },
+    {
+      "mulai": 9.971,
+      "selesai": 14.267,
+      "teks": "Pertama, Broadcast: kabar yang masuk ke notifikasi pelanggan."
+    },
+    {
+      "mulai": 14.617,
+      "selesai": 19.124,
+      "teks": "Kedua, Popup Toko: pengumuman yang muncul saat toko Anda dibuka."
+    },
+    {
+      "mulai": 19.474,
+      "selesai": 23.488,
+      "teks": "Ketiga, Template WhatsApp: isi pesan di tombol-tombol WA."
+    },
+    {
+      "mulai": 23.838,
+      "selesai": 27.077,
+      "teks": "Contohnya, PO Gamis Nayra sebentar lagi tutup."
+    },
+    {
+      "mulai": 27.427,
+      "selesai": 31.089,
+      "teks": "Yuk, kita kabari pelanggan supaya tidak ketinggalan."
+    },
+    {
+      "mulai": 31.739,
+      "selesai": 33.923,
+      "teks": "Klik Akun di kanan bawah layar.",
+      "sorot": "Akun"
+    },
+    {
+      "mulai": 34.273,
+      "selesai": 38.357,
+      "teks": "Geser ke kelompok Komunikasi, lalu klik Broadcast & Popup.",
+      "sorot": "Broadcast & Popup"
+    },
+    {
+      "mulai": 38.707,
+      "selesai": 41.946,
+      "teks": "Di atas ada dua tab, Broadcast dan Popup Toko."
+    },
+    {
+      "mulai": 42.296,
+      "selesai": 44.127,
+      "teks": "Kita mulai dari Broadcast."
+    },
+    {
+      "mulai": 44.477,
+      "selesai": 47.224,
+      "teks": "Broadcast ini bukan pesan WhatsApp, ya."
+    },
+    {
+      "mulai": 47.574,
+      "selesai": 51.658,
+      "teks": "Kabarnya masuk ke lonceng notifikasi di website toko Anda."
+    },
+    {
+      "mulai": 52.008,
+      "selesai": 54.896,
+      "teks": "Pertama, tentukan dulu siapa penerimanya."
+    },
+    {
+      "mulai": 55.246,
+      "selesai": 59.612,
+      "teks": "Semua pengguna: dikirim ke semua pelanggan yang akunnya aktif.",
+      "sorot": "Semua pengguna"
+    },
+    {
+      "mulai": 59.962,
+      "selesai": 63.835,
+      "teks": "Pilihan di sebelahnya untuk mengirim ke satu grup saja."
+    },
+    {
+      "mulai": 64.185,
+      "selesai": 68.904,
+      "teks": "Pilihan Per admin handler untuk pelanggan yang dipegang satu admin.",
+      "sorot": "Per admin handler"
+    },
+    {
+      "mulai": 69.254,
+      "selesai": 73.056,
+      "teks": "Orang tertentu: Anda cari dan centang sendiri namanya.",
+      "sorot": "Orang tertentu"
+    },
+    {
+      "mulai": 73.406,
+      "selesai": 77.28,
+      "teks": "Kabar ini khusus Agen, jadi klik pilihan yang per grup."
+    },
+    {
+      "mulai": 77.63,
+      "selesai": 79.672,
+      "teks": "Lalu pilih Agen di daftarnya."
+    },
+    {
+      "mulai": 80.022,
+      "selesai": 84.599,
+      "teks": "Penerima valid di bawah menunjukkan berapa orang yang akan dapat.",
+      "sorot": "Penerima valid"
+    },
+    {
+      "mulai": 84.949,
+      "selesai": 88.611,
+      "teks": "Pelanggan yang belum punya akun tidak ikut dihitung."
+    },
+    {
+      "mulai": 89.261,
+      "selesai": 91.304,
+      "teks": "Sekarang kita tulis kabarnya."
+    },
+    {
+      "mulai": 91.654,
+      "selesai": 94.33,
+      "teks": "Isi Judul: PO Gamis Nayra tutup besok.",
+      "sorot": "Judul"
+    },
+    {
+      "mulai": 94.68,
+      "selesai": 97.637,
+      "teks": "Judul yang pendek lebih enak dibaca di HP."
+    },
+    {
+      "mulai": 97.987,
+      "selesai": 100.593,
+      "teks": "Di kolom Isi, tulis kabar lengkapnya.",
+      "sorot": "Isi"
+    },
+    {
+      "mulai": 100.943,
+      "selesai": 104.464,
+      "teks": "Misalnya, \"Yang mau ikut, pesan hari ini ya, Kak.\""
+    },
+    {
+      "mulai": 104.814,
+      "selesai": 109.251,
+      "teks": "Isinya paling panjang 500 huruf, jadi langsung ke intinya saja."
+    },
+    {
+      "mulai": 109.901,
+      "selesai": 114.337,
+      "teks": "Supaya pelanggan langsung sampai ke produknya, isi Link tujuan.",
+      "sorot": "Link tujuan"
+    },
+    {
+      "mulai": 114.687,
+      "selesai": 118.772,
+      "teks": "Buka dulu produknya di website toko, lalu salin alamatnya."
+    },
+    {
+      "mulai": 119.122,
+      "selesai": 124.192,
+      "teks": "Yang dipakai hanya bagian setelah nama website, mulai dari garis miring."
+    },
+    {
+      "mulai": 124.542,
+      "selesai": 126.937,
+      "teks": "Jadi isinya: /product/gamis-nayra."
+    },
+    {
+      "mulai": 127.287,
+      "selesai": 131.723,
+      "teks": "Kalau dikosongkan, kabarnya tetap terkirim, hanya tanpa tujuan."
+    },
+    {
+      "mulai": 132.073,
+      "selesai": 134.256,
+      "teks": "Di bawahnya ada Tandai Penting.",
+      "sorot": "Tandai Penting"
+    },
+    {
+      "mulai": 134.606,
+      "selesai": 138.691,
+      "teks": "Pelanggan bisa mematikan notifikasi pengumuman di akunnya."
+    },
+    {
+      "mulai": 139.041,
+      "selesai": 143.196,
+      "teks": "Kalau ini dinyalakan, kabar Anda tetap masuk ke loncengnya."
+    },
+    {
+      "mulai": 143.546,
+      "selesai": 148.827,
+      "teks": "Pakai untuk yang memang penting, misalnya toko libur atau rekening berubah."
+    },
+    {
+      "mulai": 149.177,
+      "selesai": 152.417,
+      "teks": "Untuk kabar promo, biarkan saja tidak menyala."
+    },
+    {
+      "mulai": 153.067,
+      "selesai": 156.658,
+      "teks": "Sebelum dikirim, baca sekali lagi judul dan isinya."
+    },
+    {
+      "mulai": 157.008,
+      "selesai": 160.811,
+      "teks": "Broadcast yang sudah terkirim tidak bisa ditarik lagi."
+    },
+    {
+      "mulai": 161.161,
+      "selesai": 165.035,
+      "teks": "Kalau sudah benar, klik tombol Kirim yang paling bawah.",
+      "sorot": "Kirim"
+    },
+    {
+      "mulai": 165.385,
+      "selesai": 168.413,
+      "teks": "Akan muncul kotak konfirmasi, lalu klik OK."
+    },
+    {
+      "mulai": 168.763,
+      "selesai": 173.129,
+      "teks": "Kalau ada tulisan \"Broadcast terkirim\", kabarnya sudah sampai."
+    },
+    {
+      "mulai": 173.479,
+      "selesai": 177.211,
+      "teks": "Sekarang kita lihat dari HP Bu Rina, salah satu Agen."
+    },
+    {
+      "mulai": 177.561,
+      "selesai": 179.956,
+      "teks": "Di loncengnya ada notifikasi baru."
+    },
+    {
+      "mulai": 180.306,
+      "selesai": 184.883,
+      "teks": "Bu Rina klik kabarnya, dan langsung masuk ke halaman Gamis Nayra."
+    },
+    {
+      "mulai": 185.233,
+      "selesai": 189.74,
+      "teks": "Kalau notifikasi HP-nya aktif, kabarnya juga muncul di layar HP."
+    },
+    {
+      "mulai": 190.39,
+      "selesai": 193.77,
+      "teks": "Kabarnya mau dikirim besok? Isi kolom Jadwalkan.",
+      "sorot": "Jadwalkan"
+    },
+    {
+      "mulai": 194.12,
+      "selesai": 198.909,
+      "teks": "Pilih tanggal dan jamnya, nanti tombol Kirim berubah jadi Jadwalkan."
+    },
+    {
+      "mulai": 199.259,
+      "selesai": 202.217,
+      "teks": "Tapi ada yang perlu Anda tahu soal jamnya."
+    },
+    {
+      "mulai": 202.567,
+      "selesai": 206.229,
+      "teks": "Jadwal dicek sekali sehari, sekitar pukul 09.41 WIB."
+    },
+    {
+      "mulai": 206.579,
+      "selesai": 210.804,
+      "teks": "Jadwal juga dicek setiap Anda membuka halaman Broadcast ini.",
+      "sorot": "Broadcast"
+    },
+    {
+      "mulai": 211.154,
+      "selesai": 213.267,
+      "teks": "Misalnya Anda isi jam 1 siang."
+    },
+    {
+      "mulai": 213.617,
+      "selesai": 216.575,
+      "teks": "Kabarnya bisa baru terkirim besok paginya."
+    },
+    {
+      "mulai": 216.925,
+      "selesai": 221.009,
+      "teks": "Jadi kalau jamnya harus pas, kirim langsung saja saat itu."
+    },
+    {
+      "mulai": 221.659,
+      "selesai": 225.603,
+      "teks": "Semua kabar yang pernah dibuat ada di Riwayat Broadcast.",
+      "sorot": "Riwayat Broadcast"
+    },
+    {
+      "mulai": 225.953,
+      "selesai": 229.051,
+      "teks": "Terkirim: kabarnya sudah masuk ke pelanggan.",
+      "sorot": "Terkirim"
+    },
+    {
+      "mulai": 229.401,
+      "selesai": 231.866,
+      "teks": "Terjadwal: masih menunggu waktunya.",
+      "sorot": "Terjadwal"
+    },
+    {
+      "mulai": 232.216,
+      "selesai": 235.949,
+      "teks": "Dibatalkan: jadwalnya dibatalkan, jadi tidak dikirim.",
+      "sorot": "Dibatalkan"
+    },
+    {
+      "mulai": 236.299,
+      "selesai": 240.454,
+      "teks": "Yang masih Terjadwal bisa dihentikan lewat tombol Batalkan.",
+      "sorot": "Batalkan"
+    },
+    {
+      "mulai": 240.804,
+      "selesai": 245.592,
+      "teks": "Di kabar yang sudah terkirim, terlihat berapa orang yang membacanya."
+    },
+    {
+      "mulai": 245.942,
+      "selesai": 249.675,
+      "teks": "Kalau yang baca sedikit, coba judul yang lebih jelas."
+    },
+    {
+      "mulai": 250.025,
+      "selesai": 253.475,
+      "teks": "Mau pakai kabar yang sama lagi? Klik Kirim Ulang.",
+      "sorot": "Kirim Ulang"
+    },
+    {
+      "mulai": 253.825,
+      "selesai": 256.713,
+      "teks": "Tenang, kabarnya belum langsung terkirim."
+    },
+    {
+      "mulai": 257.063,
+      "selesai": 261.006,
+      "teks": "Isinya masuk ke kolom di atas, jadi bisa Anda ubah dulu."
+    },
+    {
+      "mulai": 261.656,
+      "selesai": 265.318,
+      "teks": "Broadcast hanya sampai ke pelanggan yang punya akun."
+    },
+    {
+      "mulai": 265.668,
+      "selesai": 269.401,
+      "teks": "Kalau mau dilihat semua pengunjung toko, pakai popup."
+    },
+    {
+      "mulai": 269.751,
+      "selesai": 272.708,
+      "teks": "Klik tab Popup Toko, lalu klik Buat Popup.",
+      "sorot": "Buat Popup"
+    },
+    {
+      "mulai": 273.058,
+      "selesai": 275.875,
+      "teks": "Isi Nama Popup, misalnya PO Gamis Nayra.",
+      "sorot": "Nama Popup"
+    },
+    {
+      "mulai": 276.225,
+      "selesai": 280.592,
+      "teks": "Nama ini hanya untuk catatan Anda, pelanggan tidak melihatnya."
+    },
+    {
+      "mulai": 280.942,
+      "selesai": 283.054,
+      "teks": "Di bawahnya ada centang Aktif.",
+      "sorot": "Aktif"
+    },
+    {
+      "mulai": 283.404,
+      "selesai": 287.559,
+      "teks": "Kalau dicentang, popupnya langsung tampil setelah disimpan."
+    },
+    {
+      "mulai": 287.909,
+      "selesai": 292.416,
+      "teks": "Berikutnya gambar. Klik Unggah Gambar Popup, lalu pilih fotonya.",
+      "sorot": "Unggah Gambar Popup"
+    },
+    {
+      "mulai": 292.766,
+      "selesai": 295.372,
+      "teks": "Gambarnya juga bisa diklik pelanggan."
+    },
+    {
+      "mulai": 295.722,
+      "selesai": 298.539,
+      "teks": "Isi tujuannya di kolom Gambar diklik ke.",
+      "sorot": "Gambar diklik ke"
+    },
+    {
+      "mulai": 298.889,
+      "selesai": 303.114,
+      "teks": "Gambar ini tidak wajib, popup berisi tulisan saja juga bisa."
+    },
+    {
+      "mulai": 303.764,
+      "selesai": 307.074,
+      "teks": "Sekarang kita isi tulisannya. Klik Tambah Teks.",
+      "sorot": "Tambah Teks"
+    },
+    {
+      "mulai": 307.424,
+      "selesai": 309.889,
+      "teks": "Tulis: PO Gamis Nayra segera tutup."
+    },
+    {
+      "mulai": 310.239,
+      "selesai": 312.985,
+      "teks": "Ukurannya ada Kecil, Normal, dan Besar."
+    },
+    {
+      "mulai": 313.335,
+      "selesai": 317.279,
+      "teks": "Untuk judul seperti ini, pilih Besar lalu centang Tebal.",
+      "sorot": "Tebal"
+    },
+    {
+      "mulai": 317.629,
+      "selesai": 320.375,
+      "teks": "Letaknya bisa Kiri, Tengah, atau Kanan."
+    },
+    {
+      "mulai": 320.725,
+      "selesai": 323.401,
+      "teks": "Warna tulisannya juga bisa Anda ganti."
+    },
+    {
+      "mulai": 324.051,
+      "selesai": 327.995,
+      "teks": "Supaya pelanggan tahu sisa waktunya, klik Hitung Mundur.",
+      "sorot": "Hitung Mundur"
+    },
+    {
+      "mulai": 328.345,
+      "selesai": 332.077,
+      "teks": "Isi Target Waktu dengan tanggal dan jam PO-nya tutup.",
+      "sorot": "Target Waktu"
+    },
+    {
+      "mulai": 332.427,
+      "selesai": 334.892,
+      "teks": "Teks di atas diisi: PO tutup dalam.",
+      "sorot": "Teks di atas"
+    },
+    {
+      "mulai": 335.242,
+      "selesai": 338.482,
+      "teks": "Teks saat waktu habis diisi: PO sudah ditutup.",
+      "sorot": "Teks saat waktu habis"
+    },
+    {
+      "mulai": 338.832,
+      "selesai": 343.127,
+      "teks": "Hitungan ini hanya tampilan, jadi PO-nya tidak ikut tertutup."
+    },
+    {
+      "mulai": 343.477,
+      "selesai": 345.52,
+      "teks": "Terakhir, klik Tambah Tombol.",
+      "sorot": "Tambah Tombol"
+    },
+    {
+      "mulai": 345.87,
+      "selesai": 348.968,
+      "teks": "Isi Tulisan Tombol, misalnya Pesan Sekarang.",
+      "sorot": "Tulisan Tombol"
+    },
+    {
+      "mulai": 349.318,
+      "selesai": 353.966,
+      "teks": "Untuk Link Tujuan, klik Pilih, jadi alamatnya tidak perlu diketik.",
+      "sorot": "Pilih"
+    },
+    {
+      "mulai": 354.316,
+      "selesai": 358.33,
+      "teks": "Di sini ada pilihan Halaman, Produk, Kategori, dan Merek."
+    },
+    {
+      "mulai": 358.68,
+      "selesai": 362.976,
+      "teks": "URL Manual untuk link lain, misalnya link grup WhatsApp Anda.",
+      "sorot": "URL Manual"
+    },
+    {
+      "mulai": 363.326,
+      "selesai": 366.777,
+      "teks": "Klik Produk, cari Gamis Nayra, lalu klik namanya.",
+      "sorot": "Produk"
+    },
+    {
+      "mulai": 367.127,
+      "selesai": 371.07,
+      "teks": "Urutan isinya bisa dipindah dengan panah atas dan bawah."
+    },
+    {
+      "mulai": 371.42,
+      "selesai": 375.082,
+      "teks": "Kalau ada yang tidak dipakai, klik tempat sampahnya."
+    },
+    {
+      "mulai": 375.732,
+      "selesai": 379.324,
+      "teks": "Berikutnya, siapa saja yang akan melihat popup ini?"
+    },
+    {
+      "mulai": 379.674,
+      "selesai": 382.209,
+      "teks": "Ada empat pilihan di Kondisi Muncul.",
+      "sorot": "Kondisi Muncul"
+    },
+    {
+      "mulai": 382.559,
+      "selesai": 386.221,
+      "teks": "Semua pengunjung: siapa saja yang membuka toko Anda.",
+      "sorot": "Semua pengunjung"
+    },
+    {
+      "mulai": 386.571,
+      "selesai": 390.233,
+      "teks": "Belum login: cocok untuk mengajak orang daftar dulu.",
+      "sorot": "Belum login"
+    },
+    {
+      "mulai": 390.583,
+      "selesai": 394.597,
+      "teks": "Sudah login: hanya pelanggan yang sudah masuk ke akunnya.",
+      "sorot": "Sudah login"
+    },
+    {
+      "mulai": 394.947,
+      "selesai": 399.454,
+      "teks": "Pilihan terakhir untuk grup tertentu saja, misalnya khusus Agen."
+    },
+    {
+      "mulai": 399.804,
+      "selesai": 404.311,
+      "teks": "Gamis ini boleh dipesan siapa saja, jadi pilih Semua pengunjung.",
+      "sorot": "Semua pengunjung"
+    },
+    {
+      "mulai": 404.961,
+      "selesai": 408.482,
+      "teks": "Sekarang tentukan popupnya muncul di halaman mana."
+    },
+    {
+      "mulai": 408.832,
+      "selesai": 414.044,
+      "teks": "Kalau tidak ada yang dicentang, popup muncul di semua pilihan halaman ini."
+    },
+    {
+      "mulai": 414.394,
+      "selesai": 418.619,
+      "teks": "Pelanggan bisa terganggu kalau popupnya muncul di mana-mana."
+    },
+    {
+      "mulai": 418.969,
+      "selesai": 420.8,
+      "teks": "Jadi centang Beranda saja.",
+      "sorot": "Beranda"
+    },
+    {
+      "mulai": 421.15,
+      "selesai": 426.22,
+      "teks": "Popup tidak muncul di keranjang, jadi yang sedang order tidak terganggu."
+    },
+    {
+      "mulai": 426.57,
+      "selesai": 430.655,
+      "teks": "Contoh lain, info ganti rekening cocok ditaruh di Tagihan.",
+      "sorot": "Tagihan"
+    },
+    {
+      "mulai": 431.305,
+      "selesai": 435.389,
+      "teks": "Lalu, seberapa sering popup ini muncul ke orang yang sama?"
+    },
+    {
+      "mulai": 435.739,
+      "selesai": 440.739,
+      "teks": "Sekali per sesi: muncul lagi kalau tab tokonya ditutup dan dibuka lagi.",
+      "sorot": "Sekali per sesi"
+    },
+    {
+      "mulai": 441.089,
+      "selesai": 443.906,
+      "teks": "Sekali per hari: besok baru muncul lagi.",
+      "sorot": "Sekali per hari"
+    },
+    {
+      "mulai": 444.256,
+      "selesai": 448.904,
+      "teks": "Setiap membuka halaman: selalu muncul, jadi pakai seperlunya saja.",
+      "sorot": "Setiap membuka halaman"
+    },
+    {
+      "mulai": 449.254,
+      "selesai": 452.142,
+      "teks": "Untuk PO ini, kita pilih Sekali per hari.",
+      "sorot": "Sekali per hari"
+    },
+    {
+      "mulai": 452.492,
+      "selesai": 456.576,
+      "teks": "Jeda tampil mengatur popupnya muncul setelah berapa detik.",
+      "sorot": "Jeda tampil"
+    },
+    {
+      "mulai": 456.926,
+      "selesai": 460.588,
+      "teks": "Isi 3, supaya pelanggan sempat melihat tokonya dulu."
+    },
+    {
+      "mulai": 460.938,
+      "selesai": 464.6,
+      "teks": "Mulai tampil dan Berakhir untuk mengatur tanggalnya.",
+      "sorot": "Mulai tampil"
+    },
+    {
+      "mulai": 464.95,
+      "selesai": 467.767,
+      "teks": "Isi Berakhir sama dengan waktu PO tutup.",
+      "sorot": "Berakhir"
+    },
+    {
+      "mulai": 468.117,
+      "selesai": 472.342,
+      "teks": "Setelah lewat, popupnya berhenti sendiri tanpa Anda matikan."
+    },
+    {
+      "mulai": 472.992,
+      "selesai": 475.668,
+      "teks": "Hasilnya bisa dicek dulu di Pratinjau.",
+      "sorot": "Pratinjau"
+    },
+    {
+      "mulai": 476.018,
+      "selesai": 479.821,
+      "teks": "Pastikan tulisannya terbaca dan tombolnya sudah benar."
+    },
+    {
+      "mulai": 480.171,
+      "selesai": 482.777,
+      "teks": "Kalau sudah cocok, klik Simpan Popup.",
+      "sorot": "Simpan Popup"
+    },
+    {
+      "mulai": 483.127,
+      "selesai": 486.296,
+      "teks": "Sekarang kita buka tokonya sebagai pelanggan."
+    },
+    {
+      "mulai": 486.646,
+      "selesai": 490.026,
+      "teks": "Tiga detik kemudian, popupnya muncul di Beranda."
+    },
+    {
+      "mulai": 490.376,
+      "selesai": 494.672,
+      "teks": "Klik Pesan Sekarang, dan halaman Gamis Nayra langsung muncul."
+    },
+    {
+      "mulai": 495.022,
+      "selesai": 499.106,
+      "teks": "Yang tidak tertarik tinggal klik tanda silang di pojoknya."
+    },
+    {
+      "mulai": 499.756,
+      "selesai": 503.559,
+      "teks": "Kembali ke Popup Toko, popup tadi sudah ada di daftar.",
+      "sorot": "Popup Toko"
+    },
+    {
+      "mulai": 503.909,
+      "selesai": 508.064,
+      "teks": "Dari sini terlihat halaman, penerima, dan jadwal tampilnya."
+    },
+    {
+      "mulai": 508.414,
+      "selesai": 512.217,
+      "teks": "Kalau ada beberapa popup, yang muncul hanya satu dulu."
+    },
+    {
+      "mulai": 512.567,
+      "selesai": 515.595,
+      "teks": "Yang paling atas di daftar ini didahulukan."
+    },
+    {
+      "mulai": 515.945,
+      "selesai": 519.607,
+      "teks": "Pakai panah atas dan bawah untuk mengubah urutannya."
+    },
+    {
+      "mulai": 519.957,
+      "selesai": 524.042,
+      "teks": "Klik tulisan Aktif kalau popupnya mau dimatikan sementara.",
+      "sorot": "Aktif"
+    },
+    {
+      "mulai": 524.392,
+      "selesai": 526.786,
+      "teks": "Ikon pensil untuk mengubah isinya."
+    },
+    {
+      "mulai": 527.136,
+      "selesai": 530.446,
+      "teks": "Ikon di sebelahnya untuk membuat salinan popup."
+    },
+    {
+      "mulai": 530.796,
+      "selesai": 534.246,
+      "teks": "Salinannya masih Nonaktif, jadi aman diubah dulu.",
+      "sorot": "Nonaktif"
+    },
+    {
+      "mulai": 534.596,
+      "selesai": 538.188,
+      "teks": "Ikon tempat sampah menghapus popup untuk selamanya."
+    },
+    {
+      "mulai": 538.838,
+      "selesai": 541.585,
+      "teks": "Sekarang kita pindah ke pesan WhatsApp."
+    },
+    {
+      "mulai": 541.935,
+      "selesai": 545.033,
+      "teks": "Buka Akun lagi, lalu klik Template WhatsApp.",
+      "sorot": "Template WhatsApp"
+    },
+    {
+      "mulai": 545.383,
+      "selesai": 550.101,
+      "teks": "Tiap tombol WA di Kelolify membuka chat yang pesannya sudah terisi."
+    },
+    {
+      "mulai": 550.451,
+      "selesai": 552.987,
+      "teks": "Nah, isi pesannya Anda ubah di sini."
+    },
+    {
+      "mulai": 553.337,
+      "selesai": 558.407,
+      "teks": "Pesannya tidak terkirim sendiri, tetap Anda yang klik kirim di WhatsApp."
+    },
+    {
+      "mulai": 558.757,
+      "selesai": 561.292,
+      "teks": "Pesannya dibagi jadi empat kelompok."
+    },
+    {
+      "mulai": 561.642,
+      "selesai": 566.713,
+      "teks": "Admin ke Pembeli: pesan dari Anda, seperti kirim tagihan dan kabar resi."
+    },
+    {
+      "mulai": 567.063,
+      "selesai": 572.204,
+      "teks": "Pembeli ke Admin Toko: pesan dari pelanggan, seperti konfirmasi transfer."
+    },
+    {
+      "mulai": 572.554,
+      "selesai": 576.92,
+      "teks": "Bagikan & Katalog: pesan untuk membagikan produk dan rekap PO.",
+      "sorot": "Bagikan & Katalog"
+    },
+    {
+      "mulai": 577.27,
+      "selesai": 581.495,
+      "teks": "Pusat Tindakan: pesan dari tombol Chat WA di Pusat Tindakan.",
+      "sorot": "Pusat Tindakan"
+    },
+    {
+      "mulai": 581.845,
+      "selesai": 586.07,
+      "teks": "Di bawah nama pesannya tertulis tombol mana yang memakainya."
+    },
+    {
+      "mulai": 586.72,
+      "selesai": 589.396,
+      "teks": "Kita coba ubah pesan Kabar resi paket.",
+      "sorot": "Kabar resi paket"
+    },
+    {
+      "mulai": 589.746,
+      "selesai": 592.493,
+      "teks": "Klik namanya, lalu isi pesannya muncul."
+    },
+    {
+      "mulai": 592.843,
+      "selesai": 596.716,
+      "teks": "Tulisan dalam kurung siku diisi otomatis oleh Kelolify."
+    },
+    {
+      "mulai": 597.066,
+      "selesai": 601.151,
+      "teks": "Misalnya, [nama pelanggan] nanti jadi nama pelanggan Anda."
+    },
+    {
+      "mulai": 601.501,
+      "selesai": 604.67,
+      "teks": "Kalimat di luar kurung siku bebas Anda ganti."
+    },
+    {
+      "mulai": 605.02,
+      "selesai": 607.977,
+      "teks": "Di bagian akhir, kita tambah satu kalimat."
+    },
+    {
+      "mulai": 608.327,
+      "selesai": 612.06,
+      "teks": "\"Jangan lupa rekam video saat buka paketnya ya, Kak.\""
+    },
+    {
+      "mulai": 612.41,
+      "selesai": 616.917,
+      "teks": "Lihat Pratinjau di bawahnya, begini pesan yang dibaca pelanggan.",
+      "sorot": "Pratinjau"
+    },
+    {
+      "mulai": 617.567,
+      "selesai": 620.877,
+      "teks": "Tulisan kurung siku jangan diketik sendiri, ya."
+    },
+    {
+      "mulai": 621.227,
+      "selesai": 625.734,
+      "teks": "Klik tempat menaruhnya, lalu klik tombolnya di atas kotak pesan."
+    },
+    {
+      "mulai": 626.084,
+      "selesai": 629.746,
+      "teks": "Tombol yang warnanya lebih gelap wajib ada di pesan."
+    },
+    {
+      "mulai": 630.096,
+      "selesai": 633.335,
+      "teks": "Misalnya, [nomor resi] tidak sengaja terhapus."
+    },
+    {
+      "mulai": 633.685,
+      "selesai": 638.333,
+      "teks": "Muncul tanda \"perlu dibetulkan\", dan pesannya belum bisa disimpan.",
+      "sorot": "perlu dibetulkan"
+    },
+    {
+      "mulai": 638.683,
+      "selesai": 642.556,
+      "teks": "Klik tombol [nomor resi], dan tandanya langsung hilang."
+    },
+    {
+      "mulai": 642.906,
+      "selesai": 645.653,
+      "teks": "Kalau sudah, klik Simpan di kanan atas.",
+      "sorot": "Simpan"
+    },
+    {
+      "mulai": 646.003,
+      "selesai": 649.735,
+      "teks": "Satu tombol ini menyimpan semua pesan yang Anda ubah."
+    },
+    {
+      "mulai": 650.085,
+      "selesai": 654.099,
+      "teks": "Pesan yang isinya sudah Anda ganti diberi tanda \"diubah\".",
+      "sorot": "diubah"
+    },
+    {
+      "mulai": 654.449,
+      "selesai": 659.308,
+      "teks": "Mau kembali seperti semula? Klik Pakai Teks Bawaan, lalu Simpan lagi.",
+      "sorot": "Pakai Teks Bawaan"
+    },
+    {
+      "mulai": 659.658,
+      "selesai": 664.095,
+      "teks": "Di HP admin lain, pesan barunya bisa menyusul sekitar 10 menit."
+    },
+    {
+      "mulai": 664.745,
+      "selesai": 666.717,
+      "teks": "Jadi, kapan pakai yang mana?"
+    },
+    {
+      "mulai": 667.067,
+      "selesai": 670.94,
+      "teks": "Kabar untuk pelanggan yang punya akun, pakai Broadcast.",
+      "sorot": "Broadcast"
+    },
+    {
+      "mulai": 671.29,
+      "selesai": 675.304,
+      "teks": "Pengumuman untuk semua pengunjung toko, pakai Popup Toko.",
+      "sorot": "Popup Toko"
+    },
+    {
+      "mulai": 675.654,
+      "selesai": 679.95,
+      "teks": "Untuk satu orang, seperti tagihan atau resi, pakai tombol WA."
+    },
+    {
+      "mulai": 680.3,
+      "selesai": 685.582,
+      "teks": "Kabar penting seperti PO tutup boleh memakai broadcast dan popup sekaligus."
+    },
+    {
+      "mulai": 685.932,
+      "selesai": 690.227,
+      "teks": "Tapi jangan tiap hari, supaya pelanggan tetap mau membacanya."
+    },
+    {
+      "mulai": 690.577,
+      "selesai": 695.225,
+      "teks": "Itu tadi Broadcast, Popup, dan Template WhatsApp. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Broadcast masuk ke notifikasi pelanggan",
+    "Popup muncul saat toko dibuka",
+    "Isi Berakhir supaya popup berhenti sendiri",
+    "Template WhatsApp: ubah isi pesan tombol WA",
+    "Kurung siku disisipkan lewat tombolnya"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Capek kasih kabar ke pelanggan satu-satu? Video ini membahas Broadcast, Popup Toko, dan Template WhatsApp di Kelolify, lengkap dari menulis sampai hasilnya di HP pelanggan.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
