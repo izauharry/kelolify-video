@@ -83,7 +83,12 @@ def jadwal(n, seg):
         elif x.get('tempat') or LAPTOP: x['a'], x['b'] = t, bulat(t + TEMPAT)
         else: x['a'], x['b'] = bulat(t - GESER + .1), bulat(t + .1)
         hasil.append(x)
-    return hasil[:1] + sorted(hasil[1:], key=lambda x: x['t'])
+    urut = sorted(hasil[1:], key=lambda x: x['t'])
+    # Klik/gulir/ketik wajib seurut rekamannya; kata kembar ("Manajemen Admin, bagian Perizinan Admin") pernah membalik dua klik (A18).
+    ubah = [x for x in urut if x['jenis'] != 'sorot' and 'gambar' in x or 'bingkai' in x]
+    for p_, q in zip(ubah, ubah[1:]):
+        if p_['no'] > q['no']: sys.exit(f'potongan {n}: butir {p_["no"]} ({p_.get("label", p_["jenis"])}) mendahului butir {q["no"]} ({q.get("label", q["jenis"])}); periksa kata pemicunya')
+    return hasil[:1] + urut
 
 
 def buka(f):

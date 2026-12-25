@@ -199,7 +199,9 @@ const zoomKetukan = new Map();
     const zb = (k) => k.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(k.w, 1)));
     const titik = [...rek.ketukan].sort((a, b) => a.t - b.t);
     // Episode bergantian (A03): tiap bagian layar punya kameranya sendiri, jadi kelompoknya putus di antara dua potongan.
-    const bagianLayar = (t) => (rek.potongan ?? []).findIndex((p) => t >= p.mulai && t < p.selesai);
+    // Potongan yang bersambung (episode layar terus, A24) tetap satu bagian: render tidak memutus kameranya di sana.
+    const bagian = (rek.potongan ?? []).reduce((h, p) => { const q = h[h.length - 1]; if (q && Math.abs(p.mulai - q.selesai) < 0.05) q.selesai = p.selesai; else h.push({ ...p }); return h; }, []);
+    const bagianLayar = (t) => bagian.findIndex((p) => t >= p.mulai && t < p.selesai);
     const kel = [];
     for (const p of titik) {
       const g = kel[kel.length - 1], q = g?.[g.length - 1];
@@ -276,10 +278,11 @@ const zoomKetukan = new Map();
       // "Gagal Produksi", "Batalkan Gagal", dan badge GAGAL di Detail Produksi = fitur barang gagal diproduksi (A07), bukan pesan error.
       // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
       // Halaman 404 toko "Halaman tidak ditemukan. Alamat ini tidak ada, …" = akibat rail dimatikan yang memang diterangkan narasi (A25).
+      // "Error 1" dan "Baris 4 · Error — kolom …" = golongan baris di Hasil pemeriksaan import stok, diterangkan narasi (A19).
       // "Dikonfirmasi  Ditolak  Gagal" = deretan saringan di tab Pembeli umum, (A09), bukan pesan error.
       // Keterangan tetap di form promo, voucher ongkir, bundling, dan kolom cari Diskon Grosir (A13), bukan pesan error.
       const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(bila|kalau) tinjauan gagal|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/halaman tidak ditemukan(?=\s*alamat ini tidak ada)/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
-          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari/gi, "").match(POLA);
+          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }
