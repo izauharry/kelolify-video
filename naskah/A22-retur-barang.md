@@ -1,6 +1,6 @@
 # A22 · Retur barang (serial tutorial admin)
 
-- **Status:** naskah versi 1 (119 kalimat, 16 langkah, ±9 menit), DISETUJUI pemilik 25 Des 2026 07.24 WIB. Kalimat 51, 53, 54, dan 80 disesuaikan dengan layar sesudah dicoba. Suara belum dibuat (menunggu jatah ElevenLabs), lalu rekaman dan render.
+- **Status:** naskah versi 1 (119 kalimat, 16 langkah, ±9 menit), DISETUJUI pemilik 25 Des 2026 07.24 WIB. Kalimat 51, 53, 54, dan 80 disesuaikan dengan layar sesudah dicoba. Suara Laras 8:17 dibuat 25 Des 2026, menunggu ACC pemilik. Rekaman dan render belum dibuat.
 - **Data:** `naskah/tutorial/A22-retur-barang.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Retur (`/admin/retur`): Retur Pelanggan dan Retur Produksi, pesanan pengganti, riwayat, dan Saldo Merek.
 - **Batas dengan episode lain:** A02 hanya mengenalkan menunya; A08 membahas Keep dan Buat Tagihan + Kirim; A09 Catat Pembayaran; A10 halaman Saldo dan Refund ongkir.
