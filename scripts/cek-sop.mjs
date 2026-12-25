@@ -199,7 +199,9 @@ const zoomKetukan = new Map();
     const zb = (k) => k.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(k.w, 1)));
     const titik = [...rek.ketukan].sort((a, b) => a.t - b.t);
     // Episode bergantian (A03): tiap bagian layar punya kameranya sendiri, jadi kelompoknya putus di antara dua potongan.
-    const bagianLayar = (t) => (rek.potongan ?? []).findIndex((p) => t >= p.mulai && t < p.selesai);
+    // Potongan yang bersambung (episode layar terus, A24) tetap satu bagian: render tidak memutus kameranya di sana.
+    const bagian = (rek.potongan ?? []).reduce((h, p) => { const q = h[h.length - 1]; if (q && Math.abs(p.mulai - q.selesai) < 0.05) q.selesai = p.selesai; else h.push({ ...p }); return h; }, []);
+    const bagianLayar = (t) => bagian.findIndex((p) => t >= p.mulai && t < p.selesai);
     const kel = [];
     for (const p of titik) {
       const g = kel[kel.length - 1], q = g?.[g.length - 1];

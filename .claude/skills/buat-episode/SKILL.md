@@ -316,6 +316,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Sorot menunggu gulirnya selesai** (A15, 24 Des 2026): sorot yang waktunya jatuh saat layar masih bergulir dianggap "isinya berganti" oleh `tampil-sampai.py`, jadi
   kotaknya cuma tampil 0,1 dtk. Mulai sorot ±0,12 dtk sesudah gulir berhenti (lihat `tampilSejak` di keluaran `--cek`). Sesudah kotaknya rapi, gambar semua kotak di atas
   rekaman jadi dan lihat satu per satu. Kode internal di layar (mis. "(mig 4330)") dihapus dari potretnya, lalu dilaporkan sebagai temuan aplikasi.
+- **Episode dua bentuk: kotak sorot dilihat di tegak DAN mendatar** (A24, 25 Des 2026): `cek-ketukan.mjs <id>` lalu `cek-ketukan.mjs <id> --mendatar`. Di tegak, baris
+  selebar layar tidak muat dan gambar di bawah tengah tertutup subtitle, padahal cek-sop lolos. Persempit kotaknya ke bagian yang dibahas lewat `-geser.json`.
+  Sorot baru di `"tambah"` memakai `no` pecahan (2.5); nomor yang sama dengan butir lain tercampur isinya. Sorot di atas gambar yang baru berganti mulai ±0,2 dtk sesudahnya.
+- **Transaksi yang sudah dibatalkan atau dibayar tidak bisa direkam ulang**: siapkan cara memotret "sebelum" di berkas langkahnya (`SEBELUM=<nomor struk>` di `A24-langkah.cjs`).
 - `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
