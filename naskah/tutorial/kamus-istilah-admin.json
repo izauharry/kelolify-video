@@ -1262,6 +1262,198 @@
       "tempat": "admin, form Tambah Produk"
     },
     {
+      "istilah": "Tagihan Barang",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Tagihan DP",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Tagihan Ongkir",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Lunas semua",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Semua Orderan",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Pembeli umum",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Dana pembeli umum perlu dikembalikan",
+      "tempat": "admin, Tagihan, daftar pelanggan"
+    },
+    {
+      "istilah": "Tagih via WhatsApp",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Gabung",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Buka WhatsApp",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Total tagihan",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Dibayar",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Belum lunas",
+      "tempat": "admin, Tagihan, tab Terbuka"
+    },
+    {
+      "istilah": "Gabungkan 2 Tagihan",
+      "tempat": "admin, Tagihan, Gabung Tagihan"
+    },
+    {
+      "istilah": "Digabung",
+      "tempat": "admin, Tagihan, Gabung Tagihan"
+    },
+    {
+      "istilah": "ACC — Terbitkan Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Tambah Diskon / Promo",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Potong Saldo Pelanggan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Buka ukuran penuh",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Belum dibayar",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Dibayar sebagian",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Jatuh tempo",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Tagihan saja",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Ringkasan Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Transfer ke bank",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Cek HPP",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Atur Pengiriman",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Catatan Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Edit Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Simpan Perubahan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Batalkan Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Cetak Tagihan",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Kirim PDF ke WhatsApp",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Printer Biasa",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Thermal",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Catat Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Batalkan Pembayaran",
+      "tempat": "admin, Tagihan, detail tagihan"
+    },
+    {
+      "istilah": "Transfer",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Tunai",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Potong Saldo",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Lunasi",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Tambah metode lain",
+      "tempat": "admin, Tagihan, Catat Pembayaran"
+    },
+    {
+      "istilah": "Masukkan ke Tagihan",
+      "tempat": "admin, Tagihan, Buat Tagihan"
+    },
+    {
+      "istilah": "Perkiraan total",
+      "tempat": "admin, Tagihan, Buat Tagihan"
+    },
+    {
+      "istilah": "Kirim Barang (Tagihan + Kirim)",
+      "tempat": "admin, Tagihan, Buat Tagihan"
+    },
+    {
+      "istilah": "Semua pembuat",
+      "tempat": "admin, Tagihan, Aktivitas"
+    },
+    {
+      "istilah": "Perlu Konfirmasi",
+      "tempat": "admin, Tagihan, Pembeli umum"
+    },
+    {
+      "istilah": "Tandai Sudah Dikembalikan",
+      "tempat": "admin, Tagihan, Pembeli umum"
+    },
+    {
       "istilah": "Tambah Produk v2",
       "tempat": "admin, form Tambah Produk v2 (laptop)"
     },
@@ -1616,6 +1808,202 @@
     {
       "istilah": "Aktifkan Kembali",
       "tempat": "admin, Pelanggan"
+    },
+    {
+      "istilah": "Semua Orderan",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Atur Ongkir",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Piutang",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Tunggu Barang",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Ekspedisi",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Label Belum Dicetak",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Foto Isi Paket",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Set Ongkir",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Berat Kiriman",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Terbitkan Tagihan Ongkir",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Dibayarkan Pembeli",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Gratis / Tanpa Tagihan",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Laba Rugi",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Simpan & Terbitkan Tagihan",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Edit Ongkir",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Catat Pembayaran Ongkir",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Kirim Tanpa Lunas",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Revisi Isi",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Simpan Revisi",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Hitung Ulang Ongkir",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Cetak Alamat",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Label Dicetak",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Cetak Surat Jalan",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Cetak Label Alamat",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Gabungkan Kiriman",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Gabungkan 2 Kiriman",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Riwayat Gabung",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Rekap Produk",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Batalkan Siap Kirim",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Kabari Resi ke WhatsApp",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Input Resi (Menyusul)",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Tandai Sedang Dikirim",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Isi Resi",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Ekspor Excel",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Impor Resi",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Resi Sendiri",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Ambil di Tempat",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Sudah Diambil",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Dropship",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "COD",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Tandai Terkirim",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Batalkan Pengiriman",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Kembalikan ke Siap Packing",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Retur Barang",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Catatan pengiriman",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Catatan",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Simpan Resi",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Nomor Resi",
+      "tempat": "admin, Pengiriman"
+    },
+    {
+      "istilah": "Kabari",
+      "tempat": "admin, Pengiriman"
     },
     {
       "istilah": "Daftar Admin",
@@ -2176,6 +2564,1122 @@
     {
       "istilah": "Kembalikan ke Ready",
       "tempat": "admin, Produksi"
+    },
+    {
+      "istilah": "Semua Orderan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Nominal belum lunas",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Batas keep",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Ready, belum lunas",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Ready, belum ditagih",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Lunas, belum ready",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Belum ready, belum lunas",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Hangus dalam 24 jam",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Semua pembeli",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Tambah Produk Non Web",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Login Ke Akun Pelanggan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Ready sejak",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Ditagih di Tagihan Barang",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Gagal Produksi",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Batal",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Edit Variasi",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Variasi terkunci",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Catatan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Simpan Catatan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Ubah Pcs",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Ubah Diskon",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Persen",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Nominal Rp",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Harga akhir",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Simpan Diskon",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Pakai diskon otomatis",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Ubah Harga",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Tambahkan Voucher",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Edit Tagihan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Permintaan pembeli",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Rekap Barang",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Versi Detail",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Versi Ringkas",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Rekap Terpilih",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Qty ditagihkan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Ditahan tagihan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Alamat Tersimpan",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Ambil di Tempat",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Kirim sekarang, tanpa menunggu lunas",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Terbitkan Tagihan + Kirim",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Kirim otomatis saat lunas",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Qty kirim",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Keep hangus",
+      "tempat": "admin, Keep"
+    },
+    {
+      "istilah": "Buat Kampanye Promo",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Mulai",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Potongan Rp",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Harga promo final",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Diskon harga coret",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Promo tidak boleh lebih mahal dari harga level",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Berlaku juga di Kasir (POS)",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Produk yang Kena",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Kecuali",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Siapa yang Dapat Promo",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Pratinjau Dampak",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Simpan Kampanye",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Matikan",
+      "tempat": "admin, Promo & Diskon, Promo"
+    },
+    {
+      "istilah": "Buat Voucher",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Voucher Produk",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Tampil di Daftar",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Pakai Kode",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Aktif",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Maksimal potongan",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Minimum pembelian",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Total kuota",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Boleh digabung dengan harga promo kampanye",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Simpan Voucher",
+      "tempat": "admin, Promo & Diskon, Voucher Produk"
+    },
+    {
+      "istilah": "Voucher Ongkir",
+      "tempat": "admin, Promo & Diskon, Voucher Ongkir"
+    },
+    {
+      "istilah": "Nominal Rp",
+      "tempat": "admin, Promo & Diskon, Voucher Ongkir"
+    },
+    {
+      "istilah": "Toko",
+      "tempat": "admin, Promo & Diskon, Voucher Ongkir"
+    },
+    {
+      "istilah": "Ekspedisi",
+      "tempat": "admin, Promo & Diskon, Voucher Ongkir"
+    },
+    {
+      "istilah": "Buat Bundling",
+      "tempat": "admin, Promo & Diskon, Bundling"
+    },
+    {
+      "istilah": "Pilih Produk",
+      "tempat": "admin, Promo & Diskon, Bundling"
+    },
+    {
+      "istilah": "Harga Tetap",
+      "tempat": "admin, Promo & Diskon, Bundling"
+    },
+    {
+      "istilah": "Harga khusus per level",
+      "tempat": "admin, Promo & Diskon, Bundling"
+    },
+    {
+      "istilah": "Potongan %",
+      "tempat": "admin, Promo & Diskon, Bundling"
+    },
+    {
+      "istilah": "Simpan Bundling",
+      "tempat": "admin, Promo & Diskon, Bundling"
+    },
+    {
+      "istilah": "Lebih hemat dalam bundling",
+      "tempat": "admin, Promo & Diskon, Bundling"
+    },
+    {
+      "istilah": "Buat Aturan Hadiah",
+      "tempat": "admin, Promo & Diskon, Hadiah Pembelian"
+    },
+    {
+      "istilah": "Minimal beli",
+      "tempat": "admin, Promo & Diskon, Hadiah Pembelian"
+    },
+    {
+      "istilah": "Batasi varian",
+      "tempat": "admin, Promo & Diskon, Hadiah Pembelian"
+    },
+    {
+      "istilah": "Berlaku kelipatan",
+      "tempat": "admin, Promo & Diskon, Hadiah Pembelian"
+    },
+    {
+      "istilah": "Kuota hadiah",
+      "tempat": "admin, Promo & Diskon, Hadiah Pembelian"
+    },
+    {
+      "istilah": "Semua produk",
+      "tempat": "admin, Promo & Diskon, Hadiah Pembelian"
+    },
+    {
+      "istilah": "Simpan Aturan",
+      "tempat": "admin, Promo & Diskon, Hadiah Pembelian"
+    },
+    {
+      "istilah": "Buat Aturan Diskon Grosir",
+      "tempat": "admin, Promo & Diskon, Diskon Grosir"
+    },
+    {
+      "istilah": "Tingkat Diskon",
+      "tempat": "admin, Promo & Diskon, Diskon Grosir"
+    },
+    {
+      "istilah": "Barang yang Dihitung",
+      "tempat": "admin, Promo & Diskon, Diskon Grosir"
+    },
+    {
+      "istilah": "Semua tagihan",
+      "tempat": "admin, Promo & Diskon, Diskon Grosir"
+    },
+    {
+      "istilah": "Hanya Tagihan + Kirim",
+      "tempat": "admin, Promo & Diskon, Diskon Grosir"
+    },
+    {
+      "istilah": "Promo",
+      "tempat": "admin, Promo & Diskon, Pilih yang mana?"
+    },
+    {
+      "istilah": "TikTok Shop",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Tambah produk Shopee",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Varian website",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Cocokkan otomatis lewat SKU",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Cocok SKU",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Dipilih manual",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Dipakai varian lain",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Simpan tautan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Ya, simpan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Samakan SKU di Shopee",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Lihat SKU yang berbeda",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Tautkan produk Shopee lain",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Segarkan dari Shopee",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Jeda Sinkron stok produk ini",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Jeda sekarang",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Lanjutkan Sinkron stok",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Ya, lanjutkan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Lepas tautan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Kategori Shopee",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Pakai kategori website lagi",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Unggah Panduan Ukuran",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Buat di Shopee",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Periksa Kesiapan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Belum bisa dibuat di Shopee",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Pratinjau",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Langsung tampilkan sesudah dibuat",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Izin per langkah",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Izinkan & Jalankan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Lihat produk di Shopee",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Tambah produk TikTok Shop",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Cocokkan otomatis",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Barang impor",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Periksa lagi",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Buat di TikTok Shop",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Periksa status",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Lanjutkan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Tertaut semua",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Dijeda",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Bermasalah",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Belum tertaut",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Scan Pesanan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Pesanan Shopee",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Pesanan TikTok Shop",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Perlu dikemas",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Sudah dikemas",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Dikirim/Selesai",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Dibatalkan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Perlu perhatian",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Kamera",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Ketik",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Selesai Dikemas",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Batalkan Scan Terakhir",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Ulang Scan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Batalkan Kemas",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Foto Paket",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Ambil Foto",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Galeri",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Simpan Foto & Salin Pesan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Buka di Shopee",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Kirim lewat Shopee Chat",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Pembeli minta batal",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Batal, stok belum kembali",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Buka di Kasir Marketplace",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Batalkan Pesanan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Ada barang belum tertaut",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Stok belum dipotong",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Stok jadi minus",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Sebagian barang dibatalkan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Koneksi diputus",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Dibuat saat terputus",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Stok disisihkan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Status belum dikenali",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Simpan Pesanan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Dana Diterima",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Hari ini",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Hapus Scan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Menunggu Biaya",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Biaya Final",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Pilih file laporan (.xlsx)",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Simpan impor",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Cocokkan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Ketik cepat",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Menunggu barang",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Terima Barang",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Gagal Kirim",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Semua pcs sisa kembali layak",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Lihat Foto Paket",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Layak",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Rusak",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Refund Saja",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Sudah diterima",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Selesai/Ditolak",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Tarik Dana",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Catat Potongan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Iklan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Batalkan",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Tanggal Dana Diterima",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Tanggal kemas",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Perlu ditindak",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Unduh Excel",
+      "tempat": "admin, Kasir Marketplace / tab marketplace di Edit Produk"
+    },
+    {
+      "istilah": "Asal Pengiriman (Lokasi Toko)",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Lokasi toko",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Cek ongkir otomatis",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Toleransi berat",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Simpan Setelan Ongkir",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Tes ongkir",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Ekspedisi Otomatis",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Ekspedisi Manual",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Ekspedisi Khusus (Bawaan)",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Tampil",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Disembunyikan",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Sinkron katalog Biteship",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Ongkir COD",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Buat Ekspedisi",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Nama Ekspedisi",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Kode Kurir Biteship",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Atur wilayah & tarif",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Tambah Zona",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Zona",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Semua wilayah (seluruh Indonesia)",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Tambah tangga",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Simpan Tarif",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Uji zona",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Multigudang",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Tambah Gudang",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Simpan Gudang",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Gudang Utama",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Ikut Perhitungan Stok",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Ekspedisi tersedia",
+      "tempat": "admin, Pengaturan Ekspedisi"
+    },
+    {
+      "istilah": "Pindah Gudang",
+      "tempat": "admin, Daftar Produk"
+    },
+    {
+      "istilah": "Rekening Bank",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Nama Bank",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Nomor Rekening",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Nama Pemilik Rekening",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "QRIS Statis",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Nama QRIS",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Upload foto QRIS",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "E-Wallet",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Tampilkan ke pembeli",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Tersembunyi dari pembeli",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Aktifkan",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Saldo Bank",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Biaya QRIS",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Transaksi Maksimal",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Tambah Tier",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Simpan Biaya QRIS",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Ditambahkan",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Dikurangi",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Selisih Kode Unik",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Simpan Kode Unik Transfer",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Cek Transfer Otomatis",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Terima otomatis",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Tambah HP",
+      "tempat": "admin, Pengaturan Rekening"
+    },
+    {
+      "istilah": "Total Saldo Tercatat",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Tunai / Kas Toko",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Rekening nonaktif",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Rekening dihapus",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Saldo minus",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Saldo Tercatat",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Kas Masuk",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Nominal",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Alasan / Catatan",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Catat Penyesuaian",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Ya, Catat",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Kas Keluar",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Dari",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Ke",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Mutasi Sekarang",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Rekonsiliasi Saldo",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Saldo Aktual",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Tanggal",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Simpan Biaya",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Hitung Kas Laci",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Uang lainnya",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Tercatat",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Simpan Hitungan",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Riwayat Hitung Kas",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Riwayat Semua",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Hari Ini",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "30 Hari",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Saldo awal",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Semua Jenis",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Pembayaran Tagihan",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Lihat bukti transfer",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Batalkan Konfirmasi",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Batalkan Pencatatan",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Cek Konsistensi",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Semua konsisten",
+      "tempat": "admin, Saldo Bank / Kas"
+    },
+    {
+      "istilah": "Kelola Kas Tunai & Hitung Laci",
+      "tempat": "admin, Manajemen Admin"
     }
   ]
 }
