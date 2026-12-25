@@ -222,6 +222,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5x. **Label status dijelaskan semua, dan yang bisa diklik ditunjukkan** (pemilik 23 Des 2026, ep12): episode yang mengenalkan satu
    halaman menyebut arti tiap label status di sana (daftar lengkapnya dari kode, bukan hanya yang kebetulan tampil di akun demo),
    dan label yang bisa diklik (mis. nomor Tagihan di Keep) diklik di video. Dicek dengan membaca naskah.
+   Termasuk badge/logo status fitur itu di halaman lain, mis. logo Shopee/TikTok Shop di daftar Produk (pemilik 25 Des 2026, A20).
 5v. **Layar komputer dan nomor asli** (ep11, 23 Des 2026): halaman yang dipakai di komputer (Seller Center) memakai `bingkai: "laptop"` di JSON
    rekaman (`LayarLaptop`). Potret Seller Center disensor di luar repo (`11-tutup-data.py`), yang masuk repo hanya hasil sensornya. Sesudah
    `--gabung`, OCR seluruh rekaman tiap 1 dtk untuk nomor HP (`08…`): hanya nomor contoh yang boleh ada. Mengganti teks di DOM tidak cukup karena
@@ -261,6 +262,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   dan angka contoh di pembuka: harus sama dengan yang diisi di langkah-langkahnya.
    Judul pembuka juga dilihat di potret detik 2: tiap baris di `judul` paling lebar 900 px (±15 huruf), supaya tidak lewat zona aman kanan (A13: "promo dan diskon"
    lewat 38 px dan baru ketahuan sesudah render penuh).
+5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
+  potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
    PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
@@ -384,3 +387,6 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   Peramban butuh `LANG=id_ID.UTF-8`, kalau tidak kolom tanggal tampil mm/dd/yyyy. (b) Kartu angka di laporan disorot satu kartu penuh, bukan judulnya saja.
   (c) Tabel yang bisa digeser menyamping: geser dulu sampai kolom yang disebut terlihat; `reel.cjs` memotong kotak baris di tepi wadahnya.
   (d) Kalimat yang dibuat ulang sesudah suara disetujui disebut menitnya saat mengirim pratinjau, supaya pemilik bisa mendengarnya.
+- **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
+  belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
+  dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
