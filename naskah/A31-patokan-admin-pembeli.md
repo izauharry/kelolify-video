@@ -19,7 +19,7 @@ Dari kode Kelolify `04e85f1` (`src/lib/actionCenter*.ts`, `src/components/admin/
 - Nama layar di Pengiriman = "Rekap Produk". "Rekap Barang" adalah tombol lain, di Keep pelanggan.
 
 ## Serah terima (disepakati dengan A32)
-Siap Kirim = permintaan ke gudang. Gudang: Rekap Produk, kemas, cetak alamat, Tandai Sedang Dikirim. Barang kurang: gudang mengabari admin pembeli,
+Siap Kirim = permintaan ke gudang. Gudang: Rekap Produk, kemas, cetak alamat, Tandai Sedang Dikirim (siang), kurir datang sore. Barang kurang: gudang mengabari admin pembeli,
 admin pembeli yang bicara ke pelanggan. Resi dan Kabari: admin pembeli, besok paginya (resi keluar H+1). Jam batas contoh: jam 1 siang. Merangkap: urutannya sama.
 
 ## Tidak dibahas
