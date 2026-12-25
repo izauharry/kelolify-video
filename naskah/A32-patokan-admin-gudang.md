@@ -1,6 +1,6 @@
 # A32 · Patokan kerja admin gudang (serial tutorial admin)
 
-- **Status:** naskah versi 1, draf, menunggu persetujuan pemilik.
+- **Status:** naskah disetujui pemilik 25 Des 2026 22.32 WIB.
 - **Data:** `naskah/tutorial/A32-patokan-admin-gudang.json` (13 langkah, 121 kalimat, perkiraan 9,5 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** admin gudang dan pemilik toko penyewa, sapaan Anda.
 - **Permintaan pemilik 25 Des 2026:** admin gudang menyiapkan barang yang diminta admin pembeli, dilihat dari rekap barang di Pengiriman, supaya sekali jalan ke rak.
