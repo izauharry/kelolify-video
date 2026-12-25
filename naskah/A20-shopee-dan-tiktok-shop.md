@@ -1,6 +1,6 @@
 # A20 · Kelola pesanan Shopee dan TikTok Shop (serial tutorial admin)
 
-- **Status:** naskah (28 langkah, 254 kalimat) disetujui pemilik 25 Des 00.35 WIB, satu video. Suara Laras 18:15 disetujui 01.11 WIB. Layar 28 langkah selesai direkam; pratinjau (18:26) disetujui 06.32 WIB, render penuh di PC pemilik. Judul langkah di bar dipendekkan (lihat JSON naskah).
+- **Status:** naskah (28 langkah, 254 kalimat) disetujui pemilik 25 Des 00.35 WIB, satu video. Suara Laras 18:15 disetujui 01.11 WIB. Layar 28 langkah selesai direkam; pratinjau (18:26) disetujui 06.32 WIB, render penuh selesai di PC pemilik 08.12 WIB, semua cek lolos. Judul langkah di bar dipendekkan (lihat JSON naskah).
 - **Data:** `naskah/tutorial/A20-shopee-dan-tiktok-shop.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Permintaan pemilik (25 Des 2026 00.12 WIB):** cara pakai dan setelan di Kasir Marketplace serta tab di Edit Produk, beberapa skenario sedetail mungkin, akun dianggap sudah terhubung.
 - **Cakupan:** tab Shopee dan TikTok Shop di Edit Produk; logo dan saringan di daftar Produk; delapan tab Kasir Marketplace (`/admin/marketplace`).
