@@ -67,8 +67,8 @@ const posisiDus = (t: number) => {
 const ONGKIR = [10.0, 10.6, 11.2, 11.75, 12.3, 12.85].map((pada, i) => ({ pada, x: 520 + (i % 2) * 46 - (i % 3) * 14, y: 1425 - i * 34, r: [-4, 5, -2, 6, -6, 3][i] }));
 
 const Jalan: React.FC<{ t: number }> = ({ t }) => {
-  if (t < 2.15 || t > 15.2) return null;
-  const masuk = maju01(t, 2.2, 0.4);
+  if (t < 2.4 || t > 15.2) return null;
+  const masuk = maju01(t, 2.4, 0.3);
   const keluar = maju01(t, 14.65, 0.35, cepat);
   const mundur = t > 14.05 ? 1 - maju01(t, 14.1, 0.5) : 1;
   const u = posisiDus(t);
@@ -220,9 +220,9 @@ const DusScan: React.FC<{ t: number }> = ({ t }) => {
   return (
     <Benda p={dus} w={440} h={360} asal="0 0">
       <Kardus buka={buka} isi="" judul="" tembus={tembus} muka={<><div style={{ opacity: 1 - tembus }}><LabelDus baris={["Kepada", "Rumah Sekar"]} /></div>{t > 29.45 ? <div style={{ position: "absolute", left: 20, top: 78 }}><Lakban p={maju01(t, 29.5, 0.95, halus)} lebar={400} /></div> : null}</>}>
-        <Benda p={hijab} w={150} h={118}><Barang jenis="hijab" warnaKain="dusty" nama="Dusty" /></Benda>
-        <Benda p={black} w={150} h={180}><GamisWarna nama="Black" /></Benda>
-        {t < 23.6 ? <Benda p={navy} w={150} h={180}><GamisWarna nama="Navy" /></Benda> : null}
+        {t > 15.85 ? <><Benda p={hijab} w={150} h={118}><Barang jenis="hijab" warnaKain="dusty" nama="Dusty" /></Benda>
+        <Benda p={black} w={150} h={180}><GamisWarna nama="Black" /></Benda></> : null}
+        {t > 15.85 && t < 23.6 ? <Benda p={navy} w={150} h={180}><GamisWarna nama="Navy" /></Benda> : null}
       </Kardus>
     </Benda>
   );
@@ -245,17 +245,17 @@ const Mobil: React.FC<{ t: number }> = ({ t }) => {
 
 const Panggung: React.FC<{ t: number }> = ({ t }) => {
   const mundur = maju01(t, A.ajakan, 1.4, halus);
-  const sari = t < 10 ? lintasan(t, [[0, { x: 90, y: 560, s: 1.35 }], [2.1, { x: 90, y: 560, s: 1.35 }], [2.5, { x: -600, y: 560, s: 1.35 }]]) : lintasan(t, [[14.9, { x: 40, y: 1150, s: 1.2 }], [15.5, { x: 40, y: 600, s: 1.2 }], [34.9, { x: 40, y: 600, s: 1.2 }], [35.5, { x: 120, y: 580, s: 1.3 }]]);
+  const sari = t < 10 ? lintasan(t, [[0, { x: 90, y: 560, s: 1.35 }], [2.1, { x: 90, y: 560, s: 1.35 }], [2.5, { x: -600, y: 560, s: 1.35 }]]) : lintasan(t, [[15.1, { x: 40, y: 1150, s: 1.2 }], [15.5, { x: 40, y: 600, s: 1.2 }], [34.9, { x: 40, y: 600, s: 1.2 }], [35.5, { x: 120, y: 580, s: 1.3 }]]);
   let raut: RautSari = t < 3 || (t > BIP.navy && t < 25.9) ? "kaget" : "lelah";
   if (t > 14 && t < BIP.navy) raut = "senang";
   if (t > 28) raut = "senang";
   const lirik = t < 3 ? 1 : t > 15 && t < 31 ? 0.9 : t > 31.5 && t < 35 ? 1 : 0;
-  const diMeja = t < 2.6 || t > 14.8;
+  const diMeja = t < 2.6 || t > 15.1;
   const getar = sentakan(t, 0, 10) + ONGKIR.reduce((s, o) => s + sentakan(t, o.pada, 7), 0) + sentakan(t, BIP.navy, 16);
   return (
     <AbsoluteFill style={{ transform: `translateY(${getar}px) scale(${1 - 0.12 * mundur})`, transformOrigin: "510px 1180px" }}>
       {diMeja ? <SariPanggung t={t} p={sari} raut={raut} lirik={lirik} lirikY={t < 3 ? 0 : 0.3} /> : null}
-      <div style={{ position: "absolute", inset: 0, opacity: t < 8 ? 1 - maju01(t, 2.1, 0.4) : maju01(t, 14.7, 0.4) }}><Meja /></div>
+      <div style={{ position: "absolute", inset: 0, opacity: t < 8 ? 1 - maju01(t, 2.4, 0.25) : maju01(t, 14.7, 0.4) }}><Meja /></div>
       <DusHook t={t} />
       <Jalan t={t} />
       <PutarBalik t={t} />
