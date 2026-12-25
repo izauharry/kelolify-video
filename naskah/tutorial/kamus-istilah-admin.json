@@ -2202,6 +2202,206 @@
       "tempat": "admin, Pelanggan"
     },
     {
+      "istilah": "Total Nilai Aset Stok",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Datang",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Pemesan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Tampilkan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Qty",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Catatan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Tambah Stok",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Kurangi",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Kurangi Stok",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Penjualan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Saldo Awal",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Edit Manual",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Pembelian",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Retur/Batal",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Keep Pembeli Umum",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Masuk dari Sisa PO",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Pindah ke PO",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Fisik (total)",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Terapkan Opname",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Batal Opname",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Scan Stok Opname",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Nama sesi",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Cakupan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Mulai Scan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Kamera",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Undo",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Bunyi",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Gabung & Scan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Tersinkron",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Selesai & Lihat Laporan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Terhitung",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Belum discan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Belum terpetakan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Lanjut Scan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Import & Export Stok Opname",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Export Stok",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Stok Fisik",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Ubah",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Lewati",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Error",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Scan Opname",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Export",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Diterapkan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Batalkan Import",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Dibatalkan",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Batalkan Opname",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Laporan Stok Opname",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Selisih Kurang",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "Selisih Lebih",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
+      "istilah": "halaman Stok",
+      "tempat": "admin, Stok dan Stok Opname"
+    },
+    {
       "istilah": "Aktif",
       "tempat": "admin, Grup Pelanggan"
     },
