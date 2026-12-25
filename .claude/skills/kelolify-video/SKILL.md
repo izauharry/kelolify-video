@@ -54,10 +54,13 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
   disisipkan di tiap pergantian adegan. Kalimat yang berakhir "d.p." diakhiri "dé-pé!" dan kalimat berikutnya jadi paragraf
   baru; tanpa itu "ditagih d.p. Sari hitung" terbaca tanpa jeda. Cocokkan hasilnya dengan `transkrip-whisper.mjs`.
 - Susunan: hook (0–3 dtk) → kerepotan Sari → balik arah → caranya di Kelolify → hasil → ajakan → outro.
-- **Bahasa gerak "meja kerja kertas":** satu panggung (meja Sari dari atas), benda kertas dari `src/komponen/analogi/`.
+- **Bahasa gerak "meja kerja kertas":** satu panggung (meja Sari dari depan; `Sari`, `JamDinding`, `LampuMeja`), benda kertas dari `src/komponen/analogi/`.
   Masalah: gerak cepat dan menumpuk. Solusi: gerak tenang dan rapi. Benda masuk melambat ke tempatnya, status memakai
   stempel, benda dari satu adegan jadi awal adegan berikutnya. **Satu kejutan besar per episode**; transisi hanya potong
   atau geser (`@remotion/transitions`).
+- Rakitan: satu jam `t` untuk seluruh video, bukan `<Sequence>` per adegan, supaya benda menyambung antaradegan; contoh
+  `src/video/RekapPoDariChat.tsx`. Narasi di `public/suara/konten/` (tidak di-commit, salin dari folder project sebelum render).
+  Benda yang jatuh datang dari samping, tidak melewati judul. Pratinjau `--scale=0.6` (0,667 ditolak: ukuran tidak bulat).
 - Skill: `viral-hooks` (hook), `explainer-video` (susunan), `motion-art-direction` dan `animation-principles` (gerak).
 - Bahan ide: konsep foto lama pemilik, ambil konteksnya saja. Cek ulang klaimnya ke repo Kelolify.
 

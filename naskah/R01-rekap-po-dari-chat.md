@@ -1,9 +1,9 @@
 # R01 · Rekap PO sampai tengah malam
 
-- **Status:** naskah disetujui pemilik 25 Des 2026; suara dibuat, menunggu ACC
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara disetujui pemilik 25 Des 2026 14.04 WIB; pratinjau animasi menunggu penilaian pemilik
 - **Seri:** Sehari Jadi Admin PO, episode 1 (konten Reels dan TikTok, maksimal 1 menit)
-- **Komposisi:** `RekapPoDariChat` (belum dibuat)
-- **Durasi:** perkiraan 56 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Komposisi:** `RekapPoDariChat` (`src/video/RekapPoDariChat.tsx`)
+- **Durasi:** 50,4 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis
@@ -36,7 +36,8 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | 11 | Mau rekap PO seperti ini? Chat kami, demonya gratis. | Mau rekap p.o. seperti ini? Chat kami, demonya gratis. |
 
 ## Adegan
-Waktu masih perkiraan (±14 huruf per detik); waktu final mengikuti suara jadi.
+Waktu di tabel ini perkiraan naskah. Waktu jadi mengikuti kata di suara: konstanta `A` di komposisi (0 · 2 · 10,3 · 15,1 · 21,7 · 29 · 34,3 · 39,9 · 44,4 dtk).
+Teks layar tambahan dari kalimat narasi: "Sudah hampir selesai...", "Tiap warna dan ukuran sudah dihitung", "Mau tahu siapa pesan apa?", "Jam 22.00, Sari sudah tidur", "Chat kami, demonya gratis."
 
 | # | Waktu | Layar | Teks di layar | Efek suara |
 |---|---|---|---|---|

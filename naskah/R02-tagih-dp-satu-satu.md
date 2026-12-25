@@ -1,6 +1,6 @@
 # R02 · Nagih DP satu-satu
 
-- **Status:** naskah disetujui pemilik 25 Des 2026; suara dibuat, menunggu ACC
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara disetujui pemilik 25 Des 2026 14.04 WIB; animasi menunggu gaya R01 disetujui
 - **Seri:** Sehari Jadi Admin PO, episode 2 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `TagihDpSatuSatu` (belum dibuat)
 - **Durasi:** perkiraan 53 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps

@@ -2,6 +2,7 @@ import { Composition, Still } from "remotion";
 import { FPS, FPS_TUTORIAL, LEBAR, TINGGI, UKURAN_VIDEO } from "./brand";
 import { DURASI_OUTRO, OutroMandiri } from "./komponen";
 import { CekTransfer, DURASI_CEK_TRANSFER } from "./video/CekTransfer";
+import { DURASI_REKAP_PO, RekapPoDariChat } from "./video/RekapPoDariChat";
 import { EPISODE } from "./video/tutorial/daftar";
 import { durasiEpisode } from "./video/tutorial/episode";
 import { EpisodeTutorial, metadataEpisode } from "./video/tutorial/EpisodeTutorial";
@@ -26,6 +27,15 @@ export const RemotionRoot: React.FC = () => (
       id="CekTransfer"
       component={CekTransfer}
       durationInFrames={DURASI_CEK_TRANSFER}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    {/* Serial konten Reels/TikTok "Sehari Jadi Admin PO" (R01…), bernarasi Laras. */}
+    <Composition
+      id="RekapPoDariChat"
+      component={RekapPoDariChat}
+      durationInFrames={DURASI_REKAP_PO}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}
