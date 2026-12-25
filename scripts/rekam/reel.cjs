@@ -51,8 +51,13 @@ async function alat(page, akar) {
       await jeda(100);
     }
   }
+  // Baris tabel yang bisa digeser menyamping lebih lebar daripada layar: kotaknya dipotong di tepi wadahnya.
+  const potongTepi = async (h) => {
+    const b = await h.boundingBox(), t = await h.evaluate((e) => { let a = 0, z = innerWidth; for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) if (/(auto|scroll|hidden|clip)/.test(getComputedStyle(p).overflowX)) { const q = p.getBoundingClientRect(); if (q.width > 1) { a = Math.max(a, q.left); z = Math.min(z, q.right); } } return [a, z]; });
+    const x = Math.max(b.x, t[0]), z = Math.min(b.x + b.width, t[1]); return z - x > 4 ? { ...b, x, width: z - x } : b;
+  };
   const kotak = async (ds, tepi = 0) => {
-    const bs = []; for (const d of Array.isArray(ds) ? ds : [ds]) bs.push(await (await el(d)).boundingBox());
+    const bs = []; for (const d of Array.isArray(ds) ? ds : [ds]) bs.push(await potongTepi(await el(d)));
     const x = Math.min(...bs.map((b) => b.x)) - tepi, y = Math.min(...bs.map((b) => b.y)) - tepi;
     const r = (v) => Math.round(v * 100) / 100;
     return { x: r(x), y: r(y), w: r(Math.max(...bs.map((b) => b.x + b.width)) + tepi - x), h: r(Math.max(...bs.map((b) => b.y + b.height)) + tepi - y) };
