@@ -1,7 +1,7 @@
 # A32 · Patokan kerja admin gudang (serial tutorial admin)
 
 - **Status:** naskah versi 1, draf, menunggu persetujuan pemilik.
-- **Data:** `naskah/tutorial/A32-patokan-admin-gudang.json` (12 langkah, 106 kalimat, perkiraan 8 menit). SOP: skill `buat-episode` §7b dan §9.
+- **Data:** `naskah/tutorial/A32-patokan-admin-gudang.json` (12 langkah, 108 kalimat, perkiraan 8 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** admin gudang dan pemilik toko penyewa, sapaan Anda.
 - **Permintaan pemilik 25 Des 2026:** admin gudang menyiapkan barang yang diminta admin pembeli, dilihat dari rekap barang di Pengiriman, supaya sekali jalan ke rak.
   Perannya opsional, kadang dirangkap admin pembeli.
@@ -13,7 +13,9 @@
 3. Barang kurang di rak: gudang mengabari admin pembeli, admin pembeli yang menghubungi pelanggan.
 4. Resi dan Kabari: admin pembeli, di Sedang Dikirim, besok paginya karena resi biasanya keluar H+1 (pemilik 25 Des 2026).
 5. Jam batas menandai Siap Kirim, contohnya jam 1 siang.
-6. Ritme harian dari pemilik: pagi balas chat, siang menyiapkan pesanan, sore kurir datang.
+6. Barang datang ditempeli label sesuai varian, disortir per nama admin, lalu dibagi admin pembeli per nama pembeli (pemilik 25 Des 2026). Caranya di A30 dan A31;
+   A32 hanya menyebut: barang yang sudah berlabel nama diambil sesuai nama di paketnya.
+7. Ritme harian dari pemilik: pagi balas chat, siang menyiapkan pesanan, sore kurir datang.
 
 ## Fakta yang dipegang naskah
 Dibaca dari kode aplikasi 25 Des 2026 (commit 04e85f1), belum dicoba di layar. Dicoba dulu di toko contoh sebelum suara dibuat.

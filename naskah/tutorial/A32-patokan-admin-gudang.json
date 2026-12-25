@@ -10,7 +10,7 @@
  "rekaman": "rekaman/A32-patokan-admin-gudang",
  "potong": {
   "mulai": 0,
-  "selesai": 493.86
+  "selesai": 503.44
  },
  "langkah": [
   {
@@ -36,42 +36,42 @@
   {
    "nomor": 5,
    "judul": "Kalau barang di rak kurang",
-   "mulai": 171.57
+   "mulai": 181.15
   },
   {
    "nomor": 6,
    "judul": "Kalau ada paket susulan",
-   "mulai": 219.16
+   "mulai": 228.74
   },
   {
    "nomor": 7,
    "judul": "Kirim daftarnya ke tim",
-   "mulai": 258.48
+   "mulai": 268.06
   },
   {
    "nomor": 8,
    "judul": "Kemas per paket",
-   "mulai": 291.66
+   "mulai": 301.24
   },
   {
    "nomor": 9,
    "judul": "Tempel alamat, lalu tandai",
-   "mulai": 328.58
+   "mulai": 338.16
   },
   {
    "nomor": 10,
    "judul": "Paket yang belum berangkat",
-   "mulai": 370.54
+   "mulai": 380.12
   },
   {
    "nomor": 11,
    "judul": "Kalau tugasnya dirangkap",
-   "mulai": 412.37
+   "mulai": 421.95
   },
   {
    "nomor": 12,
    "judul": "Urutan kerja tiap hari",
-   "mulai": 454.72
+   "mulai": 464.3
   }
  ],
  "kalimat": [
@@ -212,397 +212,407 @@
   },
   {
    "mulai": 129.82,
-   "selesai": 134.3,
+   "selesai": 134.08,
+   "teks": "Barang PO biasanya sudah ditempeli label nama pembelinya."
+  },
+  {
+   "mulai": 134.43,
+   "selesai": 139.05,
+   "teks": "Kalau begitu, ambil yang namanya sama dengan nama di paketnya."
+  },
+  {
+   "mulai": 139.4,
+   "selesai": 143.88,
    "teks": "Tunik Adiba Navy sudah diambil 3 pcs? Klik kotak di kirinya."
   },
   {
-   "mulai": 134.65,
-   "selesai": 138.77,
+   "mulai": 144.23,
+   "selesai": 148.35,
    "teks": "Lanjut ke Khimar Adiba Mocca, 1 pcs, lalu centang juga."
   },
   {
-   "mulai": 139.12,
-   "selesai": 142.33,
+   "mulai": 148.7,
+   "selesai": 151.91,
    "teks": "Di atas tertulis Sudah dicek 2 dari 3 SKU."
   },
   {
-   "mulai": 142.68,
-   "selesai": 146.73,
+   "mulai": 152.26,
+   "selesai": 156.31,
    "teks": "Jadi kelihatan berapa jenis barang yang belum diambil."
   },
   {
-   "mulai": 147.08,
-   "selesai": 152.33,
+   "mulai": 156.66,
+   "selesai": 161.91,
    "teks": "Gudangnya dikerjakan berdua? Pastikan dua-duanya membuka Semua Orderan."
   },
   {
-   "mulai": 152.68,
-   "selesai": 156.31,
+   "mulai": 162.26,
+   "selesai": 165.89,
    "teks": "Centang Anda langsung terlihat di HP teman Anda."
   },
   {
-   "mulai": 156.66,
-   "selesai": 161.56,
+   "mulai": 166.24,
+   "selesai": 171.14,
    "teks": "Ada nama dan jamnya, jadi barang yang sama tidak diambil dua kali."
   },
   {
-   "mulai": 161.91,
-   "selesai": 166.17,
+   "mulai": 171.49,
+   "selesai": 175.75,
    "teks": "Kalau Orderan Saya, centangnya hanya tersimpan di HP itu."
   },
   {
-   "mulai": 166.52,
-   "selesai": 170.92,
+   "mulai": 176.1,
+   "selesai": 180.5,
    "teks": "Hati-hati, Hapus Centang juga menghapus centang admin lain."
   },
   {
-   "mulai": 171.57,
-   "selesai": 175.41,
+   "mulai": 181.15,
+   "selesai": 184.99,
    "teks": "Khimar Adiba Black butuh 6, tapi di rak cuma ada 5."
   },
   {
-   "mulai": 175.76,
-   "selesai": 179.32,
+   "mulai": 185.34,
+   "selesai": 188.9,
    "teks": "Jangan dicentang. Klik angka 6 pcs di kanannya."
   },
   {
-   "mulai": 179.67,
-   "selesai": 182.81,
+   "mulai": 189.25,
+   "selesai": 192.39,
    "teks": "Klik tombol minus sampai angkanya jadi 5."
   },
   {
-   "mulai": 183.16,
-   "selesai": 185.59,
+   "mulai": 192.74,
+   "selesai": 195.17,
    "teks": "Sekarang tertulis Kurang 1 pcs."
   },
   {
-   "mulai": 185.94,
-   "selesai": 189.78,
+   "mulai": 195.52,
+   "selesai": 199.36,
    "teks": "Di bawahnya ada saran paket mana yang dikemas dulu."
   },
   {
-   "mulai": 190.13,
-   "selesai": 194.89,
+   "mulai": 199.71,
+   "selesai": 204.47,
    "teks": "5 pcs ini cukup untuk Vera dan Desi. Paket Rosa menunggu barang."
   },
   {
-   "mulai": 195.24,
-   "selesai": 199.36,
+   "mulai": 204.82,
+   "selesai": 208.94,
    "teks": "Kabari admin pembeli, supaya dia yang menghubungi Rosa."
   },
   {
-   "mulai": 199.71,
-   "selesai": 203.83,
+   "mulai": 209.29,
+   "selesai": 213.41,
    "teks": "Mau menunggu atau ganti barang, biar Rosa yang memilih."
   },
   {
-   "mulai": 204.18,
-   "selesai": 209.22,
+   "mulai": 213.76,
+   "selesai": 218.8,
    "teks": "Kalau yang kurang banyak, klik Kurang barang untuk melihat semuanya."
   },
   {
-   "mulai": 209.57,
-   "selesai": 213.76,
+   "mulai": 219.15,
+   "selesai": 223.34,
    "teks": "Oh, barangnya masih ada di rak belakang? Klik Ada semua."
   },
   {
-   "mulai": 214.11,
-   "selesai": 218.51,
+   "mulai": 223.69,
+   "selesai": 228.09,
    "teks": "Kalau memang tidak ada, cocokkan stoknya lewat Stok Opname."
   },
   {
-   "mulai": 219.16,
-   "selesai": 223.71,
+   "mulai": 228.74,
+   "selesai": 233.29,
    "teks": "Admin pembeli baru saja menandai satu paket lagi, punya Tami."
   },
   {
-   "mulai": 224.06,
-   "selesai": 229.1,
+   "mulai": 233.64,
+   "selesai": 238.68,
    "teks": "Isinya Khimar Adiba Mocca 2 pcs. Padahal Mocca tadi sudah dicentang."
   },
   {
-   "mulai": 229.45,
-   "selesai": 233.78,
+   "mulai": 239.03,
+   "selesai": 243.36,
    "teks": "Centangnya lepas sendiri, dan tertulis Tadi 1, sekarang 3."
   },
   {
-   "mulai": 234.13,
-   "selesai": 237.83,
+   "mulai": 243.71,
+   "selesai": 247.41,
    "teks": "Berarti tinggal ambil 2 lagi, lalu centang ulang."
   },
   {
-   "mulai": 238.18,
-   "selesai": 243.78,
+   "mulai": 247.76,
+   "selesai": 253.36,
    "teks": "Angkanya juga bisa turun, karena paketnya batal atau sebagian sudah dikemas."
   },
   {
-   "mulai": 244.13,
-   "selesai": 249.03,
+   "mulai": 253.71,
+   "selesai": 258.61,
    "teks": "Supaya tidak bolak-balik, sepakati jam batas dengan admin pembeli."
   },
   {
-   "mulai": 249.38,
-   "selesai": 253.57,
+   "mulai": 258.96,
+   "selesai": 263.15,
    "teks": "Misalnya jam 1 siang. Setelah itu, paketnya untuk besok."
   },
   {
-   "mulai": 253.92,
-   "selesai": 257.83,
+   "mulai": 263.5,
+   "selesai": 267.41,
    "teks": "Lewat jam 1, klik Muat ulang, baru berangkat ke rak."
   },
   {
-   "mulai": 258.48,
-   "selesai": 263.03,
+   "mulai": 268.06,
+   "selesai": 272.61,
    "teks": "Yang mengambil barang tidak punya akun? Kirim saja daftarnya."
   },
   {
-   "mulai": 263.38,
-   "selesai": 267.15,
+   "mulai": 272.96,
+   "selesai": 276.73,
    "teks": "Klik Salin untuk WA, lalu tempel di chat orangnya."
   },
   {
-   "mulai": 267.5,
-   "selesai": 272.12,
+   "mulai": 277.08,
+   "selesai": 281.7,
    "teks": "Isinya nama barang, SKU, warna, dan jumlah yang harus diambil."
   },
   {
-   "mulai": 272.47,
-   "selesai": 275.68,
+   "mulai": 282.05,
+   "selesai": 285.26,
    "teks": "Lebih suka pakai kertas? Klik Cetak / PDF."
   },
   {
-   "mulai": 276.03,
-   "selesai": 280.86,
+   "mulai": 285.61,
+   "selesai": 290.44,
    "teks": "Di kertasnya ada kotak centang dan nomor paket untuk tiap barang."
   },
   {
-   "mulai": 281.21,
-   "selesai": 285.83,
+   "mulai": 290.79,
+   "selesai": 295.41,
    "teks": "Ada juga tempat menulis nama yang mengambil dan yang mengecek."
   },
   {
-   "mulai": 286.18,
-   "selesai": 291.01,
+   "mulai": 295.76,
+   "selesai": 300.59,
    "teks": "Daftar ini tidak berubah sendiri. Ada paket susulan? Kirim ulang."
   },
   {
-   "mulai": 291.66,
-   "selesai": 296.21,
+   "mulai": 301.24,
+   "selesai": 305.79,
    "teks": "Barangnya sudah terkumpul di meja. Sekarang dibagi per paket."
   },
   {
-   "mulai": 296.56,
-   "selesai": 300.61,
+   "mulai": 306.14,
+   "selesai": 310.19,
    "teks": "Kembali ke Siap Kirim, lalu klik Detail di paket Vera."
   },
   {
-   "mulai": 300.96,
-   "selesai": 305.36,
+   "mulai": 310.54,
+   "selesai": 314.94,
    "teks": "Isinya Khimar Adiba Black 2 pcs dan Tunik Adiba Navy 1 pcs."
   },
   {
-   "mulai": 305.71,
-   "selesai": 310.04,
+   "mulai": 315.29,
+   "selesai": 319.62,
    "teks": "Cocokkan nama, warna, dan jumlahnya, baru masukkan ke dus."
   },
   {
-   "mulai": 310.39,
-   "selesai": 314.51,
+   "mulai": 319.97,
+   "selesai": 324.09,
    "teks": "Barangnya sudah ditempeli label QR? Pakai Scan Packing."
   },
   {
-   "mulai": 314.86,
-   "selesai": 320.04,
+   "mulai": 324.44,
+   "selesai": 329.62,
    "teks": "Kalau warnanya salah atau jumlahnya lebih, langsung muncul peringatan."
   },
   {
-   "mulai": 320.39,
-   "selesai": 322.96,
+   "mulai": 329.97,
+   "selesai": 332.54,
    "teks": "Paket Desi dan Tami caranya sama."
   },
   {
-   "mulai": 323.31,
-   "selesai": 327.93,
+   "mulai": 332.89,
+   "selesai": 337.51,
    "teks": "Paket Rosa jangan dikemas dulu, karena barangnya masih kurang."
   },
   {
-   "mulai": 328.58,
-   "selesai": 333.27,
+   "mulai": 338.16,
+   "selesai": 342.85,
    "teks": "Kembali ke Siap Kirim, lalu centang paket Vera, Desi, dan Tami."
   },
   {
-   "mulai": 333.62,
-   "selesai": 336.19,
+   "mulai": 343.2,
+   "selesai": 345.77,
    "teks": "Paket Rosa jangan ikut dicentang."
   },
   {
-   "mulai": 336.54,
-   "selesai": 340.87,
+   "mulai": 346.12,
+   "selesai": 350.45,
    "teks": "Klik Cetak Label Alamat, lalu tempel labelnya di tiap dus."
   },
   {
-   "mulai": 341.22,
-   "selesai": 346.26,
+   "mulai": 350.8,
+   "selesai": 355.84,
    "teks": "Cocokkan lagi nama di label dengan isi dusnya supaya tidak tertukar."
   },
   {
-   "mulai": 346.61,
-   "selesai": 350.31,
+   "mulai": 356.19,
+   "selesai": 359.89,
    "teks": "Semua sudah ditempel? Klik Tandai Sedang Dikirim."
   },
   {
-   "mulai": 350.66,
-   "selesai": 354.71,
+   "mulai": 360.24,
+   "selesai": 364.29,
    "teks": "Baca dulu keterangannya, lalu klik Ya, Tandai Dikirim."
   },
   {
-   "mulai": 355.06,
-   "selesai": 360.24,
+   "mulai": 364.64,
+   "selesai": 369.82,
    "teks": "Ketiga paketnya pindah, dan pelanggannya otomatis dapat pemberitahuan."
   },
   {
-   "mulai": 360.59,
-   "selesai": 364.22,
+   "mulai": 370.17,
+   "selesai": 373.8,
    "teks": "Sore, waktu kurir datang, serahkan semua dusnya."
   },
   {
-   "mulai": 364.57,
-   "selesai": 369.89,
+   "mulai": 374.15,
+   "selesai": 379.47,
    "teks": "Resinya biasanya keluar besok. Admin pembeli yang mengisinya besok pagi."
   },
   {
-   "mulai": 370.54,
-   "selesai": 373.75,
+   "mulai": 380.12,
+   "selesai": 383.33,
    "teks": "Sekarang di Siap Kirim tinggal paket Rosa."
   },
   {
-   "mulai": 374.1,
-   "selesai": 378.79,
+   "mulai": 383.68,
+   "selesai": 388.37,
    "teks": "Kata admin pembeli, Rosa mau menunggu sampai barangnya lengkap."
   },
   {
-   "mulai": 379.14,
-   "selesai": 383.05,
+   "mulai": 388.72,
+   "selesai": 392.63,
    "teks": "Buka Detail paketnya, lalu klik Batalkan Siap Kirim."
   },
   {
-   "mulai": 383.4,
-   "selesai": 387.45,
+   "mulai": 392.98,
+   "selesai": 397.03,
    "teks": "Paketnya kembali ke Dikemas, jadi tidak ikut terkirim."
   },
   {
-   "mulai": 387.8,
-   "selesai": 391.71,
+   "mulai": 397.38,
+   "selesai": 401.29,
    "teks": "Dua Tunik Adiba untuk Rosa dikembalikan dulu ke rak."
   },
   {
-   "mulai": 392.06,
-   "selesai": 397.03,
+   "mulai": 401.64,
+   "selesai": 406.61,
    "teks": "Nanti kalau paketnya ditandai lagi, barangnya muncul lagi di rekap."
   },
   {
-   "mulai": 397.38,
-   "selesai": 401.5,
+   "mulai": 406.96,
+   "selesai": 411.08,
    "teks": "Pernah ada paket yang tiba-tiba hilang dari Siap Kirim?"
   },
   {
-   "mulai": 401.85,
-   "selesai": 406.54,
+   "mulai": 411.43,
+   "selesai": 416.12,
    "teks": "Biasanya isi, alamat, atau ongkirnya baru diubah admin pembeli."
   },
   {
-   "mulai": 406.89,
-   "selesai": 411.72,
+   "mulai": 416.47,
+   "selesai": 421.3,
    "teks": "Dusnya jangan dikirim dulu. Tanya admin pembeli apa yang berubah."
   },
   {
-   "mulai": 412.37,
-   "selesai": 416.7,
+   "mulai": 421.95,
+   "selesai": 426.28,
    "teks": "Anda merangkap jadi admin pembeli? Kerjakan satu per satu."
   },
   {
-   "mulai": 417.05,
-   "selesai": 421.95,
+   "mulai": 426.63,
+   "selesai": 431.53,
    "teks": "Pagi, balas chat, bereskan ongkirnya, lalu tandai yang Siap Kirim."
   },
   {
-   "mulai": 422.3,
-   "selesai": 426.21,
+   "mulai": 431.88,
+   "selesai": 435.79,
    "teks": "Siangnya baru buka Rekap Produk dan ambil barangnya."
   },
   {
-   "mulai": 426.56,
-   "selesai": 430.96,
+   "mulai": 436.14,
+   "selesai": 440.54,
    "teks": "Kalau baru satu paket sudah ke rak, nanti bolak-balik lagi."
   },
   {
-   "mulai": 431.31,
-   "selesai": 436.28,
+   "mulai": 440.89,
+   "selesai": 445.86,
    "teks": "Punya orang khusus gudang? Buatkan akun sendiri di Manajemen Admin."
   },
   {
-   "mulai": 436.63,
-   "selesai": 442.8,
+   "mulai": 446.21,
+   "selesai": 452.38,
    "teks": "Nyalakan izin Kelola pengiriman, Scan packing pengiriman, dan Cetak dokumen pesanan."
   },
   {
-   "mulai": 443.15,
-   "selesai": 448.54,
+   "mulai": 452.73,
+   "selesai": 458.12,
    "teks": "Kalau cuma Scan packing pengiriman, halaman Pengiriman tidak bisa dibuka."
   },
   {
-   "mulai": 448.89,
-   "selesai": 454.07,
+   "mulai": 458.47,
+   "selesai": 463.65,
    "teks": "Tapi Kelola pengiriman juga bisa mengubah ongkir, jadi pilih orangnya."
   },
   {
-   "mulai": 454.72,
-   "selesai": 456.66,
+   "mulai": 464.3,
+   "selesai": 466.24,
    "teks": "Kita ulang sebentar, ya."
   },
   {
-   "mulai": 457.01,
-   "selesai": 460.01,
+   "mulai": 466.59,
+   "selesai": 469.59,
    "teks": "Patokan admin gudang adalah Siap Kirim."
   },
   {
-   "mulai": 460.36,
-   "selesai": 465.54,
+   "mulai": 469.94,
+   "selesai": 475.12,
    "teks": "Siang, lewat jam batas, buka Rekap Produk, lalu ambil semua barangnya."
   },
   {
-   "mulai": 465.89,
-   "selesai": 470.37,
+   "mulai": 475.47,
+   "selesai": 479.95,
    "teks": "Ada yang kurang? Catat jumlahnya, lalu kabari admin pembeli."
   },
   {
-   "mulai": 470.72,
-   "selesai": 475.34,
+   "mulai": 480.3,
+   "selesai": 484.92,
    "teks": "Kemas per paket, tempel alamatnya, baru Tandai Sedang Dikirim."
   },
   {
-   "mulai": 475.69,
-   "selesai": 478.12,
+   "mulai": 485.27,
+   "selesai": 487.7,
    "teks": "Sore, serahkan dusnya ke kurir."
   },
   {
-   "mulai": 478.47,
-   "selesai": 481.26,
+   "mulai": 488.05,
+   "selesai": 490.84,
    "teks": "Sebelum pulang, cek lagi Siap Kirim."
   },
   {
-   "mulai": 481.61,
-   "selesai": 485.59,
+   "mulai": 491.19,
+   "selesai": 495.17,
    "teks": "Kalau masih ada paket di situ, berarti belum dikirim."
   },
   {
-   "mulai": 485.94,
-   "selesai": 488.23,
+   "mulai": 495.52,
+   "selesai": 497.81,
    "teks": "Pastikan Anda tahu alasannya."
   },
   {
-   "mulai": 488.58,
-   "selesai": 492.21,
+   "mulai": 498.16,
+   "selesai": 501.79,
    "teks": "Coba mulai dari paket hari ini. Selamat bekerja!"
   }
  ],
