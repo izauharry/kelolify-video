@@ -1,6 +1,6 @@
 # R09 · Reseller minta foto terus
 
-- **Status:** menunggu persetujuan pemilik (25 Des 2026)
+- **Status:** naskah disetujui pemilik 25 Des 2026 20.31 WIB; suara dibuat, menunggu ACC
 - **Seri:** Sehari Jadi Admin PO, episode 9 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `ResellerMintaFoto`
 - **Durasi:** perkiraan 52 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
