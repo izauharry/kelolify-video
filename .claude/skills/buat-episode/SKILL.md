@@ -381,3 +381,7 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.
 - **Link Bio dibuka dari untungnya** (pemilik 25 Des 2026, A28): tidak perlu Linktree atau sejenisnya yang ada iklannya, cukup buat sendiri di website toko,
   gratis dan tanpa iklan. Di seri admin tetap sapaan Anda. Tulis "kadang ada iklannya": iklan Linktree hanya di versi gratis dan masih uji terbatas.
+- **Merekam dari salinan aplikasi di container** (A28, 25 Des 2026): repo Kelolify disalin ke `/tmp`, di-build, lalu dibuka lewat TLS lokal (`scripts/rekam/salinan-app/`;
+  sertifikat dibuat sendiri, jangan di-commit), jadi tidak perlu giliran antarutas dan tidak kena cek robot. `NO_PROXY` untuk contoh.kelolify.com **wajib**
+  (`--proxy-bypass-list` tidak berlaku bila proxy datang dari env), dan perekam berhenti sendiri bila jawabannya tidak bertanda `x-salinan`. Tulisan tetap dicegat tiruan.
+  Pesan hijau yang hilang sesudah beberapa detik ditahan dulu (s07), dan status yang tingginya berbeda diberi ruang di bawah supaya kartunya tidak melompat (s12).

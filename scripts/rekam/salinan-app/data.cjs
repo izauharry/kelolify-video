@@ -1,0 +1,2 @@
+const T=require('/home/user/kelolify-video/scripts/rekam/A28-tiruan.cjs');const b=T.BLOK();b.unshift(b.splice(1,1)[0]);
+require('fs').writeFileSync(__dirname+'/data.json',JSON.stringify({bio:{profile:{displayName:'',tagline:T.TAGLINE,logoUrl:'',avatarShape:'rounded'},theme:T.KREM,blocks:b.filter(x=>!['banner','text'].includes(x.kind)).map((x,i)=>({...x,sort_order:i}))},setelan:{store_social_links:T.sosial(),store_marketplace_links:'',whatsapp_number:T.WA,store_name:'Toko Contoh'}}));
