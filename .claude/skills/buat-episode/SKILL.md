@@ -434,3 +434,6 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   sertifikat dibuat sendiri, jangan di-commit), jadi tidak perlu giliran antarutas dan tidak kena cek robot. `NO_PROXY` untuk contoh.kelolify.com **wajib**
   (`--proxy-bypass-list` tidak berlaku bila proxy datang dari env), dan perekam berhenti sendiri bila jawabannya tidak bertanda `x-salinan`. Tulisan tetap dicegat tiruan.
   Pesan hijau yang hilang sesudah beberapa detik ditahan dulu (s07), dan status yang tingginya berbeda diberi ruang di bawah supaya kartunya tidak melompat (s12).
+- **Episode per peran = patokan kerja** (pemilik 25 Des 2026, A31): isinya bukan keliling menu, tetapi "lihat di bagian mana, lalu kerjakan apa", diurutkan
+  menurut kerja sehari, dan ditutup ringkasan urutannya. Serah terima antarperan wajib disebut: admin pembeli menandai Siap Kirim, admin gudang mengambil barang
+  lewat Rekap Produk sekali jalan. Sebut juga bahwa peran gudang opsional dan bisa dirangkap. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
