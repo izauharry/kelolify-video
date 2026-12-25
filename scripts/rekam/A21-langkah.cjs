@@ -29,12 +29,30 @@ const simpanan = async (R, n, sorot) => { await R.foto(`simpan-${n}`); const k =
 const pasang = (R, seg, n, o) => { fs.copyFileSync(path.join(process.env.REEL, `simpan-${n}.png`), path.join(process.env.REEL, seg, `s-${n}.png`)); R.tambah({ jenis: 'diam', label: n, ...o, gambar: `s-${n}.png` }); return JSON.parse(fs.readFileSync(path.join(process.env.REEL, `simpan-${n}.json`), 'utf8')); };
 /** Elemen di lembar yang sedang terbuka (halaman di belakangnya punya teks yang sama). */
 const L = (t, naik = 0, n = 0) => ({ t, naik, n, dalam: { css: '.fixed.inset-0' } }), JADI = !!process.env.JADI;
-const NAMA = process.env.NAMA || 'Khimar Aisha';
+const NAMA = process.env.NAMA || 'Khimar Aisha', tiruan = require('./A21-tiruan.cjs'), { A4, ROLL } = tiruan;
+const PP = '/admin/settings/print', ST = `${PP}/stasiun`, AKUN = '/admin/account', BC = '/admin/barcode', Y = 380;
+/** Sorot ringkas: d, kalimat, kata, nama, tepi, w2. */
+const so = (R, d, k, w, nama, tepi = 4, w2) => R.sorot(d, { k, w, nama, tepi, ...(w2 === undefined ? {} : { w2 }) });
+const kl = (R, d, k, w, nama, muat) => R.klik(d, { k, w, nama, ...(muat ? { muat } : {}) });
+const gu = (R, d, y, k, w = 0, ms = 600) => R.gulir(d, y, { k, w, ms });
+const di2 = (R, k, w, label) => R.diam({ k, w, label, tempat: true });
+const med = (t) => ({ t, naik: 1 }), kot = (t) => ({ css: 'main input', dalam: med(t) }), nm = { css: 'main input[placeholder^="cth"]' }, tambah = tb('Tambah Template');
+const jenis = (t) => ({ css: 'main button', t }), kartuT = (n) => ({ css: 'main article', t: new RegExp(`^${n}`) }), diT = (n, t) => ({ css: 'button', t, dalam: kartuT(n) });
+const tutupCetak = { css: '[data-tutup]' }, geserKe = (R, d, v) => R.el(d).then((e) => e.evaluate((x, v) => { Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(x, String(v)); x.dispatchEvent(new Event('input', { bubbles: true })); x.dispatchEvent(new Event('change', { bubbles: true })); }, v)).then(() => R.jeda(250));
+const pakaiTiruan = async (R, awal, u) => { R.D = await tiruan(R.page, awal); if (u) await R.buka(u); };
+/** Kotak elemen di dalam dokumen pratinjau cetak (iframe yang diperkecil). */
+const kotakCetak = (R, sel, tepi = 4, n = 0) => R.page.evaluate(([sel, tepi, n]) => { const f = document.querySelector('#cetak iframe'), b = f.getBoundingClientRect(), sk = +f.dataset.skala, e = [...f.contentDocument.querySelectorAll(sel)].at(n).getBoundingClientRect(), r = (v) => Math.round(v * 100) / 100; return { x: r(b.left + e.left * sk - tepi), y: r(b.top + e.top * sk - tepi), w: r(e.width * sk + 2 * tepi), h: r(e.height * sk + 2 * tepi) }; }, [sel, tepi, n]);
+const soCetak = async (R, sel, k, w, nama, o = {}) => R.tambah({ jenis: 'sorot', label: nama, k, w, ...(o.w2 === undefined ? {} : { w2: o.w2 }), kotak: await kotakCetak(R, sel, o.tepi ?? 4, o.n ?? 0) });
+const bukaCetak = (R) => async () => { await R.el(tutupCetak, 15000); await R.jeda(1500); };
+/** Garis kertas stiker di bawah label contoh; dx, dy = melesetnya hasil cetak (mm). */
+const stiker = (R, dx = 0, dy = 0) => R.page.evaluate(([dx, dy]) => { const t = document.querySelector('#cetak iframe').contentDocument; t.querySelectorAll('.stiker').forEach((e) => e.remove()); for (const g of t.querySelectorAll('.page')) { g.style.position = 'relative'; const L = g.querySelector('.labels'), s = L.cloneNode(false); s.className = 'labels stiker'; s.style.cssText = 'position:absolute;left:0;top:0'; for (const _ of L.children) { const i = t.createElement('i'); i.style.cssText = 'display:block;height:34mm;border:.5mm solid #8C93B8;border-radius:2mm;box-sizing:border-box'; s.appendChild(i); } L.style.position = 'relative'; L.style.left = `${dx}mm`; L.style.top = `${dy}mm`; g.prepend(s); } }, [dx, dy]);
+const isiKet = async (R, d, teks, k, w, nama, per = 0.07, w3) => { await R.klik(d, { k, w, nama }); await (await R.el(d)).evaluate((e) => e.select()); await R.page.keyboard.press('Backspace'); await R.ketik(teks, { k, w: w3, per }); };
+const LAMA_CETAK = (D) => [D.job(301, { job_title: 'Surat Jalan · Ratih', job_status: 'expired', job_kind: 'packing_list', job_error: null }), D.job(302, { job_title: 'Surat Jalan · Salma', job_kind: 'packing_list' })];
 module.exports = {
   lihat: async (R) => { for (const x of process.env.LIHAT.split(',')) { const i = x.indexOf('='); await R.buka(x.slice(i + 1)); await R.jeda(1500); await R.foto(`lihat-${x.slice(0, i)}`); await R.teks(+(process.env.N || 1500), 'main'); } },
   js: async (R) => { if (process.env.U) { await R.buka(process.env.U); await R.jeda(1500); } console.log(await R.page.evaluate(process.env.JS)); await R.foto('js'); },
   /** Potongan coba-coba di Node: KODE="await R.ketuk(...)". */
-  node: async (R) => { if (process.env.U) { await R.buka(process.env.U); await R.jeda(1500); } await new Function('R', 'tb', 'kt', 'kolom', 'tap', 'isi', 'lepas', 'cek', 'FOTO', `return (async()=>{${process.env.KODE}})()`)(R, tb, kt, kolom, tap, isi, lepas, cek, FOTO); await R.foto('js'); await R.teks(+(process.env.N || 1200), process.env.S || 'main'); },
+  node: async (R) => { if (process.env.TIRU) R.D = await tiruan(R.page, new Function('A4', 'ROLL', `return ${process.env.TIRU}`)(A4, ROLL)); if (process.env.U) { await R.buka(process.env.U); await R.jeda(1500); } await new Function('R', 'tb', 'kt', 'kolom', 'tap', 'isi', 'lepas', 'cek', 'FOTO', 'keY', `return (async()=>{${process.env.KODE}})()`)(R, tb, kt, kolom, tap, isi, lepas, cek, FOTO, keY); await R.foto('js'); await R.teks(+(process.env.N || 1200), process.env.S || 'main'); },
   /** (*) Produk ready stock NAMA, warna Dusty/Black/Navy, harga 95.000, modal 60.000, 150 g, stok 10. YA=1 menyimpan. */
   siapProduk: async (R) => {
     const tab = (t) => ({ css: '[role=tab]', t }), T = (t, n = 0) => ({ t, naik: 'tombol', n }), to = T('Tambah Opsi', -1);
@@ -99,5 +117,88 @@ module.exports = {
     await R.ketuk(tb('Catat Pembayaran Ongkir')); await p.getByRole('button', { name: 'Tunai', exact: true }).click(); await R.jeda(500); await p.getByRole('button', { name: /^Catat Pembayaran/ }).last().click(); await p.getByText('Pembayaran tercatat').waitFor({ timeout: 20000 });
     await p.getByRole('button', { name: 'Selesai', exact: true }).click(); await R.jeda(1500); await R.teks(500, 'main');
   },
-
+  s02: async (R) => {
+    await pakaiTiruan(R, { print: [{ ...ROLL, is_default: true }] }, BC); await isi(R, kolom('Cari nama produk…'), 'Khimar Aisha'); await R.el('Dusty'); await lepas(R); await R.jeda(600);
+    await R.segmen('02');
+    await kl(R, R.nav('Akun'), 6, 'Akun', 'Akun', 'Akun Saya');
+    const m = { css: 'main a', t: /^Pengaturan Print/ }; await gu(R, m, Y, 6, 'lalu', 550);
+    await kl(R, m, 6, 'Print', 'Pengaturan Print', tambah);
+    await so(R, [jenis('Barcode'), jenis('Surat Jalan'), jenis('Detail Tagihan')], 7, 'Jenis', 'Jenis Dokumen');
+    for (const [k, w, t] of [[8, 'Barcode', 'Barcode'], [9, 'Label', 'Label Resi'], [10, 'Surat', 'Surat Jalan'], [11, 'Struk', 'Struk Kasir'], [12, 'Detail', 'Detail Tagihan']]) await so(R, jenis(t), k, w, t);
+    await so(R, { t: /^Dipakai di:/ }, 13, 'Dipakai', 'Dipakai di', 5);
+  },
+  s03: async (R) => {
+    if (!R.D) await pakaiTiruan(R, { print: [{ ...ROLL, is_default: true }] }, PP); await sambung(R, '03');
+    await kl(R, jenis('Barcode'), 14, 'Barcode', 'Barcode'); await kl(R, tambah, 14, 'Tambah', 'Tambah Template', 'Template Baru');
+    await kl(R, nm, 15, 'Nama', 'Nama Template'); await R.ketik('A4 tiga kolom', { k: 15, w: 'A4', per: .06 }); await lepas(R);
+    const LK = [med('Lebar Kertas (mm)'), med('Tinggi Kertas (mm)')], LL = [med('Lebar Label (mm)'), med('Tinggi Label (mm)')];
+    await gu(R, LL[0], Y, 16); await so(R, [...LK, ...LL], 16, 'isi', 'isi angkanya', 5);
+    await so(R, LK, 17, 'Lebar', 'Lebar dan Tinggi Kertas', 5); await so(R, LL, 18, 'Lebar', 'Lebar dan Tinggi Label', 5);
+    await so(R, med('Jumlah Kolom'), 19, 'Jumlah', 'Jumlah Kolom', 5); await so(R, med('Jarak Antar Label (mm)'), 20, 'Jarak', 'Jarak Antar Label', 5);
+    await so(R, LK, 21, 'kertas', 'kertas A4', 5, 'A4'); await so(R, LL, 21, 'stikernya', 'stiker 64 × 34', 5, 'milimeter'); await so(R, med('Jumlah Kolom'), 21, 'tiga', 'tiga kolom', 5);
+    const H = { t: '≈ 24 label / halaman' }; await gu(R, H, Y, 22, 0, 900); await so(R, H, 22, 'satu', '24 label', 5);
+    await gu(R, LL[0], Y, 23, 0, 900); await so(R, [...LK, ...LL], 23, 'Samakan', 'ukuran kertas = ukuran label', 5);
+    await isi(R, kot('Lebar Kertas (mm)'), '40'); await isi(R, kot('Tinggi Kertas (mm)'), '25'); await lepas(R); await di2(R, 24, 'kertas', 'kertas 40 × 25'); await so(R, LK, 24, 'kali', 'kertas 40 × 25', 5, '25');
+    await isi(R, kot('Lebar Label (mm)'), '40'); await isi(R, kot('Tinggi Label (mm)'), '25'); await lepas(R); await di2(R, 24, 'label', 'label 40 × 25'); await so(R, LL, 24, 'kali#2', 'label 40 × 25', 5, '25#2');
+    await isi(R, kot('Jumlah Kolom'), '1'); await lepas(R); await di2(R, 24, 'kolomnya', 'satu kolom'); await so(R, med('Jumlah Kolom'), 24, 'satu', 'kolomnya satu', 5, 0.2);
+  },
+  s04: async (R) => {
+    await sambung(R, '04');
+    for (const [t, v] of [['Lebar Kertas (mm)', '210'], ['Tinggi Kertas (mm)', '297'], ['Lebar Label (mm)', '64'], ['Tinggi Label (mm)', '34'], ['Jumlah Kolom', '3']]) await isi(R, kot(t), v);
+    await lepas(R); await di2(R, 25, 0, 'kembali ke A4');
+    const M = [med('Margin Atas (mm)'), med('Margin Kanan (mm)')], J = 'Margin Isi Label (mm)'; await gu(R, M[0], 400, 25, .25, 500);
+    await so(R, { t: J, naik: 1 }, 25, 'Label', 'Margin Isi Label', 5); await so(R, M, 26, '0', 'biarkan 0', 5);
+    const HP = tb('Harga produk'), KT = tb(/^Kode tempel \(/); await gu(R, HP, Y, 27);
+    await so(R, HP, 27, 'Harga', 'Harga produk', 5, 'tidak'); await kl(R, HP, 27, 'centangnya', 'Harga produk');
+    await so(R, { t: /^Matikan harga bila/ }, 28, 'dijual', 'matikan harga', 5);
+    await so(R, KT, 29, 'Kode', 'Kode tempel', 5); const ket = { t: /^Kode tempel memberi/ }; await so(R, ket, 30, 'mulai', 'mulai dari 1', 5);
+    await so(R, { css: 'main span', t: /^Andi 1/ }, 31, 'Andi', 'bagi tugas', 4);
+    const q = { css: 'main input[type=range]', n: 0 }, f = { css: 'main input[type=range]', n: 1 }; await gu(R, q, Y, 32);
+    await so(R, [{ t: /^Ukuran QR/ }, q], 32, 1.2, 'Ukuran QR', 5, 'QR'); await geserKe(R, q, 1.2); await di2(R, 32, 'kanan', 'QR lebih besar');
+    await so(R, [{ t: /^Ukuran Huruf/ }, f], 33, 'Tulisannya', 'Ukuran Huruf', 5, 'Geser'); await geserKe(R, f, 1.2); await di2(R, 33, 'Ukuran', 'huruf lebih besar'); await so(R, [{ t: /^Ukuran Huruf/ }, f], 33, 'Huruf', 'Ukuran Huruf', 5);
+  },
+  s05: async (R) => {
+    await sambung(R, '05'); const c = { css: 'main button', t: 'Cetak Contoh' }; await gu(R, c, Y, 34);
+    await kl(R, c, 34, 'Contoh', 'Cetak Contoh', bukaCetak(R));
+    await R.page.evaluate(() => __besarkan(1.45)); await stiker(R); await di2(R, 35, 'Tempelkan', 'di atas kertas stiker');
+    await R.page.evaluate(() => __besarkan(1.45)); await stiker(R, 4, 5); await di2(R, 35, 'meleset', 'garisnya meleset');
+    await kl(R, tutupCetak, 36, 'betulkan', 'kembali'); await R.page.evaluate(() => 0);
+    await kl(R, c, 36, 'cetak', 'Cetak Contoh', async () => { await bukaCetak(R)(); await R.page.evaluate(() => __besarkan(1.45)); await stiker(R); await R.jeda(200); });
+    await kl(R, tutupCetak, 37, 'Kalau', 'kembali'); await kl(R, { css: 'main button', t: 'Simpan' }, 37, 'Simpan', 'Simpan', diT('A4 tiga kolom', 'Pakai Ini'));
+    await kl(R, diT('A4 tiga kolom', 'Pakai Ini'), 38, 'Ini', 'Pakai Ini', { css: 'main article', t: /^A4 tiga kolom Dipakai/ });
+    await so(R, { t: 'Dipakai', naik: 0, dalam: kartuT('A4 tiga kolom') }, 39, 'Dipakai', 'Dipakai', 5); await so(R, diT('A4 tiga kolom', 'Duplikat'), 40, 'Duplikat', 'Duplikat');
+  },
+  s06: async (R) => {
+    if (!R.D) await pakaiTiruan(R, { print: [A4, ROLL] }, PP); await sambung(R, '06'); if (await R.page.evaluate(() => scrollY > 4)) await R.gulir(0, 0, { k: 41, w: 0, ms: 450 });
+    await kl(R, jenis('Label Resi'), 41, 'Label', 'Label Resi', 'Memakai bawaan sistem');
+    await so(R, kt('Memakai bawaan sistem'), 42, 'ukurannya', 'bawaan 100 × 100 mm', 0);
+    await kl(R, tambah, 43, 'Tambah', 'Tambah Template', async () => { await isi(R, nm, 'Label Resi 10 × 15'); await lepas(R); });
+    await kl(R, tb(/^100 × 150/), 43, 'pilih', '100 × 150 mm');
+    const M = [med('Margin Atas (mm)'), med('Margin Kanan (mm)')]; await gu(R, M[0], Y, 44); await so(R, { t: 'Margin Cetak (mm)', naik: 1 }, 44, 'Cetak', 'Margin Cetak', 5);
+    const isian = [tb(/^Isi paket/), tb('Catatan pengiriman')], biaya = [tb(/^Berat total/), tb(/^Biaya ongkir/)]; await gu(R, isian[1], Y, 45);
+    await so(R, { t: 'Bagian yang Dicetak' }, 45, 'centang', 'Bagian yang Dicetak', 5); await so(R, isian, 46, 'isi', 'empat centang', 5);
+    await so(R, biaya, 47, 'Berat', 'berat dan ongkir', 5); await so(R, { t: /^Berat lalu ongkir/ }, 48, 'paket', 'hati-hati di dropship', 5);
+    const c = tb('Contoh Alamat'); await gu(R, c, Y, 49, 0, 600); await so(R, [c, tb('Contoh Resi')], 49, .75, 'Contoh Alamat dan Contoh Resi', 4, 'Alamat'); await kl(R, c, 49, 'Resi', 'Contoh Alamat', bukaCetak(R));
+  },
+  s07: async (R) => {
+    if (!R.D) await pakaiTiruan(R, { print: [A4, ROLL] }, PP); await sambung(R, '07'); if (await R.page.evaluate(() => !!document.getElementById('cetak'))) await R.ketuk(tutupCetak); await R.page.evaluate(() => scrollTo(0, 0)); await di2(R, 50, 0, 'Pengaturan Print');
+    const mode = (t) => ({ css: 'main button[role=radio]', t: new RegExp(`^${t}`) }), km = kt(/^Mode Cetak Bawaan$/i);
+    await kl(R, jenis('Surat Jalan'), 50, 'Jalan', 'Surat Jalan', mode('Printer Biasa')); await so(R, km, 50, 'pilih', 'Mode Cetak Bawaan', 0);
+    await so(R, mode('Printer Biasa'), 51, 'Printer', 'Printer Biasa'); await so(R, mode('Printer Thermal'), 52, 'Printer', 'Printer Thermal'); await so(R, { t: /^Dipakai tombol/ }, 53, 'Waktu', 'bisa ganti waktu mencetak', 5);
+    await gu(R, tambah, Y, 54, 0, 450); await kl(R, tambah, 54, 'Tambah', 'Tambah Template', async () => { await isi(R, nm, 'Surat Jalan A5'); await lepas(R); });
+    await gu(R, tb('Kolom centang packer'), Y, 55, 0, 700); await so(R, [tb(/^Rincian tagihan/), tb(/^QR nomor paket/)], 55, 'rincian', 'isi surat jalan', 5);
+    await so(R, tb('Kolom centang packer'), 56, 'Kolom', 'Kolom centang packer', 5); await so(R, tb(/^QR nomor paket/), 57, 'QR', 'QR nomor paket', 5);
+    await R.foto('sj');
+  },
+  s08: async (R) => {
+    if (!R.D) await pakaiTiruan(R, { print: [A4, ROLL] }, PP); await sambung(R, '08'); await R.buka(PP); await R.ketuk(jenis('Surat Jalan')); const th = jenis(/^Printer Thermal \(58/); await keY(R, th, 330); await di2(R, 59, 0, 'template surat jalan');
+    await kl(R, th, 59, 'Thermal', 'Printer Thermal', { t: /^Struk surat jalan untuk/ }); await gu(R, tambah, Y, 59, 2.2, 350);
+    await kl(R, tambah, 59, 'Template', 'Tambah Template', async () => { await isi(R, nm, 'Struk 80 mm'); await lepas(R); });
+    const u = (n) => tb(`Struk Termal ${n} mm`); await gu(R, u(58), Y, 60, 0, 450); await so(R, [u(58), u(80)], 60, 'lebar', '58 atau 80 mm');
+    const f = { css: 'main input[type=range]', n: 0 }; await so(R, [{ t: /^Ukuran Huruf/ }, f], 61, .3, 'Ukuran Huruf', 5, 'pudar'); await geserKe(R, f, 1.2); await di2(R, 61, 'Besarkan', 'huruf 120%'); await so(R, [{ t: /^Ukuran Huruf/ }, f], 61, 'Ukuran', 'Ukuran Huruf', 5);
+    const br = (t) => ({ t, naik: 1 }), plus = (t) => ({ css: `button[aria-label="Tambah margin ${t}"]` }); await gu(R, br('Kanan'), Y, 62, 0, 500);
+    await so(R, br('Kanan'), 62, 'kanan', 'Margin Kanan', 5, 'terpotong'); await kl(R, plus('kanan'), 62, 'Kanan#2', 'Tambah Margin Kanan');
+    await so(R, br('Kiri'), 63, 'kiri', 'Margin Kiri', 5, 'terpotong'); await kl(R, plus('kiri'), 63, 'Kiri#2', 'Tambah Margin Kiri');
+    const c = { css: 'main button', t: /^Cetak Contoh/ }, kd = { t: /^Pada kiriman dropship/ }; await gu(R, c, 440, 64, 0, 800); await kl(R, c, 64, 'Contoh', 'Cetak Contoh', bukaCetak(R)); await R.foto('th');
+  },
 };
