@@ -8,7 +8,8 @@ const SAMAR = fs.readFileSync(path.join(__dirname, 'A01-samarkan.js'), 'utf8').s
 const BC = '/admin/broadcast', PT = '/admin/popups', WA = '/admin/settings/whatsapp', di = { tempat: true };
 const RATNA = '9a41d354-3b5b-4c7b-883b-bf818af5822b'; // mitra contoh A13, tampil sebagai Bu Rina
 /** Jeda antar muat halaman; berhenti begitu situs menampilkan cek robot (jangan diklik atau diakali: tunggu beberapa menit). */
-const JARAK = 6000; let muatAkhir = 0;
+const JARAK = process.env.PORT_CDP === '9444' ? 0 : 6000; // 9444 = salinan aplikasi di mesin sendiri (scripts/rekam/lokal)
+ let muatAkhir = 0;
 const pelan = async (R) => { const s = JARAK - (Date.now() - muatAkhir); if (s > 0) await R.jeda(s); muatAkhir = Date.now(); };
 const robot = async (R) => { if (/not a robot|bukan robot/i.test(await R.page.evaluate(() => document.body?.innerText ?? '').catch(() => ''))) throw new Error('CEK ROBOT: berhenti, tunggu'); };
 const siap = async (R, awal, u) => {
@@ -50,7 +51,9 @@ const isiForm = async (R, x = {}) => { // form broadcast terisi di luar kamera
 };
 const toko = async (R, u) => { await R.page.evaluate(() => { for (const s of [localStorage, sessionStorage]) for (const k of Object.keys(s)) if (/popup/i.test(k)) s.removeItem(k); }).catch(() => {}); await pelan(R); await R.page.goto(R.B + u, { waitUntil: 'domcontentloaded', timeout: 60000 }); await R.page.waitForFunction(() => document.querySelector('a[href="/notifications"]') || document.querySelector('h1')?.textContent === 'Notifikasi' || /robot/.test(document.body.innerText), null, { timeout: 25000 }).catch(() => console.log('  AWAS lonceng belum aktif')); await robot(R); await R.jeda(1200);
   // Baris "Coming Soon" (Gamis Nayra di video sudah Open PO) dan ajakan isi alamat disembunyikan di layar rekaman.
-  await R.page.evaluate(() => { for (const [t, tag] of [['Coming Soon', 'h2,h3,span,p'], ['Alamat utama belum diisi.', '*']]) { let e = [...document.querySelectorAll(tag)].find((x) => x.textContent.trim() === t && !x.closest('[data-tetap]')); while (e && e.parentElement && e.parentElement.getBoundingClientRect().height < 420 && e.parentElement.innerText.length < 220) e = e.parentElement; if (e) e.style.display = 'none'; } });
+  await R.page.addStyleTag({ content: 'section:has(#rail-coming-soon),[data-sembunyi]{display:none!important}' });
+  await R.page.evaluate(() => { const h = [...document.querySelectorAll('h2,h3')].find((x) => x.textContent.trim() === 'Coming Soon'), s = h?.closest('section') ?? h?.parentElement?.parentElement; if (s) s.dataset.sembunyi = 1;
+    let e = [...document.querySelectorAll('*')].find((x) => x.textContent.trim() === 'Alamat utama belum diisi.'); while (e && e.parentElement && e.parentElement.getBoundingClientRect().height < 420 && e.parentElement.innerText.length < 220) e = e.parentElement; if (e) e.dataset.sembunyi = 1; });
   await R.tenang(); };
 const lonceng = { css: 'a[href="/notifications"]' }, kabar = { css: 'button', t: new RegExp(`${JUDUL}`) };
 const riw = (t) => ({ css: 'li', t: new RegExp(`^${t}`) }), diRiw = (t, x) => ({ css: 'span,button', t: x, dalam: riw(t) });
@@ -143,7 +146,7 @@ module.exports = {
     await R.klik(lonceng, { k: 45, w: 'baru.', nama: 'lonceng', muat: JUDUL });
     await R.klik(kabar, { k: 46, w: 'klik', nama: 'kabar PO', muat: async () => { await R.page.waitForURL(/product/); await R.el({ t: 'TUTUP PO' }, 30000); } });
     await R.gulir({ t: 'TUTUP PO' }, 480, { k: 46, w: 'masuk', ms: 600 });
-    await R.page.evaluate(([j, i]) => { const d = document.createElement('div'); d.id = 'kunci'; d.style.cssText = 'position:fixed;inset:0;z-index:2147483647;background:#1d1a5e;color:#fff;font-family:Inter,Roboto,sans-serif;text-align:center'; d.innerHTML = '<div style="margin-top:150px;font-size:17px;font-weight:500">Jumat, 25 Desember</div><div style="font-size:78px;font-weight:600;line-height:1.1">10.05</div><div id="pop" style="margin:46px 16px 0;background:#fff;color:#222126;border-radius:22px;padding:15px 17px;text-align:left"><div style="font-size:12.5px;color:#6b6870;font-weight:600;margin-bottom:5px">Toko Contoh · baru saja</div><div style="font-size:16px;font-weight:700;margin-bottom:3px"></div><div style="font-size:15px;line-height:1.4"></div></div>'; const q = d.querySelectorAll('#pop > div'); q[1].textContent = j; q[2].textContent = i; document.body.appendChild(d); }, [JUDUL, ISI]);
+    await R.page.evaluate(([j, i]) => { const d = document.createElement('div'); d.id = 'kunci'; d.style.cssText = 'position:fixed;inset:0;z-index:2147483647;background:#1d1a5e;color:#fff;font-family:Inter,Roboto,sans-serif;text-align:center'; d.innerHTML = '<div style="margin-top:150px;font-size:17px;font-weight:500">Jumat, 25 Desember</div><div style="font-size:78px;font-weight:600;line-height:1.1">09.41</div><div id="pop" style="margin:46px 16px 0;background:#fff;color:#222126;border-radius:22px;padding:15px 17px;text-align:left"><div style="font-size:12.5px;color:#6b6870;font-weight:600;margin-bottom:5px">Toko Contoh · baru saja</div><div style="font-size:16px;font-weight:700;margin-bottom:3px"></div><div style="font-size:15px;line-height:1.4"></div></div>'; const q = d.querySelectorAll('#pop > div'); q[1].textContent = j; q[2].textContent = i; document.body.appendChild(d); }, [JUDUL, ISI]);
     await R.diam({ k: 47, w: 0.1, label: 'layar HP' }); await R.sorot({ css: '#pop' }, { k: 47, w: 'kabarnya', nama: 'notifikasi HP', tepi: 2 });
   },
   s06: async (R) => {
@@ -282,8 +285,10 @@ module.exports = {
     await R.klik(m, { k: 137, w: 'Template', nama: 'Template WhatsApp', muat: 'Kabar resi paket' });
     await R.sorot({ css: 'article', t: /^Isi pesan semua tombol/ }, { k: 138, w: 'membuka', nama: 'isi pesan semua tombol', tepi: 0 });
     await R.sorot({ css: 'p', t: 'Isi pesan semua tombol WhatsApp' }, { k: 139, w: 'isi', nama: 'isi pesan', tepi: 5 });
+    await R.sorot({ css: 'p', t: /^Tiap tombol WhatsApp/ }, { k: 140, w: 'tetap', nama: 'pesan sudah terisi', tepi: 3 });
     await R.sorot({ css: 'div.grid-cols-2' }, { k: 141, w: 'empat', nama: 'empat kelompok', tepi: 2 });
     for (const [k, t, w, m] of [[142, 'Admin → Pembeli', 'Admin'], [143, 'Pembeli → Admin Toko', 'Pembeli', 'k'], [144, 'Bagikan & Katalog', 'Bagikan', 'k'], [145, 'Pusat Tindakan', 'Pusat', 'k']]) await (m ? R.klik(wt(t), { k, w, nama: t, ...di }) : R.sorot(wt(t), { k, w, nama: t, tepi: 1 }));
+    await R.sorot({ css: 'p,span', t: /^Pesan ke pelanggan dari tombol Chat WA/ }, { k: 145, w: 'tombol', nama: 'tombol Chat WA', tepi: 3 });
     await R.sorot({ css: 'span', t: /^Dipakai di:/ }, { k: 146, w: 'tertulis', nama: 'tombol pemakainya', tepi: 4 });
   },
   s17: async (R) => {

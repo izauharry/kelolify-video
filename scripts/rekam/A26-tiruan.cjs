@@ -3,7 +3,7 @@
  * PAGAR: selain bacaan yang terdaftar, tidak ada permintaan yang sampai ke server, jadi tidak ada broadcast yang terkirim dan tidak ada popup yang tampil di toko contoh.
  */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
-const SIMPAN = path.join(require('os').tmpdir(), 'a26-statis'); fs.mkdirSync(SIMPAN, { recursive: true });
+const LOKAL = process.env.PORT_CDP === '9444', SIMPAN = path.join(require('os').tmpdir(), 'a26-statis'); fs.mkdirSync(SIMPAN, { recursive: true });
 const id = (n) => `26a26a26-0000-4000-8000-${String(n).padStart(12, '0')}`;
 const lalu = (jam) => new Date(Date.now() - jam * 3600e3).toISOString();
 const GAMBAR = path.join(__dirname, 'aset/A26/gamis-nayra.jpg');
@@ -51,9 +51,9 @@ module.exports = async function tiruan(page, awal = {}) {
         console.log(`  TIRUAN unggah ${p.slice(-40)}`); return jawab(r, { Key: p, Id: id(900) });
       }
       if (/\/storage\/v1\//.test(p) && m !== 'GET' && m !== 'HEAD') { console.log(`  DIBLOKIR ${m} ${p}`); return jawab(r, {}); }
-      // Rute Playwright mematikan cache peramban: berkas statis disimpan sendiri dan prefetch dibuang, supaya toko tidak dibanjiri permintaan.
+      // (situs asli saja) Rute Playwright mematikan cache peramban: berkas statis disimpan sendiri dan prefetch dibuang, supaya toko tidak dibanjiri permintaan.
       if (q.headers()['next-router-prefetch']) return r.abort();
-      if (m === 'GET' && /\/_next\/(static|image)/.test(p)) {
+      if (!LOKAL && m === 'GET' && /\/_next\/(static|image)/.test(p)) {
         const k = path.join(SIMPAN, crypto.createHash('sha1').update(q.url()).digest('hex'));
         if (!fs.existsSync(k)) { const h = await r.fetch(); if (h.status() !== 200) return r.fulfill({ response: h }); fs.writeFileSync(k, await h.body()); fs.writeFileSync(`${k}.json`, JSON.stringify(h.headersArray().filter((x) => /^(content-type|access-control-allow-origin)$/i.test(x.name)).reduce((a, x) => ({ ...a, [x.name]: x.value }), {}))); }
         return r.fulfill({ status: 200, headers: JSON.parse(fs.readFileSync(`${k}.json`)), body: fs.readFileSync(k) });
@@ -85,6 +85,7 @@ module.exports = async function tiruan(page, awal = {}) {
         if (t === 'site_settings' && c.get('key') === 'eq.wa_message_templates') return D.wa ? beri([{ value: D.wa }]) : jawab(r, satu ? null : []);
         if (t === 'profiles' && c.get('role') === 'eq.admin' && /\/admin\/broadcast/.test(page.url())) return jawab(r, ADMIN);
         if (t === 'products' && /^name,\s*slug,\s*brand$/.test(c.get('select') || '')) { const k = (c.get('name') || '').replace(/^ilike\.%|%$/g, '').toLowerCase(); return jawab(r, [['Gamis Nayra', 'gamis-nayra', null], ['Rok Laila', 'rok-laila', 'Naura Daily'], ['Tunik Alnaira', 'tunik-alnaira', 'Naura Daily']].filter((x) => x[0].toLowerCase().includes(k)).map(([name, slug, brand]) => ({ name, slug, brand }))); }
+        if (t === 'product_variants' && /^\/product\/gamis-nayra/.test(new URL(page.url()).pathname)) { const h = await r.fetch(); return r.fulfill({ response: h, body: (await h.text()).replace(/"price_normal":null/g, '"price_normal":189000') }); }
         if (t === 'customers' && c.has('auth_user_id') && /^eq\./.test(c.get('auth_user_id'))) { // Bu Rina = sesi mitra contoh (Ratna)
           const h = await r.fetch(), b = await h.json(), ubah = (x) => x && ({ ...x, full_name: 'Rina Amelia', store_name: 'Rina Hijab', phone: '081200002605', customer_level: 'Agen', ...(D.grup ? { group_id: D.grup, reseller_groups: { id: D.grup, slot: 2, name: 'Agen', discount_persen: 0, is_active: true } } : {}) });
           return r.fulfill({ response: h, json: Array.isArray(b) ? b.map(ubah) : ubah(b) });
@@ -98,7 +99,7 @@ module.exports = async function tiruan(page, awal = {}) {
       if (/\/functions\/v1\//.test(p)) { console.log(`  DIBLOKIR ${m} ${p}`); return jawab(r, {}); }
       if (u.host === 'contoh.kelolify.com') {
         if (!['GET', 'HEAD'].includes(m)) { console.log(`  DIBLOKIR ${m} ${p}`); return jawab(r, { ok: true }); }
-        if (/^\/(product\/.*)?$/.test(p) && (q.isNavigationRequest() || c.has('_rsc') || q.headers().rsc)) { const h = await r.fetch(); return r.fulfill({ response: h, body: nayra(await h.text()) }); }
+        if (/^\/(product\/.*)?$/.test(p) && (q.isNavigationRequest() || c.has('_rsc') || q.headers().rsc)) { const h = await r.fetch(LOKAL ? { url: `http://127.0.0.1:3000${p}${u.search}`, headers: { ...(await q.allHeaders()), host: u.host } } : {}); return r.fulfill({ response: h, body: nayra(await h.text()) }); }
       }
       return r.fallback();
     } catch (e) { if (!/closed|disposed|already handled/i.test(e.message)) console.log('  AWAS rute', p, e.message.slice(0, 120)); return r.abort().catch(() => {}); }
