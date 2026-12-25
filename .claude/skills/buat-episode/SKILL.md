@@ -392,6 +392,11 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   otomatis dijaga di antara bar langkah dan subtitle. Kata yang disebut beruntun (harga, modal, diskon, …) memakai satu kotak gabungan lewat `kotak` + `buang`
   di `A06-geser.json`, bukan satu kotak per kata. Urutan perapihan: rapikan-kotak, panjangkan-sorot, bersihkan-garis, tampil-sampai, kamera-kosong.
   Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.
+- **Pelajaran A25** (25 Des 2026): (a) situs contoh menolak dengan pelindung bot kalau terlalu banyak permintaan (`ctx.route` mematikan cache). Rekam dari salinan aplikasi di mesin
+  sendiri: clone repo Kelolify ke folder lain, `next build` + `next start -p 3100`, lalu `lokal()` di `A25-tiruan.cjs` menjawab `https://contoh.kelolify.com` dari sana
+  (`AWAL=about:blank`). Halaman setelan yang disimpan ke server dicegat dan dijawab tiruan yang ingat isinya. (b) Kolom cari yang memuat ulang tiap huruf: `ketik(…, { tunggu: true })`, dan `muat`
+  menunggu baris hasilnya, bukan kolomnya, supaya "Memuat…" tidak terpotret. (c) Daftar pilihan (merek, kategori) bisa berisi nama merek sungguhan: saring di tiruan. (d) `w` yang katanya diucapkan dua kali
+  mengenai yang pertama: pakai `kata#2` atau angka.
 - **Halaman uang: semua data tiruan, jam ikut digeser** (A18, 25 Des 2026): Pengaturan Rekening dan Saldo Bank toko contoh tidak boleh berubah, jadi saldo dan
   riwayatnya dihitung `A18-tiruan.cjs` dari satu daftar kejadian (`kejadian: 0–6`), sehingga angka antarlangkah selalu nyambung dan tiap langkah bisa direkam ulang
   sendiri. Direkam lewat tengah malam → jam halaman digeser ke siang, kalau tidak "Hari Ini" kosong. Setelan yang disimpan di satu langkah ikut dibawa ke langkah
