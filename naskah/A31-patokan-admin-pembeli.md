@@ -1,9 +1,10 @@
 # A31 · Patokan kerja admin pembeli (serial tutorial admin)
 
-- **Status:** naskah versi 1 (113 kalimat, 15 langkah), MENUNGGU persetujuan pemilik. Diminta pemilik 25 Des 2026.
+- **Status:** naskah versi 2 (118 kalimat, 15 langkah), MENUNGGU persetujuan pemilik. Diminta pemilik 25 Des 2026.
 - **Data:** `naskah/tutorial/A31-patokan-admin-pembeli.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Permintaan pemilik:** patokan kerja admin yang melayani pembeli (pasangan A30, admin supplier), termasuk serah terima ke admin gudang
   lewat rekap barang di Pengiriman supaya barang diambil dari rak sekali jalan. Admin gudang opsional, kadang dirangkap.
+- **Revisi pemilik 25 Des 2026 22.16 WIB:** resi biasanya keluar H+1, jadi diisi besok paginya. Pagi sibuk balas chat, siang menyiapkan pesanan, sore kurir datang.
 
 ## Fakta yang dipegang naskah
 Dari kode Kelolify `04e85f1` (`src/lib/actionCenter*.ts`, `src/components/admin/pusat-tindakan/*`, `docs/pusat-tindakan/DESAIN.md`) dan layar contoh.kelolify.com 25 Des 2026.
@@ -19,7 +20,7 @@ Dari kode Kelolify `04e85f1` (`src/lib/actionCenter*.ts`, `src/components/admin/
 
 ## Serah terima (disepakati dengan A32)
 Siap Kirim = permintaan ke gudang. Gudang: Rekap Produk, kemas, cetak alamat, Tandai Sedang Dikirim. Barang kurang: gudang mengabari admin pembeli,
-admin pembeli yang bicara ke pelanggan. Resi dan Kabari: admin pembeli. Jam batas contoh: jam 1 siang. Merangkap: urutannya sama.
+admin pembeli yang bicara ke pelanggan. Resi dan Kabari: admin pembeli, besok paginya (resi keluar H+1). Jam batas contoh: jam 1 siang. Merangkap: urutannya sama.
 
 ## Tidak dibahas
 Cara lengkap Keep (A08), Tagihan (A09), Pengiriman (A16), Rekap Produk dan mengemas (A32), urusan supplier (A30). Kartu Pusat Tindakan lain: Pelanggan Tidak

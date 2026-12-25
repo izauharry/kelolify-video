@@ -437,3 +437,5 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Episode per peran = patokan kerja** (pemilik 25 Des 2026, A31): isinya bukan keliling menu, tetapi "lihat di bagian mana, lalu kerjakan apa", diurutkan
   menurut kerja sehari, dan ditutup ringkasan urutannya. Serah terima antarperan wajib disebut: admin pembeli menandai Siap Kirim, admin gudang mengambil barang
   lewat Rekap Produk sekali jalan. Sebut juga bahwa peran gudang opsional dan bisa dirangkap. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+- **Ritme harian toko** (pemilik 25 Des 2026, A31): pagi sibuk balas chat, siang menyiapkan pesanan, sore kurir datang. Resi biasanya keluar H+1, jadi diisi
+  dan dikabari besok paginya, bukan sore itu juga. Berlaku untuk semua naskah yang menyebut jam kerja atau resi. Dicek dengan membaca naskah.
