@@ -1,6 +1,6 @@
 # A24 · Layani pembeli pakai Kasir di laptop (serial tutorial admin)
 
-- **Status:** draf versi 1 (110 kalimat, 17 langkah, ±8 menit), menunggu persetujuan pemilik.
+- **Status:** versi 1 (110 kalimat, 17 langkah) DISETUJUI pemilik 25 Des 2026 07.25 WIB. Suara belum dibuat.
 - **Data:** `naskah/tutorial/A24-kasir-di-laptop.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Asal topik:** pemilik 25 Des 2026 minta lanjut ke episode berikutnya; topik Kasir diambil dari usulan urutan sesudah A16.
 - **Cakupan:** Penjualan & Pembelian › Kasir (POS) (`/admin/kasir`) dan Riwayat Kasir (`/admin/kasir/riwayat`).
@@ -32,6 +32,13 @@ Tunik Salma 175.000, Pashmina Kaira 45.000, level Anisa diskon 10%, saldo Anisa 
 | 2. Anisa, saldo | 1 tunik (157.500) + 2 pashmina (40.500) | 238.500, sisa saldo 61.500 |
 | 3. Pembeli Umum, ditahan lalu Bayar Campuran | tunik diskon 10% 157.500 + pashmina nego 40.000 + paper bag 5.000 − 2.500 | 200.000 = tunai 100.000 + transfer 100.000 |
 | 4. Pembeli Umum, Uang Pas (di sela transaksi 3), lalu dibatalkan | 1 pashmina | 45.000 |
+
+Semua angka ini sudah dicoba di Kasir toko contoh dengan data di bawah (25 Des 2026, tombol Bayar diblok) dan cocok.
+
+## Data demo (sudah dibuat, `scripts/rekam/A24-siapkan.cjs`)
+- Tunik Salma b1a92754-…: Denim/Black × M/L, SKU TNKSA1–TNKSA4, stok 20. Pashmina Kaira 010128f8-…: Dusty/Sage, SKU PSHMN1–PSHMN2, stok 30.
+- Anisa (Anisa Hijab, 08990000122541, level Reseller 10%, saldo 300.000). Citra (08990000122542): 1 Pashmina Kaira Sage di Keep, stok Sage jadi 29, batas keep 7 hari
+  (sampai ±1 Jan 2027). Saat mencari "Citra" muncul juga "UJI T3 1206 TS Citra": sembunyikan.
 
 ## Rencana rekam (sesudah naskah disetujui)
 - Data baru khusus A24: Tunik Salma, Pashmina Kaira, pelanggan Anisa (level 10%, saldo 300.000) dan Citra (satu pesanan di Keep). Semua angka di atas dicoba di form

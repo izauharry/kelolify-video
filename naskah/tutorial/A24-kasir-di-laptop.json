@@ -1,6 +1,6 @@
 {
   "id": "A24-kasir-di-laptop",
-  "status": "draf",
+  "status": "disetujui",
   "seri": "admin",
   "bentuk": [
     "mendatar",
@@ -116,552 +116,772 @@
     {
       "mulai": 0.75,
       "selesai": 4.35,
-      "teks": "Halo! Ada pelanggan datang langsung ke toko Anda?"
+      "teks": "Halo! Ada pelanggan datang langsung ke toko Anda?",
+      "narasiDari": "[cheerfully] Halo! Ada pelanggan datang langsung ke toko Anda? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/001.mp3"
     },
     {
       "mulai": 4.7,
       "selesai": 8.79,
-      "teks": "Barangnya dipilih, dibayar, lalu langsung dibawa pulang."
+      "teks": "Barangnya dipilih, dibayar, lalu langsung dibawa pulang.",
+      "narasiDari": "[cheerfully] Barangnya dipilih, dibayar, lalu langsung dibawa pulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/002.mp3"
     },
     {
       "mulai": 9.14,
       "selesai": 13.59,
-      "teks": "Kalau cuma dicatat di buku, stok di web tidak ikut berkurang."
+      "teks": "Kalau cuma dicatat di buku, stok di web tidak ikut berkurang.",
+      "narasiDari": "[friendly] Kalau cuma dicatat di buku, stok di web tidak ikut berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/003.mp3"
     },
     {
       "mulai": 13.94,
       "selesai": 18.6,
-      "teks": "Akibatnya, barang yang sudah laku masih bisa dipesan orang lain."
+      "teks": "Akibatnya, barang yang sudah laku masih bisa dipesan orang lain.",
+      "narasiDari": "[friendly] Akibatnya, barang yang sudah laku masih bisa dipesan orang lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/004.mp3"
     },
     {
       "mulai": 18.95,
       "selesai": 23.75,
-      "teks": "Yuk, kita layani lewat Kasir, dari scan barang sampai cetak struk."
+      "teks": "Yuk, kita layani lewat Kasir, dari scan barang sampai cetak struk.",
+      "narasiDari": "[friendly] Yuk, kita layani lewat Kasir, dari scan barang sampai cetak struk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/005.mp3"
     },
     {
       "mulai": 24.1,
       "selesai": 28.33,
-      "teks": "Kasir hanya untuk barang Ready Stock yang langsung dibawa."
+      "teks": "Kasir hanya untuk barang Ready Stock yang langsung dibawa.",
+      "narasiDari": "[warmly] Kasir hanya untuk barang redi stok yang langsung dibawa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/006.mp3"
     },
     {
       "mulai": 28.68,
       "selesai": 33.55,
-      "teks": "Kalau barangnya PO atau minta dikirim, catat sebagai pesanan biasa."
+      "teks": "Kalau barangnya PO atau minta dikirim, catat sebagai pesanan biasa.",
+      "narasiDari": "[friendly] Kalau barangnya p.o. atau minta dikirim, catat sebagai pesanan biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/007.mp3"
     },
     {
       "mulai": 34.25,
       "selesai": 37.92,
-      "teks": "Kasir dibuka lewat laptop atau komputer, bukan HP."
+      "teks": "Kasir dibuka lewat laptop atau komputer, bukan HP.",
+      "narasiDari": "[cheerfully] Kasir dibuka lewat laptop atau komputer, bukan hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/008.mp3"
     },
     {
       "mulai": 38.27,
       "selesai": 43.49,
-      "teks": "Di menu sebelah kiri, cari Penjualan & Pembelian, lalu klik Kasir (POS)."
+      "teks": "Di menu sebelah kiri, cari Penjualan & Pembelian, lalu klik Kasir (POS).",
+      "narasiDari": "[friendly] Di menu sebelah kiri, cari Penjualan dan Pembelian, lalu klik Kasir pos. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/009.mp3"
     },
     {
       "mulai": 43.84,
       "selesai": 48.78,
-      "teks": "Di kiri ada barang belanjaan. Di kanan ada pelanggan dan pembayaran."
+      "teks": "Di kiri ada barang belanjaan. Di kanan ada pelanggan dan pembayaran.",
+      "narasiDari": "[friendly] Di kiri ada barang belanjaan. Di kanan ada pelanggan dan pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/010.mp3"
     },
     {
       "mulai": 49.13,
       "selesai": 54.56,
-      "teks": "Hari Ini di atas menunjukkan jumlah transaksi dan total penjualan hari ini."
+      "teks": "Hari Ini di atas menunjukkan jumlah transaksi dan total penjualan hari ini.",
+      "narasiDari": "[friendly] Hari Ini di atas menunjukkan jumlah transaksi dan total penjualan hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/011.mp3"
     },
     {
       "mulai": 55.26,
       "selesai": 59.64,
-      "teks": "Contohnya, ada yang beli 2 Tunik Salma dan 1 Pashmina Kaira."
+      "teks": "Contohnya, ada yang beli 2 Tunik Salma dan 1 Pashmina Kaira.",
+      "narasiDari": "[cheerfully] Contohnya, ada yang beli dua Tunik Salma dan satu Pashmina Kaira. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/012.mp3"
     },
     {
       "mulai": 59.99,
       "selesai": 64.85,
-      "teks": "Colokkan alat scan barcode ke laptop, lalu scan label di barangnya."
+      "teks": "Colokkan alat scan barcode ke laptop, lalu scan label di barangnya.",
+      "narasiDari": "[friendly] Colokkan alat scan barcode ke laptop, lalu scan label di barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/013.mp3"
     },
     {
       "mulai": 65.2,
       "selesai": 70.35,
-      "teks": "Tunik Salma langsung masuk, lengkap dengan warna, ukuran, dan harganya."
+      "teks": "Tunik Salma langsung masuk, lengkap dengan warna, ukuran, dan harganya.",
+      "narasiDari": "[friendly] Tunik Salma langsung masuk, lengkap dengan warna, ukuran, dan harganya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/014.mp3"
     },
     {
       "mulai": 70.7,
       "selesai": 74.66,
-      "teks": "Barang yang sama cukup di-scan lagi. Jumlahnya jadi 2."
+      "teks": "Barang yang sama cukup di-scan lagi. Jumlahnya jadi 2.",
+      "narasiDari": "[warmly] Barang yang sama cukup di-scan lagi. Jumlahnya jadi dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/015.mp3"
     },
     {
       "mulai": 75.01,
       "selesai": 80.16,
-      "teks": "Kalau kelebihan, klik tanda minus. Kalau salah barang, klik ikon hapus."
+      "teks": "Kalau kelebihan, klik tanda minus. Kalau salah barang, klik ikon hapus.",
+      "narasiDari": "[friendly] Kalau kelebihan, klik tanda minus. Kalau salah barang, klik ikon hapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/016.mp3"
     },
     {
       "mulai": 80.51,
       "selesai": 83.75,
-      "teks": "Jumlahnya tidak bisa melebihi stok yang ada."
+      "teks": "Jumlahnya tidak bisa melebihi stok yang ada.",
+      "narasiDari": "[friendly] Jumlahnya tidak bisa melebihi stok yang ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/017.mp3"
     },
     {
       "mulai": 84.1,
       "selesai": 88.13,
-      "teks": "Belum punya alat scan? Ketik SKU-nya, lalu tekan Enter."
+      "teks": "Belum punya alat scan? Ketik SKU-nya, lalu tekan Enter.",
+      "narasiDari": "[friendly] Belum punya alat scan? Ketik s.k.u.-nya, lalu tekan Enter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/018.mp3"
     },
     {
       "mulai": 88.48,
       "selesai": 92.5,
-      "teks": "Sebelum scan, pastikan kursornya ada di kolom scan ini."
+      "teks": "Sebelum scan, pastikan kursornya ada di kolom scan ini.",
+      "narasiDari": "[friendly] Sebelum scan, pastikan kursornya ada di kolom scan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/019.mp3"
     },
     {
       "mulai": 92.85,
       "selesai": 97.79,
-      "teks": "Kalau muncul tulisan merah, baca dulu. Di situ tertulis penyebabnya."
+      "teks": "Kalau muncul tulisan merah, baca dulu. Di situ tertulis penyebabnya.",
+      "narasiDari": "[friendly] Kalau muncul tulisan merah, baca dulu. Di situ tertulis penyebabnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/020.mp3"
     },
     {
       "mulai": 98.49,
       "selesai": 101.32,
-      "teks": "Label Pashmina Kaira lepas? Klik Cari."
+      "teks": "Label Pashmina Kaira lepas? Klik Cari.",
+      "narasiDari": "[cheerfully] Label Pashmina Kaira lepas? Klik Cari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/021.mp3"
     },
     {
       "mulai": 101.67,
       "selesai": 105.48,
-      "teks": "Ketik nama barangnya, lalu pilih varian yang dibeli."
+      "teks": "Ketik nama barangnya, lalu pilih varian yang dibeli.",
+      "narasiDari": "[friendly] Ketik nama barangnya, lalu pilih varian yang dibeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/022.mp3"
     },
     {
       "mulai": 105.83,
       "selesai": 109.57,
-      "teks": "Di daftar ini terlihat juga sisa stok dan harganya."
+      "teks": "Di daftar ini terlihat juga sisa stok dan harganya.",
+      "narasiDari": "[friendly] Di daftar ini terlihat juga sisa stok dan harganya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/023.mp3"
     },
     {
       "mulai": 109.92,
       "selesai": 112.82,
-      "teks": "Sekarang ada 3 pcs, totalnya Rp395.000."
+      "teks": "Sekarang ada 3 pcs, totalnya Rp395.000.",
+      "narasiDari": "[warmly] Sekarang ada tiga pis, totalnya tiga ratus sembilan puluh lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/024.mp3"
     },
     {
       "mulai": 113.52,
       "selesai": 118.95,
-      "teks": "Metode pembayaran harus dipilih dulu. Pelanggan ini bayar pakai uang tunai."
+      "teks": "Metode pembayaran harus dipilih dulu. Pelanggan ini bayar pakai uang tunai.",
+      "narasiDari": "[cheerfully] Metode pembayaran harus dipilih dulu. Pelanggan ini bayar pakai uang tunai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/025.mp3"
     },
     {
       "mulai": 119.3,
       "selesai": 123.67,
-      "teks": "Klik Tunai. Uang yang diterima Rp400.000, jadi ketik 400000."
+      "teks": "Klik Tunai. Uang yang diterima Rp400.000, jadi ketik 400000.",
+      "narasiDari": "[friendly] Klik Tunai. Uang yang diterima empat ratus ribu rupiah, jadi ketik empat ratus ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/026.mp3"
     },
     {
       "mulai": 124.02,
       "selesai": 127.06,
-      "teks": "Kembaliannya langsung terhitung, Rp5.000."
+      "teks": "Kembaliannya langsung terhitung, Rp5.000.",
+      "narasiDari": "[friendly] Kembaliannya langsung terhitung, lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/027.mp3"
     },
     {
       "mulai": 127.41,
       "selesai": 131.29,
-      "teks": "Kalau uangnya kurang, tombol Bayar belum bisa diklik."
+      "teks": "Kalau uangnya kurang, tombol Bayar belum bisa diklik.",
+      "narasiDari": "[friendly] Kalau uangnya kurang, tombol Bayar belum bisa diklik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/028.mp3"
     },
     {
       "mulai": 131.64,
       "selesai": 135.03,
-      "teks": "Cek lagi barang dan totalnya, lalu klik Bayar."
+      "teks": "Cek lagi barang dan totalnya, lalu klik Bayar.",
+      "narasiDari": "[friendly] Cek lagi barang dan totalnya, lalu klik Bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/029.mp3"
     },
     {
       "mulai": 135.38,
       "selesai": 139.41,
-      "teks": "Transaksi berhasil, dan stok di web langsung berkurang."
+      "teks": "Transaksi berhasil, dan stok di web langsung berkurang.",
+      "narasiDari": "[friendly] Transaksi berhasil, dan stok di web langsung berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/030.mp3"
     },
     {
       "mulai": 139.76,
       "selesai": 143.5,
-      "teks": "Uang tunainya juga otomatis tercatat di Saldo Bank."
+      "teks": "Uang tunainya juga otomatis tercatat di Saldo Bank.",
+      "narasiDari": "[friendly] Uang tunainya juga otomatis tercatat di Saldo Bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/031.mp3"
     },
     {
       "mulai": 144.2,
       "selesai": 148.08,
-      "teks": "Klik Cetak Struk, lalu berikan struknya ke pelanggan."
+      "teks": "Klik Cetak Struk, lalu berikan struknya ke pelanggan.",
+      "narasiDari": "[cheerfully] Klik Cetak Struk, lalu berikan struknya ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/032.mp3"
     },
     {
       "mulai": 148.43,
       "selesai": 152.8,
-      "teks": "Di struk ada daftar barang, uang diterima, dan kembaliannya."
+      "teks": "Di struk ada daftar barang, uang diterima, dan kembaliannya.",
+      "narasiDari": "[warmly] Di struk ada daftar barang, uang diterima, dan kembaliannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/033.mp3"
     },
     {
       "mulai": 153.15,
       "selesai": 156.76,
-      "teks": "Ukuran kertasnya diatur di menu Pengaturan Print."
+      "teks": "Ukuran kertasnya diatur di menu Pengaturan Print.",
+      "narasiDari": "[friendly] Ukuran kertasnya diatur di menu Pengaturan Print. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/034.mp3"
     },
     {
       "mulai": 157.11,
       "selesai": 161.83,
-      "teks": "Setelah itu, klik Transaksi Baru untuk melayani orang berikutnya."
+      "teks": "Setelah itu, klik Transaksi Baru untuk melayani orang berikutnya.",
+      "narasiDari": "[friendly] Setelah itu, klik Transaksi Baru untuk melayani orang berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/035.mp3"
     },
     {
       "mulai": 162.53,
       "selesai": 167.19,
-      "teks": "Berikutnya Anisa, mitra yang dapat diskon 10 persen di toko ini."
+      "teks": "Berikutnya Anisa, mitra yang dapat diskon 10 persen di toko ini.",
+      "narasiDari": "[cheerfully] Berikutnya Anisa, mitra yang dapat diskon sepuluh persen di toko ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/036.mp3"
     },
     {
       "mulai": 167.54,
       "selesai": 171.07,
-      "teks": "Belanjaannya 1 Tunik Salma dan 2 Pashmina Kaira."
+      "teks": "Belanjaannya 1 Tunik Salma dan 2 Pashmina Kaira.",
+      "narasiDari": "[friendly] Belanjaannya satu Tunik Salma dan dua Pashmina Kaira. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/037.mp3"
     },
     {
       "mulai": 171.42,
       "selesai": 175.16,
-      "teks": "Klik Pembeli Umum, ketik Anisa, lalu pilih namanya."
+      "teks": "Klik Pembeli Umum, ketik Anisa, lalu pilih namanya.",
+      "narasiDari": "[friendly] Klik Pembeli Umum, ketik Anisa, lalu pilih namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/038.mp3"
     },
     {
       "mulai": 175.51,
       "selesai": 178.97,
-      "teks": "Bisa juga dicari pakai nama toko atau nomor HP."
+      "teks": "Bisa juga dicari pakai nama toko atau nomor HP.",
+      "narasiDari": "[friendly] Bisa juga dicari pakai nama toko atau nomor hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/039.mp3"
     },
     {
       "mulai": 179.32,
       "selesai": 183.2,
-      "teks": "Harga tuniknya berubah dari Rp175.000 jadi Rp157.500."
+      "teks": "Harga tuniknya berubah dari Rp175.000 jadi Rp157.500.",
+      "narasiDari": "[friendly] Harga tuniknya berubah dari seratus tujuh puluh lima ribu rupiah jadi seratus lima puluh tujuh ribu lima ratus rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/040.mp3"
     },
     {
       "mulai": 183.55,
       "selesai": 186.52,
-      "teks": "Pashminanya dari Rp45.000 jadi Rp40.500."
+      "teks": "Pashminanya dari Rp45.000 jadi Rp40.500.",
+      "narasiDari": "[friendly] Pashminanya dari empat puluh lima ribu rupiah jadi empat puluh ribu lima ratus rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/041.mp3"
     },
     {
       "mulai": 186.87,
       "selesai": 191.46,
-      "teks": "Totalnya Rp238.500. Diskon level Anisa sudah dihitung otomatis."
+      "teks": "Totalnya Rp238.500. Diskon level Anisa sudah dihitung otomatis.",
+      "narasiDari": "[warmly] Totalnya dua ratus tiga puluh delapan ribu lima ratus rupiah. Diskon level Anisa sudah dihitung otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/042.mp3"
     },
     {
       "mulai": 191.81,
       "selesai": 195.27,
-      "teks": "Salah pilih orang? Klik Ganti, lalu pilih lagi."
+      "teks": "Salah pilih orang? Klik Ganti, lalu pilih lagi.",
+      "narasiDari": "[friendly] Salah pilih orang? Klik Ganti, lalu pilih lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/043.mp3"
     },
     {
       "mulai": 195.97,
       "selesai": 199.85,
-      "teks": "Anisa punya saldo Rp300.000 di toko Anda. Klik Saldo."
+      "teks": "Anisa punya saldo Rp300.000 di toko Anda. Klik Saldo.",
+      "narasiDari": "[cheerfully] Anisa punya saldo tiga ratus ribu rupiah di toko Anda. Klik Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/044.mp3"
     },
     {
       "mulai": 200.2,
       "selesai": 203.87,
-      "teks": "Sisanya langsung terlihat, Rp61.500 setelah bayar."
+      "teks": "Sisanya langsung terlihat, Rp61.500 setelah bayar.",
+      "narasiDari": "[friendly] Sisanya langsung terlihat, enam puluh satu ribu lima ratus rupiah setelah bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/045.mp3"
     },
     {
       "mulai": 204.22,
       "selesai": 208.95,
-      "teks": "Tombol Saldo hanya bisa dipakai kalau pelanggannya sudah dipilih."
+      "teks": "Tombol Saldo hanya bisa dipakai kalau pelanggannya sudah dipilih.",
+      "narasiDari": "[friendly] Tombol Saldo hanya bisa dipakai kalau pelanggannya sudah dipilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/046.mp3"
     },
     {
       "mulai": 209.3,
       "selesai": 214.52,
-      "teks": "Kalau bayarnya lewat bank, klik Transfer, lalu pilih rekening tujuannya."
+      "teks": "Kalau bayarnya lewat bank, klik Transfer, lalu pilih rekening tujuannya.",
+      "narasiDari": "[friendly] Kalau bayarnya lewat bank, klik Transfer, lalu pilih rekening tujuannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/047.mp3"
     },
     {
       "mulai": 214.87,
       "selesai": 219.74,
-      "teks": "Untuk scan kode QR, klik QRIS. Untuk dompet digital, klik E-Wallet."
+      "teks": "Untuk scan kode QR, klik QRIS. Untuk dompet digital, klik E-Wallet.",
+      "narasiDari": "[friendly] Untuk scan kode ki-er, klik kris. Untuk dompet digital, klik E-Wallet. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/048.mp3"
     },
     {
       "mulai": 220.09,
       "selesai": 224.32,
-      "teks": "Pilihan rekeningnya diambil dari menu Pengaturan Rekening."
+      "teks": "Pilihan rekeningnya diambil dari menu Pengaturan Rekening.",
+      "narasiDari": "[friendly] Pilihan rekeningnya diambil dari menu Pengaturan Rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/049.mp3"
     },
     {
       "mulai": 224.67,
       "selesai": 229.82,
-      "teks": "Kasir tidak mengecek mutasi. Pastikan uangnya masuk sebelum klik Bayar."
+      "teks": "Kasir tidak mengecek mutasi. Pastikan uangnya masuk sebelum klik Bayar.",
+      "narasiDari": "[friendly] Kasir tidak mengecek mutasi. Pastikan uangnya masuk sebelum klik Bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/050.mp3"
     },
     {
       "mulai": 230.17,
       "selesai": 234.27,
-      "teks": "Kali ini Anisa pakai Saldo. Klik Saldo, lalu klik Bayar."
+      "teks": "Kali ini Anisa pakai Saldo. Klik Saldo, lalu klik Bayar.",
+      "narasiDari": "[warmly] Kali ini Anisa pakai Saldo. Klik Saldo, lalu klik Bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/051.mp3"
     },
     {
       "mulai": 234.97,
       "selesai": 239.9,
-      "teks": "Sekarang Citra datang. Setelah namanya dipilih, muncul kotak kuning."
+      "teks": "Sekarang Citra datang. Setelah namanya dipilih, muncul kotak kuning.",
+      "narasiDari": "[cheerfully] Sekarang Citra datang. Setelah namanya dipilih, muncul kotak kuning. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/052.mp3"
     },
     {
       "mulai": 240.25,
       "selesai": 243.64,
-      "teks": "Artinya, Citra masih punya pesanan di akunnya."
+      "teks": "Artinya, Citra masih punya pesanan di akunnya.",
+      "narasiDari": "[friendly] Artinya, Citra masih punya pesanan di akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/053.mp3"
     },
     {
       "mulai": 243.99,
       "selesai": 248.79,
-      "teks": "Kalau dia datang mengambil pesanan itu, jangan scan lagi di Kasir."
+      "teks": "Kalau dia datang mengambil pesanan itu, jangan scan lagi di Kasir.",
+      "narasiDari": "[friendly] Kalau dia datang mengambil pesanan itu, jangan scan lagi di Kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/054.mp3"
     },
     {
       "mulai": 249.14,
       "selesai": 253.24,
-      "teks": "Nanti stoknya berkurang dua kali untuk barang yang sama."
+      "teks": "Nanti stoknya berkurang dua kali untuk barang yang sama.",
+      "narasiDari": "[friendly] Nanti stoknya berkurang dua kali untuk barang yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/055.mp3"
     },
     {
       "mulai": 253.59,
       "selesai": 257.75,
-      "teks": "Klik Buka Keep & Buat Tagihan, lalu selesaikan dari sana."
+      "teks": "Klik Buka Keep & Buat Tagihan, lalu selesaikan dari sana.",
+      "narasiDari": "[friendly] Klik Buka kip dan Buat Tagihan, lalu selesaikan dari sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/056.mp3"
     },
     {
       "mulai": 258.1,
       "selesai": 262.55,
-      "teks": "Kalau Citra memang beli barang lain, lanjutkan saja di Kasir."
+      "teks": "Kalau Citra memang beli barang lain, lanjutkan saja di Kasir.",
+      "narasiDari": "[friendly] Kalau Citra memang beli barang lain, lanjutkan saja di Kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/057.mp3"
     },
     {
       "mulai": 263.25,
       "selesai": 267.55,
-      "teks": "Pembeli berikutnya menawar. Ada tiga cara memberi potongan."
+      "teks": "Pembeli berikutnya menawar. Ada tiga cara memberi potongan.",
+      "narasiDari": "[cheerfully] Pembeli berikutnya menawar. Ada tiga cara memberi potongan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/058.mp3"
     },
     {
       "mulai": 267.9,
       "selesai": 270.87,
-      "teks": "Cara pertama, ubah angka di kolom Harga."
+      "teks": "Cara pertama, ubah angka di kolom Harga.",
+      "narasiDari": "[friendly] Cara pertama, ubah angka di kolom Harga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/059.mp3"
     },
     {
       "mulai": 271.22,
       "selesai": 275.59,
-      "teks": "Pashmina Kaira jadi Rp40.000, dan muncul tulisan Harga nego."
+      "teks": "Pashmina Kaira jadi Rp40.000, dan muncul tulisan Harga nego.",
+      "narasiDari": "[warmly] Pashmina Kaira jadi empat puluh ribu rupiah, dan muncul tulisan Harga négo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/060.mp3"
     },
     {
       "mulai": 275.94,
       "selesai": 279.47,
-      "teks": "Cara kedua, isi kolom Diskon di baris barangnya."
+      "teks": "Cara kedua, isi kolom Diskon di baris barangnya.",
+      "narasiDari": "[friendly] Cara kedua, isi kolom Diskon di baris barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/061.mp3"
     },
     {
       "mulai": 279.82,
       "selesai": 283.35,
-      "teks": "Klik Rp supaya berubah jadi persen, lalu isi 10."
+      "teks": "Klik Rp supaya berubah jadi persen, lalu isi 10.",
+      "narasiDari": "[friendly] Klik er-pe supaya berubah jadi persen, lalu isi sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/062.mp3"
     },
     {
       "mulai": 283.7,
       "selesai": 287.66,
-      "teks": "Tunik Salma dipotong Rp17.500, jadi Rp157.500 per pcs."
+      "teks": "Tunik Salma dipotong Rp17.500, jadi Rp157.500 per pcs.",
+      "narasiDari": "[friendly] Tunik Salma dipotong tujuh belas ribu lima ratus rupiah, jadi seratus lima puluh tujuh ribu lima ratus rupiah per pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/063.mp3"
     },
     {
       "mulai": 288.01,
       "selesai": 292.24,
-      "teks": "Kalau mau potongan rupiah, klik lagi sampai kembali ke Rp."
+      "teks": "Kalau mau potongan rupiah, klik lagi sampai kembali ke Rp.",
+      "narasiDari": "[friendly] Kalau mau potongan rupiah, klik lagi sampai kembali ke er-pe. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/064.mp3"
     },
     {
       "mulai": 292.59,
       "selesai": 295.77,
-      "teks": "Cara ketiga, isi Diskon (Rp) di atas Total."
+      "teks": "Cara ketiga, isi Diskon (Rp) di atas Total.",
+      "narasiDari": "[friendly] Cara ketiga, isi Diskon rupiah di atas Total. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/065.mp3"
     },
     {
       "mulai": 296.12,
       "selesai": 300.7,
-      "teks": "Potongannya berlaku untuk seluruh belanjaan, bukan satu barang."
+      "teks": "Potongannya berlaku untuk seluruh belanjaan, bukan satu barang.",
+      "narasiDari": "[friendly] Potongannya berlaku untuk seluruh belanjaan, bukan satu barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/066.mp3"
     },
     {
       "mulai": 301.05,
       "selesai": 305.78,
-      "teks": "Harga tambahan, misalnya untuk ukuran besar, tidak ikut didiskon."
+      "teks": "Harga tambahan, misalnya untuk ukuran besar, tidak ikut didiskon.",
+      "narasiDari": "[friendly] Harga tambahan, misalnya untuk ukuran besar, tidak ikut didiskon. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/067.mp3"
     },
     {
       "mulai": 306.48,
       "selesai": 311.0,
-      "teks": "Pembeli ini juga minta paper bag. Barang itu tidak ada di web."
+      "teks": "Pembeli ini juga minta paper bag. Barang itu tidak ada di web.",
+      "narasiDari": "[cheerfully] Pembeli ini juga minta paper bag. Barang itu tidak ada di web. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/068.mp3"
     },
     {
       "mulai": 311.35,
       "selesai": 315.3,
-      "teks": "Klik Item Manual, lalu isi nama dan harganya, Rp5.000."
+      "teks": "Klik Item Manual, lalu isi nama dan harganya, Rp5.000.",
+      "narasiDari": "[warmly] Klik Item Manual, lalu isi nama dan harganya, lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/069.mp3"
     },
     {
       "mulai": 315.65,
       "selesai": 320.45,
-      "teks": "Modal per pcs boleh dikosongkan. Kalau diisi, labanya lebih tepat."
+      "teks": "Modal per pcs boleh dikosongkan. Kalau diisi, labanya lebih tepat.",
+      "narasiDari": "[friendly] Modal per pis boleh dikosongkan. Kalau diisi, labanya lebih tepat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/070.mp3"
     },
     {
       "mulai": 320.8,
       "selesai": 324.4,
-      "teks": "Klik Tambah. Barangnya masuk dengan tanda MANUAL."
+      "teks": "Klik Tambah. Barangnya masuk dengan tanda MANUAL.",
+      "narasiDari": "[friendly] Klik Tambah. Barangnya masuk dengan tanda Manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/071.mp3"
     },
     {
       "mulai": 324.75,
       "selesai": 330.11,
-      "teks": "Item manual tidak mengurangi stok, jadi jangan dipakai untuk produk biasa."
+      "teks": "Item manual tidak mengurangi stok, jadi jangan dipakai untuk produk biasa.",
+      "narasiDari": "[friendly] Item manual tidak mengurangi stok, jadi jangan dipakai untuk produk biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/072.mp3"
     },
     {
       "mulai": 330.46,
       "selesai": 335.12,
-      "teks": "Sekarang isi diskon belanjanya Rp2.500. Totalnya jadi Rp200.000."
+      "teks": "Sekarang isi diskon belanjanya Rp2.500. Totalnya jadi Rp200.000.",
+      "narasiDari": "[friendly] Sekarang isi diskon belanjanya dua ribu lima ratus rupiah. Totalnya jadi dua ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/073.mp3"
     },
     {
       "mulai": 335.82,
       "selesai": 340.62,
-      "teks": "Pembelinya mau ambil barang lain, padahal di belakang sudah antre."
+      "teks": "Pembelinya mau ambil barang lain, padahal di belakang sudah antre.",
+      "narasiDari": "[cheerfully] Pembelinya mau ambil barang lain, padahal di belakang sudah antre. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/074.mp3"
     },
     {
       "mulai": 340.97,
       "selesai": 345.9,
-      "teks": "Klik Tahan. Belanjaannya disimpan dulu, dan layar Kasir kosong lagi."
+      "teks": "Klik Tahan. Belanjaannya disimpan dulu, dan layar Kasir kosong lagi.",
+      "narasiDari": "[friendly] Klik Tahan. Belanjaannya disimpan dulu, dan layar Kasir kosong lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/075.mp3"
     },
     {
       "mulai": 346.25,
       "selesai": 350.0,
-      "teks": "Layani orang berikutnya yang beli 1 Pashmina Kaira."
+      "teks": "Layani orang berikutnya yang beli 1 Pashmina Kaira.",
+      "narasiDari": "[friendly] Layani orang berikutnya yang beli satu Pashmina Kaira. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/076.mp3"
     },
     {
       "mulai": 350.35,
       "selesai": 353.52,
-      "teks": "Klik Tunai, klik Uang Pas, lalu klik Bayar."
+      "teks": "Klik Tunai, klik Uang Pas, lalu klik Bayar.",
+      "narasiDari": "[friendly] Klik Tunai, klik Uang Pas, lalu klik Bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/077.mp3"
     },
     {
       "mulai": 353.87,
       "selesai": 357.9,
-      "teks": "Setelah selesai, klik Transaksi Baru, lalu klik Parkir."
+      "teks": "Setelah selesai, klik Transaksi Baru, lalu klik Parkir.",
+      "narasiDari": "[warmly] Setelah selesai, klik Transaksi Baru, lalu klik Parkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/078.mp3"
     },
     {
       "mulai": 358.25,
       "selesai": 361.29,
-      "teks": "Belanjaan tadi masih ada. Klik Lanjutkan."
+      "teks": "Belanjaan tadi masih ada. Klik Lanjutkan.",
+      "narasiDari": "[friendly] Belanjaan tadi masih ada. Klik Lanjutkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/079.mp3"
     },
     {
       "mulai": 361.64,
       "selesai": 365.24,
-      "teks": "Diskonnya tetap ada, tinggal pilih cara bayarnya."
+      "teks": "Diskonnya tetap ada, tinggal pilih cara bayarnya.",
+      "narasiDari": "[friendly] Diskonnya tetap ada, tinggal pilih cara bayarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/080.mp3"
     },
     {
       "mulai": 365.59,
       "selesai": 369.19,
-      "teks": "Ingat, barang yang ditahan belum mengurangi stok."
+      "teks": "Ingat, barang yang ditahan belum mengurangi stok.",
+      "narasiDari": "[friendly] Ingat, barang yang ditahan belum mengurangi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/081.mp3"
     },
     {
       "mulai": 369.54,
       "selesai": 374.48,
-      "teks": "Daftarnya juga hanya ada di laptop ini, tidak muncul di laptop lain."
+      "teks": "Daftarnya juga hanya ada di laptop ini, tidak muncul di laptop lain.",
+      "narasiDari": "[friendly] Daftarnya juga hanya ada di laptop ini, tidak muncul di laptop lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/082.mp3"
     },
     {
       "mulai": 375.18,
       "selesai": 379.41,
-      "teks": "Totalnya Rp200.000. Separuhnya tunai, separuhnya transfer."
+      "teks": "Totalnya Rp200.000. Separuhnya tunai, separuhnya transfer.",
+      "narasiDari": "[cheerfully] Totalnya dua ratus ribu rupiah. Separuhnya tunai, separuhnya transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/083.mp3"
     },
     {
       "mulai": 379.76,
       "selesai": 383.15,
-      "teks": "Klik Bayar Campuran (Split), lalu pilih Tunai."
+      "teks": "Klik Bayar Campuran (Split), lalu pilih Tunai.",
+      "narasiDari": "[friendly] Klik Bayar Campuran Split, lalu pilih Tunai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/084.mp3"
     },
     {
       "mulai": 383.5,
       "selesai": 385.69,
-      "teks": "Ganti nominalnya jadi 100000."
+      "teks": "Ganti nominalnya jadi 100000.",
+      "narasiDari": "[friendly] Ganti nominalnya jadi seratus ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/085.mp3"
     },
     {
       "mulai": 386.04,
       "selesai": 390.06,
-      "teks": "Klik Tambah Porsi. Sisanya, Rp100.000, langsung terisi."
+      "teks": "Klik Tambah Porsi. Sisanya, Rp100.000, langsung terisi.",
+      "narasiDari": "[friendly] Klik Tambah Porsi. Sisanya, seratus ribu rupiah, langsung terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/086.mp3"
     },
     {
       "mulai": 390.41,
       "selesai": 393.8,
-      "teks": "Pilih Transfer, lalu pilih rekening tujuannya."
+      "teks": "Pilih Transfer, lalu pilih rekening tujuannya.",
+      "narasiDari": "[warmly] Pilih Transfer, lalu pilih rekening tujuannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/087.mp3"
     },
     {
       "mulai": 394.15,
       "selesai": 396.63,
-      "teks": "Kalau Sisa sudah Rp0, klik Bayar."
+      "teks": "Kalau Sisa sudah Rp0, klik Bayar.",
+      "narasiDari": "[friendly] Kalau Sisa sudah nol rupiah, klik Bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/088.mp3"
     },
     {
       "mulai": 397.33,
       "selesai": 401.77,
-      "teks": "Semua transaksi tadi bisa dilihat lagi. Klik Riwayat di atas."
+      "teks": "Semua transaksi tadi bisa dilihat lagi. Klik Riwayat di atas.",
+      "narasiDari": "[cheerfully] Semua transaksi tadi bisa dilihat lagi. Klik Riwayat di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/089.mp3"
     },
     {
       "mulai": 402.12,
       "selesai": 405.94,
-      "teks": "Pilih dulu waktunya, misalnya 7 Hari atau Bulan Ini."
+      "teks": "Pilih dulu waktunya, misalnya 7 Hari atau Bulan Ini.",
+      "narasiDari": "[friendly] Pilih dulu waktunya, misalnya tujuh hari atau Bulan Ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/090.mp3"
     },
     {
       "mulai": 406.29,
       "selesai": 410.8,
-      "teks": "Omzet adalah total penjualan, tanpa transaksi yang dibatalkan."
+      "teks": "Omzet adalah total penjualan, tanpa transaksi yang dibatalkan.",
+      "narasiDari": "[friendly] Omzet adalah total penjualan, tanpa transaksi yang dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/091.mp3"
     },
     {
       "mulai": 411.15,
       "selesai": 416.02,
-      "teks": "Klik satu transaksi untuk melihat barang, kasir, dan cara bayarnya."
+      "teks": "Klik satu transaksi untuk melihat barang, kasir, dan cara bayarnya.",
+      "narasiDari": "[friendly] Klik satu transaksi untuk melihat barang, kasir, dan cara bayarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/092.mp3"
     },
     {
       "mulai": 416.37,
       "selesai": 419.34,
-      "teks": "Struknya hilang? Klik Cetak Ulang Struk."
+      "teks": "Struknya hilang? Klik Cetak Ulang Struk.",
+      "narasiDari": "[friendly] Struknya hilang? Klik Cetak Ulang Struk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/093.mp3"
     },
     {
       "mulai": 419.69,
       "selesai": 422.94,
-      "teks": "Riwayat Kasir ini bisa dibuka lewat HP juga."
+      "teks": "Riwayat Kasir ini bisa dibuka lewat HP juga.",
+      "narasiDari": "[friendly] Riwayat Kasir ini bisa dibuka lewat hapé juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/094.mp3"
     },
     {
       "mulai": 423.64,
       "selesai": 427.17,
-      "teks": "Misalnya, pembeli pashmina tadi tidak jadi beli."
+      "teks": "Misalnya, pembeli pashmina tadi tidak jadi beli.",
+      "narasiDari": "[cheerfully] Misalnya, pembeli pashmina tadi tidak jadi beli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/095.mp3"
     },
     {
       "mulai": 427.52,
       "selesai": 430.34,
-      "teks": "Buka transaksinya, lalu klik Batalkan."
+      "teks": "Buka transaksinya, lalu klik Batalkan.",
+      "narasiDari": "[warmly] Buka transaksinya, lalu klik Batalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/096.mp3"
     },
     {
       "mulai": 430.69,
       "selesai": 434.79,
-      "teks": "Tulis alasannya, supaya nanti tidak bingung waktu dicek."
+      "teks": "Tulis alasannya, supaya nanti tidak bingung waktu dicek.",
+      "narasiDari": "[friendly] Tulis alasannya, supaya nanti tidak bingung waktu dicek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/097.mp3"
     },
     {
       "mulai": 435.14,
       "selesai": 438.38,
-      "teks": "Klik Ya, Batalkan. Stoknya otomatis kembali."
+      "teks": "Klik Ya, Batalkan. Stoknya otomatis kembali.",
+      "narasiDari": "[friendly] Klik Ya, Batalkan. Stoknya otomatis kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/098.mp3"
     },
     {
       "mulai": 438.73,
       "selesai": 443.25,
-      "teks": "Uang tunai atau transfer Anda kembalikan sendiri ke pelanggan."
+      "teks": "Uang tunai atau transfer Anda kembalikan sendiri ke pelanggan.",
+      "narasiDari": "[friendly] Uang tunai atau transfer Anda kembalikan sendiri ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/099.mp3"
     },
     {
       "mulai": 443.6,
       "selesai": 447.91,
-      "teks": "Kalau tadi bayarnya pakai saldo, saldonya otomatis kembali."
+      "teks": "Kalau tadi bayarnya pakai saldo, saldonya otomatis kembali.",
+      "narasiDari": "[friendly] Kalau tadi bayarnya pakai saldo, saldonya otomatis kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/100.mp3"
     },
     {
       "mulai": 448.26,
       "selesai": 452.14,
-      "teks": "Transaksinya tetap ada di riwayat dengan tanda Batal."
+      "teks": "Transaksinya tetap ada di riwayat dengan tanda Batal.",
+      "narasiDari": "[friendly] Transaksinya tetap ada di riwayat dengan tanda Batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/101.mp3"
     },
     {
       "mulai": 452.84,
       "selesai": 457.35,
-      "teks": "Kalau kasirnya karyawan Anda, atur izinnya di Manajemen Admin."
+      "teks": "Kalau kasirnya karyawan Anda, atur izinnya di Manajemen Admin.",
+      "narasiDari": "[cheerfully] Kalau kasirnya karyawan Anda, atur izinnya di Manajemen Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/102.mp3"
     },
     {
       "mulai": 457.7,
       "selesai": 462.15,
-      "teks": "Akses kasir (POS) untuk membuka Kasir dan melihat riwayatnya."
+      "teks": "Akses kasir (POS) untuk membuka Kasir dan melihat riwayatnya.",
+      "narasiDari": "[friendly] Akses kasir pos untuk membuka Kasir dan melihat riwayatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/103.mp3"
     },
     {
       "mulai": 462.5,
       "selesai": 467.16,
-      "teks": "Batalkan transaksi kasir sebaiknya untuk orang kepercayaan Anda."
+      "teks": "Batalkan transaksi kasir sebaiknya untuk orang kepercayaan Anda.",
+      "narasiDari": "[friendly] Batalkan transaksi kasir sebaiknya untuk orang kepercayaan Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/104.mp3"
     },
     {
       "mulai": 467.51,
       "selesai": 472.09,
-      "teks": "Ubah harga & diskon di Kasir untuk yang boleh menerima tawaran."
+      "teks": "Ubah harga & diskon di Kasir untuk yang boleh menerima tawaran.",
+      "narasiDari": "[warmly] Ubah harga dan diskon di Kasir untuk yang boleh menerima tawaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/105.mp3"
     },
     {
       "mulai": 472.44,
       "selesai": 476.54,
-      "teks": "Tanpa izin itu, harga, diskon, dan Item Manual terkunci."
+      "teks": "Tanpa izin itu, harga, diskon, dan Item Manual terkunci.",
+      "narasiDari": "[friendly] Tanpa izin itu, harga, diskon, dan Item Manual terkunci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/106.mp3"
     },
     {
       "mulai": 477.24,
       "selesai": 482.53,
-      "teks": "Sebelum tutup, klik Parkir. Pastikan tidak ada belanjaan yang tertinggal."
+      "teks": "Sebelum tutup, klik Parkir. Pastikan tidak ada belanjaan yang tertinggal.",
+      "narasiDari": "[cheerfully] Sebelum tutup, klik Parkir. Pastikan tidak ada belanjaan yang tertinggal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/107.mp3"
     },
     {
       "mulai": 482.88,
       "selesai": 487.61,
-      "teks": "Lalu hitung uang di laci dan cocokkan dengan Tunai di Saldo Bank."
+      "teks": "Lalu hitung uang di laci dan cocokkan dengan Tunai di Saldo Bank.",
+      "narasiDari": "[friendly] Lalu hitung uang di laci dan cocokkan dengan Tunai di Saldo Bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/108.mp3"
     },
     {
       "mulai": 487.96,
       "selesai": 491.98,
-      "teks": "Sekarang coba satu transaksi kecil dulu di laptop Anda."
+      "teks": "Sekarang coba satu transaksi kecil dulu di laptop Anda.",
+      "narasiDari": "[cheerfully] Sekarang coba satu transaksi kecil dulu di laptop Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/109.mp3"
     },
     {
       "mulai": 492.33,
       "selesai": 494.03,
-      "teks": "Selamat bekerja!"
+      "teks": "Selamat bekerja!",
+      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A24-kasir-di-laptop/110.mp3"
     }
   ],
   "salam": "Selamat bekerja!",
