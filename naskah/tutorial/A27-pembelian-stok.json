@@ -10,1138 +10,1138 @@
   "rekaman": "rekaman/A27-pembelian-stok",
   "potong": {
     "mulai": 0,
-    "selesai": 603.52
+    "selesai": 564.38
   },
   "langkah": [
     {
       "nomor": 1,
       "judul": "Kenapa belanja harus dicatat",
-      "mulai": 0.75
+      "mulai": 0.4
     },
     {
       "nomor": 2,
       "judul": "Barang mana yang dicatat di sini",
-      "mulai": 36.63
+      "mulai": 33.77
     },
     {
       "nomor": 3,
       "judul": "Buka Pembelian Stok",
-      "mulai": 65.34
+      "mulai": 57.97
     },
     {
       "nomor": 4,
       "judul": "Isi tanggal dan supplier",
-      "mulai": 82.0
+      "mulai": 73.181
     },
     {
       "nomor": 5,
       "judul": "Pilih barang yang dibeli",
-      "mulai": 109.67
+      "mulai": 96.281
     },
     {
       "nomor": 6,
       "judul": "Isi ongkir dari supplier",
-      "mulai": 155.18
+      "mulai": 140.081
     },
     {
       "nomor": 7,
       "judul": "Perbarui HPP atau tidak",
-      "mulai": 177.35
+      "mulai": 160.891
     },
     {
       "nomor": 8,
       "judul": "Pilih uangnya dari mana",
-      "mulai": 209.5
+      "mulai": 191.941
     },
     {
       "nomor": 9,
       "judul": "Tambah catatan dan bukti",
-      "mulai": 259.97
+      "mulai": 239.831
     },
     {
       "nomor": 10,
       "judul": "Cek hasilnya",
-      "mulai": 281.51
+      "mulai": 258.461
     },
     {
       "nomor": 11,
       "judul": "Tempel label barang baru",
-      "mulai": 318.27
+      "mulai": 297.161
     },
     {
       "nomor": 12,
       "judul": "Barang kurang? Edit saja",
-      "mulai": 348.01
+      "mulai": 322.152
     },
     {
       "nomor": 13,
       "judul": "Cara cepat dari halaman Stok",
-      "mulai": 402.25
+      "mulai": 378.712
     },
     {
       "nomor": 14,
       "judul": "Tidak jadi beli? Batalkan",
-      "mulai": 436.4
+      "mulai": 412.602
     },
     {
       "nomor": 15,
       "judul": "Belanja banyak lewat Excel",
-      "mulai": 482.38
+      "mulai": 453.822
     },
     {
       "nomor": 16,
       "judul": "Lihat laporan belanja",
-      "mulai": 526.92
+      "mulai": 495.802
     },
     {
       "nomor": 17,
       "judul": "Belanja stok bukan rugi",
-      "mulai": 554.32
+      "mulai": 520.962
     },
     {
       "nomor": 18,
       "judul": "Kebiasaan yang bikin rapi",
-      "mulai": 575.38
+      "mulai": 541.072
     }
   ],
   "kalimat": [
     {
-      "mulai": 0.8,
-      "selesai": 5.34,
+      "mulai": 0.75,
+      "selesai": 4.81,
       "teks": "Halo! Barang baru datang dari supplier, sudah dicatat belum?",
       "narasiDari": "[cheerfully] Halo! Barang baru datang dari supplier, sudah dicatat belum? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/001.mp3"
     },
     {
-      "mulai": 5.69,
-      "selesai": 10.92,
+      "mulai": 5.11,
+      "selesai": 9.26,
       "teks": "Kalau cuma stoknya yang ditambah, uang belanjanya tidak ikut tercatat.",
       "narasiDari": "[cheerfully] Kalau cuma stoknya yang ditambah, uang belanjanya tidak ikut tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/002.mp3"
     },
     {
-      "mulai": 11.27,
-      "selesai": 15.87,
+      "mulai": 9.56,
+      "selesai": 13.73,
       "teks": "Akibatnya, saldo di catatan beda dengan uang yang sebenarnya.",
       "narasiDari": "[friendly] Akibatnya, saldo di catatan beda dengan uang yang sebenarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/003.mp3"
     },
     {
-      "mulai": 16.22,
-      "selesai": 20.48,
+      "mulai": 14.03,
+      "selesai": 18.19,
       "teks": "Pakai Pembelian Stok, sekali catat, semuanya ikut beres.",
       "sorot": "Pembelian Stok",
       "narasiDari": "[friendly] Pakai Pembelian Stok, sekali catat, semuanya ikut beres. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/004.mp3"
     },
     {
-      "mulai": 20.83,
-      "selesai": 25.79,
+      "mulai": 18.49,
+      "selesai": 22.89,
       "teks": "Stok bertambah, uang keluar tercatat, dan modal barang diperbarui.",
       "narasiDari": "[friendly] Stok bertambah, uang keluar tercatat, dan modal barang diperbarui. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/005.mp3"
     },
     {
-      "mulai": 26.14,
-      "selesai": 31.36,
+      "mulai": 23.19,
+      "selesai": 29.13,
       "teks": "Contohnya Khimar Medina. Stoknya tinggal Mocca 2, Navy 1, dan Black 6.",
       "narasiDari": "[warmly] Contohnya Khimar Medina. Stoknya tinggal Mocca dua, Navy satu, dan Black enam. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/006.mp3"
     },
     {
-      "mulai": 31.71,
-      "selesai": 35.98,
+      "mulai": 29.43,
+      "selesai": 33.67,
       "teks": "Anda belanja lagi 10 Mocca dan 10 Navy dari Naura Daily.",
       "narasiDari": "[friendly] Anda belanja lagi sepuluh Mocca dan sepuluh Navy dari Naura Daily. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/007.mp3"
     },
     {
-      "mulai": 36.68,
-      "selesai": 39.9,
+      "mulai": 34.12,
+      "selesai": 36.77,
       "teks": "Menu ini khusus untuk barang ready stock.",
       "narasiDari": "[cheerfully] Menu ini khusus untuk barang redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/008.mp3"
     },
     {
-      "mulai": 40.25,
-      "selesai": 43.27,
+      "mulai": 37.07,
+      "selesai": 39.5,
       "teks": "Barang PreOrder tidak dicatat di sini.",
       "sorot": "PreOrder",
       "narasiDari": "[friendly] Barang pri-order tidak dicatat di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/009.mp3"
     },
     {
-      "mulai": 43.62,
-      "selesai": 49.06,
+      "mulai": 39.8,
+      "selesai": 44.46,
       "teks": "Uang untuk supplier PO dicatat di Biaya Produksi, ada episodenya sendiri.",
       "sorot": "Biaya Produksi",
       "narasiDari": "[friendly] Uang untuk supplier p.o. dicatat di Biaya Produksi, ada episodenya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/010.mp3"
     },
     {
-      "mulai": 49.41,
-      "selesai": 54.36,
+      "mulai": 44.76,
+      "selesai": 49.25,
       "teks": "Barangnya belum pernah dijual? Buat dulu produknya, stoknya isi 0.",
       "narasiDari": "[friendly] Barangnya belum pernah dijual? Buat dulu produknya, stoknya isi nol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/011.mp3"
     },
     {
-      "mulai": 54.71,
-      "selesai": 60.28,
+      "mulai": 49.55,
+      "selesai": 54.43,
       "teks": "Setelah itu baru catat belanjanya, supaya stoknya tidak terhitung dua kali.",
       "narasiDari": "[friendly] Setelah itu baru catat belanjanya, supaya stoknya tidak terhitung dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/012.mp3"
     },
     {
-      "mulai": 60.63,
-      "selesai": 64.69,
+      "mulai": 54.73,
+      "selesai": 57.87,
       "teks": "Catat waktu barangnya sudah datang dan sudah dibayar.",
       "narasiDari": "[friendly] Catat waktu barangnya sudah datang dan sudah dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/013.mp3"
     },
     {
-      "mulai": 65.39,
-      "selesai": 68.89,
+      "mulai": 58.32,
+      "selesai": 61.32,
       "teks": "Klik Akun di bawah, lalu klik Pembelian Stok.",
       "sorot": "Pembelian Stok",
       "narasiDari": "[cheerfully] Klik Akun di bawah, lalu klik Pembelian Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/014.mp3"
     },
     {
-      "mulai": 69.24,
-      "selesai": 73.57,
+      "mulai": 61.62,
+      "selesai": 65.96,
       "teks": "Di atas ada Total Belanja, Total Pcs, dan jumlah Tagihan.",
       "sorot": "Total Belanja",
       "narasiDari": "[warmly] Di atas ada Total Belanja, Total pis, dan jumlah Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/015.mp3"
     },
     {
-      "mulai": 73.92,
-      "selesai": 78.94,
+      "mulai": 66.26,
+      "selesai": 70.911,
       "teks": "Mau lihat bulan tertentu? Pilih Bulan Ini, Bulan Lalu, atau Kustom.",
       "narasiDari": "[friendly] Mau lihat bulan tertentu? Pilih Bulan Ini, Bulan Lalu, atau Kustom. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/016.mp3"
     },
     {
-      "mulai": 79.29,
-      "selesai": 81.35,
+      "mulai": 71.211,
+      "selesai": 73.081,
       "teks": "Sekarang klik Beli Stok.",
       "sorot": "Beli Stok",
       "narasiDari": "[friendly] Sekarang klik Beli Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/017.mp3"
     },
     {
-      "mulai": 82.05,
-      "selesai": 85.21,
+      "mulai": 73.531,
+      "selesai": 75.981,
       "teks": "Tanggal Pembelian sudah terisi hari ini.",
       "sorot": "Tanggal Pembelian",
       "narasiDari": "[cheerfully] Tanggal Pembelian sudah terisi hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/018.mp3"
     },
     {
-      "mulai": 85.56,
-      "selesai": 89.27,
+      "mulai": 76.281,
+      "selesai": 79.241,
       "teks": "Kalau belanjanya kemarin, ganti dulu tanggalnya.",
       "narasiDari": "[friendly] Kalau belanjanya kemarin, ganti dulu tanggalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/019.mp3"
     },
     {
-      "mulai": 89.62,
-      "selesai": 92.16,
+      "mulai": 79.541,
+      "selesai": 81.921,
       "teks": "Di Supplier, pilih Naura Daily.",
       "sorot": "Supplier",
       "narasiDari": "[friendly] Di Supplier, pilih Naura Daily. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/020.mp3"
     },
     {
-      "mulai": 92.51,
-      "selesai": 95.66,
+      "mulai": 82.221,
+      "selesai": 84.861,
       "teks": "Nama supplier diambil dari Daftar Merek.",
       "sorot": "Daftar Merek",
       "narasiDari": "[friendly] Nama supplier diambil dari Daftar Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/021.mp3"
     },
     {
-      "mulai": 96.01,
-      "selesai": 99.79,
+      "mulai": 85.161,
+      "selesai": 88.091,
       "teks": "Kalau belum ada, tambahkan dulu mereknya di sana.",
       "narasiDari": "[friendly] Kalau belum ada, tambahkan dulu mereknya di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/022.mp3"
     },
     {
-      "mulai": 100.14,
-      "selesai": 104.47,
+      "mulai": 88.391,
+      "selesai": 92.041,
       "teks": "Belanja di pasar atau grosir? Boleh pilih Tanpa Supplier.",
       "sorot": "Tanpa Supplier",
       "narasiDari": "[friendly] Belanja di pasar atau grosir? Boleh pilih Tanpa Supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/023.mp3"
     },
     {
-      "mulai": 104.82,
-      "selesai": 109.02,
+      "mulai": 92.341,
+      "selesai": 96.181,
       "teks": "Sumber Dana kita isi nanti, setelah totalnya kelihatan.",
       "sorot": "Sumber Dana",
       "narasiDari": "[warmly] Sumber Dana kita isi nanti, setelah totalnya kelihatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/024.mp3"
     },
     {
-      "mulai": 109.72,
-      "selesai": 113.84,
+      "mulai": 96.631,
+      "selesai": 100.231,
       "teks": "Turun ke Produk yang Dibeli, lalu ketik Khimar Medina.",
       "sorot": "Produk yang Dibeli",
       "narasiDari": "[cheerfully] Turun ke Produk yang Dibeli, lalu ketik Khimar Medina. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/025.mp3"
     },
     {
-      "mulai": 114.19,
-      "selesai": 117.35,
+      "mulai": 100.531,
+      "selesai": 103.881,
       "teks": "Bisa juga dicari dari SKU atau mereknya.",
       "narasiDari": "[friendly] Bisa juga dicari dari s.k.u. atau mereknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/026.mp3"
     },
     {
-      "mulai": 117.7,
-      "selesai": 122.65,
+      "mulai": 104.181,
+      "selesai": 108.041,
       "teks": "Yang muncul hanya barang ready stock, lengkap dengan sisa stoknya.",
       "narasiDari": "[friendly] Yang muncul hanya barang redi stok, lengkap dengan sisa stoknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/027.mp3"
     },
     {
-      "mulai": 123.0,
-      "selesai": 126.44,
+      "mulai": 108.341,
+      "selesai": 111.321,
       "teks": "Klik Mocca. Barangnya langsung masuk daftar.",
       "narasiDari": "[friendly] Klik Mocca. Barangnya langsung masuk daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/028.mp3"
     },
     {
-      "mulai": 126.79,
-      "selesai": 128.39,
+      "mulai": 111.621,
+      "selesai": 113.181,
       "teks": "Isi jumlahnya 10.",
       "narasiDari": "[friendly] Isi jumlahnya sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/029.mp3"
     },
     {
-      "mulai": 128.74,
-      "selesai": 133.41,
+      "mulai": 113.481,
+      "selesai": 118.181,
       "teks": "Harga beli terisi sendiri dari modal terakhir, yaitu Rp50.000.",
       "narasiDari": "[friendly] Harga beli terisi sendiri dari modal terakhir, yaitu lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/030.mp3"
     },
     {
-      "mulai": 133.76,
-      "selesai": 137.61,
+      "mulai": 118.481,
+      "selesai": 122.881,
       "teks": "Sekarang supplier naik harga, jadi ganti Rp52.000.",
       "narasiDari": "[friendly] Sekarang supplier naik harga, jadi ganti lima puluh dua ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/031.mp3"
     },
     {
-      "mulai": 137.96,
-      "selesai": 141.12,
+      "mulai": 123.181,
+      "selesai": 126.071,
       "teks": "Ini harga per pcs, bukan harga semuanya.",
       "narasiDari": "[friendly] Ini harga per pis, bukan harga semuanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/032.mp3"
     },
     {
-      "mulai": 141.47,
-      "selesai": 144.63,
+      "mulai": 126.371,
+      "selesai": 129.471,
       "teks": "Cari Khimar Medina lagi, lalu klik Navy.",
       "narasiDari": "[warmly] Cari Khimar Medina lagi, lalu klik Navy. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/033.mp3"
     },
     {
-      "mulai": 144.98,
-      "selesai": 147.79,
+      "mulai": 129.771,
+      "selesai": 133.271,
       "teks": "Isi 10 juga, dengan harga Rp52.000.",
       "narasiDari": "[friendly] Isi sepuluh juga, dengan harga lima puluh dua ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/034.mp3"
     },
     {
-      "mulai": 148.14,
-      "selesai": 150.61,
+      "mulai": 133.571,
+      "selesai": 136.901,
       "teks": "Subtotal tiap warna Rp520.000.",
       "sorot": "Subtotal",
       "narasiDari": "[friendly] Subtotal tiap warna lima ratus dua puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/035.mp3"
     },
     {
-      "mulai": 150.96,
-      "selesai": 154.53,
+      "mulai": 137.201,
+      "selesai": 139.981,
       "teks": "Salah pilih barang? Klik gambar tempat sampah.",
       "narasiDari": "[friendly] Salah pilih barang? Klik gambar tempat sampah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/036.mp3"
     },
     {
-      "mulai": 155.23,
-      "selesai": 159.63,
+      "mulai": 140.431,
+      "selesai": 143.981,
       "teks": "Ada ongkir dari supplier ke toko? Isi di Ongkir Pembelian.",
       "sorot": "Ongkir Pembelian",
       "narasiDari": "[cheerfully] Ada ongkir dari supplier ke toko? Isi di Ongkir Pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/037.mp3"
     },
     {
-      "mulai": 159.98,
-      "selesai": 161.69,
+      "mulai": 144.281,
+      "selesai": 146.541,
       "teks": "Contohnya Rp60.000.",
       "narasiDari": "[friendly] Contohnya enam puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/038.mp3"
     },
     {
-      "mulai": 162.04,
-      "selesai": 166.17,
+      "mulai": 146.841,
+      "selesai": 151.651,
       "teks": "Total Belanja di bawah jadi Rp1.100.000, untuk 20 pcs.",
       "sorot": "Total Belanja",
       "narasiDari": "[friendly] Total Belanja di bawah jadi satu juta seratus ribu rupiah, untuk dua puluh pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/039.mp3"
     },
     {
-      "mulai": 166.52,
-      "selesai": 170.99,
+      "mulai": 151.951,
+      "selesai": 155.981,
       "teks": "Ongkir ini masuk Laba Rugi dengan nama Ongkir Barang Masuk.",
       "sorot": "Ongkir Barang Masuk",
       "narasiDari": "[friendly] Ongkir ini masuk Laba Rugi dengan nama Ongkir Barang Masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/040.mp3"
     },
     {
-      "mulai": 171.34,
-      "selesai": 176.7,
+      "mulai": 156.281,
+      "selesai": 160.791,
       "teks": "Jadi jangan dicatat lagi di Biaya Operasional, nanti terhitung dua kali.",
       "sorot": "Biaya Operasional",
       "narasiDari": "[friendly] Jadi jangan dicatat lagi di Biaya Operasional, nanti terhitung dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/041.mp3"
     },
     {
-      "mulai": 177.4,
-      "selesai": 180.84,
+      "mulai": 161.241,
+      "selesai": 165.211,
       "teks": "Naik lagi ke atas. Ada centang Perbarui HPP.",
       "sorot": "Perbarui HPP",
       "narasiDari": "[cheerfully] Naik lagi ke atas. Ada centang Perbarui h.p.p. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/042.mp3"
     },
     {
-      "mulai": 181.19,
-      "selesai": 185.24,
+      "mulai": 165.511,
+      "selesai": 169.551,
       "teks": "HPP itu modal per pcs, dipakai untuk menghitung laba.",
       "narasiDari": "[friendly] H.p.p. itu modal per pis, dipakai untuk menghitung laba. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/043.mp3"
     },
     {
-      "mulai": 185.59,
-      "selesai": 189.58,
+      "mulai": 169.851,
+      "selesai": 174.221,
       "teks": "Kalau dicentang, modal Mocca dan Navy jadi Rp52.000.",
       "narasiDari": "[friendly] Kalau dicentang, modal Mocca dan Navy jadi lima puluh dua ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/044.mp3"
     },
     {
-      "mulai": 189.93,
-      "selesai": 194.53,
+      "mulai": 174.521,
+      "selesai": 179.651,
       "teks": "Stok lama yang modalnya Rp50.000 juga ikut dihitung Rp52.000.",
       "narasiDari": "[friendly] Stok lama yang modalnya lima puluh ribu rupiah juga ikut dihitung lima puluh dua ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/045.mp3"
     },
     {
-      "mulai": 194.88,
-      "selesai": 199.28,
+      "mulai": 179.951,
+      "selesai": 183.571,
       "teks": "Harga supplier memang sudah naik? Biarkan tetap dicentang.",
       "narasiDari": "[friendly] Harga supplier memang sudah naik? Biarkan tetap dicentang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/046.mp3"
     },
     {
-      "mulai": 199.63,
-      "selesai": 204.31,
+      "mulai": 183.871,
+      "selesai": 187.501,
       "teks": "Kalau cuma dapat harga promo sekali ini, hilangkan centangnya.",
       "narasiDari": "[friendly] Kalau cuma dapat harga promo sekali ini, hilangkan centangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/047.mp3"
     },
     {
-      "mulai": 204.66,
-      "selesai": 208.85,
+      "mulai": 187.801,
+      "selesai": 191.841,
       "teks": "Kali ini harganya memang naik, jadi biarkan tercentang.",
       "narasiDari": "[friendly] Kali ini harganya memang naik, jadi biarkan tercentang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/048.mp3"
     },
     {
-      "mulai": 209.55,
-      "selesai": 214.23,
+      "mulai": 192.291,
+      "selesai": 196.741,
       "teks": "Sekarang Sumber Dana, yaitu uang belanjanya diambil dari mana.",
       "sorot": "Sumber Dana",
       "narasiDari": "[cheerfully] Sekarang Sumber Dana, yaitu uang belanjanya diambil dari mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/049.mp3"
     },
     {
-      "mulai": 214.58,
-      "selesai": 219.46,
+      "mulai": 197.041,
+      "selesai": 201.631,
       "teks": "Bayar dari satu tempat? Pilih Tunai / Kas Toko, atau rekeningnya.",
       "sorot": "Tunai / Kas Toko",
       "narasiDari": "[friendly] Bayar dari satu tempat? Pilih Tunai atau Kas Toko, atau rekeningnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/050.mp3"
     },
     {
-      "mulai": 219.81,
-      "selesai": 224.76,
+      "mulai": 201.931,
+      "selesai": 206.171,
       "teks": "Kalau saldonya tidak cukup, muncul peringatan saldonya jadi minus.",
       "narasiDari": "[warmly] Kalau saldonya tidak cukup, muncul peringatan saldonya jadi minus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/051.mp3"
     },
     {
-      "mulai": 225.11,
-      "selesai": 229.86,
+      "mulai": 206.471,
+      "selesai": 210.761,
       "teks": "Belanja ini dibayar dua kali: sebagian tunai, sisanya transfer.",
       "narasiDari": "[friendly] Belanja ini dibayar dua kali: sebagian tunai, sisanya transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/052.mp3"
     },
     {
-      "mulai": 230.21,
-      "selesai": 233.16,
+      "mulai": 211.061,
+      "selesai": 213.481,
       "teks": "Klik Bayar dari beberapa sumber dana.",
       "sorot": "Bayar dari beberapa sumber dana",
       "narasiDari": "[friendly] Klik Bayar dari beberapa sumber dana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/053.mp3"
     },
     {
-      "mulai": 233.51,
-      "selesai": 237.84,
+      "mulai": 213.781,
+      "selesai": 218.981,
       "teks": "Di sumber pertama, pilih Tunai / Kas Toko, isi Rp500.000.",
       "sorot": "Tunai / Kas Toko",
       "narasiDari": "[friendly] Di sumber pertama, pilih Tunai atau Kas Toko, isi lima ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/054.mp3"
     },
     {
-      "mulai": 238.19,
-      "selesai": 241.63,
+      "mulai": 219.281,
+      "selesai": 222.951,
       "teks": "Di bawahnya tertulis masih kurang Rp600.000.",
       "narasiDari": "[friendly] Di bawahnya tertulis masih kurang enam ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/055.mp3"
     },
     {
-      "mulai": 241.98,
-      "selesai": 245.62,
+      "mulai": 223.251,
+      "selesai": 227.321,
       "teks": "Di sumber kedua, pilih BCA, lalu klik Isi sisa.",
       "sorot": "Isi sisa",
       "narasiDari": "[friendly] Di sumber kedua, pilih BCA, lalu klik Isi sisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/056.mp3"
     },
     {
-      "mulai": 245.97,
-      "selesai": 250.57,
+      "mulai": 227.621,
+      "selesai": 232.601,
       "teks": "Nominalnya terisi Rp600.000, dan tulisannya berubah jadi Pas.",
       "sorot": "Pas",
       "narasiDari": "[friendly] Nominalnya terisi enam ratus ribu rupiah, dan tulisannya berubah jadi Pas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/057.mp3"
     },
     {
-      "mulai": 250.92,
-      "selesai": 254.77,
+      "mulai": 232.901,
+      "selesai": 236.021,
       "teks": "Kalau belum pas, pembeliannya belum bisa disimpan.",
       "narasiDari": "[friendly] Kalau belum pas, pembeliannya belum bisa disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/058.mp3"
     },
     {
-      "mulai": 255.12,
-      "selesai": 259.32,
+      "mulai": 236.321,
+      "selesai": 239.731,
       "teks": "Kurang? Klik Tambah sumber dana, paling banyak sepuluh.",
       "sorot": "Tambah sumber dana",
       "narasiDari": "[friendly] Kurang? Klik Tambah sumber dana, paling banyak sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/059.mp3"
     },
     {
-      "mulai": 260.02,
-      "selesai": 263.59,
+      "mulai": 240.181,
+      "selesai": 243.351,
       "teks": "Di Catatan, tulis nomor tagihan dari supplier.",
       "sorot": "Catatan",
       "narasiDari": "[cheerfully] Di Catatan, tulis nomor tagihan dari supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/060.mp3"
     },
     {
-      "mulai": 263.94,
-      "selesai": 267.99,
+      "mulai": 243.651,
+      "selesai": 246.791,
       "teks": "Nanti gampang dicari kalau ada yang perlu ditanyakan.",
       "narasiDari": "[friendly] Nanti gampang dicari kalau ada yang perlu ditanyakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/061.mp3"
     },
     {
-      "mulai": 268.34,
-      "selesai": 271.09,
+      "mulai": 247.091,
+      "selesai": 249.571,
       "teks": "Di Bukti Belanja, klik Pilih File.",
       "sorot": "Bukti Belanja",
       "narasiDari": "[friendly] Di Bukti Belanja, klik Pilih File. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/062.mp3"
     },
     {
-      "mulai": 271.44,
-      "selesai": 275.7,
+      "mulai": 249.871,
+      "selesai": 253.941,
       "teks": "Pilih foto struk atau bukti transfernya. Boleh juga PDF.",
       "narasiDari": "[friendly] Pilih foto struk atau bukti transfernya. Boleh juga pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/063.mp3"
     },
     {
-      "mulai": 276.05,
-      "selesai": 280.86,
+      "mulai": 254.241,
+      "selesai": 258.361,
       "teks": "Cek sekali lagi jumlah dan harganya, lalu klik Simpan Pembelian.",
       "sorot": "Simpan Pembelian",
       "narasiDari": "[friendly] Cek sekali lagi jumlah dan harganya, lalu klik Simpan Pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/064.mp3"
     },
     {
-      "mulai": 281.56,
-      "selesai": 285.62,
+      "mulai": 258.811,
+      "selesai": 262.361,
       "teks": "Pembeliannya tersimpan. Ini halaman Detail Pembelian.",
       "sorot": "Detail Pembelian",
       "narasiDari": "[cheerfully] Pembeliannya tersimpan. Ini halaman Detail Pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/065.mp3"
     },
     {
-      "mulai": 285.97,
-      "selesai": 289.89,
+      "mulai": 262.661,
+      "selesai": 267.961,
       "teks": "Nilai Barang Rp1.040.000, ditambah Ongkir Rp60.000.",
       "sorot": "Nilai Barang",
       "narasiDari": "[friendly] Nilai Barang satu juta empat puluh ribu rupiah, ditambah Ongkir enam puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/066.mp3"
     },
     {
-      "mulai": 290.24,
-      "selesai": 294.15,
+      "mulai": 268.261,
+      "selesai": 273.761,
       "teks": "Uangnya tercatat Tunai Rp500.000 dan BCA Rp600.000.",
       "narasiDari": "[friendly] Uangnya tercatat Tunai lima ratus ribu rupiah dan BCA enam ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/067.mp3"
     },
     {
-      "mulai": 294.5,
-      "selesai": 297.87,
+      "mulai": 274.061,
+      "selesai": 277.441,
       "teks": "Sekarang cek stoknya. Buka Akun, lalu Stok.",
       "sorot": "Stok",
       "narasiDari": "[friendly] Sekarang cek stoknya. Buka Akun, lalu Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/068.mp3"
     },
     {
-      "mulai": 298.22,
-      "selesai": 301.79,
+      "mulai": 277.741,
+      "selesai": 282.611,
       "teks": "Mocca dari 2 jadi 12, dan Navy dari 1 jadi 11.",
       "narasiDari": "[warmly] Mocca dari dua jadi dua belas, dan Navy dari satu jadi sebelas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/069.mp3"
     },
     {
-      "mulai": 302.14,
-      "selesai": 304.33,
+      "mulai": 282.911,
+      "selesai": 284.641,
       "teks": "Klik Kartu di baris Mocca.",
       "sorot": "Kartu",
       "narasiDari": "[friendly] Klik Kartu di baris Mocca. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/070.mp3"
     },
     {
-      "mulai": 304.68,
-      "selesai": 309.02,
+      "mulai": 284.941,
+      "selesai": 289.101,
       "teks": "Ada tulisan Pembelian, plus 10, beserta nama suppliernya.",
       "sorot": "Pembelian",
       "narasiDari": "[friendly] Ada tulisan Pembelian, plus sepuluh, beserta nama suppliernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/071.mp3"
     },
     {
-      "mulai": 309.37,
-      "selesai": 313.97,
+      "mulai": 289.401,
+      "selesai": 294.061,
       "teks": "Di Saldo Bank / Kas, uang tunai dan BCA juga sudah berkurang.",
       "sorot": "Saldo Bank / Kas",
       "narasiDari": "[friendly] Di Saldo Bank atau Kas, uang tunai dan BCA juga sudah berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/072.mp3"
     },
     {
-      "mulai": 314.32,
-      "selesai": 317.62,
+      "mulai": 294.361,
+      "selesai": 297.061,
       "teks": "Jadi tidak perlu mencatat Kas Keluar lagi.",
       "sorot": "Kas Keluar",
       "narasiDari": "[friendly] Jadi tidak perlu mencatat Kas Keluar lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/073.mp3"
     },
     {
-      "mulai": 318.32,
-      "selesai": 322.72,
+      "mulai": 297.511,
+      "selesai": 301.391,
       "teks": "Barang baru belum punya label? Buka lagi Detail Pembelian.",
       "sorot": "Detail Pembelian",
       "narasiDari": "[cheerfully] Barang baru belum punya label? Buka lagi Detail Pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/074.mp3"
     },
     {
-      "mulai": 323.07,
-      "selesai": 324.78,
+      "mulai": 301.691,
+      "selesai": 303.211,
       "teks": "Klik Cetak Barcode.",
       "sorot": "Cetak Barcode",
       "narasiDari": "[friendly] Klik Cetak Barcode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/075.mp3"
     },
     {
-      "mulai": 325.13,
-      "selesai": 329.87,
+      "mulai": 303.461,
+      "selesai": 307.441,
       "teks": "Jumlah labelnya sudah sama dengan barang yang dibeli: 20 label.",
       "narasiDari": "[friendly] Jumlah labelnya sudah sama dengan barang yang dibeli: dua puluh label. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/076.mp3"
     },
     {
-      "mulai": 330.22,
-      "selesai": 334.62,
+      "mulai": 307.741,
+      "selesai": 310.921,
       "teks": "Ada barang yang sudah berlabel? Kurangi jumlahnya di sini.",
       "narasiDari": "[friendly] Ada barang yang sudah berlabel? Kurangi jumlahnya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/077.mp3"
     },
     {
-      "mulai": 334.97,
-      "selesai": 338.68,
+      "mulai": 311.221,
+      "selesai": 314.932,
       "teks": "Pilih template kertas, lalu klik Cetak 20 Label.",
       "sorot": "Cetak 20 Label",
       "narasiDari": "[warmly] Pilih template kertas, lalu klik Cetak dua puluh Label. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/078.mp3"
     },
     {
-      "mulai": 339.03,
-      "selesai": 342.88,
+      "mulai": 315.232,
+      "selesai": 318.322,
       "teks": "Mau simpan rincian belanjanya? Klik Cetak Tagihan.",
       "sorot": "Cetak Tagihan",
       "narasiDari": "[friendly] Mau simpan rincian belanjanya? Klik Cetak Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/079.mp3"
     },
     {
-      "mulai": 343.23,
-      "selesai": 347.36,
+      "mulai": 318.622,
+      "selesai": 322.052,
       "teks": "Untuk membuka foto struknya, klik Lihat Bukti Belanja.",
       "sorot": "Lihat Bukti Belanja",
       "narasiDari": "[friendly] Untuk membuka foto struknya, klik Lihat Bukti Belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/080.mp3"
     },
     {
-      "mulai": 348.06,
-      "selesai": 351.7,
+      "mulai": 322.502,
+      "selesai": 326.162,
       "teks": "Setelah dihitung lagi, Navy yang datang cuma 8.",
       "narasiDari": "[cheerfully] Setelah dihitung lagi, Navy yang datang cuma delapan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/081.mp3"
     },
     {
-      "mulai": 352.05,
-      "selesai": 356.72,
+      "mulai": 326.462,
+      "selesai": 331.002,
       "teks": "Supplier mengembalikan uang untuk 2 pcs lewat transfer ke BCA.",
       "narasiDari": "[friendly] Supplier mengembalikan uang untuk dua pis lewat transfer ke BCA. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/082.mp3"
     },
     {
-      "mulai": 357.07,
-      "selesai": 362.09,
+      "mulai": 331.302,
+      "selesai": 335.752,
       "teks": "Jangan kurangi stoknya dari halaman Stok, uangnya jadi tidak cocok.",
       "narasiDari": "[friendly] Jangan kurangi stoknya dari halaman Stok, uangnya jadi tidak cocok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/083.mp3"
     },
     {
-      "mulai": 362.44,
-      "selesai": 366.36,
+      "mulai": 336.052,
+      "selesai": 340.442,
       "teks": "Klik Edit Pembelian, lalu ubah Navy dari 10 jadi 8.",
       "sorot": "Edit Pembelian",
       "narasiDari": "[friendly] Klik Edit Pembelian, lalu ubah Navy dari sepuluh jadi delapan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/084.mp3"
     },
     {
-      "mulai": 366.71,
-      "selesai": 370.77,
+      "mulai": 340.742,
+      "selesai": 344.552,
       "teks": "Lihat Ringkasan Perubahan. Stok Navy berkurang 2 pcs.",
       "sorot": "Ringkasan Perubahan",
       "narasiDari": "[friendly] Lihat Ringkasan Perubahan. Stok Navy berkurang dua pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/085.mp3"
     },
     {
-      "mulai": 371.12,
-      "selesai": 375.1,
+      "mulai": 344.852,
+      "selesai": 351.012,
       "teks": "Total belanja turun dari Rp1.100.000 jadi Rp996.000.",
       "narasiDari": "[friendly] Total belanja turun dari satu juta seratus ribu rupiah jadi sembilan ratus sembilan puluh enam ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/086.mp3"
     },
     {
-      "mulai": 375.45,
-      "selesai": 378.89,
+      "mulai": 351.312,
+      "selesai": 355.082,
       "teks": "Sumber dananya sekarang kelebihan Rp104.000.",
       "narasiDari": "[warmly] Sumber dananya sekarang kelebihan seratus empat ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/087.mp3"
     },
     {
-      "mulai": 379.24,
-      "selesai": 383.29,
+      "mulai": 355.382,
+      "selesai": 361.212,
       "teks": "Uangnya kembali ke BCA, jadi ubah BCA jadi Rp496.000.",
       "narasiDari": "[friendly] Uangnya kembali ke BCA, jadi ubah BCA jadi empat ratus sembilan puluh enam ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/088.mp3"
     },
     {
-      "mulai": 383.64,
-      "selesai": 386.73,
+      "mulai": 361.512,
+      "selesai": 364.192,
       "teks": "Kalau sudah pas, klik Simpan Perubahan.",
       "sorot": "Simpan Perubahan",
       "narasiDari": "[friendly] Kalau sudah pas, klik Simpan Perubahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/089.mp3"
     },
     {
-      "mulai": 387.08,
-      "selesai": 391.69,
+      "mulai": 364.492,
+      "selesai": 370.092,
       "teks": "Stok Navy sekarang 9, dan saldo BCA bertambah lagi Rp104.000.",
       "narasiDari": "[friendly] Stok Navy sekarang sembilan, dan saldo BCA bertambah lagi seratus empat ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/090.mp3"
     },
     {
-      "mulai": 392.04,
-      "selesai": 396.78,
+      "mulai": 370.392,
+      "selesai": 374.832,
       "teks": "Salah harga, ongkir, atau supplier? Dibetulkan lewat Edit juga.",
       "sorot": "Edit",
       "narasiDari": "[friendly] Salah harga, ongkir, atau supplier? Dibetulkan lewat Edit juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/091.mp3"
     },
     {
-      "mulai": 397.13,
-      "selesai": 401.6,
+      "mulai": 375.132,
+      "selesai": 378.612,
       "teks": "Jumlahnya cuma bisa dikurangi sebanyak stok yang masih ada.",
       "narasiDari": "[friendly] Jumlahnya cuma bisa dikurangi sebanyak stok yang masih ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/092.mp3"
     },
     {
-      "mulai": 402.3,
-      "selesai": 406.43,
+      "mulai": 379.062,
+      "selesai": 382.532,
       "teks": "Ada cara yang lebih cepat, langsung dari halaman Stok.",
       "sorot": "Stok",
       "narasiDari": "[cheerfully] Ada cara yang lebih cepat, langsung dari halaman Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/093.mp3"
     },
     {
-      "mulai": 406.78,
-      "selesai": 410.69,
+      "mulai": 382.832,
+      "selesai": 386.152,
       "teks": "Black tinggal 6. Klik gambar keranjang di barisnya.",
       "narasiDari": "[friendly] Black tinggal enam. Klik gambar keranjang di barisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/094.mp3"
     },
     {
-      "mulai": 411.04,
-      "selesai": 415.1,
+      "mulai": 386.452,
+      "selesai": 389.762,
       "teks": "Form pembelian terbuka, dan Black sudah masuk daftar.",
       "narasiDari": "[friendly] Form pembelian terbuka, dan Black sudah masuk daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/095.mp3"
     },
     {
-      "mulai": 415.45,
-      "selesai": 419.71,
+      "mulai": 390.062,
+      "selesai": 395.322,
       "teks": "Isi jumlahnya 5. Supplier lagi promo, harganya Rp45.000.",
       "narasiDari": "[warmly] Isi jumlahnya lima. Supplier lagi promo, harganya empat puluh lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/096.mp3"
     },
     {
-      "mulai": 420.06,
-      "selesai": 423.91,
+      "mulai": 395.622,
+      "selesai": 399.342,
       "teks": "Karena cuma promo, hilangkan centang Perbarui HPP.",
       "sorot": "Perbarui HPP",
       "narasiDari": "[friendly] Karena cuma promo, hilangkan centang Perbarui h.p.p. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/097.mp3"
     },
     {
-      "mulai": 424.26,
-      "selesai": 427.76,
+      "mulai": 399.642,
+      "selesai": 403.152,
       "teks": "Modal Black tetap Rp50.000, tidak ikut turun.",
       "narasiDari": "[friendly] Modal Black tetap lima puluh ribu rupiah, tidak ikut turun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/098.mp3"
     },
     {
-      "mulai": 428.11,
-      "selesai": 432.03,
+      "mulai": 403.452,
+      "selesai": 407.402,
       "teks": "Pilih Tunai / Kas Toko, lalu klik Simpan Pembelian.",
       "sorot": "Simpan Pembelian",
       "narasiDari": "[friendly] Pilih Tunai atau Kas Toko, lalu klik Simpan Pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/099.mp3"
     },
     {
-      "mulai": 432.38,
-      "selesai": 435.75,
+      "mulai": 407.702,
+      "selesai": 412.502,
       "teks": "Totalnya Rp225.000, dan stok Black jadi 11.",
       "narasiDari": "[friendly] Totalnya dua ratus dua puluh lima ribu rupiah, dan stok Black jadi sebelas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/100.mp3"
     },
     {
-      "mulai": 436.45,
-      "selesai": 441.12,
+      "mulai": 412.952,
+      "selesai": 416.862,
       "teks": "Black-nya cacat semua, dan supplier mau mengembalikan uangnya.",
       "narasiDari": "[friendly] Black-nya cacat semua, dan supplier mau mengembalikan uangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/101.mp3"
     },
     {
-      "mulai": 441.47,
-      "selesai": 446.29,
+      "mulai": 417.162,
+      "selesai": 421.552,
       "teks": "Buka pembeliannya, turun ke bawah, lalu klik Batalkan Pembelian.",
       "sorot": "Batalkan Pembelian",
       "narasiDari": "[friendly] Buka pembeliannya, turun ke bawah, lalu klik Batalkan Pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/102.mp3"
     },
     {
-      "mulai": 446.64,
-      "selesai": 450.35,
+      "mulai": 421.852,
+      "selesai": 425.682,
       "teks": "Baca dulu keterangannya, lalu klik Ya, Batalkan.",
       "sorot": "Ya, Batalkan",
       "narasiDari": "[friendly] Baca dulu keterangannya, lalu klik Ya, Batalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/103.mp3"
     },
     {
-      "mulai": 450.7,
-      "selesai": 455.44,
+      "mulai": 425.982,
+      "selesai": 431.332,
       "teks": "Stok Black kembali jadi 6, dan uang tunainya kembali Rp225.000.",
       "narasiDari": "[friendly] Stok Black kembali jadi enam, dan uang tunainya kembali dua ratus dua puluh lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/104.mp3"
     },
     {
-      "mulai": 455.79,
-      "selesai": 460.05,
+      "mulai": 431.632,
+      "selesai": 435.602,
       "teks": "Catatannya tetap ada di daftar, dengan label Dibatalkan.",
       "sorot": "Dibatalkan",
       "narasiDari": "[warmly] Catatannya tetap ada di daftar, dengan label Dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/105.mp3"
     },
     {
-      "mulai": 460.4,
-      "selesai": 463.84,
+      "mulai": 435.902,
+      "selesai": 438.472,
       "teks": "Total Belanja juga tidak menghitungnya lagi.",
       "sorot": "Total Belanja",
       "narasiDari": "[friendly] Total Belanja juga tidak menghitungnya lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/106.mp3"
     },
     {
-      "mulai": 464.19,
-      "selesai": 469.21,
+      "mulai": 438.772,
+      "selesai": 442.812,
       "teks": "Kalau stoknya tidak cukup karena sudah laku, pembatalannya ditolak.",
       "narasiDari": "[friendly] Kalau stoknya tidak cukup karena sudah laku, pembatalannya ditolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/107.mp3"
     },
     {
-      "mulai": 469.56,
-      "selesai": 472.37,
+      "mulai": 443.112,
+      "selesai": 445.912,
       "teks": "Yang tidak ikut kembali adalah HPP.",
       "sorot": "HPP",
       "narasiDari": "[friendly] Yang tidak ikut kembali adalah h.p.p. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/108.mp3"
     },
     {
-      "mulai": 472.72,
-      "selesai": 477.26,
+      "mulai": 446.212,
+      "selesai": 450.152,
       "teks": "Kalau tadi HPP-nya diperbarui, betulkan lagi di Edit Produk.",
       "sorot": "Edit Produk",
       "narasiDari": "[friendly] Kalau tadi h.p.p.-nya diperbarui, betulkan lagi di Edit Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/109.mp3"
     },
     {
-      "mulai": 477.61,
-      "selesai": 481.73,
+      "mulai": 450.452,
+      "selesai": 453.722,
       "teks": "Cuma sebagian barang yang cacat? Pakai Retur Produksi.",
       "sorot": "Retur Produksi",
       "narasiDari": "[friendly] Cuma sebagian barang yang cacat? Pakai Retur Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/110.mp3"
     },
     {
-      "mulai": 482.43,
-      "selesai": 486.35,
+      "mulai": 454.172,
+      "selesai": 457.602,
       "teks": "Belanja puluhan barang sekaligus? Bisa lewat Excel.",
       "narasiDari": "[cheerfully] Belanja puluhan barang sekaligus? Bisa lewat Excel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/111.mp3"
     },
     {
-      "mulai": 486.7,
-      "selesai": 489.65,
+      "mulai": 457.902,
+      "selesai": 461.132,
       "teks": "Buka Akun, lalu Import & Export Data.",
       "sorot": "Import & Export Data",
       "narasiDari": "[friendly] Buka Akun, lalu Impor dan Ekspor Data. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/112.mp3"
     },
     {
-      "mulai": 490.0,
-      "selesai": 493.16,
+      "mulai": 461.432,
+      "selesai": 464.112,
       "teks": "Cari Pembelian Stok, lalu klik Template.",
       "sorot": "Template",
       "narasiDari": "[friendly] Cari Pembelian Stok, lalu klik Template. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/113.mp3"
     },
     {
-      "mulai": 493.51,
-      "selesai": 497.91,
+      "mulai": 464.412,
+      "selesai": 469.692,
       "teks": "Isi SKU, jumlah, harga beli, supplier, dan sumber dananya.",
       "narasiDari": "[warmly] Isi s.k.u., jumlah, harga beli, supplier, dan sumber dananya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/114.mp3"
     },
     {
-      "mulai": 498.26,
-      "selesai": 503.01,
+      "mulai": 469.992,
+      "selesai": 475.172,
       "teks": "Sumber dana ditulis Tunai, atau nama rekeningnya, misalnya BCA.",
       "narasiDari": "[friendly] Sumber dana ditulis Tunai, atau nama rekeningnya, misalnya BCA. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/115.mp3"
     },
     {
-      "mulai": 503.36,
-      "selesai": 506.31,
+      "mulai": 475.472,
+      "selesai": 478.672,
       "teks": "Kolom Update HPP diisi Ya atau Tidak.",
       "sorot": "Update HPP",
       "narasiDari": "[friendly] Kolom Update h.p.p. diisi Ya atau Tidak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/116.mp3"
     },
     {
-      "mulai": 506.66,
-      "selesai": 510.37,
+      "mulai": 478.972,
+      "selesai": 482.482,
       "teks": "Simpan, lalu klik Pilih File Excel untuk Import.",
       "sorot": "Pilih File Excel untuk Import",
       "narasiDari": "[friendly] Simpan, lalu klik Pilih File Excel untuk Impor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/117.mp3"
     },
     {
-      "mulai": 510.72,
-      "selesai": 514.98,
+      "mulai": 482.782,
+      "selesai": 486.072,
       "teks": "Hasil pemeriksaannya muncul dulu, stoknya belum berubah.",
       "narasiDari": "[friendly] Hasil pemeriksaannya muncul dulu, stoknya belum berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/118.mp3"
     },
     {
-      "mulai": 515.33,
-      "selesai": 518.49,
+      "mulai": 486.372,
+      "selesai": 488.892,
       "teks": "Kalau sudah benar, klik Import Sekarang.",
       "sorot": "Import Sekarang",
       "narasiDari": "[friendly] Kalau sudah benar, klik Impor Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/119.mp3"
     },
     {
-      "mulai": 518.84,
-      "selesai": 521.38,
+      "mulai": 489.192,
+      "selesai": 491.342,
       "teks": "Satu baris jadi satu pembelian.",
       "narasiDari": "[friendly] Satu baris jadi satu pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/120.mp3"
     },
     {
-      "mulai": 521.73,
-      "selesai": 526.27,
+      "mulai": 491.642,
+      "selesai": 495.702,
       "teks": "Jangan impor file yang sama dua kali, belanjanya jadi dobel.",
       "narasiDari": "[friendly] Jangan impor file yang sama dua kali, belanjanya jadi dobel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/121.mp3"
     },
     {
-      "mulai": 526.97,
-      "selesai": 530.88,
+      "mulai": 496.152,
+      "selesai": 499.212,
       "teks": "Sebulan ini belanja ke supplier mana paling banyak?",
       "narasiDari": "[cheerfully] Sebulan ini belanja ke supplier mana paling banyak? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/122.mp3"
     },
     {
-      "mulai": 531.23,
-      "selesai": 535.63,
+      "mulai": 499.512,
+      "selesai": 503.872,
       "teks": "Buka Akun, lalu Laporan, dan pilih Laporan Pembelian Stok.",
       "sorot": "Laporan Pembelian Stok",
       "narasiDari": "[warmly] Buka Akun, lalu Laporan, dan pilih Laporan Pembelian Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/123.mp3"
     },
     {
-      "mulai": 535.98,
-      "selesai": 540.8,
+      "mulai": 504.172,
+      "selesai": 510.212,
       "teks": "Nilai Barang Rp936.000 untuk 18 pcs. Ongkir tidak ikut dihitung.",
       "sorot": "Nilai Barang",
       "narasiDari": "[friendly] Nilai Barang sembilan ratus tiga puluh enam ribu rupiah untuk delapan belas pis. Ongkir tidak ikut dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/124.mp3"
     },
     {
-      "mulai": 541.15,
-      "selesai": 545.41,
+      "mulai": 510.512,
+      "selesai": 513.872,
       "teks": "Per Supplier menunjukkan total belanja ke tiap supplier.",
       "sorot": "Per Supplier",
       "narasiDari": "[friendly] Per Supplier menunjukkan total belanja ke tiap supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/125.mp3"
     },
     {
-      "mulai": 545.76,
-      "selesai": 549.88,
+      "mulai": 514.172,
+      "selesai": 517.302,
       "teks": "Per Sumber Dana menunjukkan uangnya diambil dari mana.",
       "sorot": "Per Sumber Dana",
       "narasiDari": "[friendly] Per Sumber Dana menunjukkan uangnya diambil dari mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/126.mp3"
     },
     {
-      "mulai": 550.23,
-      "selesai": 553.67,
+      "mulai": 517.602,
+      "selesai": 520.862,
       "teks": "Perlu dikirim atau dicetak? Klik Export PDF.",
       "sorot": "Export PDF",
       "narasiDari": "[friendly] Perlu dikirim atau dicetak? Klik Ekspor pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/127.mp3"
     },
     {
-      "mulai": 554.37,
-      "selesai": 557.94,
+      "mulai": 521.312,
+      "selesai": 525.832,
       "teks": "Belanja Rp996.000, apa labanya langsung turun?",
       "narasiDari": "[cheerfully] Belanja sembilan ratus sembilan puluh enam ribu rupiah, apa labanya langsung turun? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/128.mp3"
     },
     {
-      "mulai": 558.29,
-      "selesai": 561.79,
+      "mulai": 526.132,
+      "selesai": 529.172,
       "teks": "Tidak. Uangnya berubah jadi barang di gudang.",
       "narasiDari": "[friendly] Tidak. Uangnya berubah jadi barang di gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/129.mp3"
     },
     {
-      "mulai": 562.14,
-      "selesai": 565.65,
+      "mulai": 529.472,
+      "selesai": 532.742,
       "teks": "Modalnya baru dihitung waktu barang itu laku.",
       "narasiDari": "[friendly] Modalnya baru dihitung waktu barang itu laku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/130.mp3"
     },
     {
-      "mulai": 566.0,
-      "selesai": 570.26,
+      "mulai": 533.042,
+      "selesai": 536.942,
       "teks": "Yang langsung masuk Laba Rugi hanya ongkirnya, Rp60.000.",
       "sorot": "Laba Rugi",
       "narasiDari": "[friendly] Yang langsung masuk Laba Rugi hanya ongkirnya, enam puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/131.mp3"
     },
     {
-      "mulai": 570.61,
-      "selesai": 574.73,
+      "mulai": 537.242,
+      "selesai": 540.972,
       "teks": "Jadi jangan catat belanja barang di Biaya Operasional.",
       "sorot": "Biaya Operasional",
       "narasiDari": "[warmly] Jadi jangan catat belanja barang di Biaya Operasional. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/132.mp3"
     },
     {
-      "mulai": 575.43,
-      "selesai": 579.49,
+      "mulai": 541.422,
+      "selesai": 544.522,
       "teks": "Mau karyawan yang mencatat? Beri izin Pembelian stok.",
       "sorot": "Pembelian stok",
       "narasiDari": "[cheerfully] Mau karyawan yang mencatat? Beri izin Pembelian stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/133.mp3"
     },
     {
-      "mulai": 579.84,
-      "selesai": 583.89,
+      "mulai": 544.822,
+      "selesai": 548.382,
       "teks": "Tempatnya di Manajemen Admin, bagian Perizinan Admin.",
       "sorot": "Perizinan Admin",
       "narasiDari": "[friendly] Tempatnya di Manajemen Admin, bagian Perizinan Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/134.mp3"
     },
     {
-      "mulai": 584.24,
-      "selesai": 587.95,
+      "mulai": 548.682,
+      "selesai": 551.672,
       "teks": "Hitung barangnya dulu, baru simpan pembeliannya.",
       "narasiDari": "[friendly] Hitung barangnya dulu, baru simpan pembeliannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/135.mp3"
     },
     {
-      "mulai": 588.3,
-      "selesai": 592.5,
+      "mulai": 551.972,
+      "selesai": 555.262,
       "teks": "Selalu lampirkan foto struk, supaya gampang dicek lagi.",
       "narasiDari": "[friendly] Selalu lampirkan foto struk, supaya gampang dicek lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/136.mp3"
     },
     {
-      "mulai": 592.85,
-      "selesai": 596.56,
+      "mulai": 555.562,
+      "selesai": 559.032,
       "teks": "Catat di hari barangnya datang, jangan ditumpuk.",
       "narasiDari": "[friendly] Catat di hari barangnya datang, jangan ditumpuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/137.mp3"
     },
     {
-      "mulai": 596.91,
-      "selesai": 600.27,
+      "mulai": 559.332,
+      "selesai": 562.032,
       "teks": "Coba mulai dari satu belanja terakhir Anda.",
       "narasiDari": "[cheerfully] Coba mulai dari satu belanja terakhir Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/138.mp3"
     },
     {
-      "mulai": 600.62,
-      "selesai": 602.22,
+      "mulai": 562.332,
+      "selesai": 563.882,
       "teks": "Selamat bekerja!",
       "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A27-pembelian-stok/139.mp3"
