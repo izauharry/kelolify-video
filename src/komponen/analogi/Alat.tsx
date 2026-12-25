@@ -277,3 +277,17 @@ export const Situs: React.FC<{ foto: React.ReactNode[] }> = memo(({ foto }) => (
   </div>
 ));
 Situs.displayName = "Situs";
+
+/** Karung kiriman konveksi, 400 × 470. `gepeng` 0..1 = tertekan saat mendarat. */
+export const Karung: React.FC<{ gepeng: number; judul: string; isi: string }> = ({ gepeng, judul, isi }) => (
+  <svg width="400" height="470" viewBox="0 0 400 470" style={{ display: "block", overflow: "visible", transform: `scale(${1 + 0.1 * gepeng}, ${1 - 0.14 * gepeng})`, transformOrigin: "50% 100%" }} aria-hidden>
+    <ellipse cx="200" cy="462" rx="200" ry="15" fill="rgba(8,6,40,0.5)" />
+    <path d="M150 84 C70 120 8 220 14 350 C18 440 52 462 200 462 C348 462 382 440 386 350 C392 220 330 120 250 84 Z" fill={bahan.kardusTerang} />
+    <path d="M250 84 C330 120 392 220 386 350 C382 440 348 462 250 462 C330 400 330 210 236 84 Z" fill={bahan.kardus} />
+    <path d="M150 84 C120 50 118 26 136 8 Q200 34 264 8 C282 26 280 50 250 84 Z" fill={bahan.kardusTerang} />
+    <rect x="138" y="70" width="124" height="28" rx="14" fill={bahan.lakban} />
+    <path d="M70 200 Q200 240 330 200 M50 390 Q200 424 350 390" stroke={bahan.kardus} strokeWidth="6" fill="none" strokeLinecap="round" />
+    <text x="200" y="306" textAnchor="middle" style={{ ...gayaJudul, fontSize: 70, letterSpacing: "0.01em" }} fill={bahan.tulisanKardus}>{judul}</text>
+    <text x="200" y="358" textAnchor="middle" style={{ ...gayaSemiPadat, fontSize: 38 }} fill={bahan.tulisanKardus}>{isi}</text>
+  </svg>
+);
