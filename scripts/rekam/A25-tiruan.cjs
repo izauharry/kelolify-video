@@ -3,7 +3,7 @@
  * semua tulisan dijawab di sini, lalu halaman toko dibangun dari setelan tiruan yang sama (warna, banner, kolom awal, susunan, rail).
  */
 const fs = require('fs'), path = require('path');
-const crypto = require('crypto'), GUDANG_LOKAL = path.join(process.env.REEL || '/tmp', '.simpan');
+const crypto = require('crypto'), http = require('http'), LOKAL = process.env.LOKAL || 'http://127.0.0.1:3100', GUDANG_LOKAL = path.join(process.env.REEL || '/tmp', '.simpan');
 const TOKO = '1f358d82-cfed-4bc1-9678-f765db20270e', RAIL = '25a25a25-0000-4000-8000-000000000001', kunciRail = `rail:${RAIL}`;
 const GUDANG = `https://vybsrousbwmvfwmdmuwg.supabase.co/storage/v1/object/public/product-media/${TOKO}/banners`;
 const HIJAU = '#16A34A', SEKSI = ['loyalty_strip', 'promo', 'bundles', 'categories', 'brands', 'closing_soon', 'recent', 'newest', 'social_marketplace'];
@@ -37,13 +37,16 @@ module.exports = async function tiruan(page, awal = {}) {
     if (aktif.length) ganti('\\"rails\\":[]', `\\"rails\\":${kutip(aktif)}`);
     return b;
   };
-  // Berkas tetap (skrip, gaya, gambar) dan halaman mentah disimpan di mesin perekam, jadi situs toko tidak diminta berulang-ulang.
+  // Halaman toko dilayani salinan aplikasi di mesin perekam (LOKAL, kode main yang sama), jadi situs toko contoh tidak dibuka sama sekali.
   fs.mkdirSync(GUDANG_LOKAL, { recursive: true });
-  const ambil = async (r, url, umur) => {
+  const lokal = async (r, u) => { const { host, ...h } = await r.request().allHeaders(); for (const k of Object.keys(h)) if (k[0] === ':') delete h[k]; delete h['accept-encoding'];
+    return new Promise((ok, gagal) => http.get(LOKAL + u.pathname + u.search, { headers: { ...h, host: u.host, 'x-forwarded-proto': 'https' } }, (x) => { const c = []; x.on('data', (d) => c.push(d)); x.on('end', () => { const k = Object.fromEntries(Object.entries(x.headers).filter(([n]) => !/^(content-encoding|content-length|transfer-encoding|connection|keep-alive|set-cookie)$/.test(n)).map(([n, v]) => [n, String(v)])); ok({ status: x.statusCode, headers: k, body: Buffer.concat(c) }); }); }).on('error', gagal)); };
+  /** Gambar barang di Supabase disimpan di mesin perekam. */
+  const simpanan = async (r, url) => {
     const f = path.join(GUDANG_LOKAL, crypto.createHash('sha1').update(url).digest('hex')), j = `${f}.json`;
-    if (fs.existsSync(j) && Date.now() - fs.statSync(j).mtimeMs < umur) return { ...JSON.parse(fs.readFileSync(j, 'utf8')), body: fs.readFileSync(f) };
-    const h = await r.fetch({ url }), body = await h.body(), k = h.headers(); for (const x of ['content-encoding', 'content-length', 'transfer-encoding', 'set-cookie']) delete k[x];
-    if (h.ok() && !/not a robot|recaptcha/i.test(k['content-type']?.includes('html') ? body.toString() : '')) { fs.writeFileSync(f, body); fs.writeFileSync(j, JSON.stringify({ status: h.status(), headers: k })); }
+    if (fs.existsSync(j)) return { ...JSON.parse(fs.readFileSync(j, 'utf8')), body: fs.readFileSync(f) };
+    const h = await r.fetch({ url }), body = await h.body(), k = { 'content-type': h.headers()['content-type'] || 'image/jpeg', 'access-control-allow-origin': '*' };
+    if (h.ok()) { fs.writeFileSync(f, body); fs.writeFileSync(j, JSON.stringify({ status: 200, headers: k })); }
     return { status: h.status(), headers: k, body };
   };
   await ctx.route('**/*', async (r) => {
@@ -53,17 +56,18 @@ module.exports = async function tiruan(page, awal = {}) {
     const alamat = p === '/_next/image' ? u.searchParams.get('url') || '' : u.href, g = alamat.match(/\/banners\/([^/?]+)$/);
     if (g && m === 'GET') { const n = g[1].match(/^a25-(\w+)\.jpg$/)?.[1] || D.gambar[g[1]]; if (n) return berkas(r, n); }
     if (/\/storage\/v1\/object\//.test(p) && m !== 'GET') { const n = p.split('/').pop(); D.gambar[n] = D.unggah; console.log(`  TIRUAN unggah ${n} = ${D.unggah}`); return jawab(r, { Key: p, Id: RAIL, path: p }); }
+    if (p === '/_next/image' && /supabase\.co/.test(alamat)) return r.fulfill(await simpanan(r, alamat));
+    if (/kelolify\.com$/.test(u.host) && u.host !== 'contoh.kelolify.com') return r.abort();
     if (u.host === 'contoh.kelolify.com') {
       if (!['GET', 'HEAD'].includes(m)) { console.log(`  DIBLOKIR ${m} ${p}`); return jawab(r, { ok: true }); }
       if (q.resourceType() === 'document') {
         const t = new URL(u); if (p === '/' && !t.searchParams.has('type') && D.kolom === 'ready_stock') t.searchParams.set('type', 'ready_stock');
-        const h = await ambil(r, t.href, 30 * 60e3); return r.fulfill({ ...h, body: halaman(h.body.toString(), u) });
+        const h = await lokal(r, t); return r.fulfill({ ...h, body: halaman(h.body.toString(), u) });
       }
       if (q.headers()['next-router-prefetch']) return r.abort();
-      if (/^\/_next\/(static|image)|\.(woff2?|png|jpg|svg|ico|webp)$/.test(p)) return r.fulfill(await ambil(r, u.href, 24 * 3600e3));
-      return r.fallback();
+      return r.fulfill(await lokal(r, u));
     }
-    if (/\/storage\/v1\/(object|render)\//.test(p)) return r.fulfill(await ambil(r, u.href, 24 * 3600e3));
+    if (/\/storage\/v1\/(object|render)\//.test(p)) return r.fulfill(await simpanan(r, u.href));
     const rest = p.match(/\/rest\/v1\/(rpc\/)?(\w+)$/);
     if (!rest) return /\/auth\/v1\/(logout|user)/.test(p) && m !== 'GET' ? jawab(r, {}) : r.fallback();
     const [, rpc, t] = rest, cari = u.searchParams, satu = /pgrst\.object/.test(q.headers().accept || '');

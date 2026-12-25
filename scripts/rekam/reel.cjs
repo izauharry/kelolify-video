@@ -20,7 +20,7 @@ async function bukaPeramban() {
     env: { ...process.env, LANG: 'id_ID.UTF-8', LANGUAGE: 'id' }, viewport: VIEW, deviceScaleFactor: DPR, isMobile: !LAPTOP, hasTouch: !LAPTOP, locale: 'id-ID', timezoneId: 'Asia/Jakarta' });
   if (process.env.SESI) await c.addCookies(JSON.parse(fs.readFileSync(process.env.SESI, 'utf8')).cookies);
   const p = c.pages()[0] || (await c.newPage());
-  await p.goto(`${B}/admin/preorder`, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch((e) => console.log(e.message));
+  await p.goto(process.env.AWAL || `${B}/admin/preorder`, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch((e) => console.log(e.message));
   console.log('siap'); setInterval(() => {}, 1e6);
 }
 
