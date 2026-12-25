@@ -1,6 +1,6 @@
 # A27 · Belanja stok dari supplier (serial tutorial admin)
 
-- **Status:** naskah versi 1 (139 kalimat, 18 langkah, perkiraan ±10 menit) menunggu persetujuan pemilik. Suara, rekaman, dan render belum ada.
+- **Status:** naskah versi 1 (139 kalimat, 18 langkah, perkiraan ±10 menit) DISETUJUI pemilik 25 Des 2026 07.35 WIB. Suara, rekaman, dan render belum ada.
 - **Data:** `naskah/tutorial/A27-pembelian-stok.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Pembelian Stok (`/admin/purchases`): Beli Stok, Edit, Batalkan, Cetak Barcode, jalan cepat dari Stok, impor Excel, Laporan Pembelian Stok.
 - **Batas dengan episode lain:** Biaya Produksi (uang untuk supplier PO) jadi episode sendiri. A19 = Tambah/Kurangi stok dan Stok Opname; A18 = Saldo Bank;
@@ -31,13 +31,14 @@ Khimar Medina (Naura Daily, ready stock, HPP Rp50.000, jual Rp75.000). Stok awal
 | Batal belanja 2 | stok dan uang kembali | Black 6, Tunai +225.000 |
 | Laporan | 18 pcs × 52.000 | Nilai Barang 936.000 |
 
-## Wajib dicoba sebelum suara dibuat
-Baru dari kode, belum dilihat di layar: peringatan saldo minus, Cetak Tagihan, Lihat Bukti Belanja, ikon keranjang di Stok, pembatalan yang ditolak,
-impor Excel, izin Pembelian stok.
+## Sudah dicoba di toko contoh (25 Des 2026)
+Semua cocok dengan naskah: beli dengan sumber dana campuran, edit, batalkan, Cetak Barcode, Cetak Tagihan (judul di kertasnya "Nota Pembelian Stok"), Lihat Bukti
+Belanja (membuka tab baru), peringatan saldo minus, ikon keranjang di Stok, HPP tidak berubah bila centangnya dihilangkan, pembatalan ditolak
+("stok "Black" tinggal 4 pcs (perlu 5 pcs)"), pratinjau impor Excel, izin Pembelian stok.
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Produk Khimar Medina dibuat khusus episode ini. Urutannya sekali jalan: beli, edit, beli cepat, batalkan. Rekam ulang butuh produk baru.
-- Ada satu pembelian percobaan berlabel Dibatalkan ("UJI A27 percobaan") dan mungkin data utas lain: samarkan di daftar, Saldo Bank, dan laporan.
+- Ada empat pembelian percobaan berlabel Dibatalkan ("UJI A27 percobaan" 1 sampai 4) dan mungkin data utas lain: samarkan di daftar, Saldo Bank, dan laporan.
 - Saldo Bank dan izin admin hanya dilihat, tidak ada yang disimpan. Impor Excel berhenti di pratinjau.
 - Foto struk memakai gambar buatan tanpa nama toko atau orang asli.
 
