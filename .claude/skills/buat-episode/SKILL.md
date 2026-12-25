@@ -100,6 +100,7 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   sekaligus: bundelnya dipakai bersama.
 - **Cek video jadinya:** `python3 scripts/cek-hasil.py <id> <video.mp4>` sesudah pratinjau dan sesudah render penuh (±1 menit). Skrip ini memindai kedipan di semua
   bingkai (5y), sambungan potongan, dan mencetak potret klik yang berdekatan (5w) untuk dilihat sendiri. Lalu `qa-visual`.
+  Daftar panjang digulir ±1,2 dtk, bukan 0,5 dtk (A08, Riwayat: barisnya tidak terbaca); guliran halus tidak dihitung kedipan.
   Render penuh juga dibandingkan dengan pratinjau yang sudah disetujui (`--banding <pratinjau.mp4>`): gambar atau huruf yang hilang, warna yang bergeser, dan suara yang lain ketahuan.
 - **Caption:** kertas putih gaya Kelolify, tanpa sapuan stabilo kuning.
 
@@ -221,6 +222,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5x. **Label status dijelaskan semua, dan yang bisa diklik ditunjukkan** (pemilik 23 Des 2026, ep12): episode yang mengenalkan satu
    halaman menyebut arti tiap label status di sana (daftar lengkapnya dari kode, bukan hanya yang kebetulan tampil di akun demo),
    dan label yang bisa diklik (mis. nomor Tagihan di Keep) diklik di video. Dicek dengan membaca naskah.
+   Termasuk badge/logo status fitur itu di halaman lain, mis. logo Shopee/TikTok Shop di daftar Produk (pemilik 25 Des 2026, A20).
 5v. **Layar komputer dan nomor asli** (ep11, 23 Des 2026): halaman yang dipakai di komputer (Seller Center) memakai `bingkai: "laptop"` di JSON
    rekaman (`LayarLaptop`). Potret Seller Center disensor di luar repo (`11-tutup-data.py`), yang masuk repo hanya hasil sensornya. Sesudah
    `--gabung`, OCR seluruh rekaman tiap 1 dtk untuk nomor HP (`08…`): hanya nomor contoh yang boleh ada. Mengganti teks di DOM tidak cukup karena
@@ -258,6 +260,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5ag. **Judul langkah utuh, kata tidak terbelah** (A05, 24 Des 2026): judul yang terlalu lebar terpotong jadi "…" di bar langkah (dihitung `cek-sop.mjs`),
   dan "DP-nya" atau "dua-duanya" tidak boleh terbelah di ujung baris subtitle (`SubtitleKalimat` memakai tanda hubung tak terputus). Lihat juga tanggal
   dan angka contoh di pembuka: harus sama dengan yang diisi di langkah-langkahnya.
+   Judul pembuka juga dilihat di potret detik 2: tiap baris di `judul` paling lebar 900 px (±15 huruf), supaya tidak lewat zona aman kanan (A13: "promo dan diskon"
+   lewat 38 px dan baru ketahuan sesudah render penuh).
+5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
+  potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
    PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
@@ -358,6 +364,13 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   Berlaku juga untuk episode lanjutan yang form-nya sama (A05, pemilik 24 Des 2026): jangan dipotong dengan alasan "sudah di episode sebelumnya".
 - **Fitur penghemat waktu dibuka dari masalahnya** (pemilik 24 Des 2026, A05 harga menyusul): ceritakan dulu kerepotan admin (puluhan PO sehari, harga
   diisi satu per satu), lalu solusinya, lalu tunjukkan caranya sampai tuntas di menu lain bila perlu (Closed PO, Submit ke Produksi, Atur Harga).
+- **Pelajaran A08** (24 Des 2026): nama tombol bisa berubah menurut data ("Buat Pesanan" jadi "Tambahkan ke Pesanan" kalau barangnya sudah ada di Keep):
+  coba alurnya dengan data contoh yang sama persis sebelum suara dibuat. Potret layar yang nanti berubah (Batas keep, lembar Filter, lembar Cancel) disimpan dulu
+  sebagai titipan sebelum langkah pertama yang mengubah data. Nama pelanggan di layar titipan harus sama dengan nama yang diucapkan (menit 7:12: narasi Tika, layar Nisa). Kotak pada label ber-ikon diukur dari labelnya, bukan teksnya, supaya ikonnya tidak terpotong.
+- **Pelajaran A09** (24 Des 2026): (a) kotak yang membungkus beberapa kartu sering memotong tepi kartu atau masuk ke bawah subtitle: sorot satu kartu, atau hanya
+  angka dan baris yang disebut narasinya. (b) Foto atau pesan setinggi layar tidak disorot utuh; sorot nominalnya saja. (c) Waktu klik diatur lewat `<kode>-geser.json`
+  dengan `w` positif, karena angka negatif berarti sebelum kalimatnya mulai. (d) Gulir melewati daftar kartu yang mirip ditandai "kedipan" oleh `cek-hasil.py`: lihat
+  `kedipan.png` dulu sebelum mengubah apa pun. (e) Nama tombol ikut status: "Batalkan Pembayaran" jadi "Batalkan Pelunasan" sesudah lunas; siapkan tagihan yang baru dibayar sebagian.
 - **Episode cara cepat mendemokan semua jalan pintasnya** (pemilik 24 Des 2026, A06: tempel Excel, filter, dan tarik ke bawah diminta menyusul satu per
   satu): fitur yang dijanjikan "seperti Excel" didemokan tiap caranya dengan data yang sama, masing-masing langkah sendiri, lalu ditutup kapan memakai yang
   mana. Coba tiap cara di toko contoh dulu, termasuk yang gagal (nama tidak cocok). Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
