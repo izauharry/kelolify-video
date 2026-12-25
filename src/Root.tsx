@@ -3,6 +3,7 @@ import { FPS, FPS_TUTORIAL, LEBAR, TINGGI, UKURAN_VIDEO } from "./brand";
 import { DURASI_OUTRO, OutroMandiri } from "./komponen";
 import { CekTransfer, DURASI_CEK_TRANSFER } from "./video/CekTransfer";
 import { DURASI_REKAP_PO, RekapPoDariChat } from "./video/RekapPoDariChat";
+import { DURASI_SALAH_KIRIM, SalahKirimWarna } from "./video/SalahKirimWarna";
 import { BarangDatangPunyaSiapa, DURASI_BARANG_DATANG } from "./video/BarangDatangPunyaSiapa";
 import { BarangkuSampaiMana, DURASI_BARANGKU } from "./video/BarangkuSampaiMana";
 import { DURASI_TAGIH_DP, TagihDpSekaligus } from "./video/TagihDpSekaligus";
@@ -72,6 +73,14 @@ export const RemotionRoot: React.FC = () => (
       id="BarangDatangPunyaSiapa"
       component={BarangDatangPunyaSiapa}
       durationInFrames={DURASI_BARANG_DATANG}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="SalahKirimWarna"
+      component={SalahKirimWarna}
+      durationInFrames={DURASI_SALAH_KIRIM}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}

@@ -149,7 +149,7 @@ const LayarReady: React.FC<{ t: number }> = ({ t }) => {
           <div style={{ ...gayaSemiPadat, fontSize: 42, color: tintaPudar(0.7), margin: "30px 0 14px" }}>Jumlah yang datang</div>
           <div style={{ ...gayaJudul, fontSize: 120, lineHeight: 1, height: 170, display: "flex", alignItems: "center", justifyContent: "center", fontVariantNumeric: "tabular-nums", border: `6px solid ${jumlah ? warna.navy : warna.mailerTua}`, borderRadius: 14 }}>{jumlah}</div>
         </div>
-        <TombolHP tinggi={128} aktif={jumlah > 0} style={{ marginTop: 32, fontSize: 54, transform: `scale(${tekan(KLIK.ready)})` }}>Tandai Ready</TombolHP>
+        <TombolHP tinggi={128} aktif={jumlah > 0} style={{ marginTop: 32, fontSize: 54, transform: `scale(${tekan(KLIK.ready)})` }}>Tandai Ready ({jumlah})</TombolHP>
       </div>
       {daftar > 0 ? (
         <div style={{ position: "absolute", left: 26, right: 26, top: 126, opacity: daftar, transform: `translateY(${(1 - daftar) * 70}px)` }}>

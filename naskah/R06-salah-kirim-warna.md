@@ -1,8 +1,8 @@
 # R06 · Salah kirim warna
 
-- **Status:** naskah disetujui pemilik 25 Des 2026; suara dibuat, menunggu ACC
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara di-ACC 25 Des 19.06 WIB; pratinjau animasi menunggu ACC
 - **Seri:** Sehari Jadi Admin PO, episode 6 (konten Reels dan TikTok, maksimal 1 menit)
-- **Komposisi:** `SalahKirimWarna` (belum dibuat)
+- **Komposisi:** `SalahKirimWarna`
 - **Durasi:** perkiraan 50 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
