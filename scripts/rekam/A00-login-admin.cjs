@@ -42,7 +42,7 @@ const saf = kata(22, 'iPhone', 'start');
 const e = {
   kolom: k.kolom, ketikA: Math.max(k.kolom + 0.45, kata(5, 'ketik', 'start')), garis: kata(7, 'miring'), kataAdmin: kata(7, 'admin', 'start'), halA: k.enter + 0.4,
   tokoMulai: K[10].m - 0.1, tokoSelesai: K[11].m - 0.25, popup: kata(12, 'muncul', 'start'), tutupPopup: k.pasang + 0.2,
-  dlg1: k.pasang + 0.12, tutupDlg1: k.instal1 + 0.12, menuA: k.titikA + 0.1, ganti: K[20].m, dlg2: k.menuTambah + 0.12, tutupDlg2: k.instal2 + 0.12,
+  dlg1: k.pasang + 0.12, tutupDlg1: k.instal1 + 0.53, menuA: k.titikA + 0.1, ganti: K[20].m, dlg2: k.menuTambah + 0.12, tutupDlg2: k.instal2 + 0.53,
   ketikB: saf + 0.4, halB: Math.max(kata(22, 'Safari') - 0.1, saf + 1.7), menuB: k.titikB + 0.1, bagi1: k.bagiB + 0.1, tutupBagi1: K[24].m - 0.1, bagi2: k.bagiL + 0.1,
   gulirBagi: K[25].m + 0.15, tutupBagi2: k.tlu + 0.25, tmb: k.tlu + 0.15, tutupTmb: k.tambah + 0.15,
   splA: k.bukaA + 0.75, ketikNo: k.no + 0.12, ketikSandi: k.sandi + 0.12, masuk: k.masuk + 0.35, gulirA: K[37].m + 0.4,
