@@ -401,7 +401,7 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
     const oy = atas + bezel + bilah;
     for (const t of rek.ketukan) {
       const s = zoomKetukan.get(t) ?? t.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(t.w, 1)));
-      const py = oy + (t.y + t.h / 2) * sk;
+      const py = oy + (t.fokusY ?? t.y + t.h / 2) * sk;
       let ty = (1 - s) * py + (pusatY - py);
       const [a0, a1] = [atas, atas + tinggiHP];
       const [mn, mx] = s * (a1 - a0) <= H ? [-s * a0, H - s * a1] : [H - s * a1, -s * a0];

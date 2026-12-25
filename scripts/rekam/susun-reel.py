@@ -208,6 +208,7 @@ def kerjakan(arg):
             r['sorot'] = True; r['lama'] = round(x['akhir'] - t, 3)
             sejak = max(sejak or 0, t - .25)
             if habis and habis < x['akhir'] + .4: r['tampilSampai'] = round(habis - .02, 3)
+        if 'fokusY' in x: r['fokusY'] = x['fokusY']  # kamera berpusat di sini, bukan di tengah kotak
         if sejak and sejak > t - (1 if x['jenis'] == 'sorot' else .9): r['tampilSejak'] = round(sejak + .02, 3)
         if x['jenis'] in ('klik', 'seret') and ket and ket[-1][0].get('sorot'): r['dahulu'] = round(min(.9, max(.45, t - ket[-1][1]['akhir'] - .02)), 3)
         ket.append((r, x))
