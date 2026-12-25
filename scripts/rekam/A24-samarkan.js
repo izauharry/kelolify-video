@@ -41,11 +41,11 @@
     document.body.appendChild(d); const t = d.getBoundingClientRect().height; d.style.cssText = `left:${b.left}px;min-width:${b.width}px;top:${b.bottom + t + 4 > innerHeight ? b.top - t - 2 : b.bottom + 2}px`;
   };
   /** Label barang yang sedang di-scan (ilustrasi). */
-  window.__label = (nama, varian, sku) => {
+  window.__label = (nama, varian, sku, polos) => {
     document.getElementById('label')?.remove(); if (!nama) return;
     const d = document.createElement('div'); d.id = 'label'; let x = 0, g = '', a = 7;
     while (x < 250) { a = (a * 73 + 41) % 101; const w = 1.6 + (a % 3) * 1.5; g += `<rect x="${x}" width="${w}" height="54"/>`; x += w + 1.8 + (a % 4) * 1.1; }
-    d.innerHTML = `<span></span><small></small><svg width="256" height="54" viewBox="0 0 256 54" fill="#222126">${g}</svg><small></small><i></i>`;
+    d.innerHTML = `<span></span><small></small><svg width="256" height="54" viewBox="0 0 256 54" fill="#222126">${g}</svg><small></small>${polos ? '' : '<i></i>'}`;
     d.querySelector('span').textContent = nama; const s = d.querySelectorAll('small'); s[0].textContent = varian; s[1].textContent = sku; document.body.appendChild(d);
   };
   const pasang = () => { gaya(); sapu(); new MutationObserver(sapu).observe(document.body, { childList: true, subtree: true, characterData: true }); };
