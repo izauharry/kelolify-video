@@ -50,6 +50,8 @@ lewat percakapan/berkas project.
   atau render; laporkan hasil tiap butir §7b ke pemilik. Revisi baru pemilik masuk §7b + cek-sop.mjs saat itu juga.
   **Serial tutorial admin** (pemilik 24 Des 2026): id `A01-…`, `"seri": "admin"`, sapaan **Anda**, layar HP 9:16, durasi boleh di atas
   5 menit, hasil di `out/tutorial-admin/`; bedanya di skill `buat-episode` §9. Episode laptop (A06) dua versi: mendatar 16:9 dan tegak.
+  **Serial konten Reels/TikTok** (pemilik 25 Des 2026): id `R01-…`, **maksimal 60 detik** termasuk outro, bernarasi Laras, hasil di
+  `out/konten-reels/<id>/`; aturannya di skill `kelolify-video` bagian "Serial konten Reels dan TikTok".
   Penutup tutorial **sengaja memperlihatkan Kelolify** (putusan pemilik 17 Des 2026: pembeli toko penyewa perlu
   kenal Kelolify); tidak ada versi bermerek penyewa.
 - **Hook di 3 detik pertama**, ≤ 6 kata, berupa masalah yang dikenali pemilik toko dari mejanya sendiri

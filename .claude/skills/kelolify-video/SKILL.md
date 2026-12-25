@@ -44,6 +44,20 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
   "Chat WA untuk demo gratis", `kelolify.com`, sonic logo. Outro tidak memuat teks per video.
 - Sapaan **Anda**. Naskah dulu (`naskah/`), tunggu persetujuan pemilik sebelum merangkai.
 
+## Serial konten Reels dan TikTok (pemilik 25 Des 2026)
+"Sehari Jadi Admin PO": tokoh Sari, satu episode satu kerepotan admin PO, untuk pemilik dan admin toko (sapaan **Anda**).
+- **Maksimal 60 detik** termasuk outro (`<SisipOutro>`), target 45–58. 1080 × 1920, 30 fps, bernarasi Laras.
+- Id `R01-<slug>`, naskah `naskah/R01-<slug>.md`. Hasil di `out/konten-reels/<id>/` pada AlbizaynPC
+  (`D:\kelolify-video\out\konten-reels`): video, sampul, caption. Jangan render di komputer GUDANG.
+- Urutan: naskah disetujui, suara di-ACC, pratinjau ringan, lalu render penuh. Naskah memuat fakta yang dicek ke repo Kelolify.
+- Susunan: hook (0–3 dtk) → kerepotan Sari → balik arah → caranya di Kelolify → hasil → ajakan → outro.
+- **Bahasa gerak "meja kerja kertas":** satu panggung (meja Sari dari atas), benda kertas dari `src/komponen/analogi/`.
+  Masalah: gerak cepat dan menumpuk. Solusi: gerak tenang dan rapi. Benda masuk melambat ke tempatnya, status memakai
+  stempel, benda dari satu adegan jadi awal adegan berikutnya. **Satu kejutan besar per episode**; transisi hanya potong
+  atau geser (`@remotion/transitions`).
+- Skill: `viral-hooks` (hook), `explainer-video` (susunan), `motion-art-direction` dan `animation-principles` (gerak).
+- Bahan ide: konsep foto lama pemilik, ambil konteksnya saja. Cek ulang klaimnya ke repo Kelolify.
+
 ## Serial tutorial pembeli (±2 menit per episode)
 Dibagikan penyewa ke pembelinya: sapaan **kamu**, satu episode satu situasi pembeli, nama tombol persis
 seperti di layar. Jenis komponen setara referensi (ChicSpace), tampilan tetap gaya Kelolify, bukan tiruan.
