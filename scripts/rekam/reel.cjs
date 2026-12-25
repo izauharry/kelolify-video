@@ -87,7 +87,7 @@ async function alat(page, akar) {
       b.addEventListener('click', cegat, true);
     }, [t, teks, new URL(B).host]),
     /** Buka alamat admin tanpa kamera. */
-    buka: async (u) => { if (DILARANG.test(u)) throw new Error(`rute dilarang: ${u}`); await page.goto(B + u, { waitUntil: 'domcontentloaded', timeout: 60000 }); await tenang(); },
+    buka: async (u) => { if (DILARANG.test(u)) throw new Error(`rute dilarang: ${u}`); await page.goto(B + u, { waitUntil: 'domcontentloaded', timeout: 60000 }); await tenang(); if (/not a robot|bukan robot/i.test(await page.evaluate(() => document.body.innerText))) throw new Error('CAPTCHA pelindung situs: berhenti, tunggu, lalu lanjut dengan SATU peramban'); },
     /** Ketuk tanpa kamera (menyiapkan data). */
     ketuk: async (d) => { const h = await el(d); await h.scrollIntoViewIfNeeded(); await tekan(h); await tenang(); },
     /** Mulai segmen baru (potret lama segmen itu diganti nama) atau lanjutkan yang sudah ada. */
@@ -174,7 +174,7 @@ async function alat(page, akar) {
   for (const n of langkah) {
     const m = Date.now(); console.log(`== ${n}`);
     try { await L[n](R); console.log(`== ${n} selesai ${((Date.now() - m) / 1000).toFixed(0)} dtk`); }
-    catch (e) { console.log(`GAGAL ${n}: ${e.message.slice(0, 500)}`); await page.screenshot({ path: path.join(akar, 'gagal.png') }).catch(() => {}); process.exit(1); }
+    catch (e) { console.log(`GAGAL ${n}: ${e.message.slice(0, 500)}`); await page.screenshot({ path: path.join(akar, `gagal${PORT}.png`) }).catch(() => {}); process.exit(1); }
   }
   process.exit(0);
 })().catch((e) => { console.error(e); process.exit(1); });
