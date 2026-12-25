@@ -450,7 +450,7 @@ const s = {
     await R.el(TAB, 20000); await R.ketuk(TAB); await R.ketuk(SISKA); await R.el(GRUP); await R.jeda(600); await R.ketuk(GRUP); await R.jeda(700); const IZ = { css: 'label, div.rounded-xl, div.rounded-lg, button', t: /^Pembelian stok\s*Catat/i, n: -1 }; await (await R.el(IZ)).evaluate((e) => e.scrollIntoView({ block: 'center' })); await R.jeda(500); await R.segmen('18');
     await R.sorot(IZ, { k: 133, w: 'izin', w2: -0.05, nama: 'izin Pembelian stok', tepi: 0 });
     await R.buka('/admin/settings/admin-management'); await R.el(TAB, 20000); await R.jeda(1500); await R.page.evaluate(() => scrollTo(0, 0)); await R.diam({ k: 134, w: 0.05, label: 'Manajemen Admin' });
-    await R.klik(TAB, { k: 134, w: 'Perizinan', nama: 'Perizinan Admin', muat: async () => { await R.el(SISKA); await R.page.evaluate(() => [...document.querySelectorAll('main button, main a')].filter((e) => /UJI /.test(e.innerText)).forEach((e) => { e.style.display = 'none'; })); await R.jeda(500); } });
+    await R.klik(TAB, { k: 134, w: 'Perizinan', nama: 'Perizinan Admin', muat: async () => { await R.el(SISKA); await R.page.evaluate(() => [...document.querySelectorAll('body *')].filter((e) => /^UR\s*UJI /.test(e.innerText || '')).forEach((e) => { e.style.display = 'none'; })); await R.jeda(500); } });
     await form(R, 5); await keY(R, item('Mocca'), 330); await R.diam({ k: 135, w: 0.05, label: 'form pembelian' });
     await R.sorot([item('Mocca'), item('Navy')], { k: 135, w: 'Hitung', w2: 'dulu,', nama: 'hitung barangnya', tepi: 0 });
     await R.sorot(SIMPAN, { k: 135, w: 'simpan', w2: -0.05, nama: 'baru simpan', tepi: 2 });
