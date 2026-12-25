@@ -1,9 +1,9 @@
 # R02 · Nagih DP satu-satu
 
-- **Status:** naskah disetujui pemilik 25 Des 2026; suara disetujui pemilik 25 Des 2026 14.04 WIB; animasi menunggu gaya R01 disetujui
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara disetujui pemilik 25 Des 2026 14.04 WIB; pratinjau 1 menunggu penilaian pemilik
 - **Seri:** Sehari Jadi Admin PO, episode 2 (konten Reels dan TikTok, maksimal 1 menit)
-- **Komposisi:** `TagihDpSatuSatu` (belum dibuat)
-- **Durasi:** perkiraan 53 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Komposisi:** `TagihDpSekaligus` (`src/video/TagihDpSekaligus.tsx`)
+- **Durasi:** 51,5 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis

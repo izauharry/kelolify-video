@@ -7,9 +7,9 @@
  * semua chat tersedot ke HP (adegan 4).
  */
 import { memo } from "react";
-import { AbsoluteFill, Audio, Easing, interpolate, random, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Easing, interpolate, random, staticFile, useCurrentFrame } from "remotion";
 import { detik, FPS, gayaBadan, gayaJudul, gayaSemiPadat, tintaPudar, warna } from "../brand";
-import { durasiDenganOutro, IkonChat, Kertas, Latar, LayarHP, SisipOutro, TeksHook } from "../komponen";
+import { durasiDenganOutro, IkonChat, Kertas, Latar, LayarHP, SisipOutro } from "../komponen";
 import {
   Benda,
   Cap,
@@ -30,34 +30,13 @@ import {
   UKURAN_SARI,
   type WarnaKain,
 } from "../komponen/analogi";
+import { BarisAjakan, cepat, DaftarEfek, type EfekSuara, Judul, JudulKecil, KepalaToko, Meja, Pilihan } from "./reels/bersama";
 
 /** Awal tiap adegan (detik), dari jeda di `R01-rekap-po-dari-chat-narasi-laras.mp3` (43,99 dtk). */
 const A = { hook: 0, masalah: 2, puncak: 10.3, balik: 15.1, cara: 21.7, bukti: 29, hasil: 34.3, ajakan: 39.9, akhir: 44.4 } as const;
 const DURASI_ISI = detik(A.akhir);
 export const DURASI_REKAP_PO = durasiDenganOutro(DURASI_ISI);
 
-const MEJA_Y = 1120;
-const cepat = Easing.in(Easing.cubic);
-const lembut = Easing.out(Easing.cubic);
-
-// ───────────────────────── Judul adegan ─────────────────────────
-
-const Judul: React.FC<{ t: number; dari: number; sampai: number; baris: string[]; stabilo?: string; ukuran?: number }> = ({
-  t,
-  dari,
-  sampai,
-  baris,
-  stabilo,
-  ukuran = 92,
-}) => {
-  if (t < dari - 0.4 || t > sampai) return null;
-  const keluar = maju01(t, sampai - 0.18, 0.18, cepat);
-  return (
-    <div style={{ position: "absolute", left: 60, width: 900, top: 236, opacity: 1 - keluar, transform: `translateY(${-24 * keluar}px)` }}>
-      <TeksHook gelap rata="center" baris={baris} stabilo={stabilo} ukuran={ukuran} mulai={Math.round(dari * FPS)} jeda={2} />
-    </div>
-  );
-};
 
 // ───────────────────────── Tumpukan chat ─────────────────────────
 
@@ -364,37 +343,6 @@ const ChatGanti: React.FC<{ t: number }> = ({ t }) => {
 
 // ───────────────────────── Layar HP ─────────────────────────
 
-const Pilihan: React.FC<{ dipilih: number; warnaTitik?: string; children: React.ReactNode; w: number }> = ({ dipilih, warnaTitik, children, w }) => (
-  <div
-    style={{
-      ...gayaSemiPadat,
-      width: w,
-      height: 82,
-      boxSizing: "border-box",
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "center",
-      gap: 16,
-      fontSize: 38,
-      color: dipilih > 0.5 ? warna.kertas : warna.tinta,
-      backgroundColor: dipilih > 0.5 ? warna.navy : warna.kertas,
-      border: `3px solid ${dipilih > 0.5 ? warna.navy : warna.mailerTua}`,
-      borderRadius: 12,
-    }}
-  >
-    {warnaTitik ? <span style={{ width: 36, height: 36, borderRadius: 18, backgroundColor: warnaTitik, border: `3px solid ${warna.kertas}` }} /> : null}
-    {children}
-  </div>
-);
-
-const JudulKecil: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <div style={{ ...gayaSemiPadat, fontSize: 34, color: tintaPudar(0.65), margin: "26px 0 14px" }}>{children}</div>
-);
-
-const KepalaToko: React.FC<{ judul: string }> = ({ judul }) => (
-  <div style={{ ...gayaJudul, height: 98, display: "flex", alignItems: "center", padding: "0 34px", fontSize: 46, color: warna.kertas, backgroundColor: warna.navy }}>{judul}</div>
-);
-
 const KLIK = { warna: 19.05, ukuran: 19.98, tambah: [20.5, 20.82, 21.14], ganti: 31.35, simpan: 32.05 } as const;
 
 /** Toko online Sari (fiktif): pelanggan memilih warna, ukuran, dan jumlah. */
@@ -692,14 +640,6 @@ const Dengkur: React.FC<{ t: number }> = ({ t }) =>
 
 // ───────────────────────── Panggung ─────────────────────────
 
-const Meja = memo(() => (
-  <div style={{ position: "absolute", left: -400, right: -400, top: MEJA_Y, height: 1400, backgroundColor: "#120E4A" }}>
-    <div style={{ height: 12, backgroundColor: warna.navyTerang }} />
-    <div style={{ height: 36, backgroundColor: "#1D1870" }} />
-  </div>
-));
-Meja.displayName = "Meja";
-
 const Panggung: React.FC<{ t: number }> = ({ t }) => {
   // kamera: maju pelan selama masalah, tersentak saat chat mendarat, menjauh di ajakan
   const dekat = interpolate(t, [2.5, 11.9], [1, 1.045], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) - 0.045 * maju01(t, 15.1, 0.6);
@@ -767,13 +707,7 @@ const Panggung: React.FC<{ t: number }> = ({ t }) => {
 
 // ───────────────────────── Suara ─────────────────────────
 
-const Efek: React.FC<{ berkas: string; pada: number; volume: number; laju?: number }> = ({ berkas, pada, volume, laju = 1 }) => (
-  <Sequence from={detik(pada)} durationInFrames={detik(1.6)} layout="none">
-    <Audio src={staticFile(`sfx/${berkas}.wav`)} volume={volume} playbackRate={laju} />
-  </Sequence>
-);
-
-const EFEK: [berkas: string, pada: number, volume: number, laju?: number][] = [
+const EFEK: EfekSuara[] = [
   // hook: pop chat makin rapat
   ...[0.05, 0.34, 0.6, 0.83, 1.03, 1.2, 1.35, 1.48, 1.6, 1.7, 1.8].map((p, i) => ["langkah", p, 0.16, 0.9 + i * 0.05] as [string, number, number, number]),
   ["kertas", 2.1, 0.35],
@@ -801,8 +735,7 @@ const EFEK: [berkas: string, pada: number, volume: number, laju?: number][] = [
 
 export const RekapPoDariChat: React.FC = () => {
   const t = useCurrentFrame() / FPS;
-  const sub = maju01(t, 41.85, 0.35, lembut);
-  return (
+    return (
     <Latar varian="navy">
       <Panggung t={t} />
       <Judul t={t} dari={-1} sampai={1.98} baris={["Masih rekap PO", "dari chat?"]} stabilo="chat?" ukuran={112} />
@@ -816,11 +749,9 @@ export const RekapPoDariChat: React.FC = () => {
       <Judul t={t} dari={34.65} sampai={37.2} baris={["PO ditutup,", "rekapnya sudah ada"]} ukuran={84} />
       <Judul t={t} dari={37.4} sampai={39.85} baris={["Jam 22.00,", "Sari sudah tidur"]} stabilo="tidur" />
       <Judul t={t} dari={40.2} sampai={A.akhir + 1} baris={["Mau rekap PO", "seperti ini?"]} stabilo="ini?" ukuran={108} />
-      <div style={{ ...gayaSemiPadat, position: "absolute", left: 60, width: 900, top: 500, textAlign: "center", fontSize: 58, color: warna.kertas, opacity: sub, transform: `translateY(${(1 - sub) * 24}px)` }}>Chat kami, demonya gratis.</div>
+      <BarisAjakan t={t} pada={41.85} />
       <Audio src={staticFile("suara/konten/R01-rekap-po-dari-chat-narasi-laras.mp3")} />
-      {EFEK.map(([berkas, pada, volume, laju], i) => (
-        <Efek key={i} berkas={berkas} pada={pada} volume={volume} laju={laju} />
-      ))}
+      <DaftarEfek daftar={EFEK} />
       <SisipOutro setelah={DURASI_ISI} />
     </Latar>
   );

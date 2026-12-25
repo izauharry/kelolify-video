@@ -127,3 +127,67 @@ export const LampuMeja: React.FC<{ nyala: number }> = ({ nyala }) => (
     <path d="M108 40 L152 112 L112 112 L90 34 Z" fill={warna.mailerTua} />
   </svg>
 );
+
+/** Kalkulator berpencetak struk, 460 × 230. `tekan` = tombol yang sedang ditekan (0–9), `layar` = isi layarnya. */
+export const UKURAN_KALKULATOR = { w: 460, h: 230 } as const;
+export const Kalkulator: React.FC<{ layar: string; tekan?: number }> = ({ layar, tekan = -1 }) => (
+  <svg width="460" height="230" viewBox="0 0 460 230" style={{ display: "block", overflow: "visible" }} aria-hidden>
+    <ellipse cx="230" cy="226" rx="236" ry="12" fill="rgba(8,6,40,0.45)" />
+    <rect x="0" y="0" width="460" height="226" rx="22" fill={warna.mailerTua} />
+    <rect x="0" y="0" width="460" height="212" rx="22" fill={warna.mailer} />
+    <rect x="22" y="20" width="416" height="70" rx="10" fill={warna.tinta} />
+    <text x="420" y="70" textAnchor="end" fontFamily="Inter" fontWeight="700" fontSize="46" fill={warna.stabilo}>
+      {layar}
+    </text>
+    {Array.from({ length: 10 }, (_, i) => {
+      const x = 24 + (i % 5) * 84;
+      const y = 104 + Math.floor(i / 5) * 48 + (i === tekan ? 4 : 0);
+      return (
+        <g key={i}>
+          <rect x={x} y={104 + Math.floor(i / 5) * 48 + 5} width="74" height="38" rx="8" fill={warna.mailerTua} />
+          <rect x={x} y={y} width="74" height="38" rx="8" fill={i === 9 ? warna.stabilo : i % 5 === 4 ? warna.navyTerang : warna.kertas} />
+        </g>
+      );
+    })}
+    <rect x="30" y="202" width="400" height="14" rx="7" fill={warna.tinta} />
+  </svg>
+);
+
+/** Kalkulator yang istirahat: tertutup kain, 460 × 230. */
+export const KalkulatorTertutup: React.FC = memo(() => (
+  <svg width="460" height="230" viewBox="0 0 460 230" style={{ display: "block", overflow: "visible" }} aria-hidden>
+    <ellipse cx="230" cy="226" rx="246" ry="12" fill="rgba(8,6,40,0.45)" />
+    <path d="M22 26 Q30 2 62 2 L398 2 Q430 2 438 26 L474 226 Q452 210 430 226 Q404 210 376 226 Q346 210 318 226 Q288 210 258 226 Q228 210 200 226 Q170 210 142 226 Q112 210 86 226 Q60 210 34 226 Q8 212 -14 226 Z" fill={kain.sage.utama} />
+    <path d="M22 26 Q230 44 438 26 M96 34 L70 214 M364 34 L392 214 M230 38 L230 208" stroke={kain.sage.gelap} strokeWidth="4" fill="none" opacity="0.7" />
+  </svg>
+));
+KalkulatorTertutup.displayName = "KalkulatorTertutup";
+
+/** Cangkir teh hangat, 190 × 220 termasuk uapnya. `t` = detik, untuk uap yang bergerak pelan. */
+export const CangkirTeh: React.FC<{ t: number }> = ({ t }) => (
+  <svg width="190" height="220" viewBox="0 0 190 220" style={{ display: "block", overflow: "visible" }} aria-hidden>
+    {[56, 88].map((x, i) => {
+      const g = Math.sin(t * 1.8 + i * 1.6) * 9;
+      return <path key={x} d={`M${x} 82 q${g} -16 0 -32 q${-g} -16 0 -32`} stroke={warna.kertas} strokeWidth="6" strokeLinecap="round" fill="none" opacity={0.45 + 0.15 * Math.sin(t * 1.4 + i)} />;
+    })}
+    <ellipse cx="74" cy="210" rx="86" ry="11" fill={warna.mailerTua} />
+    <path d="M124 124 Q166 118 160 152 Q154 180 116 178" stroke={warna.kertas} strokeWidth="13" fill="none" />
+    <path d="M16 104 L132 104 Q132 206 88 206 L60 206 Q16 206 16 104 Z" fill={warna.kertas} />
+    <path d="M100 104 L132 104 Q132 206 88 206 L78 206 Q104 190 100 104 Z" fill={warna.mailer} />
+    <ellipse cx="74" cy="104" rx="58" ry="11" fill="#9A5B2A" stroke={warna.kertas} strokeWidth="5" />
+  </svg>
+);
+
+/** Gunting mendatar menghadap kiri, 320 × 200, poros di (130, 100). `buka` 0..1. */
+export const Gunting: React.FC<{ buka: number }> = ({ buka }) => (
+  <svg width="320" height="200" viewBox="0 0 320 200" style={{ display: "block", overflow: "visible" }} aria-hidden>
+    {[1, -1].map((a) => (
+      <g key={a} transform={`rotate(${a * buka * 24} 130 100)`}>
+        <path d={`M-20 100 L130 ${100 - a * 15} L170 ${100 + a * 6} L160 ${100 + a * 14} L126 ${100 + a * 7} Z`} fill={a > 0 ? bahan.logam : warna.mailer} stroke={bahan.logamGelap} strokeWidth="3" strokeLinejoin="round" />
+        <path d={`M150 ${100 + a * 6} L206 ${100 + a * 34}`} stroke={warna.stabilo} strokeWidth="24" strokeLinecap="round" />
+        <ellipse cx="246" cy={100 + a * 50} rx="46" ry="30" fill="none" stroke={warna.stabilo} strokeWidth="20" transform={`rotate(${a * 18} 246 ${100 + a * 50})`} />
+      </g>
+    ))}
+    <circle cx="130" cy="100" r="9" fill={warna.tinta} />
+  </svg>
+);
