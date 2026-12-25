@@ -91,7 +91,7 @@ for (const f of new Set(fs.readFileSync(path.join(__dirname, 'A00-mockup.js'), '
   const br = await chromium.launch();
   const J = { e, adegan, ketukan, kotakIkon: {} };
   const buka = async () => {
-    const p = await (await br.newContext({ timezoneId: 'Asia/Jakarta', viewport: { width: 390, height: 844 }, deviceScaleFactor: 3 })).newPage();
+    const p = await (await br.newContext({ timezoneId: "Asia/Jakarta", viewport: { width: 390, height: 844 }, deviceScaleFactor: 3 })).newPage();
     p.on('pageerror', (x) => { console.error('GALAT halaman:', x.message); process.exitCode = 1; });
     await p.route('**/06-mockup.js', (r) => r.fulfill({ path: path.join(__dirname, 'A00-mockup.js'), contentType: 'text/javascript' }));
     await p.goto('file://' + path.join(__dirname, '06-mockup.html'));
