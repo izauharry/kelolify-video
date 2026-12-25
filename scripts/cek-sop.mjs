@@ -178,7 +178,9 @@ for (const { k, akhir } of urut) {
   const lama = akhir - k.mulai;
   const ucap = k.mulai + 0.1 + ((lama - 0.35) * (k.teks.indexOf(k.sorot) + k.sorot.length)) / k.teks.length;
   const klik = rek.ketukan.find((t) => !t.sorot && t.t >= k.mulai - 0.2 && t.t <= akhir + 1.5 && t.label.toLowerCase().includes(k.sorot.toLowerCase()));
-  if (klik && klik.t - ucap > 1.0)
+  // Namanya sudah disorot tepat saat disebut dan kliknya baru diminta di kalimat berikutnya ("Tombol, untuk …" lalu "Klik Tombol"): bukan terlambat.
+  const disorot = rek.ketukan.some((t) => t.sorot && t.t >= k.mulai - 0.2 && t.t - ucap <= 1.0 && t.t <= akhir && t.label.toLowerCase().includes(k.sorot.toLowerCase()));
+  if (klik && klik.t - ucap > 1.0 && !(disorot && klik.t > akhir))
     GAGAL(`${komp(klik.t)} dtk "${klik.label}": klik ${(klik.t - ucap).toFixed(1)} dtk sesudah namanya disebut (maks 1,0): majukan dengan geser-klik.mjs`);
 }
 
@@ -274,8 +276,9 @@ const zoomKetukan = new Map();
       // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
       // "Dikonfirmasi  Ditolak  Gagal" = deretan saringan di tab Pembeli umum, (A09), bukan pesan error.
       // Keterangan tetap di form promo, voucher ongkir, bundling, dan kolom cari Diskon Grosir (A13), bukan pesan error.
+      // "pratinjau tidak memuat katalog", isi panduan kode akses Meta, dan status Gagal yang diterangkan narasi (A28), bukan pesan error.
       const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
-          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari/gi, "").match(POLA);
+          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|memuat\s+katalog\.|memuat halaman dan akun instagram|portofolio bisnis yang\s+memuat|kini memuat ketiga aset|kalau gagal|gagal\s+foto produk ini tidak bisa/gi, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }
