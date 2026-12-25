@@ -1,8 +1,8 @@
 # A23 · Catat biaya, baca laba toko (serial tutorial admin)
 
-- **Status:** naskah versi 1, menunggu persetujuan pemilik (25 Des 2026). Suara dan rekaman belum dibuat.
+- **Status:** naskah versi 1 disetujui pemilik 25 Des 2026 07.25 WIB. Suara Laras sedang dibuat.
 - **Data:** `naskah/tutorial/A23-laporan-dan-biaya.json` (22 langkah, 181 kalimat, ±12 menit). SOP: skill `buat-episode` §7b dan §9.
-- **Topik:** Laporan dan Biaya Operasional, dari usulan urutan A17–A25 (belum dikonfirmasi pemilik secara terpisah).
+- **Topik:** Laporan dan Biaya Operasional, dari usulan urutan A17–A25.
 - **Cakupan:** Akun › Biaya Operasional (`/admin/biaya` dan semua isinya) dan Akun › Laporan (`/admin/laporan`), dengan Laporan Laba Rugi sebagai inti.
 - **Batas isi:** Catat Biaya Tunai dan mutasi rekening di A18, Laporan Stok Opname di A19, Laporan Penjualan Marketplace di A20.
 
