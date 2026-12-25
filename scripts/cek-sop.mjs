@@ -138,6 +138,9 @@ if (id >= "13") {
   const ukur = "import sys,json;from PIL import ImageFont;f=ImageFont.truetype('public/font/PlusJakartaSans-variable.ttf',100);f.set_variation_by_axes([800]);print(json.dumps([f.getlength(x)/100 for x in json.loads(sys.argv[1])]))";
   let lebar = null;
   try { lebar = JSON.parse(execFileSync(process.platform === "win32" ? "python" : "python3", ["-c", ukur, JSON.stringify(nas.langkah.map((l) => l.judul))], { stdio: ["ignore", "pipe", "ignore"] }).toString()); } catch { /* ditaksir */ }
+  // A20 (25 Des 2026): sorotan 22 huruf tidak bisa membungkus, jadi judulnya terpotong di tepi kanan.
+  if ((nas.sorotJudul ?? "").length > 18) GAGAL(`sorotJudul "${nas.sorotJudul}" ${nas.sorotJudul.length} huruf (maks 18): terpotong di tepi kanan kartu judul dan sampul`);
+  if (nas.sorotJudul && !nas.judul.includes(nas.sorotJudul)) GAGAL(`sorotJudul "${nas.sorotJudul}" tidak ada di judul`);
   nas.langkah.forEach((l, i) => { if (lebar ? lebar[i] > 17.6 : taksir(l.judul) > 28 || l.judul.length > 34) GAGAL(`Judul langkah ${l.nomor} "${l.judul}": terlalu lebar${lebar ? ` (${lebar[i].toFixed(1)} em, maks 17,6)` : ""}, terpotong jadi "…" di bar langkah`); });
 }
 
@@ -178,7 +181,9 @@ for (const { k, akhir } of urut) {
   const lama = akhir - k.mulai;
   const ucap = k.mulai + 0.1 + ((lama - 0.35) * (k.teks.indexOf(k.sorot) + k.sorot.length)) / k.teks.length;
   const klik = rek.ketukan.find((t) => !t.sorot && t.t >= k.mulai - 0.2 && t.t <= akhir + 1.5 && t.label.toLowerCase().includes(k.sorot.toLowerCase()));
-  if (klik && klik.t - ucap > 1.0)
+  // Namanya sudah disorot tepat saat disebut dan kliknya baru diminta di kalimat berikutnya ("Tombol, untuk …" lalu "Klik Tombol"): bukan terlambat.
+  const disorot = rek.ketukan.some((t) => t.sorot && t.t >= k.mulai - 0.2 && t.t - ucap <= 1.0 && t.t <= akhir && t.label.toLowerCase().includes(k.sorot.toLowerCase()));
+  if (klik && klik.t - ucap > 1.0 && !(disorot && klik.t > akhir))
     GAGAL(`${komp(klik.t)} dtk "${klik.label}": klik ${(klik.t - ucap).toFixed(1)} dtk sesudah namanya disebut (maks 1,0): majukan dengan geser-klik.mjs`);
 }
 
@@ -196,7 +201,9 @@ const zoomKetukan = new Map();
     const zb = (k) => k.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(k.w, 1)));
     const titik = [...rek.ketukan].sort((a, b) => a.t - b.t);
     // Episode bergantian (A03): tiap bagian layar punya kameranya sendiri, jadi kelompoknya putus di antara dua potongan.
-    const bagianLayar = (t) => (rek.potongan ?? []).findIndex((p) => t >= p.mulai && t < p.selesai);
+    // Potongan yang bersambung (episode layar terus, A24) tetap satu bagian: render tidak memutus kameranya di sana.
+    const bagian = (rek.potongan ?? []).reduce((h, p) => { const q = h[h.length - 1]; if (q && Math.abs(p.mulai - q.selesai) < 0.05) q.selesai = p.selesai; else h.push({ ...p }); return h; }, []);
+    const bagianLayar = (t) => bagian.findIndex((p) => t >= p.mulai && t < p.selesai);
     const kel = [];
     for (const p of titik) {
       const g = kel[kel.length - 1], q = g?.[g.length - 1];
@@ -268,14 +275,17 @@ const zoomKetukan = new Map();
     const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b|\bme(ncari|nghitung|meriksa|mproses|nyimpan|nyiapkan|ngirim|mbuat|nerbitkan)( \w+)? ?(\.{2,3}|…)/i;
     for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) {
       // "Gagal (0)" = nama status di papan PreOrder (chip dan tombolnya), bukan pesan error.
-      // "tandai ready, gagal produksi" di keterangan izin admin dan "gagal kirim" di daftar Log Aktivitas (A15) juga nama fitur.
+      // "tandai ready, gagal produksi" di keterangan izin admin dan "gagal kirim" di daftar Log Aktivitas (A15) juga nama fitur; "bila tinjauan gagal" = peringatan TikTok Shop sebelum SKU disamakan (A20).
       // "1 baris tidak ditemukan: Moka / S" = isi pratinjau tempel yang memang diterangkan narasi (A06).
       // "Gagal Produksi", "Batalkan Gagal", dan badge GAGAL di Detail Produksi = fitur barang gagal diproduksi (A07), bukan pesan error.
       // "Brand tidak ditemukan. + Buat brand "…"" = tawaran membuat merek baru di form produk (A04, A05), bukan pesan error.
+      // Halaman 404 toko "Halaman tidak ditemukan. Alamat ini tidak ada, …" = akibat rail dimatikan yang memang diterangkan narasi (A25).
+      // "Error 1" dan "Baris 4 · Error — kolom …" = golongan baris di Hasil pemeriksaan import stok, diterangkan narasi (A19).
       // "Dikonfirmasi  Ditolak  Gagal" = deretan saringan di tab Pembeli umum, (A09), bukan pesan error.
       // Keterangan tetap di form promo, voucher ongkir, bundling, dan kolom cari Diskon Grosir (A13), bukan pesan error.
-      const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
-          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari/gi, "").match(POLA);
+      // "pratinjau tidak memuat katalog", isi panduan kode akses Meta, dan status Gagal yang diterangkan narasi (A28), bukan pesan error.
+      const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(bila|kalau) tinjauan gagal|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/halaman tidak ditemukan(?=\s*alamat ini tidak ada)/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
+          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|memuat\s+katalog\.|memuat halaman dan akun instagram|portofolio bisnis yang\s+memuat|kini memuat ketiga aset|kalau gagal|gagal\s+foto produk ini tidak bisa/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }

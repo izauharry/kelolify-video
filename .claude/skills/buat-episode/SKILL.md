@@ -222,6 +222,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5x. **Label status dijelaskan semua, dan yang bisa diklik ditunjukkan** (pemilik 23 Des 2026, ep12): episode yang mengenalkan satu
    halaman menyebut arti tiap label status di sana (daftar lengkapnya dari kode, bukan hanya yang kebetulan tampil di akun demo),
    dan label yang bisa diklik (mis. nomor Tagihan di Keep) diklik di video. Dicek dengan membaca naskah.
+   Termasuk badge/logo status fitur itu di halaman lain, mis. logo Shopee/TikTok Shop di daftar Produk (pemilik 25 Des 2026, A20).
 5v. **Layar komputer dan nomor asli** (ep11, 23 Des 2026): halaman yang dipakai di komputer (Seller Center) memakai `bingkai: "laptop"` di JSON
    rekaman (`LayarLaptop`). Potret Seller Center disensor di luar repo (`11-tutup-data.py`), yang masuk repo hanya hasil sensornya. Sesudah
    `--gabung`, OCR seluruh rekaman tiap 1 dtk untuk nomor HP (`08…`): hanya nomor contoh yang boleh ada. Mengganti teks di DOM tidak cukup karena
@@ -261,6 +262,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   dan angka contoh di pembuka: harus sama dengan yang diisi di langkah-langkahnya.
    Judul pembuka juga dilihat di potret detik 2: tiap baris di `judul` paling lebar 900 px (±15 huruf), supaya tidak lewat zona aman kanan (A13: "promo dan diskon"
    lewat 38 px dan baru ketahuan sesudah render penuh).
+5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
+  potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
 8a. **Pratinjau juga dirender di PC pemilik** (pemilik 24 Des 2026), bukan di cloud, selama PC-nya tersambung (`list_devices`, folder `D:\kelolify-video`).
    PC mati, tidak tersambung, atau izinnya tidak dijawab: render di cloud supaya pekerjaan tidak menunggu, lalu sebutkan di pesan hasil bahwa dirender di cloud.
@@ -280,6 +283,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    selesai ±27 menit. Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
    **Memori PC tetap bisa habis dengan 4 tab** (A12, 24 Des 2026: kode 0xC000012D, gagal tiga kali karena aplikasi Android/WSA dan Chrome terbuka): cek sisa commit
    Windows sebelum mulai; di bawah ±4 GB pakai `--serentak 2` dan `--cache-video 300` (A15: 12 bingkai/dtk, episode 11 menit selesai 54 menit tanpa gagal). Jalankan ulang perintah yang sama: potongan yang jadi dipakai lagi.
+   **Antrean di PC dipasang terlepas dari sesi** (A19, 25 Des 2026): sesi PC bisa dijeda saat menganggur dan penantian di dalamnya ikut berhenti. Pakai `antre.ps1` di `out/kirim-<id>`
+   yang menunggu mp4 episode sebelumnya, lalu merender dan mengulang sendiri kalau gagal (A19 gagal dua kali karena memori walaupun `--serentak 2`, lolos di ulangan ketiga).
+   **RAM PC 32 GB sejak 25 Des 2026:** `--serentak 4 --cache-video 600` lancar (A23, 16–19 bingkai/dtk). PC mati di tengah render: cek jumlah bingkai tiap potongan, lalu jalankan ulang.
+   **Tanda lolos dibuat sesudah commit terakhir:** kuncinya ikut berubah bila `scripts/rekam/` berubah, jadi jalankan cek-sop pada commit yang dikirim ke PC, baru bungkus asetnya.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
@@ -311,6 +318,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Sorot menunggu gulirnya selesai** (A15, 24 Des 2026): sorot yang waktunya jatuh saat layar masih bergulir dianggap "isinya berganti" oleh `tampil-sampai.py`, jadi
   kotaknya cuma tampil 0,1 dtk. Mulai sorot ±0,12 dtk sesudah gulir berhenti (lihat `tampilSejak` di keluaran `--cek`). Sesudah kotaknya rapi, gambar semua kotak di atas
   rekaman jadi dan lihat satu per satu. Kode internal di layar (mis. "(mig 4330)") dihapus dari potretnya, lalu dilaporkan sebagai temuan aplikasi.
+- **Episode dua bentuk: kotak sorot dilihat di tegak DAN mendatar** (A24, 25 Des 2026): `cek-ketukan.mjs <id>` lalu `cek-ketukan.mjs <id> --mendatar`. Di tegak, baris
+  selebar layar tidak muat dan gambar di bawah tengah tertutup subtitle, padahal cek-sop lolos. Persempit kotaknya ke bagian yang dibahas lewat `-geser.json`.
+  Sorot baru di `"tambah"` memakai `no` pecahan (2.5); nomor yang sama dengan butir lain tercampur isinya. Sorot di atas gambar yang baru berganti mulai ±0,2 dtk sesudahnya.
+- **Transaksi yang sudah dibatalkan atau dibayar tidak bisa direkam ulang**: siapkan cara memotret "sebelum" di berkas langkahnya (`SEBELUM=<nomor struk>` di `A24-langkah.cjs`).
 - `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
@@ -329,6 +340,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Pelajaran A07** (24 Des 2026): di langkah rekam, tunggu isi halaman sesudah klik (`muat` = teks yang hanya ada di layar tujuan, lalu tunggu angka saringan dan label kartu terisi).
   Nama produk ada di daftar dan di detail, jadi tidak cukup sebagai tanda. Potret yang meleset ditukar berkasnya di folder reel lalu `--segmen N`. `w2` berupa angka positif dihitung dari
   awal kalimat, bukan sesudah kata `w`; pakai `-0.05` untuk "sampai kalimatnya habis". `potong(n)` membuang butir nomor n ke atas.
+- **Pelajaran A19** (25 Des 2026): label yang diterangkan narasi dilihat di layar toko contoh sebelum suara dibuat, bukan dari kode saja (di Kartu Stok, Tambah dan Kurangi
+  tertulis "Penyesuaian", bukan "Edit Manual"; dua kalimat harus dibuat ulang). Kata yang disebut dua kali di satu kalimat dipilih dengan `#2` (`"w": "terapkan#2"`), tanda bacanya
+  tidak membedakan. Lembar Excel dibuat tiruannya di atas halaman dari kolom berkas export asli (`A19-lembar.js`), berkas yang diunggah tetap asli. Kotak sorot di tabel
+  bergaris maksimal 3 kolom kalau tepinya jatuh di garis baris, supaya tidak dianggap memotong tulisan.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).
@@ -379,3 +394,27 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   otomatis dijaga di antara bar langkah dan subtitle. Kata yang disebut beruntun (harga, modal, diskon, …) memakai satu kotak gabungan lewat `kotak` + `buang`
   di `A06-geser.json`, bukan satu kotak per kata. Urutan perapihan: rapikan-kotak, panjangkan-sorot, bersihkan-garis, tampil-sampai, kamera-kosong.
   Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.
+- **Pelajaran A25** (25 Des 2026): (a) situs contoh menolak dengan pelindung bot kalau terlalu banyak permintaan (`ctx.route` mematikan cache). Rekam dari salinan aplikasi di mesin
+  sendiri: clone repo Kelolify ke folder lain, `next build` + `next start -p 3100`, lalu `lokal()` di `A25-tiruan.cjs` menjawab `https://contoh.kelolify.com` dari sana
+  (`AWAL=about:blank`). Halaman setelan yang disimpan ke server dicegat dan dijawab tiruan yang ingat isinya. (b) Kolom cari yang memuat ulang tiap huruf: `ketik(…, { tunggu: true })`, dan `muat`
+  menunggu baris hasilnya, bukan kolomnya, supaya "Memuat…" tidak terpotret. (c) Daftar pilihan (merek, kategori) bisa berisi nama merek sungguhan: saring di tiruan. (d) `w` yang katanya diucapkan dua kali
+  mengenai yang pertama: pakai `kata#2` atau angka.
+- **Halaman uang: semua data tiruan, jam ikut digeser** (A18, 25 Des 2026): Pengaturan Rekening dan Saldo Bank toko contoh tidak boleh berubah, jadi saldo dan
+  riwayatnya dihitung `A18-tiruan.cjs` dari satu daftar kejadian (`kejadian: 0–6`), sehingga angka antarlangkah selalu nyambung dan tiap langkah bisa direkam ulang
+  sendiri. Direkam lewat tengah malam → jam halaman digeser ke siang, kalau tidak "Hari Ini" kosong. Setelan yang disimpan di satu langkah ikut dibawa ke langkah
+  berikutnya. Teks ber-huruf besar dari gaya (`uppercase`) dicari dengan RegExp `/i`. Sorot tidak dimulai saat guliran belum berhenti (`cek-sop` membacanya sebagai garis memotong tulisan).
+  Kata pemicu klik yang muncul dua kali dalam satu kalimat ("Manajemen Admin, bagian Perizinan Admin") ditulis `Admin#2` atau dengan detik; `susun-reel.py` berhenti kalau urutan kliknya terbalik.
+- **Pelajaran A23** (25 Des 2026): (a) situs contoh menampilkan "bukan robot" saat beberapa utas merekam: jangan dilewati. Episode yang datanya sepenuhnya
+  tiruan direkam dari salinan aplikasi (`scripts/rekam/lokal/siapkan.sh` + `peramban.cjs`), **wajib** bersama `*-tiruan.cjs` yang memblokir semua tulisan.
+  Peramban butuh `LANG=id_ID.UTF-8`, kalau tidak kolom tanggal tampil mm/dd/yyyy. (b) Kartu angka di laporan disorot satu kartu penuh, bukan judulnya saja.
+  (c) Tabel yang bisa digeser menyamping: geser dulu sampai kolom yang disebut terlihat; `reel.cjs` memotong kotak baris di tepi wadahnya.
+  (d) Kalimat yang dibuat ulang sesudah suara disetujui disebut menitnya saat mengirim pratinjau, supaya pemilik bisa mendengarnya.
+- **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
+  belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
+  dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+- **Link Bio dibuka dari untungnya** (pemilik 25 Des 2026, A28): tidak perlu Linktree atau sejenisnya yang ada iklannya, cukup buat sendiri di website toko,
+  gratis dan tanpa iklan. Di seri admin tetap sapaan Anda. Tulis "kadang ada iklannya": iklan Linktree hanya di versi gratis dan masih uji terbatas.
+- **Merekam dari salinan aplikasi di container** (A28, 25 Des 2026): repo Kelolify disalin ke `/tmp`, di-build, lalu dibuka lewat TLS lokal (`scripts/rekam/salinan-app/`;
+  sertifikat dibuat sendiri, jangan di-commit), jadi tidak perlu giliran antarutas dan tidak kena cek robot. `NO_PROXY` untuk contoh.kelolify.com **wajib**
+  (`--proxy-bypass-list` tidak berlaku bila proxy datang dari env), dan perekam berhenti sendiri bila jawabannya tidak bertanda `x-salinan`. Tulisan tetap dicegat tiruan.
+  Pesan hijau yang hilang sesudah beberapa detik ditahan dulu (s07), dan status yang tingginya berbeda diberi ruang di bawah supaya kartunya tidak melompat (s12).

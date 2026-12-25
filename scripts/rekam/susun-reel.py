@@ -83,7 +83,12 @@ def jadwal(n, seg):
         elif x.get('tempat') or LAPTOP: x['a'], x['b'] = t, bulat(t + TEMPAT)
         else: x['a'], x['b'] = bulat(t - GESER + .1), bulat(t + .1)
         hasil.append(x)
-    return hasil[:1] + sorted(hasil[1:], key=lambda x: x['t'])
+    urut = sorted(hasil[1:], key=lambda x: x['t'])
+    # Layar berganti sesuai urutan rekaman; kata pemicu yang terbalik membuat layar mundur sekejap.
+    ubah = [x for x in urut if x['jenis'] != 'sorot' and ('gambar' in x or 'bingkai' in x)]
+    for p_, q in zip(ubah, ubah[1:]):
+        if p_['no'] > q['no']: sys.exit(f'potongan {n}: butir {p_["no"]} (k{p_["k"]} {p_["w"]}) mendahului butir {q["no"]} (k{q["k"]} {q["w"]}); periksa kata pemicunya')
+    return hasil[:1] + urut
 
 
 def buka(f):

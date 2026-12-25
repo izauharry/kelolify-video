@@ -1,0 +1,1060 @@
+{
+  "id": "A17-pengaturan-ekspedisi",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 17",
+  "judul": "Atur ekspedisi dan ongkir",
+  "sorotJudul": "ongkir",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A17-pengaturan-ekspedisi",
+  "potong": {
+    "mulai": 0,
+    "selesai": 597.83
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenapa ekspedisi perlu diatur",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Isi lokasi toko",
+      "mulai": 35.13
+    },
+    {
+      "nomor": 3,
+      "judul": "Aktifkan Cek ongkir otomatis",
+      "mulai": 60.82
+    },
+    {
+      "nomor": 4,
+      "judul": "Toleransi berat",
+      "mulai": 87.45
+    },
+    {
+      "nomor": 5,
+      "judul": "Coba lewat Tes ongkir",
+      "mulai": 132.37
+    },
+    {
+      "nomor": 6,
+      "judul": "Kenali daftar Ekspedisi",
+      "mulai": 164.93
+    },
+    {
+      "nomor": 7,
+      "judul": "Sembunyikan yang tidak dipakai",
+      "mulai": 213.4
+    },
+    {
+      "nomor": 8,
+      "judul": "Urutan, nama, dan logonya",
+      "mulai": 253.77
+    },
+    {
+      "nomor": 9,
+      "judul": "Ambil di Tempat dan Ongkir COD",
+      "mulai": 291.711
+    },
+    {
+      "nomor": 10,
+      "judul": "Buat Ekspedisi untuk kargo",
+      "mulai": 313.481
+    },
+    {
+      "nomor": 11,
+      "judul": "Tambah Zona dan tarifnya",
+      "mulai": 349.241
+    },
+    {
+      "nomor": 12,
+      "judul": "Zona Semua wilayah",
+      "mulai": 418.482
+    },
+    {
+      "nomor": 13,
+      "judul": "Cek hasilnya di Uji zona",
+      "mulai": 457.712
+    },
+    {
+      "nomor": 14,
+      "judul": "Kalau punya gudang cabang",
+      "mulai": 502.782
+    },
+    {
+      "nomor": 15,
+      "judul": "Yang perlu diingat",
+      "mulai": 569.322
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.88,
+      "teks": "Halo! Masih cek ongkir satu-satu tiap ada paket mau dikirim?",
+      "narasiDari": "[cheerfully] Halo! Masih cek ongkir satu-satu tiap ada paket mau dikirim? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/001.mp3"
+    },
+    {
+      "mulai": 5.18,
+      "selesai": 8.31,
+      "teks": "Yuk, kita atur supaya ongkirnya dihitung otomatis.",
+      "narasiDari": "[cheerfully] Yuk, kita atur supaya ongkirnya dihitung otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/002.mp3"
+    },
+    {
+      "mulai": 8.61,
+      "selesai": 12.92,
+      "teks": "Dari menu bawah, klik Akun, lalu geser ke bagian Pengaturan.",
+      "narasiDari": "[friendly] Dari menu bawah, klik Akun, lalu geser ke bagian Pengaturan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/003.mp3"
+    },
+    {
+      "mulai": 13.22,
+      "selesai": 17.74,
+      "teks": "Klik Pengaturan Ekspedisi. Menunya tidak ada? Minta izinnya ke Super Admin.",
+      "narasiDari": "[friendly] Klik Pengaturan Ekspedisi. Menunya tidak ada? Minta izinnya ke Super Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/004.mp3"
+    },
+    {
+      "mulai": 18.04,
+      "selesai": 22.51,
+      "teks": "Isinya lokasi toko, gudang, dan daftar ekspedisi yang Anda pakai.",
+      "narasiDari": "[friendly] Isinya lokasi toko, gudang, dan daftar ekspedisi yang Anda pakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/005.mp3"
+    },
+    {
+      "mulai": 22.81,
+      "selesai": 26.57,
+      "teks": "Untuk toko baru, ada tiga hal yang perlu dibereskan dulu.",
+      "narasiDari": "[warmly] Untuk toko baru, ada tiga hal yang perlu dibereskan dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/006.mp3"
+    },
+    {
+      "mulai": 26.87,
+      "selesai": 31.33,
+      "teks": "Isi lokasi toko, aktifkan cek ongkir, lalu pilih ekspedisinya.",
+      "narasiDari": "[friendly] Isi lokasi toko, aktifkan cek ongkir, lalu pilih ekspedisinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/007.mp3"
+    },
+    {
+      "mulai": 31.63,
+      "selesai": 35.03,
+      "teks": "Kargo langganan dan gudang cabang bisa diatur belakangan.",
+      "narasiDari": "[friendly] Kargo langganan dan gudang cabang bisa diatur belakangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/008.mp3"
+    },
+    {
+      "mulai": 35.48,
+      "selesai": 38.33,
+      "teks": "Mulai dari Asal Pengiriman (Lokasi Toko).",
+      "narasiDari": "[cheerfully] Mulai dari Asal Pengiriman, Lokasi Toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/009.mp3"
+    },
+    {
+      "mulai": 38.63,
+      "selesai": 43.3,
+      "teks": "Ongkir dihitung dari sini, jadi pilih kecamatan tempat paket Anda dikirim.",
+      "narasiDari": "[friendly] Ongkir dihitung dari sini, jadi pilih kecamatan tempat paket Anda dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/010.mp3"
+    },
+    {
+      "mulai": 43.6,
+      "selesai": 48.12,
+      "teks": "Ketik nama kecamatannya, minimal tiga huruf, misalnya Coblong.",
+      "narasiDari": "[friendly] Ketik nama kecamatannya, minimal tiga huruf, misalnya Coblong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/011.mp3"
+    },
+    {
+      "mulai": 48.42,
+      "selesai": 52.67,
+      "teks": "Nama kecamatan bisa sama, jadi cek juga kota dan provinsinya.",
+      "narasiDari": "[friendly] Nama kecamatan bisa sama, jadi cek juga kota dan provinsinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/012.mp3"
+    },
+    {
+      "mulai": 52.97,
+      "selesai": 56.94,
+      "teks": "Yang ini Coblong, Bandung, Jawa Barat. Klik untuk memilihnya.",
+      "narasiDari": "[friendly] Yang ini Coblong, Bandung, Jawa Barat. Klik untuk memilihnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/013.mp3"
+    },
+    {
+      "mulai": 57.24,
+      "selesai": 60.72,
+      "teks": "Kalau gudangnya beda dengan toko, pilih kecamatan gudangnya.",
+      "narasiDari": "[friendly] Kalau gudangnya beda dengan toko, pilih kecamatan gudangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/014.mp3"
+    },
+    {
+      "mulai": 61.17,
+      "selesai": 65.32,
+      "teks": "Di bawahnya ada saklar Cek ongkir otomatis. Aktifkan saklarnya.",
+      "narasiDari": "[cheerfully] Di bawahnya ada saklar Cek ongkir otomatis. Aktifkan saklarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/015.mp3"
+    },
+    {
+      "mulai": 65.62,
+      "selesai": 69.15,
+      "teks": "Tarif kurir nanti langsung muncul waktu Anda mengisi ongkir paket.",
+      "narasiDari": "[friendly] Tarif kurir nanti langsung muncul waktu Anda mengisi ongkir paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/016.mp3"
+    },
+    {
+      "mulai": 69.45,
+      "selesai": 73.12,
+      "teks": "Pelanggan juga bisa melihat tarifnya waktu minta barangnya dikirim.",
+      "narasiDari": "[friendly] Pelanggan juga bisa melihat tarifnya waktu minta barangnya dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/017.mp3"
+    },
+    {
+      "mulai": 73.42,
+      "selesai": 77.18,
+      "teks": "Saklarnya tidak bisa aktif? Baca keterangan yang muncul di bawahnya.",
+      "narasiDari": "[friendly] Saklarnya tidak bisa aktif? Baca keterangan yang muncul di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/018.mp3"
+    },
+    {
+      "mulai": 77.48,
+      "selesai": 82.91,
+      "teks": "Syaratnya dua: lokasi toko terisi, dan ada satu ekspedisi otomatis yang tampil.",
+      "narasiDari": "[friendly] Syaratnya dua: lokasi toko terisi, dan ada satu ekspedisi otomatis yang tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/019.mp3"
+    },
+    {
+      "mulai": 83.21,
+      "selesai": 87.35,
+      "teks": "Kalau saklar ini dimatikan, ongkir dari kurir Anda ketik sendiri.",
+      "narasiDari": "[friendly] Kalau saklar ini dimatikan, ongkir dari kurir Anda ketik sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/020.mp3"
+    },
+    {
+      "mulai": 87.8,
+      "selesai": 92.43,
+      "teks": "Berikutnya Toleransi berat. Bagian ini berpengaruh ke uang Anda.",
+      "narasiDari": "[cheerfully] Berikutnya Toleransi berat. Bagian ini berpengaruh ke uang Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/021.mp3"
+    },
+    {
+      "mulai": 92.73,
+      "selesai": 98.08,
+      "teks": "Kurir membulatkan berat ke atas. Paket 1.250 gram dihitung 2 kilo.",
+      "narasiDari": "[friendly] Kurir membulatkan berat ke atas. Paket seribu dua ratus lima puluh gram dihitung dua kilo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/022.mp3"
+    },
+    {
+      "mulai": 98.38,
+      "selesai": 102.21,
+      "teks": "Misalnya toleransinya Anda isi 250 gram.",
+      "narasiDari": "[friendly] Misalnya toleransinya Anda isi dua ratus lima puluh gram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/023.mp3"
+    },
+    {
+      "mulai": 102.51,
+      "selesai": 107.26,
+      "teks": "Paket 1.250 gram tadi jadi dihitung 1 kilo untuk pelanggan.",
+      "narasiDari": "[warmly] Paket seribu dua ratus lima puluh gram tadi jadi dihitung satu kilo untuk pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/024.mp3"
+    },
+    {
+      "mulai": 107.56,
+      "selesai": 111.97,
+      "teks": "Tapi kurirnya tetap menagih 2 kilo, dan selisihnya ditanggung toko.",
+      "narasiDari": "[friendly] Tapi kurirnya tetap menagih dua kilo, dan selisihnya ditanggung toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/025.mp3"
+    },
+    {
+      "mulai": 112.27,
+      "selesai": 117.0,
+      "teks": "Belum yakin? Biarkan 0, supaya ongkirnya sama dengan tagihan kurir.",
+      "narasiDari": "[friendly] Belum yakin? Biarkan nol, supaya ongkirnya sama dengan tagihan kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/026.mp3"
+    },
+    {
+      "mulai": 117.3,
+      "selesai": 120.41,
+      "teks": "Ongkir yang pas juga butuh berat produk yang benar.",
+      "narasiDari": "[friendly] Ongkir yang pas juga butuh berat produk yang benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/027.mp3"
+    },
+    {
+      "mulai": 120.71,
+      "selesai": 124.47,
+      "teks": "Produk yang beratnya masih kosong dihitung 500 gram per pcs.",
+      "narasiDari": "[friendly] Produk yang beratnya masih kosong dihitung lima ratus gram per pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/028.mp3"
+    },
+    {
+      "mulai": 124.77,
+      "selesai": 127.49,
+      "teks": "Kalau sudah, klik Simpan Setelan Ongkir.",
+      "narasiDari": "[friendly] Kalau sudah, klik Simpan Setelan Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/029.mp3"
+    },
+    {
+      "mulai": 127.79,
+      "selesai": 132.27,
+      "teks": "Tombol ini menyimpan lokasi toko, saklar, dan toleransi beratnya.",
+      "narasiDari": "[friendly] Tombol ini menyimpan lokasi toko, saklar, dan toleransi beratnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/030.mp3"
+    },
+    {
+      "mulai": 132.72,
+      "selesai": 136.52,
+      "teks": "Sekarang pastikan tarifnya sudah muncul, lewat Tes ongkir.",
+      "narasiDari": "[cheerfully] Sekarang pastikan tarifnya sudah muncul, lewat Tes ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/031.mp3"
+    },
+    {
+      "mulai": 136.82,
+      "selesai": 141.12,
+      "teks": "Simpan dulu setelannya, karena yang dites adalah setelan yang tersimpan.",
+      "narasiDari": "[friendly] Simpan dulu setelannya, karena yang dites adalah setelan yang tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/032.mp3"
+    },
+    {
+      "mulai": 141.42,
+      "selesai": 145.98,
+      "teks": "Pilih satu kecamatan tujuan, misalnya Umbulharjo di Yogyakarta.",
+      "narasiDari": "[warmly] Pilih satu kecamatan tujuan, misalnya Umbulharjo di Yogyakarta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/033.mp3"
+    },
+    {
+      "mulai": 146.28,
+      "selesai": 149.35,
+      "teks": "Klik Tes ongkir. Contoh paketnya 1 kilo.",
+      "narasiDari": "[friendly] Klik Tes ongkir. Contoh paketnya satu kilo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/034.mp3"
+    },
+    {
+      "mulai": 149.65,
+      "selesai": 153.73,
+      "teks": "Muncul nama kurir, layanan, lama kirim, dan ongkirnya.",
+      "narasiDari": "[friendly] Muncul nama kurir, layanan, lama kirim, dan ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/035.mp3"
+    },
+    {
+      "mulai": 154.03,
+      "selesai": 156.04,
+      "teks": "Urutannya dari yang paling murah.",
+      "narasiDari": "[friendly] Urutannya dari yang paling murah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/036.mp3"
+    },
+    {
+      "mulai": 156.34,
+      "selesai": 159.75,
+      "teks": "Kurir yang tidak melayani tujuan itu memang tidak muncul.",
+      "narasiDari": "[friendly] Kurir yang tidak melayani tujuan itu memang tidak muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/037.mp3"
+    },
+    {
+      "mulai": 160.05,
+      "selesai": 164.83,
+      "teks": "Tidak ada tarif sama sekali? Coba kecamatan lain, lalu cek daftar ekspedisinya.",
+      "narasiDari": "[friendly] Tidak ada tarif sama sekali? Coba kecamatan lain, lalu cek daftar ekspedisinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/038.mp3"
+    },
+    {
+      "mulai": 165.28,
+      "selesai": 167.73,
+      "teks": "Sekarang geser ke kartu Ekspedisi.",
+      "narasiDari": "[cheerfully] Sekarang geser ke kartu Ekspedisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/039.mp3"
+    },
+    {
+      "mulai": 168.03,
+      "selesai": 172.38,
+      "teks": "Di atasnya ada jumlah ekspedisi otomatis, manual, dan yang aktif.",
+      "narasiDari": "[friendly] Di atasnya ada jumlah ekspedisi otomatis, manual, dan yang aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/040.mp3"
+    },
+    {
+      "mulai": 172.68,
+      "selesai": 177.98,
+      "teks": "Toko baru sudah dibekali 45 layanan kurir, jadi tidak mulai dari kosong.",
+      "narasiDari": "[friendly] Toko baru sudah dibekali empat puluh lima layanan kurir, jadi tidak mulai dari kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/041.mp3"
+    },
+    {
+      "mulai": 178.28,
+      "selesai": 182.97,
+      "teks": "Ekspedisi Otomatis artinya ongkirnya diambil langsung dari tarif kurir.",
+      "narasiDari": "[warmly] Ekspedisi Otomatis artinya ongkirnya diambil langsung dari tarif kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/042.mp3"
+    },
+    {
+      "mulai": 183.27,
+      "selesai": 187.67,
+      "teks": "Tarifnya lewat Biteship, layanan yang menghubungkan Kelolify ke banyak kurir.",
+      "narasiDari": "[friendly] Tarifnya lewat Bait ship, layanan yang menghubungkan Kelolifai ke banyak kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/043.mp3"
+    },
+    {
+      "mulai": 187.97,
+      "selesai": 191.77,
+      "teks": "Ekspedisi Manual artinya tarifnya Anda atur sendiri.",
+      "narasiDari": "[friendly] Ekspedisi Manual artinya tarifnya Anda atur sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/044.mp3"
+    },
+    {
+      "mulai": 192.07,
+      "selesai": 198.63,
+      "teks": "Satu baris adalah satu layanan. JNE REG dan JNE YES barisnya beda.",
+      "narasiDari": "[friendly] Satu baris adalah satu layanan. JNE rég dan JNE yés, barisnya beda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/045.mp3"
+    },
+    {
+      "mulai": 198.93,
+      "selesai": 203.76,
+      "teks": "Di dalamnya, Kurir berisi nama perusahaannya, misalnya JNE.",
+      "narasiDari": "[friendly] Di dalamnya, Kurir berisi nama perusahaannya, misalnya J N E. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/046.mp3"
+    },
+    {
+      "mulai": 204.06,
+      "selesai": 208.73,
+      "teks": "Layanan berisi jenis kirimannya, misalnya Reguler atau YES.",
+      "narasiDari": "[friendly] Layanan berisi jenis kirimannya, misalnya Reguler atau yés. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/047.mp3"
+    },
+    {
+      "mulai": 209.03,
+      "selesai": 213.3,
+      "teks": "Dua isian ini sudah terisi, jadi biarkan saja kalau sudah cocok.",
+      "narasiDari": "[friendly] Dua isian ini sudah terisi, jadi biarkan saja kalau sudah cocok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/048.mp3"
+    },
+    {
+      "mulai": 213.75,
+      "selesai": 216.1,
+      "teks": "Tidak semua kurir ini Anda pakai, kan?",
+      "narasiDari": "[cheerfully] Tidak semua kurir ini Anda pakai, kan? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/049.mp3"
+    },
+    {
+      "mulai": 216.4,
+      "selesai": 219.67,
+      "teks": "Misalnya toko Anda tidak pernah kirim lewat Ninja.",
+      "narasiDari": "[friendly] Misalnya toko Anda tidak pernah kirim lewat Ninja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/050.mp3"
+    },
+    {
+      "mulai": 219.97,
+      "selesai": 223.95,
+      "teks": "Klik saklar di bawah namanya, sampai tulisannya jadi Disembunyikan.",
+      "narasiDari": "[warmly] Klik saklar di bawah namanya, sampai tulisannya jadi Disembunyikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/051.mp3"
+    },
+    {
+      "mulai": 224.25,
+      "selesai": 228.18,
+      "teks": "Ninja tidak lagi ditawarkan, dan tarifnya tidak ikut dicek.",
+      "narasiDari": "[friendly] Ninja tidak lagi ditawarkan, dan tarifnya tidak ikut dicek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/052.mp3"
+    },
+    {
+      "mulai": 228.48,
+      "selesai": 232.15,
+      "teks": "Perubahan di daftar ini langsung tersimpan, tidak perlu klik Simpan.",
+      "narasiDari": "[friendly] Perubahan di daftar ini langsung tersimpan, tidak perlu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/053.mp3"
+    },
+    {
+      "mulai": 232.45,
+      "selesai": 236.33,
+      "teks": "Mau dipakai lagi? Klik saklarnya sampai tulisannya Tampil.",
+      "narasiDari": "[friendly] Mau dipakai lagi? Klik saklarnya sampai tulisannya Tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/054.mp3"
+    },
+    {
+      "mulai": 236.63,
+      "selesai": 240.59,
+      "teks": "Perhatikan kurir yang layanannya banyak, contohnya JNE.",
+      "narasiDari": "[friendly] Perhatikan kurir yang layanannya banyak, contohnya je en e. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/055.mp3"
+    },
+    {
+      "mulai": 240.89,
+      "selesai": 244.62,
+      "teks": "Mematikan satu baris belum menghilangkan semua tarif JNE.",
+      "narasiDari": "[friendly] Mematikan satu baris belum menghilangkan semua tarif je en e. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/056.mp3"
+    },
+    {
+      "mulai": 244.92,
+      "selesai": 249.07,
+      "teks": "Kalau JNE tidak dipakai sama sekali, sembunyikan semua barisnya.",
+      "narasiDari": "[friendly] Kalau je en e tidak dipakai sama sekali, sembunyikan semua barisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/057.mp3"
+    },
+    {
+      "mulai": 249.37,
+      "selesai": 253.67,
+      "teks": "Lebih baik disembunyikan daripada dihapus, supaya gampang dipakai lagi.",
+      "narasiDari": "[friendly] Lebih baik disembunyikan daripada dihapus, supaya gampang dipakai lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/058.mp3"
+    },
+    {
+      "mulai": 254.12,
+      "selesai": 257.16,
+      "teks": "Kurir yang paling sering dipakai bisa ditaruh di atas.",
+      "narasiDari": "[cheerfully] Kurir yang paling sering dipakai bisa ditaruh di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/059.mp3"
+    },
+    {
+      "mulai": 257.46,
+      "selesai": 261.56,
+      "teks": "Klik panah naik di sebelah logonya. Panah turun untuk menurunkan.",
+      "narasiDari": "[warmly] Klik panah naik di sebelah logonya. Panah turun untuk menurunkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/060.mp3"
+    },
+    {
+      "mulai": 261.86,
+      "selesai": 265.56,
+      "teks": "Urutan ini dipakai di pilihan ekspedisi waktu mengirim paket.",
+      "narasiDari": "[friendly] Urutan ini dipakai di pilihan ekspedisi waktu mengirim paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/061.mp3"
+    },
+    {
+      "mulai": 265.86,
+      "selesai": 270.65,
+      "teks": "Namanya mau diganti? Klik ikon pensil, ubah, lalu klik Simpan.",
+      "narasiDari": "[friendly] Namanya mau diganti? Klik ikon pensil, ubah, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/062.mp3"
+    },
+    {
+      "mulai": 270.95,
+      "selesai": 274.8,
+      "teks": "Logo kurir otomatis sudah ada, jadi tidak perlu diunggah.",
+      "narasiDari": "[friendly] Logo kurir otomatis sudah ada, jadi tidak perlu diunggah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/063.mp3"
+    },
+    {
+      "mulai": 275.1,
+      "selesai": 279.26,
+      "teks": "Mau memakai logo sendiri? Klik logonya, lalu pilih gambarnya.",
+      "narasiDari": "[friendly] Mau memakai logo sendiri? Klik logonya, lalu pilih gambarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/064.mp3"
+    },
+    {
+      "mulai": 279.56,
+      "selesai": 283.8,
+      "teks": "Ikon tempat sampah untuk menghapus. Pakai kalau memang salah buat.",
+      "narasiDari": "[friendly] Ikon tempat sampah untuk menghapus. Pakai kalau memang salah buat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/065.mp3"
+    },
+    {
+      "mulai": 284.1,
+      "selesai": 287.811,
+      "teks": "Ada kurir atau layanan baru? Klik Sinkron katalog Biteship.",
+      "narasiDari": "[friendly] Ada kurir atau layanan baru? Klik Sinkron katalog Bait ship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/066.mp3"
+    },
+    {
+      "mulai": 288.111,
+      "selesai": 291.611,
+      "teks": "Cukup sesekali, karena daftar kurir jarang berubah.",
+      "narasiDari": "[friendly] Cukup sesekali, karena daftar kurir jarang berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/067.mp3"
+    },
+    {
+      "mulai": 292.061,
+      "selesai": 295.691,
+      "teks": "Di atas daftar tadi ada Ekspedisi Khusus (Bawaan).",
+      "narasiDari": "[cheerfully] Di atas daftar tadi ada Ekspedisi Khusus Bawaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/068.mp3"
+    },
+    {
+      "mulai": 295.991,
+      "selesai": 299.451,
+      "teks": "Ambil di Tempat, untuk pelanggan yang mengambil barangnya ke toko.",
+      "narasiDari": "[warmly] Ambil di Tempat, untuk pelanggan yang mengambil barangnya ke toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/069.mp3"
+    },
+    {
+      "mulai": 299.751,
+      "selesai": 304.811,
+      "teks": "Ongkir COD, untuk ongkir yang dibayar ke kurir waktu paketnya sampai.",
+      "narasiDari": "[friendly] Ongkir c.o.d., untuk ongkir yang dibayar ke kurir waktu paketnya sampai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/070.mp3"
+    },
+    {
+      "mulai": 305.111,
+      "selesai": 308.831,
+      "teks": "Yang dibayar di tempat hanya ongkirnya, bukan harga barangnya.",
+      "narasiDari": "[friendly] Yang dibayar di tempat hanya ongkirnya, bukan harga barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/071.mp3"
+    },
+    {
+      "mulai": 309.131,
+      "selesai": 313.381,
+      "teks": "Keduanya selalu tersedia, dan tidak bisa diubah atau dihapus.",
+      "narasiDari": "[friendly] Keduanya selalu tersedia, dan tidak bisa diubah atau dihapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/072.mp3"
+    },
+    {
+      "mulai": 313.831,
+      "selesai": 317.601,
+      "teks": "Bagaimana kalau Anda punya kargo langganan yang tidak ada di daftar?",
+      "narasiDari": "[cheerfully] Bagaimana kalau Anda punya kargo langganan yang tidak ada di daftar? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/073.mp3"
+    },
+    {
+      "mulai": 317.901,
+      "selesai": 321.411,
+      "teks": "Selama ini, tiap kirim Anda cari lagi tarifnya di chat.",
+      "narasiDari": "[friendly] Selama ini, tiap kirim Anda cari lagi tarifnya di chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/074.mp3"
+    },
+    {
+      "mulai": 321.711,
+      "selesai": 325.011,
+      "teks": "Masukkan saja sekali di sini. Klik Buat Ekspedisi.",
+      "narasiDari": "[friendly] Masukkan saja sekali di sini. Klik Buat Ekspedisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/075.mp3"
+    },
+    {
+      "mulai": 325.311,
+      "selesai": 328.781,
+      "teks": "Isi Nama Ekspedisi, misalnya Kargo Langganan.",
+      "narasiDari": "[friendly] Isi Nama Ekspedisi, misalnya Kargo Langganan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/076.mp3"
+    },
+    {
+      "mulai": 329.081,
+      "selesai": 333.161,
+      "teks": "Kode Kurir Biteship dibiarkan manual, karena tarifnya dari Anda.",
+      "narasiDari": "[friendly] Kode Kurir Baitship dibiarkan manual, karena tarifnya dari Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/077.mp3"
+    },
+    {
+      "mulai": 333.461,
+      "selesai": 336.811,
+      "teks": "Pastikan Aktif tercentang, lalu klik Simpan.",
+      "narasiDari": "[warmly] Pastikan Aktif tercentang, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/078.mp3"
+    },
+    {
+      "mulai": 337.111,
+      "selesai": 341.041,
+      "teks": "Kargonya masuk ke bagian Ekspedisi Manual, dan sudah bisa dipilih.",
+      "narasiDari": "[friendly] Kargonya masuk ke bagian Ekspedisi Manual, dan sudah bisa dipilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/079.mp3"
+    },
+    {
+      "mulai": 341.341,
+      "selesai": 345.311,
+      "teks": "Tapi ongkirnya belum ada, jadi masih diisi lewat Set Ongkir.",
+      "narasiDari": "[friendly] Tapi ongkirnya belum ada, jadi masih diisi lewat Set Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/080.mp3"
+    },
+    {
+      "mulai": 345.611,
+      "selesai": 349.141,
+      "teks": "Supaya terhitung sendiri, klik Atur wilayah & tarif.",
+      "narasiDari": "[friendly] Supaya terhitung sendiri, klik Atur wilayah dan tarif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/081.mp3"
+    },
+    {
+      "mulai": 349.591,
+      "selesai": 354.641,
+      "teks": "Tarif kargo biasanya beda per daerah. Di sini daerahnya disebut zona.",
+      "narasiDari": "[cheerfully] Tarif kargo biasanya beda per daerah. Di sini daerahnya disebut zona. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/082.mp3"
+    },
+    {
+      "mulai": 354.941,
+      "selesai": 358.501,
+      "teks": "Contohnya kargo ini punya tarif khusus untuk Jawa Barat.",
+      "narasiDari": "[friendly] Contohnya kargo ini punya tarif khusus untuk Jawa Barat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/083.mp3"
+    },
+    {
+      "mulai": 358.801,
+      "selesai": 362.581,
+      "teks": "Klik Tambah Zona, lalu di Provinsi pilih Jawa Barat.",
+      "narasiDari": "[friendly] Klik Tambah Zona, lalu di Provinsi pilih Jawa Barat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/084.mp3"
+    },
+    {
+      "mulai": 362.881,
+      "selesai": 367.841,
+      "teks": "Kabupaten/Kota biarkan di pilihan semua, jadi berlaku satu provinsi.",
+      "narasiDari": "[friendly] Kabupaten atau Kota, biarkan di pilihan semua, jadi berlaku satu provinsi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/085.mp3"
+    },
+    {
+      "mulai": 368.141,
+      "selesai": 372.851,
+      "teks": "Tarif satu kota berbeda? Pilih kotanya, bahkan bisa sampai kecamatannya.",
+      "narasiDari": "[friendly] Tarif satu kota berbeda? Pilih kotanya, bahkan bisa sampai kecamatannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/086.mp3"
+    },
+    {
+      "mulai": 373.151,
+      "selesai": 377.161,
+      "teks": "Daerahnya belum ada di pilihan? Cari dulu nama kecamatannya di bawah.",
+      "narasiDari": "[warmly] Daerahnya belum ada di pilihan? Cari dulu nama kecamatannya di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/087.mp3"
+    },
+    {
+      "mulai": 377.461,
+      "selesai": 382.101,
+      "teks": "Cek tulisan Zona ini akan berlaku untuk, lalu klik Tambah Zona.",
+      "narasiDari": "[friendly] Cek tulisan Zona ini akan berlaku untuk, lalu klik Tambah Zona. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/088.mp3"
+    },
+    {
+      "mulai": 382.401,
+      "selesai": 385.302,
+      "teks": "Sekarang isi tarifnya. Klik Tambah tangga.",
+      "narasiDari": "[friendly] Sekarang isi tarifnya. Klik Tambah tangga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/089.mp3"
+    },
+    {
+      "mulai": 385.602,
+      "selesai": 390.122,
+      "teks": "Satu tangga adalah satu rentang berat, dan beratnya ditulis dalam gram.",
+      "narasiDari": "[friendly] Satu tangga adalah satu rentang berat, dan beratnya ditulis dalam gram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/090.mp3"
+    },
+    {
+      "mulai": 390.422,
+      "selesai": 396.152,
+      "teks": "Dari 0 sampai 10.000 gram, atau 10 kilo, harganya Rp40.000.",
+      "narasiDari": "[friendly] Dari nol sampai sepuluh ribu gram, atau sepuluh kilo, harganya empat puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/091.mp3"
+    },
+    {
+      "mulai": 396.452,
+      "selesai": 399.612,
+      "teks": "Itu harga untuk satu paket, bukan harga per kilo.",
+      "narasiDari": "[friendly] Itu harga untuk satu paket, bukan harga per kilo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/092.mp3"
+    },
+    {
+      "mulai": 399.912,
+      "selesai": 404.912,
+      "teks": "Klik Tambah tangga lagi. Berat awalnya otomatis lanjut dari 10.001.",
+      "narasiDari": "[warmly] Klik Tambah tangga lagi. Berat awalnya otomatis lanjut dari sepuluh ribu satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/093.mp3"
+    },
+    {
+      "mulai": 405.212,
+      "selesai": 409.212,
+      "teks": "Isi sampai 20.000 gram, harganya Rp70.000.",
+      "narasiDari": "[friendly] Isi sampai dua puluh ribu gram, harganya tujuh puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/094.mp3"
+    },
+    {
+      "mulai": 409.512,
+      "selesai": 413.932,
+      "teks": "Lalu klik Simpan Tarif. Kalau belum diklik, tarifnya belum tersimpan.",
+      "narasiDari": "[friendly] Lalu klik Simpan Tarif. Kalau belum diklik, tarifnya belum tersimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/095.mp3"
+    },
+    {
+      "mulai": 414.232,
+      "selesai": 418.382,
+      "teks": "Kalau ada rentang yang terlewat atau dobel, muncul peringatan di bawahnya.",
+      "narasiDari": "[warmly] Kalau ada rentang yang terlewat atau dobel, muncul peringatan di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/096.mp3"
+    },
+    {
+      "mulai": 418.832,
+      "selesai": 421.252,
+      "teks": "Bagaimana dengan tujuan di luar Jawa Barat?",
+      "narasiDari": "[cheerfully] Bagaimana dengan tujuan di luar Jawa Barat? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/097.mp3"
+    },
+    {
+      "mulai": 421.552,
+      "selesai": 426.352,
+      "teks": "Klik Tambah Zona lagi, lalu pilih Semua wilayah (seluruh Indonesia).",
+      "narasiDari": "[friendly] Klik Tambah Zona lagi, lalu pilih Semua wilayah, seluruh Indonesia. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/098.mp3"
+    },
+    {
+      "mulai": 426.652,
+      "selesai": 432.022,
+      "teks": "Sampai 10 kilo Rp90.000, di atas itu Rp150.000.",
+      "narasiDari": "[friendly] Sampai sepuluh kilo, sembilan puluh ribu rupiah, di atas itu seratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/099.mp3"
+    },
+    {
+      "mulai": 432.322,
+      "selesai": 437.472,
+      "teks": "Di tangga terakhir, batas atasnya dikosongkan. Artinya tanpa batas.",
+      "narasiDari": "[warmly] Di tangga terakhir, batas atasnya dikosongkan. Artinya tanpa batas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/100.mp3"
+    },
+    {
+      "mulai": 437.772,
+      "selesai": 440.922,
+      "teks": "Klik Simpan Tarif. Sekarang ada dua zona.",
+      "narasiDari": "[friendly] Klik Simpan Tarif. Sekarang ada dua zona. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/101.mp3"
+    },
+    {
+      "mulai": 441.222,
+      "selesai": 444.672,
+      "teks": "Paket ke Bandung cocok dengan keduanya. Mana yang dipakai?",
+      "narasiDari": "[friendly] Paket ke Bandung cocok dengan keduanya. Mana yang dipakai? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/102.mp3"
+    },
+    {
+      "mulai": 444.972,
+      "selesai": 449.172,
+      "teks": "Yang paling khusus. Jadi Bandung tetap memakai tarif Jawa Barat.",
+      "narasiDari": "[friendly] Yang paling khusus. Jadi Bandung tetap memakai tarif Jawa Barat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/103.mp3"
+    },
+    {
+      "mulai": 449.472,
+      "selesai": 453.692,
+      "teks": "Kalau kargonya hanya melayani Jawa Barat, jangan buat zona Semua wilayah.",
+      "narasiDari": "[friendly] Kalau kargonya hanya melayani Jawa Barat, jangan buat zona Semua wilayah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/104.mp3"
+    },
+    {
+      "mulai": 453.992,
+      "selesai": 457.612,
+      "teks": "Untuk tujuan lain, kargo ini tidak akan muncul di pilihan.",
+      "narasiDari": "[warmly] Untuk tujuan lain, kargo ini tidak akan muncul di pilihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/105.mp3"
+    },
+    {
+      "mulai": 458.062,
+      "selesai": 460.982,
+      "teks": "Sebelum dipakai, coba dulu di Uji zona.",
+      "narasiDari": "[cheerfully] Sebelum dipakai, coba dulu di Uji zona. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/106.mp3"
+    },
+    {
+      "mulai": 461.282,
+      "selesai": 465.812,
+      "teks": "Tujuannya Coblong, Bandung. Beratnya isi 12.000 gram.",
+      "narasiDari": "[friendly] Tujuannya Coblong, Bandung. Beratnya isi dua belas ribu gram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/107.mp3"
+    },
+    {
+      "mulai": 466.112,
+      "selesai": 470.482,
+      "teks": "Hasilnya zona Jawa Barat, Rp70.000. Sudah benar.",
+      "narasiDari": "[friendly] Hasilnya zona Jawa Barat, tujuh puluh ribu rupiah. Sudah benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/108.mp3"
+    },
+    {
+      "mulai": 470.782,
+      "selesai": 475.362,
+      "teks": "Ganti tujuannya ke Umbulharjo, Yogyakarta, beratnya 5.000 gram.",
+      "narasiDari": "[friendly] Ganti tujuannya ke Umbulharjo, Yogyakarta, beratnya lima ribu gram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/109.mp3"
+    },
+    {
+      "mulai": 475.662,
+      "selesai": 479.872,
+      "teks": "Yang dipakai zona Semua wilayah, jadi Rp90.000.",
+      "narasiDari": "[warmly] Yang dipakai zona Semua wilayah, jadi sembilan puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/110.mp3"
+    },
+    {
+      "mulai": 480.172,
+      "selesai": 484.602,
+      "teks": "Sekarang coba Coblong lagi, tapi beratnya 25.000 gram.",
+      "narasiDari": "[friendly] Sekarang coba Coblong lagi, tapi beratnya dua puluh lima ribu gram. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/111.mp3"
+    },
+    {
+      "mulai": 484.902,
+      "selesai": 489.302,
+      "teks": "Muncul peringatan, karena tarif Jawa Barat hanya sampai 20 kilo.",
+      "narasiDari": "[friendly] Muncul peringatan, karena tarif Jawa Barat hanya sampai dua puluh kilo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/112.mp3"
+    },
+    {
+      "mulai": 489.602,
+      "selesai": 492.682,
+      "teks": "Untuk berat ini, kargonya tidak muncul di pilihan.",
+      "narasiDari": "[friendly] Untuk berat ini, kargonya tidak muncul di pilihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/113.mp3"
+    },
+    {
+      "mulai": 492.982,
+      "selesai": 498.932,
+      "teks": "Tambah satu tangga, kosongkan batas atasnya, isi Rp100.000, lalu simpan.",
+      "narasiDari": "[warmly] Tambah satu tangga, kosongkan batas atasnya, isi seratus ribu rupiah, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/114.mp3"
+    },
+    {
+      "mulai": 499.232,
+      "selesai": 502.682,
+      "teks": "Diuji lagi, sekarang keluar Rp100.000.",
+      "narasiDari": "[friendly] Diuji lagi, sekarang keluar seratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/115.mp3"
+    },
+    {
+      "mulai": 503.132,
+      "selesai": 507.222,
+      "teks": "Kalau semua barang dikirim dari satu tempat, bagian ini boleh dilewati.",
+      "narasiDari": "[cheerfully] Kalau semua barang dikirim dari satu tempat, bagian ini boleh dilewati. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/116.mp3"
+    },
+    {
+      "mulai": 507.522,
+      "selesai": 511.012,
+      "teks": "Tapi kalau punya gudang di kota lain, pakai Multigudang.",
+      "narasiDari": "[friendly] Tapi kalau punya gudang di kota lain, pakai Multigudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/117.mp3"
+    },
+    {
+      "mulai": 511.312,
+      "selesai": 516.082,
+      "teks": "Klik Tambah Gudang, lalu isi namanya, misalnya Gudang Surabaya.",
+      "narasiDari": "[friendly] Klik Tambah Gudang, lalu isi namanya, misalnya Gudang Surabaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/118.mp3"
+    },
+    {
+      "mulai": 516.382,
+      "selesai": 520.042,
+      "teks": "Nama ini dilihat pelanggan, di tulisan Dikirim dari.",
+      "narasiDari": "[friendly] Nama ini dilihat pelanggan, di tulisan Dikirim dari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/119.mp3"
+    },
+    {
+      "mulai": 520.342,
+      "selesai": 524.022,
+      "teks": "Isi kecamatan gudangnya, karena ongkirnya dihitung dari sana.",
+      "narasiDari": "[friendly] Isi kecamatan gudangnya, karena ongkirnya dihitung dari sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/120.mp3"
+    },
+    {
+      "mulai": 524.322,
+      "selesai": 528.932,
+      "teks": "Alamat lengkap boleh dikosongkan. Kalau diisi, tercetak di Surat Jalan.",
+      "narasiDari": "[friendly] Alamat lengkap boleh dikosongkan. Kalau diisi, tercetak di Surat Jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/121.mp3"
+    },
+    {
+      "mulai": 529.232,
+      "selesai": 533.542,
+      "teks": "Saklar Ikut Perhitungan Stok dipakai untuk barang milik toko Anda sendiri.",
+      "narasiDari": "[friendly] Saklar Ikut Perhitungan Stok dipakai untuk barang milik toko Anda sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/122.mp3"
+    },
+    {
+      "mulai": 533.842,
+      "selesai": 538.462,
+      "teks": "Barangnya milik supplier? Matikan, supaya tidak dihitung sebagai aset toko.",
+      "narasiDari": "[warmly] Barangnya milik supplier? Matikan, supaya tidak dihitung sebagai aset toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/123.mp3"
+    },
+    {
+      "mulai": 538.762,
+      "selesai": 541.452,
+      "teks": "Saklar ini hanya bisa diubah Super Admin.",
+      "narasiDari": "[friendly] Saklar ini hanya bisa diubah Super Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/124.mp3"
+    },
+    {
+      "mulai": 541.752,
+      "selesai": 545.842,
+      "teks": "Di Ekspedisi tersedia, pilih kurir yang bisa dipakai dari gudang itu.",
+      "narasiDari": "[friendly] Di Ekspedisi tersedia, pilih kurir yang bisa dipakai dari gudang itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/125.mp3"
+    },
+    {
+      "mulai": 546.142,
+      "selesai": 550.242,
+      "teks": "Klik Simpan Gudang, lalu pindahkan produknya dari Daftar Produk.",
+      "narasiDari": "[friendly] Klik Simpan Gudang, lalu pindahkan produknya dari Daftar Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/126.mp3"
+    },
+    {
+      "mulai": 550.542,
+      "selesai": 555.472,
+      "teks": "Centang produknya, lalu klik Pindah Gudang. Produk lain tetap di Gudang Utama.",
+      "narasiDari": "[friendly] Centang produknya, lalu klik Pindah Gudang. Produk lain tetap di Gudang Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/127.mp3"
+    },
+    {
+      "mulai": 555.772,
+      "selesai": 559.602,
+      "teks": "Kalau semuanya sudah pas, baru aktifkan saklar Multigudang.",
+      "narasiDari": "[friendly] Kalau semuanya sudah pas, baru aktifkan saklar Multigudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/128.mp3"
+    },
+    {
+      "mulai": 559.902,
+      "selesai": 564.482,
+      "teks": "Pesanan dari dua gudang ongkirnya dihitung per gudang, lalu dijumlah.",
+      "narasiDari": "[friendly] Pesanan dari dua gudang ongkirnya dihitung per gudang, lalu dijumlah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/129.mp3"
+    },
+    {
+      "mulai": 564.782,
+      "selesai": 569.222,
+      "teks": "Sebelum saklarnya aktif, semua ongkir masih dihitung dari lokasi toko.",
+      "narasiDari": "[friendly] Sebelum saklarnya aktif, semua ongkir masih dihitung dari lokasi toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/130.mp3"
+    },
+    {
+      "mulai": 569.672,
+      "selesai": 572.782,
+      "teks": "Jadi, untuk mulai, cukup tiga hal tadi.",
+      "narasiDari": "[cheerfully] Jadi, untuk mulai, cukup tiga hal tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/131.mp3"
+    },
+    {
+      "mulai": 573.082,
+      "selesai": 578.432,
+      "teks": "Isi lokasi toko, aktifkan cek ongkir, lalu sembunyikan kurir yang tidak dipakai.",
+      "narasiDari": "[warmly] Isi lokasi toko, aktifkan cek ongkir, lalu sembunyikan kurir yang tidak dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/132.mp3"
+    },
+    {
+      "mulai": 578.732,
+      "selesai": 582.892,
+      "teks": "Setelah itu, selalu coba di Tes ongkir sebelum menerima pesanan.",
+      "narasiDari": "[friendly] Setelah itu, selalu coba di Tes ongkir sebelum menerima pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/133.mp3"
+    },
+    {
+      "mulai": 583.192,
+      "selesai": 588.132,
+      "teks": "Punya kargo langganan? Buat ekspedisi manual, lalu isi zona dan tarifnya.",
+      "narasiDari": "[friendly] Punya kargo langganan? Buat ekspedisi manual, lalu isi zona dan tarifnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/134.mp3"
+    },
+    {
+      "mulai": 588.432,
+      "selesai": 592.162,
+      "teks": "Tarif kargonya berubah? Cukup ubah di sini, lalu simpan.",
+      "narasiDari": "[cheerfully] Tarif kargonya berubah? Cukup ubah di sini, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/135.mp3"
+    },
+    {
+      "mulai": 592.462,
+      "selesai": 597.032,
+      "teks": "Video berikutnya, kita bahas rekening dan Saldo Bank. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Video berikutnya, kita bahas rekening dan Saldo Bank. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A17-pengaturan-ekspedisi/136.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Isi lokasi toko, aktifkan cek ongkir",
+    "Sembunyikan kurir yang tidak dipakai",
+    "Kargo langganan: isi zona dan tarif"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Masih cek ongkir satu-satu? Ini cara mengatur lokasi toko, memilih kurir, dan memasukkan tarif kargo langganan supaya ongkirnya terhitung otomatis.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}

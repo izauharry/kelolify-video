@@ -1,6 +1,6 @@
 # A26 · Broadcast, Popup Toko, dan Template WhatsApp (serial tutorial admin)
 
-- **Status:** naskah versi 1 (172 kalimat, 19 langkah, ±11,5 menit), disetujui pemilik 25 Des 2026 07.25 WIB. Suara di-ACC 07.45 WIB (10:53).
+- **Status:** naskah versi 1 (172 kalimat, 19 langkah, ±11,5 menit), disetujui pemilik 25 Des 2026 07.25 WIB. Suara di-ACC 07.45 WIB (10:53). Pratinjau di-OK 11.41 WIB. Render penuh selesai di AlbizaynPC 18.28 WIB (11:04), semua cek lolos.
 - **Data:** `naskah/tutorial/A26-broadcast-popup-template-wa.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Broadcast & Popup (`/admin/broadcast`, `/admin/popups`) dan Akun › Template WhatsApp (`/admin/settings/whatsapp`).
   Topik diambil dari usulan urutan di A16; pemilik meminta "episode 26" tanpa menyebut topiknya.
