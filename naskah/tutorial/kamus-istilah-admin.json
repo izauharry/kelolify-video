@@ -3680,6 +3680,18 @@
     {
       "istilah": "Kelola Kas Tunai & Hitung Laci",
       "tempat": "admin, Manajemen Admin"
+    },
+    {
+      "istilah": "Admin Panel",
+      "tempat": "admin, halaman login (/admin/login, dilihat 25 Des 2026)"
+    },
+    {
+      "istilah": "Masuk ke Panel Admin",
+      "tempat": "admin, halaman login (/admin/login, dilihat 25 Des 2026)"
+    },
+    {
+      "istilah": "Lupa password?",
+      "tempat": "admin, halaman login (/admin/login, dilihat 25 Des 2026)"
     }
   ]
 }

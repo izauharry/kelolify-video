@@ -1,0 +1,254 @@
+{
+  "id": "A00-login-admin",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Episode 0 serial admin: buka alamat toko + /admin di Google Chrome, install aplikasi admin, lalu login dari aplikasinya (permintaan pemilik 25 Des 2026). Waktu masih perkiraan. Halaman admin = contoh.kelolify.com; Chrome dan layar utama HP = mockup ep6. Tidak dibahas: iPhone, langkah lupa password (cukup disebut), akun bukan admin.",
+  "label": "Tutorial admin · Episode 0",
+  "judul": "Cara login sebagai admin",
+  "sorotJudul": "login",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A00-login-admin",
+  "potong": {
+    "mulai": 0,
+    "selesai": 123.63
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Buka alamat admin di Chrome",
+      "mulai": 0.3
+    },
+    {
+      "nomor": 2,
+      "judul": "Klik Pasang sekarang",
+      "mulai": 44.14
+    },
+    {
+      "nomor": 3,
+      "judul": "Lewat menu Chrome: Instal",
+      "mulai": 64.74
+    },
+    {
+      "nomor": 4,
+      "judul": "Masuk ke Panel Admin",
+      "mulai": 80.01
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.3,
+      "selesai": 4.23,
+      "teks": "Halo! Toko Anda di Kelolify sudah jadi dan siap dikelola?",
+      "narasiDari": "[cheerfully] Halo! Toko Anda di Kelolifai sudah jadi dan siap dikelola? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 4.58,
+      "selesai": 8.65,
+      "teks": "Yuk, install dulu aplikasi adminnya di HP, lalu kita login.",
+      "narasiDari": "[cheerfully] Yuk, install dulu aplikasi adminnya di hapé, lalu kita login. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 9.0,
+      "selesai": 13.83,
+      "teks": "Siapkan alamat website toko, nomor atau email admin, dan password-nya.",
+      "narasiDari": "[friendly] Siapkan alamat website toko, nomor atau email admin, dan password-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 14.18,
+      "selesai": 16.87,
+      "teks": "Pertama, buka Google Chrome di HP Anda.",
+      "narasiDari": "[friendly] Pertama, buka Google Chrome di hapé Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 17.22,
+      "selesai": 21.56,
+      "teks": "Klik kolom alamat di atas, lalu ketik alamat website toko Anda.",
+      "narasiDari": "[friendly] Klik kolom alamat di atas, lalu ketik alamat website toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 21.91,
+      "selesai": 24.88,
+      "teks": "Di video ini contohnya contoh.kelolify.com.",
+      "narasiDari": "[friendly] Di video ini contohnya contoh titik kelolifai titik kom. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 25.23,
+      "selesai": 29.16,
+      "teks": "Di belakangnya, tambahkan garis miring, lalu ketik admin.",
+      "narasiDari": "[friendly] Di belakangnya, tambahkan garis miring, lalu ketik admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 29.51,
+      "selesai": 34.13,
+      "teks": "Tulis menyambung, tanpa spasi. Kalau sudah, klik panah di keyboard.",
+      "narasiDari": "[warmly] Tulis menyambung, tanpa spasi. Kalau sudah, klik panah di keyboard. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 34.48,
+      "selesai": 38.34,
+      "teks": "Kalau muncul tulisan Admin Panel, alamatnya sudah benar.",
+      "sorot": "Admin Panel",
+      "narasiDari": "[friendly] Kalau muncul tulisan Admin Panel, alamatnya sudah benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 38.69,
+      "selesai": 43.79,
+      "teks": "Yang muncul halaman belanja? Berarti garis miring admin-nya belum diketik.",
+      "narasiDari": "[warmly] Yang muncul halaman belanja? Berarti garis miring admin-nya belum diketik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 44.14,
+      "selesai": 47.8,
+      "teks": "Jangan login dulu, ya. Kita install dulu aplikasinya.",
+      "narasiDari": "[warmly] Jangan login dulu, ya. Kita install dulu aplikasinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 48.15,
+      "selesai": 51.81,
+      "teks": "Tunggu sebentar, nanti muncul popup install di bawah.",
+      "narasiDari": "[friendly] Tunggu sebentar, nanti muncul pop-ap install di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 52.16,
+      "selesai": 56.09,
+      "teks": "Namanya mengikuti nama toko Anda, ditambah tulisan Admin.",
+      "narasiDari": "[friendly] Namanya mengikuti nama toko Anda, ditambah tulisan Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 56.44,
+      "selesai": 58.04,
+      "teks": "Klik Pasang sekarang.",
+      "sorot": "Pasang sekarang",
+      "narasiDari": "[friendly] Klik Pasang sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 58.39,
+      "selesai": 60.73,
+      "teks": "Di kotak yang muncul, klik Instal.",
+      "sorot": "Instal",
+      "narasiDari": "[friendly] Di kotak yang muncul, klik Instal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 61.08,
+      "selesai": 64.39,
+      "teks": "Selesai! Aplikasi adminnya sudah ada di HP Anda.",
+      "narasiDari": "[cheerfully] Selesai! Aplikasi adminnya sudah ada di hapé Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 64.74,
+      "selesai": 67.91,
+      "teks": "Popup-nya tidak muncul? Tenang, ada cara lain.",
+      "narasiDari": "[warmly] Pop-apnya tidak muncul? Tenang, ada cara lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 68.26,
+      "selesai": 70.33,
+      "teks": "Klik titik tiga di kanan atas.",
+      "narasiDari": "[friendly] Klik titik tiga di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 70.68,
+      "selesai": 72.82,
+      "teks": "Pilih Instal dan buat pintasan.",
+      "sorot": "Instal dan buat pintasan",
+      "narasiDari": "[friendly] Pilih Instal dan buat pintasan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 73.17,
+      "selesai": 77.58,
+      "teks": "Ada juga HP yang tulisannya Tambahkan ke layar utama. Sama saja.",
+      "sorot": "Tambahkan ke layar utama",
+      "narasiDari": "[warmly] Ada juga hapé yang tulisannya Tambahkan ke layar utama. Sama saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 77.93,
+      "selesai": 79.66,
+      "teks": "Setelah itu, klik Instal.",
+      "sorot": "Instal",
+      "narasiDari": "[friendly] Setelah itu, klik Instal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 80.01,
+      "selesai": 84.49,
+      "teks": "Sekarang tutup Chrome, lalu buka aplikasinya dari layar utama HP.",
+      "narasiDari": "[friendly] Sekarang tutup Chrome, lalu buka aplikasinya dari layar utama hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 84.84,
+      "selesai": 90.5,
+      "teks": "Pilih yang ada tulisan Admin-nya, supaya tidak tertukar dengan aplikasi pelanggan.",
+      "narasiDari": "[warmly] Pilih yang ada tulisan Admin-nya, supaya tidak tertukar dengan aplikasi pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 90.85,
+      "selesai": 94.92,
+      "teks": "Isi nomor WhatsApp atau email yang terdaftar sebagai admin.",
+      "narasiDari": "[friendly] Isi nomor WhatsApp atau email yang terdaftar sebagai admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 95.27,
+      "selesai": 96.87,
+      "teks": "Lalu isi password-nya.",
+      "narasiDari": "[friendly] Lalu isi password-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 97.22,
+      "selesai": 100.94,
+      "teks": "Mau cek ketikannya? Klik gambar mata di sebelah kanan.",
+      "narasiDari": "[friendly] Mau cek ketikannya? Klik gambar mata di sebelah kanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 101.29,
+      "selesai": 105.57,
+      "teks": "Kalau lupa, klik Lupa password? Langkahnya dijelaskan di sana.",
+      "sorot": "Lupa password?",
+      "narasiDari": "[warmly] Kalau lupa, klik Lupa password? Langkahnya dijelaskan di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 105.92,
+      "selesai": 109.02,
+      "teks": "Sudah benar semua? Klik Masuk ke Panel Admin.",
+      "sorot": "Masuk ke Panel Admin",
+      "narasiDari": "[friendly] Sudah benar semua? Klik Masuk ke Panel Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 109.37,
+      "selesai": 112.13,
+      "teks": "Berhasil masuk! Ini Dashboard toko Anda.",
+      "sorot": "Dashboard",
+      "narasiDari": "[cheerfully] Berhasil masuk! Ini Dashboard toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 112.48,
+      "selesai": 116.75,
+      "teks": "Besok tinggal buka aplikasinya, tidak perlu ketik alamat lagi.",
+      "narasiDari": "[friendly] Besok tinggal buka aplikasinya, tidak perlu ketik alamat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 117.1,
+      "selesai": 121.03,
+      "teks": "Di episode berikutnya, kita kenalan dengan semua menunya.",
+      "narasiDari": "[friendly] Di episode berikutnya, kita kenalan dengan semua menunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 121.38,
+      "selesai": 122.98,
+      "teks": "Selamat bekerja!",
+      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    }
+  ],
+  "ringkasan": [
+    "Buka Chrome, ketik alamat toko/admin",
+    "Klik Pasang sekarang, lalu Instal",
+    "Buka aplikasinya, lalu login"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Baru mau mulai mengelola toko di Kelolify? Begini cara membuka halaman admin, install aplikasinya di HP, lalu login.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
