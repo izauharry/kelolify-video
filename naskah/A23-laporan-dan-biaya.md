@@ -1,6 +1,6 @@
 # A23 · Catat biaya, baca laba toko (serial tutorial admin)
 
-- **Status:** naskah versi 1 disetujui pemilik 25 Des 2026 07.25 WIB. Suara Laras sedang dibuat.
+- **Status:** naskah versi 1 disetujui pemilik 25 Des 2026 07.25 WIB. Suara Laras (12:37) dibuat, menunggu persetujuan.
 - **Data:** `naskah/tutorial/A23-laporan-dan-biaya.json` (22 langkah, 181 kalimat, ±12 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Topik:** Laporan dan Biaya Operasional, dari usulan urutan A17–A25.
 - **Cakupan:** Akun › Biaya Operasional (`/admin/biaya` dan semua isinya) dan Akun › Laporan (`/admin/laporan`), dengan Laporan Laba Rugi sebagai inti.
