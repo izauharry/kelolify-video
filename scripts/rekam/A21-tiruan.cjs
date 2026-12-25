@@ -41,6 +41,16 @@ const LAYAR_CETAK = () => {
   };
 };
 
+/** Kamera HP diganti kanvas berisi foto barang + label QR asli (adegan `window.__kam(nama)`); pembaca QR aplikasinya bekerja sungguhan. */
+const KAMERA = (G) => {
+  if (window.top !== window || window.__kam) return;
+  const c = document.createElement('canvas'); c.width = 1080; c.height = 1440; const x = c.getContext('2d'); let kini = 'meja'; const im = {};
+  for (const [n, s] of Object.entries(G)) { im[n] = new Image(); im[n].src = s; }
+  const gambar = () => { const i = im[kini]; if (i?.complete && i.naturalWidth) x.drawImage(i, 0, 0, 1080, 1440); }; setInterval(gambar, 80);
+  window.__kam = (n) => { kini = n; gambar(); };
+  const arus = () => { gambar(); return c.captureStream(12); };
+  Object.defineProperty(navigator, 'mediaDevices', { configurable: true, value: { getUserMedia: async () => arus(), enumerateDevices: async () => [], addEventListener() {}, removeEventListener() {} } });
+};
 const fs = require('fs'), path = require('path'), os = require('os'), { execFileSync } = require('child_process');
 /** PDF asli buatan aplikasi dijadikan gambar (peramban tanpa layar tidak punya pembaca PDF). */
 const gambarPdf = (b64) => { const m = fs.mkdtempSync(path.join(os.tmpdir(), 'pdf-')); fs.writeFileSync(path.join(m, 'a.pdf'), Buffer.from(b64, 'base64')); execFileSync('pdftoppm', ['-r', '170', '-png', path.join(m, 'a.pdf'), path.join(m, 'h')]); return fs.readdirSync(m).filter((x) => x.endsWith('.png')).sort().map((x) => `data:image/png;base64,${fs.readFileSync(path.join(m, x)).toString('base64')}`); };
@@ -78,6 +88,7 @@ module.exports = async function tiruan(page, awal = {}) {
         if (m === 'POST') D[K].push({ id: id(50 + D[K].length), ...b }); if (m === 'PATCH') D[K].filter(s).forEach((x) => Object.assign(x, b)); if (m === 'DELETE') D[K] = D[K].filter((x) => !s(x));
         return jawab(r, null, { status: m === 'POST' ? 201 : 200 });
       }
+      if (rpc && D.ubah?.[t]) { const h = await r.fetch(); return r.fulfill({ response: h, body: JSON.stringify(D.ubah[t](await h.json())) }); }
       if (D.tanpaSku) { const h = await r.fetch(), b = await h.text(); return r.fulfill({ response: h, body: b.replaceAll(`"${D.tanpaSku}"`, 'null') }); }
       if (D.tulis) return r.fallback();
       if (rpc && /^(log_|admin_(set|save|update|delete|create|packing_(push|reset|finish))|set_|save_|update_|delete_|create_|mark_)/.test(t)) { console.log(`  DIBLOKIR rpc ${t}`); return jawab(r, null); }
@@ -87,4 +98,5 @@ module.exports = async function tiruan(page, awal = {}) {
   });
   return D;
 };
+module.exports.kamera = async (page, map) => { const G = {}; for (const f of fs.readdirSync(map).filter((x) => /^kam-.*\.jpg$/.test(x))) G[f.slice(4, -4)] = `data:image/jpeg;base64,${fs.readFileSync(path.join(map, f)).toString('base64')}`; await page.context().addInitScript(KAMERA, G); };
 Object.assign(module.exports, { A4, ROLL, T, id });
