@@ -17,17 +17,26 @@ const rek = (n, type, name, no) => ({ id: `24a24a24-0000-4000-8000-00000000000${
 /** Pagar di peramban perekam: tulisan ke server diblokir kecuali transaksi yang memang direkam. */
 async function pagar(R) {
   const ctx = R.page.context(); await ctx.unrouteAll({ behavior: 'ignoreErrors' });
+  // SEBELUM=<nomor struk>: potret ulang pembatalan yang sudah tersimpan. Struk itu tampil seperti sebelum dibatalkan sampai "Ya, Batalkan" diklik.
+  let sebelum = Number(process.env.SEBELUM) || null;
   await ctx.route('**/rest/v1/**', async (r) => {
     const q = r.request(), u = new URL(q.url()), m = q.method(), [, rpc, t] = u.pathname.match(/\/rest\/v1\/(rpc\/)?(\w+)$/) || [];
     if (m === 'OPTIONS') return r.fallback();
     if (rpc) {
       if (t === 'pos_checkout') { const x = q.postDataJSON(); console.log(`  ${process.env.BAYAR ? 'BAYAR SUNGGUHAN' : 'bayar tiruan'} ${JSON.stringify(x.p_payments)} diskon ${x.p_discount}`); if (process.env.BAYAR) return r.fallback(); const total = x.p_payments.reduce((a, p) => a + p.amount, 0); return jawab(r, { sale_id: '24a24a24-0000-4000-8000-000000000099', sale_no: 999, subtotal: total + x.p_discount, discount: x.p_discount, total, change: Math.max(0, (x.p_payments[0].tendered ?? 0) - total) }); }
-      if (/void/.test(t)) { console.log(process.env.BATAL ? '  BATAL SUNGGUHAN' : '  batal tiruan'); return process.env.BATAL ? r.fallback() : jawab(r, null); }
+      if (/void/.test(t)) { sebelum = null; console.log(process.env.BATAL ? '  BATAL SUNGGUHAN' : '  batal tiruan'); return process.env.BATAL ? r.fallback() : jawab(r, null); }
       if (/^(log_|set_|save_|update_|delete_|create_|mark_|admin_(set|save|update|delete|create|mark|adjust))/.test(t)) { console.log(`  DIBLOKIR rpc ${t}`); return jawab(r, null); }
       return r.fallback();
     }
     if (m !== 'GET' && m !== 'HEAD') { console.log(`  DIBLOKIR ${m} ${t}`); return jawab(r, []); }
     if (t === 'payment_accounts') { const h = await r.fetch(), a = await h.json(); if (!Array.isArray(a)) return r.fulfill({ response: h, json: a }); const c = a.find((x) => x.name === 'BCA' && x.is_active); return r.fulfill({ response: h, json: [c, { ...c, ...rek(1, 'qris', 'QRIS Toko Contoh', null) }, { ...c, ...rek(2, 'ewallet', 'DANA', '081200001500') }].filter(Boolean) }); }
+    if (t === 'pos_sales' && sebelum) {
+      if (!u.searchParams.has('id')) u.searchParams.append('sale_no', 'not.in.(193,253,254)');
+      const st = u.searchParams.get('status'); if (st === 'eq.voided') u.searchParams.append('sale_no', 'eq.-1'); if (st === 'eq.completed') u.searchParams.delete('status');
+      if (m === 'HEAD') return r.fallback({ url: u.toString() });
+      const h = await r.fetch({ url: u.toString() }), a = await h.json(), n = (x) => (x && x.status === 'voided' ? { ...x, status: 'completed', voided_at: null, void_reason: null } : x);
+      return r.fulfill({ response: h, json: Array.isArray(a) ? a.map(n) : n(a) });
+    }
     if (t === 'pos_sales' && !u.searchParams.has('id')) { u.searchParams.append('sale_no', 'not.in.(193,253,254)'); return r.fallback({ url: u.toString() }); }
     if (t === 'customer_summary') { u.searchParams.append('full_name', 'not.ilike.*UJI*'); return r.fallback({ url: u.toString() }); }
     if (t === 'bank_balances' && m === 'GET') { const h = await r.fetch(), a = await h.json(); return r.fulfill({ response: h, json: Array.isArray(a) ? a.filter((x) => x.kind === 'cash' || /^BCA/.test(x.label)) : a }); }
@@ -116,7 +125,7 @@ const L = module.exports = {
   },
   // 5. Tunai.
   s05: async (R) => {
-    await R.segmen('05'); const kembali = { css: '[class*="bg-leaf/10"]', t: /^Kembalian/ };
+    await pagar(R); await R.segmen('05'); const kembali = { css: '[class*="bg-leaf/10"]', t: /^Kembalian/ };
     await R.sorot([{ t: /^Metode Pembayaran/i }, metode('Saldo')], { k: 25, w: 'Metode', w2: 'dulu.', nama: 'Metode Pembayaran', tepi: 4 });
     await R.klik(metode('Tunai'), { k: 26, w: 'Tunai.', nama: 'Tunai' });
     await R.gulir(TERIMA, 330, { k: 26, w: 'Uang', ms: 450 });
@@ -138,7 +147,7 @@ const L = module.exports = {
   s06: async (R) => {
     await pagar(R); await R.segmen('06');
     await R.klik(b('Cetak Struk'), { k: 32, w: 'Cetak', nama: 'Cetak Struk', muat: struk(/Kembalian$/) });
-    await R.sorot([struk('Tunik Salma'), { css: 'tr.item td.amt', n: -1, dalam: { struk: true } }], { k: 33, w: 'daftar', w2: 'barang,', nama: 'daftar barang', tepi: 3 });
+    await R.sorot([{ css: 'tr.item', n: 0, dalam: { struk: true } }, { css: 'tr.item', n: -1, dalam: { struk: true } }], { k: 33, w: 'daftar', w2: 'barang,', nama: 'daftar barang', tepi: 3 });
     await R.sorot([{ css: 'tr', t: /^(↳ )?Diterima/, dalam: { struk: true } }, { css: 'tr', t: /^(↳ )?Kembalian/, dalam: { struk: true } }], { k: 33, w: 'uang', w2: -0.05, nama: 'uang dan kembalian', tepi: 3 });
     await tab2(R, '/admin/settings/print', b('Struk Kasir')); await R.ketuk(b('Struk Kasir')); await R.diam({ k: 34, w: 'Ukuran', label: 'Pengaturan Print' });
     await R.sorot(b('Struk Kasir'), { k: 34, w: 'diatur', w2: -0.05, nama: 'Struk Kasir', tepi: 3 }); await tutup2(R);
@@ -163,7 +172,7 @@ const L = module.exports = {
   },
   // 8. Saldo atau rekening.
   s08: async (R) => {
-    await R.segmen('08'); const rekening = { t: /^Rekening Tujuan$/i, naik: 1 }, sisa = { t: /^Sisa setelah bayar/ };
+    await pagar(R); await R.segmen('08'); const rekening = { t: /^Rekening Tujuan$/i, naik: 1 }, sisa = { t: /^Sisa setelah bayar/ };
     await R.sorot({ t: /Saldo Rp 300\.000/, dalam: KANAN }, { k: 44, w: 'punya', w2: 'Anda.', nama: 'saldo Anisa', tepi: 4 });
     await R.klik(metode('Saldo'), { k: 44, w: 'Saldo#2', nama: 'Saldo' });
     await R.sorot(sisa, { k: 45, w: 'Sisanya', w2: -0.05, nama: 'sisa saldo', tepi: 5 });
@@ -215,7 +224,7 @@ const L = module.exports = {
   },
   // 11. Item Manual.
   s11: async (R) => {
-    await R.segmen('11'); const N = kolom('Nama produk non-katalog'), H = { css: 'label input[placeholder="0"]', n: 0 }, M = kolom('Opsional');
+    await pagar(R); await R.segmen('11'); const N = kolom('Nama produk non-katalog'), H = { css: 'label input[placeholder="0"]', n: 0 }, M = kolom('Opsional');
     await R.sorot(b('Item Manual'), { k: 68, w: 'Barang', w2: -0.05, nama: 'Item Manual', tepi: 3 });
     await R.klik(b('Item Manual'), { k: 69, w: 'Manual,', nama: 'Item Manual' });
     await (await R.el(N)).click(); await R.ketik('Paper bag', { k: 69, w: 'isi', per: .07 });
@@ -250,7 +259,7 @@ const L = module.exports = {
   },
   // 13. Campuran.
   s13: async (R) => {
-    await R.segmen('13'); const S = pilih, sisa = { t: 'Sisa', naik: 1, dalam: KANAN };
+    await pagar(R); await R.segmen('13'); const S = pilih, sisa = { t: 'Sisa', naik: 1, dalam: KANAN };
     await R.sorot(totalBesar, { k: 83, w: 'Totalnya', w2: 'Rp200.000.', nama: 'total', tepi: 2 });
     await R.sorot(metode('Tunai'), { k: 83, w: 'Separuhnya', w2: 'tunai,', nama: 'separuh tunai', tepi: 3 });
     await R.sorot(metode('Transfer'), { k: 83, w: 'separuhnya#2', w2: -0.05, nama: 'separuh transfer', tepi: 3 });
@@ -272,19 +281,19 @@ const L = module.exports = {
   },
   // 14. Riwayat.
   s14: async (R) => {
-    await pagar(R); await kasir(R); await R.segmen('14'); const tr = (t) => ({ css: 'tbody tr', t }), chip = (t) => ({ css: 'section button', t }), kartu = (t) => ({ t: new RegExp(`^${t}$`, 'i'), naik: 'kartu', lebar: 200 });
+    await pagar(R); await kasir(R); await R.segmen('14'); const tr = (t) => ({ css: 'tbody tr', t }), chip = (t) => ({ css: 'section button', t }), kartu = (t) => ({ t: new RegExp(`^${t}$`, 'i'), naik: 'kartu', lebar: 200 }), angka = async () => { await R.jeda(400); await R.page.waitForFunction(() => /OMZET\s*Rp/i.test(document.body.innerText), null, { timeout: 15000 }); await R.jeda(400); };
     await R.klik(b('Riwayat'), { k: 89, w: 'Riwayat', nama: 'Riwayat', muat: async () => { await R.el(tr(/Anisa/), 30000); await R.jeda(1500); } });
-    await R.klik(chip('7 Hari'), { k: 90, w: '7', nama: '7 Hari' });
-    await R.klik(chip('Bulan Ini'), { k: 90, w: 'Bulan', nama: 'Bulan Ini' });
+    await R.klik(chip('7 Hari'), { k: 90, w: '7', nama: '7 Hari', muat: angka });
+    await R.klik(chip('Bulan Ini'), { k: 90, w: 'Bulan', nama: 'Bulan Ini', muat: angka });
     await R.sorot(kartu('Omzet'), { k: 91, w: 'Omzet', w2: 'penjualan,', nama: 'Omzet', tepi: 1 });
     await R.sorot(kartu('Dibatalkan'), { k: 91, w: 'tanpa', w2: -0.05, nama: 'Dibatalkan', tepi: 1 });
     await R.klik(tr(/Rp 200\.000/), { k: 92, w: 'satu', nama: 'transaksi campuran', muat: { t: /^Subtotal$/ } });
     await R.sorot({ css: '.divide-y' }, { k: 92, w: 'barang,', w2: 'barang,', nama: 'barang', tepi: 1 });
-    await R.sorot({ t: 'Kasir', naik: 1, dalam: { css: '.max-w-md' } }, { k: 92, w: 'kasir,', w2: 'kasir,', nama: 'kasir', tepi: 3 });
-    await R.gulir({ t: /^Tunai/, dalam: { css: '.max-w-md' } }, 380, { k: 92, w: 'dan', ms: 250 });
-    await R.sorot([{ t: /^Tunai/, naik: 1, dalam: { css: '.max-w-md' } }, { t: /BCA/, naik: 1, dalam: { css: '.max-w-md' } }], { k: 92, w: 'cara', w2: -0.02, nama: 'cara bayar', tepi: 2 });
-    await R.klik(b('Cetak Ulang Struk'), { k: 93, w: 'Ulang', nama: 'Cetak Ulang Struk', muat: struk(/^CETAK ULANG/) });
-    await R.page.evaluate(() => document.getElementById('struk')?.remove()); await R.ketuk({ css: '.max-w-md .sticky button' }); await R.diam({ k: 94, w: 'Riwayat', label: 'Riwayat Kasir' });
+    await R.sorot({ t: 'Kasir', naik: 1, dalam: { css: '[class*="z-[60]"]' } }, { k: 92, w: 'kasir,', w2: 'kasir,', nama: 'kasir', tepi: 3 });
+    await R.gulir({ t: /^Tunai/, dalam: { css: '[class*="z-[60]"]' } }, 380, { k: 92, w: 'dan', ms: 250 });
+    await R.sorot([{ t: /^Tunai/, naik: 1, dalam: { css: '[class*="z-[60]"]' } }, { t: /^Transfer — BCA/, naik: 1, dalam: { css: '[class*="z-[60]"]' } }], { k: 92, w: 'cara', w2: -0.02, nama: 'cara bayar', tepi: 2 });
+    await R.klik(b('Cetak Ulang Struk'), { k: 93, w: 'Ulang', nama: 'Cetak Ulang Struk', muat: struk(/^CETAK ULANG/) }); await R.diam({ k: 93, w: 'Struk.', label: 'struk cetak ulang', ...T });
+    await R.page.evaluate(() => document.getElementById('struk')?.remove()); await R.ketuk({ css: '[class*="z-[60]"] .sticky button' }); await R.diam({ k: 94, w: 'Riwayat', label: 'Riwayat Kasir' });
     await R.sorot(b('Riwayat Kasir', -1), { k: 94, w: 'Kasir', w2: -0.05, nama: 'Riwayat Kasir', tepi: 3 });
   },
   // 15. Batalkan.
@@ -295,7 +304,8 @@ const L = module.exports = {
     await R.klik(b('Batalkan'), { k: 96, w: 'Batalkan.', nama: 'Batalkan', muat: kolom('Alasan pembatalan') });
     await R.klik(kolom('Alasan pembatalan'), { k: 97, w: 'Tulis', nama: 'alasan' });
     await R.ketik('Tidak jadi beli', { k: 97, w: 'alasannya,', per: .09 });
-    await R.klik(b('Ya, Batalkan'), { k: 98, w: 'Batalkan.', nama: 'Ya, Batalkan', muat: { css: 'tbody tr', t: /Batal/ } });
+    await R.gulir(b('Ya, Batalkan'), 520, { k: 97, w: 'dicek.', ms: 300 });
+    await R.klik(b('Ya, Batalkan'), { k: 98, w: 'Batalkan.', nama: 'Ya, Batalkan', muat: async () => { await R.el({ css: 'tbody tr', t: /Batal/ }, 30000); await R.page.waitForFunction(() => /DIBATALKAN\s*1/i.test(document.body.innerText), null, { timeout: 15000 }); await R.jeda(500); } });
     await R.sorot(tr(/Batal/), { k: 98, w: 'Stoknya', w2: -0.05, nama: 'dibatalkan', tepi: -2 });
     await R.sorot({ css: 'td:nth-child(5)', dalam: tr(/Rp 45\.000/) }, { k: 99, w: 'Uang', w2: 'transfer', nama: 'Tunai', tepi: -3 });
     await R.sorot({ css: 'td:nth-child(5)', dalam: tr(/Anisa/) }, { k: 100, w: 'bayarnya', w2: -0.05, nama: 'Saldo', tepi: -3 });
@@ -311,7 +321,7 @@ const L = module.exports = {
     await (await R.el(izin('Akses kasir'))).evaluate((e) => window.__siapGeser(e, 300)); await R.page.evaluate(() => window.__posisi(1)); await R.diam({ k: 103, w: 0.0, label: 'izin kasir' });
     await R.sorot(izin('Akses kasir'), { k: 103, w: 'Akses', w2: -0.05, nama: 'Akses kasir (POS)', tepi: 0 });
     await R.gulir(izin('Batalkan transaksi'), Y, { k: 104, w: -0.2, ms: 300 }); await R.sorot(izin('Batalkan transaksi'), { k: 104, w: 'Batalkan', w2: -0.05, nama: 'Batalkan transaksi kasir', tepi: 0 });
-    await R.gulir(izin('Ubah harga'), Y, { k: 105, w: -0.2, ms: 300 }); await R.sorot(izin('Ubah harga'), { k: 105, w: 'Ubah', w2: -0.05, nama: 'Ubah harga & diskon', tepi: 0 });
+    await R.gulir(izin('Ubah harga & diskon di Kasir'), Y, { k: 105, w: -0.2, ms: 300 }); await R.sorot(izin('Ubah harga & diskon di Kasir'), { k: 105, w: 'Ubah', w2: -0.05, nama: 'Ubah harga & diskon', tepi: 0 });
     D.izinSaya = [...tiruanAdmin.UMUM]; await kasir(R); await scan(R, 'TNKSA1'); await scan(R, 'PSHMN1'); await R.diam({ k: 106, w: 'Tanpa', label: 'Kasir terkunci' });
     await R.sorot([harga(0), disk(1)], { k: 106, w: 'harga,', w2: 'diskon,', nama: 'harga dan diskon', tepi: 4 });
     await R.sorot(b('Item Manual'), { k: 106, w: 'Item', w2: -0.05, nama: 'Item Manual', tepi: 3 });
