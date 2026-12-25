@@ -1,6 +1,6 @@
 # R01 · Rekap PO sampai tengah malam
 
-- **Status:** naskah disetujui pemilik 25 Des 2026; suara disetujui pemilik 25 Des 2026 14.04 WIB; gaya animasi disetujui pemilik 25 Des 2026 14.19 WIB; menunggu render penuh
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara disetujui pemilik 25 Des 2026 14.04 WIB; gaya animasi disetujui pemilik 25 Des 2026 14.19 WIB; render penuh selesai 25 Des 2026, menunggu penilaian akhir
 - **Seri:** Sehari Jadi Admin PO, episode 1 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `RekapPoDariChat` (`src/video/RekapPoDariChat.tsx`)
 - **Durasi:** 50,4 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps

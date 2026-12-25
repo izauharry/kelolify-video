@@ -1,6 +1,6 @@
 # R03 · Cek mutasi terus
 
-- **Status:** naskah disetujui pemilik 25 Des 2026; suara disetujui pemilik 25 Des 2026 14.04 WIB; pratinjau 1 disetujui pemilik 25 Des 2026 14.58 WIB; menunggu render penuh
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara disetujui pemilik 25 Des 2026 14.04 WIB; pratinjau 1 disetujui pemilik 25 Des 2026 14.58 WIB; render penuh selesai 25 Des 2026, menunggu penilaian akhir
 - **Seri:** Sehari Jadi Admin PO, episode 3 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `CekMutasiSatuSatu` (`src/video/CekMutasiSatuSatu.tsx`)
 - **Durasi:** 46,9 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
