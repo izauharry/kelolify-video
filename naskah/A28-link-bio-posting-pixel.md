@@ -1,6 +1,6 @@
 # A28 · Link Bio, Posting Otomatis, dan Pixel Iklan (serial tutorial admin)
 
-- **Status:** naskah versi 1 (171 kalimat, 18 langkah), menunggu persetujuan pemilik. Topik dipilih pemilik 25 Des 2026.
+- **Status:** naskah versi 1 (171 kalimat, 18 langkah) DISETUJUI pemilik 25 Des 2026 07.35 WIB. Topik dipilih pemilik 25 Des 2026.
 - **Data:** `naskah/tutorial/A28-link-bio-posting-pixel.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Permintaan pemilik:** bagian Link Bio menyebut tidak perlu lagi Linktree atau sejenisnya yang ada iklannya; bisa buat sendiri di website toko, gratis, tanpa iklan.
 
