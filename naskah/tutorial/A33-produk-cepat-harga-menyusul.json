@@ -1,0 +1,560 @@
+{
+  "id": "A33-produk-cepat-harga-menyusul",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, episode tambahan, penonton online shop yang tiap hari buka banyak PO (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 33",
+  "judul": "Buka PO dulu, harga menyusul",
+  "sorotJudul": "harga menyusul",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A33-produk-cepat-harga-menyusul",
+  "potong": {
+    "mulai": 0,
+    "selesai": 381.86
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Sehari buka 20 PO baru",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Buat Produk Cepat",
+      "mulai": 36.01
+    },
+    {
+      "nomor": 3,
+      "judul": "Pilih DP Nominal / Pcs",
+      "mulai": 75.57
+    },
+    {
+      "nomor": 4,
+      "judul": "Dari HP pelanggan",
+      "mulai": 99.85
+    },
+    {
+      "nomor": 5,
+      "judul": "Selama harga kosong",
+      "mulai": 125.26
+    },
+    {
+      "nomor": 6,
+      "judul": "DP nominal atau persen",
+      "mulai": 161.65
+    },
+    {
+      "nomor": 7,
+      "judul": "Isi yang dipesan saja",
+      "mulai": 186.07
+    },
+    {
+      "nomor": 8,
+      "judul": "Kalau nolnya kelebihan",
+      "mulai": 215.13
+    },
+    {
+      "nomor": 9,
+      "judul": "Sebelum dan sesudah",
+      "mulai": 236.46
+    },
+    {
+      "nomor": 10,
+      "judul": "Telanjur DP persen",
+      "mulai": 272.29
+    },
+    {
+      "nomor": 11,
+      "judul": "Kapan harga harus diisi",
+      "mulai": 292.55
+    },
+    {
+      "nomor": 12,
+      "judul": "Untungnya buat toko Anda",
+      "mulai": 315.71
+    },
+    {
+      "nomor": 13,
+      "judul": "Yang perlu dijaga",
+      "mulai": 334.78
+    },
+    {
+      "nomor": 14,
+      "judul": "Pilih cara yang pas",
+      "mulai": 365.12
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 3.57,
+      "teks": "Halo! Hari ini Anda buka berapa PO baru?"
+    },
+    {
+      "mulai": 3.92,
+      "selesai": 7.51,
+      "teks": "Banyak online shop yang sehari bisa buka 20 produk."
+    },
+    {
+      "mulai": 7.86,
+      "selesai": 11.66,
+      "teks": "Kalau yang dijual sarimbit, harganya banyak dan rumit."
+    },
+    {
+      "mulai": 12.01,
+      "selesai": 15.67,
+      "teks": "Ada gamis ibu, koko ayah, gamis anak, dan koko anak."
+    },
+    {
+      "mulai": 16.02,
+      "selesai": 20.39,
+      "teks": "Tiap model punya beberapa ukuran, dan harganya bisa beda-beda."
+    },
+    {
+      "mulai": 20.74,
+      "selesai": 24.54,
+      "teks": "Misalnya 4 model dan 4 ukuran, berarti sudah 16 harga."
+    },
+    {
+      "mulai": 24.89,
+      "selesai": 28.55,
+      "teks": "Kalau 20 produk, jadinya 320 harga yang harus diisi."
+    },
+    {
+      "mulai": 28.9,
+      "selesai": 32.07,
+      "teks": "Padahal, belum tentu semuanya ada yang pesan."
+    },
+    {
+      "mulai": 32.42,
+      "selesai": 35.66,
+      "teks": "Jadi buka PO-nya dulu saja, harganya menyusul."
+    },
+    {
+      "mulai": 36.36,
+      "selesai": 39.6,
+      "teks": "Klik menu Produk, lalu klik Buat Produk Cepat."
+    },
+    {
+      "mulai": 39.95,
+      "selesai": 43.75,
+      "teks": "Contohnya kita buat Sarimbit Kinanti dari Naura Daily."
+    },
+    {
+      "mulai": 44.1,
+      "selesai": 47.91,
+      "teks": "Isi nama, brand, Tanggal tutup PO, dan Estimasi Ready."
+    },
+    {
+      "mulai": 48.26,
+      "selesai": 51.92,
+      "teks": "Model dan ukurannya diisi lewat Tambah Grup Variasi."
+    },
+    {
+      "mulai": 52.27,
+      "selesai": 55.51,
+      "teks": "Di form ini memang tidak ada isian harga jual."
+    },
+    {
+      "mulai": 55.86,
+      "selesai": 60.15,
+      "teks": "Diskonnya dikosongkan, supaya ikut diskon tiap level di toko."
+    },
+    {
+      "mulai": 60.5,
+      "selesai": 63.39,
+      "teks": "Untuk modal, pilih Diskon %, misalnya 40."
+    },
+    {
+      "mulai": 63.74,
+      "selesai": 66.98,
+      "teks": "Artinya, modal Anda 60 persen dari harga jual."
+    },
+    {
+      "mulai": 67.33,
+      "selesai": 71.2,
+      "teks": "Angkanya terhitung sendiri setelah harga jualnya diisi."
+    },
+    {
+      "mulai": 71.55,
+      "selesai": 75.22,
+      "teks": "Penjelasan form yang lebih lengkap ada di episode 5."
+    },
+    {
+      "mulai": 75.92,
+      "selesai": 79.65,
+      "teks": "Kalau pakai DP, bagian ini jangan sampai salah pilih."
+    },
+    {
+      "mulai": 80.0,
+      "selesai": 83.66,
+      "teks": "Pilih Nominal / Pcs, misalnya Rp50.000."
+    },
+    {
+      "mulai": 84.01,
+      "selesai": 88.38,
+      "teks": "DP nominal tetap bisa ditagih, walaupun harganya masih kosong."
+    },
+    {
+      "mulai": 88.73,
+      "selesai": 93.16,
+      "teks": "Kalau pilih persen, sistem belum tahu persen dari harga berapa."
+    },
+    {
+      "mulai": 93.51,
+      "selesai": 96.61,
+      "teks": "Nanti kita lihat bedanya setelah PO ditutup."
+    },
+    {
+      "mulai": 96.96,
+      "selesai": 99.5,
+      "teks": "Tambahkan fotonya, lalu klik Simpan."
+    },
+    {
+      "mulai": 100.2,
+      "selesai": 102.87,
+      "teks": "Sekarang kita lihat dari HP pelanggan."
+    },
+    {
+      "mulai": 103.22,
+      "selesai": 106.6,
+      "teks": "Di bawah nama produknya tertulis Harga menyusul."
+    },
+    {
+      "mulai": 106.95,
+      "selesai": 111.67,
+      "teks": "Pelanggan tetap bisa pilih model, ukuran, lalu pesan seperti biasa."
+    },
+    {
+      "mulai": 112.02,
+      "selesai": 116.6,
+      "teks": "Misalnya Hesti, levelnya Reseller, pesan gamis ibu dan koko ayah."
+    },
+    {
+      "mulai": 116.95,
+      "selesai": 120.96,
+      "teks": "Lalu Yuni, levelnya Agen, pesan gamis ibu dan gamis anak."
+    },
+    {
+      "mulai": 121.31,
+      "selesai": 124.91,
+      "teks": "Dari 16 pilihan tadi, yang dipesan ternyata cuma 3."
+    },
+    {
+      "mulai": 125.61,
+      "selesai": 129.55,
+      "teks": "Sekarang buka menu PreOrder, lalu klik Sarimbit Kinanti."
+    },
+    {
+      "mulai": 129.9,
+      "selesai": 135.04,
+      "teks": "Pesanannya sudah 4 pcs, tapi Total Transaksi masih Rp0."
+    },
+    {
+      "mulai": 135.39,
+      "selesai": 138.28,
+      "teks": "Estimasi Profit juga belum bisa dihitung."
+    },
+    {
+      "mulai": 138.63,
+      "selesai": 142.78,
+      "teks": "Jadi jangan kaget kalau angka penjualannya kelihatan kecil."
+    },
+    {
+      "mulai": 143.13,
+      "selesai": 147.36,
+      "teks": "Di keep Hesti, barangnya juga masih tertulis Harga menyusul."
+    },
+    {
+      "mulai": 147.71,
+      "selesai": 152.71,
+      "teks": "Kalau dibuatkan tagihan sekarang, Anda harus mengetik harganya sendiri."
+    },
+    {
+      "mulai": 153.06,
+      "selesai": 156.72,
+      "teks": "Hati-hati, angka 0 di sini artinya barangnya gratis."
+    },
+    {
+      "mulai": 157.07,
+      "selesai": 161.3,
+      "teks": "Jadi lebih aman isi harga produknya dulu, baru buat tagihan."
+    },
+    {
+      "mulai": 162.0,
+      "selesai": 165.38,
+      "teks": "Setelah PO ditutup, DP nominal langsung ditagih."
+    },
+    {
+      "mulai": 165.73,
+      "selesai": 170.02,
+      "teks": "Hesti pesan 2 pcs, jadi tagihan DP-nya Rp100.000."
+    },
+    {
+      "mulai": 170.37,
+      "selesai": 174.17,
+      "teks": "Bandingkan dengan Gamis Kinanti yang DP-nya 30 persen."
+    },
+    {
+      "mulai": 174.52,
+      "selesai": 179.03,
+      "teks": "Harganya belum ada, jadi DP-nya terhitung Rp0."
+    },
+    {
+      "mulai": 179.38,
+      "selesai": 181.7,
+      "teks": "Tagihan DP-nya juga tidak dibuat."
+    },
+    {
+      "mulai": 182.05,
+      "selesai": 185.72,
+      "teks": "Makanya untuk harga menyusul, pakai DP nominal saja."
+    },
+    {
+      "mulai": 186.42,
+      "selesai": 189.87,
+      "teks": "Harga dari supplier sudah ada? Sekarang kita isi."
+    },
+    {
+      "mulai": 190.22,
+      "selesai": 194.3,
+      "teks": "PO-nya sudah ditutup, dan pesanannya sudah masuk Produksi."
+    },
+    {
+      "mulai": 194.65,
+      "selesai": 197.26,
+      "teks": "Buka produknya, lalu klik Atur Harga."
+    },
+    {
+      "mulai": 197.61,
+      "selesai": 200.64,
+      "teks": "Lihat, yang muncul cuma 3 varian, bukan 16."
+    },
+    {
+      "mulai": 200.99,
+      "selesai": 204.23,
+      "teks": "Gamis ibu ukuran M, isi Rp285.000."
+    },
+    {
+      "mulai": 204.58,
+      "selesai": 210.77,
+      "teks": "Koko ayah XL, Rp195.000, ditambah Rp15.000 di kolom Tambahan."
+    },
+    {
+      "mulai": 211.12,
+      "selesai": 214.78,
+      "teks": "Gamis anak ukuran S, harganya Rp175.000."
+    },
+    {
+      "mulai": 215.48,
+      "selesai": 219.08,
+      "teks": "Bagaimana kalau salah ketik, nolnya kelebihan satu?"
+    },
+    {
+      "mulai": 219.43,
+      "selesai": 223.02,
+      "teks": "Misalnya gamis anak terketik Rp1.750.000."
+    },
+    {
+      "mulai": 223.37,
+      "selesai": 227.52,
+      "teks": "Waktu klik Simpan, muncul pertanyaan, Harganya sudah benar?"
+    },
+    {
+      "mulai": 227.87,
+      "selesai": 231.46,
+      "teks": "Klik Perbaiki, betulkan angkanya, lalu Simpan lagi."
+    },
+    {
+      "mulai": 231.81,
+      "selesai": 236.11,
+      "teks": "Tetap cek sendiri, karena harganya langsung masuk ke pesanan."
+    },
+    {
+      "mulai": 236.81,
+      "selesai": 238.92,
+      "teks": "Sekarang buka lagi keep Hesti."
+    },
+    {
+      "mulai": 239.27,
+      "selesai": 244.2,
+      "teks": "Tadi tertulis Harga menyusul, sekarang totalnya Rp447.000."
+    },
+    {
+      "mulai": 244.55,
+      "selesai": 248.07,
+      "teks": "Diskon Reseller 10 persen sudah dihitung otomatis."
+    },
+    {
+      "mulai": 248.42,
+      "selesai": 253.49,
+      "teks": "Yuni levelnya Agen, diskonnya 15 persen, totalnya Rp391.000."
+    },
+    {
+      "mulai": 253.84,
+      "selesai": 257.93,
+      "teks": "Gamis ibunya sama, tapi harga mereka beda sesuai levelnya."
+    },
+    {
+      "mulai": 258.28,
+      "selesai": 262.64,
+      "teks": "Anda cukup isi harga sekali, tidak perlu menghitung satu-satu."
+    },
+    {
+      "mulai": 262.99,
+      "selesai": 267.57,
+      "teks": "Di PreOrder, Total Transaksi sekarang jadi Rp838.000."
+    },
+    {
+      "mulai": 267.92,
+      "selesai": 271.94,
+      "teks": "Estimasi Profit juga sudah keluar, Rp259.000."
+    },
+    {
+      "mulai": 272.64,
+      "selesai": 276.16,
+      "teks": "Lalu Gamis Kinanti tadi, yang DP-nya pakai persen?"
+    },
+    {
+      "mulai": 276.51,
+      "selesai": 281.08,
+      "teks": "Setelah harganya diisi, DP Hesti terhitung Rp54.000."
+    },
+    {
+      "mulai": 281.43,
+      "selesai": 284.04,
+      "teks": "Tapi tagihannya tidak keluar sendiri."
+    },
+    {
+      "mulai": 284.39,
+      "selesai": 287.77,
+      "teks": "Buka keep Hesti, lalu klik Terbitkan Tagihan DP."
+    },
+    {
+      "mulai": 288.12,
+      "selesai": 292.2,
+      "teks": "Kalau yang pesan banyak, ini harus diulang tiap pelanggan."
+    },
+    {
+      "mulai": 292.9,
+      "selesai": 296.99,
+      "teks": "Paling lambat, isi harganya sebelum tagihan barang dibuat."
+    },
+    {
+      "mulai": 297.34,
+      "selesai": 301.64,
+      "teks": "Lebih bagus lagi, langsung isi begitu supplier memberi harga."
+    },
+    {
+      "mulai": 301.99,
+      "selesai": 306.35,
+      "teks": "Ada yang kelewat? Buka Pusat Tindakan, lalu Harga Belum Diisi."
+    },
+    {
+      "mulai": 306.7,
+      "selesai": 311.21,
+      "teks": "Di situ ada barang yang sudah ready, tapi harganya masih kosong."
+    },
+    {
+      "mulai": 311.56,
+      "selesai": 315.36,
+      "teks": "Klik Atur Harga, dan Anda langsung masuk ke produknya."
+    },
+    {
+      "mulai": 316.06,
+      "selesai": 318.53,
+      "teks": "Jadi, apa untungnya pakai cara ini?"
+    },
+    {
+      "mulai": 318.88,
+      "selesai": 322.89,
+      "teks": "PO bisa dibuka hari itu juga, tanpa menunggu semua harga."
+    },
+    {
+      "mulai": 323.24,
+      "selesai": 327.32,
+      "teks": "Admin tidak perlu mengisi harga produk yang tidak dipesan."
+    },
+    {
+      "mulai": 327.67,
+      "selesai": 331.2,
+      "teks": "Contohnya tadi, dari 16 harga, yang diisi cukup 3."
+    },
+    {
+      "mulai": 331.55,
+      "selesai": 334.43,
+      "teks": "Harga tiap level juga terhitung otomatis."
+    },
+    {
+      "mulai": 335.13,
+      "selesai": 338.02,
+      "teks": "Tapi ada juga yang perlu Anda perhatikan."
+    },
+    {
+      "mulai": 338.37,
+      "selesai": 342.6,
+      "teks": "Pelanggan belum tahu harganya, jadi pasti ada yang bertanya."
+    },
+    {
+      "mulai": 342.95,
+      "selesai": 347.38,
+      "teks": "Sudah punya kisaran harga? Klik Edit, lalu isi Harga Perkiraan."
+    },
+    {
+      "mulai": 347.73,
+      "selesai": 351.82,
+      "teks": "Angkanya tampil sebagai perkiraan, dan tidak ikut ditagih."
+    },
+    {
+      "mulai": 352.17,
+      "selesai": 356.67,
+      "teks": "Kabari pelanggan setelah harganya diisi, sebelum mereka ditagih."
+    },
+    {
+      "mulai": 357.02,
+      "selesai": 361.04,
+      "teks": "Satu lagi, harga yang menyusul tidak ikut dipotong promo."
+    },
+    {
+      "mulai": 361.39,
+      "selesai": 364.77,
+      "teks": "Jadi untuk produk promo, isi harganya dari awal."
+    },
+    {
+      "mulai": 365.47,
+      "selesai": 370.4,
+      "teks": "Kalau produknya sedikit dan harganya sudah pasti, pakai Tambah Produk."
+    },
+    {
+      "mulai": 370.75,
+      "selesai": 374.69,
+      "teks": "Kalau tiap hari buka banyak PO, pakai Buat Produk Cepat."
+    },
+    {
+      "mulai": 375.04,
+      "selesai": 379.06,
+      "teks": "Coba dulu dari satu sarimbit yang mau Anda buka hari ini."
+    },
+    {
+      "mulai": 379.41,
+      "selesai": 381.01,
+      "teks": "Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Banyak PO tiap hari? Pakai Buat Produk Cepat",
+    "Pakai DP Nominal / Pcs, jangan persen",
+    "Atur Harga: isi varian yang dipesan saja",
+    "Harga tiap level terhitung otomatis",
+    "Isi harga sebelum tagihan barang dibuat"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Tiap hari buka banyak PO dan harganya rumit? Buka PO-nya dulu, harganya menyusul. Ini simulasi lengkapnya, dari dampaknya sampai cara isi harganya.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#preorder"
+    ]
+  }
+}
