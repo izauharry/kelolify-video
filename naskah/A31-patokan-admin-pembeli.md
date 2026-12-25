@@ -1,6 +1,6 @@
 # A31 · Patokan kerja admin pembeli (serial tutorial admin)
 
-- **Status:** naskah versi 3 (125 kalimat, 16 langkah), MENUNGGU persetujuan pemilik. Diminta pemilik 25 Des 2026.
+- **Status:** naskah versi 3 (125 kalimat, 16 langkah) DISETUJUI pemilik 25 Des 2026 22.27 WIB. Diminta pemilik 25 Des 2026.
 - **Data:** `naskah/tutorial/A31-patokan-admin-pembeli.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Permintaan pemilik:** patokan kerja admin yang melayani pembeli (pasangan A30, admin supplier), termasuk serah terima ke admin gudang
   lewat rekap barang di Pengiriman supaya barang diambil dari rak sekali jalan. Admin gudang opsional, kadang dirangkap.
