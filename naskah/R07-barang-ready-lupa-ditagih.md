@@ -1,6 +1,6 @@
 # R07 · Barang ready, lupa ditagih
 
-- **Status:** naskah disetujui pemilik 25 Des 2026 20.31 WIB; suara di-ACC 25 Des 2026 20.40 WIB; pratinjau di-ACC 25 Des 21.04 WIB, render penuh
+- **Status:** naskah disetujui pemilik 25 Des 2026 20.31 WIB; suara di-ACC 25 Des 2026 20.40 WIB; selesai, versi akhir di-OK 26 Des 2026 00.39 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 7 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `BarangReadyLupaDitagih`
 - **Durasi:** perkiraan 52 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
