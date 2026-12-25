@@ -285,6 +285,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Windows sebelum mulai; di bawah ±4 GB pakai `--serentak 2` dan `--cache-video 300` (A15: 12 bingkai/dtk, episode 11 menit selesai 54 menit tanpa gagal). Jalankan ulang perintah yang sama: potongan yang jadi dipakai lagi.
    **Antrean di PC dipasang terlepas dari sesi** (A19, 25 Des 2026): sesi PC bisa dijeda saat menganggur dan penantian di dalamnya ikut berhenti. Pakai `antre.ps1` di `out/kirim-<id>`
    yang menunggu mp4 episode sebelumnya, lalu merender dan mengulang sendiri kalau gagal (A19 gagal dua kali karena memori walaupun `--serentak 2`, lolos di ulangan ketiga).
+   **RAM PC 32 GB sejak 25 Des 2026:** `--serentak 4 --cache-video 600` lancar (A23, 16–19 bingkai/dtk). PC mati di tengah render: cek jumlah bingkai tiap potongan, lalu jalankan ulang.
+   **Tanda lolos dibuat sesudah commit terakhir:** kuncinya ikut berubah bila `scripts/rekam/` berubah, jadi jalankan cek-sop pada commit yang dikirim ke PC, baru bungkus asetnya.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
@@ -402,6 +404,11 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   sendiri. Direkam lewat tengah malam → jam halaman digeser ke siang, kalau tidak "Hari Ini" kosong. Setelan yang disimpan di satu langkah ikut dibawa ke langkah
   berikutnya. Teks ber-huruf besar dari gaya (`uppercase`) dicari dengan RegExp `/i`. Sorot tidak dimulai saat guliran belum berhenti (`cek-sop` membacanya sebagai garis memotong tulisan).
   Kata pemicu klik yang muncul dua kali dalam satu kalimat ("Manajemen Admin, bagian Perizinan Admin") ditulis `Admin#2` atau dengan detik; `susun-reel.py` berhenti kalau urutan kliknya terbalik.
+- **Pelajaran A23** (25 Des 2026): (a) situs contoh menampilkan "bukan robot" saat beberapa utas merekam: jangan dilewati. Episode yang datanya sepenuhnya
+  tiruan direkam dari salinan aplikasi (`scripts/rekam/lokal/siapkan.sh` + `peramban.cjs`), **wajib** bersama `*-tiruan.cjs` yang memblokir semua tulisan.
+  Peramban butuh `LANG=id_ID.UTF-8`, kalau tidak kolom tanggal tampil mm/dd/yyyy. (b) Kartu angka di laporan disorot satu kartu penuh, bukan judulnya saja.
+  (c) Tabel yang bisa digeser menyamping: geser dulu sampai kolom yang disebut terlihat; `reel.cjs` memotong kotak baris di tepi wadahnya.
+  (d) Kalimat yang dibuat ulang sesudah suara disetujui disebut menitnya saat mengirim pratinjau, supaya pemilik bisa mendengarnya.
 - **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
   belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
   dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).

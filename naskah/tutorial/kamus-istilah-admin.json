@@ -1402,10 +1402,6 @@
       "tempat": "admin, Tagihan, detail tagihan"
     },
     {
-      "istilah": "Catat Pembayaran",
-      "tempat": "admin, Tagihan, detail tagihan"
-    },
-    {
       "istilah": "Batalkan Pembayaran",
       "tempat": "admin, Tagihan, detail tagihan"
     },
@@ -1415,10 +1411,6 @@
     },
     {
       "istilah": "Tunai",
-      "tempat": "admin, Tagihan, Catat Pembayaran"
-    },
-    {
-      "istilah": "Potong Saldo",
       "tempat": "admin, Tagihan, Catat Pembayaran"
     },
     {
@@ -2924,6 +2916,122 @@
     {
       "istilah": "Promo",
       "tempat": "admin, Promo & Diskon, Pilih yang mana?"
+    },
+    {
+      "istilah": "Daftar Biaya",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Kategori Biaya",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Anggaran",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Aset Tetap & Penyusutan",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Aset Tetap",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Prive",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Setoran Modal",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Saldo Ekspedisi",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Simpan Biaya",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Sumber Dana (bayar dari)",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Bukti / Nota",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Tambah Biaya Rutin",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Tambah Anggaran",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Pembelian Aset",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Catat Prive",
+      "tempat": "admin, Biaya Operasional"
+    },
+    {
+      "istilah": "Laba Rugi",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Penjualan Bersih",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Modal Barang Terjual",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Laba Kotor",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Laba Bersih",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Uang Masuk (Kas)",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Penjualan vs Uang Masuk",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Tutup Buku",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Modal produk belum lengkap",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Analisa Laba per Produk",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Laba per Tagihan Lunas",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Piutang",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Arus Kas",
+      "tempat": "admin, Laporan"
+    },
+    {
+      "istilah": "Neraca",
+      "tempat": "admin, Laporan"
     },
     {
       "istilah": "Pembeli Umum",
