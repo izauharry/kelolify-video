@@ -1,0 +1,1068 @@
+{
+  "id": "A28-link-bio-posting-pixel",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan.",
+  "label": "Tutorial admin · Episode 28",
+  "judul": "Link Bio, Posting, & Pixel",
+  "sorotJudul": "Link Bio",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A28-link-bio-posting-pixel",
+  "potong": {
+    "mulai": 0,
+    "selesai": 726.71
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Media Sosial & Marketplace",
+      "mulai": 0.7
+    },
+    {
+      "nomor": 2,
+      "judul": "Isi link media sosial toko",
+      "mulai": 40.21
+    },
+    {
+      "nomor": 3,
+      "judul": "Link Bio: isi profil",
+      "mulai": 75.0
+    },
+    {
+      "nomor": 4,
+      "judul": "Link Bio: atur tampilan",
+      "mulai": 123.13
+    },
+    {
+      "nomor": 5,
+      "judul": "Link Bio: isi dengan blok",
+      "mulai": 159.32
+    },
+    {
+      "nomor": 6,
+      "judul": "Link Bio: urutan dan jadwal",
+      "mulai": 236.42
+    },
+    {
+      "nomor": 7,
+      "judul": "Link Bio: publikasikan",
+      "mulai": 266.56
+    },
+    {
+      "nomor": 8,
+      "judul": "Link Bio: baca statistiknya",
+      "mulai": 305.9
+    },
+    {
+      "nomor": 9,
+      "judul": "Posting Otomatis: persiapan",
+      "mulai": 339.07
+    },
+    {
+      "nomor": 10,
+      "judul": "Buat kode akses dari Meta",
+      "mulai": 385.68
+    },
+    {
+      "nomor": 11,
+      "judul": "Sambungkan dan nyalakan",
+      "mulai": 451.37
+    },
+    {
+      "nomor": 12,
+      "judul": "Cek hasil dan produk lama",
+      "mulai": 498.13
+    },
+    {
+      "nomor": 13,
+      "judul": "Sambungkan Threads",
+      "mulai": 532.14
+    },
+    {
+      "nomor": 14,
+      "judul": "Pixel Iklan: Meta dan TikTok",
+      "mulai": 565.31
+    },
+    {
+      "nomor": 15,
+      "judul": "Pixel Iklan: Google & server",
+      "mulai": 615.52
+    },
+    {
+      "nomor": 16,
+      "judul": "Buat Link Kampanye",
+      "mulai": 656.29
+    },
+    {
+      "nomor": 17,
+      "judul": "Banner privasi, lalu simpan",
+      "mulai": 691.72
+    },
+    {
+      "nomor": 18,
+      "judul": "Mulai dari Link Bio",
+      "mulai": 710.1
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.7,
+      "selesai": 5.21,
+      "teks": "Halo! Link di bio Instagram toko Anda sekarang mengarah ke mana?"
+    },
+    {
+      "mulai": 5.56,
+      "selesai": 10.56,
+      "teks": "Kelolify punya tiga alat supaya orang dari media sosial sampai ke toko.",
+      "sorot": "Kelolify"
+    },
+    {
+      "mulai": 10.91,
+      "selesai": 14.29,
+      "teks": "Ada Link Bio, Posting Otomatis, dan Pixel Iklan.",
+      "sorot": "Link Bio"
+    },
+    {
+      "mulai": 14.64,
+      "selesai": 18.44,
+      "teks": "Link Bio mengumpulkan semua link toko di satu halaman.",
+      "sorot": "Link Bio"
+    },
+    {
+      "mulai": 18.79,
+      "selesai": 24.0,
+      "teks": "Posting Otomatis mengirim produk baru ke Instagram, Facebook, dan Threads.",
+      "sorot": "Posting Otomatis"
+    },
+    {
+      "mulai": 24.35,
+      "selesai": 27.87,
+      "teks": "Pixel Iklan mencatat hasil iklan yang Anda pasang.",
+      "sorot": "Pixel Iklan"
+    },
+    {
+      "mulai": 28.22,
+      "selesai": 31.25,
+      "teks": "Untuk membukanya, klik Akun di kanan bawah.",
+      "sorot": "Akun"
+    },
+    {
+      "mulai": 31.6,
+      "selesai": 34.21,
+      "teks": "Lalu klik Media Sosial & Marketplace.",
+      "sorot": "Media Sosial & Marketplace"
+    },
+    {
+      "mulai": 34.56,
+      "selesai": 39.56,
+      "teks": "Kalau menunya tidak ada, minta izin Pengaturan Website ke pemilik toko.",
+      "sorot": "Pengaturan Website"
+    },
+    {
+      "mulai": 40.21,
+      "selesai": 44.15,
+      "teks": "Sebelum membuat Link Bio, isi dulu link media sosialnya."
+    },
+    {
+      "mulai": 44.5,
+      "selesai": 47.11,
+      "teks": "Klik Link Media Sosial & Marketplace.",
+      "sorot": "Link Media Sosial & Marketplace"
+    },
+    {
+      "mulai": 47.46,
+      "selesai": 52.03,
+      "teks": "Misalnya Instagram. Centang Tampil, lalu tempel link profil toko.",
+      "sorot": "Tampil"
+    },
+    {
+      "mulai": 52.38,
+      "selesai": 56.68,
+      "teks": "Untuk WhatsApp, cukup isi nomornya. Link-nya dibuat otomatis.",
+      "sorot": "WhatsApp"
+    },
+    {
+      "mulai": 57.03,
+      "selesai": 59.7,
+      "teks": "Kalau sudah, klik Simpan Media Sosial.",
+      "sorot": "Simpan Media Sosial"
+    },
+    {
+      "mulai": 60.05,
+      "selesai": 64.63,
+      "teks": "Di bawahnya ada link Shopee, TikTok Shop, Tokopedia, dan lainnya.",
+      "sorot": "Shopee"
+    },
+    {
+      "mulai": 64.98,
+      "selesai": 69.07,
+      "teks": "Bagian ini punya tombol sendiri, yaitu Simpan Marketplace.",
+      "sorot": "Simpan Marketplace"
+    },
+    {
+      "mulai": 69.42,
+      "selesai": 74.35,
+      "teks": "Logonya otomatis tampil di beranda toko, dan bisa dipakai di Link Bio.",
+      "sorot": "Link Bio"
+    },
+    {
+      "mulai": 75.0,
+      "selesai": 77.6,
+      "teks": "Sekarang kembali, lalu klik Link Bio.",
+      "sorot": "Link Bio"
+    },
+    {
+      "mulai": 77.95,
+      "selesai": 82.04,
+      "teks": "Anda tidak perlu lagi pakai Linktree atau yang sejenisnya."
+    },
+    {
+      "mulai": 82.39,
+      "selesai": 87.32,
+      "teks": "Yang gratis kadang ada iklannya, dan alamatnya bukan alamat toko Anda."
+    },
+    {
+      "mulai": 87.67,
+      "selesai": 91.4,
+      "teks": "Di sini Anda bisa buat sendiri, di website toko Anda."
+    },
+    {
+      "mulai": 91.75,
+      "selesai": 93.55,
+      "teks": "Gratis, dan tanpa iklan."
+    },
+    {
+      "mulai": 93.9,
+      "selesai": 99.25,
+      "teks": "Alamatnya juga gampang diingat: alamat toko Anda, ditambah garis miring bio."
+    },
+    {
+      "mulai": 99.6,
+      "selesai": 103.19,
+      "teks": "Mulai dari Profil. Nama tampilan boleh dikosongkan.",
+      "sorot": "Profil"
+    },
+    {
+      "mulai": 103.54,
+      "selesai": 106.5,
+      "teks": "Kalau kosong, yang dipakai nama toko Anda."
+    },
+    {
+      "mulai": 106.85,
+      "selesai": 109.74,
+      "teks": "Di Bio singkat, tulis apa yang Anda jual.",
+      "sorot": "Bio singkat"
+    },
+    {
+      "mulai": 110.09,
+      "selesai": 114.38,
+      "teks": "Misalnya, grosir gamis dan hijab, kirim ke seluruh Indonesia."
+    },
+    {
+      "mulai": 114.73,
+      "selesai": 119.17,
+      "teks": "Logonya diambil dari logo toko, jadi tidak perlu diunggah lagi."
+    },
+    {
+      "mulai": 119.52,
+      "selesai": 122.48,
+      "teks": "Bentuknya bisa bulat, atau kotak membulat.",
+      "sorot": "bulat"
+    },
+    {
+      "mulai": 123.13,
+      "selesai": 126.58,
+      "teks": "Lanjut ke Tampilan. Ada enam template siap pakai.",
+      "sorot": "Tampilan"
+    },
+    {
+      "mulai": 126.93,
+      "selesai": 129.75,
+      "teks": "Warna Toko mengikuti warna website Anda.",
+      "sorot": "Warna Toko"
+    },
+    {
+      "mulai": 130.1,
+      "selesai": 133.83,
+      "teks": "Mau yang kalem untuk busana muslim? Coba Kertas Krem.",
+      "sorot": "Kertas Krem"
+    },
+    {
+      "mulai": 134.18,
+      "selesai": 138.19,
+      "teks": "Klik templatenya, lalu klik OK di pertanyaan yang muncul."
+    },
+    {
+      "mulai": 138.54,
+      "selesai": 141.92,
+      "teks": "Yang berubah hanya warna, font, dan bentuk logo."
+    },
+    {
+      "mulai": 142.27,
+      "selesai": 144.31,
+      "teks": "Tombol dan isinya tetap aman."
+    },
+    {
+      "mulai": 144.66,
+      "selesai": 149.38,
+      "teks": "Mau atur sendiri? Latarnya bisa warna polos, gradient, atau gambar.",
+      "sorot": "gambar"
+    },
+    {
+      "mulai": 149.73,
+      "selesai": 154.03,
+      "teks": "Kalau latarnya gelap, pilih Teks terang supaya tetap terbaca.",
+      "sorot": "Teks terang"
+    },
+    {
+      "mulai": 154.38,
+      "selesai": 158.67,
+      "teks": "Gaya tombol, sudut tombol, warna, dan font juga bisa diganti."
+    },
+    {
+      "mulai": 159.32,
+      "selesai": 162.77,
+      "teks": "Isi halamannya disusun dari blok. Ada enam jenis.",
+      "sorot": "blok"
+    },
+    {
+      "mulai": 163.12,
+      "selesai": 166.58,
+      "teks": "Tombol, untuk membuka halaman atau link apa saja.",
+      "sorot": "Tombol"
+    },
+    {
+      "mulai": 166.93,
+      "selesai": 171.08,
+      "teks": "Klik Tombol, lalu isi namanya, misalnya Lihat Semua Produk.",
+      "sorot": "Tombol"
+    },
+    {
+      "mulai": 171.43,
+      "selesai": 175.73,
+      "teks": "Di sebelah kotak link, klik Pilih untuk memilih halaman toko.",
+      "sorot": "Pilih"
+    },
+    {
+      "mulai": 176.08,
+      "selesai": 180.51,
+      "teks": "Bisa ke Beranda, produk tertentu, kategori, merek, atau Daftar.",
+      "sorot": "Beranda"
+    },
+    {
+      "mulai": 180.86,
+      "selesai": 185.3,
+      "teks": "Kalau mau ke website lain, tempel link lengkapnya di kotak itu."
+    },
+    {
+      "mulai": 185.65,
+      "selesai": 188.47,
+      "teks": "Lalu pilih gambar kecil untuk tombolnya."
+    },
+    {
+      "mulai": 188.82,
+      "selesai": 193.53,
+      "teks": "Berikutnya WhatsApp. Pilih nomor toko, atau nomor salah satu admin.",
+      "sorot": "WhatsApp"
+    },
+    {
+      "mulai": 193.88,
+      "selesai": 198.6,
+      "teks": "Isi juga Pesan otomatis, misalnya: Halo Kak, saya mau tanya grosir.",
+      "sorot": "Pesan otomatis"
+    },
+    {
+      "mulai": 198.95,
+      "selesai": 203.6,
+      "teks": "Jadi pelanggan tinggal klik kirim, tidak perlu mengetik dari awal."
+    },
+    {
+      "mulai": 203.95,
+      "selesai": 208.67,
+      "teks": "Katalog Produk menampilkan barang jualan Anda langsung di Link Bio.",
+      "sorot": "Katalog Produk"
+    },
+    {
+      "mulai": 209.02,
+      "selesai": 214.51,
+      "teks": "Isinya bisa produk terbaru, kategori tertentu, etalase pilihan, atau semuanya."
+    },
+    {
+      "mulai": 214.86,
+      "selesai": 219.16,
+      "teks": "Anda juga bisa pilih hanya Pre-Order, atau hanya Ready Stock.",
+      "sorot": "Ready Stock"
+    },
+    {
+      "mulai": 219.51,
+      "selesai": 222.4,
+      "teks": "Jumlahnya bebas, paling banyak 24 produk."
+    },
+    {
+      "mulai": 222.75,
+      "selesai": 226.62,
+      "teks": "Media Sosial menampilkan link yang tadi sudah kita isi.",
+      "sorot": "Media Sosial"
+    },
+    {
+      "mulai": 226.97,
+      "selesai": 231.55,
+      "teks": "Banner Promo untuk satu gambar besar, misalnya promo akhir bulan.",
+      "sorot": "Banner Promo"
+    },
+    {
+      "mulai": 231.9,
+      "selesai": 235.77,
+      "teks": "Dan Teks, untuk info singkat seperti minimal pembelian.",
+      "sorot": "Teks"
+    },
+    {
+      "mulai": 236.42,
+      "selesai": 240.29,
+      "teks": "Urutan bloknya bisa diubah dengan panah naik dan turun."
+    },
+    {
+      "mulai": 240.64,
+      "selesai": 244.37,
+      "teks": "Taruh yang paling penting di atas, misalnya WhatsApp.",
+      "sorot": "WhatsApp"
+    },
+    {
+      "mulai": 244.72,
+      "selesai": 248.46,
+      "teks": "Mau disembunyikan sebentar? Hilangkan centang Tampil.",
+      "sorot": "Tampil"
+    },
+    {
+      "mulai": 248.81,
+      "selesai": 253.1,
+      "teks": "Tombol merah bergambar tempat sampah untuk menghapus bloknya."
+    },
+    {
+      "mulai": 253.45,
+      "selesai": 257.75,
+      "teks": "Untuk promo yang ada batas waktunya, klik Atur jadwal tampil.",
+      "sorot": "Atur jadwal tampil"
+    },
+    {
+      "mulai": 258.1,
+      "selesai": 261.34,
+      "teks": "Isi Tampil mulai dan Sampai, dengan waktu WIB.",
+      "sorot": "Tampil mulai"
+    },
+    {
+      "mulai": 261.69,
+      "selesai": 265.91,
+      "teks": "Setelah waktunya lewat, bloknya hilang sendiri dari halaman."
+    },
+    {
+      "mulai": 266.56,
+      "selesai": 269.24,
+      "teks": "Sebelum tayang, cek dulu di Pratinjau.",
+      "sorot": "Pratinjau"
+    },
+    {
+      "mulai": 269.59,
+      "selesai": 273.81,
+      "teks": "Belum selesai? Klik Simpan Draft, lalu lanjutkan kapan saja.",
+      "sorot": "Simpan Draft"
+    },
+    {
+      "mulai": 274.16,
+      "selesai": 278.25,
+      "teks": "Selama masih draft, pengunjung belum melihat perubahannya."
+    },
+    {
+      "mulai": 278.6,
+      "selesai": 281.06,
+      "teks": "Kalau sudah pas, klik Publikasikan.",
+      "sorot": "Publikasikan"
+    },
+    {
+      "mulai": 281.41,
+      "selesai": 285.29,
+      "teks": "Perubahan Anda otomatis disimpan, lalu langsung tayang."
+    },
+    {
+      "mulai": 285.64,
+      "selesai": 289.58,
+      "teks": "Berubah pikiran sebelum tayang? Klik Batalkan perubahan.",
+      "sorot": "Batalkan perubahan"
+    },
+    {
+      "mulai": 289.93,
+      "selesai": 293.1,
+      "teks": "Isinya kembali ke versi yang terakhir tayang."
+    },
+    {
+      "mulai": 293.45,
+      "selesai": 295.25,
+      "teks": "Sekarang klik Salin link.",
+      "sorot": "Salin link"
+    },
+    {
+      "mulai": 295.6,
+      "selesai": 300.74,
+      "teks": "Buka profil Instagram toko, klik Edit profil, lalu tempel di bagian link."
+    },
+    {
+      "mulai": 301.09,
+      "selesai": 305.25,
+      "teks": "Link yang sama bisa dipasang di TikTok dan status WhatsApp."
+    },
+    {
+      "mulai": 305.9,
+      "selesai": 309.14,
+      "teks": "Sudah dipasang? Hasilnya ada di tab Statistik.",
+      "sorot": "Statistik"
+    },
+    {
+      "mulai": 309.49,
+      "selesai": 312.02,
+      "teks": "Pilih 7 hari, 30 hari, atau 90 hari.",
+      "sorot": "30 hari"
+    },
+    {
+      "mulai": 312.37,
+      "selesai": 315.96,
+      "teks": "Pengunjung adalah orang yang membuka Link Bio Anda.",
+      "sorot": "Pengunjung"
+    },
+    {
+      "mulai": 316.31,
+      "selesai": 319.76,
+      "teks": "Total ketukan menghitung semua klik di tombolnya.",
+      "sorot": "Total ketukan"
+    },
+    {
+      "mulai": 320.11,
+      "selesai": 324.55,
+      "teks": "Pengunjung yang mengetuk dihitung sekali per orang setiap hari.",
+      "sorot": "Pengunjung yang mengetuk"
+    },
+    {
+      "mulai": 324.9,
+      "selesai": 329.55,
+      "teks": "Di bawahnya kelihatan tombol dan produk yang paling sering diklik."
+    },
+    {
+      "mulai": 329.9,
+      "selesai": 333.7,
+      "teks": "Ada juga asalnya, misalnya dari Instagram atau TikTok."
+    },
+    {
+      "mulai": 334.05,
+      "selesai": 338.42,
+      "teks": "Tombol yang jarang diklik bisa diganti, atau dipindah ke atas."
+    },
+    {
+      "mulai": 339.07,
+      "selesai": 341.11,
+      "teks": "Berikutnya, Posting Otomatis.",
+      "sorot": "Posting Otomatis"
+    },
+    {
+      "mulai": 341.46,
+      "selesai": 346.25,
+      "teks": "Biasanya setiap ada produk baru, fotonya diunggah lagi ke Instagram."
+    },
+    {
+      "mulai": 346.6,
+      "selesai": 350.75,
+      "teks": "Nama, harga, dan link-nya juga ditulis ulang satu per satu."
+    },
+    {
+      "mulai": 351.1,
+      "selesai": 354.41,
+      "teks": "Dengan ini, cukup simpan produknya di Kelolify.",
+      "sorot": "Kelolify"
+    },
+    {
+      "mulai": 354.76,
+      "selesai": 359.06,
+      "teks": "Foto, nama, harga, link, dan deskripsinya diposting otomatis."
+    },
+    {
+      "mulai": 359.41,
+      "selesai": 363.35,
+      "teks": "Penyiapannya agak panjang, tapi cukup dikerjakan sekali."
+    },
+    {
+      "mulai": 363.7,
+      "selesai": 368.21,
+      "teks": "Lebih enak lewat laptop, karena banyak halaman Meta yang dibuka."
+    },
+    {
+      "mulai": 368.56,
+      "selesai": 372.22,
+      "teks": "Pertama, akun Instagram toko harus akun profesional."
+    },
+    {
+      "mulai": 372.57,
+      "selesai": 377.01,
+      "teks": "Kedua, punya Halaman Facebook yang tersambung ke Instagram itu."
+    },
+    {
+      "mulai": 377.36,
+      "selesai": 381.02,
+      "teks": "Ketiga, keduanya ada di satu portofolio bisnis Meta."
+    },
+    {
+      "mulai": 381.37,
+      "selesai": 385.03,
+      "teks": "Anda juga perlu akses admin penuh di portofolio itu."
+    },
+    {
+      "mulai": 385.68,
+      "selesai": 389.13,
+      "teks": "Di halaman ini, klik Cara mendapatkan kode akses.",
+      "sorot": "Cara mendapatkan kode akses"
+    },
+    {
+      "mulai": 389.48,
+      "selesai": 393.92,
+      "teks": "Panduannya lengkap dengan gambar, jadi buka sambil mengerjakan."
+    },
+    {
+      "mulai": 394.27,
+      "selesai": 397.65,
+      "teks": "Langkah 1, buat aplikasi di Meta for Developers."
+    },
+    {
+      "mulai": 398.0,
+      "selesai": 402.72,
+      "teks": "Pilih Kelola pesan & konten di Instagram, sesuai gambar di panduan."
+    },
+    {
+      "mulai": 403.07,
+      "selesai": 408.84,
+      "teks": "Langkah 2, tambahkan enam izin yang tertulis di tabel, lalu terbitkan aplikasinya."
+    },
+    {
+      "mulai": 409.19,
+      "selesai": 412.92,
+      "teks": "Langkah 3, buat Pengguna Sistem di Pengaturan Bisnis."
+    },
+    {
+      "mulai": 413.27,
+      "selesai": 417.29,
+      "teks": "Anggap saja ini karyawan khusus yang tugasnya memposting."
+    },
+    {
+      "mulai": 417.64,
+      "selesai": 421.44,
+      "teks": "Langkah 4, beri Pengguna Sistem itu akses ke tiga hal."
+    },
+    {
+      "mulai": 421.79,
+      "selesai": 426.3,
+      "teks": "Halaman Facebook, akun Instagram, dan aplikasi yang tadi dibuat."
+    },
+    {
+      "mulai": 426.65,
+      "selesai": 430.1,
+      "teks": "Langkah 5, klik Buat token. Inilah kode aksesnya."
+    },
+    {
+      "mulai": 430.45,
+      "selesai": 433.62,
+      "teks": "Di pilihan masa berlaku, pilih Jangan pernah."
+    },
+    {
+      "mulai": 433.97,
+      "selesai": 438.55,
+      "teks": "Kalau pilih 60 hari, kodenya harus dibuat ulang setiap dua bulan."
+    },
+    {
+      "mulai": 438.9,
+      "selesai": 441.78,
+      "teks": "Centang enam izinnya, lalu salin kodenya."
+    },
+    {
+      "mulai": 442.13,
+      "selesai": 446.15,
+      "teks": "Kode ini hanya tampil sekali, jadi langsung ditempel, ya."
+    },
+    {
+      "mulai": 446.5,
+      "selesai": 450.72,
+      "teks": "Jangan kirim kodenya ke orang lain, termasuk lewat WhatsApp."
+    },
+    {
+      "mulai": 451.37,
+      "selesai": 455.95,
+      "teks": "Kembali ke Posting Otomatis, lalu tempel di Kode akses dari Meta.",
+      "sorot": "Kode akses dari Meta"
+    },
+    {
+      "mulai": 456.3,
+      "selesai": 458.9,
+      "teks": "Klik Sambungkan, dan tunggu sebentar.",
+      "sorot": "Sambungkan"
+    },
+    {
+      "mulai": 459.25,
+      "selesai": 463.34,
+      "teks": "Kalau muncul beberapa akun, pilih akun Instagram toko ini."
+    },
+    {
+      "mulai": 463.69,
+      "selesai": 468.13,
+      "teks": "Berhasil kalau tulisannya berubah jadi Tersambung ke akun Anda."
+    },
+    {
+      "mulai": 468.48,
+      "selesai": 471.57,
+      "teks": "Lalu nyalakan Posting otomatis ke Instagram.",
+      "sorot": "Posting otomatis ke Instagram"
+    },
+    {
+      "mulai": 471.92,
+      "selesai": 475.38,
+      "teks": "Untuk Facebook ada saklarnya sendiri di bawahnya."
+    },
+    {
+      "mulai": 475.73,
+      "selesai": 480.23,
+      "teks": "Mulai sekarang, produk baru yang Anda simpan langsung diposting."
+    },
+    {
+      "mulai": 480.58,
+      "selesai": 484.67,
+      "teks": "Syaratnya, produknya tampil di toko dan sudah ada fotonya."
+    },
+    {
+      "mulai": 485.02,
+      "selesai": 487.83,
+      "teks": "Produk hasil impor tidak ikut diposting."
+    },
+    {
+      "mulai": 488.18,
+      "selesai": 492.69,
+      "teks": "Kalau kodenya bermasalah, klik Ganti kode akses, bukan Putuskan.",
+      "sorot": "Ganti kode akses"
+    },
+    {
+      "mulai": 493.04,
+      "selesai": 497.48,
+      "teks": "Putuskan akan membatalkan produk yang masih menunggu diposting.",
+      "sorot": "Putuskan"
+    },
+    {
+      "mulai": 498.13,
+      "selesai": 501.65,
+      "teks": "Bagaimana dengan produk yang sudah ada sebelumnya?"
+    },
+    {
+      "mulai": 502.0,
+      "selesai": 505.87,
+      "teks": "Buka produknya, klik Edit, lalu cari Katalog Instagram.",
+      "sorot": "Katalog Instagram"
+    },
+    {
+      "mulai": 506.22,
+      "selesai": 509.88,
+      "teks": "Klik Posting ke Instagram, atau Posting ke Facebook.",
+      "sorot": "Posting ke Instagram"
+    },
+    {
+      "mulai": 510.23,
+      "selesai": 512.14,
+      "teks": "Di situ juga ada statusnya."
+    },
+    {
+      "mulai": 512.49,
+      "selesai": 516.5,
+      "teks": "Belum diposting, artinya produk ini belum pernah dikirim.",
+      "sorot": "Belum diposting"
+    },
+    {
+      "mulai": 516.85,
+      "selesai": 519.24,
+      "teks": "Menunggu, artinya sedang diproses.",
+      "sorot": "Menunggu"
+    },
+    {
+      "mulai": 519.59,
+      "selesai": 523.4,
+      "teks": "Sudah di Instagram, artinya postingannya sudah tayang.",
+      "sorot": "Sudah di Instagram"
+    },
+    {
+      "mulai": 523.75,
+      "selesai": 527.9,
+      "teks": "Kalau Gagal, baca alasannya, perbaiki, lalu klik Coba lagi.",
+      "sorot": "Gagal"
+    },
+    {
+      "mulai": 528.25,
+      "selesai": 531.49,
+      "teks": "Mau diposting sekali lagi? Klik Posting ulang.",
+      "sorot": "Posting ulang"
+    },
+    {
+      "mulai": 532.14,
+      "selesai": 536.01,
+      "teks": "Threads ada di kartu paling bawah, dan kodenya berbeda.",
+      "sorot": "Threads"
+    },
+    {
+      "mulai": 536.36,
+      "selesai": 540.8,
+      "teks": "Buat aplikasi Meta baru khusus Threads, jangan pakai yang tadi.",
+      "sorot": "Threads"
+    },
+    {
+      "mulai": 541.15,
+      "selesai": 544.74,
+      "teks": "Caranya ada di Cara mendapatkan kode akses Threads.",
+      "sorot": "Cara mendapatkan kode akses Threads"
+    },
+    {
+      "mulai": 545.09,
+      "selesai": 550.16,
+      "teks": "Akun Threads-nya harus sama dengan Instagram toko, dan profilnya publik."
+    },
+    {
+      "mulai": 550.51,
+      "selesai": 555.09,
+      "teks": "Tempel kodenya, klik Sambungkan Threads, lalu nyalakan saklarnya.",
+      "sorot": "Sambungkan Threads"
+    },
+    {
+      "mulai": 555.44,
+      "selesai": 560.3,
+      "teks": "Kode Threads diperpanjang otomatis, jadi tidak perlu diganti berkala."
+    },
+    {
+      "mulai": 560.65,
+      "selesai": 564.66,
+      "teks": "Kalau mau, isi juga Topik Threads, misalnya Gamis Grosir.",
+      "sorot": "Topik Threads"
+    },
+    {
+      "mulai": 565.31,
+      "selesai": 569.47,
+      "teks": "Yang ketiga, Pixel Iklan. Ini untuk Anda yang pasang iklan.",
+      "sorot": "Pixel Iklan"
+    },
+    {
+      "mulai": 569.82,
+      "selesai": 574.18,
+      "teks": "Pernah bayar iklan, tapi tidak tahu ada yang pesan atau tidak?"
+    },
+    {
+      "mulai": 574.53,
+      "selesai": 578.83,
+      "teks": "Pixel mencatat apa yang dilakukan orang di website toko Anda."
+    },
+    {
+      "mulai": 579.18,
+      "selesai": 582.28,
+      "teks": "Dari melihat produk, sampai membuat pesanan."
+    },
+    {
+      "mulai": 582.63,
+      "selesai": 587.77,
+      "teks": "Catatannya dikirim ke akun iklan Anda, tanpa nama dan nomor HP pelanggan."
+    },
+    {
+      "mulai": 588.12,
+      "selesai": 591.92,
+      "teks": "Untuk iklan Facebook dan Instagram, isi Meta Pixel ID.",
+      "sorot": "Meta Pixel ID"
+    },
+    {
+      "mulai": 592.27,
+      "selesai": 596.71,
+      "teks": "Ambil nomornya di Meta Events Manager, isinya 15 atau 16 angka."
+    },
+    {
+      "mulai": 597.06,
+      "selesai": 601.57,
+      "teks": "Untuk iklan TikTok, isi TikTok Pixel ID dari TikTok Ads Manager.",
+      "sorot": "TikTok Pixel ID"
+    },
+    {
+      "mulai": 601.92,
+      "selesai": 606.28,
+      "teks": "Kalau formatnya salah, muncul tulisan merah di bawah kotaknya."
+    },
+    {
+      "mulai": 606.63,
+      "selesai": 609.66,
+      "teks": "Tidak pasang iklan di sana? Kosongkan saja."
+    },
+    {
+      "mulai": 610.01,
+      "selesai": 614.87,
+      "teks": "Pixel ini tidak berjalan di Katalog Pelanggan, hanya di website toko.",
+      "sorot": "Katalog Pelanggan"
+    },
+    {
+      "mulai": 615.52,
+      "selesai": 619.11,
+      "teks": "Di bawahnya ada Google Analytics 4 dan Tag Manager."
+    },
+    {
+      "mulai": 619.46,
+      "selesai": 624.88,
+      "teks": "Kalau Google Analytics sudah dipasang lewat Tag Manager, isi salah satu saja."
+    },
+    {
+      "mulai": 625.23,
+      "selesai": 628.54,
+      "teks": "Kalau dua-duanya diisi, hitungannya bisa dobel."
+    },
+    {
+      "mulai": 628.89,
+      "selesai": 632.06,
+      "teks": "Lalu ada bagian Server-side. Ini tidak wajib.",
+      "sorot": "Server-side"
+    },
+    {
+      "mulai": 632.41,
+      "selesai": 637.84,
+      "teks": "Gunanya supaya pesanan tetap tercatat walau pixel diblokir browser pelanggan."
+    },
+    {
+      "mulai": 638.19,
+      "selesai": 642.83,
+      "teks": "Untuk memakainya, isi dulu Pixel ID-nya, lalu tempel Access Token.",
+      "sorot": "Access Token"
+    },
+    {
+      "mulai": 643.18,
+      "selesai": 647.83,
+      "teks": "Mau dicoba dulu? Isi kode test, simpan, lalu klik Kirim Event Uji.",
+      "sorot": "Kirim Event Uji"
+    },
+    {
+      "mulai": 648.18,
+      "selesai": 651.42,
+      "teks": "Selesai mencoba, kosongkan lagi kode test-nya."
+    },
+    {
+      "mulai": 651.77,
+      "selesai": 655.64,
+      "teks": "Kalau tidak, pesanan sungguhan ikut dianggap percobaan."
+    },
+    {
+      "mulai": 656.29,
+      "selesai": 660.94,
+      "teks": "Sekarang Link Kampanye. Ini berguna walau Anda tidak pasang iklan.",
+      "sorot": "Link Kampanye"
+    },
+    {
+      "mulai": 661.29,
+      "selesai": 665.73,
+      "teks": "Gunanya supaya kelihatan pengunjung datang dari link yang mana."
+    },
+    {
+      "mulai": 666.08,
+      "selesai": 669.46,
+      "teks": "Contohnya, Anda mau promo lewat status WhatsApp."
+    },
+    {
+      "mulai": 669.81,
+      "selesai": 671.78,
+      "teks": "Pilih kanal Status WhatsApp.",
+      "sorot": "Status WhatsApp"
+    },
+    {
+      "mulai": 672.13,
+      "selesai": 674.81,
+      "teks": "Di Nama kampanye, tulis promo-januari.",
+      "sorot": "Nama kampanye"
+    },
+    {
+      "mulai": 675.16,
+      "selesai": 679.24,
+      "teks": "Halaman tujuan boleh dikosongkan, berarti ke beranda toko.",
+      "sorot": "Halaman tujuan"
+    },
+    {
+      "mulai": 679.59,
+      "selesai": 683.32,
+      "teks": "Klik Salin Link, lalu pasang link itu di status Anda.",
+      "sorot": "Salin Link"
+    },
+    {
+      "mulai": 683.67,
+      "selesai": 686.77,
+      "teks": "Untuk brosur atau label paket, klik Buat QR.",
+      "sorot": "Buat QR"
+    },
+    {
+      "mulai": 687.12,
+      "selesai": 691.07,
+      "teks": "Hasilnya bisa dilihat di menu Laporan, di Laporan Iklan.",
+      "sorot": "Laporan Iklan"
+    },
+    {
+      "mulai": 691.72,
+      "selesai": 693.97,
+      "teks": "Paling bawah ada Banner Privasi.",
+      "sorot": "Banner Privasi"
+    },
+    {
+      "mulai": 694.32,
+      "selesai": 698.54,
+      "teks": "Ini pemberitahuan ke pengunjung bahwa website memakai pixel."
+    },
+    {
+      "mulai": 698.89,
+      "selesai": 702.7,
+      "teks": "Nyalakan saklarnya, dan teks bawaannya sudah tersedia."
+    },
+    {
+      "mulai": 703.05,
+      "selesai": 705.16,
+      "teks": "Terakhir, klik Simpan Setelan.",
+      "sorot": "Simpan Setelan"
+    },
+    {
+      "mulai": 705.51,
+      "selesai": 709.45,
+      "teks": "Tunggu sekitar 5 menit sampai pixelnya aktif di website."
+    },
+    {
+      "mulai": 710.1,
+      "selesai": 714.75,
+      "teks": "Bingung mulai dari mana? Buat Link Bio dulu, paling cepat jadinya.",
+      "sorot": "Link Bio"
+    },
+    {
+      "mulai": 715.1,
+      "selesai": 719.47,
+      "teks": "Setelah itu, siapkan Posting Otomatis waktu Anda sedang luang.",
+      "sorot": "Posting Otomatis"
+    },
+    {
+      "mulai": 719.82,
+      "selesai": 723.41,
+      "teks": "Pixel Iklan menyusul kalau Anda mulai pasang iklan.",
+      "sorot": "Pixel Iklan"
+    },
+    {
+      "mulai": 723.76,
+      "selesai": 726.36,
+      "teks": "Selamat mencoba, dan selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Link Bio: susun blok, lalu Publikasikan",
+    "Posting Otomatis: sambungkan sekali",
+    "Pixel Iklan: isi ID dari akun iklan",
+    "Link Kampanye: tahu asal pengunjung"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Tidak perlu Linktree lagi. Buat Link Bio sendiri di website toko, aktifkan Posting Otomatis, lalu pasang Pixel Iklan.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#linkbio"
+    ]
+  }
+}
