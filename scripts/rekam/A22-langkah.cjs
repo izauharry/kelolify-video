@@ -17,7 +17,7 @@ const opsi = async (R, grup, a, b) => { await tap(R, tb('Tambah Grup Variasi'));
 const simpanProduk = async (R, n) => { await tap(R, { css: 'button', t: 'Simpan', n: 0 }); await R.page.waitForFunction(() => /Bagikan ke WhatsApp|Produk tersimpan/.test(document.body.innerText), null, { timeout: 90000 }); await R.jeda(1500); await cek(R, n); console.log(R.page.url()); await R.teks(500, 'main'); };
 const fs = require('fs');
 const WINDA = process.env.ORANG || 'c6377520-ee9d-460c-9139-82df4f6d1599', VINA = '2e5161a8-55e0-46df-a5d7-9a1b7c823054', NAMA = process.env.NAMA_ORANG || 'Winda';
-const PAKET = '/admin/orders/pengiriman/f8dceef0-c4bf-4acf-ab88-0de8f53d23ea', TAGIHAN = '/admin/invoices/8293d4f7-bd0b-4e79-9469-f0dbc03ebdfe', TAGIHAN_VINA = '/admin/invoices/_VINA_';
+const PAKET = '/admin/orders/pengiriman/f8dceef0-c4bf-4acf-ab88-0de8f53d23ea', TAGIHAN = '/admin/invoices/8293d4f7-bd0b-4e79-9469-f0dbc03ebdfe', TAGIHAN_VINA = '/admin/invoices/7e317114-db91-4843-b282-46b5a2376107';
 const TUKAR = '/admin/invoices/ab62206c-0d60-437e-a9c5-10b7cfa3210b';
 const KOTAK = 'main div.rounded-lg.border.shadow-sm', H = -0.05, T = { tempat: true };
 const kg = { css: KOTAK, t: /^Gamis Sabrina — M/ }, kk = { css: KOTAK, t: /^Khimar Sabrina — Mocca/ }, alasan = { css: KOTAK, t: /^Alasan retur/ }, nasib = { css: KOTAK, t: /^Nasib barang/ };
@@ -249,8 +249,128 @@ module.exports = {
     await R.sorot(l, { k: 70, w: 'Ready', w2: H, nama: 'Masuk Ready Stok', tepi: 4 });
     await R.klik(l, { k: 71, w: 'tulisannya', nama: 'buka produknya', muat: async () => { await R.page.waitForURL(/products/, { timeout: 30000 }); await R.jeda(4000); } }); await R.foto('s10c'); console.log(R.page.url()); await R.teks(900, 'main');
   },
+  s10d: async (R) => {
+    await R.segmen('10', true); R.potong(13); await R.buka('/admin/products/47b39f75-fffe-42d1-97cc-27ffc41f3e89/edit'); const st = mb(/^Stok$/); await R.el(st); await R.jeda(3000);
+    await R.klik(st, { k: 71, w: 'mengecek', nama: 'Stok', muat: ada(R, { t: /^KHMRF2$/ }, 800) });
+    await R.sorot({ t: /^Stok \(pcs\)$/i, naik: 1 }, { k: 71, w: 'stoknya.', w2: H, nama: 'stok', tepi: 4 });
+    await R.buka('/admin/settings/website'); const p = { t: 'Sisa PO Otomatis Jadi Ready Stok' }; await keY(R, p, 330); await R.diam({ k: 72, w: 0.05, label: 'Pengaturan Website' });
+    await R.sorot([p, { t: /^Barang PO yang batal atau diretur/ }], { k: 72, w: 'tertahan', w2: H, nama: 'Sisa PO', tepi: 5 });
+    await R.sorot({ t: /^Masuk ke varian ready stock/, naik: 2 }, { k: 73, w: 'setelan', w2: H, nama: 'setelannya', tepi: 0 });
+  },
+  // 11. Uangnya.
+  s11: async (R) => {
+    const bar = (t) => ({ t, naik: 1 }), kv = { css: KOTAK, t: /^Gamis Sabrina — M/ };
+    await retur(R); await R.segmen('11'); await R.sorot(di(kg, /^Harga Rp/), { k: 74, w: 'harga', w2: H, nama: 'harga barang', tepi: 4 });
+    await R.buka(TAGIHAN); await keY(R, bar('Total tagihan'), 380); await R.diam({ k: 75, w: 0.05, label: 'tagihan Winda' }); await R.sorot({ t: /^Ongkir$/, n: -1, naik: 1 }, { k: 75, w: 'Ongkir', w2: H, nama: 'Ongkir', tepi: 3 });
+    await R.buka('/admin/saldo'); await isi(R, { css: 'main input[placeholder^="Cari nama"]' }, 'Winda'); await R.jeda(2000); await tap(R, btn(/Winda/), 2500); await lepas(R); await atas(R); await R.diam({ k: 76, w: 0.05, label: 'Saldo Winda' });
+    await R.klik(btn('Penyesuaian', -1), { k: 76, w: 'diganti,', nama: 'Penyesuaian', muat: ada(R, btn('Refund ongkir'), 900) });
+    await R.sorot(btn('Refund ongkir'), { k: 76, w: 'Refund', w2: H, nama: 'Refund ongkir', tepi: 4 });
+    await R.buka(TAGIHAN_VINA); await R.diam({ k: 77, w: 0.05, label: 'tagihan Vina' });
+    await R.sorot({ t: 'Dikirim' }, { k: 77, w: 'sudah', w2: 'dikirim,', nama: 'Dikirim', tepi: 5 }); await R.sorot({ t: 'Belum dibayar' }, { k: 77, w: 'belum', w2: H, nama: 'Belum dibayar', tepi: 5 });
+    await retur(R, VINA); await tap(R, plus(kv), 600); await tap(R, pil(alasan, 'Tidak sesuai pesanan'), 400); await atas(R); await tap(R, PROSES, 1500); await R.diam({ k: 78, w: 0.05, label: 'retur Vina' });
+    await R.sorot(di(SHEET, { t: 'Refund ke saldo', naik: 1 }), { k: 78, w: 'Refund', w2: H, nama: 'Refund Rp0', tepi: 3 });
+  },
+  s11b: async (R) => { // (*) retur Vina di luar kamera, lalu tagihannya
+    const bar = (t) => ({ t, naik: 1 }), e = mb('Edit Tagihan'); await R.segmen('11', true); R.potong(13);
+    if (process.env.JADI) { await tap(R, YA, 500); await R.el({ t: 'Retur diproses' }, 40000); await R.jeda(1500); await R.foto('vina-jadi'); }
+    await R.buka(TAGIHAN_VINA); await R.diam({ k: 79, w: 0.05, label: 'tagihan Vina' });
+    await R.sorot(bar('Total tagihan'), { k: 79, w: 'total', w2: H, nama: 'Total tagihan', tepi: 4 });
+    await R.gulir(e, 380, { k: 80, w: 0.05, ms: 450 });
+    await R.klik(e, { k: 80, w: 'Edit', nama: 'Edit Tagihan', muat: ada(R, { t: 'Perkiraan total' }, 900) });
+    await tap(R, { t: /Tambah Diskon/, naik: 'tombol' }, 800); const n = { css: 'main input[placeholder^="Mis: Diskon"]' }; await isi(R, n, 'Retur Gamis M'); await R.page.keyboard.press('Tab'); await R.page.keyboard.type('150000'); await lepas(R);
+    /* kolom nominal di layar HP terlalu sempit untuk 6 angka (perbaikan-aplikasi): lebarkan supaya terbaca */ await (await R.el(n)).evaluate((e) => { let w = e; while (w.parentElement.querySelectorAll('input').length < 2) w = w.parentElement; e.style.minWidth = '0'; w.style.flex = '1 1 0'; const o = [...w.parentElement.children].find((x) => x !== w && x.querySelector('input')); o.style.flex = '0 0 118px'; o.style.width = '118px'; }); await R.jeda(500);
+    const j = { t: /^Diskon \/ Promo \(potongan\)/i, naik: 1 }; await keY(R, j, 340); await R.diam({ k: 80, w: 'beri', label: 'diskon' });
+    await R.sorot(j, { k: 80, w: 'diskon', w2: 'sebesar', nama: 'Diskon', tepi: 3 }); await R.sorot(bar('Perkiraan total'), { k: 80, w: 'harga', w2: H, nama: 'Perkiraan total', tepi: 3 });
+    await R.buka('/admin/invoices/dana-kembali'); await R.el({ t: 'Rahma' }); await R.diam({ k: 81, w: 0.05, label: 'Dana Perlu Dikembalikan' });
+    await R.sorot({ t: 'Rahma' }, { k: 81, w: 'umum', w2: H, nama: 'pembeli umum', tepi: 6 });
+    await R.sorot({ t: 'Dana Perlu Dikembalikan' }, { k: 82, w: 'Dana', w2: 'Dikembalikan,', nama: 'Dana Perlu Dikembalikan', tepi: 4 });
+    await R.sorot({ t: 'Rp 100.000' }, { k: 82, w: 'transfer', w2: H, nama: 'yang ditransfer', tepi: 5 });
+  },
+  // 12. Riwayat.
+  s12: async (R) => {
+    const r = (a, b) => ({ css: 'main div', t: new RegExp(`^${a}[^]*${b}[^]*refund saldo$`), n: -1 }), KH = r('Khimar Sabrina — Mocca', 'Salah kirim'), GR = r('Gamis Sabrina — M', 'Barang rusak/cacat');
+    const b = { css: 'main input[placeholder^="Cari produk"]' };
+    await retur(R); await R.segmen('12');
+    await R.klik(mb('Riwayat'), { k: 83, w: 'Riwayat.', nama: 'Riwayat', muat: ada(R, KH, 900) });
+    await R.sorot(KH, { k: 84, w: 'nama', w2: H, nama: 'satu catatan retur', tepi: 9 });
+    await R.sorot({ t: /stok kembali · Salah kirim/ }, { k: 85, w: 'Stok', w2: H, nama: 'stok kembali', tepi: 4 });
+    await R.sorot({ t: /tidak dijual lagi · Barang/ }, { k: 86, w: 'Tidak', w2: H, nama: 'tidak dijual lagi', tepi: 4 });
+    await R.klik(b, { k: 87, w: 'Ketik', nama: 'cari retur' }); await R.ketik('tukar', { k: 87, w: 'nama', per: 0.09 }); await R.page.waitForFunction(() => !/Salah kirim/.test(document.querySelector('main').innerText), null, { timeout: 15000 }); await R.jeda(900); await R.diam({ k: 87, w: 'pelanggan,', ...T });
+    await R.sorot({ t: /Tukar ukuran \/ model/ }, { k: 87, w: 'alasannya.', w2: H, nama: 'Tukar ukuran / model', tepi: 4 });
+    const t = { t: /^Retur · \d pcs$/i }; await R.buka(TAGIHAN); await keY(R, t, 95); await R.diam({ k: 88, w: 0.05, label: 'tagihan lama Winda' });
+    await R.sorot({ ...t, naik: 'kartu' }, { k: 88, w: 'bagian', w2: H, nama: 'bagian Retur', tepi: 0 });
+    await R.sorot({ t: /^Total tagihan tidak berubah/ }, { k: 89, w: 'Total', w2: H, nama: 'total tagihannya tetap', tepi: 4 });
+  },
+  // 13. Salah produksi: masuk stok dulu (*).
+  s13: async (R) => {
+    await retur(R); await R.segmen('13');
+    await R.sorot(kg, { k: 90, w: 'gamis', w2: H, nama: 'gamis yang jahitannya lepas', tepi: 0 });
+    await R.sorot(mb('Retur Produksi'), { k: 91, w: 'menerimanya,', w2: H, nama: 'Retur Produksi', tepi: 3 });
+    await R.sorot(mb('Retur Pelanggan'), { k: 92, w: 'masuk', w2: 'dulu,', nama: 'masuk stok dulu', tepi: 3 });
+    await R.sorot(mb('Retur Produksi'), { k: 92, w: 'dikembalikan', w2: H, nama: 'baru ke supplier', tepi: 3 });
+    await R.klik(plus(kg), { k: 93, w: '1,', nama: 'tambah', muat: { t: /^1 pcs · 1 item/ } });
+    await R.gulir(alasan, 330, { k: 93, w: 'lalu', ms: 400 });
+    await R.klik(pil(alasan, 'Barang rusak/cacat'), { k: 93, w: 'rusak/cacat.', nama: 'Barang rusak/cacat', muat: () => R.jeda(400) });
+    await R.klik(pil(nasib, 'Kembali ke stok'), { k: 94, w: 'Kembali', nama: 'Kembali ke stok', muat: () => R.jeda(400) });
+    await R.klik(PROSES, { k: 95, w: 'Proses', nama: 'Proses Retur', muat: ada(R, { t: 'Konfirmasi Retur' }) }); await R.foto('s13');
+    if (process.env.JADI) { await ya(R, 95, 'Ya,'); const j = { t: 'Retur diproses', naik: 2 }; await R.gulir(0, 0, { k: 96, w: 0.05, ms: 450 }); await R.sorot(j, { k: 96, w: 'saat', w2: 'juga,', nama: 'Retur diproses', tepi: 0 }); await R.sorot(mb('Retur Produksi'), { k: 96, w: 'supaya', w2: H, nama: 'lanjut Retur Produksi', tepi: 3 }); }
+  },
+  // 14. Retur Produksi (*).
+  s14: async (R) => {
+    const L = '^Gamis Sabrina — M', km = { css: KOTAK, t: new RegExp(L) }, c = { css: 'main input[placeholder^="Cari"]', n: 0 }, al = { css: KOTAK, t: /^Alasan retur/ };
+    const nl = di(km, { css: 'input', n: -1 }), RM = btn(/^Retur ke Merek \(1\)/);
+    await retur(R); await R.segmen('14');
+    await R.klik(mb('Retur Produksi'), { k: 97, w: 'Retur', nama: 'Retur Produksi', muat: ada(R, c, 1500) });
+    await R.klik(c, { k: 97, w: 'cari', nama: 'cari barang' }); await R.ketik('Gamis Sabrina', { k: 97, w: 'Gamis', per: 0.045 }); await R.el(km, 15000); await R.jeda(1200); await R.diam({ k: 97, w: 'Sabrina.', ...T });
+    await R.sorot(di(km, /^SKU GMSSD1/), { k: 98, w: 'stoknya', w2: 'sudah', nama: 'ada stoknya', tepi: 4 });
+    await R.sorot(di(km, /^Merek Naura Daily/), { k: 98, w: 'punya', w2: H, nama: 'sudah punya merek', tepi: 4 });
+    await R.sorot([btn('Pre-Order'), btn('Ready Stock')], { k: 99, w: 'saring', w2: H, nama: 'saringan', tepi: 4 });
+    await R.klik(di(km, { css: 'button[aria-label^="Tambah qty"]' }), { k: 100, w: '1.', nama: 'tambah', muat: { t: /^Retur ke Merek \(1\)/ } });
+    await R.sorot(di(km, { css: 'input', n: -1, naik: 1 }), { k: 101, w: 'Nilai', w2: H, nama: 'nilai per pcs', tepi: 4 });
+    await R.sorot(di(km, { css: 'input', n: -1, naik: 1 }), { k: 102, w: 'Ubah', w2: H, nama: 'ubah nilainya', tepi: 4 });
+    await R.gulir(al, 380, { k: 103, w: 0.05, ms: 550 });
+    await R.klik(pil(al, 'Barang cacat/rusak dari pabrik'), { k: 103, w: 'Barang', nama: 'Barang cacat/rusak dari pabrik', muat: () => R.jeda(400) });
+    await R.klik(RM, { k: 104, w: 'Retur', nama: 'Retur ke Merek', muat: ada(R, btn('Ya, Retur ke Merek')) }); await R.teks(400, '.fixed.inset-0');
+    await R.sorot(di(SHEET, { t: /^Saldo Naura Daily/, naik: 1 }), { k: 104, w: 'nilainya,', w2: 'lalu', nama: 'nilainya', tepi: 3 }); await R.foto('s14');
+    if (process.env.JADI) { const j = { t: /^Retur produksi diproses/i }; await R.klik(btn('Ya, Retur ke Merek'), { k: 104, w: 'Ya,', nama: 'Ya, Retur ke Merek', muat: ada(R, j, 1500) }); await R.gulir(0, 0, { k: 105, w: 0.05, ms: 450 }); await R.sorot({ ...j, naik: 2 }, { k: 105, w: 'berkurang', w2: H, nama: 'Retur produksi diproses', tepi: 0 }); await R.foto('s14b'); }
+  },
+  // 15. Saldo Merek.
+  s15: async (R) => {
+    const bp = { css: 'main a', t: /^Biaya Produksi/ }, sm = { css: 'main a', t: /^Saldo Merek/ }, nd = { t: /^Naura Daily/, naik: 'tombol' }, bt = mb('Batalkan');
+    const rp = async () => { await R.buka('/admin/retur'); await R.el(mb('Retur Produksi'), 20000); await R.jeda(800); await tap(R, mb('Retur Produksi'), 2500); await lepas(R); await atas(R); };
+    await rp(); await R.segmen('15');
+    await R.sorot({ t: 'Retur barang ke merek / pabrik', naik: 1 }, { k: 106, w: 'Merek', w2: H, nama: 'Saldo Merek', tepi: 0 });
+    await R.klik(R.nav('Akun'), { k: 107, w: 'Akun,', nama: 'Akun', muat: ada(R, bp, 1500) });
+    await R.gulir(bp, 420, { k: 107, w: 'Biaya', ms: 300 });
+    await R.klik(bp, { k: 107, w: 'Produksi,', nama: 'Biaya Produksi', muat: ada(R, sm, 1200) });
+    await R.klik(sm, { k: 107, w: 'Merek,', nama: 'Saldo Merek', muat: ada(R, nd, 1800) });
+    await R.klik(nd, { k: 107, w: 'Naura', nama: 'Naura Daily', muat: ada(R, { t: /^Riwayat Saldo$/i }, 1800) });
+    await R.sorot({ t: /^Retur produksi Gamis Sabrina/, naik: 2 }, { k: 108, w: 'Rp90.000', w2: H, nama: 'masuk dari retur', tepi: 0 });
+    await R.sorot({ t: 'Saldo Saat Ini', naik: 1 }, { k: 109, w: 'Saldonya', w2: H, nama: 'Saldo Saat Ini', tepi: 0 });
+    await rp(); await R.diam({ k: 110, w: 0.05, label: 'Retur Produksi' });
+    await R.klik(mb('Riwayat'), { k: 110, w: 'Riwayat', nama: 'Riwayat', muat: ada(R, bt, 1200) });
+    await R.klik(bt, { k: 110, w: 'Batalkan.', nama: 'Batalkan', muat: ada(R, btn('Ya, Batalkan Retur'), 900) });
+    await R.sorot(di(SHEET, { t: 'Kredit ditarik', naik: 1 }), { k: 111, w: 'saldo', w2: H, nama: 'saldo mereknya ditarik', tepi: 4 });
+    await R.sorot(di(SHEET, { t: /^Stok varian dikembalikan/ }), { k: 112, w: 'saldonya', w2: H, nama: 'tidak bisa bila sudah terpakai', tepi: 4 });
+  },
+  // 16. Ringkasan.
+  s16: async (R) => {
+    await retur(R); await R.segmen('16');
+    await R.sorot(kg, { k: 113, w: 'Terima', w2: 'periksa,', nama: 'barangnya', tepi: 0 });
+    await R.sorot(mb('Proses Retur'), { k: 113, w: 'catat', w2: H, nama: 'catat returnya', tepi: 3 });
+    await R.gulir(nasib, 420, { k: 114, w: 0.02, ms: 500 });
+    await R.sorot(pil(nasib, 'Kembali ke stok'), { k: 114, w: 'pilih', w2: H, nama: 'Kembali ke stok', tepi: 3 });
+    await R.sorot(pil(nasib, 'Tidak dijual lagi (rusak)'), { k: 115, w: 'pilih', w2: H, nama: 'Tidak dijual lagi (rusak)', tepi: 3 });
+    await R.sorot(pil(nasib, 'Kembali ke stok'), { k: 116, w: 'masukkan', w2: 'stok,', nama: 'masuk stok', tepi: 3 });
+    await R.gulir(0, 0, { k: 116, w: 'lalu', ms: 400 });
+    await R.sorot(mb('Retur Produksi'), { k: 116, w: 'Retur', w2: H, nama: 'Retur Produksi', tepi: 3 });
+    titip(R, '16', 'pengganti', { k: 117, w: 0.05, label: 'Buat Pesanan Pengganti' }); sorotTitip(R, 'pengganti', { k: 117, w: 'Buat', w2: H, nama: 'Buat Pesanan Pengganti' });
+    await tap(R, mb('Riwayat'), 2500); await atas(R); await R.diam({ k: 118, w: 0.05, label: 'Riwayat' });
+    await R.sorot({ t: /stok kembali · Barang rusak/ }, { k: 118, w: 'hari', w2: 'sama,', nama: 'tanggal retur', tepi: 4 });
+    await retur(R); await R.diam({ k: 119, w: 0.05, label: 'Retur' }); await R.sorot([mb('Retur Pelanggan'), mb('Retur Produksi')], { k: 119, w: 'Stok', w2: 'jelas.', nama: 'halaman Retur', tepi: 4 });
+  },
   /** Coba-coba: U=/admin/… KODE="…" N=1500 */
-  node: async (R) => { if (process.env.U) { await R.buka(process.env.U); await R.jeda(1500); } if (process.env.KODE) await new Function('R', 'tb', 'kt', 'tab', 'kolom', 'tap', 'isi', 'nilai', 'lepas', 'cek', `return (async()=>{${process.env.KODE}})()`)(R, tb, kt, tab, kolom, tap, isi, nilai, lepas, cek); console.log(R.page.url()); await R.foto('js'); await R.teks(+(process.env.N || 1500), process.env.S || 'body'); },
+  node: async (R) => { if (process.env.U) { await R.buka(process.env.U); await R.jeda(1500); } if (process.env.KODE) await new Function('R', 'tb', 'kt', 'tab', 'kolom', 'tap', 'isi', 'nilai', 'lepas', 'cek', 'keY', 'mb', 'di', 'btn', 'plus', 'kg', 'pil', 'alasan', 'PROSES', 'SHEET', `return (async()=>{${process.env.KODE}})()`)(R, tb, kt, tab, kolom, tap, isi, nilai, lepas, cek, keY, mb, di, btn, plus, kg, pil, alasan, PROSES, SHEET); console.log(R.page.url()); await R.foto('js'); await R.teks(+(process.env.N || 1500), process.env.S || 'body'); },
   /** (*) Gamis Sabrina: ready stock, M dan L, 150.000, HPP 90.000, stok 20 per ukuran. */
   siapGamis: async (R) => {
     await R.buka('/admin/products/new'); await R.ketuk(tb('Ready Stok')); await isi(R, kolom('Contoh: Helga Bag'), 'Gamis Sabrina'); await merek(R);
