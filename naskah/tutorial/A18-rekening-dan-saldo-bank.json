@@ -1,0 +1,1447 @@
+{
+  "id": "A18-rekening-dan-saldo-bank",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 18",
+  "judul": "Atur rekening dan saldo bank",
+  "sorotJudul": "saldo bank",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A18-rekening-dan-saldo-bank",
+  "potong": {
+    "mulai": 0,
+    "selesai": 735.56
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Dua halaman soal uang",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Tambahkan Rekening bank",
+      "mulai": 31.48
+    },
+    {
+      "nomor": 3,
+      "judul": "Tambah QRIS dan E-Wallet",
+      "mulai": 68.84
+    },
+    {
+      "nomor": 4,
+      "judul": "Tampilkan ke pembeli",
+      "mulai": 99.441
+    },
+    {
+      "nomor": 5,
+      "judul": "Edit, Nonaktifkan, Hapus",
+      "mulai": 123.971
+    },
+    {
+      "nomor": 6,
+      "judul": "Biaya QRIS",
+      "mulai": 150.961
+    },
+    {
+      "nomor": 7,
+      "judul": "Kode Unik Transfer",
+      "mulai": 201.412
+    },
+    {
+      "nomor": 8,
+      "judul": "Cek Transfer Otomatis",
+      "mulai": 269.462
+    },
+    {
+      "nomor": 9,
+      "judul": "Kenalan dengan Saldo Bank",
+      "mulai": 302.332
+    },
+    {
+      "nomor": 10,
+      "judul": "Yang tercatat otomatis",
+      "mulai": 344.502
+    },
+    {
+      "nomor": 11,
+      "judul": "Isi saldo awal: Kas Masuk",
+      "mulai": 367.992
+    },
+    {
+      "nomor": 12,
+      "judul": "Kas Keluar",
+      "mulai": 409.732
+    },
+    {
+      "nomor": 13,
+      "judul": "Mutasi Antar Rekening",
+      "mulai": 444.782
+    },
+    {
+      "nomor": 14,
+      "judul": "Rekonsiliasi Saldo",
+      "mulai": 486.002
+    },
+    {
+      "nomor": 15,
+      "judul": "Catat Biaya Tunai",
+      "mulai": 529.962
+    },
+    {
+      "nomor": 16,
+      "judul": "Hitung Kas Laci",
+      "mulai": 559.302
+    },
+    {
+      "nomor": 17,
+      "judul": "Baca Riwayat Saldo",
+      "mulai": 606.802
+    },
+    {
+      "nomor": 18,
+      "judul": "Rincian Pembayaran Tagihan",
+      "mulai": 642.843
+    },
+    {
+      "nomor": 19,
+      "judul": "Cek Konsistensi",
+      "mulai": 676.153
+    },
+    {
+      "nomor": 20,
+      "judul": "Izin dan kebiasaan harian",
+      "mulai": 700.063
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.62,
+      "teks": "Halo! Uang toko masuk dari mana-mana, tapi sisanya berapa?",
+      "narasiDari": "[cheerfully] Halo! Uang toko masuk dari mana-mana, tapi sisanya berapa? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/001.mp3"
+    },
+    {
+      "mulai": 5.92,
+      "selesai": 9.93,
+      "teks": "Ada yang ke rekening, ada QRIS, ada juga tunai di laci.",
+      "narasiDari": "[cheerfully] Ada yang ke rekening, ada kris, ada juga tunai di laci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/002.mp3"
+    },
+    {
+      "mulai": 10.23,
+      "selesai": 13.27,
+      "teks": "Di Kelolify, ada dua halaman untuk mengurusnya.",
+      "narasiDari": "[friendly] Di Kelolifai, ada dua halaman untuk mengurusnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/003.mp3"
+    },
+    {
+      "mulai": 13.57,
+      "selesai": 17.57,
+      "teks": "Pengaturan Rekening, tempat rekening yang dipakai pelanggan untuk bayar.",
+      "sorot": "Pengaturan Rekening",
+      "narasiDari": "[friendly] Pengaturan Rekening, tempat rekening yang dipakai pelanggan untuk bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/004.mp3"
+    },
+    {
+      "mulai": 17.87,
+      "selesai": 22.0,
+      "teks": "Lalu Saldo Bank / Kas, catatan uang di tiap rekening itu.",
+      "sorot": "Saldo Bank / Kas",
+      "narasiDari": "[friendly] Lalu Saldo Bank atau Kas, catatan uang di tiap rekening itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/005.mp3"
+    },
+    {
+      "mulai": 22.3,
+      "selesai": 24.33,
+      "teks": "Kita mulai dari rekeningnya dulu.",
+      "narasiDari": "[warmly] Kita mulai dari rekeningnya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/006.mp3"
+    },
+    {
+      "mulai": 24.63,
+      "selesai": 28.41,
+      "teks": "Klik Akun di menu bawah, lalu ketik rekening di kotak cari.",
+      "sorot": "Akun",
+      "narasiDari": "[friendly] Klik Akun di menu bawah, lalu ketik rekening di kotak cari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/007.mp3"
+    },
+    {
+      "mulai": 28.71,
+      "selesai": 31.38,
+      "teks": "Setelah muncul, klik Pengaturan Rekening.",
+      "sorot": "Pengaturan Rekening",
+      "narasiDari": "[friendly] Setelah muncul, klik Pengaturan Rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/008.mp3"
+    },
+    {
+      "mulai": 31.83,
+      "selesai": 36.93,
+      "teks": "Satu kartu adalah satu rekening. Di toko ini baru ada BCA.",
+      "narasiDari": "[cheerfully] Satu kartu adalah satu rekening. Di toko ini baru ada BCA. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/009.mp3"
+    },
+    {
+      "mulai": 37.23,
+      "selesai": 40.06,
+      "teks": "Kita tambah satu lagi. Klik Tambahkan Rekening.",
+      "sorot": "Tambahkan Rekening",
+      "narasiDari": "[friendly] Kita tambah satu lagi. Klik Tambahkan Rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/010.mp3"
+    },
+    {
+      "mulai": 40.36,
+      "selesai": 44.51,
+      "teks": "Pilihannya ada tiga. Untuk transfer biasa, pilih Rekening Bank.",
+      "sorot": "Rekening Bank",
+      "narasiDari": "[friendly] Pilihannya ada tiga. Untuk transfer biasa, pilih Rekening Bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/011.mp3"
+    },
+    {
+      "mulai": 44.81,
+      "selesai": 48.16,
+      "teks": "Isi Nama Bank. Contohnya BRI.",
+      "sorot": "Nama Bank",
+      "narasiDari": "[friendly] Isi Nama Bank. Contohnya BRI. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/012.mp3"
+    },
+    {
+      "mulai": 48.46,
+      "selesai": 52.37,
+      "teks": "Lalu isi Nomor Rekening. Cek lagi angkanya satu per satu.",
+      "sorot": "Nomor Rekening",
+      "narasiDari": "[friendly] Lalu isi Nomor Rekening. Cek lagi angkanya satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/013.mp3"
+    },
+    {
+      "mulai": 52.67,
+      "selesai": 56.56,
+      "teks": "Salah satu angka saja, uang pelanggan bisa masuk ke orang lain.",
+      "narasiDari": "[friendly] Salah satu angka saja, uang pelanggan bisa masuk ke orang lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/014.mp3"
+    },
+    {
+      "mulai": 56.86,
+      "selesai": 61.03,
+      "teks": "Terakhir, Nama Pemilik Rekening, persis seperti di buku tabungan.",
+      "sorot": "Nama Pemilik Rekening",
+      "narasiDari": "[warmly] Terakhir, Nama Pemilik Rekening, persis seperti di buku tabungan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/015.mp3"
+    },
+    {
+      "mulai": 61.33,
+      "selesai": 64.97,
+      "teks": "Klik Simpan, dan rekening BRI sudah masuk daftar.",
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Klik Simpan, dan rekening BRI sudah masuk daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/016.mp3"
+    },
+    {
+      "mulai": 65.27,
+      "selesai": 68.74,
+      "teks": "Sekarang pelanggan bisa memilih BRI waktu mau bayar.",
+      "narasiDari": "[friendly] Sekarang pelanggan bisa memilih BRI waktu mau bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/017.mp3"
+    },
+    {
+      "mulai": 69.19,
+      "selesai": 73.32,
+      "teks": "Punya QRIS? Klik Tambahkan Rekening, lalu pilih QRIS Statis.",
+      "sorot": "QRIS Statis",
+      "narasiDari": "[cheerfully] Punya kris? Klik Tambahkan Rekening, lalu pilih kris Statis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/018.mp3"
+    },
+    {
+      "mulai": 73.62,
+      "selesai": 77.801,
+      "teks": "QRIS Statis itu gambar QR yang biasa ditempel di meja kasir.",
+      "narasiDari": "[friendly] Kris Statis itu gambar QR yang biasa ditempel di meja kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/019.mp3"
+    },
+    {
+      "mulai": 78.101,
+      "selesai": 81.131,
+      "teks": "Isi Nama QRIS, misalnya nama toko Anda.",
+      "sorot": "Nama QRIS",
+      "narasiDari": "[friendly] Isi Nama kris, misalnya nama toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/020.mp3"
+    },
+    {
+      "mulai": 81.431,
+      "selesai": 84.901,
+      "teks": "Lalu klik Upload foto QRIS, dan pilih gambarnya.",
+      "sorot": "Upload foto QRIS",
+      "narasiDari": "[friendly] Lalu klik Upload foto kris, dan pilih gambarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/021.mp3"
+    },
+    {
+      "mulai": 85.201,
+      "selesai": 88.901,
+      "teks": "Pakai gambar yang jelas dan utuh, supaya gampang dipindai.",
+      "narasiDari": "[friendly] Pakai gambar yang jelas dan utuh, supaya gampang dipindai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/022.mp3"
+    },
+    {
+      "mulai": 89.201,
+      "selesai": 91.321,
+      "teks": "Kalau sudah pas, klik Simpan.",
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Kalau sudah pas, klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/023.mp3"
+    },
+    {
+      "mulai": 91.621,
+      "selesai": 95.091,
+      "teks": "Untuk dompet digital, caranya mirip. Pilih E-Wallet.",
+      "sorot": "E-Wallet",
+      "narasiDari": "[warmly] Untuk dompet digital, caranya mirip. Pilih E-Wallet. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/024.mp3"
+    },
+    {
+      "mulai": 95.391,
+      "selesai": 99.341,
+      "teks": "Yang diisi nama e-wallet, nomor HP, dan nama pemiliknya.",
+      "narasiDari": "[friendly] Yang diisi nama e-wallet, nomor hapé, dan nama pemiliknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/025.mp3"
+    },
+    {
+      "mulai": 99.791,
+      "selesai": 102.831,
+      "teks": "Di tiap kartu ada saklar Tampilkan ke pembeli.",
+      "sorot": "Tampilkan ke pembeli",
+      "narasiDari": "[cheerfully] Di tiap kartu ada saklar Tampilkan ke pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/026.mp3"
+    },
+    {
+      "mulai": 103.131,
+      "selesai": 107.811,
+      "teks": "Kalau menyala, rekeningnya muncul di halaman bayar, top-up, dan tagihan.",
+      "narasiDari": "[friendly] Kalau menyala, rekeningnya muncul di halaman bayar, top-ap, dan tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/027.mp3"
+    },
+    {
+      "mulai": 108.111,
+      "selesai": 111.661,
+      "teks": "Ada rekening yang hanya untuk catatan toko? Matikan saklarnya.",
+      "narasiDari": "[friendly] Ada rekening yang hanya untuk catatan toko? Matikan saklarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/028.mp3"
+    },
+    {
+      "mulai": 111.961,
+      "selesai": 115.481,
+      "teks": "Di kartunya muncul tulisan Tersembunyi dari pembeli.",
+      "sorot": "Tersembunyi dari pembeli",
+      "narasiDari": "[friendly] Di kartunya muncul tulisan Tersembunyi dari pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/029.mp3"
+    },
+    {
+      "mulai": 115.781,
+      "selesai": 119.671,
+      "teks": "Pelanggan tidak melihatnya, tapi admin masih bisa memakainya.",
+      "narasiDari": "[friendly] Pelanggan tidak melihatnya, tapi admin masih bisa memakainya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/030.mp3"
+    },
+    {
+      "mulai": 119.971,
+      "selesai": 123.871,
+      "teks": "Misalnya untuk mencatat pembayaran, kasir, atau biaya.",
+      "narasiDari": "[friendly] Misalnya untuk mencatat pembayaran, kasir, atau biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/031.mp3"
+    },
+    {
+      "mulai": 124.321,
+      "selesai": 127.701,
+      "teks": "Ada nama atau nomor yang keliru? Klik gambar pensil.",
+      "narasiDari": "[cheerfully] Ada nama atau nomor yang keliru? Klik gambar pensil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/032.mp3"
+    },
+    {
+      "mulai": 128.001,
+      "selesai": 131.191,
+      "teks": "Rekeningnya sudah tidak dipakai? Klik Nonaktifkan.",
+      "sorot": "Nonaktifkan",
+      "narasiDari": "[warmly] Rekeningnya sudah tidak dipakai? Klik Nonaktifkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/033.mp3"
+    },
+    {
+      "mulai": 131.491,
+      "selesai": 135.411,
+      "teks": "Rekening itu hilang dari pelanggan, dan dari pilihan admin juga.",
+      "narasiDari": "[friendly] Rekening itu hilang dari pelanggan, dan dari pilihan admin juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/034.mp3"
+    },
+    {
+      "mulai": 135.711,
+      "selesai": 138.751,
+      "teks": "Kalau nanti dipakai lagi, tinggal klik Aktifkan.",
+      "sorot": "Aktifkan",
+      "narasiDari": "[friendly] Kalau nanti dipakai lagi, tinggal klik Aktifkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/035.mp3"
+    },
+    {
+      "mulai": 139.051,
+      "selesai": 142.241,
+      "teks": "Gambar tempat sampah untuk menghapus rekening selamanya.",
+      "narasiDari": "[friendly] Gambar tempat sampah untuk menghapus rekening selamanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/036.mp3"
+    },
+    {
+      "mulai": 142.541,
+      "selesai": 146.991,
+      "teks": "Riwayat uangnya tetap ada di Saldo Bank, jadi catatan lama aman.",
+      "sorot": "Saldo Bank",
+      "narasiDari": "[friendly] Riwayat uangnya tetap ada di Saldo Bank, jadi catatan lama aman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/037.mp3"
+    },
+    {
+      "mulai": 147.291,
+      "selesai": 150.861,
+      "teks": "Tapi kalau masih ragu, lebih aman pilih Nonaktifkan.",
+      "sorot": "Nonaktifkan",
+      "narasiDari": "[friendly] Tapi kalau masih ragu, lebih aman pilih Nonaktifkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/038.mp3"
+    },
+    {
+      "mulai": 151.311,
+      "selesai": 154.211,
+      "teks": "Di bawah daftar rekening, ada Biaya QRIS.",
+      "sorot": "Biaya QRIS",
+      "narasiDari": "[cheerfully] Di bawah daftar rekening, ada Biaya kris. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/039.mp3"
+    },
+    {
+      "mulai": 154.511,
+      "selesai": 157.752,
+      "teks": "Ini untuk toko yang membebankan biaya QRIS ke pelanggan.",
+      "narasiDari": "[friendly] Ini untuk toko yang membebankan biaya kris ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/040.mp3"
+    },
+    {
+      "mulai": 158.052,
+      "selesai": 161.972,
+      "teks": "Biayanya otomatis ditambahkan waktu pelanggan bayar lewat QRIS.",
+      "narasiDari": "[friendly] Biayanya otomatis ditambahkan waktu pelanggan bayar lewat kris. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/041.mp3"
+    },
+    {
+      "mulai": 162.272,
+      "selesai": 166.982,
+      "teks": "Isi Transaksi Maksimal lima ratus ribu, biayanya 0,1 persen.",
+      "sorot": "Transaksi Maksimal",
+      "narasiDari": "[warmly] Isi Transaksi Maksimal lima ratus ribu, biayanya nol koma satu persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/042.mp3"
+    },
+    {
+      "mulai": 167.282,
+      "selesai": 170.382,
+      "teks": "Lalu klik Tambah Tier untuk tagihan yang lebih besar.",
+      "sorot": "Tambah Tier",
+      "narasiDari": "[friendly] Lalu klik Tambah tir untuk tagihan yang lebih besar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/043.mp3"
+    },
+    {
+      "mulai": 170.682,
+      "selesai": 174.552,
+      "teks": "Kosongkan batasnya, isi biayanya 0,3 persen.",
+      "narasiDari": "[friendly] Kosongkan batasnya, isi biayanya nol koma tiga persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/044.mp3"
+    },
+    {
+      "mulai": 174.852,
+      "selesai": 179.632,
+      "teks": "Kosong artinya berlaku untuk semua nominal di atas Rp500.000.",
+      "narasiDari": "[friendly] Kosong artinya berlaku untuk semua nominal di atas lima ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/045.mp3"
+    },
+    {
+      "mulai": 179.932,
+      "selesai": 185.702,
+      "teks": "Lihat hasilnya di Pratinjau. Tagihan Rp300.000 jadi Rp300.300.",
+      "sorot": "Pratinjau",
+      "narasiDari": "[friendly] Lihat hasilnya di Pratinjau. Tagihan tiga ratus ribu rupiah jadi tiga ratus ribu tiga ratus rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/046.mp3"
+    },
+    {
+      "mulai": 186.002,
+      "selesai": 192.142,
+      "teks": "Tagihan Rp750.000 jadi Rp752.250.",
+      "narasiDari": "[friendly] Tagihan tujuh ratus lima puluh ribu rupiah jadi tujuh ratus lima puluh dua ribu dua ratus lima puluh rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/047.mp3"
+    },
+    {
+      "mulai": 192.442,
+      "selesai": 197.012,
+      "teks": "Kalau mau dipakai, nyalakan saklarnya, lalu klik Simpan Biaya QRIS.",
+      "sorot": "Simpan Biaya QRIS",
+      "narasiDari": "[friendly] Kalau mau dipakai, nyalakan saklarnya, lalu klik Simpan Biaya kris. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/048.mp3"
+    },
+    {
+      "mulai": 197.312,
+      "selesai": 201.312,
+      "teks": "Kalau biayanya Anda tanggung sendiri, biarkan saklarnya tidak menyala.",
+      "narasiDari": "[friendly] Kalau biayanya Anda tanggung sendiri, biarkan saklarnya tidak menyala. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/049.mp3"
+    },
+    {
+      "mulai": 201.762,
+      "selesai": 204.172,
+      "teks": "Berikutnya, Kode Unik Transfer.",
+      "sorot": "Kode Unik Transfer",
+      "narasiDari": "[cheerfully] Berikutnya, Kode Unik Transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/050.mp3"
+    },
+    {
+      "mulai": 204.472,
+      "selesai": 209.592,
+      "teks": "Bayangkan tiga pelanggan transfer Rp150.000 di hari yang sama.",
+      "narasiDari": "[warmly] Bayangkan tiga pelanggan transfer seratus lima puluh ribu rupiah di hari yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/051.mp3"
+    },
+    {
+      "mulai": 209.892,
+      "selesai": 213.712,
+      "teks": "Di mutasi bank, uangnya kelihatan sama semua. Punya siapa?",
+      "narasiDari": "[friendly] Di mutasi bank, uangnya kelihatan sama semua. Punya siapa? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/052.mp3"
+    },
+    {
+      "mulai": 214.012,
+      "selesai": 217.702,
+      "teks": "Dengan kode unik, nominal transfer tiap orang dibuat berbeda.",
+      "narasiDari": "[friendly] Dengan kode unik, nominal transfer tiap orang dibuat berbeda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/053.mp3"
+    },
+    {
+      "mulai": 218.002,
+      "selesai": 223.342,
+      "teks": "Ada dua pilihan. Ditambahkan, artinya nominal transfernya dinaikkan sedikit.",
+      "sorot": "Ditambahkan",
+      "narasiDari": "[friendly] Ada dua pilihan. Ditambahkan, artinya nominal transfernya dinaikkan sedikit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/054.mp3"
+    },
+    {
+      "mulai": 223.642,
+      "selesai": 229.942,
+      "teks": "Contohnya, Rp150.000 jadi Rp150.123.",
+      "narasiDari": "[friendly] Contohnya, seratus lima puluh ribu rupiah jadi seratus lima puluh ribu seratus dua puluh tiga rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/055.mp3"
+    },
+    {
+      "mulai": 230.242,
+      "selesai": 237.602,
+      "teks": "Kalau pilih Dikurangi, Rp150.000 jadi Rp149.877.",
+      "sorot": "Dikurangi",
+      "narasiDari": "[friendly] Kalau pilih Dikurangi, seratus lima puluh ribu rupiah jadi seratus empat puluh sembilan ribu delapan ratus tujuh puluh tujuh rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/056.mp3"
+    },
+    {
+      "mulai": 237.902,
+      "selesai": 243.402,
+      "teks": "Kodenya dipilih otomatis, dari Rp1 sampai Rp999.",
+      "narasiDari": "[friendly] Kodenya dipilih otomatis, dari satu rupiah sampai sembilan ratus sembilan puluh sembilan rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/057.mp3"
+    },
+    {
+      "mulai": 243.702,
+      "selesai": 247.602,
+      "teks": "Tagihan dan saldo pelanggan tetap dicatat sesuai nominal aslinya.",
+      "narasiDari": "[friendly] Tagihan dan saldo pelanggan tetap dicatat sesuai nominal aslinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/058.mp3"
+    },
+    {
+      "mulai": 247.902,
+      "selesai": 251.702,
+      "teks": "Selisihnya masuk Laba Rugi, namanya Selisih Kode Unik.",
+      "sorot": "Selisih Kode Unik",
+      "narasiDari": "[friendly] Selisihnya masuk Laba Rugi, namanya Selisih Kode Unik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/059.mp3"
+    },
+    {
+      "mulai": 252.002,
+      "selesai": 255.892,
+      "teks": "Kode ini hanya untuk transfer bank, termasuk top-up saldo.",
+      "narasiDari": "[warmly] Kode ini hanya untuk transfer bank, termasuk top-ap saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/060.mp3"
+    },
+    {
+      "mulai": 256.192,
+      "selesai": 260.832,
+      "teks": "Bayar tunai, QRIS, e-wallet, atau pakai saldo tidak kena kode.",
+      "narasiDari": "[friendly] Bayar tunai, kris, e-wallet, atau pakai saldo tidak kena kode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/061.mp3"
+    },
+    {
+      "mulai": 261.132,
+      "selesai": 264.912,
+      "teks": "Nyalakan saklarnya, lalu klik Simpan Kode Unik Transfer.",
+      "sorot": "Simpan Kode Unik Transfer",
+      "narasiDari": "[friendly] Nyalakan saklarnya, lalu klik Simpan Kode Unik Transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/062.mp3"
+    },
+    {
+      "mulai": 265.212,
+      "selesai": 269.362,
+      "teks": "Kalau nanti dimatikan, kode yang sudah dilihat pelanggan tetap berlaku.",
+      "narasiDari": "[friendly] Kalau nanti dimatikan, kode yang sudah dilihat pelanggan tetap berlaku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/063.mp3"
+    },
+    {
+      "mulai": 269.812,
+      "selesai": 272.642,
+      "teks": "Paling bawah ada Cek Transfer Otomatis.",
+      "sorot": "Cek Transfer Otomatis",
+      "narasiDari": "[cheerfully] Paling bawah ada Cek Transfer Otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/064.mp3"
+    },
+    {
+      "mulai": 272.942,
+      "selesai": 277.022,
+      "teks": "HP Android toko membaca notifikasi uang masuk dari m-Banking.",
+      "narasiDari": "[friendly] Hapé Android toko membaca notifikasi uang masuk dari em-banking. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/065.mp3"
+    },
+    {
+      "mulai": 277.322,
+      "selesai": 280.502,
+      "teks": "Lalu uangnya dicocokkan dengan pembayaran pelanggan.",
+      "narasiDari": "[friendly] Lalu uangnya dicocokkan dengan pembayaran pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/066.mp3"
+    },
+    {
+      "mulai": 280.802,
+      "selesai": 285.842,
+      "teks": "Saat ini bank yang bisa dibaca BRI, Mandiri, dan BCA.",
+      "narasiDari": "[friendly] Saat ini bank yang bisa dibaca BRI, Mandiri, dan BCA. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/067.mp3"
+    },
+    {
+      "mulai": 286.142,
+      "selesai": 290.582,
+      "teks": "Kalau Terima otomatis menyala, nominal yang pas langsung dikonfirmasi.",
+      "sorot": "Terima otomatis",
+      "narasiDari": "[friendly] Kalau Terima otomatis menyala, nominal yang pas langsung dikonfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/068.mp3"
+    },
+    {
+      "mulai": 290.882,
+      "selesai": 294.372,
+      "teks": "Syaratnya, Kode Unik Transfer juga harus menyala.",
+      "sorot": "Kode Unik Transfer",
+      "narasiDari": "[warmly] Syaratnya, Kode Unik Transfer juga harus menyala. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/069.mp3"
+    },
+    {
+      "mulai": 294.672,
+      "selesai": 298.922,
+      "teks": "HP yang dipakai didaftarkan lewat Tambah HP, paling banyak lima.",
+      "sorot": "Tambah HP",
+      "narasiDari": "[friendly] Hapé yang dipakai didaftarkan lewat Tambah hapé, paling banyak lima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/070.mp3"
+    },
+    {
+      "mulai": 299.222,
+      "selesai": 302.232,
+      "teks": "Yang bisa mengubah setelan ini hanya Super Admin.",
+      "narasiDari": "[friendly] Yang bisa mengubah setelan ini hanya Super Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/071.mp3"
+    },
+    {
+      "mulai": 302.682,
+      "selesai": 306.242,
+      "teks": "Rekening sudah siap. Sekarang kita lihat catatan uangnya.",
+      "narasiDari": "[cheerfully] Rekening sudah siap. Sekarang kita lihat catatan uangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/072.mp3"
+    },
+    {
+      "mulai": 306.542,
+      "selesai": 310.072,
+      "teks": "Klik Akun, lalu buka Saldo Bank / Kas.",
+      "sorot": "Saldo Bank / Kas",
+      "narasiDari": "[friendly] Klik Akun, lalu buka Saldo Bank atau Kas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/073.mp3"
+    },
+    {
+      "mulai": 310.372,
+      "selesai": 314.462,
+      "teks": "Total Saldo Tercatat adalah jumlah uang di semua rekening dan kas.",
+      "sorot": "Total Saldo Tercatat",
+      "narasiDari": "[friendly] Total Saldo Tercatat adalah jumlah uang di semua rekening dan kas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/074.mp3"
+    },
+    {
+      "mulai": 314.762,
+      "selesai": 319.762,
+      "teks": "Di bawahnya, saldo tiap rekening. Yang teratas Tunai / Kas Toko.",
+      "sorot": "Tunai / Kas Toko",
+      "narasiDari": "[friendly] Di bawahnya, saldo tiap rekening. Yang teratas Tunai atau Kas Toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/075.mp3"
+    },
+    {
+      "mulai": 320.062,
+      "selesai": 322.362,
+      "teks": "Itu catatan untuk uang tunai di laci.",
+      "narasiDari": "[friendly] Itu catatan untuk uang tunai di laci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/076.mp3"
+    },
+    {
+      "mulai": 322.662,
+      "selesai": 327.072,
+      "teks": "Rekening baru tidak perlu didaftarkan lagi, BRI tadi sudah ada.",
+      "narasiDari": "[friendly] Rekening baru tidak perlu didaftarkan lagi, BRI tadi sudah ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/077.mp3"
+    },
+    {
+      "mulai": 327.372,
+      "selesai": 331.972,
+      "teks": "Kalau tertulis Rekening nonaktif, rekening itu sudah Anda nonaktifkan.",
+      "sorot": "Rekening nonaktif",
+      "narasiDari": "[warmly] Kalau tertulis Rekening nonaktif, rekening itu sudah Anda nonaktifkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/078.mp3"
+    },
+    {
+      "mulai": 332.272,
+      "selesai": 335.742,
+      "teks": "Rekening dihapus artinya tinggal catatannya saja.",
+      "sorot": "Rekening dihapus",
+      "narasiDari": "[friendly] Rekening dihapus artinya tinggal catatannya saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/079.mp3"
+    },
+    {
+      "mulai": 336.042,
+      "selesai": 339.962,
+      "teks": "Saldo minus biasanya karena ada uang masuk yang belum dicatat.",
+      "sorot": "Saldo minus",
+      "narasiDari": "[friendly] Saldo minus biasanya karena ada uang masuk yang belum dicatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/080.mp3"
+    },
+    {
+      "mulai": 340.262,
+      "selesai": 344.402,
+      "teks": "Ingat, ini catatan di Kelolify, bukan saldo langsung dari bank.",
+      "narasiDari": "[friendly] Ingat, ini catatan di Kelolifai, bukan saldo langsung dari bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/081.mp3"
+    },
+    {
+      "mulai": 344.852,
+      "selesai": 348.392,
+      "teks": "Sebagian besar uang tercatat sendiri, tidak perlu diketik.",
+      "narasiDari": "[cheerfully] Sebagian besar uang tercatat sendiri, tidak perlu diketik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/082.mp3"
+    },
+    {
+      "mulai": 348.692,
+      "selesai": 351.942,
+      "teks": "Pembayaran tagihan yang sudah dikonfirmasi, langsung masuk.",
+      "narasiDari": "[friendly] Pembayaran tagihan yang sudah dikonfirmasi, langsung masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/083.mp3"
+    },
+    {
+      "mulai": 352.242,
+      "selesai": 355.772,
+      "teks": "Top-up saldo pelanggan dan penjualan kasir juga masuk sendiri.",
+      "narasiDari": "[friendly] Top-ap saldo pelanggan dan penjualan kasir juga masuk sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/084.mp3"
+    },
+    {
+      "mulai": 356.072,
+      "selesai": 360.362,
+      "teks": "Biaya yang Anda catat dari satu rekening, otomatis mengurangi saldonya.",
+      "narasiDari": "[friendly] Biaya yang Anda catat dari satu rekening, otomatis mengurangi saldonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/085.mp3"
+    },
+    {
+      "mulai": 360.662,
+      "selesai": 364.192,
+      "teks": "Kalau pelanggan bayar pakai saldo, tidak dicatat lagi di sini.",
+      "narasiDari": "[friendly] Kalau pelanggan bayar pakai saldo, tidak dicatat lagi di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/086.mp3"
+    },
+    {
+      "mulai": 364.492,
+      "selesai": 367.892,
+      "teks": "Soalnya uangnya sudah dicatat waktu dia top-up.",
+      "narasiDari": "[warmly] Soalnya uangnya sudah dicatat waktu dia top-ap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/087.mp3"
+    },
+    {
+      "mulai": 368.342,
+      "selesai": 372.382,
+      "teks": "Baru mulai pakai Kelolify? Isi dulu saldo awal tiap rekening.",
+      "narasiDari": "[cheerfully] Baru mulai pakai Kelolifai? Isi dulu saldo awal tiap rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/088.mp3"
+    },
+    {
+      "mulai": 372.682,
+      "selesai": 377.652,
+      "teks": "Contohnya, di rekening BRI sekarang ada Rp2.500.000.",
+      "narasiDari": "[friendly] Contohnya, di rekening BRI sekarang ada dua juta lima ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/089.mp3"
+    },
+    {
+      "mulai": 377.952,
+      "selesai": 381.392,
+      "teks": "Klik BRI. Saldo Tercatat masih nol.",
+      "sorot": "Saldo Tercatat",
+      "narasiDari": "[friendly] Klik BRI. Saldo Tercatat masih nol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/090.mp3"
+    },
+    {
+      "mulai": 381.692,
+      "selesai": 384.842,
+      "teks": "Turun ke Penyesuaian, lalu pilih Kas Masuk.",
+      "sorot": "Kas Masuk",
+      "narasiDari": "[friendly] Turun ke Penyesuaian, lalu pilih Kas Masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/091.mp3"
+    },
+    {
+      "mulai": 385.142,
+      "selesai": 387.792,
+      "teks": "Isi Nominal dua juta lima ratus ribu.",
+      "sorot": "Nominal",
+      "narasiDari": "[friendly] Isi Nominal dua juta lima ratus ribu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/092.mp3"
+    },
+    {
+      "mulai": 388.092,
+      "selesai": 392.512,
+      "teks": "Di Alasan / Catatan, tulis saldo awal. Bagian ini wajib.",
+      "sorot": "Alasan / Catatan",
+      "narasiDari": "[friendly] Di Alasan atau Catatan, tulis saldo awal. Bagian ini wajib. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/093.mp3"
+    },
+    {
+      "mulai": 392.812,
+      "selesai": 396.092,
+      "teks": "Klik Catat Penyesuaian, lalu cek lagi nominalnya.",
+      "sorot": "Catat Penyesuaian",
+      "narasiDari": "[friendly] Klik Catat Penyesuaian, lalu cek lagi nominalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/094.mp3"
+    },
+    {
+      "mulai": 396.392,
+      "selesai": 398.862,
+      "teks": "Kalau sudah benar, klik Ya, Catat.",
+      "sorot": "Ya, Catat",
+      "narasiDari": "[friendly] Kalau sudah benar, klik Ya, Catat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/095.mp3"
+    },
+    {
+      "mulai": 399.162,
+      "selesai": 403.592,
+      "teks": "Catatan ini tidak bisa dihapus, jadi pastikan angkanya dulu.",
+      "narasiDari": "[warmly] Catatan ini tidak bisa dihapus, jadi pastikan angkanya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/096.mp3"
+    },
+    {
+      "mulai": 403.892,
+      "selesai": 409.632,
+      "teks": "Sekarang saldo BRI jadi Rp2.500.000. Lakukan sekali saja per rekening.",
+      "narasiDari": "[friendly] Sekarang saldo BRI jadi dua juta lima ratus ribu rupiah. Lakukan sekali saja per rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/097.mp3"
+    },
+    {
+      "mulai": 410.082,
+      "selesai": 413.652,
+      "teks": "Uang keluar yang belum tercatat, dicatat lewat Kas Keluar.",
+      "sorot": "Kas Keluar",
+      "narasiDari": "[cheerfully] Uang keluar yang belum tercatat, dicatat lewat Kas Keluar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/098.mp3"
+    },
+    {
+      "mulai": 413.952,
+      "selesai": 418.142,
+      "teks": "Contohnya, bank memotong biaya admin Rp6.500.",
+      "narasiDari": "[friendly] Contohnya, bank memotong biaya admin enam ribu lima ratus rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/099.mp3"
+    },
+    {
+      "mulai": 418.442,
+      "selesai": 422.892,
+      "teks": "Pilih Kas Keluar, isi nominalnya, lalu tulis biaya admin bank.",
+      "sorot": "Kas Keluar",
+      "narasiDari": "[friendly] Pilih Kas Keluar, isi nominalnya, lalu tulis biaya admin bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/100.mp3"
+    },
+    {
+      "mulai": 423.192,
+      "selesai": 426.532,
+      "teks": "Klik Catat Penyesuaian, lalu Ya, Catat.",
+      "sorot": "Catat Penyesuaian",
+      "narasiDari": "[friendly] Klik Catat Penyesuaian, lalu Ya, Catat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/101.mp3"
+    },
+    {
+      "mulai": 426.832,
+      "selesai": 431.952,
+      "teks": "Saldo BRI sekarang Rp2.493.500.",
+      "narasiDari": "[friendly] Saldo BRI sekarang dua juta empat ratus sembilan puluh tiga ribu lima ratus rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/102.mp3"
+    },
+    {
+      "mulai": 432.252,
+      "selesai": 436.212,
+      "teks": "Tapi gaji, listrik, dan sewa jangan dicatat di sini.",
+      "narasiDari": "[friendly] Tapi gaji, listrik, dan sewa jangan dicatat di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/103.mp3"
+    },
+    {
+      "mulai": 436.512,
+      "selesai": 440.042,
+      "teks": "Catat di menu Biaya Operasional, supaya masuk Laba Rugi.",
+      "sorot": "Biaya Operasional",
+      "narasiDari": "[friendly] Catat di menu Biaya Operasional, supaya masuk Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/104.mp3"
+    },
+    {
+      "mulai": 440.342,
+      "selesai": 444.682,
+      "teks": "Di sana, pilih rekening yang dipakai, saldonya ikut berkurang.",
+      "narasiDari": "[warmly] Di sana, pilih rekening yang dipakai, saldonya ikut berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/105.mp3"
+    },
+    {
+      "mulai": 445.132,
+      "selesai": 448.992,
+      "teks": "Uang tunai di laci sudah banyak, lalu Anda setor ke bank.",
+      "narasiDari": "[cheerfully] Uang tunai di laci sudah banyak, lalu Anda setor ke bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/106.mp3"
+    },
+    {
+      "mulai": 449.292,
+      "selesai": 453.052,
+      "teks": "Uangnya tidak bertambah, cuma pindah tempat. Pakai Mutasi.",
+      "sorot": "Mutasi",
+      "narasiDari": "[friendly] Uangnya tidak bertambah, cuma pindah tempat. Pakai Mutasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/107.mp3"
+    },
+    {
+      "mulai": 453.352,
+      "selesai": 457.102,
+      "teks": "Klik tanda silang untuk kembali ke daftar, lalu klik Mutasi.",
+      "sorot": "Mutasi",
+      "narasiDari": "[friendly] Klik tanda silang untuk kembali ke daftar, lalu klik Mutasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/108.mp3"
+    },
+    {
+      "mulai": 457.402,
+      "selesai": 460.592,
+      "teks": "Di Dari, pilih Tunai / Kas Toko.",
+      "sorot": "Dari",
+      "narasiDari": "[friendly] Di Dari, pilih Tunai atau Kas Toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/109.mp3"
+    },
+    {
+      "mulai": 460.892,
+      "selesai": 463.182,
+      "teks": "Di Ke, pilih BRI.",
+      "sorot": "Ke",
+      "narasiDari": "[friendly] Di Ke, pilih BRI. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/110.mp3"
+    },
+    {
+      "mulai": 463.482,
+      "selesai": 467.582,
+      "teks": "Isi Nominal Rp500.000, dan catatan setoran tunai.",
+      "sorot": "Nominal",
+      "narasiDari": "[friendly] Isi Nominal lima ratus ribu rupiah, dan catatan setoran tunai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/111.mp3"
+    },
+    {
+      "mulai": 467.882,
+      "selesai": 469.402,
+      "teks": "Klik Mutasi Sekarang.",
+      "sorot": "Mutasi Sekarang",
+      "narasiDari": "[friendly] Klik Mutasi Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/112.mp3"
+    },
+    {
+      "mulai": 469.592,
+      "selesai": 475.512,
+      "teks": "Tunai turun dari Rp1.250.000 jadi Rp750.000.",
+      "narasiDari": "[friendly] Tunai turun dari satu juta dua ratus lima puluh ribu rupiah jadi tujuh ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/113.mp3"
+    },
+    {
+      "mulai": 475.812,
+      "selesai": 482.632,
+      "teks": "BRI naik jadi Rp2.993.500. Totalnya tetap sama.",
+      "narasiDari": "[warmly] BRI naik jadi dua juta sembilan ratus sembilan puluh tiga ribu lima ratus rupiah. Totalnya tetap sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/114.mp3"
+    },
+    {
+      "mulai": 482.932,
+      "selesai": 485.902,
+      "teks": "Tarik tunai juga begini, tinggal dibalik arahnya.",
+      "narasiDari": "[friendly] Tarik tunai juga begini, tinggal dibalik arahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/115.mp3"
+    },
+    {
+      "mulai": 486.352,
+      "selesai": 490.202,
+      "teks": "Sesekali, cocokkan catatan ini dengan saldo di m-Banking.",
+      "narasiDari": "[cheerfully] Sesekali, cocokkan catatan ini dengan saldo di em-banking. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/116.mp3"
+    },
+    {
+      "mulai": 490.502,
+      "selesai": 494.492,
+      "teks": "Buka BRI, lalu turun ke Rekonsiliasi Saldo.",
+      "sorot": "Rekonsiliasi Saldo",
+      "narasiDari": "[friendly] Buka BRI, lalu turun ke Rekonsiliasi Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/117.mp3"
+    },
+    {
+      "mulai": 494.792,
+      "selesai": 502.262,
+      "teks": "Misalnya di m-Banking tertulis Rp2.998.500. Beda Rp5.000.",
+      "narasiDari": "[friendly] Misalnya di em-banking tertulis dua juta sembilan ratus sembilan puluh delapan ribu lima ratus rupiah. Beda lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/118.mp3"
+    },
+    {
+      "mulai": 502.562,
+      "selesai": 506.232,
+      "teks": "Cari dulu sebabnya. Oh, ini bunga dari bank.",
+      "narasiDari": "[friendly] Cari dulu sebabnya. Oh, ini bunga dari bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/119.mp3"
+    },
+    {
+      "mulai": 506.532,
+      "selesai": 509.532,
+      "teks": "Isi Saldo Aktual sesuai angka di m-Banking.",
+      "sorot": "Saldo Aktual",
+      "narasiDari": "[friendly] Isi Saldo Aktual sesuai angka di em-banking. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/120.mp3"
+    },
+    {
+      "mulai": 509.832,
+      "selesai": 513.622,
+      "teks": "Di catatan, tulis bunga bank, supaya nanti tidak lupa.",
+      "narasiDari": "[friendly] Di catatan, tulis bunga bank, supaya nanti tidak lupa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/121.mp3"
+    },
+    {
+      "mulai": 513.922,
+      "selesai": 517.282,
+      "teks": "Klik Cocokkan Saldo, lalu setujui pertanyaannya.",
+      "sorot": "Cocokkan Saldo",
+      "narasiDari": "[friendly] Klik Cocokkan Saldo, lalu setujui pertanyaannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/122.mp3"
+    },
+    {
+      "mulai": 517.582,
+      "selesai": 524.922,
+      "teks": "Selisih Rp5.000 dicatat, dan saldonya sekarang Rp2.998.500.",
+      "narasiDari": "[warmly] Selisih lima ribu rupiah dicatat, dan saldonya sekarang dua juta sembilan ratus sembilan puluh delapan ribu lima ratus rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/123.mp3"
+    },
+    {
+      "mulai": 525.222,
+      "selesai": 529.862,
+      "teks": "Kalau selisihnya besar, jangan langsung dicocokkan. Cek riwayatnya dulu.",
+      "narasiDari": "[friendly] Kalau selisihnya besar, jangan langsung dicocokkan. Cek riwayatnya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/124.mp3"
+    },
+    {
+      "mulai": 530.312,
+      "selesai": 534.162,
+      "teks": "Sekarang uang di laci. Klik Tunai / Kas Toko.",
+      "sorot": "Tunai / Kas Toko",
+      "narasiDari": "[cheerfully] Sekarang uang di laci. Klik Tunai atau Kas Toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/125.mp3"
+    },
+    {
+      "mulai": 534.462,
+      "selesai": 538.652,
+      "teks": "Beli bensin atau bayar parkir dari laci? Klik Catat Biaya.",
+      "sorot": "Catat Biaya",
+      "narasiDari": "[friendly] Beli bensin atau bayar parkir dari laci? Klik Catat Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/126.mp3"
+    },
+    {
+      "mulai": 538.952,
+      "selesai": 542.552,
+      "teks": "Pilih Tanggal, lalu isi Nominal Rp50.000.",
+      "sorot": "Tanggal",
+      "narasiDari": "[friendly] Pilih Tanggal, lalu isi Nominal lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/127.mp3"
+    },
+    {
+      "mulai": 542.852,
+      "selesai": 547.372,
+      "teks": "Pilih Kategori yang cocok. Di catatan, tulis bensin motor kurir.",
+      "sorot": "Kategori",
+      "narasiDari": "[friendly] Pilih Kategori yang cocok. Di catatan, tulis bensin motor kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/128.mp3"
+    },
+    {
+      "mulai": 547.672,
+      "selesai": 550.392,
+      "teks": "Kalau ada struknya, lampirkan fotonya juga.",
+      "narasiDari": "[friendly] Kalau ada struknya, lampirkan fotonya juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/129.mp3"
+    },
+    {
+      "mulai": 550.692,
+      "selesai": 553.942,
+      "teks": "Klik Simpan Biaya, lalu setujui pertanyaannya.",
+      "sorot": "Simpan Biaya",
+      "narasiDari": "[friendly] Klik Simpan Biaya, lalu setujui pertanyaannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/130.mp3"
+    },
+    {
+      "mulai": 554.242,
+      "selesai": 559.202,
+      "teks": "Saldo Tunai jadi Rp700.000, dan biayanya masuk Laba Rugi.",
+      "narasiDari": "[friendly] Saldo Tunai jadi tujuh ratus ribu rupiah, dan biayanya masuk Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/131.mp3"
+    },
+    {
+      "mulai": 559.652,
+      "selesai": 564.142,
+      "teks": "Sebelum toko tutup, hitung uang di laci. Klik Hitung Kas Laci.",
+      "sorot": "Hitung Kas Laci",
+      "narasiDari": "[cheerfully] Sebelum toko tutup, hitung uang di laci. Klik Hitung Kas Laci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/132.mp3"
+    },
+    {
+      "mulai": 564.442,
+      "selesai": 567.752,
+      "teks": "Isi jumlah lembarnya. Seratus ribuan ada lima.",
+      "narasiDari": "[friendly] Isi jumlah lembarnya. Seratus ribuan ada lima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/133.mp3"
+    },
+    {
+      "mulai": 568.052,
+      "selesai": 572.112,
+      "teks": "Lima puluh ribuan ada tiga, dan dua puluh ribuan ada dua.",
+      "narasiDari": "[friendly] Lima puluh ribuan ada tiga, dan dua puluh ribuan ada dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/134.mp3"
+    },
+    {
+      "mulai": 572.412,
+      "selesai": 574.952,
+      "teks": "Pecahan yang tidak ada, kosongkan saja.",
+      "narasiDari": "[friendly] Pecahan yang tidak ada, kosongkan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/135.mp3"
+    },
+    {
+      "mulai": 575.252,
+      "selesai": 578.132,
+      "teks": "Uang receh kecil bisa ditotal di Uang lainnya.",
+      "sorot": "Uang lainnya",
+      "narasiDari": "[friendly] Uang receh kecil bisa ditotal di Uang lainnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/136.mp3"
+    },
+    {
+      "mulai": 578.432,
+      "selesai": 581.742,
+      "teks": "Di bawah, bandingkan Tercatat dan Dihitung.",
+      "sorot": "Tercatat",
+      "narasiDari": "[friendly] Di bawah, bandingkan Tercatat dan Dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/137.mp3"
+    },
+    {
+      "mulai": 582.042,
+      "selesai": 589.452,
+      "teks": "Tercatat Rp700.000, dihitung Rp690.000. Berarti kurang Rp10.000.",
+      "narasiDari": "[friendly] Tercatat tujuh ratus ribu rupiah, dihitung enam ratus sembilan puluh ribu rupiah. Berarti kurang sepuluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/138.mp3"
+    },
+    {
+      "mulai": 589.752,
+      "selesai": 593.972,
+      "teks": "Kalau ada selisih, catatannya wajib. Tulis kembalian kelebihan.",
+      "narasiDari": "[friendly] Kalau ada selisih, catatannya wajib. Tulis kembalian kelebihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/139.mp3"
+    },
+    {
+      "mulai": 594.272,
+      "selesai": 597.522,
+      "teks": "Klik Simpan Hitungan, lalu setujui pertanyaannya.",
+      "sorot": "Simpan Hitungan",
+      "narasiDari": "[friendly] Klik Simpan Hitungan, lalu setujui pertanyaannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/140.mp3"
+    },
+    {
+      "mulai": 597.822,
+      "selesai": 602.552,
+      "teks": "Saldo Tunai jadi Rp690.000, sama dengan uang di laci.",
+      "narasiDari": "[warmly] Saldo Tunai jadi enam ratus sembilan puluh ribu rupiah, sama dengan uang di laci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/141.mp3"
+    },
+    {
+      "mulai": 602.852,
+      "selesai": 606.702,
+      "teks": "Riwayat Hitung Kas menyimpan siapa yang menghitung dan selisihnya.",
+      "sorot": "Riwayat Hitung Kas",
+      "narasiDari": "[friendly] Riwayat Hitung Kas menyimpan siapa yang menghitung dan selisihnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/142.mp3"
+    },
+    {
+      "mulai": 607.152,
+      "selesai": 609.962,
+      "teks": "Mau tahu uang apa saja yang masuk hari ini?",
+      "narasiDari": "[cheerfully] Mau tahu uang apa saja yang masuk hari ini? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/143.mp3"
+    },
+    {
+      "mulai": 610.262,
+      "selesai": 613.342,
+      "teks": "Kembali ke daftar, lalu klik Riwayat Semua.",
+      "sorot": "Riwayat Semua",
+      "narasiDari": "[friendly] Kembali ke daftar, lalu klik Riwayat Semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/144.mp3"
+    },
+    {
+      "mulai": 613.642,
+      "selesai": 616.882,
+      "teks": "Pertama dibuka, yang tampil catatan Hari Ini.",
+      "sorot": "Hari Ini",
+      "narasiDari": "[friendly] Pertama dibuka, yang tampil catatan Hari Ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/145.mp3"
+    },
+    {
+      "mulai": 617.182,
+      "selesai": 621.452,
+      "teks": "Mau lihat yang lama? Pilih 7 Hari, 30 Hari, atau Kustom.",
+      "sorot": "30 Hari",
+      "narasiDari": "[friendly] Mau lihat yang lama? Pilih tujuh Hari, tiga puluh Hari, atau Kustom. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/146.mp3"
+    },
+    {
+      "mulai": 621.752,
+      "selesai": 626.772,
+      "teks": "Di ringkasannya ada Saldo awal, Masuk, Keluar, dan Saldo akhir.",
+      "sorot": "Saldo awal",
+      "narasiDari": "[friendly] Di ringkasannya ada Saldo awal, Masuk, Keluar, dan Saldo akhir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/147.mp3"
+    },
+    {
+      "mulai": 627.072,
+      "selesai": 630.082,
+      "teks": "Klik Masuk atau Keluar untuk melihat salah satunya.",
+      "sorot": "Masuk",
+      "narasiDari": "[friendly] Klik Masuk atau Keluar untuk melihat salah satunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/148.mp3"
+    },
+    {
+      "mulai": 630.382,
+      "selesai": 633.992,
+      "teks": "Di Semua Jenis, Anda bisa memilih Pembayaran Tagihan saja.",
+      "sorot": "Semua Jenis",
+      "narasiDari": "[friendly] Di Semua Jenis, Anda bisa memilih Pembayaran Tagihan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/149.mp3"
+    },
+    {
+      "mulai": 634.292,
+      "selesai": 637.792,
+      "teks": "Kalau perlu dibuka di Excel, klik Unduh CSV.",
+      "sorot": "Unduh CSV",
+      "narasiDari": "[warmly] Kalau perlu dibuka di Excel, klik Unduh ce es ve. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/150.mp3"
+    },
+    {
+      "mulai": 638.092,
+      "selesai": 642.743,
+      "teks": "Untuk satu rekening saja, buka rekeningnya, lalu lihat Riwayat Saldo.",
+      "sorot": "Riwayat Saldo",
+      "narasiDari": "[friendly] Untuk satu rekening saja, buka rekeningnya, lalu lihat Riwayat Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/151.mp3"
+    },
+    {
+      "mulai": 643.193,
+      "selesai": 646.473,
+      "teks": "Klik satu baris Pembayaran Tagihan untuk melihat isinya.",
+      "sorot": "Pembayaran Tagihan",
+      "narasiDari": "[cheerfully] Klik satu baris Pembayaran Tagihan untuk melihat isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/152.mp3"
+    },
+    {
+      "mulai": 646.773,
+      "selesai": 650.503,
+      "teks": "Ada nomor tagihannya. Klik nomornya kalau mau buka tagihannya.",
+      "narasiDari": "[friendly] Ada nomor tagihannya. Klik nomornya kalau mau buka tagihannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/153.mp3"
+    },
+    {
+      "mulai": 650.803,
+      "selesai": 653.523,
+      "teks": "Klik Lihat bukti transfer untuk mengecek fotonya.",
+      "sorot": "Lihat bukti transfer",
+      "narasiDari": "[friendly] Klik Lihat bukti transfer untuk mengecek fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/154.mp3"
+    },
+    {
+      "mulai": 653.823,
+      "selesai": 657.533,
+      "teks": "Kalau transfernya lebih, kelebihannya masuk ke saldo pelanggan.",
+      "narasiDari": "[friendly] Kalau transfernya lebih, kelebihannya masuk ke saldo pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/155.mp3"
+    },
+    {
+      "mulai": 657.833,
+      "selesai": 661.783,
+      "teks": "Salah konfirmasi? Di sini ada tombol Batalkan Konfirmasi.",
+      "sorot": "Batalkan Konfirmasi",
+      "narasiDari": "[friendly] Salah konfirmasi? Di sini ada tombol Batalkan Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/156.mp3"
+    },
+    {
+      "mulai": 662.083,
+      "selesai": 666.963,
+      "teks": "Saldo banknya dikurangi lagi, dan pembayarannya kembali menunggu konfirmasi.",
+      "narasiDari": "[friendly] Saldo banknya dikurangi lagi, dan pembayarannya kembali menunggu konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/157.mp3"
+    },
+    {
+      "mulai": 667.263,
+      "selesai": 671.273,
+      "teks": "Kalau Anda sendiri yang mencatat, tombolnya Batalkan Pencatatan.",
+      "sorot": "Batalkan Pencatatan",
+      "narasiDari": "[friendly] Kalau Anda sendiri yang mencatat, tombolnya Batalkan Pencatatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/158.mp3"
+    },
+    {
+      "mulai": 671.573,
+      "selesai": 676.053,
+      "teks": "Barang yang sudah dikirim, pembayarannya tidak bisa dibatalkan dari sini.",
+      "narasiDari": "[warmly] Barang yang sudah dikirim, pembayarannya tidak bisa dibatalkan dari sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/159.mp3"
+    },
+    {
+      "mulai": 676.503,
+      "selesai": 679.233,
+      "teks": "Terakhir, tombol Cek Konsistensi.",
+      "sorot": "Cek Konsistensi",
+      "narasiDari": "[cheerfully] Terakhir, tombol Cek Konsistensi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/160.mp3"
+    },
+    {
+      "mulai": 679.533,
+      "selesai": 683.923,
+      "teks": "Kelolify mencari transaksi yang belum tercatat, atau nominalnya beda.",
+      "narasiDari": "[friendly] Kelolifai mencari transaksi yang belum tercatat, atau nominalnya beda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/161.mp3"
+    },
+    {
+      "mulai": 684.223,
+      "selesai": 688.213,
+      "teks": "Pilih 7, 30, atau 90 hari ke belakang.",
+      "narasiDari": "[friendly] Pilih tujuh, tiga puluh, atau sembilan puluh hari ke belakang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/162.mp3"
+    },
+    {
+      "mulai": 688.513,
+      "selesai": 692.053,
+      "teks": "Kalau tertulis Semua konsisten, catatannya sudah lengkap.",
+      "sorot": "Semua konsisten",
+      "narasiDari": "[friendly] Kalau tertulis Semua konsisten, catatannya sudah lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/163.mp3"
+    },
+    {
+      "mulai": 692.353,
+      "selesai": 695.983,
+      "teks": "Kalau ada yang belum tercatat, jumlah dan nominalnya kelihatan.",
+      "narasiDari": "[friendly] Kalau ada yang belum tercatat, jumlah dan nominalnya kelihatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/164.mp3"
+    },
+    {
+      "mulai": 696.283,
+      "selesai": 699.963,
+      "teks": "Cocokkan dulu dengan mutasi bank, baru dicatat selisihnya.",
+      "narasiDari": "[friendly] Cocokkan dulu dengan mutasi bank, baru dicatat selisihnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/165.mp3"
+    },
+    {
+      "mulai": 700.413,
+      "selesai": 703.043,
+      "teks": "Tidak semua admin perlu melihat uang toko.",
+      "narasiDari": "[cheerfully] Tidak semua admin perlu melihat uang toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/166.mp3"
+    },
+    {
+      "mulai": 703.343,
+      "selesai": 706.923,
+      "teks": "Aturnya di Manajemen Admin, bagian Perizinan Admin.",
+      "sorot": "Perizinan Admin",
+      "narasiDari": "[friendly] Aturnya di Manajemen Admin, bagian Perizinan Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/167.mp3"
+    },
+    {
+      "mulai": 707.223,
+      "selesai": 710.923,
+      "teks": "Untuk kasir, cukup izin Kelola Kas Tunai & Hitung Laci.",
+      "sorot": "Kelola Kas Tunai & Hitung Laci",
+      "narasiDari": "[warmly] Untuk kasir, cukup izin Kelola Kas Tunai dan Hitung Laci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/168.mp3"
+    },
+    {
+      "mulai": 711.223,
+      "selesai": 715.153,
+      "teks": "Jadi kasir bisa mengurus laci, tanpa melihat rekening bank.",
+      "narasiDari": "[friendly] Jadi kasir bisa mengurus laci, tanpa melihat rekening bank. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/169.mp3"
+    },
+    {
+      "mulai": 715.453,
+      "selesai": 718.763,
+      "teks": "Ada juga izin lihat saja, tanpa bisa mencatat.",
+      "narasiDari": "[friendly] Ada juga izin lihat saja, tanpa bisa mencatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/170.mp3"
+    },
+    {
+      "mulai": 719.063,
+      "selesai": 722.593,
+      "teks": "Supaya selalu rapi, hitung kas laci setiap toko tutup.",
+      "narasiDari": "[friendly] Supaya selalu rapi, hitung kas laci setiap toko tutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/171.mp3"
+    },
+    {
+      "mulai": 722.893,
+      "selesai": 726.533,
+      "teks": "Seminggu sekali, cocokkan tiap rekening dengan m-Banking.",
+      "narasiDari": "[friendly] Seminggu sekali, cocokkan tiap rekening dengan em-banking. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/172.mp3"
+    },
+    {
+      "mulai": 726.833,
+      "selesai": 729.603,
+      "teks": "Sebulan sekali, klik Cek Konsistensi.",
+      "sorot": "Cek Konsistensi",
+      "narasiDari": "[friendly] Sebulan sekali, klik Cek Konsistensi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/173.mp3"
+    },
+    {
+      "mulai": 729.903,
+      "selesai": 733.203,
+      "teks": "Jadi Anda selalu tahu uang toko ada di mana.",
+      "narasiDari": "[cheerfully] Jadi Anda selalu tahu uang toko ada di mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/174.mp3"
+    },
+    {
+      "mulai": 733.503,
+      "selesai": 735.023,
+      "teks": "Selamat bekerja!",
+      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A18-rekening-dan-saldo-bank/175.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Isi rekening di Pengaturan Rekening",
+    "Catat saldo awal lewat Kas Masuk",
+    "Pindah uang? Pakai Mutasi",
+    "Hitung kas laci tiap toko tutup",
+    "Cocokkan dengan m-Banking tiap minggu"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Uang toko ada di rekening, QRIS, dan laci? Ini cara mengatur rekening dan mencatat saldonya sampai cocok.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
