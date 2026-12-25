@@ -287,7 +287,7 @@ const zoomKetukan = new Map();
       // Keterangan tetap di form promo, voucher ongkir, bundling, dan kolom cari Diskon Grosir (A13), bukan pesan error.
       // "pratinjau tidak memuat katalog", isi panduan kode akses Meta, dan status Gagal yang diterangkan narasi (A28), bukan pesan error.
       const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(bila|kalau) tinjauan gagal|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/halaman tidak ditemukan(?=\s*alamat ini tidak ada)/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
-          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|memuat\s+katalog\.|memuat halaman dan akun instagram|portofolio bisnis yang\s+memuat|kini memuat ketiga aset|kalau gagal|gagal\s+foto produk ini tidak bisa/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
+          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|masih\s+memuat|memuat\s+(lebih banyak|alamat penerima)|memuat\s+katalog\.|memuat halaman dan akun instagram|portofolio bisnis yang\s+memuat|kini memuat ketiga aset|kalau gagal|gagal\s+foto produk ini tidak bisa/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }
@@ -410,7 +410,7 @@ if (id >= "12" && existsSync(`public/${nas.rekaman}.mp4`)) {
     const oy = atas + bezel + bilah;
     for (const t of rek.ketukan) {
       const s = zoomKetukan.get(t) ?? t.zoom ?? Math.min(1.6, Math.max(1.15, (0.4 * rek.lebar) / Math.max(t.w, 1)));
-      const py = oy + (t.y + t.h / 2) * sk;
+      const py = oy + (t.fokusY ?? t.y + t.h / 2) * sk;
       let ty = (1 - s) * py + (pusatY - py);
       const [a0, a1] = [atas, atas + tinggiHP];
       const [mn, mx] = s * (a1 - a0) <= H ? [-s * a0, H - s * a1] : [H - s * a1, -s * a0];

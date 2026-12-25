@@ -251,6 +251,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5ad. **Kotak sorot tampil minimal ±0,6 dtk** (A02, 24 Des 2026): sesudah `rapikan-kotak.py <id>` jalankan `python3 scripts/rekam/panjangkan-sorot.py <id>`; yang tercetak SISA < 0,6 digabung jadi satu
    kotak atau babnya direkam ulang. Tiga sorot beruntun dalam satu kalimat pendek = satu kotak gabungan. Data asli di layar dicari dengan `python3 scripts/rekam/baca-layar.py <rekaman.mp4>` (OCR tiap layar berbeda).
    Halaman berat (Stok): isi sudah ada di DOM tetapi gambarnya bisa tertinggal di rekaman; lihat lembar `lihat-sorot.py`, jangan percaya pencarian elemen saja.
+5ae-2. **Benda yang dibicarakan ikut terlihat** (A21, 25 Des 2026): saat kotak menyorot hasil di bawah layar (kartu hasil scan), kamera yang berpusat di
+   kotak mendorong label yang sedang discan ke bawah bar langkah. Isi `fokusY` (px CSS) butir itu di `<kode>-geser.json` supaya keduanya terlihat; cek potretnya.
+5ae-3. **Cek kotak memakai kamera yang sebenarnya** (A21, 25 Des 2026): `potonganLayar` dulu memutus kamera di tiap potongan walaupun rendernya bersambung, jadi 4n
+   meloloskan kotak yang tepi atasnya masuk ke bawah bar langkah 2 detik. Potongan bersambung kini digabung di `muat-template.mjs`; jalankan cek-sop lagi sesudah menggabungkan main.
 5ae. **Kotak sorot tidak boleh terseret kamera** (A03, 24 Des 2026): kotak yang masih tampil waktu kamera bergeser ikut masuk ke bawah bar langkah atau subtitle. Template sekarang
    menghilangkan kotak begitu kamera pergi, kamera menunggu kotaknya sempat dibaca, dan kotak baru menunggu kameranya hampir sampai (`rentangKotak`, `tungguKamera` di `rekaman.ts`).
    Diperiksa cek-sop 4n di setiap bingkai, memakai kode template yang sebenarnya. Garis kotaknya juga diberi sela ±2 px dari tulisan sebelah (`bersihkan-garis.py`); ikon di depan
@@ -330,6 +334,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
   MutationObserver: disapu berkala, lalu tiap potret dibaca OCR. Awal langkah harus sama dengan akhir langkah sebelumnya (saklar dan isian yang sudah diubah).
+- **Data tiruan dipasang di SETIAP proses rekam** (A21, 25 Des 2026: satu langkah dijalankan terpisah tanpa pencegat, jadi Simpan dan Pakai Ini benar-benar mengubah
+  Pengaturan Print toko contoh). Fungsi penyambung langkah wajib berhenti dengan galat bila tiruannya belum terpasang (`sambung` di `A21-langkah.cjs`). Terlanjur tersimpan:
+  pulihkan saat itu juga, cek ke data, catat di memory, dan beri tahu pemilik.
 - **Jumlah bingkai hasil gabungan harus sama** dengan yang dicetak `susun-reel.py` ("seharusnya N"). Butir terakhir yang melewati ujung langkah
   membuat semua langkah sesudahnya terlambat dari suara (A04: 0,2 dtk); skripnya memberi AWAS, majukan butir itu lewat `-geser.json`.
 - **Urutan sesudah direkam:** `susun-reel.py <id> --reel <folder>` → `rapikan-kotak.py` → `panjangkan-sorot.py` → `bersihkan-garis.py` (garis kuning digambar di luar
