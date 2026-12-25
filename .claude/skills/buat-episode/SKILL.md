@@ -382,6 +382,11 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   otomatis dijaga di antara bar langkah dan subtitle. Kata yang disebut beruntun (harga, modal, diskon, …) memakai satu kotak gabungan lewat `kotak` + `buang`
   di `A06-geser.json`, bukan satu kotak per kata. Urutan perapihan: rapikan-kotak, panjangkan-sorot, bersihkan-garis, tampil-sampai, kamera-kosong.
   Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.
+- **Halaman uang: semua data tiruan, jam ikut digeser** (A18, 25 Des 2026): Pengaturan Rekening dan Saldo Bank toko contoh tidak boleh berubah, jadi saldo dan
+  riwayatnya dihitung `A18-tiruan.cjs` dari satu daftar kejadian (`kejadian: 0–6`), sehingga angka antarlangkah selalu nyambung dan tiap langkah bisa direkam ulang
+  sendiri. Direkam lewat tengah malam → jam halaman digeser ke siang, kalau tidak "Hari Ini" kosong. Setelan yang disimpan di satu langkah ikut dibawa ke langkah
+  berikutnya. Teks ber-huruf besar dari gaya (`uppercase`) dicari dengan RegExp `/i`. Sorot tidak dimulai saat guliran belum berhenti (`cek-sop` membacanya sebagai garis memotong tulisan).
+  Kata pemicu klik yang muncul dua kali dalam satu kalimat ("Manajemen Admin, bagian Perizinan Admin") ditulis `Admin#2` atau dengan detik; `susun-reel.py` berhenti kalau urutan kliknya terbalik.
 - **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
   belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
   dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
