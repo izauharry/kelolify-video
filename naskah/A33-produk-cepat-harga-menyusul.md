@@ -14,7 +14,7 @@ Dicoba di layar contoh.kelolify.com 25 Des 2026 malam, kecuali yang ditandai (ko
 - Atur Harga di Produksi hanya menampilkan varian yang dipesan (3 dari 16). Varian lain tetap Harga menyusul.
 - Harga yang jauh dari varian lain (lebih dari 3 kali atau kurang dari sepertiga) memunculkan "Harganya sudah benar?" dengan Perbaiki / Tetap Simpan.
 - Pusat Tindakan › Harga Belum Diisi hanya memuat barang PO yang sudah ready tapi harganya kosong.
-- (kode) Harga Perkiraan ada di Edit › Katalog Instagram, tampil "Perkiraan Rp …", pesanan tetap harga menyusul. WAJIB dicoba di layar sebelum suara dibuat.
+- Harga Perkiraan ada di Edit › Katalog Instagram, tampil "Perkiraan Rp 285.000" di halaman produk (dicoba di layar 25 Des 23.00 WIB). Baru muncul ±5–7 menit sesudah disimpan: isi lebih dulu sebelum merekam. Pesanan tetap harga menyusul (kode).
 - (kode, `backfillUnitPrice.ts`) Harga yang diisi belakangan tidak dipotong promo. WAJIB dicoba di layar sebelum suara dibuat.
 
 ## Angka contoh
