@@ -21,7 +21,7 @@ di format thermal), Stasiun Cetak, antrean Scan Packing, layar scan satu paket. 
 - Izin: "Scan packing pengiriman" (`pesanan.packing`) dan "Cetak dokumen pesanan" (`pesanan.cetak`).
 
 ## Rencana rekam (sesudah naskah disetujui)
-- Data baru khusus A21: produk **Khimar Aisha** (Dusty, Black, Navy, stok 10) dan pelanggan **Laila** dengan satu paket Dusty 2 + Black 1, ongkir beres.
+- Data baru khusus A21: produk **Khimar Aisha** (Dusty, Black, Navy, stok 10) dan pelanggan **Ratih** dengan satu paket Dusty 2 + Black 1, ongkir beres.
 - Coba alur scan, foto, dan Selesai & Kirim dengan paket percobaan dulu, sebelum suara dibuat. Kalau tulisannya berbeda, naskah disesuaikan.
 - Selesai & Kirim hanya bisa direkam sekali per paket.
 - Pengaturan Print toko contoh tidak disimpan: tombol Simpan dan Pakai Ini dijawab tiruan (pola `A11-samarkan.js`). Stasiun Cetak juga tiruan.
