@@ -1,6 +1,6 @@
 {
   "id": "A22-retur-barang",
-  "status": "draf",
+  "status": "disetujui",
   "seri": "admin",
   "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
   "label": "Tutorial admin · Episode 22",
@@ -235,7 +235,7 @@
       "mulai": 95.27,
       "selesai": 100.57,
       "teks": "Label Ready artinya barang ready stock, dan PO artinya barang preorder.",
-      "narasiDari": "[friendly] Label Ready artinya barang ready stock, dan p.o. artinya barang preorder. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Label redi artinya barang redi stok, dan p.o. artinya barang preorder. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 100.87,
@@ -411,8 +411,8 @@
     {
       "mulai": 225.12,
       "selesai": 230.23,
-      "teks": "Isi 150 ribu, jadi harga gamisnya sudah tertutup saldo.",
-      "narasiDari": "[cheerfully] Isi seratus lima puluh ribu, jadi harga gamisnya sudah tertutup saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Nominalnya terisi sendiri, Rp150.000. Harga gamisnya sudah tertutup saldo.",
+      "narasiDari": "[cheerfully] Nominalnya terisi sendiri, seratus lima puluh ribu rupiah. Harga gamisnya sudah tertutup saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 230.53,
@@ -423,14 +423,14 @@
     {
       "mulai": 234.16,
       "selesai": 239.13,
-      "teks": "Klik Tambah metode lain, pilih Transfer, lalu isi sebesar ongkirnya.",
-      "narasiDari": "[friendly] Klik Tambah metode lain, pilih Transfer, lalu isi sebesar ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Klik Tambah metode lain, lalu pilih rekening tujuan transfernya.",
+      "narasiDari": "[friendly] Klik Tambah metode lain, lalu pilih rekening tujuan transfernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 239.43,
       "selesai": 244.34,
-      "teks": "Pilih rekeningnya, cek statusnya Lunas, lalu klik Catat Pembayaran.",
-      "narasiDari": "[warmly] Pilih rekeningnya, cek statusnya Lunas, lalu klik Catat Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "teks": "Isi sebesar ongkirnya, cek statusnya Lunas, lalu klik Catat Pembayaran.",
+      "narasiDari": "[warmly] Isi sebesar ongkirnya, cek statusnya Lunas, lalu klik Catat Pembayaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 244.64,
@@ -519,7 +519,7 @@
       "selesai": 308.02,
       "teks": "Bedanya ada di sini: barang PO pindah ke Ready Stok.",
       "sorot": "Ready Stok",
-      "narasiDari": "[friendly] Bedanya ada di sini: barang p.o. pindah ke Ready Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Bedanya ada di sini: barang p.o. pindah ke redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 308.32,
@@ -533,7 +533,7 @@
       "selesai": 315.08,
       "teks": "Tulisan Masuk Ready Stok menunjukkan nama produk penerimanya.",
       "sorot": "Ready Stok",
-      "narasiDari": "[friendly] Tulisan Masuk Ready Stok menunjukkan nama produk penerimanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Tulisan Masuk redi stok menunjukkan nama produk penerimanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 315.38,
@@ -545,7 +545,7 @@
       "mulai": 319.67,
       "selesai": 323.85,
       "teks": "Di toko lain, barangnya bisa tertahan dulu di Sisa PO.",
-      "narasiDari": "[friendly] Di toko lain, barangnya bisa tertahan dulu di Sisa p.o.. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di toko lain, barangnya bisa tertahan dulu di Sisa p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 324.15,
@@ -593,9 +593,9 @@
     {
       "mulai": 355.89,
       "selesai": 360.01,
-      "teks": "Jadi potong dulu lewat Edit Tagihan, baru ditagih lagi.",
+      "teks": "Jadi klik Edit Tagihan, lalu beri diskon sebesar harga barangnya.",
       "sorot": "Edit Tagihan",
-      "narasiDari": "[friendly] Jadi potong dulu lewat Edit Tagihan, baru ditagih lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Jadi klik Edit Tagihan, lalu beri diskon sebesar harga barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 360.31,
@@ -715,7 +715,7 @@
       "mulai": 444.12,
       "selesai": 448.96,
       "teks": "Kalau daftarnya panjang, saring dengan Pre-Order atau Ready Stock.",
-      "narasiDari": "[warmly] Kalau daftarnya panjang, saring dengan pre-order atau Ready Stock. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Kalau daftarnya panjang, saring dengan pre-order atau redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 449.26,
@@ -773,7 +773,7 @@
       "mulai": 486.34,
       "selesai": 490.98,
       "teks": "Rp90.000 dari retur tadi sudah masuk di sini.",
-      "narasiDari": "[friendly] sembilan puluh ribu rupiah dari retur tadi sudah masuk di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Sembilan puluh ribu rupiah dari retur tadi sudah masuk di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
       "mulai": 491.28,

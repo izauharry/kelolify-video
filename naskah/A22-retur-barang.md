@@ -1,6 +1,6 @@
 # A22 · Retur barang (serial tutorial admin)
 
-- **Status:** naskah versi 1 (119 kalimat, 16 langkah, ±9 menit), menunggu persetujuan pemilik. Suara, rekaman, dan render belum dibuat.
+- **Status:** naskah versi 1 (119 kalimat, 16 langkah, ±9 menit), DISETUJUI pemilik 25 Des 2026 07.24 WIB. Kalimat 51, 53, 54, dan 80 disesuaikan dengan layar sesudah dicoba. Suara belum dibuat (menunggu jatah ElevenLabs), lalu rekaman dan render.
 - **Data:** `naskah/tutorial/A22-retur-barang.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Retur (`/admin/retur`): Retur Pelanggan dan Retur Produksi, pesanan pengganti, riwayat, dan Saldo Merek.
 - **Batas dengan episode lain:** A02 hanya mengenalkan menunya; A08 membahas Keep dan Buat Tagihan + Kirim; A09 Catat Pembayaran; A10 halaman Saldo dan Refund ongkir.
@@ -17,12 +17,14 @@ Dari kode Kelolify `850043b` (`AdminRetur.tsx`, `returns.ts`, `productionReturns
 - Retur Produksi mengambil dari stok dan hanya menampilkan produk bermerek; nilai bawaannya HPP. Barang rusak yang tidak masuk stok tidak bisa diretur ke supplier.
 - Pembeli umum: refund masuk Dana Perlu Dikembalikan, bukan saldo.
 
-Sudah dicoba di contoh.kelolify.com (25 Des): retur tukar, Buat Pesanan Pengganti sampai lunas dengan Potong Saldo, retur rusak, retur PO ke Ready Stok, Riwayat,
-Retur Produksi, Saldo Merek, dan Batalkan. **Dari kode saja, wajib dicoba sebelum suara dibuat:** tombol Retur Barang di paket, bagian Retur di tagihan lama,
-kombinasi Potong Saldo + Transfer, retur barang belum lunas lalu Edit Tagihan, dan retur pembeli umum.
+Semua alur sudah dicoba di contoh.kelolify.com (25 Des 2026), termasuk pembeli umum. Yang perlu diingat saat merekam:
+- Potong Saldo mengisi nominalnya sendiri. "Tambah metode lain (kombinasi)" memunculkan dropdown berisi rekening bank, tanpa pilihan "Transfer".
+- Retur barang yang belum dibayar: Refund ke saldo Rp 0, total tagihan tetap. Edit Tagihan > Tambah Diskon / Promo memotong totalnya; sisanya ongkir.
+- Pembeli umum: Konfirmasi Retur menulis "Masuk Dana Perlu Dikembalikan" (`/admin/invoices/dana-kembali`).
+- Dialog `confirm` bawaan ditutup otomatis oleh peramban perekam: timpa `window.confirm` sebelum klik "Tandai Diterima".
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
-- Data baru khusus A22: Gamis Sabrina (Naura Daily, ready stock, M dan L, harga 150.000, HPP 90.000), Khimar Sabrina (PO sudah datang), pelanggan Winda dan Vina.
+- Data baru khusus A22 (sudah dibuat, id di memory `tutorial-a22.md`): Gamis Sabrina (Naura Daily, ready stock, M dan L, harga 150.000, HPP 90.000), Khimar Sabrina (PO sudah datang), pelanggan Winda dan Vina.
 - Winda: 4 pcs Gamis Sabrina M dan 1 pcs Khimar Sabrina, lunas, sudah Terkirim, alamat tersimpan. Vina: 1 pcs, dikirim sebelum lunas.
 - Urutan sisa pcs M milik Winda: 4, tukar jadi 3, noda jadi 2, jahitan lepas jadi 1.
 - Tiap retur hanya bisa direkam sekali. Data "UJI" lain disamarkan. Jangan memakai data episode lain.
