@@ -95,7 +95,8 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   sebelum klik terakhir di selanya), lalu cek ulang tiap narasi muat.
 - **Pratinjau dulu:** render versi ringan (`--scale=0.5 --props='{"pratinjau":true}'` = tanpa motion blur) untuk dicek pemilik sebelum
   render penuh. Render penuh hanya satu versi, selalu bernarasi.
-  Episode panjang: `node scripts/render-potongan.mjs <id> --pratinjau` merender per bagian lalu menyambungnya; sesudah revisi cukup `--ulang 3,14` (nomor dari `--daftar`),
+  Episode panjang: `node scripts/render-potongan.mjs <id> --pratinjau` merender per bagian lalu menyambungnya; sesudah revisi cukup `--ulang 3,14` (nomor dari `--daftar`), tetapi
+  jumlah langkah atau kalimat berubah = `--ulang semua` (A00: potongan lama tersambung dan penutup lama muncul di tengah video),
   bagian lain dan suaranya tidak dirender lagi. Tanpa `--pratinjau` = render penuh, lengkap dengan bahan QA, sampul, dan caption. Jangan menjalankan dua
   sekaligus: bundelnya dipakai bersama.
 - **Cek video jadinya:** `python3 scripts/cek-hasil.py <id> <video.mp4>` sesudah pratinjau dan sesudah render penuh (±1 menit). Skrip ini memindai kedipan di semua
@@ -257,7 +258,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5af. **Kamera tidak menunggu di layar kosong** (A03, 24 Des 2026): sesudah klik yang mengganti halaman, tempat yang tadi diklik sering kosong, padahal kameranya
    baru berangkat ±1,2 dtk sebelum elemen berikutnya. Di A03 layarnya putih sampai 1,8 dtk saat narasi sudah membahas hasilnya; lolos dari potret per klik karena
    terjadi di antara dua klik. `node scripts/kamera-kosong.mjs <id>` membuat kameranya langsung berangkat. Diperiksa cek-sop 4o (maks 0,9 dtk).
-5ag. **Judul langkah utuh, kata tidak terbelah** (A05, 24 Des 2026): judul yang terlalu lebar terpotong jadi "…" di bar langkah (dihitung `cek-sop.mjs`),
+5ag. **Judul langkah utuh, kata tidak terbelah** (A05, 24 Des 2026): judul yang terlalu lebar terpotong jadi "…" di bar langkah (dihitung `cek-sop.mjs`).
+  Dengan ≤ 5 langkah ruangnya lebih sempit, ±20 huruf (A00, 25 Des 2026),
   dan "DP-nya" atau "dua-duanya" tidak boleh terbelah di ujung baris subtitle (`SubtitleKalimat` memakai tanda hubung tak terputus). Lihat juga tanggal
   dan angka contoh di pembuka: harus sama dengan yang diisi di langkah-langkahnya.
    Judul pembuka juga dilihat di potret detik 2: tiap baris di `judul` paling lebar 900 px (±15 huruf), supaya tidak lewat zona aman kanan (A13: "promo dan diskon"
@@ -357,6 +359,8 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Id** `A01-<slug>`, `A02-…`, dengan `"seri": "admin"` di naskahnya. Nama tombol dari `naskah/tutorial/kamus-istilah-admin.json`.
 - **Pelajaran A01** (24 Des 2026): rekam per bab, lalu `--gabung`, lalu geser garis kotak yang memotong tulisan (`A01-rapikan-kotak.py`, sekaligus `tampil-sampai.py`), baru cek-sop.
   ffmpeg di PC mengukur hening lebih panjang (sampai 0,28 dtk) dan cek-sop di sana bisa GAGAL: bawa tanda lolos dari cloud (8a). Foto bukti transfer toko contoh bertulisan "UJI": ganti di perekam.
+- **Ajak menonton Video Tutorial** (A00, revisi pemilik 25 Des 2026): episode login/pengenalan ditutup dengan tiga hal: Akun › Video Tutorial, tombol
+  "Tutorial" di kanan atas tiap halaman yang sudah punya video, dan link `alamat-toko/tutorial` untuk pembeli yang tanya cara order.
 - **Folder hasil sendiri** (permintaan pemilik): `out/tutorial-admin/<id>/` di PC, `/mnt/project-files/video/tutorial-admin/<id>/` di project.
 - **Layar HP tegak 9:16** (pilihan pemilik 24 Des 2026). Fitur khusus laptop (Kasir) memakai `bingkai: "laptop"`.
 - **Durasi boleh lebih dari 5 menit**; tiap tab dijelaskan satu per satu. Salam penutup "Selamat bekerja!".
