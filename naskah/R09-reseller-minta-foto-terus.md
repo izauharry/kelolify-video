@@ -1,6 +1,6 @@
 # R09 · Reseller minta foto terus
 
-- **Status:** naskah disetujui pemilik 25 Des 2026 20.31 WIB; suara dibuat, menunggu ACC
+- **Status:** naskah disetujui pemilik 25 Des 2026 20.31 WIB; suara di-ACC 25 Des 2026 20.40 WIB; pratinjau animasi menunggu ACC
 - **Seri:** Sehari Jadi Admin PO, episode 9 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `ResellerMintaFoto`
 - **Durasi:** perkiraan 52 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -42,10 +42,10 @@ Waktu masih perkiraan (±14 huruf per detik); waktu final mengikuti suara jadi.
 | 1 | 0–3 dtk | **Hook.** Sari memegang foto gamis. Tiga gelembung chat sudah menunggu di sekelilingnya. | Reseller minta foto lagi? | Pop chat bertubi |
 | 2 | 3–11 dtk | **Masalah.** Tiap reseller muncul dari samping dengan chat-nya sendiri. | "Minta fotonya, Kak" · "Harganya berapa?" · "Ukurannya apa saja?" | Pop chat |
 | 3 | 11–16 dtk | **Puncak masalah.** Sari bolak-balik mengantar foto. Kalender tersobek dan chat yang sama datang lagi, dua kali lebih cepat. | Kirim satu-satu, besok lagi | Langkah kaki, kertas sobek |
-| 4 | 16–22 dtk | **Balik arah.** Chat berhenti. Tiga HP berdiri berjajar, masing-masing dengan nama toko resellernya. | Butik Aisyah · Gamis Nia · Rumah Sekar | Hening, HP mendarat |
+| 4 | 16–22 dtk | **Balik arah.** Chat berhenti. Tiga HP berdiri berjajar, masing-masing dengan nama toko resellernya dan kartu link katalognya. | Butik Aisyah · Gamis Nia · Rumah Sekar | Hening, HP mendarat |
 | 5 | 22–29 dtk | **Kejutan.** Satu foto dilempar ke atas, pecah jadi banyak, dan mendarat di 12 HP sekaligus. | Pasang sekali, muncul di semua | Lemparan, mendarat beruntun |
 | 6 | 29–34 dtk | **Caranya.** Satu HP membesar. Tombol order diklik, chat terbuka dengan pesanan sudah terisi. | Order via WhatsApp | Klik, pop chat |
-| 7 | 34–40 dtk | **Hasil.** Meja Sari tenang, tiga reseller melambaikan HP-nya. | Tinggal bagikan link | Nada tenang |
+| 7 | 34–40 dtk | **Hasil.** Meja Sari tenang, tiga reseller memegang kartu link katalog tokonya. | Tinggal bagikan link | Nada tenang |
 | 8 | 40–46 dtk | **Ajakan.** Kamera menjauh dari meja. | Mau reseller Anda punya katalog? | - |
 | 9 | 46–52 dtk | **Outro merek** (`naskah/00-outro.md`, sonic logo) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com | - |
 

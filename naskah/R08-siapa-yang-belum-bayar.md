@@ -1,6 +1,6 @@
 # R08 · Siapa yang belum bayar?
 
-- **Status:** naskah disetujui pemilik 25 Des 2026 20.31 WIB; suara dibuat, menunggu ACC
+- **Status:** naskah disetujui pemilik 25 Des 2026 20.31 WIB; suara di-ACC 25 Des 2026 20.40 WIB; pratinjau animasi menunggu ACC
 - **Seri:** Sehari Jadi Admin PO, episode 8 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SiapaYangBelumBayar`
 - **Durasi:** perkiraan 53 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
