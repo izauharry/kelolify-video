@@ -22,7 +22,8 @@ async function bukaPeramban() {
     env: { ...process.env, LANG: 'id_ID.UTF-8', LANGUAGE: 'id', ...(process.env.ARG_TAMBAHAN ? { NO_PROXY: TANPA_PROXY, no_proxy: TANPA_PROXY } : {}) }, ...(process.env.ARG_TAMBAHAN ? { serviceWorkers: 'block' } : {}), viewport: VIEW, deviceScaleFactor: DPR, isMobile: !LAPTOP, hasTouch: !LAPTOP, locale: 'id-ID', timezoneId: 'Asia/Jakarta' });
   if (process.env.SESI) await c.addCookies(JSON.parse(fs.readFileSync(process.env.SESI, 'utf8')).cookies);
   const p = c.pages()[0] || (await c.newPage());
-  await p.goto(`${B}${process.env.AWAL || '/admin/preorder'}`, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch((e) => console.log(e.message));
+  const AWAL = process.env.AWAL || '/admin/preorder'; // alamat penuh (about:blank) atau rute toko contoh
+  await p.goto(AWAL.startsWith('/') ? `${B}${AWAL}` : AWAL, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch((e) => console.log(e.message));
   console.log('siap'); setInterval(() => {}, 1e6);
 }
 
@@ -89,7 +90,7 @@ async function alat(page, akar) {
       b.addEventListener('click', cegat, true);
     }, [t, teks, new URL(B).host, ok]),
     /** Buka alamat admin tanpa kamera. */
-    buka: async (u) => { if (DILARANG.test(u)) throw new Error(`rute dilarang: ${u}`); await page.goto(B + u, { waitUntil: 'domcontentloaded', timeout: 60000 }); await tenang(); },
+    buka: async (u) => { if (DILARANG.test(u)) throw new Error(`rute dilarang: ${u}`); await page.goto(B + u, { waitUntil: 'domcontentloaded', timeout: 60000 }); await tenang(); if (/not a robot|bukan robot/i.test(await page.evaluate(() => document.body.innerText))) throw new Error('CAPTCHA pelindung situs: berhenti, tunggu, lalu lanjut dengan SATU peramban'); },
     /** Ketuk tanpa kamera (menyiapkan data). */
     ketuk: async (d) => { const h = await el(d); await h.scrollIntoViewIfNeeded(); await tekan(h); await tenang(); },
     /** Mulai segmen baru (potret lama segmen itu diganti nama) atau lanjutkan yang sudah ada. */
@@ -149,11 +150,12 @@ async function alat(page, akar) {
       for (let i = 1; i <= 90; i++) { const f = `${String(no).padStart(3, '0')}-${String(i).padStart(3, '0')}.png`; fs.writeFileSync(berkas(f), await jepret()); bingkai.push(f); if (await sudah()) break; await jeda(20); }
       tambah({ jenis: 'gulir', jauh: 1, ...o, bingkai });
     },
-    /** Ketik huruf demi huruf di kolom yang sedang aktif (atau kolom d). */
+    /** Ketik huruf demi huruf di kolom yang sedang aktif. `tunggu` = tiap huruf dipotret sesudah "Memuat…" hilang. */
     ketik: async (teks, o) => {
       const no = butir.length + 1, bingkai = [];
       for (const [i, h] of [...teks].entries()) {
         await page.keyboard.type(h); await jeda(90);
+        if (o.tunggu) { await jeda(450); await page.waitForFunction(() => !/Memuat|Mencari/.test(document.body.innerText), null, { timeout: 8000 }).catch(() => {}); }
         const f = `${String(no).padStart(3, '0')}-${String(i + 1).padStart(3, '0')}.png`; const buf = i === teks.length - 1 ? await tenang() : await jepret();
         fs.writeFileSync(berkas(f), buf); bingkai.push(f); terakhir = buf;
       }
@@ -176,7 +178,7 @@ async function alat(page, akar) {
   for (const n of langkah) {
     const m = Date.now(); console.log(`== ${n}`);
     try { await L[n](R); console.log(`== ${n} selesai ${((Date.now() - m) / 1000).toFixed(0)} dtk`); }
-    catch (e) { console.log(`GAGAL ${n}: ${e.message.slice(0, 500)}`); await page.screenshot({ path: path.join(akar, 'gagal.png') }).catch(() => {}); process.exit(1); }
+    catch (e) { console.log(`GAGAL ${n}: ${e.message.slice(0, 500)}`); await page.screenshot({ path: path.join(akar, `gagal${PORT}.png`) }).catch(() => {}); process.exit(1); }
   }
   process.exit(0);
 })().catch((e) => { console.error(e); process.exit(1); });
