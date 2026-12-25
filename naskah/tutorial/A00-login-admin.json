@@ -1,8 +1,8 @@
 {
   "id": "A00-login-admin",
-  "status": "draf",
+  "status": "disetujui",
   "seri": "admin",
-  "catatan": "Episode 0 serial admin: buka alamat toko + /admin di Google Chrome, install aplikasi admin, lalu login dari aplikasinya (permintaan pemilik 25 Des 2026). Waktu masih perkiraan. Halaman admin = contoh.kelolify.com; Chrome dan layar utama HP = mockup ep6. Tidak dibahas: iPhone, langkah lupa password (cukup disebut), akun bukan admin.",
+  "catatan": "Episode 0 serial admin: buka alamat toko + /admin di Google Chrome, install aplikasi admin, lalu login dari aplikasinya (permintaan pemilik 25 Des 2026, naskah disetujui hari itu). Waktu masih perkiraan. Halaman admin = contoh.kelolify.com; Chrome dan layar utama HP = mockup ep6. Bagian iPhone ditambahkan atas pilihan pemilik di kartu persetujuan 25 Des 2026. Tidak dibahas: langkah lupa password (cukup disebut), akun bukan admin.",
   "label": "Tutorial admin · Episode 0",
   "judul": "Cara login sebagai admin",
   "sorotJudul": "login",
@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A00-login-admin",
   "potong": {
     "mulai": 0,
-    "selesai": 123.63
+    "selesai": 145.39
   },
   "langkah": [
     {
@@ -21,220 +21,311 @@
     {
       "nomor": 2,
       "judul": "Klik Pasang sekarang",
-      "mulai": 44.14
+      "mulai": 44.45
     },
     {
       "nomor": 3,
       "judul": "Lewat menu Chrome: Instal",
-      "mulai": 64.74
+      "mulai": 64.89
     },
     {
       "nomor": 4,
+      "judul": "iPhone: Tambah ke Layar Utama",
+      "mulai": 80.77
+    },
+    {
+      "nomor": 5,
       "judul": "Masuk ke Panel Admin",
-      "mulai": 80.01
+      "mulai": 105.59
     }
   ],
   "kalimat": [
     {
       "mulai": 0.3,
-      "selesai": 4.23,
+      "selesai": 4.79,
       "teks": "Halo! Toko Anda di Kelolify sudah jadi dan siap dikelola?",
-      "narasiDari": "[cheerfully] Halo! Toko Anda di Kelolifai sudah jadi dan siap dikelola? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Halo! Toko Anda di Kelolifai sudah jadi dan siap dikelola? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/001.mp3"
     },
     {
-      "mulai": 4.58,
-      "selesai": 8.65,
+      "mulai": 4.94,
+      "selesai": 9.25,
       "teks": "Yuk, install dulu aplikasi adminnya di HP, lalu kita login.",
-      "narasiDari": "[cheerfully] Yuk, install dulu aplikasi adminnya di hapé, lalu kita login. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Yuk, install dulu aplikasi adminnya di hapé, lalu kita login. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/002.mp3"
     },
     {
-      "mulai": 9.0,
-      "selesai": 13.83,
+      "mulai": 9.4,
+      "selesai": 14.28,
       "teks": "Siapkan alamat website toko, nomor atau email admin, dan password-nya.",
-      "narasiDari": "[friendly] Siapkan alamat website toko, nomor atau email admin, dan password-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Siapkan alamat website toko, nomor atau email admin, dan password-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/003.mp3"
     },
     {
-      "mulai": 14.18,
-      "selesai": 16.87,
+      "mulai": 14.43,
+      "selesai": 17.43,
       "teks": "Pertama, buka Google Chrome di HP Anda.",
-      "narasiDari": "[friendly] Pertama, buka Google Chrome di hapé Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pertama, buka Google Chrome di hapé Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/004.mp3"
     },
     {
-      "mulai": 17.22,
-      "selesai": 21.56,
+      "mulai": 17.58,
+      "selesai": 21.71,
       "teks": "Klik kolom alamat di atas, lalu ketik alamat website toko Anda.",
-      "narasiDari": "[friendly] Klik kolom alamat di atas, lalu ketik alamat website toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik kolom alamat di atas, lalu ketik alamat website toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/005.mp3"
     },
     {
-      "mulai": 21.91,
-      "selesai": 24.88,
+      "mulai": 21.86,
+      "selesai": 26.11,
       "teks": "Di video ini contohnya contoh.kelolify.com.",
-      "narasiDari": "[friendly] Di video ini contohnya contoh titik kelolifai titik kom. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di video ini contohnya contoh titik kelolifai titik kom. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/006.mp3"
     },
     {
-      "mulai": 25.23,
-      "selesai": 29.16,
+      "mulai": 26.26,
+      "selesai": 30.41,
       "teks": "Di belakangnya, tambahkan garis miring, lalu ketik admin.",
-      "narasiDari": "[friendly] Di belakangnya, tambahkan garis miring, lalu ketik admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di belakangnya, tambahkan garis miring, lalu ketik admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/007.mp3"
     },
     {
-      "mulai": 29.51,
-      "selesai": 34.13,
+      "mulai": 30.56,
+      "selesai": 34.95,
       "teks": "Tulis menyambung, tanpa spasi. Kalau sudah, klik panah di keyboard.",
-      "narasiDari": "[warmly] Tulis menyambung, tanpa spasi. Kalau sudah, klik panah di keyboard. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Tulis menyambung, tanpa spasi. Kalau sudah, klik panah di keyboard. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/008.mp3"
     },
     {
-      "mulai": 34.48,
-      "selesai": 38.34,
+      "mulai": 35.35,
+      "selesai": 39.07,
       "teks": "Kalau muncul tulisan Admin Panel, alamatnya sudah benar.",
       "sorot": "Admin Panel",
-      "narasiDari": "[friendly] Kalau muncul tulisan Admin Panel, alamatnya sudah benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Kalau muncul tulisan Admin Panel, alamatnya sudah benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/009.mp3"
     },
     {
-      "mulai": 38.69,
-      "selesai": 43.79,
+      "mulai": 39.22,
+      "selesai": 44.05,
       "teks": "Yang muncul halaman belanja? Berarti garis miring admin-nya belum diketik.",
-      "narasiDari": "[warmly] Yang muncul halaman belanja? Berarti garis miring admin-nya belum diketik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Yang muncul halaman belanja? Berarti garis miring admin-nya belum diketik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/010.mp3"
     },
     {
-      "mulai": 44.14,
-      "selesai": 47.8,
+      "mulai": 44.45,
+      "selesai": 47.91,
       "teks": "Jangan login dulu, ya. Kita install dulu aplikasinya.",
-      "narasiDari": "[warmly] Jangan login dulu, ya. Kita install dulu aplikasinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Jangan login dulu, ya. Kita install dulu aplikasinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/011.mp3"
     },
     {
-      "mulai": 48.15,
-      "selesai": 51.81,
+      "mulai": 48.06,
+      "selesai": 51.66,
       "teks": "Tunggu sebentar, nanti muncul popup install di bawah.",
-      "narasiDari": "[friendly] Tunggu sebentar, nanti muncul pop-ap install di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Tunggu sebentar, nanti muncul pop-ap install di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/012.mp3"
     },
     {
-      "mulai": 52.16,
-      "selesai": 56.09,
+      "mulai": 51.81,
+      "selesai": 55.93,
       "teks": "Namanya mengikuti nama toko Anda, ditambah tulisan Admin.",
-      "narasiDari": "[friendly] Namanya mengikuti nama toko Anda, ditambah tulisan Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Namanya mengikuti nama toko Anda, ditambah tulisan Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/013.mp3"
     },
     {
-      "mulai": 56.44,
-      "selesai": 58.04,
+      "mulai": 56.08,
+      "selesai": 57.65,
       "teks": "Klik Pasang sekarang.",
       "sorot": "Pasang sekarang",
-      "narasiDari": "[friendly] Klik Pasang sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik Pasang sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/014.mp3"
     },
     {
-      "mulai": 58.39,
-      "selesai": 60.73,
+      "mulai": 57.95,
+      "selesai": 60.39,
       "teks": "Di kotak yang muncul, klik Instal.",
       "sorot": "Instal",
-      "narasiDari": "[friendly] Di kotak yang muncul, klik Instal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di kotak yang muncul, klik Instal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/015.mp3"
     },
     {
-      "mulai": 61.08,
-      "selesai": 64.39,
+      "mulai": 60.79,
+      "selesai": 64.49,
       "teks": "Selesai! Aplikasi adminnya sudah ada di HP Anda.",
-      "narasiDari": "[cheerfully] Selesai! Aplikasi adminnya sudah ada di hapé Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Selesai! Aplikasi adminnya sudah ada di hapé Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/016.mp3"
     },
     {
-      "mulai": 64.74,
-      "selesai": 67.91,
+      "mulai": 64.89,
+      "selesai": 68.6,
       "teks": "Popup-nya tidak muncul? Tenang, ada cara lain.",
-      "narasiDari": "[warmly] Pop-apnya tidak muncul? Tenang, ada cara lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Pop-apnya tidak muncul? Tenang, ada cara lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/017.mp3"
     },
     {
-      "mulai": 68.26,
-      "selesai": 70.33,
+      "mulai": 68.75,
+      "selesai": 70.91,
       "teks": "Klik titik tiga di kanan atas.",
-      "narasiDari": "[friendly] Klik titik tiga di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik titik tiga di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/018.mp3"
     },
     {
-      "mulai": 70.68,
-      "selesai": 72.82,
+      "mulai": 71.16,
+      "selesai": 73.78,
       "teks": "Pilih Instal dan buat pintasan.",
       "sorot": "Instal dan buat pintasan",
-      "narasiDari": "[friendly] Pilih Instal dan buat pintasan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Pilih Instal dan buat pintasan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/019.mp3"
     },
     {
-      "mulai": 73.17,
-      "selesai": 77.58,
+      "mulai": 74.08,
+      "selesai": 78.41,
       "teks": "Ada juga HP yang tulisannya Tambahkan ke layar utama. Sama saja.",
       "sorot": "Tambahkan ke layar utama",
-      "narasiDari": "[warmly] Ada juga hapé yang tulisannya Tambahkan ke layar utama. Sama saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Ada juga hapé yang tulisannya Tambahkan ke layar utama. Sama saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/020.mp3"
     },
     {
-      "mulai": 77.93,
-      "selesai": 79.66,
+      "mulai": 78.56,
+      "selesai": 80.37,
       "teks": "Setelah itu, klik Instal.",
       "sorot": "Instal",
-      "narasiDari": "[friendly] Setelah itu, klik Instal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Setelah itu, klik Instal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/021.mp3"
     },
     {
-      "mulai": 80.01,
-      "selesai": 84.49,
-      "teks": "Sekarang tutup Chrome, lalu buka aplikasinya dari layar utama HP.",
-      "narasiDari": "[friendly] Sekarang tutup Chrome, lalu buka aplikasinya dari layar utama hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "mulai": 80.77,
+      "selesai": 84.65,
+      "teks": "Kalau Anda pakai iPhone, buka alamat yang sama di Safari.",
+      "narasiDari": "[friendly] Kalau Anda pakai iPhone, buka alamat yang sama di Safari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/022.mp3"
     },
     {
-      "mulai": 84.84,
-      "selesai": 90.5,
+      "mulai": 84.9,
+      "selesai": 88.78,
+      "teks": "Klik titik tiga di sebelah alamatnya, lalu pilih Bagikan.",
+      "sorot": "Bagikan",
+      "narasiDari": "[friendly] Klik titik tiga di sebelah alamatnya, lalu pilih Bagikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/023.mp3"
+    },
+    {
+      "mulai": 89.18,
+      "selesai": 93.25,
+      "teks": "Tidak ada titik tiga? Langsung klik tombol Bagikan di bawah.",
+      "sorot": "Bagikan",
+      "narasiDari": "[warmly] Tidak ada titik tiga? Langsung klik tombol Bagikan di bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/024.mp3"
+    },
+    {
+      "mulai": 93.65,
+      "selesai": 96.98,
+      "teks": "Geser ke bawah, pilih Tambah ke Layar Utama.",
+      "sorot": "Tambah ke Layar Utama",
+      "narasiDari": "[friendly] Geser ke bawah, pilih Tambah ke Layar Utama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/025.mp3"
+    },
+    {
+      "mulai": 97.13,
+      "selesai": 99.85,
+      "teks": "Buka sebagai App Web biarkan aktif, ya.",
+      "sorot": "Buka sebagai App Web",
+      "narasiDari": "[friendly] Buka sebagai App Web biarkan aktif, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/026.mp3"
+    },
+    {
+      "mulai": 100,
+      "selesai": 101.82,
+      "teks": "Terakhir, klik Tambah.",
+      "sorot": "Tambah",
+      "narasiDari": "[friendly] Terakhir, klik Tambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/027.mp3"
+    },
+    {
+      "mulai": 102.22,
+      "selesai": 105.19,
+      "teks": "Aplikasi adminnya sudah ada di iPhone Anda.",
+      "narasiDari": "[cheerfully] Aplikasi adminnya sudah ada di iPhone Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/028.mp3"
+    },
+    {
+      "mulai": 105.59,
+      "selesai": 108.76,
+      "teks": "Sekarang buka aplikasinya dari layar utama HP.",
+      "narasiDari": "[friendly] Sekarang buka aplikasinya dari layar utama hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/029.mp3"
+    },
+    {
+      "mulai": 108.91,
+      "selesai": 114.4,
       "teks": "Pilih yang ada tulisan Admin-nya, supaya tidak tertukar dengan aplikasi pelanggan.",
-      "narasiDari": "[warmly] Pilih yang ada tulisan Admin-nya, supaya tidak tertukar dengan aplikasi pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Pilih yang ada tulisan Admin-nya, supaya tidak tertukar dengan aplikasi pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/030.mp3"
     },
     {
-      "mulai": 90.85,
-      "selesai": 94.92,
+      "mulai": 114.8,
+      "selesai": 118.8,
       "teks": "Isi nomor WhatsApp atau email yang terdaftar sebagai admin.",
-      "narasiDari": "[friendly] Isi nomor WhatsApp atau email yang terdaftar sebagai admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Isi nomor WhatsApp atau email yang terdaftar sebagai admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/031.mp3"
     },
     {
-      "mulai": 95.27,
-      "selesai": 96.87,
+      "mulai": 118.95,
+      "selesai": 120.57,
       "teks": "Lalu isi password-nya.",
-      "narasiDari": "[friendly] Lalu isi password-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Lalu isi password-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/032.mp3"
     },
     {
-      "mulai": 97.22,
-      "selesai": 100.94,
+      "mulai": 120.72,
+      "selesai": 124.41,
       "teks": "Mau cek ketikannya? Klik gambar mata di sebelah kanan.",
-      "narasiDari": "[friendly] Mau cek ketikannya? Klik gambar mata di sebelah kanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Mau cek ketikannya? Klik gambar mata di sebelah kanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/033.mp3"
     },
     {
-      "mulai": 101.29,
-      "selesai": 105.57,
+      "mulai": 124.56,
+      "selesai": 128.76,
       "teks": "Kalau lupa, klik Lupa password? Langkahnya dijelaskan di sana.",
       "sorot": "Lupa password?",
-      "narasiDari": "[warmly] Kalau lupa, klik Lupa password? Langkahnya dijelaskan di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Kalau lupa, klik Lupa password? Langkahnya dijelaskan di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/034.mp3"
     },
     {
-      "mulai": 105.92,
-      "selesai": 109.02,
+      "mulai": 128.91,
+      "selesai": 132.01,
       "teks": "Sudah benar semua? Klik Masuk ke Panel Admin.",
       "sorot": "Masuk ke Panel Admin",
-      "narasiDari": "[friendly] Sudah benar semua? Klik Masuk ke Panel Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Sudah benar semua? Klik Masuk ke Panel Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/035.mp3"
     },
     {
-      "mulai": 109.37,
-      "selesai": 112.13,
+      "mulai": 132.41,
+      "selesai": 135.19,
       "teks": "Berhasil masuk! Ini Dashboard toko Anda.",
       "sorot": "Dashboard",
-      "narasiDari": "[cheerfully] Berhasil masuk! Ini Dashboard toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Berhasil masuk! Ini Dashboard toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/036.mp3"
     },
     {
-      "mulai": 112.48,
-      "selesai": 116.75,
+      "mulai": 135.34,
+      "selesai": 139.54,
       "teks": "Besok tinggal buka aplikasinya, tidak perlu ketik alamat lagi.",
-      "narasiDari": "[friendly] Besok tinggal buka aplikasinya, tidak perlu ketik alamat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Besok tinggal buka aplikasinya, tidak perlu ketik alamat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/037.mp3"
     },
     {
-      "mulai": 117.1,
-      "selesai": 121.03,
+      "mulai": 139.69,
+      "selesai": 143.57,
       "teks": "Di episode berikutnya, kita kenalan dengan semua menunya.",
-      "narasiDari": "[friendly] Di episode berikutnya, kita kenalan dengan semua menunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Di episode berikutnya, kita kenalan dengan semua menunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/038.mp3"
     },
     {
-      "mulai": 121.38,
-      "selesai": 122.98,
+      "mulai": 143.72,
+      "selesai": 145.22,
       "teks": "Selamat bekerja!",
-      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A00-login-admin/039.mp3"
     }
   ],
   "ringkasan": [
