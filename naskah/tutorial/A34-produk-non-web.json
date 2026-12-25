@@ -1,0 +1,589 @@
+{
+  "id": "A34-produk-non-web",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko yang baru pindah ke Kelolify (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 34",
+  "judul": "Pesanan lama? Produk Non Web",
+  "sorotJudul": "Produk Non Web",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A34-produk-non-web",
+  "potong": {
+    "mulai": 0,
+    "selesai": 394.04
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Pesanan lama dari chat",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Buka Keep pelanggan",
+      "mulai": 36.54
+    },
+    {
+      "nomor": 3,
+      "judul": "Barang sudah ada: Ready",
+      "mulai": 56.45
+    },
+    {
+      "nomor": 4,
+      "judul": "Pengaturan Diskon",
+      "mulai": 91.57
+    },
+    {
+      "nomor": 5,
+      "judul": "Belum datang: Belum Ready",
+      "mulai": 127.21
+    },
+    {
+      "nomor": 6,
+      "judul": "DP yang sudah dibayar",
+      "mulai": 150.11
+    },
+    {
+      "nomor": 7,
+      "judul": "Harga menyusul",
+      "mulai": 179.48
+    },
+    {
+      "nomor": 8,
+      "judul": "Barang datang",
+      "mulai": 202.07
+    },
+    {
+      "nomor": 9,
+      "judul": "Buat tagihannya",
+      "mulai": 218.35
+    },
+    {
+      "nomor": 10,
+      "judul": "Banyak? Pakai Excel",
+      "mulai": 242.94
+    },
+    {
+      "nomor": 11,
+      "judul": "Tidak tampil di website",
+      "mulai": 278.86
+    },
+    {
+      "nomor": 12,
+      "judul": "Diurus satu per satu",
+      "mulai": 306.64
+    },
+    {
+      "nomor": 13,
+      "judul": "Berat dan sisa barang",
+      "mulai": 331.15
+    },
+    {
+      "nomor": 14,
+      "judul": "Non Web atau upload?",
+      "mulai": 362.27
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.25,
+      "teks": "Halo! Toko Anda baru pindah ke website Kelolify?"
+    },
+    {
+      "mulai": 4.6,
+      "selesai": 8.33,
+      "teks": "Biasanya masih ada pesanan lama dari chat WhatsApp."
+    },
+    {
+      "mulai": 8.68,
+      "selesai": 12.69,
+      "teks": "Ada yang barangnya sudah siap, ada yang masih ditunggu."
+    },
+    {
+      "mulai": 13.04,
+      "selesai": 17.71,
+      "teks": "Produknya belum di-upload, padahal tagihannya harus tetap jalan."
+    },
+    {
+      "mulai": 18.06,
+      "selesai": 21.57,
+      "teks": "Untuk pesanan seperti itu, pakai Produk Non Web.",
+      "sorot": "Produk Non Web"
+    },
+    {
+      "mulai": 21.92,
+      "selesai": 27.03,
+      "teks": "Pesanannya langsung masuk ke Keep pelanggan, tanpa upload produk dulu."
+    },
+    {
+      "mulai": 27.38,
+      "selesai": 31.76,
+      "teks": "Cocok juga untuk barang simpel yang cuma dipesan satu orang."
+    },
+    {
+      "mulai": 32.11,
+      "selesai": 36.19,
+      "teks": "Tapi ada konsekuensinya, jadi tonton sampai selesai, ya."
+    },
+    {
+      "mulai": 36.89,
+      "selesai": 41.42,
+      "teks": "Contohnya Rahma, pelanggan lama dengan diskon level 10 persen."
+    },
+    {
+      "mulai": 41.77,
+      "selesai": 46.73,
+      "teks": "Pastikan Rahma sudah punya akun. Cara menambahnya ada di episode 12."
+    },
+    {
+      "mulai": 47.08,
+      "selesai": 50.37,
+      "teks": "Klik menu Keep & Kirim, lalu cari nama Rahma.",
+      "sorot": "Keep & Kirim"
+    },
+    {
+      "mulai": 50.72,
+      "selesai": 53.42,
+      "teks": "Keep-nya masih kosong. Klik kartunya."
+    },
+    {
+      "mulai": 53.77,
+      "selesai": 56.1,
+      "teks": "Lalu klik Tambah Produk Non Web.",
+      "sorot": "Tambah Produk Non Web"
+    },
+    {
+      "mulai": 56.8,
+      "selesai": 60.82,
+      "teks": "Pesanan pertama Rahma 3 gamis, dan barangnya sudah ada."
+    },
+    {
+      "mulai": 61.17,
+      "selesai": 64.53,
+      "teks": "Isi Nama Produk, misalnya Gamis Aleena Navy L.",
+      "sorot": "Nama Produk"
+    },
+    {
+      "mulai": 64.88,
+      "selesai": 69.62,
+      "teks": "Warna dan ukuran ditulis di nama, karena tidak ada isian variasi."
+    },
+    {
+      "mulai": 69.97,
+      "selesai": 73.98,
+      "teks": "Isi Harga Jual dengan harga normal, misalnya Rp250.000.",
+      "sorot": "Harga Jual"
+    },
+    {
+      "mulai": 74.33,
+      "selesai": 79.44,
+      "teks": "Diskon level Rahma dipotong otomatis, jadi jangan Anda potong sendiri."
+    },
+    {
+      "mulai": 79.79,
+      "selesai": 83.95,
+      "teks": "HPP itu modal per pcs. Isi supaya labanya ikut terhitung.",
+      "sorot": "HPP"
+    },
+    {
+      "mulai": 84.3,
+      "selesai": 88.76,
+      "teks": "Jumlahnya 3. SKU boleh dikosongkan, nanti dibuatkan otomatis."
+    },
+    {
+      "mulai": 89.11,
+      "selesai": 91.22,
+      "teks": "Di bagian Jenis, pilih Ready.",
+      "sorot": "Ready"
+    },
+    {
+      "mulai": 91.92,
+      "selesai": 95.94,
+      "teks": "Di Pengaturan Diskon, semua kolomnya boleh dikosongkan.",
+      "sorot": "Pengaturan Diskon"
+    },
+    {
+      "mulai": 96.29,
+      "selesai": 100.52,
+      "teks": "Rahma otomatis ikut diskon levelnya, jadi bayar Rp225.000."
+    },
+    {
+      "mulai": 100.87,
+      "selesai": 104.89,
+      "teks": "Kalau dulu janjinya beda, isi diskon khususnya di sini."
+    },
+    {
+      "mulai": 105.24,
+      "selesai": 108.96,
+      "teks": "Pilih Persen, lalu isi 20. Harganya jadi Rp200.000.",
+      "sorot": "Persen"
+    },
+    {
+      "mulai": 109.31,
+      "selesai": 113.54,
+      "teks": "Pilih Nominal, lalu isi Rp30.000. Harganya jadi Rp220.000.",
+      "sorot": "Nominal"
+    },
+    {
+      "mulai": 113.89,
+      "selesai": 118.05,
+      "teks": "Hasilnya langsung terlihat di kotak Yang dibayar pembeli.",
+      "sorot": "Yang dibayar pembeli"
+    },
+    {
+      "mulai": 118.4,
+      "selesai": 121.54,
+      "teks": "Untuk Rahma, diskonnya kita kosongkan lagi."
+    },
+    {
+      "mulai": 121.89,
+      "selesai": 126.86,
+      "teks": "Klik Tambah ke Keep. Gamisnya masuk Sudah Ready, totalnya Rp675.000.",
+      "sorot": "Tambah ke Keep"
+    },
+    {
+      "mulai": 127.56,
+      "selesai": 131.28,
+      "teks": "Pesanan kedua 2 abaya, barangnya masih di supplier."
+    },
+    {
+      "mulai": 131.63,
+      "selesai": 135.64,
+      "teks": "Klik Tambah Produk Non Web lagi, lalu isi seperti tadi.",
+      "sorot": "Tambah Produk Non Web"
+    },
+    {
+      "mulai": 135.99,
+      "selesai": 140.37,
+      "teks": "Namanya Abaya Alma Hitam M, harganya Rp200.000, jumlahnya 2."
+    },
+    {
+      "mulai": 140.72,
+      "selesai": 144.01,
+      "teks": "Bedanya di Jenis. Kali ini pilih Belum Ready.",
+      "sorot": "Belum Ready"
+    },
+    {
+      "mulai": 144.36,
+      "selesai": 149.76,
+      "teks": "Setelah disimpan, abayanya masuk Belum Ready dengan label Menunggu Barang.",
+      "sorot": "Menunggu Barang"
+    },
+    {
+      "mulai": 150.46,
+      "selesai": 153.31,
+      "teks": "Rahma dulu sudah transfer DP Rp100.000."
+    },
+    {
+      "mulai": 153.66,
+      "selesai": 156.43,
+      "teks": "Klik Tetapkan DP, lalu isi nominalnya.",
+      "sorot": "Tetapkan DP"
+    },
+    {
+      "mulai": 156.78,
+      "selesai": 159.84,
+      "teks": "Di Diterima ke, pilih rekening atau tunai.",
+      "sorot": "Diterima ke"
+    },
+    {
+      "mulai": 160.19,
+      "selesai": 164.21,
+      "teks": "Klik Simpan DP (Lunas). DP-nya langsung tercatat lunas.",
+      "sorot": "Simpan DP (Lunas)"
+    },
+    {
+      "mulai": 164.56,
+      "selesai": 169.01,
+      "teks": "Jadi, pakai tombol ini hanya kalau uangnya sudah Anda terima."
+    },
+    {
+      "mulai": 169.36,
+      "selesai": 173.81,
+      "teks": "Nominalnya juga menambah Saldo Bank di hari Anda mencatatnya."
+    },
+    {
+      "mulai": 174.16,
+      "selesai": 179.13,
+      "teks": "Kalau DP itu sudah termasuk saldo awal, cocokkan supaya tidak dobel."
+    },
+    {
+      "mulai": 179.83,
+      "selesai": 184.28,
+      "teks": "Pesanan ketiga 4 koko, belum datang dan harganya belum pasti."
+    },
+    {
+      "mulai": 184.63,
+      "selesai": 188.72,
+      "teks": "Kosongkan saja Harga Jual dan HPP. Jenisnya Belum Ready.",
+      "sorot": "Belum Ready"
+    },
+    {
+      "mulai": 189.07,
+      "selesai": 191.99,
+      "teks": "Di Keep, tulisannya jadi Harga menyusul.",
+      "sorot": "Harga menyusul"
+    },
+    {
+      "mulai": 192.34,
+      "selesai": 195.26,
+      "teks": "Setelah harganya pasti, klik Atur Harga.",
+      "sorot": "Atur Harga"
+    },
+    {
+      "mulai": 195.61,
+      "selesai": 198.38,
+      "teks": "Isi Rp150.000, lalu klik Simpan Harga.",
+      "sorot": "Simpan Harga"
+    },
+    {
+      "mulai": 198.73,
+      "selesai": 201.72,
+      "teks": "Harga untuk Rahma jadi Rp135.000 per pcs."
+    },
+    {
+      "mulai": 202.42,
+      "selesai": 205.42,
+      "teks": "Abayanya sudah datang? Klik Tandai Ready.",
+      "sorot": "Tandai Ready"
+    },
+    {
+      "mulai": 205.77,
+      "selesai": 207.96,
+      "teks": "Di kotak yang muncul, klik OK."
+    },
+    {
+      "mulai": 208.31,
+      "selesai": 212.61,
+      "teks": "Abayanya pindah ke Sudah Ready, dan Rahma dapat notifikasi."
+    },
+    {
+      "mulai": 212.96,
+      "selesai": 218.0,
+      "teks": "Salah klik? Pakai Tandai Belum Ready, selama tagihannya belum dibuat.",
+      "sorot": "Tandai Belum Ready"
+    },
+    {
+      "mulai": 218.7,
+      "selesai": 222.93,
+      "teks": "Sekarang kita tagih. Buka Sudah Ready, lalu centang Semua.",
+      "sorot": "Sudah Ready"
+    },
+    {
+      "mulai": 223.28,
+      "selesai": 224.98,
+      "teks": "Klik Buat Tagihan Saja.",
+      "sorot": "Buat Tagihan Saja"
+    },
+    {
+      "mulai": 225.33,
+      "selesai": 229.93,
+      "teks": "Gamis Rp675.000 ditambah abaya Rp360.000, totalnya Rp1.035.000."
+    },
+    {
+      "mulai": 230.28,
+      "selesai": 233.49,
+      "teks": "Klik Lanjut. DP Rp100.000 dipotong otomatis.",
+      "sorot": "Lanjut"
+    },
+    {
+      "mulai": 233.84,
+      "selesai": 237.64,
+      "teks": "Jadi yang ditagih Rp935.000. Klik Terbitkan Tagihan.",
+      "sorot": "Terbitkan Tagihan"
+    },
+    {
+      "mulai": 237.99,
+      "selesai": 242.59,
+      "teks": "Rahma bisa melihat pesanan dan tagihannya dari akunnya sendiri."
+    },
+    {
+      "mulai": 243.29,
+      "selesai": 247.37,
+      "teks": "Pesanan lamanya puluhan? Masukkan sekaligus lewat Excel."
+    },
+    {
+      "mulai": 247.72,
+      "selesai": 250.79,
+      "teks": "Klik menu Akun, lalu Import & Export Data.",
+      "sorot": "Import & Export Data"
+    },
+    {
+      "mulai": 251.14,
+      "selesai": 254.57,
+      "teks": "Cari Produk Non Web → Keep, lalu klik Template.",
+      "sorot": "Produk Non Web → Keep"
+    },
+    {
+      "mulai": 254.92,
+      "selesai": 260.4,
+      "teks": "Isi nomor WhatsApp, nama produk, harga, dan jumlah, satu baris satu produk."
+    },
+    {
+      "mulai": 260.75,
+      "selesai": 265.05,
+      "teks": "Nomor WhatsApp-nya harus sudah terdaftar sebagai pelanggan."
+    },
+    {
+      "mulai": 265.4,
+      "selesai": 268.39,
+      "teks": "Kolom Jenis diisi Ready atau Belum Ready."
+    },
+    {
+      "mulai": 268.74,
+      "selesai": 274.22,
+      "teks": "Klik Pilih File Excel untuk Import. Isinya diperiksa dulu sebelum disimpan.",
+      "sorot": "Pilih File Excel untuk Import"
+    },
+    {
+      "mulai": 274.57,
+      "selesai": 278.51,
+      "teks": "DP lamanya tetap dicatat dari Keep, lewat Tetapkan DP."
+    },
+    {
+      "mulai": 279.21,
+      "selesai": 284.17,
+      "teks": "Sekarang konsekuensinya. Pertama, produknya tidak tampil di website."
+    },
+    {
+      "mulai": 284.52,
+      "selesai": 289.05,
+      "teks": "Pelanggan lain tidak bisa menemukannya, apalagi order sendiri."
+    },
+    {
+      "mulai": 289.4,
+      "selesai": 293.85,
+      "teks": "Di menu Produk juga tidak ada, jadi tidak bisa ditambah foto."
+    },
+    {
+      "mulai": 294.2,
+      "selesai": 297.41,
+      "teks": "Merek dan pilihan variasinya juga tidak ada."
+    },
+    {
+      "mulai": 297.76,
+      "selesai": 301.12,
+      "teks": "Di laporan, penjualannya masuk ke Tanpa Merek.",
+      "sorot": "Tanpa Merek"
+    },
+    {
+      "mulai": 301.47,
+      "selesai": 306.29,
+      "teks": "Nama dan harganya masih bisa diganti, tapi dari Keep pelanggannya."
+    },
+    {
+      "mulai": 306.99,
+      "selesai": 310.64,
+      "teks": "Konsekuensi kedua, barangnya diurus satu per satu."
+    },
+    {
+      "mulai": 310.99,
+      "selesai": 316.17,
+      "teks": "Sepuluh orang menunggu abaya yang sama? Pesanannya ada di sepuluh Keep."
+    },
+    {
+      "mulai": 316.52,
+      "selesai": 321.27,
+      "teks": "Barangnya tidak muncul di menu PreOrder, jadi tidak ada rekapnya."
+    },
+    {
+      "mulai": 321.62,
+      "selesai": 326.0,
+      "teks": "Waktu barangnya datang, Anda klik Tandai Ready di tiap Keep."
+    },
+    {
+      "mulai": 326.35,
+      "selesai": 330.8,
+      "teks": "Kalau ada yang terlewat, pelanggannya tidak dapat notifikasi."
+    },
+    {
+      "mulai": 331.5,
+      "selesai": 334.64,
+      "teks": "Konsekuensi ketiga, berat barangnya kosong."
+    },
+    {
+      "mulai": 334.99,
+      "selesai": 339.51,
+      "teks": "Waktu mau kirim, timbang dulu, lalu isi Berat kiriman sendiri.",
+      "sorot": "Berat kiriman"
+    },
+    {
+      "mulai": 339.86,
+      "selesai": 344.24,
+      "teks": "Keempat, kalau pelanggan batal, sisa barangnya susah dijual."
+    },
+    {
+      "mulai": 344.59,
+      "selesai": 347.88,
+      "teks": "Misalnya Rahma pesan 5 bros, lalu dibatalkan."
+    },
+    {
+      "mulai": 348.23,
+      "selesai": 352.31,
+      "teks": "Stok bros kembali 5, dan masih terlihat di halaman Stok."
+    },
+    {
+      "mulai": 352.66,
+      "selesai": 357.48,
+      "teks": "Tapi waktu dicari untuk pesanan pelanggan lain, brosnya tidak ada."
+    },
+    {
+      "mulai": 357.83,
+      "selesai": 361.92,
+      "teks": "Kalau mau dijual lagi, upload dulu sebagai produk biasa."
+    },
+    {
+      "mulai": 362.62,
+      "selesai": 364.66,
+      "teks": "Jadi, kapan pakai yang mana?"
+    },
+    {
+      "mulai": 365.01,
+      "selesai": 369.83,
+      "teks": "Pakai Produk Non Web untuk pesanan lama yang tinggal diselesaikan."
+    },
+    {
+      "mulai": 370.18,
+      "selesai": 374.27,
+      "teks": "Boleh juga untuk barang simpel yang dipesan sekali saja."
+    },
+    {
+      "mulai": 374.62,
+      "selesai": 379.8,
+      "teks": "Kalau mau dijual lagi atau pemesannya banyak, upload jadi produk biasa."
+    },
+    {
+      "mulai": 380.15,
+      "selesai": 384.53,
+      "teks": "Pesanan lamanya bisa dimasukkan lewat tombol Produk di Keep.",
+      "sorot": "Produk"
+    },
+    {
+      "mulai": 384.88,
+      "selesai": 388.16,
+      "teks": "Cara upload produknya ada di episode 4 dan 5."
+    },
+    {
+      "mulai": 388.51,
+      "selesai": 393.19,
+      "teks": "Pesanan lama beres, pesanan baru lewat website. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Pesanan lama masuk Keep tanpa upload produk",
+    "Pilih Ready atau Belum Ready",
+    "DP lama dicatat lewat Tetapkan DP",
+    "Tidak tampil di website dan menu Produk",
+    "Mau dijual lagi? Upload jadi produk biasa"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Masih punya pesanan lama dari chat, tapi produknya belum di-upload? Catat lewat Produk Non Web. Tonton juga konsekuensinya sebelum dipakai.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
