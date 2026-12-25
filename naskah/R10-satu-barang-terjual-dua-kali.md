@@ -1,6 +1,6 @@
 # R10 · Satu barang, terjual dua kali
 
-- **Status:** naskah menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 26 Des 2026 00.52 WIB; suara dibuat, menunggu ACC
 - **Seri:** Sehari Jadi Admin PO, episode 10 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SatuBarangTerjualDuaKali`
 - **Durasi:** perkiraan 50 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
