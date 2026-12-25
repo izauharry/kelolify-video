@@ -2528,6 +2528,58 @@
     {
       "istilah": "Promo",
       "tempat": "admin, Promo & Diskon, Pilih yang mana?"
+    },
+    {
+      "istilah": "Retur Barang",
+      "tempat": "admin, Detail Pengiriman"
+    },
+    {
+      "istilah": "Tukar ukuran / model",
+      "tempat": "admin, Retur, Alasan retur"
+    },
+    {
+      "istilah": "Barang rusak/cacat",
+      "tempat": "admin, Retur, Alasan retur"
+    },
+    {
+      "istilah": "Nasib barang",
+      "tempat": "admin, Retur"
+    },
+    {
+      "istilah": "Kembali ke stok",
+      "tempat": "admin, Retur, Nasib barang"
+    },
+    {
+      "istilah": "Tidak dijual lagi (rusak)",
+      "tempat": "admin, Retur, Nasib barang"
+    },
+    {
+      "istilah": "Proses Retur",
+      "tempat": "admin, Retur"
+    },
+    {
+      "istilah": "Konfirmasi Retur",
+      "tempat": "admin, Retur"
+    },
+    {
+      "istilah": "Buat Pesanan Pengganti",
+      "tempat": "admin, Retur, hasil retur"
+    },
+    {
+      "istilah": "Retur ke Merek",
+      "tempat": "admin, Retur Produksi"
+    },
+    {
+      "istilah": "Dana Perlu Dikembalikan",
+      "tempat": "admin, Tagihan, pembeli umum"
+    },
+    {
+      "istilah": "Batalkan",
+      "tempat": "admin, Retur Produksi, Riwayat"
+    },
+    {
+      "istilah": "Refund ke saldo",
+      "tempat": "admin, Retur"
     }
   ]
 }
