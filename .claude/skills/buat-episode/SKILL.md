@@ -95,7 +95,8 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
   sebelum klik terakhir di selanya), lalu cek ulang tiap narasi muat.
 - **Pratinjau dulu:** render versi ringan (`--scale=0.5 --props='{"pratinjau":true}'` = tanpa motion blur) untuk dicek pemilik sebelum
   render penuh. Render penuh hanya satu versi, selalu bernarasi.
-  Episode panjang: `node scripts/render-potongan.mjs <id> --pratinjau` merender per bagian lalu menyambungnya; sesudah revisi cukup `--ulang 3,14` (nomor dari `--daftar`),
+  Episode panjang: `node scripts/render-potongan.mjs <id> --pratinjau` merender per bagian lalu menyambungnya; sesudah revisi cukup `--ulang 3,14` (nomor dari `--daftar`), tetapi
+  jumlah langkah atau kalimat berubah = `--ulang semua` (A00: potongan lama tersambung dan penutup lama muncul di tengah video),
   bagian lain dan suaranya tidak dirender lagi. Tanpa `--pratinjau` = render penuh, lengkap dengan bahan QA, sampul, dan caption. Jangan menjalankan dua
   sekaligus: bundelnya dipakai bersama.
 - **Cek video jadinya:** `python3 scripts/cek-hasil.py <id> <video.mp4>` sesudah pratinjau dan sesudah render penuh (±1 menit). Skrip ini memindai kedipan di semua
