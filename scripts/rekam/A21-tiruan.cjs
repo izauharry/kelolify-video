@@ -65,6 +65,7 @@ module.exports = async function tiruan(page, awal = {}) {
   D.job = job;
   await ctx.route('**/*', async (r) => {
     const q = r.request(), u = new URL(q.url()), m = q.method(), p = u.pathname; if (m === 'OPTIONS') return r.fallback();
+    if (q.headers()['next-router-prefetch']) return r.abort(); // pramuat halaman tidak perlu: jangan membebani situs toko contoh
     const rest = p.match(/\/rest\/v1\/(rpc\/)?(\w+)$/);
     if (rest) {
       const [, rpc, t] = rest, c = u.searchParams;
@@ -77,6 +78,7 @@ module.exports = async function tiruan(page, awal = {}) {
         if (m === 'POST') D[K].push({ id: id(50 + D[K].length), ...b }); if (m === 'PATCH') D[K].filter(s).forEach((x) => Object.assign(x, b)); if (m === 'DELETE') D[K] = D[K].filter((x) => !s(x));
         return jawab(r, null, { status: m === 'POST' ? 201 : 200 });
       }
+      if (D.tanpaSku) { const h = await r.fetch(), b = await h.text(); return r.fulfill({ response: h, body: b.replaceAll(`"${D.tanpaSku}"`, 'null') }); }
       if (D.tulis) return r.fallback();
       if (rpc && /^(log_|admin_(set|save|update|delete|create|packing_(push|reset|finish))|set_|save_|update_|delete_|create_|mark_)/.test(t)) { console.log(`  DIBLOKIR rpc ${t}`); return jawab(r, null); }
       if (!rpc && m !== 'GET' && m !== 'HEAD') { console.log(`  DIBLOKIR ${m} ${t}`); return jawab(r, []); }

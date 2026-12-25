@@ -201,4 +201,49 @@ module.exports = {
     await so(R, br('Kiri'), 63, 'kiri', 'Margin Kiri', 5, 'terpotong'); await kl(R, plus('kiri'), 63, 'Kiri#2', 'Tambah Margin Kiri');
     const c = { css: 'main button', t: /^Cetak Contoh/ }, kd = { t: /^Pada kiriman dropship/ }; await gu(R, c, 440, 64, 0, 800); await kl(R, c, 64, 'Contoh', 'Cetak Contoh', bukaCetak(R)); await R.foto('th');
   },
+  s09: async (R) => {
+    if (!R.D) await pakaiTiruan(R, { print: [A4, ROLL] }, PP); await sambung(R, '09'); await R.buka(PP); await di2(R, 66, 0, 'Pengaturan Print');
+    await kl(R, jenis('Struk Kasir'), 66, 'Kasir', 'Struk Kasir', { t: /^Struk penjualan di tempat/ }); await kl(R, tambah, 66, 'Pilihan', 'Tambah Template', async () => { await isi(R, nm, 'Struk kasir 80 mm'); await lepas(R); });
+    await so(R, [tb('Struk Termal 58 mm'), tb('Struk Termal 80 mm')], 66, 'sama', 'pilihan kertas');
+    const kop = { css: 'main textarea', n: 0 }, kaki = { css: 'main textarea', n: 1 }; await gu(R, kop, Y, 67, 0, 700); await kl(R, kop, 67, 'nama', 'Kop'); await R.ketik('Jl. Melati No. 12, Bandung', { k: 67, w: 'alamat', per: .05 }); await lepas(R);
+    await so(R, kaki, 68, 'Kaki', 'Kaki'); 
+    await gu(R, jenis('Detail Tagihan'), 236, 69, 0, 650); await kl(R, jenis('Detail Tagihan'), 69, 'Tagihan', 'Detail Tagihan', { t: 'Detail Tagihan (PDF)' }); await gu(R, tambah, Y, 69, 1.9, 450);
+    await kl(R, tambah, 69, 'selalu', 'Tambah Template', async () => { await isi(R, nm, 'Tagihan A4'); await lepas(R); });
+    const or = (t) => tb(new RegExp(`^${t} \\(`)); await gu(R, or('Landscape'), Y, 70, 0, 400); await so(R, or('Landscape'), 70, 'lebih', 'Landscape'); await so(R, or('Portrait'), 71, 'Portrait', 'Portrait');
+    const z = { css: 'main input[type=range]', n: 0 }; await so(R, [{ t: /^Zoom Cetak/ }, z], 72, 'Zoom', 'Zoom Cetak', 5, 'Cetak'); await geserKe(R, z, 140); await di2(R, 72, 'membesarkan', 'zoom 140%'); await geserKe(R, z, 110); await di2(R, 72, 'mengecilkan', 'zoom 110%'); await so(R, [{ t: /^Zoom Cetak/ }, z], 72, 'seluruh', 'Zoom Cetak', 5);
+    await geserKe(R, z, 125); const c = { css: 'main button', t: /^Lihat Contoh PDF/ }; await gu(R, c, Y, 73, 0, 650); await kl(R, c, 73, 'PDF', 'Lihat Contoh PDF', async () => { await R.el({ css: '#cetak img' }, 30000); await R.jeda(800); });
+  },
+  s10: async (R) => {
+    await R.page.evaluate(() => { for (const k of Object.keys(localStorage)) if (/print|station|stasiun|thermal/i.test(k)) localStorage.removeItem(k); });
+    await pakaiTiruan(R, { print: [A4, ROLL] }); R.D.jobs = LAMA_CETAK(R.D); await R.buka(PP); await sambung(R, '10'); await di2(R, 74, 0, 'Pengaturan Print');
+    await so(R, jenis('Struk Kasir'), 74, 'kertas', 'kertas struk'); const tab = { t: 'Stasiun Cetak', naik: 'tombol' };
+    await so(R, tab, 75, 'dikirim', 'Stasiun Cetak'); const J = { t: 'Jadikan perangkat ini Stasiun Cetak' }; await kl(R, tab, 76, 'Stasiun', 'Stasiun Cetak', J);
+    await so(R, { t: /^Untuk PC Windows/ }, 77, 'PC', 'PC Windows', 5); const n = kolom('mis. PC Gudang'); await kl(R, n, 78, 'nama', 'nama stasiun'); await R.ketik('PC Gudang', { k: 78, w: 'PC', per: .08 }); await lepas(R);
+    await kl(R, tb('Nyalakan Stasiun'), 78, 'Stasiun', 'Nyalakan Stasiun', { t: /^Menyala — menunggu/ });
+    const cara = { css: 'summary', t: /^Cara menyiapkan/ }; await gu(R, cara, 300, 79, 0, 450); await kl(R, cara, 79, 'menyiapkan', 'Cara menyiapkan PC'); await so(R, { css: 'details ol' }, 79, 'lengkap', 'cara menyiapkan', 3);
+    const ks = { css: 'button[role=radio]', t: /^Kirim ke Stasiun Cetak/ }; await R.gulir(0, 0, { k: 80, w: 0, ms: 600 }); await kl(R, ks, 80, 'Kirim', 'Kirim ke Stasiun Cetak');
+    const tes = tb('Kirim Cetak Tes'); await gu(R, tes, Y, 81, 0, 500); await kl(R, tes, 81, 'Tes', 'Kirim Cetak Tes'); await so(R, { t: /^Menyala — menunggu/ }, 82, 'tetap', 'halaman tetap terbuka', 5);
+    const br = { css: 'main li', t: /^Surat Jalan · Ratih/ }; await gu(R, br, Y, 83, 0, 800); await so(R, br, 83, 'menunggu', 'struk yang kedaluwarsa', 3); await so(R, { t: 'Cetak Ulang', naik: 'tombol', dalam: br }, 84, 'Cetak', 'Cetak Ulang');
+  },
+  s11: async (R) => {
+    await pakaiTiruan(R, { print: [A4, ROLL] }, AKUN); await sambung(R, '11'); await R.buka(ST); await R.page.evaluate(() => scrollTo(0, 0)); await di2(R, 85, 0, 'Stasiun Cetak');
+    await kl(R, R.nav('Akun'), 86, 'Akun', 'Akun', 'Akun Saya'); const m = { css: 'main a', t: /^Cetak Barcode/ }; await gu(R, m, Y, 86, 1.15, 550); await kl(R, m, 86, 'Barcode', 'Cetak Barcode', kolom('Cari nama produk…'));
+    await kl(R, kolom('Cari nama produk…'), 87, 'Ketik', 'kolom pencarian'); await R.ketik('khimar aisha', { k: 87, w: .75, per: .07 }); await R.el('Dusty'); await lepas(R); await R.jeda(600); await R.diam({ k: 87, w: 1.8, label: 'Khimar Aisha', tempat: true });
+    const st = kt('Hanya stok tersedia'), P = kt('Khimar Aisha'); await so(R, P, 88, 'hanya', 'stoknya masih ada', 0); await so(R, st, 89, 'Hilangkan', 'Hanya stok tersedia', 0);
+    await kl(R, { css: 'button', t: 'Pilih semua' }, 90, 'semua', 'Pilih semua'); await so(R, P, 90, 'centang', 'warna yang dicentang', 0);
+    const jml = (n) => ({ css: 'main input[inputmode], main input[type=number]', n }); await so(R, P, 91, 'labelnya', '10 label per warna', 0);
+    await so(R, kolom('Cari nama produk…'), 92, 'cari', 'cari produk lain', 2);
+    R.D.tanpaSku = 'KHMRK3'; await R.buka(BC); await isi(R, kolom('Cari nama produk…'), 'khimar aisha'); await R.el('Dusty'); await lepas(R); await R.jeda(600);
+    await di2(R, 93, .2, 'contoh Tanpa SKU'); await so(R, { t: 'Tanpa SKU' }, 93, 'Tanpa', 'Tanpa SKU', 5); R.D.tanpaSku = null;
+  },
+  s12: async (R) => {
+    if (!R.D) await pakaiTiruan(R, { print: [A4, ROLL] }, BC); await sambung(R, '12'); await R.buka(BC); await isi(R, kolom('Cari nama produk…'), 'khimar aisha'); await R.el('Dusty'); await lepas(R); await R.jeda(600); await R.ketuk({ css: 'button', t: 'Pilih semua' }); await di2(R, 94, 0, 'Khimar Aisha');
+    const dalam = { css: '.fixed.inset-0' }; await kl(R, tb('Daftar'), 94, 'Daftar', 'Daftar', 'Daftar Cetak');
+    await so(R, { css: '.fixed button', t: /^= ?Stok$/ }, 95, 'Stok', '= Stok'); await so(R, { css: '.fixed button', t: /^= ?1$/ }, 96, '1', '= 1');
+    const pm = (n) => ({ css: `.fixed.inset-0 button[aria-label="${n}"]`, n: 0 }); await so(R, [pm('Kurangi jumlah'), pm('Tambah jumlah')], 97, 'Atur', 'plus dan minus', 3);
+    await kl(R, { css: '.fixed.inset-0 button[aria-label^="Tutup"], .fixed.inset-0 header button', n: -1 }, 98, 'Tutup', 'tutup daftar', async () => R.jeda(500)); await so(R, { css: 'select' }, 98, 'pilih', 'pilih template', 2);
+    await kl(R, tb('Cetak (30)'), 98, 'Cetak', 'Cetak (30)', bukaCetak(R)); await R.page.evaluate(() => __besarkan(.72, -50, 0)); await di2(R, 99, .25, 'dua lembar A4'); await soCetak(R, '.page', 99, '30', 'lembar pertama', { tepi: 2, w2: 'label' }); await soCetak(R, '.page', 99, 'dua', 'lembar kedua', { tepi: 2, n: 1 });
+    await R.page.evaluate(() => __besarkan(2.6, 0, 0)); await di2(R, 100, 0, 'satu label'); await soCetak(R, '.l-text', 100, 'nama', 'nama dan warna', { w2: 'warna' }); await soCetak(R, '.l-qr', 100, 'SKU', 'QR dan SKU');
+    await soCetak(R, '.label', 101, 'satu', 'satu label satu barang', { tepi: 0 }); await soCetak(R, '.l-qr', 102, 'Stok', 'dipakai juga di Stok Opname dan Kasir');
+  },
 };
