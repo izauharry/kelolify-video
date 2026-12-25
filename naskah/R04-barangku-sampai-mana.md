@@ -1,6 +1,6 @@
 # R04 · "Kak, barangku sampai mana?"
 
-- **Status:** naskah menunggu persetujuan pemilik (25 Des 2026)
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara dibuat, menunggu ACC
 - **Seri:** Sehari Jadi Admin PO, episode 4 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `BarangkuSampaiMana` (belum dibuat)
 - **Durasi:** perkiraan 52 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -24,13 +24,13 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 
 | # | Kalimat | Ucapan |
 |---|---|---|
-| 1 | Ditanya "barangku sampai mana?" lagi? | sama |
+| 1 | Ditanya "barangku sampai mana?" lagi? | Ditanya, barangku sampai mana, lagi? |
 | 2 | Satu orang tanya, Sari buka catatan produksi. Belum sempat dijawab, lima orang lagi menanyakan hal yang sama. | sama |
 | 3 | Jawabannya sama, tapi harus diketik satu-satu. | sama |
 | 4 | Di Kelolify, waktu barangnya mulai dibuat, Sari cukup klik Submit ke Produksi. | Di Kelolifai, waktu barangnya mulai dibuat, Sari cukup klik Submit ke Produksi. |
 | 5 | Semua pemesan langsung dapat notifikasi, dan pesanannya berlabel Sedang Produksi. | sama |
-| 6 | Barangnya datang? Sari klik Tandai Ready, pelanggan dapat kabar lagi. Barang siap! | sama |
-| 7 | Mau cek kapan saja juga bisa. Pelanggan tinggal buka menu Keep di toko online Sari. | sama |
+| 6 | Barangnya datang? Sari klik Tandai Ready, pelanggan dapat kabar lagi. Barang siap! | Barangnya datang? Sari klik Tandai Redi, pelanggan dapat kabar lagi. Barang siap! |
+| 7 | Mau cek kapan saja juga bisa. Pelanggan tinggal buka menu Keep di toko online Sari. | Mau cek kapan saja juga bisa. Pelanggan tinggal buka menu Kip di toko online Sari. |
 | 8 | Capek jawab pertanyaan yang sama? Chat kami, demonya gratis. | sama |
 
 ## Adegan

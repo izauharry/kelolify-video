@@ -1,6 +1,6 @@
 # R05 · 200 pcs datang, punya siapa?
 
-- **Status:** naskah menunggu persetujuan pemilik (25 Des 2026)
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara dibuat, menunggu ACC
 - **Seri:** Sehari Jadi Admin PO, episode 5 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `BarangDatangPunyaSiapa` (belum dibuat)
 - **Durasi:** perkiraan 50 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -26,7 +26,7 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | 1 | Barang datang, ini punya siapa? | sama |
 | 2 | Dua ratus gamis datang sekaligus, dan semua pemesannya sudah menunggu. | sama |
 | 3 | Satu orang membacakan nama, satu orang menulis label pakai pulpen. Baru setengah karung, sudah ada yang tertukar. | sama |
-| 4 | Di Kelolify, Sari isi jumlah yang datang, lalu klik Tandai Ready. Barangnya dibagi otomatis, urut dari yang pesan duluan. | Di Kelolifai, Sari isi jumlah yang datang, lalu klik Tandai Ready. Barangnya dibagi otomatis, urut dari yang pesan duluan. |
+| 4 | Di Kelolify, Sari isi jumlah yang datang, lalu klik Tandai Ready. Barangnya dibagi otomatis, urut dari yang pesan duluan. | Di Kelolifai, Sari isi jumlah yang datang, lalu klik Tandai Redi. Barangnya dibagi otomatis, urut dari yang pesan duluan. |
 | 5 | Lalu klik Barcode. Satu label untuk satu barang, dan nama pemesannya sudah tercetak. | sama |
 | 6 | Tinggal tempel, lalu taruh di raknya masing-masing. Dua ratus gamis, semuanya sudah ada namanya. | sama |
 | 7 | Masih tulis label pakai pulpen? Chat kami, demonya gratis. | sama |
