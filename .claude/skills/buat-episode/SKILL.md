@@ -291,6 +291,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Gagal karena memori (0xC000012D, "Compositor quit"): jalankan ulang perintah yang sama, potongan yang jadi dipakai lagi. `remotion render` biasa (Reels):
    `--concurrency=8`. Perangkat berubah → ukur lagi dengan `scripts/ukur-render.mjs` saat tidak ada render lain.
    Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
+   **Salin hasilnya ke folder biasa sebelum mengirim** (pemilik 25 Des 2026, A22: "episode 22 kok belum ada di out"): render di worktree berakhir di
+   `out/kerja-<id>/out/...`, sedangkan pemilik mencarinya di `D:\kelolify-video\out\tutorial-admin\<id>\` (serial pembeli: `out\tutorial\<id>\`). Salin mp4,
+   sampul, dan caption ke sana di akhir skrip antre, cocokkan sha256 mp4-nya, lalu sebut folder itu di pesan hasil, bukan folder kerjanya.
    **Antrean di PC dipasang terlepas dari sesi** (A19, 25 Des 2026): sesi PC bisa dijeda saat menganggur dan penantian di dalamnya ikut berhenti. Pakai `antre.ps1` di `out/kirim-<id>`
    yang menunggu mp4 episode sebelumnya, lalu merender dan mengulang sendiri kalau gagal (A19 gagal dua kali karena memori walaupun `--serentak 2`, lolos di ulangan ketiga).
    **RAM PC 32 GB sejak 25 Des 2026:** `--serentak 4 --cache-video 600` lancar (A23, 16–19 bingkai/dtk). PC mati di tengah render: cek jumlah bingkai tiap potongan, lalu jalankan ulang.
