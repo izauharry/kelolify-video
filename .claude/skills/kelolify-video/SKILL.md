@@ -44,6 +44,28 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
   "Chat WA untuk demo gratis", `kelolify.com`, sonic logo. Outro tidak memuat teks per video.
 - Sapaan **Anda**. Naskah dulu (`naskah/`), tunggu persetujuan pemilik sebelum merangkai.
 
+## Serial konten Reels dan TikTok (pemilik 25 Des 2026)
+"Sehari Jadi Admin PO": tokoh Sari, satu episode satu kerepotan admin PO, untuk pemilik dan admin toko (sapaan **Anda**).
+- **Maksimal 60 detik** termasuk outro (`<SisipOutro>`), target 45–58. 1080 × 1920, 30 fps, bernarasi Laras.
+- Id `R01-<slug>`, naskah `naskah/R01-<slug>.md`. Hasil di `out/konten-reels/<id>/` pada AlbizaynPC
+  (`D:\kelolify-video\out\konten-reels`): video, sampul, caption. Jangan render di komputer GUDANG.
+- Urutan: naskah disetujui, suara di-ACC, pratinjau ringan, lalu render penuh. Naskah memuat fakta yang dicek ke repo Kelolify.
+- Suara: satu kali buat untuk seluruh episode (nada menyambung, hemat batas 1.000 suara per hari), lalu jeda 0,45 dtk
+  disisipkan di tiap pergantian adegan. Kalimat yang berakhir "d.p." diakhiri "dé-pé!" dan kalimat berikutnya jadi paragraf
+  baru; tanpa itu "ditagih d.p. Sari hitung" terbaca tanpa jeda. Cocokkan hasilnya dengan `transkrip-whisper.mjs`.
+- Susunan: hook (0–3 dtk) → kerepotan Sari → balik arah → caranya di Kelolify → hasil → ajakan → outro.
+- **Bahasa gerak "meja kerja kertas":** satu panggung (meja Sari dari depan; `Sari`, `JamDinding`, `LampuMeja`), benda kertas dari `src/komponen/analogi/`.
+  Masalah: gerak cepat dan menumpuk. Solusi: gerak tenang dan rapi. Benda masuk melambat ke tempatnya, status memakai
+  stempel, benda dari satu adegan jadi awal adegan berikutnya. **Satu kejutan besar per episode**; transisi hanya potong
+  atau geser (`@remotion/transitions`).
+- Rakitan: satu jam `t` untuk seluruh video, bukan `<Sequence>` per adegan, supaya benda menyambung antaradegan; contoh
+  `src/video/RekapPoDariChat.tsx`. Narasi di `public/suara/konten/` (tidak di-commit, salin dari folder project sebelum render).
+  Benda yang jatuh datang dari samping, tidak melewati judul. Pratinjau `--scale=0.6` (0,667 ditolak: ukuran tidak bulat).
+  Judul, meja, chat besar, tombol HP, dan efek suara bersama ada di `src/video/reels/bersama.tsx`; `qa-visual.mjs` mengenali `R01-…` (maks 60 dtk).
+  Angka milik satu nama harus sama di semua adegan: ambil dari satu daftar, jangan diacak ulang (R02: pcs dan DP pernah berbeda).
+- Skill: `viral-hooks` (hook), `explainer-video` (susunan), `motion-art-direction` dan `animation-principles` (gerak).
+- Bahan ide: konsep foto lama pemilik, ambil konteksnya saja. Cek ulang klaimnya ke repo Kelolify.
+
 ## Serial tutorial pembeli (±2 menit per episode)
 Dibagikan penyewa ke pembelinya: sapaan **kamu**, satu episode satu situasi pembeli, nama tombol persis
 seperti di layar. Jenis komponen setara referensi (ChicSpace), tampilan tetap gaya Kelolify, bukan tiruan.

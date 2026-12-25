@@ -1,7 +1,7 @@
 /**
  * Bahan QA visual dari MP4 hasil render (skill `qa-visual`).
  *
- *   node scripts/qa-visual.mjs out/01-cek-transfer.mp4 [--setiap=2] [--jenis=promosi|tutorial]
+ *   node scripts/qa-visual.mjs out/01-cek-transfer.mp4 [--setiap=2] [--jenis=promosi|tutorial|reels]
  *
  * Hasil di `out/qa/<nama>/`:
  * - `laporan.txt`      : ukuran, fps, codec, durasi, audio, dan lolos/gagal tiap syarat format
@@ -23,14 +23,14 @@ const opsi = Object.fromEntries(
   args.filter((a) => a.startsWith("--")).map((a) => a.slice(2).split("=")),
 );
 if (!mp4) {
-  console.error("Pakai: node scripts/qa-visual.mjs <video.mp4> [--setiap=2] [--jenis=promosi|tutorial]");
+  console.error("Pakai: node scripts/qa-visual.mjs <video.mp4> [--setiap=2] [--jenis=promosi|tutorial|reels]");
   process.exit(1);
 }
 const setiap = Number(opsi.setiap ?? 2);
-const jenis = opsi.jenis ?? "promosi";
+const jenis = opsi.jenis ?? (/^R\d{2}-/.test(path.basename(mp4)) ? "reels" : "promosi");
 
 // Sama dengan src/brand/format.ts (skrip ini JS murni, jadi angkanya disalin; ubah keduanya bersamaan).
-const SKALA = /pratinjau/i.test(path.basename(mp4)) ? 0.5 : 1;
+const SKALA = /pratinjau/i.test(path.basename(mp4)) ? (/R\d{2}-/.test(path.basename(mp4)) ? 0.6 : 0.5) : 1; // pratinjau Reels memakai --scale=0.6
 // Versi mendatar 16:9 (A06): nama berkasnya memuat "-mendatar"; tepinya memuat bar langkah (20 px) dan subtitle (34 px).
 const mendatar = /-mendatar/.test(path.basename(mp4));
 const LEBAR = (mendatar ? 1920 : 1080) * SKALA;
@@ -38,7 +38,7 @@ const TINGGI = (mendatar ? 1080 : 1920) * SKALA;
 const FPS = jenis === "tutorial" ? 60 : 30; // tutorial 60 fps (FPS_TUTORIAL)
 const AMAN = mendatar ? { atas: 20 * SKALA, bawah: 34 * SKALA, kiri: 100 * SKALA, kanan: 100 * SKALA } : { atas: 220 * SKALA, bawah: 420 * SKALA, kiri: 60 * SKALA, kanan: 120 * SKALA };
 const admin = process.argv.some((a) => /(^|[\\/])A\d{2}-/.test(a)); // serial admin boleh di atas 5 menit (pemilik 24 Des 2026)
-const DURASI = jenis === "tutorial" ? [15, admin ? 1200 : 300] : [15, 30]; // detik, termasuk penutup (tutorial 2–5 menit, putusan pemilik 17 Des 2026; contoh boleh pendek)
+const DURASI = jenis === "tutorial" ? [15, admin ? 1200 : 300] : jenis === "reels" ? [15, 60] : [15, 30]; // Reels maksimal 60 (pemilik 25 Des 2026); detik, termasuk penutup (tutorial 2–5 menit, putusan pemilik 17 Des 2026; contoh boleh pendek)
 
 const probe = JSON.parse(
   execFileSync("ffprobe", ["-v", "error", "-show_streams", "-show_format", "-of", "json", mp4]).toString(),
