@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A25-tampilan-website-dan-rail",
   "potong": {
     "mulai": 0,
-    "selesai": 685.99
+    "selesai": 603.01
   },
   "langkah": [
     {
@@ -21,1248 +21,1248 @@
     {
       "nomor": 2,
       "judul": "Warna Tema: ganti warna toko",
-      "mulai": 38.81
+      "mulai": 34.11
     },
     {
       "nomor": 3,
       "judul": "Banner Beranda: pasang gambar",
-      "mulai": 93.72
+      "mulai": 80.881
     },
     {
       "nomor": 4,
       "judul": "Banner: isi link tujuan",
-      "mulai": 133.25
+      "mulai": 116.381
     },
     {
       "nomor": 5,
       "judul": "Banner: urutan, aktif, dan hapus",
-      "mulai": 178.39
+      "mulai": 157.941
     },
     {
       "nomor": 6,
       "judul": "Kolom Awal Beranda",
-      "mulai": 217.21
+      "mulai": 190.801
     },
     {
       "nomor": 7,
       "judul": "Susunan Beranda: arti tiap baris",
-      "mulai": 247.89
+      "mulai": 217.461
     },
     {
       "nomor": 8,
       "judul": "Susunan Beranda: atur urutannya",
-      "mulai": 298.3
+      "mulai": 261.661
     },
     {
       "nomor": 9,
       "judul": "Rail Custom Beranda: untuk apa",
-      "mulai": 338.6
+      "mulai": 295.621
     },
     {
       "nomor": 10,
       "judul": "Rail Baru: nama dan alamatnya",
-      "mulai": 371.45
+      "mulai": 326.041
     },
     {
       "nomor": 11,
       "judul": "Isi Rail: pilih produknya",
-      "mulai": 406.41
+      "mulai": 356.231
     },
     {
       "nomor": 12,
       "judul": "Isi Rail: kategori atau merek",
-      "mulai": 433.52
+      "mulai": 380.461
     },
     {
       "nomor": 13,
       "judul": "Rail tampil di kolom mana",
-      "mulai": 459.56
+      "mulai": 404.041
     },
     {
       "nomor": 14,
       "judul": "Urutan dan jumlah produknya",
-      "mulai": 483.29
+      "mulai": 425.231
     },
     {
       "nomor": 15,
       "judul": "Pratinjau, lalu Simpan Rail",
-      "mulai": 518.18
+      "mulai": 455.601
     },
     {
       "nomor": 16,
       "judul": "Lihat hasilnya di toko",
-      "mulai": 545.43
+      "mulai": 478.931
     },
     {
       "nomor": 17,
       "judul": "Naikkan rail ke atas",
-      "mulai": 571.61
+      "mulai": 501.421
     },
     {
       "nomor": 18,
       "judul": "Banner yang membuka rail",
-      "mulai": 593.58
+      "mulai": 520.582
     },
     {
       "nomor": 19,
       "judul": "Sembunyikan, matikan, atau hapus",
-      "mulai": 622.45
+      "mulai": 546.502
     },
     {
       "nomor": 20,
       "judul": "Yang perlu diingat",
-      "mulai": 663.94
+      "mulai": 584.432
     }
   ],
   "kalimat": [
     {
       "mulai": 0.75,
-      "selesai": 5.15,
+      "selesai": 5.21,
       "teks": "Halo! Toko Anda sudah jadi, tapi tampilannya masih standar?",
       "narasiDari": "[cheerfully] Halo! Toko Anda sudah jadi, tapi tampilannya masih standar? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/001.mp3"
     },
     {
-      "mulai": 5.45,
-      "selesai": 10.63,
+      "mulai": 5.51,
+      "selesai": 9.74,
       "teks": "Yuk, kita ganti warnanya, pasang banner, dan rapikan halaman depannya.",
       "narasiDari": "[friendly] Yuk, kita ganti warnanya, pasang banner, dan rapikan halaman depannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/002.mp3"
     },
     {
-      "mulai": 10.93,
-      "selesai": 16.4,
+      "mulai": 10.04,
+      "selesai": 14.96,
       "teks": "Di bagian akhir, kita buat baris produk sendiri, misalnya Koleksi Lebaran.",
       "narasiDari": "[friendly] Di bagian akhir, kita buat baris produk sendiri, misalnya Koleksi Lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/003.mp3"
     },
     {
-      "mulai": 16.7,
-      "selesai": 19.13,
+      "mulai": 15.26,
+      "selesai": 17.4,
       "teks": "Klik Akun di kanan bawah layar.",
       "sorot": "Akun",
       "narasiDari": "[friendly] Klik Akun di kanan bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/004.mp3"
     },
     {
-      "mulai": 19.43,
-      "selesai": 23.69,
+      "mulai": 17.7,
+      "selesai": 21.23,
       "teks": "Geser ke kelompok Pengaturan, lalu klik Tampilan Website.",
       "sorot": "Tampilan Website",
       "narasiDari": "[friendly] Geser ke kelompok Pengaturan, lalu klik Tampilan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/005.mp3"
     },
     {
-      "mulai": 23.99,
-      "selesai": 28.82,
+      "mulai": 21.53,
+      "selesai": 25.74,
       "teks": "Isinya empat bagian, dan tiap bagian punya tombol simpan sendiri.",
       "narasiDari": "[warmly] Isinya empat bagian, dan tiap bagian punya tombol simpan sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/006.mp3"
     },
     {
-      "mulai": 29.12,
-      "selesai": 33.74,
+      "mulai": 26.04,
+      "selesai": 29.82,
       "teks": "Jadi setiap selesai mengubah satu bagian, langsung simpan, ya.",
       "narasiDari": "[friendly] Jadi setiap selesai mengubah satu bagian, langsung simpan, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/007.mp3"
     },
     {
-      "mulai": 34.04,
-      "selesai": 38.51,
+      "mulai": 30.12,
+      "selesai": 34.01,
       "teks": "Kalau menunya tidak ada, minta izinnya ke pemilik toko dulu.",
       "narasiDari": "[friendly] Kalau menunya tidak ada, minta izinnya ke pemilik toko dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/008.mp3"
     },
     {
-      "mulai": 39.16,
-      "selesai": 41.31,
+      "mulai": 34.46,
+      "selesai": 36.38,
       "teks": "Kita mulai dari Warna Tema.",
       "sorot": "Warna Tema",
       "narasiDari": "[cheerfully] Kita mulai dari Warna Tema. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/009.mp3"
     },
     {
-      "mulai": 41.61,
-      "selesai": 46.23,
+      "mulai": 36.68,
+      "selesai": 40.5,
       "teks": "Cukup pilih satu warna. Tombol dan label di toko ikut berubah.",
       "narasiDari": "[friendly] Cukup pilih satu warna. Tombol dan label di toko ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/010.mp3"
     },
     {
-      "mulai": 46.53,
-      "selesai": 51.29,
+      "mulai": 40.8,
+      "selesai": 45.35,
       "teks": "Di sini ada delapan warna siap pakai. Misalnya kita pilih hijau.",
       "narasiDari": "[friendly] Di sini ada delapan warna siap pakai. Misalnya kita pilih hijau. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/011.mp3"
     },
     {
-      "mulai": 51.59,
-      "selesai": 55.92,
+      "mulai": 45.65,
+      "selesai": 48.81,
       "teks": "Contohnya langsung terlihat di bawah, sebelum Anda simpan.",
       "narasiDari": "[friendly] Contohnya langsung terlihat di bawah, sebelum Anda simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/012.mp3"
     },
     {
-      "mulai": 56.22,
-      "selesai": 61.33,
+      "mulai": 49.11,
+      "selesai": 53.39,
       "teks": "Punya warna merek sendiri? Klik kotak warna ini, lalu pilih warnanya.",
       "narasiDari": "[friendly] Punya warna merek sendiri? Klik kotak warna ini, lalu pilih warnanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/013.mp3"
     },
     {
-      "mulai": 61.63,
-      "selesai": 65.89,
+      "mulai": 53.69,
+      "selesai": 56.95,
       "teks": "Kalau tahu kode warnanya, ketik saja di kolom sebelahnya.",
       "narasiDari": "[friendly] Kalau tahu kode warnanya, ketik saja di kolom sebelahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/014.mp3"
     },
     {
-      "mulai": 66.19,
-      "selesai": 71.16,
+      "mulai": 57.25,
+      "selesai": 61.431,
       "teks": "Hindari warna yang terlalu muda, karena tulisan di tombolnya putih.",
       "narasiDari": "[warmly] Hindari warna yang terlalu muda, karena tulisan di tombolnya putih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/015.mp3"
     },
     {
-      "mulai": 71.46,
-      "selesai": 74.32,
+      "mulai": 61.731,
+      "selesai": 64.281,
       "teks": "Kalau sudah cocok, klik Simpan Warna.",
       "sorot": "Simpan Warna",
       "narasiDari": "[friendly] Kalau sudah cocok, klik Simpan Warna. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/016.mp3"
     },
     {
-      "mulai": 74.62,
-      "selesai": 79.09,
+      "mulai": 64.581,
+      "selesai": 68.301,
       "teks": "Tunggu sekitar 2 menit, lalu muat ulang halaman toko Anda.",
       "narasiDari": "[friendly] Tunggu sekitar dua menit, lalu muat ulang halaman toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/017.mp3"
     },
     {
-      "mulai": 79.39,
-      "selesai": 83.94,
+      "mulai": 68.601,
+      "selesai": 72.401,
       "teks": "Warna tokonya sudah ganti. Tombol di halaman admin juga ikut.",
       "narasiDari": "[friendly] Warna tokonya sudah ganti. Tombol di halaman admin juga ikut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/018.mp3"
     },
     {
-      "mulai": 84.24,
-      "selesai": 87.87,
+      "mulai": 72.701,
+      "selesai": 75.711,
       "teks": "Mau kembali ke warna awal? Klik Reset ke Bawaan.",
       "sorot": "Reset ke Bawaan",
       "narasiDari": "[friendly] Mau kembali ke warna awal? Klik Reset ke Bawaan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/019.mp3"
     },
     {
-      "mulai": 88.17,
-      "selesai": 93.42,
+      "mulai": 76.011,
+      "selesai": 80.781,
       "teks": "Tombol ini langsung menyimpan, jadi jangan diklik kalau cuma coba-coba.",
       "narasiDari": "[warmly] Tombol ini langsung menyimpan, jadi jangan diklik kalau cuma coba-coba. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/020.mp3"
     },
     {
-      "mulai": 94.07,
-      "selesai": 96.22,
+      "mulai": 81.231,
+      "selesai": 83.511,
       "teks": "Berikutnya, Banner Beranda.",
       "sorot": "Banner Beranda",
       "narasiDari": "[cheerfully] Berikutnya, Banner Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/021.mp3"
     },
     {
-      "mulai": 96.52,
-      "selesai": 100.86,
+      "mulai": 83.811,
+      "selesai": 87.681,
       "teks": "Banner itu gambar lebar di bagian atas halaman depan toko.",
       "narasiDari": "[friendly] Banner itu gambar lebar di bagian atas halaman depan toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/022.mp3"
     },
     {
-      "mulai": 101.16,
-      "selesai": 105.21,
+      "mulai": 87.981,
+      "selesai": 91.871,
       "teks": "Cocok untuk koleksi baru, promo, atau info libur toko.",
       "narasiDari": "[friendly] Cocok untuk koleksi baru, promo, atau info libur toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/023.mp3"
     },
     {
-      "mulai": 105.51,
-      "selesai": 112.45,
+      "mulai": 92.171,
+      "selesai": 98.351,
       "teks": "Siapkan gambarnya dulu. Bentuknya memanjang, misalnya 1500 x 600 piksel.",
       "narasiDari": "[friendly] Siapkan gambarnya dulu. Bentuknya memanjang, misalnya seribu lima ratus kali enam ratus piksel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/024.mp3"
     },
     {
-      "mulai": 112.75,
-      "selesai": 116.87,
+      "mulai": 98.651,
+      "selesai": 102.071,
       "teks": "Kalau bentuknya lain, pinggir gambarnya bisa terpotong.",
       "narasiDari": "[friendly] Kalau bentuknya lain, pinggir gambarnya bisa terpotong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/025.mp3"
     },
     {
-      "mulai": 117.17,
-      "selesai": 120.73,
+      "mulai": 102.371,
+      "selesai": 105.471,
       "teks": "Jadi taruh tulisan pentingnya di tengah gambar.",
       "narasiDari": "[friendly] Jadi taruh tulisan pentingnya di tengah gambar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/026.mp3"
     },
     {
-      "mulai": 121.03,
-      "selesai": 124.17,
+      "mulai": 105.771,
+      "selesai": 108.571,
       "teks": "Klik Tambah Banner, lalu pilih gambarnya.",
       "sorot": "Tambah Banner",
       "narasiDari": "[friendly] Klik Tambah Banner, lalu pilih gambarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/027.mp3"
     },
     {
-      "mulai": 124.47,
-      "selesai": 128.45,
+      "mulai": 108.871,
+      "selesai": 112.451,
       "teks": "Gambarnya masuk ke daftar, tapi belum tampil di toko.",
       "narasiDari": "[friendly] Gambarnya masuk ke daftar, tapi belum tampil di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/028.mp3"
     },
     {
-      "mulai": 128.75,
-      "selesai": 132.95,
+      "mulai": 112.751,
+      "selesai": 116.281,
       "teks": "Klik Simpan Banner dulu, baru pelanggan bisa melihatnya.",
       "sorot": "Simpan Banner",
       "narasiDari": "[friendly] Klik Simpan Banner dulu, baru pelanggan bisa melihatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/029.mp3"
     },
     {
-      "mulai": 133.6,
-      "selesai": 138.14,
+      "mulai": 116.731,
+      "selesai": 120.841,
       "teks": "Banner juga bisa diklik pelanggan, asal link tujuannya diisi.",
       "narasiDari": "[cheerfully] Banner juga bisa diklik pelanggan, asal link tujuannya diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/030.mp3"
     },
     {
-      "mulai": 138.44,
-      "selesai": 142.21,
+      "mulai": 121.141,
+      "selesai": 123.971,
       "teks": "Klik tombol bergambar rantai di sebelah gambarnya.",
       "narasiDari": "[friendly] Klik tombol bergambar rantai di sebelah gambarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/031.mp3"
     },
     {
-      "mulai": 142.51,
-      "selesai": 146.78,
+      "mulai": 124.271,
+      "selesai": 127.851,
       "teks": "Muncul Pilih Tujuan Link, dengan lima pilihan di atasnya.",
       "sorot": "Pilih Tujuan Link",
       "narasiDari": "[friendly] Muncul Pilih Tujuan Link, dengan lima pilihan di atasnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/032.mp3"
     },
     {
-      "mulai": 147.08,
-      "selesai": 151.13,
+      "mulai": 128.151,
+      "selesai": 132.281,
       "teks": "Halaman, untuk membuka menu toko, misalnya Cari Mitra.",
       "sorot": "Halaman",
       "narasiDari": "[friendly] Halaman, untuk membuka menu toko, misalnya Cari Mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/033.mp3"
     },
     {
-      "mulai": 151.43,
-      "selesai": 155.97,
+      "mulai": 132.581,
+      "selesai": 136.801,
       "teks": "Produk, untuk membuka satu barang. Ketik namanya, lalu pilih.",
       "sorot": "Produk",
       "narasiDari": "[friendly] Produk, untuk membuka satu barang. Ketik namanya, lalu pilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/034.mp3"
     },
     {
-      "mulai": 156.27,
-      "selesai": 160.19,
+      "mulai": 137.101,
+      "selesai": 140.421,
       "teks": "Kategori dan Merek, untuk membuka sekumpulan barang.",
       "sorot": "Kategori",
       "narasiDari": "[friendly] Kategori dan Merek, untuk membuka sekumpulan barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/035.mp3"
     },
     {
-      "mulai": 160.49,
-      "selesai": 164.68,
+      "mulai": 140.721,
+      "selesai": 145.181,
       "teks": "URL Manual, untuk link lain, misalnya Instagram toko.",
       "sorot": "URL Manual",
       "narasiDari": "[friendly] u.r.l. Manual, untuk link lain, misalnya Instagram toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/036.mp3"
     },
     {
-      "mulai": 164.98,
-      "selesai": 169.67,
+      "mulai": 145.481,
+      "selesai": 150.531,
       "teks": "Banner ini tentang gamis, jadi klik Kategori, lalu pilih Gamis.",
       "sorot": "Kategori",
       "narasiDari": "[friendly] Banner ini tentang gamis, jadi klik Kategori, lalu pilih Gamis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/037.mp3"
     },
     {
-      "mulai": 169.97,
-      "selesai": 173.6,
+      "mulai": 150.831,
+      "selesai": 153.761,
       "teks": "Linknya terisi sendiri. Klik Simpan Banner lagi.",
       "sorot": "Simpan Banner",
       "narasiDari": "[friendly] Linknya terisi sendiri. Klik Simpan Banner lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/038.mp3"
     },
     {
-      "mulai": 173.9,
-      "selesai": 178.09,
+      "mulai": 154.061,
+      "selesai": 157.841,
       "teks": "Kalau linknya dikosongkan, bannernya cuma jadi pajangan.",
       "narasiDari": "[warmly] Kalau linknya dikosongkan, bannernya cuma jadi pajangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/039.mp3"
     },
     {
-      "mulai": 178.74,
-      "selesai": 182.51,
+      "mulai": 158.291,
+      "selesai": 161.691,
       "teks": "Bannernya boleh lebih dari satu, maksimal delapan.",
       "narasiDari": "[friendly] Bannernya boleh lebih dari satu, maksimal delapan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/040.mp3"
     },
     {
-      "mulai": 182.81,
-      "selesai": 186.3,
+      "mulai": 161.991,
+      "selesai": 165.221,
       "teks": "Misalnya, kita tambah satu lagi untuk Lebaran.",
       "narasiDari": "[friendly] Misalnya, kita tambah satu lagi untuk Lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/041.mp3"
     },
     {
-      "mulai": 186.6,
-      "selesai": 190.8,
+      "mulai": 165.521,
+      "selesai": 168.971,
       "teks": "Di toko, gambarnya bergantian sendiri setiap 5 detik.",
       "narasiDari": "[friendly] Di toko, gambarnya bergantian sendiri setiap lima detik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/042.mp3"
     },
     {
-      "mulai": 191.1,
-      "selesai": 194.8,
+      "mulai": 169.271,
+      "selesai": 172.381,
       "teks": "Urutannya diatur dengan panah atas dan bawah ini.",
       "narasiDari": "[friendly] Urutannya diatur dengan panah atas dan bawah ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/043.mp3"
     },
     {
-      "mulai": 195.1,
-      "selesai": 198.87,
+      "mulai": 172.681,
+      "selesai": 175.561,
       "teks": "Yang paling atas di daftar tampil pertama di toko.",
       "narasiDari": "[friendly] Yang paling atas di daftar tampil pertama di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/044.mp3"
     },
     {
-      "mulai": 199.17,
-      "selesai": 202.66,
+      "mulai": 175.861,
+      "selesai": 178.671,
       "teks": "Promonya sudah lewat? Hilangkan centang Aktif.",
       "sorot": "Aktif",
       "narasiDari": "[friendly] Promonya sudah lewat? Hilangkan centang Aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/045.mp3"
     },
     {
-      "mulai": 202.96,
-      "selesai": 207.71,
+      "mulai": 178.971,
+      "selesai": 183.141,
       "teks": "Bannernya tidak tampil, tapi masih tersimpan untuk dipakai lagi.",
       "narasiDari": "[friendly] Bannernya tidak tampil, tapi masih tersimpan untuk dipakai lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/046.mp3"
     },
     {
-      "mulai": 208.01,
-      "selesai": 212.42,
+      "mulai": 183.441,
+      "selesai": 186.771,
       "teks": "Kalau memang tidak dipakai lagi, klik gambar tempat sampah.",
       "narasiDari": "[friendly] Kalau memang tidak dipakai lagi, klik gambar tempat sampah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/047.mp3"
     },
     {
-      "mulai": 212.72,
-      "selesai": 216.91,
+      "mulai": 187.071,
+      "selesai": 190.701,
       "teks": "Setiap selesai mengubah, jangan lupa klik Simpan Banner.",
       "sorot": "Simpan Banner",
       "narasiDari": "[friendly] Setiap selesai mengubah, jangan lupa klik Simpan Banner. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/048.mp3"
     },
     {
-      "mulai": 217.56,
-      "selesai": 220.84,
+      "mulai": 191.151,
+      "selesai": 194.561,
       "teks": "Sekarang bagian ketiga, Kolom Awal Beranda.",
       "sorot": "Kolom Awal Beranda",
       "narasiDari": "[cheerfully] Sekarang bagian ketiga, Kolom Awal Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/049.mp3"
     },
     {
-      "mulai": 221.14,
-      "selesai": 225.62,
+      "mulai": 194.861,
+      "selesai": 198.911,
       "teks": "Halaman depan toko punya dua kolom: Pre-Order dan Ready Stock.",
       "narasiDari": "[friendly] Halaman depan toko punya dua kolom: pri-order dan redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/050.mp3"
     },
     {
-      "mulai": 225.92,
-      "selesai": 229.69,
+      "mulai": 199.211,
+      "selesai": 202.441,
       "teks": "Di sini Anda pilih kolom mana yang terbuka duluan.",
       "narasiDari": "[friendly] Di sini Anda pilih kolom mana yang terbuka duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/051.mp3"
     },
     {
-      "mulai": 229.99,
-      "selesai": 233.97,
+      "mulai": 202.741,
+      "selesai": 205.831,
       "teks": "Kalau lebih banyak jualan PO, biarkan di Pre-Order.",
       "sorot": "Pre-Order",
       "narasiDari": "[friendly] Kalau lebih banyak jualan p.o., biarkan di pri-order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/052.mp3"
     },
     {
-      "mulai": 234.27,
-      "selesai": 238.46,
+      "mulai": 206.131,
+      "selesai": 209.441,
       "teks": "Kalau barangnya kebanyakan sudah ready, pilih Ready Stock.",
       "sorot": "Ready Stock",
       "narasiDari": "[friendly] Kalau barangnya kebanyakan sudah redi, pilih redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/053.mp3"
     },
     {
-      "mulai": 238.76,
-      "selesai": 242.96,
+      "mulai": 209.741,
+      "selesai": 213.621,
       "teks": "Contoh ini kita pakai Ready Stock. Klik Simpan Kolom Awal.",
       "sorot": "Simpan Kolom Awal",
       "narasiDari": "[friendly] Contoh ini kita pakai redi stok. Klik Simpan Kolom Awal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/054.mp3"
     },
     {
-      "mulai": 243.26,
-      "selesai": 247.59,
+      "mulai": 213.921,
+      "selesai": 217.361,
       "teks": "Pilihan ini berlaku juga di link katalog milik mitra Anda.",
       "narasiDari": "[friendly] Pilihan ini berlaku juga di link katalog milik mitra Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/055.mp3"
     },
     {
-      "mulai": 248.24,
-      "selesai": 250.74,
+      "mulai": 217.811,
+      "selesai": 220.321,
       "teks": "Bagian keempat, Susunan Beranda.",
       "sorot": "Susunan Beranda",
       "narasiDari": "[cheerfully] Bagian keempat, Susunan Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/056.mp3"
     },
     {
-      "mulai": 251.04,
-      "selesai": 255.73,
+      "mulai": 220.621,
+      "selesai": 224.621,
       "teks": "Halaman depan toko tersusun dari beberapa baris. Ini daftarnya.",
       "narasiDari": "[friendly] Halaman depan toko tersusun dari beberapa baris. Ini daftarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/057.mp3"
     },
     {
-      "mulai": 256.03,
-      "selesai": 260.44,
+      "mulai": 224.921,
+      "selesai": 228.741,
       "teks": "Strip Program Poin, info program poin yang sedang berjalan.",
       "sorot": "Strip Program Poin",
       "narasiDari": "[friendly] Strip Program Poin, info program poin yang sedang berjalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/058.mp3"
     },
     {
-      "mulai": 260.74,
-      "selesai": 264.44,
+      "mulai": 229.041,
+      "selesai": 232.251,
       "teks": "Rail Promo, barang-barang yang sedang kena promo.",
       "sorot": "Rail Promo",
       "narasiDari": "[friendly] Rail Promo, barang-barang yang sedang kena promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/059.mp3"
     },
     {
-      "mulai": 264.74,
-      "selesai": 268.65,
+      "mulai": 232.551,
+      "selesai": 235.781,
       "teks": "Bundling Hemat, paket bundling yang sedang berjalan.",
       "sorot": "Bundling Hemat",
       "narasiDari": "[friendly] Bundling Hemat, paket bundling yang sedang berjalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/060.mp3"
     },
     {
-      "mulai": 268.95,
-      "selesai": 273.64,
+      "mulai": 236.081,
+      "selesai": 240.051,
       "teks": "Tile Kategori dan Chip Merek, jalan cepat untuk mencari barang.",
       "sorot": "Tile Kategori",
       "narasiDari": "[friendly] Tile Kategori dan Chip Merek, jalan cepat untuk mencari barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/061.mp3"
     },
     {
-      "mulai": 273.94,
-      "selesai": 278.27,
+      "mulai": 240.351,
+      "selesai": 244.021,
       "teks": "Rail PO Segera Ditutup, hanya tampil di kolom Pre-Order.",
       "sorot": "Rail PO Segera Ditutup",
       "narasiDari": "[friendly] Rail p.o. Segera Ditutup, hanya tampil di kolom pri-order. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/062.mp3"
     },
     {
-      "mulai": 278.57,
-      "selesai": 283.47,
+      "mulai": 244.321,
+      "selesai": 248.151,
       "teks": "Rail Terakhir Dilihat, barang yang baru saja dibuka pelanggan itu.",
       "sorot": "Rail Terakhir Dilihat",
       "narasiDari": "[friendly] Rail Terakhir Dilihat, barang yang baru saja dibuka pelanggan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/063.mp3"
     },
     {
-      "mulai": 283.77,
-      "selesai": 287.75,
+      "mulai": 248.451,
+      "selesai": 251.991,
       "teks": "Rail Produk Terbaru, barang yang baru Anda tambahkan.",
       "sorot": "Rail Produk Terbaru",
       "narasiDari": "[friendly] Rail Produk Terbaru, barang yang baru Anda tambahkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/064.mp3"
     },
     {
-      "mulai": 288.05,
-      "selesai": 293.09,
+      "mulai": 252.291,
+      "selesai": 256.691,
       "teks": "Logo Media Sosial & Marketplace, link ke akun Anda di tempat lain.",
       "sorot": "Logo Media Sosial & Marketplace",
       "narasiDari": "[friendly] Logo Media Sosial dan Marketplace, link ke akun Anda di tempat lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/065.mp3"
     },
     {
-      "mulai": 293.39,
-      "selesai": 298.0,
+      "mulai": 256.991,
+      "selesai": 261.561,
       "teks": "Promo, bundling, dan logo tidak tampil kalau isinya belum ada.",
       "narasiDari": "[warmly] Promo, bundling, dan logo tidak tampil kalau isinya belum ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/066.mp3"
     },
     {
-      "mulai": 298.65,
-      "selesai": 301.65,
+      "mulai": 262.011,
+      "selesai": 264.401,
       "teks": "Urutan barisnya bisa Anda ubah sendiri.",
       "narasiDari": "[friendly] Urutan barisnya bisa Anda ubah sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/067.mp3"
     },
     {
-      "mulai": 301.95,
-      "selesai": 306.57,
+      "mulai": 264.701,
+      "selesai": 268.991,
       "teks": "Misalnya, Produk Terbaru mau kita taruh di atas Tile Kategori.",
       "sorot": "Tile Kategori",
       "narasiDari": "[friendly] Misalnya, Produk Terbaru mau kita taruh di atas Tile Kategori. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/068.mp3"
     },
     {
-      "mulai": 306.87,
-      "selesai": 311.34,
+      "mulai": 269.291,
+      "selesai": 272.961,
       "teks": "Klik panah atas di Rail Produk Terbaru, sampai naik ke sana.",
       "sorot": "Rail Produk Terbaru",
       "narasiDari": "[friendly] Klik panah atas di Rail Produk Terbaru, sampai naik ke sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/069.mp3"
     },
     {
-      "mulai": 311.64,
-      "selesai": 315.34,
+      "mulai": 273.261,
+      "selesai": 275.901,
       "teks": "Ada baris yang tidak perlu? Hilangkan centangnya.",
       "narasiDari": "[friendly] Ada baris yang tidak perlu? Hilangkan centangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/070.mp3"
     },
     {
-      "mulai": 315.64,
-      "selesai": 320.4,
+      "mulai": 276.201,
+      "selesai": 280.431,
       "teks": "Misalnya toko Anda cuma jual satu merek. Chip Merek tidak perlu.",
       "sorot": "Chip Merek",
       "narasiDari": "[friendly] Misalnya toko Anda cuma jual satu merek. Chip Merek tidak perlu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/071.mp3"
     },
     {
-      "mulai": 320.7,
-      "selesai": 325.32,
+      "mulai": 280.731,
+      "selesai": 284.521,
       "teks": "Strip Program Poin tidak bisa digeser, karena posisinya tetap.",
       "sorot": "Strip Program Poin",
       "narasiDari": "[friendly] Strip Program Poin tidak bisa digeser, karena posisinya tetap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/072.mp3"
     },
     {
-      "mulai": 325.62,
-      "selesai": 329.46,
+      "mulai": 284.821,
+      "selesai": 287.871,
       "teks": "Daftar Rekomendasi juga selalu ada di paling bawah.",
       "narasiDari": "[friendly] Daftar Rekomendasi juga selalu ada di paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/073.mp3"
     },
     {
-      "mulai": 329.76,
-      "selesai": 333.32,
+      "mulai": 288.171,
+      "selesai": 291.341,
       "teks": "Kalau urutannya sudah pas, klik Simpan Susunan.",
       "sorot": "Simpan Susunan",
       "narasiDari": "[friendly] Kalau urutannya sudah pas, klik Simpan Susunan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/074.mp3"
     },
     {
-      "mulai": 333.62,
-      "selesai": 338.3,
+      "mulai": 291.641,
+      "selesai": 295.521,
       "teks": "Kita cek di toko. Produk Terbaru sekarang ada di atas Kategori.",
       "narasiDari": "[friendly] Kita cek di toko. Produk Terbaru sekarang ada di atas Kategori. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/075.mp3"
     },
     {
-      "mulai": 338.95,
-      "selesai": 342.37,
+      "mulai": 295.971,
+      "selesai": 299.121,
       "teks": "Nah, sekarang kita buat baris produk sendiri.",
       "narasiDari": "[cheerfully] Nah, sekarang kita buat baris produk sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/076.mp3"
     },
     {
-      "mulai": 342.67,
-      "selesai": 346.3,
+      "mulai": 299.421,
+      "selesai": 302.611,
       "teks": "Isi baris yang tadi diatur otomatis oleh sistem.",
       "narasiDari": "[friendly] Isi baris yang tadi diatur otomatis oleh sistem. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/077.mp3"
     },
     {
-      "mulai": 346.6,
-      "selesai": 350.87,
+      "mulai": 302.911,
+      "selesai": 306.871,
       "teks": "Padahal ada kalanya Anda mau menonjolkan barang tertentu.",
       "narasiDari": "[friendly] Padahal ada kalanya Anda mau menonjolkan barang tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/078.mp3"
     },
     {
-      "mulai": 351.17,
-      "selesai": 356.14,
+      "mulai": 307.171,
+      "selesai": 312.011,
       "teks": "Misalnya koleksi Lebaran, barang terlaris, atau satu merek andalan.",
       "narasiDari": "[friendly] Misalnya koleksi Lebaran, barang terlaris, atau satu merek andalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/079.mp3"
     },
     {
-      "mulai": 356.44,
-      "selesai": 359.15,
+      "mulai": 312.311,
+      "selesai": 314.981,
       "teks": "Untuk itu, ada Rail Custom Beranda.",
       "sorot": "Rail Custom Beranda",
       "narasiDari": "[friendly] Untuk itu, ada Rail Custom Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/080.mp3"
     },
     {
-      "mulai": 359.45,
-      "selesai": 363.43,
+      "mulai": 315.281,
+      "selesai": 318.661,
       "teks": "Rail itu sebaris produk yang bisa digeser ke samping.",
       "narasiDari": "[friendly] Rail itu sebaris produk yang bisa digeser ke samping. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/081.mp3"
     },
     {
-      "mulai": 363.73,
-      "selesai": 367.36,
+      "mulai": 318.961,
+      "selesai": 322.251,
       "teks": "Kembali ke Akun, lalu geser ke kelompok Katalog.",
       "sorot": "Akun",
       "narasiDari": "[friendly] Kembali ke Akun, lalu geser ke kelompok Katalog. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/082.mp3"
     },
     {
-      "mulai": 367.66,
-      "selesai": 371.15,
+      "mulai": 322.551,
+      "selesai": 325.941,
       "teks": "Klik Rail Custom Beranda, lalu Buat Rail Baru.",
       "sorot": "Buat Rail Baru",
       "narasiDari": "[friendly] Klik Rail Custom Beranda, lalu Buat Rail Baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/083.mp3"
     },
     {
-      "mulai": 371.8,
-      "selesai": 375.22,
+      "mulai": 326.391,
+      "selesai": 329.861,
       "teks": "Isi Nama rail dulu, misalnya Koleksi Lebaran.",
       "sorot": "Nama rail",
       "narasiDari": "[friendly] Isi Nama rail dulu, misalnya Koleksi Lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/084.mp3"
     },
     {
-      "mulai": 375.52,
-      "selesai": 379.01,
+      "mulai": 330.161,
+      "selesai": 333.161,
       "teks": "Nama ini jadi judul barisnya di halaman depan.",
       "narasiDari": "[friendly] Nama ini jadi judul barisnya di halaman depan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/085.mp3"
     },
     {
-      "mulai": 379.31,
-      "selesai": 383.08,
+      "mulai": 333.461,
+      "selesai": 336.531,
       "teks": "Alamat halaman langsung terisi, mengikuti namanya.",
       "sorot": "Alamat halaman",
       "narasiDari": "[friendly] Alamat halaman langsung terisi, mengikuti namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/086.mp3"
     },
     {
-      "mulai": 383.38,
-      "selesai": 388.28,
+      "mulai": 336.831,
+      "selesai": 341.031,
       "teks": "Setiap rail punya halaman sendiri, jadi linknya bisa Anda bagikan.",
       "narasiDari": "[friendly] Setiap rail punya halaman sendiri, jadi linknya bisa Anda bagikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/087.mp3"
     },
     {
-      "mulai": 388.58,
-      "selesai": 393.41,
+      "mulai": 341.331,
+      "selesai": 345.331,
       "teks": "Kalau linknya sudah dibagikan, alamatnya jangan diganti lagi, ya.",
       "narasiDari": "[warmly] Kalau linknya sudah dibagikan, alamatnya jangan diganti lagi, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/088.mp3"
     },
     {
-      "mulai": 393.71,
-      "selesai": 397.27,
+      "mulai": 345.631,
+      "selesai": 348.921,
       "teks": "Soalnya, link yang lama jadi tidak bisa dibuka.",
       "narasiDari": "[friendly] Soalnya, link yang lama jadi tidak bisa dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/089.mp3"
     },
     {
-      "mulai": 397.57,
-      "selesai": 402.18,
+      "mulai": 349.221,
+      "selesai": 352.911,
       "teks": "Keterangan boleh dikosongkan. Tampilnya hanya di halaman rail.",
       "sorot": "Keterangan",
       "narasiDari": "[friendly] Keterangan boleh dikosongkan. Tampilnya hanya di halaman rail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/090.mp3"
     },
     {
-      "mulai": 402.48,
-      "selesai": 406.11,
+      "mulai": 353.211,
+      "selesai": 356.131,
       "teks": "Lalu pilih gambar kecil untuk di depan judulnya.",
       "narasiDari": "[friendly] Lalu pilih gambar kecil untuk di depan judulnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/091.mp3"
     },
     {
-      "mulai": 406.76,
-      "selesai": 410.11,
+      "mulai": 356.581,
+      "selesai": 359.701,
       "teks": "Turun ke Isi Rail. Ada tiga cara mengisinya.",
       "sorot": "Isi Rail",
       "narasiDari": "[cheerfully] Turun ke Isi Rail. Ada tiga cara mengisinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/092.mp3"
     },
     {
-      "mulai": 410.41,
-      "selesai": 414.96,
+      "mulai": 360.001,
+      "selesai": 364.471,
       "teks": "Pertama, Produk tertentu. Barangnya Anda pilih satu per satu.",
       "sorot": "Produk tertentu",
       "narasiDari": "[friendly] Pertama, Produk tertentu. Barangnya Anda pilih satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/093.mp3"
     },
     {
-      "mulai": 415.26,
-      "selesai": 418.96,
+      "mulai": 364.771,
+      "selesai": 367.941,
       "teks": "Ketik namanya di kolom cari, lalu klik produknya.",
       "narasiDari": "[friendly] Ketik namanya di kolom cari, lalu klik produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/094.mp3"
     },
     {
-      "mulai": 419.26,
-      "selesai": 424.58,
+      "mulai": 368.241,
+      "selesai": 373.541,
       "teks": "Kita masukkan Gamis Zahira, Gamis Zahra, Tunik Kirana, dan Khimar Hanum.",
       "narasiDari": "[friendly] Kita masukkan Gamis Zahira, Gamis Zahra, Tunik Kirana, dan Khimar Hanum. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/095.mp3"
     },
     {
-      "mulai": 424.88,
-      "selesai": 428.65,
+      "mulai": 373.841,
+      "selesai": 376.831,
       "teks": "Salah pilih? Klik tanda silang di sebelah namanya.",
       "narasiDari": "[friendly] Salah pilih? Klik tanda silang di sebelah namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/096.mp3"
     },
     {
-      "mulai": 428.95,
-      "selesai": 433.22,
+      "mulai": 377.131,
+      "selesai": 380.361,
       "teks": "Cara ini pas untuk barang pilihan yang jumlahnya sedikit.",
       "narasiDari": "[friendly] Cara ini pas untuk barang pilihan yang jumlahnya sedikit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/097.mp3"
     },
     {
-      "mulai": 433.87,
-      "selesai": 437.43,
+      "mulai": 380.811,
+      "selesai": 384.711,
       "teks": "Kedua, Kategori tertentu. Misalnya pilih Gamis.",
       "sorot": "Kategori tertentu",
       "narasiDari": "[friendly] Kedua, Kategori tertentu. Misalnya pilih Gamis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/098.mp3"
     },
     {
-      "mulai": 437.73,
-      "selesai": 441.07,
+      "mulai": 385.011,
+      "selesai": 387.731,
       "teks": "Semua produk di kategori itu langsung masuk.",
       "narasiDari": "[friendly] Semua produk di kategori itu langsung masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/099.mp3"
     },
     {
-      "mulai": 441.37,
-      "selesai": 445.92,
+      "mulai": 388.031,
+      "selesai": 392.361,
       "teks": "Ketiga, Merek tertentu. Caranya sama, tinggal pilih mereknya.",
       "sorot": "Merek tertentu",
       "narasiDari": "[friendly] Ketiga, Merek tertentu. Caranya sama, tinggal pilih mereknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/100.mp3"
     },
     {
-      "mulai": 446.22,
-      "selesai": 449.57,
+      "mulai": 392.661,
+      "selesai": 395.441,
       "teks": "Kategori dan mereknya boleh lebih dari satu.",
       "narasiDari": "[friendly] Kategori dan mereknya boleh lebih dari satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/101.mp3"
     },
     {
-      "mulai": 449.87,
-      "selesai": 454.84,
+      "mulai": 395.741,
+      "selesai": 400.461,
       "teks": "Enaknya, barang baru di kategori atau merek itu ikut masuk sendiri.",
       "narasiDari": "[warmly] Enaknya, barang baru di kategori atau merek itu ikut masuk sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/102.mp3"
     },
     {
-      "mulai": 455.14,
-      "selesai": 459.26,
+      "mulai": 400.761,
+      "selesai": 403.941,
       "teks": "Untuk Koleksi Lebaran, kita kembali ke Produk tertentu.",
       "sorot": "Produk tertentu",
       "narasiDari": "[friendly] Untuk Koleksi Lebaran, kita kembali ke Produk tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/103.mp3"
     },
     {
-      "mulai": 459.91,
-      "selesai": 464.39,
+      "mulai": 404.391,
+      "selesai": 408.351,
       "teks": "Lanjut ke Penempatan di Beranda. Mulai dari Tampil di kolom.",
       "sorot": "Tampil di kolom",
       "narasiDari": "[friendly] Lanjut ke Penempatan di Beranda. Mulai dari Tampil di kolom. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/104.mp3"
     },
     {
-      "mulai": 464.69,
-      "selesai": 469.09,
+      "mulai": 408.651,
+      "selesai": 412.521,
       "teks": "Keduanya, barisnya muncul di kolom Pre-Order dan Ready Stock.",
       "sorot": "Keduanya",
       "narasiDari": "[friendly] Keduanya, barisnya muncul di kolom pri-order dan redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/105.mp3"
     },
     {
-      "mulai": 469.39,
-      "selesai": 473.94,
+      "mulai": 412.821,
+      "selesai": 416.981,
       "teks": "Pre-Order, isinya hanya barang PO, di kolom Pre-Order saja.",
       "sorot": "Pre-Order",
       "narasiDari": "[friendly] Pri-order, isinya hanya barang p.o., di kolom pri-order saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/106.mp3"
     },
     {
-      "mulai": 474.24,
-      "selesai": 478.85,
+      "mulai": 417.281,
+      "selesai": 421.361,
       "teks": "Ready Stock, isinya hanya barang ready, di kolom Ready Stock saja.",
       "sorot": "Ready Stock",
       "narasiDari": "[friendly] Redi stok, isinya hanya barang redi, di kolom redi stok saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/107.mp3"
     },
     {
-      "mulai": 479.15,
-      "selesai": 482.99,
+      "mulai": 421.661,
+      "selesai": 425.131,
       "teks": "Barang kita tadi ready semua, jadi pilih Ready Stock.",
       "sorot": "Ready Stock",
       "narasiDari": "[friendly] Barang kita tadi redi semua, jadi pilih redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/108.mp3"
     },
     {
-      "mulai": 483.64,
-      "selesai": 486.43,
+      "mulai": 425.581,
+      "selesai": 427.871,
       "teks": "Urutan produk juga ada tiga pilihan.",
       "sorot": "Urutan produk",
       "narasiDari": "[friendly] Urutan produk juga ada tiga pilihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/109.mp3"
     },
     {
-      "mulai": 486.73,
-      "selesai": 491.42,
+      "mulai": 428.171,
+      "selesai": 432.051,
       "teks": "Urutan pilihan saya, sesuai urutan Anda memilih produknya tadi.",
       "sorot": "Urutan pilihan saya",
       "narasiDari": "[friendly] Urutan pilihan saya, sesuai urutan Anda memilih produknya tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/110.mp3"
     },
     {
-      "mulai": 491.72,
-      "selesai": 496.12,
+      "mulai": 432.351,
+      "selesai": 436.351,
       "teks": "Mau diubah? Hapus produknya, lalu pilih lagi sesuai urutan.",
       "narasiDari": "[friendly] Mau diubah? Hapus produknya, lalu pilih lagi sesuai urutan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/111.mp3"
     },
     {
-      "mulai": 496.42,
-      "selesai": 499.56,
+      "mulai": 436.651,
+      "selesai": 439.281,
       "teks": "Pilihan ini khusus untuk Produk tertentu.",
       "sorot": "Produk tertentu",
       "narasiDari": "[friendly] Pilihan ini khusus untuk Produk tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/112.mp3"
     },
     {
-      "mulai": 499.86,
-      "selesai": 503.77,
+      "mulai": 439.581,
+      "selesai": 443.101,
       "teks": "Terbaru, barang yang baru ditambahkan tampil duluan.",
       "sorot": "Terbaru",
       "narasiDari": "[friendly] Terbaru, barang yang baru ditambahkan tampil duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/113.mp3"
     },
     {
-      "mulai": 504.07,
-      "selesai": 508.4,
+      "mulai": 443.401,
+      "selesai": 447.191,
       "teks": "PO segera ditutup, PO yang hampir tutup tampil duluan.",
       "sorot": "PO segera ditutup",
       "narasiDari": "[friendly] p.o. segera ditutup, p.o. yang hampir tutup tampil duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/114.mp3"
     },
     {
-      "mulai": 508.7,
-      "selesai": 513.11,
+      "mulai": 447.491,
+      "selesai": 451.231,
       "teks": "Jumlah produk di beranda bisa diisi 1 sampai 50.",
       "sorot": "Jumlah produk di beranda",
       "narasiDari": "[friendly] Jumlah produk di beranda bisa diisi satu sampai lima puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/115.mp3"
     },
     {
-      "mulai": 513.41,
-      "selesai": 517.88,
+      "mulai": 451.531,
+      "selesai": 455.501,
       "teks": "10 saja sudah cukup. Sisanya tetap ada di halaman rail.",
       "narasiDari": "[friendly] Sepuluh saja sudah cukup. Sisanya tetap ada di halaman rail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/116.mp3"
     },
     {
-      "mulai": 518.53,
-      "selesai": 522.02,
+      "mulai": 455.951,
+      "selesai": 459.211,
       "teks": "Sebelum disimpan, cek dulu Pratinjau Isi Rail.",
       "sorot": "Pratinjau Isi Rail",
       "narasiDari": "[friendly] Sebelum disimpan, cek dulu Pratinjau Isi Rail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/117.mp3"
     },
     {
-      "mulai": 522.32,
-      "selesai": 525.88,
+      "mulai": 459.511,
+      "selesai": 462.341,
       "teks": "Di sini terlihat contoh barang yang akan masuk.",
       "narasiDari": "[friendly] Di sini terlihat contoh barang yang akan masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/118.mp3"
     },
     {
-      "mulai": 526.18,
-      "selesai": 530.66,
+      "mulai": 462.641,
+      "selesai": 466.381,
       "teks": "PO yang sudah ditutup dan produk nonaktif tidak akan ikut.",
       "narasiDari": "[warmly] p.o. yang sudah ditutup dan produk nonaktif tidak akan ikut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/119.mp3"
     },
     {
-      "mulai": 530.96,
-      "selesai": 535.43,
+      "mulai": 466.681,
+      "selesai": 470.281,
       "teks": "Kalau isinya kosong, barisnya tidak muncul di halaman depan.",
       "narasiDari": "[friendly] Kalau isinya kosong, barisnya tidak muncul di halaman depan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/120.mp3"
     },
     {
-      "mulai": 535.73,
-      "selesai": 540.14,
+      "mulai": 470.581,
+      "selesai": 474.721,
       "teks": "Pastikan Rail aktif sudah dicentang, lalu klik Simpan Rail.",
       "sorot": "Simpan Rail",
       "narasiDari": "[friendly] Pastikan Rail aktif sudah dicentang, lalu klik Simpan Rail. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/121.mp3"
     },
     {
-      "mulai": 540.44,
-      "selesai": 545.13,
+      "mulai": 475.021,
+      "selesai": 478.831,
       "teks": "Koleksi Lebaran sudah masuk daftar, labelnya Tampil di beranda.",
       "sorot": "Tampil di beranda",
       "narasiDari": "[friendly] Koleksi Lebaran sudah masuk daftar, labelnya Tampil di beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/122.mp3"
     },
     {
-      "mulai": 545.78,
-      "selesai": 549.2,
+      "mulai": 479.281,
+      "selesai": 482.321,
       "teks": "Tunggu beberapa menit, lalu kita cek di toko.",
       "narasiDari": "[cheerfully] Tunggu beberapa menit, lalu kita cek di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/123.mp3"
     },
     {
-      "mulai": 549.5,
-      "selesai": 553.13,
+      "mulai": 482.621,
+      "selesai": 485.671,
       "teks": "Ini dia, Koleksi Lebaran ada di kolom Ready Stock.",
       "sorot": "Ready Stock",
       "narasiDari": "[friendly] Ini dia, Koleksi Lebaran ada di kolom redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/124.mp3"
     },
     {
-      "mulai": 553.43,
-      "selesai": 558.04,
+      "mulai": 485.971,
+      "selesai": 489.771,
       "teks": "Pelanggan bisa menggesernya ke samping, atau klik Lihat Semua.",
       "sorot": "Lihat Semua",
       "narasiDari": "[friendly] Pelanggan bisa menggesernya ke samping, atau klik Lihat Semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/125.mp3"
     },
     {
-      "mulai": 558.34,
-      "selesai": 562.39,
+      "mulai": 490.071,
+      "selesai": 493.631,
       "teks": "Ini halaman rail tadi, isinya lengkap semua produknya.",
       "narasiDari": "[friendly] Ini halaman rail tadi, isinya lengkap semua produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/126.mp3"
     },
     {
-      "mulai": 562.69,
-      "selesai": 567.17,
+      "mulai": 493.931,
+      "selesai": 497.641,
       "teks": "Dari halaman admin, Anda bisa membukanya lewat tombol Lihat.",
       "sorot": "Lihat",
       "narasiDari": "[friendly] Dari halaman admin, Anda bisa membukanya lewat tombol Lihat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/127.mp3"
     },
     {
-      "mulai": 567.47,
-      "selesai": 571.31,
+      "mulai": 497.941,
+      "selesai": 501.321,
       "teks": "Salin linknya, lalu bagikan ke grup WA pelanggan.",
       "narasiDari": "[friendly] Salin linknya, lalu bagikan ke grup w.a. pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/128.mp3"
     },
     {
-      "mulai": 571.96,
-      "selesai": 575.45,
+      "mulai": 501.771,
+      "selesai": 504.811,
       "teks": "Rail baru selalu masuk di urutan paling bawah.",
       "narasiDari": "[friendly] Rail baru selalu masuk di urutan paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/129.mp3"
     },
     {
-      "mulai": 575.75,
-      "selesai": 579.8,
+      "mulai": 505.111,
+      "selesai": 508.411,
       "teks": "Supaya cepat terlihat, naikkan lewat Tampilan Website.",
       "sorot": "Tampilan Website",
       "narasiDari": "[friendly] Supaya cepat terlihat, naikkan lewat Tampilan Website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/130.mp3"
     },
     {
-      "mulai": 580.1,
-      "selesai": 584.16,
+      "mulai": 508.711,
+      "selesai": 512.422,
       "teks": "Di Susunan Beranda, sekarang ada Rail: Koleksi Lebaran.",
       "sorot": "Susunan Beranda",
       "narasiDari": "[friendly] Di Susunan Beranda, sekarang ada Rail Koleksi Lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/131.mp3"
     },
     {
-      "mulai": 584.46,
-      "selesai": 588.16,
+      "mulai": 512.722,
+      "selesai": 515.952,
       "teks": "Klik panah atasnya sampai ada di atas Rail Promo.",
       "sorot": "Rail Promo",
       "narasiDari": "[friendly] Klik panah atasnya sampai ada di atas Rail Promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/132.mp3"
     },
     {
-      "mulai": 588.46,
-      "selesai": 593.28,
+      "mulai": 516.252,
+      "selesai": 520.482,
       "teks": "Lalu klik Simpan Susunan. Sekarang barisnya terlihat paling dulu.",
       "sorot": "Simpan Susunan",
       "narasiDari": "[friendly] Lalu klik Simpan Susunan. Sekarang barisnya terlihat paling dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/133.mp3"
     },
     {
-      "mulai": 593.93,
-      "selesai": 596.93,
+      "mulai": 520.932,
+      "selesai": 523.442,
       "teks": "Banner dan rail juga bisa disambungkan.",
       "narasiDari": "[friendly] Banner dan rail juga bisa disambungkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/134.mp3"
     },
     {
-      "mulai": 597.23,
-      "selesai": 601.92,
+      "mulai": 523.742,
+      "selesai": 528.182,
       "teks": "Klik tombol rantai di banner Lebaran, lalu pilih URL Manual.",
       "sorot": "URL Manual",
       "narasiDari": "[friendly] Klik tombol rantai di banner Lebaran, lalu pilih u.r.l. Manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/135.mp3"
     },
     {
-      "mulai": 602.22,
-      "selesai": 608.31,
+      "mulai": 528.482,
+      "selesai": 534.482,
       "teks": "Ketik alamat railnya: /rail/koleksi-lebaran",
       "narasiDari": "[friendly] Ketik alamat railnya: garis miring, rail, garis miring, lalu koleksi strip lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/136.mp3"
     },
     {
-      "mulai": 608.61,
-      "selesai": 611.68,
+      "mulai": 534.782,
+      "selesai": 537.732,
       "teks": "Klik Pakai Link Ini, lalu Simpan Banner.",
       "sorot": "Pakai Link Ini",
       "narasiDari": "[friendly] Klik Pakai Link Ini, lalu Simpan Banner. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/137.mp3"
     },
     {
-      "mulai": 611.98,
-      "selesai": 617.37,
+      "mulai": 538.032,
+      "selesai": 542.182,
       "teks": "Jadi kalau bannernya diklik, pelanggan langsung melihat semua koleksinya.",
       "narasiDari": "[friendly] Jadi kalau bannernya diklik, pelanggan langsung melihat semua koleksinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/138.mp3"
     },
     {
-      "mulai": 617.67,
-      "selesai": 622.15,
+      "mulai": 542.482,
+      "selesai": 546.402,
       "teks": "Banner dan rail tampil di toko Anda, tidak di katalog mitra.",
       "narasiDari": "[warmly] Banner dan rail tampil di toko Anda, tidak di katalog mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/139.mp3"
     },
     {
-      "mulai": 622.8,
-      "selesai": 626.71,
+      "mulai": 546.852,
+      "selesai": 550.302,
       "teks": "Lebaran sudah lewat? Ada tiga pilihan untuk railnya.",
       "narasiDari": "[cheerfully] Lebaran sudah lewat? Ada tiga pilihan untuk railnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/140.mp3"
     },
     {
-      "mulai": 627.01,
-      "selesai": 631.62,
+      "mulai": 550.602,
+      "selesai": 554.862,
       "teks": "Pertama, hilangkan centangnya di Susunan Beranda, lalu simpan.",
       "sorot": "Susunan Beranda",
       "narasiDari": "[friendly] Pertama, hilangkan centangnya di Susunan Beranda, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/141.mp3"
     },
     {
-      "mulai": 631.92,
-      "selesai": 636.89,
+      "mulai": 555.162,
+      "selesai": 559.232,
       "teks": "Barisnya hilang dari halaman depan, tapi linknya masih bisa dibuka.",
       "narasiDari": "[friendly] Barisnya hilang dari halaman depan, tapi linknya masih bisa dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/142.mp3"
     },
     {
-      "mulai": 637.19,
-      "selesai": 641.32,
+      "mulai": 559.532,
+      "selesai": 563.372,
       "teks": "Di daftar rail, labelnya jadi Disembunyikan di beranda.",
       "sorot": "Disembunyikan di beranda",
       "narasiDari": "[friendly] Di daftar rail, labelnya jadi Disembunyikan di beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/143.mp3"
     },
     {
-      "mulai": 641.62,
-      "selesai": 646.02,
+      "mulai": 563.672,
+      "selesai": 568.042,
       "teks": "Kedua, klik Matikan di daftar rail. Labelnya jadi Nonaktif.",
       "sorot": "Matikan",
       "narasiDari": "[friendly] Kedua, klik Matikan di daftar rail. Labelnya jadi Nonaktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/144.mp3"
     },
     {
-      "mulai": 646.32,
-      "selesai": 650.58,
+      "mulai": 568.342,
+      "selesai": 571.962,
       "teks": "Barisnya hilang, dan linknya juga tidak bisa dibuka lagi.",
       "narasiDari": "[friendly] Barisnya hilang, dan linknya juga tidak bisa dibuka lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/145.mp3"
     },
     {
-      "mulai": 650.88,
-      "selesai": 655.15,
+      "mulai": 572.262,
+      "selesai": 576.322,
       "teks": "Tahun depan, klik Nyalakan, lalu ganti isinya lewat Edit.",
       "sorot": "Nyalakan",
       "narasiDari": "[friendly] Tahun depan, klik Nyalakan, lalu ganti isinya lewat Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/146.mp3"
     },
     {
-      "mulai": 655.45,
-      "selesai": 659.57,
+      "mulai": 576.622,
+      "selesai": 580.562,
       "teks": "Ketiga, Hapus, kalau railnya memang tidak dipakai lagi.",
       "sorot": "Hapus",
       "narasiDari": "[friendly] Ketiga, Hapus, kalau railnya memang tidak dipakai lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/147.mp3"
     },
     {
-      "mulai": 659.87,
-      "selesai": 663.64,
+      "mulai": 580.862,
+      "selesai": 584.332,
       "teks": "Yang terhapus cuma barisnya. Produknya tetap aman.",
       "narasiDari": "[friendly] Yang terhapus cuma barisnya. Produknya tetap aman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/148.mp3"
     },
     {
-      "mulai": 664.29,
-      "selesai": 666.23,
+      "mulai": 584.782,
+      "selesai": 586.182,
       "teks": "Kita ulang sebentar, ya.",
       "narasiDari": "[cheerfully] Kita ulang sebentar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/149.mp3"
     },
     {
-      "mulai": 666.53,
-      "selesai": 671.15,
+      "mulai": 586.482,
+      "selesai": 590.402,
       "teks": "Ganti warna dan pasang banner, supaya toko punya ciri sendiri.",
       "narasiDari": "[friendly] Ganti warna dan pasang banner, supaya toko punya ciri sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/150.mp3"
     },
     {
-      "mulai": 671.45,
-      "selesai": 674.52,
+      "mulai": 590.702,
+      "selesai": 593.002,
       "teks": "Taruh baris yang paling penting di atas.",
       "narasiDari": "[friendly] Taruh baris yang paling penting di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/151.mp3"
     },
     {
-      "mulai": 674.82,
-      "selesai": 678.52,
+      "mulai": 593.302,
+      "selesai": 596.292,
       "teks": "Pakai rail untuk barang yang sedang Anda jagokan.",
       "narasiDari": "[friendly] Pakai rail untuk barang yang sedang Anda jagokan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/152.mp3"
     },
     {
-      "mulai": 678.82,
-      "selesai": 683.29,
+      "mulai": 596.592,
+      "selesai": 600.662,
       "teks": "Sesudah disimpan, buka toko dari HP Anda dan cek hasilnya.",
       "narasiDari": "[friendly] Sesudah disimpan, buka toko dari hapé Anda dan cek hasilnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/153.mp3"
     },
     {
-      "mulai": 683.59,
-      "selesai": 685.19,
+      "mulai": 600.962,
+      "selesai": 602.212,
       "teks": "Selamat bekerja!",
       "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/154.mp3"
