@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A25-tampilan-website-dan-rail",
   "potong": {
     "mulai": 0,
-    "selesai": 603.01
+    "selesai": 603.4
   },
   "langkah": [
     {
@@ -1227,42 +1227,42 @@
     },
     {
       "mulai": 584.782,
-      "selesai": 586.182,
+      "selesai": 586.302,
       "teks": "Kita ulang sebentar, ya.",
       "narasiDari": "[cheerfully] Kita ulang sebentar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/149.mp3"
     },
     {
-      "mulai": 586.482,
-      "selesai": 590.402,
+      "mulai": 586.602,
+      "selesai": 590.522,
       "teks": "Ganti warna dan pasang banner, supaya toko punya ciri sendiri.",
       "narasiDari": "[friendly] Ganti warna dan pasang banner, supaya toko punya ciri sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/150.mp3"
     },
     {
-      "mulai": 590.702,
-      "selesai": 593.002,
+      "mulai": 590.822,
+      "selesai": 593.122,
       "teks": "Taruh baris yang paling penting di atas.",
       "narasiDari": "[friendly] Taruh baris yang paling penting di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/151.mp3"
     },
     {
-      "mulai": 593.302,
-      "selesai": 596.292,
+      "mulai": 593.422,
+      "selesai": 596.412,
       "teks": "Pakai rail untuk barang yang sedang Anda jagokan.",
       "narasiDari": "[friendly] Pakai rail untuk barang yang sedang Anda jagokan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/152.mp3"
     },
     {
-      "mulai": 596.592,
-      "selesai": 600.662,
+      "mulai": 596.712,
+      "selesai": 600.782,
       "teks": "Sesudah disimpan, buka toko dari HP Anda dan cek hasilnya.",
       "narasiDari": "[friendly] Sesudah disimpan, buka toko dari hapé Anda dan cek hasilnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/153.mp3"
     },
     {
-      "mulai": 600.962,
-      "selesai": 602.212,
+      "mulai": 601.082,
+      "selesai": 602.602,
       "teks": "Selamat bekerja!",
       "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A25-tampilan-website-dan-rail/154.mp3"
