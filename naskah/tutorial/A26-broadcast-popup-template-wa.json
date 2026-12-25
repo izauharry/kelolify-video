@@ -1,0 +1,1399 @@
+{
+  "id": "A26-broadcast-popup-template-wa",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan.",
+  "label": "Tutorial admin · Episode 26",
+  "judul": "Kirim kabar ke pelanggan sekaligus",
+  "sorotJudul": "sekaligus",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A26-broadcast-popup-template-wa",
+  "potong": {
+    "mulai": 0,
+    "selesai": 653.64
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Tiga cara menyapa pelanggan",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Broadcast: pilih penerima",
+      "mulai": 31.37
+    },
+    {
+      "nomor": 3,
+      "judul": "Tulis Judul dan Isi",
+      "mulai": 82.79
+    },
+    {
+      "nomor": 4,
+      "judul": "Link tujuan dan Tandai Penting",
+      "mulai": 103.07
+    },
+    {
+      "nomor": 5,
+      "judul": "Kirim broadcast",
+      "mulai": 145.921
+    },
+    {
+      "nomor": 6,
+      "judul": "Jadwalkan broadcast",
+      "mulai": 180.432
+    },
+    {
+      "nomor": 7,
+      "judul": "Riwayat Broadcast",
+      "mulai": 211.152
+    },
+    {
+      "nomor": 8,
+      "judul": "Popup Toko: nama dan gambar",
+      "mulai": 247.702
+    },
+    {
+      "nomor": 9,
+      "judul": "Isi popup: teks",
+      "mulai": 287.253
+    },
+    {
+      "nomor": 10,
+      "judul": "Hitung Mundur dan tombol",
+      "mulai": 308.263
+    },
+    {
+      "nomor": 11,
+      "judul": "Kondisi Muncul",
+      "mulai": 359.413
+    },
+    {
+      "nomor": 12,
+      "judul": "Muncul di Halaman",
+      "mulai": 385.953
+    },
+    {
+      "nomor": 13,
+      "judul": "Frekuensi dan Periode Tampil",
+      "mulai": 409.443
+    },
+    {
+      "nomor": 14,
+      "judul": "Pratinjau dan Simpan Popup",
+      "mulai": 449.734
+    },
+    {
+      "nomor": 15,
+      "judul": "Atur daftar popup",
+      "mulai": 473.874
+    },
+    {
+      "nomor": 16,
+      "judul": "Mengenal Template WhatsApp",
+      "mulai": 509.894
+    },
+    {
+      "nomor": 17,
+      "judul": "Ubah isi pesan",
+      "mulai": 553.094
+    },
+    {
+      "nomor": 18,
+      "judul": "Jaga tulisan kurung siku",
+      "mulai": 580.894
+    },
+    {
+      "nomor": 19,
+      "judul": "Pakai yang mana?",
+      "mulai": 623.765
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.29,
+      "teks": "Halo! Mau kasih kabar ke pelanggan, tapi capek chat satu-satu?",
+      "narasiDari": "[cheerfully] Halo! Mau kasih kabar ke pelanggan, tapi capek chat satu-satu? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/001.mp3"
+    },
+    {
+      "mulai": 5.59,
+      "selesai": 9.99,
+      "teks": "Di Kelolify ada tiga cara, dan hari ini kita coba semuanya.",
+      "narasiDari": "[cheerfully] Di Kelolifai ada tiga cara, dan hari ini kita coba semuanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/002.mp3"
+    },
+    {
+      "mulai": 10.29,
+      "selesai": 14.57,
+      "teks": "Pertama, Broadcast: kabar yang masuk ke notifikasi pelanggan.",
+      "narasiDari": "[friendly] Pertama, Broadcast: kabar yang masuk ke notifikasi pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/003.mp3"
+    },
+    {
+      "mulai": 14.87,
+      "selesai": 19.4,
+      "teks": "Kedua, Popup Toko: pengumuman yang muncul saat toko Anda dibuka.",
+      "narasiDari": "[friendly] Kedua, pop-ap Toko: pengumuman yang muncul saat toko Anda dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/004.mp3"
+    },
+    {
+      "mulai": 19.7,
+      "selesai": 23.98,
+      "teks": "Ketiga, Template WhatsApp: isi pesan di tombol-tombol WA.",
+      "narasiDari": "[friendly] Ketiga, Template WhatsApp: isi pesan di tombol-tombol w.a. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/005.mp3"
+    },
+    {
+      "mulai": 24.28,
+      "selesai": 27.99,
+      "teks": "Contohnya, PO Gamis Nayra sebentar lagi tutup.",
+      "narasiDari": "[warmly] Contohnya, p.o. Gamis Nayra sebentar lagi tutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/006.mp3"
+    },
+    {
+      "mulai": 28.29,
+      "selesai": 31.27,
+      "teks": "Yuk, kita kabari pelanggan supaya tidak ketinggalan.",
+      "narasiDari": "[friendly] Yuk, kita kabari pelanggan supaya tidak ketinggalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/007.mp3"
+    },
+    {
+      "mulai": 31.72,
+      "selesai": 33.73,
+      "teks": "Klik Akun di kanan bawah layar.",
+      "sorot": "Akun",
+      "narasiDari": "[cheerfully] Klik Akun di kanan bawah layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/008.mp3"
+    },
+    {
+      "mulai": 34.03,
+      "selesai": 37.95,
+      "teks": "Geser ke kelompok Komunikasi, lalu klik Broadcast & Popup.",
+      "sorot": "Broadcast & Popup",
+      "narasiDari": "[friendly] Geser ke kelompok Komunikasi, lalu klik Broadcast dan pop-ap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/009.mp3"
+    },
+    {
+      "mulai": 38.25,
+      "selesai": 41.85,
+      "teks": "Di atas ada dua tab, Broadcast dan Popup Toko.",
+      "narasiDari": "[friendly] Di atas ada dua tab, Broadcast dan pop-ap Toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/010.mp3"
+    },
+    {
+      "mulai": 42.15,
+      "selesai": 43.9,
+      "teks": "Kita mulai dari Broadcast.",
+      "narasiDari": "[friendly] Kita mulai dari Broadcast. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/011.mp3"
+    },
+    {
+      "mulai": 44.2,
+      "selesai": 46.61,
+      "teks": "Broadcast ini bukan pesan WhatsApp, ya.",
+      "narasiDari": "[friendly] Broadcast ini bukan pesan WhatsApp, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/012.mp3"
+    },
+    {
+      "mulai": 46.91,
+      "selesai": 50.25,
+      "teks": "Kabarnya masuk ke lonceng notifikasi di website toko Anda.",
+      "narasiDari": "[friendly] Kabarnya masuk ke lonceng notifikasi di website toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/013.mp3"
+    },
+    {
+      "mulai": 50.55,
+      "selesai": 53.67,
+      "teks": "Pertama, tentukan dulu siapa penerimanya.",
+      "narasiDari": "[friendly] Pertama, tentukan dulu siapa penerimanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/014.mp3"
+    },
+    {
+      "mulai": 53.97,
+      "selesai": 57.88,
+      "teks": "Semua pengguna: dikirim ke semua pelanggan yang akunnya aktif.",
+      "sorot": "Semua pengguna",
+      "narasiDari": "[warmly] Semua pengguna: dikirim ke semua pelanggan yang akunnya aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/015.mp3"
+    },
+    {
+      "mulai": 58.18,
+      "selesai": 61.22,
+      "teks": "Pilihan di sebelahnya untuk mengirim ke satu grup saja.",
+      "narasiDari": "[friendly] Pilihan di sebelahnya untuk mengirim ke satu grup saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/016.mp3"
+    },
+    {
+      "mulai": 61.52,
+      "selesai": 65.26,
+      "teks": "Pilihan Per admin handler untuk pelanggan yang dipegang satu admin.",
+      "sorot": "Per admin handler",
+      "narasiDari": "[friendly] Pilihan Per admin handler untuk pelanggan yang dipegang satu admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/017.mp3"
+    },
+    {
+      "mulai": 65.56,
+      "selesai": 69.06,
+      "teks": "Orang tertentu: Anda cari dan centang sendiri namanya.",
+      "sorot": "Orang tertentu",
+      "narasiDari": "[friendly] Orang tertentu: Anda cari dan centang sendiri namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/018.mp3"
+    },
+    {
+      "mulai": 69.36,
+      "selesai": 73.21,
+      "teks": "Kabar ini khusus Agen, jadi klik pilihan yang per grup.",
+      "narasiDari": "[friendly] Kabar ini khusus Agen, jadi klik pilihan yang per grup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/019.mp3"
+    },
+    {
+      "mulai": 73.51,
+      "selesai": 75.59,
+      "teks": "Lalu pilih Agen di daftarnya.",
+      "narasiDari": "[friendly] Lalu pilih Agen di daftarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/020.mp3"
+    },
+    {
+      "mulai": 75.89,
+      "selesai": 79.62,
+      "teks": "Penerima valid di bawah menunjukkan berapa orang yang akan dapat.",
+      "sorot": "Penerima valid",
+      "narasiDari": "[friendly] Penerima valid di bawah menunjukkan berapa orang yang akan dapat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/021.mp3"
+    },
+    {
+      "mulai": 79.92,
+      "selesai": 82.69,
+      "teks": "Pelanggan yang belum punya akun tidak ikut dihitung.",
+      "narasiDari": "[friendly] Pelanggan yang belum punya akun tidak ikut dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/022.mp3"
+    },
+    {
+      "mulai": 83.14,
+      "selesai": 85.14,
+      "teks": "Sekarang kita tulis kabarnya.",
+      "narasiDari": "[cheerfully] Sekarang kita tulis kabarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/023.mp3"
+    },
+    {
+      "mulai": 85.44,
+      "selesai": 88.75,
+      "teks": "Isi Judul: PO Gamis Nayra tutup besok.",
+      "sorot": "Judul",
+      "narasiDari": "[warmly] Isi Judul: p.o. Gamis Nayra tutup besok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/024.mp3"
+    },
+    {
+      "mulai": 89.05,
+      "selesai": 91.96,
+      "teks": "Judul yang pendek lebih enak dibaca di HP.",
+      "narasiDari": "[friendly] Judul yang pendek lebih enak dibaca di hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/025.mp3"
+    },
+    {
+      "mulai": 92.26,
+      "selesai": 94.71,
+      "teks": "Di kolom Isi, tulis kabar lengkapnya.",
+      "sorot": "Isi",
+      "narasiDari": "[friendly] Di kolom Isi, tulis kabar lengkapnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/026.mp3"
+    },
+    {
+      "mulai": 95.01,
+      "selesai": 98.22,
+      "teks": "Misalnya, \"Yang mau ikut, pesan hari ini ya, Kak.\"",
+      "narasiDari": "[friendly] Misalnya, \"Yang mau ikut, pesan hari ini ya, Kak.\" {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/027.mp3"
+    },
+    {
+      "mulai": 98.52,
+      "selesai": 102.97,
+      "teks": "Isinya paling panjang 500 huruf, jadi langsung ke intinya saja.",
+      "narasiDari": "[friendly] Isinya paling panjang lima ratus huruf, jadi langsung ke intinya saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/028.mp3"
+    },
+    {
+      "mulai": 103.42,
+      "selesai": 107.3,
+      "teks": "Supaya pelanggan langsung sampai ke produknya, isi Link tujuan.",
+      "sorot": "Link tujuan",
+      "narasiDari": "[cheerfully] Supaya pelanggan langsung sampai ke produknya, isi Link tujuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/029.mp3"
+    },
+    {
+      "mulai": 107.6,
+      "selesai": 111.46,
+      "teks": "Buka dulu produknya di website toko, lalu salin alamatnya.",
+      "narasiDari": "[friendly] Buka dulu produknya di website toko, lalu salin alamatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/030.mp3"
+    },
+    {
+      "mulai": 111.76,
+      "selesai": 115.95,
+      "teks": "Yang dipakai hanya bagian setelah nama website, mulai dari garis miring.",
+      "narasiDari": "[friendly] Yang dipakai hanya bagian setelah nama website, mulai dari garis miring. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/031.mp3"
+    },
+    {
+      "mulai": 116.25,
+      "selesai": 121.87,
+      "teks": "Jadi isinya: /product/gamis-nayra.",
+      "narasiDari": "[friendly] Jadi isinya: garis miring product, garis miring gamis, strip, nayra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/032.mp3"
+    },
+    {
+      "mulai": 122.17,
+      "selesai": 127.13,
+      "teks": "Kalau dikosongkan, kabarnya tetap terkirim, hanya tanpa tujuan.",
+      "narasiDari": "[warmly] Kalau dikosongkan, kabarnya tetap terkirim, hanya tanpa tujuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/033.mp3"
+    },
+    {
+      "mulai": 127.43,
+      "selesai": 129.79,
+      "teks": "Di bawahnya ada Tandai Penting.",
+      "sorot": "Tandai Penting",
+      "narasiDari": "[friendly] Di bawahnya ada Tandai Penting. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/034.mp3"
+    },
+    {
+      "mulai": 130.09,
+      "selesai": 133.461,
+      "teks": "Pelanggan bisa mematikan notifikasi pengumuman di akunnya.",
+      "narasiDari": "[friendly] Pelanggan bisa mematikan notifikasi pengumuman di akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/035.mp3"
+    },
+    {
+      "mulai": 133.761,
+      "selesai": 137.501,
+      "teks": "Kalau ini dinyalakan, kabar Anda tetap masuk ke loncengnya.",
+      "narasiDari": "[friendly] Kalau ini dinyalakan, kabar Anda tetap masuk ke loncengnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/036.mp3"
+    },
+    {
+      "mulai": 137.801,
+      "selesai": 142.631,
+      "teks": "Pakai untuk yang memang penting, misalnya toko libur atau rekening berubah.",
+      "narasiDari": "[friendly] Pakai untuk yang memang penting, misalnya toko libur atau rekening berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/037.mp3"
+    },
+    {
+      "mulai": 142.931,
+      "selesai": 145.821,
+      "teks": "Untuk kabar promo, biarkan saja tidak menyala.",
+      "narasiDari": "[friendly] Untuk kabar promo, biarkan saja tidak menyala. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/038.mp3"
+    },
+    {
+      "mulai": 146.271,
+      "selesai": 150.141,
+      "teks": "Sebelum dikirim, baca sekali lagi judul dan isinya.",
+      "narasiDari": "[cheerfully] Sebelum dikirim, baca sekali lagi judul dan isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/039.mp3"
+    },
+    {
+      "mulai": 150.441,
+      "selesai": 153.551,
+      "teks": "Broadcast yang sudah terkirim tidak bisa ditarik lagi.",
+      "narasiDari": "[friendly] Broadcast yang sudah terkirim tidak bisa ditarik lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/040.mp3"
+    },
+    {
+      "mulai": 153.851,
+      "selesai": 157.111,
+      "teks": "Kalau sudah benar, klik tombol Kirim yang paling bawah.",
+      "sorot": "Kirim",
+      "narasiDari": "[friendly] Kalau sudah benar, klik tombol Kirim yang paling bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/041.mp3"
+    },
+    {
+      "mulai": 157.411,
+      "selesai": 160.741,
+      "teks": "Akan muncul kotak konfirmasi, lalu klik OK.",
+      "narasiDari": "[warmly] Akan muncul kotak konfirmasi, lalu klik oke. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/042.mp3"
+    },
+    {
+      "mulai": 161.041,
+      "selesai": 165.041,
+      "teks": "Kalau ada tulisan \"Broadcast terkirim\", kabarnya sudah sampai.",
+      "narasiDari": "[friendly] Kalau ada tulisan \"Broadcast terkirim\", kabarnya sudah sampai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/043.mp3"
+    },
+    {
+      "mulai": 165.341,
+      "selesai": 168.921,
+      "teks": "Sekarang kita lihat dari HP Bu Rina, salah satu Agen.",
+      "narasiDari": "[friendly] Sekarang kita lihat dari hapé Bu Rina, salah satu Agen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/044.mp3"
+    },
+    {
+      "mulai": 169.221,
+      "selesai": 171.481,
+      "teks": "Di loncengnya ada notifikasi baru.",
+      "narasiDari": "[friendly] Di loncengnya ada notifikasi baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/045.mp3"
+    },
+    {
+      "mulai": 171.781,
+      "selesai": 175.851,
+      "teks": "Bu Rina klik kabarnya, dan langsung masuk ke halaman Gamis Nayra.",
+      "narasiDari": "[friendly] Bu Rina klik kabarnya, dan langsung masuk ke halaman Gamis Nayra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/046.mp3"
+    },
+    {
+      "mulai": 176.151,
+      "selesai": 180.332,
+      "teks": "Kalau notifikasi HP-nya aktif, kabarnya juga muncul di layar HP.",
+      "narasiDari": "[friendly] Kalau notifikasi hapé-nya aktif, kabarnya juga muncul di layar hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/047.mp3"
+    },
+    {
+      "mulai": 180.782,
+      "selesai": 183.992,
+      "teks": "Kabarnya mau dikirim besok? Isi kolom Jadwalkan.",
+      "sorot": "Jadwalkan",
+      "narasiDari": "[cheerfully] Kabarnya mau dikirim besok? Isi kolom Jadwalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/048.mp3"
+    },
+    {
+      "mulai": 184.292,
+      "selesai": 188.662,
+      "teks": "Pilih tanggal dan jamnya, nanti tombol Kirim berubah jadi Jadwalkan.",
+      "narasiDari": "[friendly] Pilih tanggal dan jamnya, nanti tombol Kirim berubah jadi Jadwalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/049.mp3"
+    },
+    {
+      "mulai": 188.962,
+      "selesai": 191.762,
+      "teks": "Tapi ada yang perlu Anda tahu soal jamnya.",
+      "narasiDari": "[friendly] Tapi ada yang perlu Anda tahu soal jamnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/050.mp3"
+    },
+    {
+      "mulai": 192.062,
+      "selesai": 197.052,
+      "teks": "Jadwal dicek sekali sehari, sekitar pukul 09.41 WIB.",
+      "narasiDari": "[warmly] Jadwal dicek sekali sehari, sekitar pukul sembilan lewat empat puluh satu pagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/051.mp3"
+    },
+    {
+      "mulai": 197.352,
+      "selesai": 200.912,
+      "teks": "Jadwal juga dicek setiap Anda membuka halaman Broadcast ini.",
+      "sorot": "Broadcast",
+      "narasiDari": "[friendly] Jadwal juga dicek setiap Anda membuka halaman Broadcast ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/052.mp3"
+    },
+    {
+      "mulai": 201.212,
+      "selesai": 203.892,
+      "teks": "Misalnya Anda isi jam 1 siang.",
+      "narasiDari": "[friendly] Misalnya Anda isi jam satu siang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/053.mp3"
+    },
+    {
+      "mulai": 204.192,
+      "selesai": 206.852,
+      "teks": "Kabarnya bisa baru terkirim besok paginya.",
+      "narasiDari": "[friendly] Kabarnya bisa baru terkirim besok paginya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/054.mp3"
+    },
+    {
+      "mulai": 207.152,
+      "selesai": 211.052,
+      "teks": "Jadi kalau jamnya harus pas, kirim langsung saja saat itu.",
+      "narasiDari": "[friendly] Jadi kalau jamnya harus pas, kirim langsung saja saat itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/055.mp3"
+    },
+    {
+      "mulai": 211.502,
+      "selesai": 215.032,
+      "teks": "Semua kabar yang pernah dibuat ada di Riwayat Broadcast.",
+      "sorot": "Riwayat Broadcast",
+      "narasiDari": "[cheerfully] Semua kabar yang pernah dibuat ada di Riwayat Broadcast. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/056.mp3"
+    },
+    {
+      "mulai": 215.332,
+      "selesai": 218.372,
+      "teks": "Terkirim: kabarnya sudah masuk ke pelanggan.",
+      "sorot": "Terkirim",
+      "narasiDari": "[friendly] Terkirim: kabarnya sudah masuk ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/057.mp3"
+    },
+    {
+      "mulai": 218.672,
+      "selesai": 221.162,
+      "teks": "Terjadwal: masih menunggu waktunya.",
+      "sorot": "Terjadwal",
+      "narasiDari": "[friendly] Terjadwal: masih menunggu waktunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/058.mp3"
+    },
+    {
+      "mulai": 221.462,
+      "selesai": 225.602,
+      "teks": "Dibatalkan: jadwalnya dibatalkan, jadi tidak dikirim.",
+      "sorot": "Dibatalkan",
+      "narasiDari": "[friendly] Dibatalkan: jadwalnya dibatalkan, jadi tidak dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/059.mp3"
+    },
+    {
+      "mulai": 225.902,
+      "selesai": 229.462,
+      "teks": "Yang masih Terjadwal bisa dihentikan lewat tombol Batalkan.",
+      "sorot": "Batalkan",
+      "narasiDari": "[warmly] Yang masih Terjadwal bisa dihentikan lewat tombol Batalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/060.mp3"
+    },
+    {
+      "mulai": 229.762,
+      "selesai": 233.422,
+      "teks": "Di kabar yang sudah terkirim, terlihat berapa orang yang membacanya.",
+      "narasiDari": "[friendly] Di kabar yang sudah terkirim, terlihat berapa orang yang membacanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/061.mp3"
+    },
+    {
+      "mulai": 233.722,
+      "selesai": 236.972,
+      "teks": "Kalau yang baca sedikit, coba judul yang lebih jelas.",
+      "narasiDari": "[friendly] Kalau yang baca sedikit, coba judul yang lebih jelas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/062.mp3"
+    },
+    {
+      "mulai": 237.272,
+      "selesai": 240.252,
+      "teks": "Mau pakai kabar yang sama lagi? Klik Kirim Ulang.",
+      "sorot": "Kirim Ulang",
+      "narasiDari": "[friendly] Mau pakai kabar yang sama lagi? Klik Kirim Ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/063.mp3"
+    },
+    {
+      "mulai": 240.552,
+      "selesai": 243.662,
+      "teks": "Tenang, kabarnya belum langsung terkirim.",
+      "narasiDari": "[friendly] Tenang, kabarnya belum langsung terkirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/064.mp3"
+    },
+    {
+      "mulai": 243.962,
+      "selesai": 247.602,
+      "teks": "Isinya masuk ke kolom di atas, jadi bisa Anda ubah dulu.",
+      "narasiDari": "[friendly] Isinya masuk ke kolom di atas, jadi bisa Anda ubah dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/065.mp3"
+    },
+    {
+      "mulai": 248.052,
+      "selesai": 251.052,
+      "teks": "Broadcast hanya sampai ke pelanggan yang punya akun.",
+      "narasiDari": "[cheerfully] Broadcast hanya sampai ke pelanggan yang punya akun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/066.mp3"
+    },
+    {
+      "mulai": 251.352,
+      "selesai": 254.532,
+      "teks": "Kalau mau dilihat semua pengunjung toko, pakai popup.",
+      "narasiDari": "[friendly] Kalau mau dilihat semua pengunjung toko, pakai pop-ap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/067.mp3"
+    },
+    {
+      "mulai": 254.832,
+      "selesai": 258.132,
+      "teks": "Klik tab Popup Toko, lalu klik Buat Popup.",
+      "sorot": "Buat Popup",
+      "narasiDari": "[friendly] Klik tab pop-ap Toko, lalu klik Buat pop-ap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/068.mp3"
+    },
+    {
+      "mulai": 258.432,
+      "selesai": 262.422,
+      "teks": "Isi Nama Popup, misalnya PO Gamis Nayra.",
+      "sorot": "Nama Popup",
+      "narasiDari": "[warmly] Isi Nama pop-ap, misalnya p.o. Gamis Nayra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/069.mp3"
+    },
+    {
+      "mulai": 262.722,
+      "selesai": 266.542,
+      "teks": "Nama ini hanya untuk catatan Anda, pelanggan tidak melihatnya.",
+      "narasiDari": "[friendly] Nama ini hanya untuk catatan Anda, pelanggan tidak melihatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/070.mp3"
+    },
+    {
+      "mulai": 266.842,
+      "selesai": 268.752,
+      "teks": "Di bawahnya ada centang Aktif.",
+      "sorot": "Aktif",
+      "narasiDari": "[friendly] Di bawahnya ada centang Aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/071.mp3"
+    },
+    {
+      "mulai": 269.052,
+      "selesai": 272.692,
+      "teks": "Kalau dicentang, popupnya langsung tampil setelah disimpan.",
+      "narasiDari": "[friendly] Kalau dicentang, pop-apnya langsung tampil setelah disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/072.mp3"
+    },
+    {
+      "mulai": 272.992,
+      "selesai": 277.442,
+      "teks": "Berikutnya gambar. Klik Unggah Gambar Popup, lalu pilih fotonya.",
+      "sorot": "Unggah Gambar Popup",
+      "narasiDari": "[friendly] Berikutnya gambar. Klik Unggah Gambar pop-ap, lalu pilih fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/073.mp3"
+    },
+    {
+      "mulai": 277.742,
+      "selesai": 279.833,
+      "teks": "Gambarnya juga bisa diklik pelanggan.",
+      "narasiDari": "[friendly] Gambarnya juga bisa diklik pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/074.mp3"
+    },
+    {
+      "mulai": 280.133,
+      "selesai": 282.663,
+      "teks": "Isi tujuannya di kolom Gambar diklik ke.",
+      "sorot": "Gambar diklik ke",
+      "narasiDari": "[friendly] Isi tujuannya di kolom Gambar diklik ke. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/075.mp3"
+    },
+    {
+      "mulai": 282.963,
+      "selesai": 287.153,
+      "teks": "Gambar ini tidak wajib, popup berisi tulisan saja juga bisa.",
+      "narasiDari": "[friendly] Gambar ini tidak wajib, pop-ap berisi tulisan saja juga bisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/076.mp3"
+    },
+    {
+      "mulai": 287.603,
+      "selesai": 290.883,
+      "teks": "Sekarang kita isi tulisannya. Klik Tambah Teks.",
+      "sorot": "Tambah Teks",
+      "narasiDari": "[cheerfully] Sekarang kita isi tulisannya. Klik Tambah Teks. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/077.mp3"
+    },
+    {
+      "mulai": 291.183,
+      "selesai": 294.273,
+      "teks": "Tulis: PO Gamis Nayra segera tutup.",
+      "narasiDari": "[warmly] Tulis: p.o. Gamis Nayra segera tutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/078.mp3"
+    },
+    {
+      "mulai": 294.573,
+      "selesai": 297.963,
+      "teks": "Ukurannya ada Kecil, Normal, dan Besar.",
+      "narasiDari": "[friendly] Ukurannya ada Kecil, Normal, dan Besar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/079.mp3"
+    },
+    {
+      "mulai": 298.263,
+      "selesai": 302.163,
+      "teks": "Untuk judul seperti ini, pilih Besar lalu centang Tebal.",
+      "sorot": "Tebal",
+      "narasiDari": "[friendly] Untuk judul seperti ini, pilih Besar lalu centang Tebal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/080.mp3"
+    },
+    {
+      "mulai": 302.463,
+      "selesai": 305.463,
+      "teks": "Letaknya bisa Kiri, Tengah, atau Kanan.",
+      "narasiDari": "[friendly] Letaknya bisa Kiri, Tengah, atau Kanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/081.mp3"
+    },
+    {
+      "mulai": 305.763,
+      "selesai": 308.163,
+      "teks": "Warna tulisannya juga bisa Anda ganti.",
+      "narasiDari": "[friendly] Warna tulisannya juga bisa Anda ganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/082.mp3"
+    },
+    {
+      "mulai": 308.613,
+      "selesai": 312.133,
+      "teks": "Supaya pelanggan tahu sisa waktunya, klik Hitung Mundur.",
+      "sorot": "Hitung Mundur",
+      "narasiDari": "[cheerfully] Supaya pelanggan tahu sisa waktunya, klik Hitung Mundur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/083.mp3"
+    },
+    {
+      "mulai": 312.433,
+      "selesai": 315.943,
+      "teks": "Isi Target Waktu dengan tanggal dan jam PO-nya tutup.",
+      "sorot": "Target Waktu",
+      "narasiDari": "[friendly] Isi Target Waktu dengan tanggal dan jam p.o.-nya tutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/084.mp3"
+    },
+    {
+      "mulai": 316.243,
+      "selesai": 319.623,
+      "teks": "Teks di atas diisi: PO tutup dalam.",
+      "sorot": "Teks di atas",
+      "narasiDari": "[friendly] Teks di atas diisi: p.o. tutup dalam. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/085.mp3"
+    },
+    {
+      "mulai": 319.923,
+      "selesai": 323.503,
+      "teks": "Teks saat waktu habis diisi: PO sudah ditutup.",
+      "sorot": "Teks saat waktu habis",
+      "narasiDari": "[friendly] Teks saat waktu habis diisi: p.o. sudah ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/086.mp3"
+    },
+    {
+      "mulai": 323.803,
+      "selesai": 328.303,
+      "teks": "Hitungan ini hanya tampilan, jadi PO-nya tidak ikut tertutup.",
+      "narasiDari": "[warmly] Hitungan ini hanya tampilan, jadi p.o.-nya tidak ikut tertutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/087.mp3"
+    },
+    {
+      "mulai": 328.603,
+      "selesai": 330.803,
+      "teks": "Terakhir, klik Tambah Tombol.",
+      "sorot": "Tambah Tombol",
+      "narasiDari": "[friendly] Terakhir, klik Tambah Tombol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/088.mp3"
+    },
+    {
+      "mulai": 331.103,
+      "selesai": 334.313,
+      "teks": "Isi Tulisan Tombol, misalnya Pesan Sekarang.",
+      "sorot": "Tulisan Tombol",
+      "narasiDari": "[friendly] Isi Tulisan Tombol, misalnya Pesan Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/089.mp3"
+    },
+    {
+      "mulai": 334.613,
+      "selesai": 338.913,
+      "teks": "Untuk Link Tujuan, klik Pilih, jadi alamatnya tidak perlu diketik.",
+      "sorot": "Pilih",
+      "narasiDari": "[friendly] Untuk Link Tujuan, klik Pilih, jadi alamatnya tidak perlu diketik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/090.mp3"
+    },
+    {
+      "mulai": 339.213,
+      "selesai": 343.603,
+      "teks": "Di sini ada pilihan Halaman, Produk, Kategori, dan Merek.",
+      "narasiDari": "[friendly] Di sini ada pilihan Halaman, Produk, Kategori, dan Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/091.mp3"
+    },
+    {
+      "mulai": 343.903,
+      "selesai": 348.233,
+      "teks": "URL Manual untuk link lain, misalnya link grup WhatsApp Anda.",
+      "sorot": "URL Manual",
+      "narasiDari": "[friendly] U-er-el Manual untuk link lain, misalnya link grup WhatsApp Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/092.mp3"
+    },
+    {
+      "mulai": 348.533,
+      "selesai": 352.333,
+      "teks": "Klik Produk, cari Gamis Nayra, lalu klik namanya.",
+      "sorot": "Produk",
+      "narasiDari": "[friendly] Klik Produk, cari Gamis Nayra, lalu klik namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/093.mp3"
+    },
+    {
+      "mulai": 352.633,
+      "selesai": 356.133,
+      "teks": "Urutan isinya bisa dipindah dengan panah atas dan bawah.",
+      "narasiDari": "[friendly] Urutan isinya bisa dipindah dengan panah atas dan bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/094.mp3"
+    },
+    {
+      "mulai": 356.433,
+      "selesai": 359.313,
+      "teks": "Kalau ada yang tidak dipakai, klik tempat sampahnya.",
+      "narasiDari": "[friendly] Kalau ada yang tidak dipakai, klik tempat sampahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/095.mp3"
+    },
+    {
+      "mulai": 359.763,
+      "selesai": 362.873,
+      "teks": "Berikutnya, siapa saja yang akan melihat popup ini?",
+      "narasiDari": "[cheerfully] Berikutnya, siapa saja yang akan melihat pop-ap ini? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/096.mp3"
+    },
+    {
+      "mulai": 363.173,
+      "selesai": 365.313,
+      "teks": "Ada empat pilihan di Kondisi Muncul.",
+      "sorot": "Kondisi Muncul",
+      "narasiDari": "[friendly] Ada empat pilihan di Kondisi Muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/097.mp3"
+    },
+    {
+      "mulai": 365.613,
+      "selesai": 368.993,
+      "teks": "Semua pengunjung: siapa saja yang membuka toko Anda.",
+      "sorot": "Semua pengunjung",
+      "narasiDari": "[friendly] Semua pengunjung: siapa saja yang membuka toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/098.mp3"
+    },
+    {
+      "mulai": 369.293,
+      "selesai": 372.693,
+      "teks": "Belum login: cocok untuk mengajak orang daftar dulu.",
+      "sorot": "Belum login",
+      "narasiDari": "[friendly] Belum login: cocok untuk mengajak orang daftar dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/099.mp3"
+    },
+    {
+      "mulai": 372.993,
+      "selesai": 376.423,
+      "teks": "Sudah login: hanya pelanggan yang sudah masuk ke akunnya.",
+      "sorot": "Sudah login",
+      "narasiDari": "[friendly] Sudah login: hanya pelanggan yang sudah masuk ke akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/100.mp3"
+    },
+    {
+      "mulai": 376.723,
+      "selesai": 381.143,
+      "teks": "Pilihan terakhir untuk grup tertentu saja, misalnya khusus Agen.",
+      "narasiDari": "[friendly] Pilihan terakhir untuk grup tertentu saja, misalnya khusus Agen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/101.mp3"
+    },
+    {
+      "mulai": 381.443,
+      "selesai": 385.853,
+      "teks": "Gamis ini boleh dipesan siapa saja, jadi pilih Semua pengunjung.",
+      "sorot": "Semua pengunjung",
+      "narasiDari": "[friendly] Gamis ini boleh dipesan siapa saja, jadi pilih Semua pengunjung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/102.mp3"
+    },
+    {
+      "mulai": 386.303,
+      "selesai": 389.583,
+      "teks": "Sekarang tentukan popupnya muncul di halaman mana.",
+      "narasiDari": "[cheerfully] Sekarang tentukan pop-apnya muncul di halaman mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/103.mp3"
+    },
+    {
+      "mulai": 389.883,
+      "selesai": 394.223,
+      "teks": "Kalau tidak ada yang dicentang, popup muncul di semua pilihan halaman ini.",
+      "narasiDari": "[friendly] Kalau tidak ada yang dicentang, pop-ap muncul di semua pilihan halaman ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/104.mp3"
+    },
+    {
+      "mulai": 394.523,
+      "selesai": 398.123,
+      "teks": "Pelanggan bisa terganggu kalau popupnya muncul di mana-mana.",
+      "narasiDari": "[warmly] Pelanggan bisa terganggu kalau pop-apnya muncul di mana-mana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/105.mp3"
+    },
+    {
+      "mulai": 398.423,
+      "selesai": 400.503,
+      "teks": "Jadi centang Beranda saja.",
+      "sorot": "Beranda",
+      "narasiDari": "[friendly] Jadi centang Beranda saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/106.mp3"
+    },
+    {
+      "mulai": 400.803,
+      "selesai": 405.033,
+      "teks": "Popup tidak muncul di keranjang, jadi yang sedang order tidak terganggu.",
+      "narasiDari": "[friendly] Pop-ap tidak muncul di keranjang, jadi yang sedang order tidak terganggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/107.mp3"
+    },
+    {
+      "mulai": 405.333,
+      "selesai": 409.343,
+      "teks": "Contoh lain, info ganti rekening cocok ditaruh di Tagihan.",
+      "sorot": "Tagihan",
+      "narasiDari": "[friendly] Contoh lain, info ganti rekening cocok ditaruh di Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/108.mp3"
+    },
+    {
+      "mulai": 409.793,
+      "selesai": 413.663,
+      "teks": "Lalu, seberapa sering popup ini muncul ke orang yang sama?",
+      "narasiDari": "[cheerfully] Lalu, seberapa sering pop-ap ini muncul ke orang yang sama? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/109.mp3"
+    },
+    {
+      "mulai": 413.963,
+      "selesai": 418.723,
+      "teks": "Sekali per sesi: muncul lagi kalau tab tokonya ditutup dan dibuka lagi.",
+      "sorot": "Sekali per sesi",
+      "narasiDari": "[friendly] Sekali per sesi: muncul lagi kalau tab tokonya ditutup dan dibuka lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/110.mp3"
+    },
+    {
+      "mulai": 419.023,
+      "selesai": 421.983,
+      "teks": "Sekali per hari: besok baru muncul lagi.",
+      "sorot": "Sekali per hari",
+      "narasiDari": "[friendly] Sekali per hari: besok baru muncul lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/111.mp3"
+    },
+    {
+      "mulai": 422.283,
+      "selesai": 427.123,
+      "teks": "Setiap membuka halaman: selalu muncul, jadi pakai seperlunya saja.",
+      "sorot": "Setiap membuka halaman",
+      "narasiDari": "[friendly] Setiap membuka halaman: selalu muncul, jadi pakai seperlunya saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/112.mp3"
+    },
+    {
+      "mulai": 427.423,
+      "selesai": 430.383,
+      "teks": "Untuk PO ini, kita pilih Sekali per hari.",
+      "sorot": "Sekali per hari",
+      "narasiDari": "[friendly] Untuk p.o. ini, kita pilih Sekali per hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/113.mp3"
+    },
+    {
+      "mulai": 430.683,
+      "selesai": 434.473,
+      "teks": "Jeda tampil mengatur popupnya muncul setelah berapa detik.",
+      "sorot": "Jeda tampil",
+      "narasiDari": "[warmly] Jeda tampil mengatur pop-apnya muncul setelah berapa detik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/114.mp3"
+    },
+    {
+      "mulai": 434.773,
+      "selesai": 438.263,
+      "teks": "Isi 3, supaya pelanggan sempat melihat tokonya dulu.",
+      "narasiDari": "[friendly] Isi tiga, supaya pelanggan sempat melihat tokonya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/115.mp3"
+    },
+    {
+      "mulai": 438.563,
+      "selesai": 441.833,
+      "teks": "Mulai tampil dan Berakhir untuk mengatur tanggalnya.",
+      "sorot": "Mulai tampil",
+      "narasiDari": "[friendly] Mulai tampil dan Berakhir untuk mengatur tanggalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/116.mp3"
+    },
+    {
+      "mulai": 442.133,
+      "selesai": 445.374,
+      "teks": "Isi Berakhir sama dengan waktu PO tutup.",
+      "sorot": "Berakhir",
+      "narasiDari": "[friendly] Isi Berakhir sama dengan waktu p.o. tutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/117.mp3"
+    },
+    {
+      "mulai": 445.674,
+      "selesai": 449.634,
+      "teks": "Setelah lewat, popupnya berhenti sendiri tanpa Anda matikan.",
+      "narasiDari": "[friendly] Setelah lewat, pop-apnya berhenti sendiri tanpa Anda matikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/118.mp3"
+    },
+    {
+      "mulai": 450.084,
+      "selesai": 452.784,
+      "teks": "Hasilnya bisa dicek dulu di Pratinjau.",
+      "sorot": "Pratinjau",
+      "narasiDari": "[cheerfully] Hasilnya bisa dicek dulu di Pratinjau. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/119.mp3"
+    },
+    {
+      "mulai": 453.084,
+      "selesai": 456.554,
+      "teks": "Pastikan tulisannya terbaca dan tombolnya sudah benar.",
+      "narasiDari": "[friendly] Pastikan tulisannya terbaca dan tombolnya sudah benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/120.mp3"
+    },
+    {
+      "mulai": 456.854,
+      "selesai": 459.564,
+      "teks": "Kalau sudah cocok, klik Simpan Popup.",
+      "sorot": "Simpan Popup",
+      "narasiDari": "[friendly] Kalau sudah cocok, klik Simpan pop-ap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/121.mp3"
+    },
+    {
+      "mulai": 459.864,
+      "selesai": 462.674,
+      "teks": "Sekarang kita buka tokonya sebagai pelanggan.",
+      "narasiDari": "[friendly] Sekarang kita buka tokonya sebagai pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/122.mp3"
+    },
+    {
+      "mulai": 462.974,
+      "selesai": 466.254,
+      "teks": "Tiga detik kemudian, popupnya muncul di Beranda.",
+      "narasiDari": "[warmly] Tiga detik kemudian, pop-apnya muncul di Beranda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/123.mp3"
+    },
+    {
+      "mulai": 466.554,
+      "selesai": 470.424,
+      "teks": "Klik Pesan Sekarang, dan halaman Gamis Nayra langsung muncul.",
+      "narasiDari": "[friendly] Klik Pesan Sekarang, dan halaman Gamis Nayra langsung muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/124.mp3"
+    },
+    {
+      "mulai": 470.724,
+      "selesai": 473.774,
+      "teks": "Yang tidak tertarik tinggal klik tanda silang di pojoknya.",
+      "narasiDari": "[friendly] Yang tidak tertarik tinggal klik tanda silang di pojoknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/125.mp3"
+    },
+    {
+      "mulai": 474.224,
+      "selesai": 477.964,
+      "teks": "Kembali ke Popup Toko, popup tadi sudah ada di daftar.",
+      "sorot": "Popup Toko",
+      "narasiDari": "[cheerfully] Kembali ke pop-ap Toko, pop-ap tadi sudah ada di daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/126.mp3"
+    },
+    {
+      "mulai": 478.264,
+      "selesai": 482.334,
+      "teks": "Dari sini terlihat halaman, penerima, dan jadwal tampilnya.",
+      "narasiDari": "[friendly] Dari sini terlihat halaman, penerima, dan jadwal tampilnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/127.mp3"
+    },
+    {
+      "mulai": 482.634,
+      "selesai": 486.174,
+      "teks": "Kalau ada beberapa popup, yang muncul hanya satu dulu.",
+      "narasiDari": "[friendly] Kalau ada beberapa pop-ap, yang muncul hanya satu dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/128.mp3"
+    },
+    {
+      "mulai": 486.474,
+      "selesai": 489.144,
+      "teks": "Yang paling atas di daftar ini didahulukan.",
+      "narasiDari": "[friendly] Yang paling atas di daftar ini didahulukan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/129.mp3"
+    },
+    {
+      "mulai": 489.444,
+      "selesai": 492.614,
+      "teks": "Pakai panah atas dan bawah untuk mengubah urutannya.",
+      "narasiDari": "[friendly] Pakai panah atas dan bawah untuk mengubah urutannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/130.mp3"
+    },
+    {
+      "mulai": 492.914,
+      "selesai": 496.514,
+      "teks": "Klik tulisan Aktif kalau popupnya mau dimatikan sementara.",
+      "sorot": "Aktif",
+      "narasiDari": "[friendly] Klik tulisan Aktif kalau pop-apnya mau dimatikan sementara. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/131.mp3"
+    },
+    {
+      "mulai": 496.814,
+      "selesai": 499.284,
+      "teks": "Ikon pensil untuk mengubah isinya.",
+      "narasiDari": "[warmly] Ikon pensil untuk mengubah isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/132.mp3"
+    },
+    {
+      "mulai": 499.584,
+      "selesai": 502.394,
+      "teks": "Ikon di sebelahnya untuk membuat salinan popup.",
+      "narasiDari": "[friendly] Ikon di sebelahnya untuk membuat salinan pop-ap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/133.mp3"
+    },
+    {
+      "mulai": 502.694,
+      "selesai": 506.214,
+      "teks": "Salinannya masih Nonaktif, jadi aman diubah dulu.",
+      "sorot": "Nonaktif",
+      "narasiDari": "[friendly] Salinannya masih Nonaktif, jadi aman diubah dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/134.mp3"
+    },
+    {
+      "mulai": 506.514,
+      "selesai": 509.794,
+      "teks": "Ikon tempat sampah menghapus popup untuk selamanya.",
+      "narasiDari": "[friendly] Ikon tempat sampah menghapus pop-ap untuk selamanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/135.mp3"
+    },
+    {
+      "mulai": 510.244,
+      "selesai": 512.514,
+      "teks": "Sekarang kita pindah ke pesan WhatsApp.",
+      "narasiDari": "[cheerfully] Sekarang kita pindah ke pesan WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/136.mp3"
+    },
+    {
+      "mulai": 512.814,
+      "selesai": 515.784,
+      "teks": "Buka Akun lagi, lalu klik Template WhatsApp.",
+      "sorot": "Template WhatsApp",
+      "narasiDari": "[friendly] Buka Akun lagi, lalu klik Template WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/137.mp3"
+    },
+    {
+      "mulai": 516.084,
+      "selesai": 520.404,
+      "teks": "Tiap tombol WA di Kelolify membuka chat yang pesannya sudah terisi.",
+      "narasiDari": "[friendly] Tiap tombol w.a. di Kelolifai membuka chat yang pesannya sudah terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/138.mp3"
+    },
+    {
+      "mulai": 520.704,
+      "selesai": 523.484,
+      "teks": "Nah, isi pesannya Anda ubah di sini.",
+      "narasiDari": "[friendly] Nah, isi pesannya Anda ubah di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/139.mp3"
+    },
+    {
+      "mulai": 523.784,
+      "selesai": 527.814,
+      "teks": "Pesannya tidak terkirim sendiri, tetap Anda yang klik kirim di WhatsApp.",
+      "narasiDari": "[friendly] Pesannya tidak terkirim sendiri, tetap Anda yang klik kirim di WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/140.mp3"
+    },
+    {
+      "mulai": 528.114,
+      "selesai": 530.794,
+      "teks": "Pesannya dibagi jadi empat kelompok.",
+      "narasiDari": "[warmly] Pesannya dibagi jadi empat kelompok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/141.mp3"
+    },
+    {
+      "mulai": 531.094,
+      "selesai": 535.674,
+      "teks": "Admin ke Pembeli: pesan dari Anda, seperti kirim tagihan dan kabar resi.",
+      "narasiDari": "[friendly] Admin ke Pembeli: pesan dari Anda, seperti kirim tagihan dan kabar resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/142.mp3"
+    },
+    {
+      "mulai": 535.974,
+      "selesai": 540.314,
+      "teks": "Pembeli ke Admin Toko: pesan dari pelanggan, seperti konfirmasi transfer.",
+      "narasiDari": "[friendly] Pembeli ke Admin Toko: pesan dari pelanggan, seperti konfirmasi transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/143.mp3"
+    },
+    {
+      "mulai": 540.614,
+      "selesai": 544.974,
+      "teks": "Bagikan & Katalog: pesan untuk membagikan produk dan rekap PO.",
+      "sorot": "Bagikan & Katalog",
+      "narasiDari": "[friendly] Bagikan dan Katalog: pesan untuk membagikan produk dan rekap p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/144.mp3"
+    },
+    {
+      "mulai": 545.274,
+      "selesai": 549.274,
+      "teks": "Pusat Tindakan: pesan dari tombol Chat WA di Pusat Tindakan.",
+      "sorot": "Pusat Tindakan",
+      "narasiDari": "[friendly] Pusat Tindakan: pesan dari tombol Chat w.a. di Pusat Tindakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/145.mp3"
+    },
+    {
+      "mulai": 549.574,
+      "selesai": 552.994,
+      "teks": "Di bawah nama pesannya tertulis tombol mana yang memakainya.",
+      "narasiDari": "[friendly] Di bawah nama pesannya tertulis tombol mana yang memakainya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/146.mp3"
+    },
+    {
+      "mulai": 553.444,
+      "selesai": 556.094,
+      "teks": "Kita coba ubah pesan Kabar resi paket.",
+      "sorot": "Kabar resi paket",
+      "narasiDari": "[cheerfully] Kita coba ubah pesan Kabar resi paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/147.mp3"
+    },
+    {
+      "mulai": 556.394,
+      "selesai": 559.434,
+      "teks": "Klik namanya, lalu isi pesannya muncul.",
+      "narasiDari": "[friendly] Klik namanya, lalu isi pesannya muncul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/148.mp3"
+    },
+    {
+      "mulai": 559.734,
+      "selesai": 563.494,
+      "teks": "Tulisan dalam kurung siku diisi otomatis oleh Kelolify.",
+      "narasiDari": "[friendly] Tulisan dalam kurung siku diisi otomatis oleh Kelolifai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/149.mp3"
+    },
+    {
+      "mulai": 563.794,
+      "selesai": 567.524,
+      "teks": "Misalnya, [nama pelanggan] nanti jadi nama pelanggan Anda.",
+      "narasiDari": "[warmly] Misalnya, nama pelanggan nanti jadi nama pelanggan Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/150.mp3"
+    },
+    {
+      "mulai": 567.824,
+      "selesai": 570.834,
+      "teks": "Kalimat di luar kurung siku bebas Anda ganti.",
+      "narasiDari": "[friendly] Kalimat di luar kurung siku bebas Anda ganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/151.mp3"
+    },
+    {
+      "mulai": 571.134,
+      "selesai": 573.654,
+      "teks": "Di bagian akhir, kita tambah satu kalimat.",
+      "narasiDari": "[friendly] Di bagian akhir, kita tambah satu kalimat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/152.mp3"
+    },
+    {
+      "mulai": 573.954,
+      "selesai": 576.854,
+      "teks": "\"Jangan lupa rekam video saat buka paketnya ya, Kak.\"",
+      "narasiDari": "[friendly] \"Jangan lupa rekam video saat buka paketnya ya, Kak.\" {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/153.mp3"
+    },
+    {
+      "mulai": 577.154,
+      "selesai": 580.794,
+      "teks": "Lihat Pratinjau di bawahnya, begini pesan yang dibaca pelanggan.",
+      "sorot": "Pratinjau",
+      "narasiDari": "[friendly] Lihat Pratinjau di bawahnya, begini pesan yang dibaca pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/154.mp3"
+    },
+    {
+      "mulai": 581.244,
+      "selesai": 584.054,
+      "teks": "Tulisan kurung siku jangan diketik sendiri, ya.",
+      "narasiDari": "[cheerfully] Tulisan kurung siku jangan diketik sendiri, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/155.mp3"
+    },
+    {
+      "mulai": 584.354,
+      "selesai": 588.464,
+      "teks": "Klik tempat menaruhnya, lalu klik tombolnya di atas kotak pesan.",
+      "narasiDari": "[friendly] Klik tempat menaruhnya, lalu klik tombolnya di atas kotak pesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/156.mp3"
+    },
+    {
+      "mulai": 588.764,
+      "selesai": 592.044,
+      "teks": "Tombol yang warnanya lebih gelap wajib ada di pesan.",
+      "narasiDari": "[friendly] Tombol yang warnanya lebih gelap wajib ada di pesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/157.mp3"
+    },
+    {
+      "mulai": 592.344,
+      "selesai": 595.654,
+      "teks": "Misalnya, [nomor resi] tidak sengaja terhapus.",
+      "narasiDari": "[friendly] Misalnya, nomor resi tidak sengaja terhapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/158.mp3"
+    },
+    {
+      "mulai": 595.954,
+      "selesai": 600.334,
+      "teks": "Muncul tanda \"perlu dibetulkan\", dan pesannya belum bisa disimpan.",
+      "sorot": "perlu dibetulkan",
+      "narasiDari": "[warmly] Muncul tanda \"perlu dibetulkan\", dan pesannya belum bisa disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/159.mp3"
+    },
+    {
+      "mulai": 600.634,
+      "selesai": 603.874,
+      "teks": "Klik tombol [nomor resi], dan tandanya langsung hilang.",
+      "narasiDari": "[friendly] Klik tombol nomor resi, dan tandanya langsung hilang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/160.mp3"
+    },
+    {
+      "mulai": 604.174,
+      "selesai": 607.014,
+      "teks": "Kalau sudah, klik Simpan di kanan atas.",
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Kalau sudah, klik Simpan di kanan atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/161.mp3"
+    },
+    {
+      "mulai": 607.314,
+      "selesai": 610.555,
+      "teks": "Satu tombol ini menyimpan semua pesan yang Anda ubah.",
+      "narasiDari": "[friendly] Satu tombol ini menyimpan semua pesan yang Anda ubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/162.mp3"
+    },
+    {
+      "mulai": 610.855,
+      "selesai": 614.545,
+      "teks": "Pesan yang isinya sudah Anda ganti diberi tanda \"diubah\".",
+      "sorot": "diubah",
+      "narasiDari": "[friendly] Pesan yang isinya sudah Anda ganti diberi tanda \"diubah\". {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/163.mp3"
+    },
+    {
+      "mulai": 614.845,
+      "selesai": 619.335,
+      "teks": "Mau kembali seperti semula? Klik Pakai Teks Bawaan, lalu Simpan lagi.",
+      "sorot": "Pakai Teks Bawaan",
+      "narasiDari": "[friendly] Mau kembali seperti semula? Klik Pakai Teks Bawaan, lalu Simpan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/164.mp3"
+    },
+    {
+      "mulai": 619.635,
+      "selesai": 623.665,
+      "teks": "Di HP admin lain, pesan barunya bisa menyusul sekitar 10 menit.",
+      "narasiDari": "[friendly] Di hapé admin lain, pesan barunya bisa menyusul sekitar sepuluh menit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/165.mp3"
+    },
+    {
+      "mulai": 624.115,
+      "selesai": 626.325,
+      "teks": "Jadi, kapan pakai yang mana?",
+      "narasiDari": "[cheerfully] Jadi, kapan pakai yang mana? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/166.mp3"
+    },
+    {
+      "mulai": 626.625,
+      "selesai": 629.655,
+      "teks": "Kabar untuk pelanggan yang punya akun, pakai Broadcast.",
+      "sorot": "Broadcast",
+      "narasiDari": "[friendly] Kabar untuk pelanggan yang punya akun, pakai Broadcast. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/167.mp3"
+    },
+    {
+      "mulai": 629.955,
+      "selesai": 633.575,
+      "teks": "Pengumuman untuk semua pengunjung toko, pakai Popup Toko.",
+      "sorot": "Popup Toko",
+      "narasiDari": "[warmly] Pengumuman untuk semua pengunjung toko, pakai pop-ap Toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/168.mp3"
+    },
+    {
+      "mulai": 633.875,
+      "selesai": 638.595,
+      "teks": "Untuk satu orang, seperti tagihan atau resi, pakai tombol WA.",
+      "narasiDari": "[friendly] Untuk satu orang, seperti tagihan atau resi, pakai tombol w.a. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/169.mp3"
+    },
+    {
+      "mulai": 638.895,
+      "selesai": 643.765,
+      "teks": "Kabar penting seperti PO tutup boleh memakai broadcast dan popup sekaligus.",
+      "narasiDari": "[friendly] Kabar penting seperti p.o. tutup boleh memakai broadcast dan pop-ap sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/170.mp3"
+    },
+    {
+      "mulai": 644.065,
+      "selesai": 648.035,
+      "teks": "Tapi jangan tiap hari, supaya pelanggan tetap mau membacanya.",
+      "narasiDari": "[cheerfully] Tapi jangan tiap hari, supaya pelanggan tetap mau membacanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/171.mp3"
+    },
+    {
+      "mulai": 648.335,
+      "selesai": 652.845,
+      "teks": "Itu tadi Broadcast, Popup, dan Template WhatsApp. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Itu tadi Broadcast, pop-ap, dan Template WhatsApp. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A26-broadcast-popup-template-wa/172.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Broadcast masuk ke notifikasi pelanggan",
+    "Popup muncul saat toko dibuka",
+    "Isi Berakhir supaya popup berhenti sendiri",
+    "Template WhatsApp: ubah isi pesan tombol WA",
+    "Kurung siku disisipkan lewat tombolnya"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Capek kasih kabar ke pelanggan satu-satu? Video ini membahas Broadcast, Popup Toko, dan Template WhatsApp di Kelolify, lengkap dari menulis sampai hasilnya di HP pelanggan.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
