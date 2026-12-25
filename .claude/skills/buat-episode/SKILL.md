@@ -379,3 +379,8 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   otomatis dijaga di antara bar langkah dan subtitle. Kata yang disebut beruntun (harga, modal, diskon, …) memakai satu kotak gabungan lewat `kotak` + `buang`
   di `A06-geser.json`, bukan satu kotak per kata. Urutan perapihan: rapikan-kotak, panjangkan-sorot, bersihkan-garis, tampil-sampai, kamera-kosong.
   Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.
+- **Pelajaran A23** (25 Des 2026): (a) situs contoh menampilkan "bukan robot" saat beberapa utas merekam: jangan dilewati. Episode yang datanya sepenuhnya
+  tiruan direkam dari salinan aplikasi (`scripts/rekam/lokal/siapkan.sh` + `peramban.cjs`), **wajib** bersama `*-tiruan.cjs` yang memblokir semua tulisan.
+  Peramban butuh `LANG=id_ID.UTF-8`, kalau tidak kolom tanggal tampil mm/dd/yyyy. (b) Kartu angka di laporan disorot satu kartu penuh, bukan judulnya saja.
+  (c) Tabel yang bisa digeser menyamping: geser dulu sampai kolom yang disebut terlihat; `reel.cjs` memotong kotak baris di tepi wadahnya.
+  (d) Kalimat yang dibuat ulang sesudah suara disetujui disebut menitnya saat mengirim pratinjau, supaya pemilik bisa mendengarnya.

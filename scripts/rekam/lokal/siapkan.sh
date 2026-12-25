@@ -13,6 +13,8 @@ grep -q allowedDevOrigins next.config.mjs || sed -i "0,/nextConfig = {/s//nextCo
 npm ci --ignore-scripts --no-audit --no-fund
 mkdir -p tls && openssl req -x509 -newkey rsa:2048 -nodes -keyout tls/k.pem -out tls/c.pem -days 5 -subj /CN=contoh.kelolify.com 2>/dev/null
 export NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt NODE_OPTIONS=--max-old-space-size=6000
-nohup npx next dev -p 3000 > dev.log 2>&1 &
+# build + start, bukan `next dev`: mode dev lambat membuka halaman pertama dan menampilkan layar memuat di rekaman
+npx next build > build.log 2>&1
+nohup npx next start -p 3000 > dev.log 2>&1 &
 TLS="$MAP/tls" nohup node "$SINI/tls.cjs" > tls/log 2>&1 &
 sleep 8; tail -3 dev.log
