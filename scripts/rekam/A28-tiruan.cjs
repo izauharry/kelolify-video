@@ -6,13 +6,13 @@
 const fs = require('fs'), path = require('path');
 const id = (n) => `28a28a28-0000-4000-8000-${String(n).padStart(12, '0')}`;
 const TOKO = '1f358d82-cfed-4bc1-9678-f765db20270e', WA = '081200001111', AKUN = 'tokocontoh.id', TAUTAN = 'https://instagram.com/tokocontoh.id';
-const KREM = { textTone: 'dark', backgroundKind: 'solid', backgroundColor: '#faf6ef', backgroundColorTo: '#efe6d8', backgroundImageUrl: '', buttonColor: '#7c5f3d', buttonStyle: 'solid', buttonRadius: 'rounded', fontKey: 'serif' };
+const KREM = { textTone: 'dark', backgroundKind: 'solid', backgroundColor: '#faf6ef', backgroundColorTo: '#efe6d8', backgroundImageUrl: '', buttonColor: '#7c5f3d', buttonStyle: 'outline', buttonRadius: 'square', fontKey: 'serif' };
 const POLOS = { fontKey: 'sans', textTone: 'dark', buttonColor: '', buttonStyle: 'solid', buttonRadius: 'rounded', backgroundKind: 'solid', backgroundColor: '#ffffff', backgroundColorTo: '#ffffff', backgroundImageUrl: '' };
 const BANNER = 'https://vybsrousbwmvfwmdmuwg.supabase.co/storage/v1/object/public/product-media/a28/promo.jpg';
 const blok = (n, kind, config, o = {}) => ({ id: id(n), kind, sort_order: n, is_visible: true, starts_at: null, ends_at: null, config, ...o });
 const TAGLINE = 'Grosir gamis dan hijab, kirim ke seluruh Indonesia';
-const BLOK = () => [blok(1, 'link', { label: 'Lihat Semua Produk', url: '/cari', icon: 'shopping-bag' }), blok(2, 'whatsapp', { label: 'Chat Admin', phone: WA, message: 'Halo Kak, saya mau tanya grosir' }), blok(3, 'catalog', { label: 'Koleksi Terbaru', source: 'newest', scope: 'all', limit: 6 }),
-  blok(4, 'social', {}), blok(5, 'banner', { imageUrl: BANNER, url: '/', label: '' }), blok(6, 'text', { text: 'Minimal pembelian 3 pcs, boleh campur model.' })];
+const BLOK = () => [blok(1, 'link', { label: 'Lihat Semua Produk', url: '/cari', icon: 'shopping-bag' }), blok(2, 'whatsapp', { label: 'Chat WhatsApp', phone: WA, message: 'Halo Kak, saya mau tanya grosir' }), blok(3, 'catalog', { label: 'Produk Terbaru', source: 'all', scope: 'all', limit: 6 }),
+  blok(4, 'social', {}), blok(5, 'banner', { imageUrl: BANNER, url: '/', label: '' }), blok(6, 'text', { text: 'Minimal pembelian 3 pcs' })];
 const JADWAL = { starts_at: '2026-12-27T17:00:00Z', ends_at: '2026-12-31T16:59:00Z' };
 const sosial = (hanya) => JSON.stringify([{ key: 'instagram', url: TAUTAN, isActive: true }, { key: 'whatsapp', url: 'https://wa.me/6281200001111', isActive: true }, { key: 'tiktok', url: 'https://tiktok.com/@tokocontoh.id', isActive: true }].filter((x) => !hanya || x.key === hanya));
 
@@ -22,7 +22,7 @@ function statistik(a, b) {
   for (let i = 0; i < n; i++) { const u = n - 1 - i, v = Math.max(4, Math.round(38 - u * .28 + 9 * Math.sin(u * 1.7) + 6 * Math.cos(u * .6))); seri.push({ day: hariWib(u), visitors: v, clicks: Math.round(v * 1.4) }); }
   const j = (k) => seri.reduce((s, x) => s + x[k], 0), P = j('visitors'), K = j('clicks'), bagi = (r, t) => Math.round(t * r);
   return { start: a, end: b, summary: { today: seri.at(-1).visitors, last7: 0, last30: 0, range: P, rangePrev: Math.round(P * .82), rangeDays: n, total: P, totalClicks: K, totalClickers: bagi(.62, P) }, series: seri,
-    blocks: [['whatsapp', 'Chat Admin', .41], ['catalog', 'Koleksi Terbaru', .3], ['link', 'Lihat Semua Produk', .21], ['social', null, .08]].map(([kind, label, r], i) => ({ blockId: id(i + 1), kind, label, exists: true, clicks: bagi(r, K), clickers: bagi(r * .7, K) })),
+    blocks: [['whatsapp', 'Chat WhatsApp', .41], ['catalog', 'Produk Terbaru', .3], ['link', 'Lihat Semua Produk', .21], ['social', null, .08]].map(([kind, label, r], i) => ({ blockId: id(i + 1), kind, label, exists: true, clicks: bagi(r, K), clickers: bagi(r * .7, K) })),
     products: [['Gamis Zahra', .13], ['Khimar Salma', .09], ['Tunik Alesha', .05]].map(([ref, r]) => ({ ref, clicks: bagi(r, K), clickers: bagi(r * .8, K) })),
     referrers: [['instagram.com', .58], ['tiktok.com', .24], ['', .18]].map(([host, r]) => ({ host, visitors: bagi(r, P) })), sources: [['instagram', .5], ['whatsapp', .2], ['', .3]].map(([source, r]) => ({ source, visitors: bagi(r, P) })) };
 }
@@ -30,11 +30,11 @@ function statistik(a, b) {
 module.exports = async function tiruan(page, awal = {}) {
   const D = { sosial: true, bio: 0, ig: 'belum', autopost: false, fb: false, th: 'belum', thAuto: false, topik: null, pos: 'belum', posFb: 'belum', pixel: false, ...awal };
   const tingkat = ['profil', 'tema', 'blok', 'jadwal', 'tayang'].indexOf(D.bio);
-  const B = { profile: { displayName: '', tagline: tingkat >= 0 ? TAGLINE : '', logoUrl: '', avatarShape: 'circle' }, theme: tingkat >= 1 ? KREM : POLOS, blocks: tingkat >= 2 ? BLOK() : [], published_at: tingkat >= 4 ? new Date(Date.now() - 36e5).toISOString() : null };
+  const B = { profile: { displayName: '', tagline: tingkat >= 0 ? TAGLINE : '', logoUrl: '', avatarShape: tingkat >= 1 ? 'rounded' : 'circle' }, theme: tingkat >= 1 ? KREM : POLOS, blocks: tingkat >= 2 ? BLOK() : [], published_at: tingkat >= 4 ? new Date(Date.now() - 36e5).toISOString() : null };
   if (tingkat >= 3) { const b = B.blocks, i = b.findIndex((x) => x.kind === 'whatsapp'); b.unshift(b.splice(i, 1)[0]); Object.assign(b.find((x) => x.kind === 'banner'), JADWAL); b.find((x) => x.kind === 'text').is_visible = false; }
   D.B = B; const S = {
     whatsapp_number: WA, store_social_links: D.sosial ? sosial(D.sosial === true ? '' : D.sosial) : '', store_marketplace_links: '', store_name: 'Toko Contoh',
-    ...(D.pixel ? { meta_pixel_id: '123456789012345', tiktok_pixel_id: 'C1234ABCD5EF6GH7IJ8K' } : {}) };
+    ...(D.pixel ? { pixel_meta_id: '123456789012345' } : {}) };
   D.S = S; let n = 100;
   const pos = (kind) => { const s = kind === 'fb' ? D.posFb : D.pos; return { post_id: s === 'belum' ? null : id(kind === 'fb' ? 51 : 50), kind: 'manual', status: s === 'belum' ? null : s, error_code: s === 'gagal' ? 'IG_FOTO_GAGAL_DISIAPKAN' : null, error_message: null, permalink: s === 'tayang' ? 'https://instagram.com/tokocontoh.id' : null, published_at: s === 'tayang' ? new Date().toISOString() : null, updated_at: new Date().toISOString(), pernah_tayang: s === 'tayang', koneksi_siap: D.ig === 'siap' }; };
   const siap = (o) => new Date(Date.now() + o * 864e5).toISOString();
@@ -84,6 +84,7 @@ module.exports = async function tiruan(page, awal = {}) {
     if (t === 'profiles' && /admin_permissions/.test(f('select')) && /^eq\./.test(f('id'))) { const h = await r.fetch(), b = await h.json(), a = Array.isArray(b) ? b[0] : b; if (!a?.id) return jawab(r, b); const z = { ...a, full_name: 'Sari Wijaya', phone: '081200001500', is_super_admin: true, admin_role: 'super_admin' }; return jawab(r, Array.isArray(b) ? [z] : z); }
     if (t === 'site_settings') {
       const h = await r.fetch(), b = await h.json(); if (!Array.isArray(b)) return b?.key && b.key in S ? jawab(r, { ...b, value: S[b.key] }) : f('key') === 'eq.whatsapp_number' ? jawab(r, { value: WA }) : jawab(r, b);
+      const satu = /^eq\./.test(f('key')) && f('key').slice(3); if (satu && satu in S) return jawab(r, [{ key: satu, value: S[satu] }]);
       const k = f('key'), isi = b.filter((x) => !(x.key in S)); for (const [key, value] of Object.entries(S)) if (!k || k.includes(key)) isi.push({ key, value }); return jawab(r, isi);
     }
     if (t === 'products') { const h = await r.fetch(), b = await h.json().catch(() => null); return jawab(r, Array.isArray(b) ? b.filter((x) => !x.name || /^(Gamis|Khimar|Tunik|Hijab|Kerudung|Rok|Pashmina) (Zahra|Zahira|Nadira|Salma|Alesha|Paris|Kirana|Kaira|Hanum|Laila|Sabrina)$/.test(x.name)) : b); }

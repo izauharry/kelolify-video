@@ -18,6 +18,7 @@ const kanal = (t) => ({ css: `input[aria-label="Tampilkan ${t} di beranda"]` });
 const blok = (t) => ({ css: 'li', t: new RegExp(`^${t}`) });
 const di = (b, d) => ({ ...d, dalam: blok(b) });
 const isi = (teks) => async (h) => { await h.fill(teks); };
+const isiLepas = (teks) => async (h) => { await h.fill(teks); await h.evaluate((e) => e.blur()); };
 const tambah = (t) => ({ css: 'button', t });
 const pilih = async (R, d, v, o) => { await (await R.el(d)).selectOption(v); await R.diam({ ...o, tempat: true }); };
 const tetap = (R) => R.page.evaluate(() => document.activeElement?.blur());
@@ -54,7 +55,7 @@ module.exports = {
     await (await R.el(kanal('WhatsApp'))).evaluate((e) => e.checked || e.click());
     await R.klik(ar('Link WhatsApp'), { k: 13, w: 'cukup', nama: 'nomor WhatsApp' });
     await R.ketik('081200001111', { k: 13, w: 'isi', per: 0.06 });
-    await tetap(R); await R.jeda(300); await R.diam({ k: 13, w: 'dibuat', label: 'link otomatis', tempat: true });
+    await R.sorot({ t: /^Boleh diisi NOMOR/ }, { k: 13, w: 'dibuat', nama: 'otomatis jadi link', tepi: 3 });
     await R.gulir(R.btn('Simpan Media Sosial'), Y, { k: 14, w: 0, ms: 500 });
     await R.klik(R.btn('Simpan Media Sosial'), { k: 14, w: 'Media', nama: 'Simpan Media Sosial', muat: { t: /^Tersimpan/ } });
     await R.gulir(ar('Link TikTok Shop'), 330, { k: 15, w: 0, ms: 500 });
@@ -63,7 +64,9 @@ module.exports = {
     await R.sorot(k('TikTok Shop'), { k: 15, w: 'TikTok', nama: 'TikTok Shop', tepi: 3 });
     await R.gulir(R.btn('Simpan Marketplace'), Y, { k: 16, w: 0, ms: 800 });
     await R.sorot(R.btn('Simpan Marketplace'), { k: 16, w: 'tombol', nama: 'Simpan Marketplace', tepi: 2 });
-    await R.buka('/'); await R.diam({ k: 17, w: 'otomatis', label: 'beranda toko' });
+    const logo = { css: 'a[href*="instagram.com/tokocontoh"]' };
+    await R.buka('/'); await taruh(R, logo, 400); await R.diam({ k: 17, w: 'otomatis', label: 'beranda toko' });
+    await R.sorot([logo, { css: 'a[href*="tiktok.com/@tokocontoh"]' }], { k: 17, w: 'beranda', nama: 'logo media sosial', tepi: 6 });
   },
   s03: async (R) => {
     await siap(R, {}, SM); await R.buka(LINK); await R.segmen('03');
@@ -72,12 +75,12 @@ module.exports = {
     await R.sorot({ t: 'Atur Link Bio', naik: 1 }, { k: 19, w: 'tidak', nama: 'Atur Link Bio', tepi: 0 });
     await R.buka('/bio'); await R.diam({ k: 21, w: 'buat', label: 'Link Bio toko' });
     await R.sorot([{ t: 'Toko Contoh' }, { t: new RegExp(`^${TAGLINE}`) }], { k: 21, w: 'website', nama: 'nama toko', tepi: 6 });
-    await R.sorot([{ css: 'a', t: 'Chat Admin' }, { css: 'a', t: 'Lihat Semua Produk' }], { k: 22, w: 'Gratis,', nama: 'tanpa iklan', tepi: 4 });
+    await R.sorot([{ css: 'a', t: 'Chat WhatsApp' }, { css: 'a', t: 'Lihat Semua Produk' }], { k: 22, w: 'Gratis,', nama: 'tanpa iklan', tepi: 4 });
     await R.buka(BIO); await R.diam({ k: 23, w: 'gampang', label: 'Atur Link Bio' });
     await R.sorot({ t: /\/bio$/, css: 'a' }, { k: 23, w: 'alamat', nama: 'alamat Link Bio', tepi: 5 });
     await R.gulir(ar('Nama tampilan'), Y, { k: 24, w: 0, ms: 500 });
     await R.sorot(ar('Nama tampilan'), { k: 24, w: 'Nama', nama: 'Nama tampilan', tepi: 0 });
-    await R.sorot({ t: /^Kosongkan untuk memakai nama/ }, { k: 25, w: 'dipakai', nama: 'nama toko', tepi: 5 });
+    await R.sorot({ t: /^Kosongkan untuk memakai nama/ }, { k: 25, w: 'dipakai', nama: 'nama toko', tepi: 1 });
     await R.klik(ar('Bio singkat'), { k: 26, w: 'singkat,', nama: 'Bio singkat' });
     await R.ketik(TAGLINE, { k: 27, w: 'grosir', per: 0.06 });
     await R.sorot({ t: /^Logo diambil otomatis/ }, { k: 28, w: 'diambil', nama: 'logo toko', tepi: 5 });
@@ -126,7 +129,8 @@ module.exports = {
     await R.gulir(T('WhatsApp'), Y, { k: 46, w: 0, ms: 350 });
     await R.klik(T('WhatsApp'), { k: 46, w: 'WhatsApp.', nama: 'WhatsApp', muat: blok('WhatsApp') });
     await R.gulir(ar('Nomor WhatsApp'), Y, { k: 46, w: 'Pilih', ms: 300 });
-    await R.sorot(ar('Nomor WhatsApp'), { k: 46, w: 'toko,', nama: 'Nomor WhatsApp', tepi: 0 });
+    await R.sorot(ar('Nomor WhatsApp'), { k: 46, w: 'nomor', w2: 'toko,', nama: 'Nomor WhatsApp', tepi: 0 });
+    await pilih(R, ar('Nomor WhatsApp'), tiruan.WA, { k: 46, w: 'atau', label: 'nomor toko' });
     await R.klik(ar('Pesan otomatis WhatsApp'), { k: 47, w: 'Pesan', nama: 'Pesan otomatis', aksi: async (h) => { await h.fill(''); await h.tap(); } });
     await R.ketik('Halo Kak, saya mau tanya grosir', { k: 47, w: 'Halo', per: 0.06 });
     await R.sorot(ar('Pesan otomatis WhatsApp'), { k: 48, w: 'tinggal', nama: 'pesan otomatis', tepi: 0 });
@@ -157,32 +161,36 @@ module.exports = {
     await R.gulir(di('WhatsApp', ar('Naikkan blok')), Y, { k: 56, w: 0, ms: 450 });
     await R.sorot([di('WhatsApp', ar('Naikkan blok')), di('WhatsApp', ar('Turunkan blok'))], { k: 56, w: 'diubah', nama: 'panah naik dan turun', tepi: 3 });
     await R.klik(di('WhatsApp', ar('Naikkan blok')), { k: 57, w: 'atas,', nama: 'panah naik' });
-    await R.gulir(di('Teks', { css: 'input[type=checkbox]' }), Y, { k: 57, w: 'misalnya', ms: 900 });
+    await R.gulir(blok('WhatsApp'), 400, { k: 57, w: 'misalnya', ms: 400 });
+    await R.gulir(di('Teks', { css: 'input[type=checkbox]' }), Y, { k: 58, w: 0, ms: 900 });
     await R.klik(di('Teks', { css: 'input[type=checkbox]' }), { k: 58, w: 'centang', nama: 'Tampil' });
     await R.sorot(di('Teks', ar('Hapus blok')), { k: 59, w: 'Tombol', nama: 'tempat sampah', tepi: 3 });
     await R.gulir({ css: 'summary, button', t: /Atur jadwal tampil/, dalam: blok('Banner Promo') }, 330, { k: 60, w: 0, ms: 500 });
     await R.klik({ css: 'summary, button', t: /Atur jadwal tampil/, dalam: blok('Banner Promo') }, { k: 60, w: 'jadwal', nama: 'Atur jadwal tampil' });
     const J = (n) => ({ css: 'input[type="datetime-local"]', n, dalam: blok('Banner Promo') });
     await R.gulir(J(0), 340, { k: 60, w: 'tampil.', ms: 350 });
-    await R.klik(J(0), { k: 61, w: 'mulai', nama: 'Tampil mulai', aksi: isi('2026-12-28T00:00') });
-    await R.klik(J(1), { k: 61, w: 'Sampai,', nama: 'Sampai', aksi: isi('2026-12-31T23:59') });
+    await R.klik(J(0), { k: 61, w: 'mulai', nama: 'Tampil mulai', aksi: isiLepas('2026-12-28T00:00') });
+    await R.klik(J(1), { k: 61, w: 'Sampai,', nama: 'Sampai', aksi: isiLepas('2026-12-31T23:59') });
     await R.sorot([J(0), J(1)], { k: 62, w: 'waktunya', nama: 'jadwal tampil', tepi: 4 });
   },
   s07: async (R) => {
     await siap(R, { bio: 'jadwal' }, BIO); await taruh(R, blok('Teks'), 330); await R.segmen('07');
-    await R.gulir({ t: 'Chat Admin', n: -1 }, 400, { k: 63, w: 0, ms: 900 });
-    await R.sorot([h2('Pratinjau'), { t: 'Lihat Semua Produk', n: -1, naik: 1 }], { k: 63, w: 'cek', nama: 'Pratinjau', tepi: 6 });
+    // Pesan hijau aslinya hilang sesudah 4 detik; di sini ditahan sampai lepas() supaya tidak hilang di tengah pemotretan.
+    await R.page.evaluate(() => { const a = window.setTimeout; window.__tahan = []; window.setTimeout = (f, ms, ...r) => (ms === 4000 ? (window.__tahan.push(f), 0) : a(f, ms, ...r)); });
+    const lepas = () => R.page.evaluate(() => { window.__tahan.splice(0).forEach((f) => f()); });
+    await R.gulir(h2('Pratinjau'), 210, { k: 63, w: 0, ms: 900 });
+    await R.sorot([h2('Pratinjau'), { t: /^Yang akan tayang/ }], { k: 63, w: 'cek', nama: 'Pratinjau', tepi: 8 });
     await R.klik({ css: 'header button', t: /Simpan Draft/ }, { k: 64, w: 'Draft,', nama: 'Simpan Draft', muat: async () => { await R.jeda(900); } });
-    await R.gulir(0, 0, { k: 64, w: 'lanjutkan', ms: 700 });
-    await R.sorot({ t: /^Belum pernah dipublikasikan|^Sudah tayang/, naik: 0 }, { k: 65, w: 'pengunjung', nama: 'belum tayang', tepi: 5 });
+    await R.gulir(0, 0, { k: 64, w: 'lanjutkan', ms: 800 });
+    await R.sorot({ t: /^Draft tersimpan/ }, { k: 65, w: 'draft,', nama: 'Belum tayang', tepi: 0 });
     await R.klik(R.btn('Publikasikan'), { k: 66, w: 'Publikasikan.', nama: 'Publikasikan', muat: { t: /^Tayang!/ } });
     await R.sorot({ t: /^Tayang!/ }, { k: 67, w: 'langsung', nama: 'Tayang!', tepi: 0 });
-    await R.jeda(4500); await R.diam({ k: 68, w: 0.05, label: 'pesan hilang', tempat: true });
+    await lepas(); await R.jeda(300); await R.diam({ k: 68, w: 0.05, label: 'pesan hilang', tempat: true });
     await R.tiruDialog('Batalkan perubahan', 'Buang semua perubahan yang belum dipublikasikan dan kembali ke versi yang sedang tayang?', 'OK'); R.jawabDialog = true;
     await R.klik(R.btn('Batalkan perubahan'), { k: 68, w: 'Batalkan', nama: 'Batalkan perubahan', muat: { css: '#tiruan button', t: 'OK' } });
     await R.klik({ css: '#tiruan button', t: 'OK' }, { k: 69, w: .15, nama: 'OK', muat: { t: /^Kembali ke versi/ } });
     await R.sorot({ t: /^Kembali ke versi/ }, { k: 69, w: 'versi', nama: 'kembali ke versi tayang', tepi: 0 });
-    await R.jeda(4500); await R.diam({ k: 70, w: 0.05, label: 'pesan hilang', tempat: true });
+    await lepas(); await R.jeda(300); await R.diam({ k: 70, w: 0.05, label: 'pesan hilang', tempat: true });
     await R.klik(R.btn('Salin link'), { k: 70, w: 'Salin', nama: 'Salin link', aksi: async (h) => { await R.page.context().grantPermissions(['clipboard-write', 'clipboard-read'], { origin: R.B }).catch(() => {}); await h.tap(); }, muat: { t: 'Tersalin' } });
     await R.buka(IG); await R.diam({ k: 71, w: 'profil', label: 'profil Instagram' });
     await R.klik(R.btn('Edit profil'), { k: 71, w: 'Edit', nama: 'Edit profil', muat: { css: '#link' } });
@@ -268,7 +276,7 @@ module.exports = {
     await R.klik(saklar('Instagram'), { k: 111, w: 'otomatis', nama: 'Posting otomatis ke Instagram', muat: { css: 'button[role=switch][aria-label="Posting otomatis ke Instagram"][aria-checked=true]' } });
     await R.klik(saklar('Facebook'), { k: 112, w: 'saklarnya', nama: 'Posting otomatis ke Facebook', muat: { css: 'button[role=switch][aria-label="Posting otomatis ke Facebook"][aria-checked=true]' } });
     const ket = { t: /^Produk baru yang Anda simpan akan langsung diposting ke Instagram/ };
-    await R.sorot(ket, { k: 113, w: 'produk', nama: 'produk baru langsung diposting', tepi: 5 });
+    await R.sorot(ket, { k: 113, w: 'produk', nama: 'produk baru langsung diposting', tepi: 1 });
     await R.buka('/admin/products'); await R.diam({ k: 114, w: 'produknya', label: 'Daftar Produk' });
     await R.sorot({ t: 'Gamis Nadira', naik: 'kartu' }, { k: 114, w: 'toko', nama: 'produk tampil dan berfoto', tepi: 0 });
     await R.buka(AUTO); await R.diam({ k: 115, w: 'impor', label: 'Posting Otomatis' });
@@ -277,15 +285,17 @@ module.exports = {
   },
   s12: async (R) => {
     await siap(R, { ig: 'siap', autopost: true, fb: true }, '/admin/products'); await R.segmen('12');
-    const kartu = { t: 'Gamis Nadira', naik: 'kartu' }, ig = testid('ig-status'), fb = testid('fb-status'), st = async (o, d) => { Object.assign(R.D, d); await R.buka(EDIT); await taruh(R, { t: /^Postingan Instagram/i }, 330); await R.diam({ tempat: true, ...o }); };
+    const kartu = { t: 'Gamis Nadira', naik: 'kartu' }, ig = testid('ig-status'), fb = testid('fb-status'), st = async (o, d) => { Object.assign(R.D, d); await R.buka(EDIT); await ruang(); await taruh(R, { t: /^Postingan Instagram/i }, 330); await R.diam({ tempat: true, ...o }); };
+    // Ruang di bawah supaya kartunya selalu berhenti di tempat yang sama walaupun tinggi statusnya berbeda.
+    const ruang = () => R.page.evaluate(() => { let e = document.elementFromPoint(3, 400); while (e !== document.body && /, 0\)$/.test(getComputedStyle(e).backgroundColor)) e = e.parentElement; e.style.paddingBottom = '700px'; });
     await R.sorot(kartu, { k: 118, w: 'produk', nama: 'produk lama', tepi: 0 });
-    await R.klik({ css: 'a, button', t: 'Edit', dalam: { t: 'Gamis Nadira', naik: 'kartu', lebar: 340 } }, { k: 119, w: 'Edit,', nama: 'Edit', muat: { t: /^Postingan Instagram/i } });
+    await R.klik({ css: 'a, button', t: 'Edit', dalam: { t: 'Gamis Nadira', naik: 'kartu', lebar: 340 } }, { k: 119, w: 'Edit,', nama: 'Edit', muat: async () => { await R.el({ t: /^Postingan Instagram/i }, 30000); await ruang(); } });
     await R.gulir({ t: /^Postingan Instagram/i }, 330, { k: 119, w: 'cari', ms: 900 });
     await R.sorot(R.btn('Posting ke Instagram'), { k: 120, w: 'Posting', w2: 'Instagram,', nama: 'Posting ke Instagram', tepi: 0 });
     await R.sorot(R.btn('Posting ke Facebook'), { k: 120, w: 'Posting#2', nama: 'Posting ke Facebook', tepi: 0 });
-    await R.sorot({ t: 'Belum diposting', naik: 1 }, { k: 122, w: 'Belum', nama: 'Belum diposting', tepi: 2 });
+    await R.sorot({ t: 'Belum diposting' }, { k: 122, w: 'Belum', nama: 'Belum diposting', tepi: 5 });
     await st({ k: 123, w: 'Menunggu,', label: 'Menunggu' }, { pos: 'menunggu' });
-    await R.sorot({ t: /^Menunggu/, naik: 1 }, { k: 123, w: 'sedang', nama: 'Menunggu', tepi: 2 });
+    await R.sorot({ t: /^Menunggu/ }, { k: 123, w: 'sedang', nama: 'Menunggu', tepi: 5 });
     await st({ k: 124, w: .05, label: 'Sudah di Instagram' }, { pos: 'tayang' });
     await R.sorot({ t: 'Sudah di Instagram', naik: 1 }, { k: 124, w: 'Instagram,', nama: 'Sudah di Instagram', tepi: 2 });
     await st({ k: 125, w: .05, label: 'Gagal' }, { pos: 'gagal' });
@@ -308,7 +318,7 @@ module.exports = {
     await R.klik({ css: '#th-kode-akses' }, { k: 131, w: 'kodenya,', nama: 'Kode akses Threads', aksi: isi('contoh-bukan-kode-asli-threads') });
     await R.klik(R.btn('Sambungkan Threads'), { k: 131, w: 'Sambungkan', nama: 'Sambungkan Threads', muat: { css: '#th-topik' } });
     await R.klik(saklar('Threads'), { k: 131, w: 'saklarnya.', nama: 'Posting otomatis ke Threads', muat: { css: 'button[role=switch][aria-label="Posting otomatis ke Threads"][aria-checked=true]' } });
-    await R.sorot([{ css: 'h2', t: /Threads/ }, { css: '[data-testid=th-card] p', n: 0 }], { k: 132, w: 'diperpanjang', nama: 'Threads tersambung', tepi: 6 });
+    await R.sorot({ t: /^Kode berlaku sampai/ }, { k: 132, w: 'diperpanjang', nama: 'diperpanjang otomatis', tepi: 3 });
     await R.klik({ css: '#th-topik' }, { k: 133, w: 'Topik', nama: 'Topik Threads' });
     await R.ketik('Gamis Grosir', { k: 133, w: 'Gamis', per: 0.07 });
   },
@@ -357,7 +367,7 @@ module.exports = {
     await siap(R, { pixel: true }, PX); await taruh(R, R.btn('Kirim Event Uji'), 330); await R.segmen('16');
     await R.gulir(h2('Link Kampanye'), 320, { k: 154, w: 0, ms: 600 });
     await R.sorot(kepala('Link Kampanye'), { k: 154, w: 'Kampanye.', nama: 'Link Kampanye', tepi: 4 });
-    await R.sorot({ t: /^Link ber-penanda/ }, { k: 155, w: 'pengunjung', nama: 'link berpenanda', tepi: 5 });
+    await R.sorot({ t: /^Link ber-penanda/ }, { k: 155, w: 'pengunjung', nama: 'link berpenanda', tepi: 1 });
     await R.sorot([R.btn('Iklan Meta (FB/IG)'), R.btn('QR cetak (brosur/label)'), R.btn('Iklan Google')], { k: 156, w: 'promo', nama: 'pilihan kanal', tepi: 4 });
     await R.klik(R.btn('Status WhatsApp'), { k: 157, w: 'Status', nama: 'Status WhatsApp' });
     await R.gulir(ph('lebaran-2026'), Y, { k: 158, w: 0, ms: 300 });
@@ -381,6 +391,7 @@ module.exports = {
     await R.sorot({ css: 'textarea', n: -1 }, { k: 165, w: 'bawaannya', nama: 'teks bawaan', tepi: 0 });
     await R.gulir(R.btn('Simpan Setelan'), Y, { k: 166, w: 0, ms: 400 });
     await R.klik(R.btn('Simpan Setelan'), { k: 166, w: 'Setelan.', nama: 'Simpan Setelan', muat: { t: /^Setelan pixel tersimpan/ } });
+    await R.gulir(0, 0, { k: 167, w: 0, ms: 900 });
     await R.sorot({ t: /^Setelan pixel tersimpan/ }, { k: 167, w: '5', nama: 'aktif sekitar 5 menit', tepi: 0 });
   },
   s18: async (R) => {
