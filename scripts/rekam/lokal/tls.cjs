@@ -1,0 +1,4 @@
+// https contoh.kelolify.com:443 (diarahkan peramban.cjs ke 3443) -> next dev di 3000.
+const https=require('https'),http=require('http'),fs=require('fs');
+const s=https.createServer({key:fs.readFileSync(process.env.TLS+'/k.pem'),cert:fs.readFileSync(process.env.TLS+'/c.pem')},(q,r)=>{const x=http.request({host:'127.0.0.1',port:3000,path:q.url,method:q.method,headers:q.headers},y=>{r.writeHead(y.statusCode,y.headers);y.pipe(r)});x.on('error',e=>{r.writeHead(502);r.end(e.message)});q.pipe(x)});
+s.on('upgrade',(q,k)=>{const x=http.request({host:'127.0.0.1',port:3000,path:q.url,headers:q.headers});x.on('upgrade',(y,k2)=>{k.write('HTTP/1.1 101 Switching Protocols\r\n'+Object.entries(y.headers).map(([a,b])=>a+': '+b).join('\r\n')+'\r\n\r\n');k2.pipe(k);k.pipe(k2)});x.on('error',()=>k.destroy());x.end()});s.listen(3443);
