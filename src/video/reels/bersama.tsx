@@ -3,7 +3,7 @@ import { memo } from "react";
 import { Audio, Easing, Sequence, staticFile } from "remotion";
 import { detik, FPS, gayaBadan, gayaJudul, gayaSemiPadat, tintaPudar, warna } from "../../brand";
 import { TeksHook } from "../../komponen";
-import { maju01 } from "../../komponen/analogi";
+import { Benda, maju01, type Pose, type RautSari, Sari, UKURAN_SARI } from "../../komponen/analogi";
 
 /** Tepi atas meja di panggung 1080 × 1920. */
 export const MEJA_Y = 1120;
@@ -108,3 +108,24 @@ export const DaftarEfek: React.FC<{ daftar: EfekSuara[] }> = ({ daftar }) => (
 
 /** Rupiah tanpa spasi, seperti di layar toko. */
 export const rp = (n: number) => `Rp${Math.round(n).toLocaleString("id-ID")}`;
+
+/** Sari di panggung: bernapas dan berkedip sendiri. `p.s` 1.35 = ukuran lazim di belakang meja. */
+export const SariPanggung: React.FC<{ t: number; p: Pose; raut: RautSari; lirik?: number; lirikY?: number; tepuk?: number; miring?: number }> = ({ t, p, raut, lirik, lirikY, tepuk, miring }) => (
+  <Benda p={{ ...p, y: p.y + Math.sin(t * 1.7) * 3 }} w={UKURAN_SARI.w} h={UKURAN_SARI.h} asal="0 0">
+    <Sari raut={raut} lirik={lirik} lirikY={lirikY} tepuk={tepuk} miring={miring} kedip={Math.max(0, 1 - Math.abs((t % 2.8) - 1.9) / 0.08)} />
+  </Benda>
+);
+
+/** Getar layar sebentar saat benda mendarat keras pada detik `pada`. */
+export const sentakan = (t: number, pada: number, kuat: number) =>
+  t > pada && t < pada + 0.35 ? Math.sin((t - pada) * 75) * kuat * (1 - (t - pada) / 0.35) : 0;
+
+/** Lonceng notifikasi toko, `goyang` derajat. */
+export const Lonceng: React.FC<{ ukuran: number; warnaIsi?: string; goyang?: number }> = ({ ukuran, warnaIsi = warna.kertas, goyang = 0 }) => (
+  <svg width={ukuran} height={ukuran} viewBox="0 0 48 48" style={{ display: "block", overflow: "visible", flexShrink: 0 }} aria-hidden>
+    <g transform={`rotate(${goyang} 24 6)`} fill={warnaIsi}>
+      <path d="M24 5 C15 5 11 12 11 20 C11 29 8 32 6 35 L42 35 C40 32 37 29 37 20 C37 12 33 5 24 5 Z" />
+      <circle cx="24" cy="40" r="5" />
+    </g>
+  </svg>
+);

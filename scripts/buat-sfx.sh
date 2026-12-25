@@ -26,4 +26,10 @@ ffmpeg -v error -y -f lavfi -i "aevalsrc='0.5*(random(0)*2-1)*pow(t/1.5\,2)+0.16
 # Saklar: dua klik kecil, lampu meja dimatikan.
 ffmpeg -v error -y -f lavfi -i "aevalsrc='0.6*sin(2*PI*2100*t)*exp(-190*t)+0.5*sin(2*PI*1300*t)*exp(-150*max(t-0.05\,0))*gte(t\,0.05)':s=48000:d=0.12" \
   -af "volume=0.6" -ac 2 public/sfx/saklar.wav
+# Bip: alat scan membaca barang yang benar.
+ffmpeg -v error -y -f lavfi -i "sine=frequency=1960:sample_rate=48000:duration=0.13" \
+  -af "afade=t=in:d=0.004,afade=t=out:st=0.09:d=0.04,volume=0.45" -ac 2 public/sfx/bip.wav
+# Salah: dua dengung rendah, barang ditolak.
+ffmpeg -v error -y -f lavfi -i "aevalsrc='(0.5*sin(2*PI*196*t)+0.28*sin(2*PI*392*t)+0.16*sin(2*PI*588*t))*(lt(t\,0.17)+gte(t\,0.24))':s=48000:d=0.5" \
+  -af "afade=t=in:d=0.005,afade=t=out:st=0.4:d=0.1,volume=0.7" -ac 2 public/sfx/salah.wav
 ls -la public/sfx

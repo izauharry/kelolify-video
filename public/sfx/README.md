@@ -10,3 +10,5 @@ efek suara unduhan di sini tanpa mencatat lisensinya di berkas ini.
 - `kertas.wav`: kertas digeser atau dibalik.
 - `sedot.wav`: angin yang naik lalu berhenti mendadak.
 - `saklar.wav`: lampu meja dimatikan.
+- `bip.wav`: alat scan membaca barang yang benar.
+- `salah.wav`: dua dengung rendah, barang ditolak.
