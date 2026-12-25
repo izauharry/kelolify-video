@@ -1,0 +1,1080 @@
+{
+  "id": "A21-cetak-label-dan-scan-packing",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik dan admin toko (sapaan Anda). Waktu masih perkiraan. klik = kalimat yang disertai klik atau isian di layar.",
+  "label": "Tutorial admin · Episode 21",
+  "judul": "Cetak label barang dan Scan Packing",
+  "sorotJudul": "Scan Packing",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A21-cetak-label-dan-scan-packing",
+  "potong": {
+    "mulai": 0,
+    "selesai": 750.38
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenapa barang perlu label?",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Buka Pengaturan Print",
+      "mulai": 27.94
+    },
+    {
+      "nomor": 3,
+      "judul": "Ukuran kertas label barang",
+      "mulai": 64.34
+    },
+    {
+      "nomor": 4,
+      "judul": "Atur isi labelnya",
+      "mulai": 117.4
+    },
+    {
+      "nomor": 5,
+      "judul": "Cetak Contoh, baru Simpan",
+      "mulai": 157.62
+    },
+    {
+      "nomor": 6,
+      "judul": "Atur Label Resi",
+      "mulai": 189.63
+    },
+    {
+      "nomor": 7,
+      "judul": "Atur Surat Jalan",
+      "mulai": 230.76
+    },
+    {
+      "nomor": 8,
+      "judul": "Atur kertas struk thermal",
+      "mulai": 270.48
+    },
+    {
+      "nomor": 9,
+      "judul": "Struk Kasir dan Detail Tagihan",
+      "mulai": 302.14
+    },
+    {
+      "nomor": 10,
+      "judul": "HP tidak bisa cetak struk?",
+      "mulai": 338.32
+    },
+    {
+      "nomor": 11,
+      "judul": "Pilih barang di Cetak Barcode",
+      "mulai": 388.78
+    },
+    {
+      "nomor": 12,
+      "judul": "Atur jumlah, lalu Cetak",
+      "mulai": 430.69
+    },
+    {
+      "nomor": 13,
+      "judul": "Cetak label dari halaman lain",
+      "mulai": 469.98
+    },
+    {
+      "nomor": 14,
+      "judul": "Buka paket di Scan Packing",
+      "mulai": 489.62
+    },
+    {
+      "nomor": 15,
+      "judul": "Scan barang satu per satu",
+      "mulai": 527.94
+    },
+    {
+      "nomor": 16,
+      "judul": "Salah scan atau label rusak",
+      "mulai": 575.28
+    },
+    {
+      "nomor": 17,
+      "judul": "Paket lengkap: foto dan cetak",
+      "mulai": 615.62
+    },
+    {
+      "nomor": 18,
+      "judul": "Selesai & Kirim",
+      "mulai": 650.18
+    },
+    {
+      "nomor": 19,
+      "judul": "Kalau pelanggan komplain",
+      "mulai": 678.52
+    },
+    {
+      "nomor": 20,
+      "judul": "Izin untuk tim gudang",
+      "mulai": 702.47
+    },
+    {
+      "nomor": 21,
+      "judul": "Urutan kerja dari label ke paket",
+      "mulai": 721.34
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.4,
+      "selesai": 5.84,
+      "teks": "Halo! Pernah ada pelanggan komplain isi paketnya kurang atau salah warna?"
+    },
+    {
+      "mulai": 6.19,
+      "selesai": 10.86,
+      "teks": "Kalau paketnya puluhan, mencocokkan pakai mata gampang keliru."
+    },
+    {
+      "mulai": 11.21,
+      "selesai": 16.65,
+      "teks": "Solusinya, tiap barang ditempeli label, lalu di-scan sebelum dus ditutup."
+    },
+    {
+      "mulai": 17.0,
+      "selesai": 21.73,
+      "teks": "Kali ini kita bahas semuanya, dari kertas sampai paket dikirim."
+    },
+    {
+      "mulai": 22.08,
+      "selesai": 27.24,
+      "teks": "Contohnya Khimar Aisha: Dusty, Black, dan Navy, masing-masing 10 pcs."
+    },
+    {
+      "mulai": 27.94,
+      "selesai": 32.47,
+      "teks": "Kita mulai dari kertasnya. Klik Akun, lalu Pengaturan Print.",
+      "sorot": "Pengaturan Print",
+      "klik": true
+    },
+    {
+      "mulai": 32.82,
+      "selesai": 36.22,
+      "teks": "Di Jenis dokumen, ada lima yang bisa diatur."
+    },
+    {
+      "mulai": 36.57,
+      "selesai": 40.81,
+      "teks": "Barcode, untuk label kecil yang ditempel di tiap barang.",
+      "sorot": "Barcode"
+    },
+    {
+      "mulai": 41.16,
+      "selesai": 44.84,
+      "teks": "Label Resi, untuk alamat yang ditempel di paket.",
+      "sorot": "Label Resi"
+    },
+    {
+      "mulai": 45.19,
+      "selesai": 48.03,
+      "teks": "Surat Jalan, untuk daftar isi paket.",
+      "sorot": "Surat Jalan"
+    },
+    {
+      "mulai": 48.38,
+      "selesai": 52.83,
+      "teks": "Struk Kasir, untuk pelanggan yang belanja langsung di toko.",
+      "sorot": "Struk Kasir"
+    },
+    {
+      "mulai": 53.18,
+      "selesai": 58.27,
+      "teks": "Detail Tagihan, untuk tagihan yang dicetak atau dikirim sebagai PDF.",
+      "sorot": "Detail Tagihan"
+    },
+    {
+      "mulai": 58.62,
+      "selesai": 63.64,
+      "teks": "Di tiap jenis ada tulisan Dipakai di, jadi jelas tombolnya di mana."
+    },
+    {
+      "mulai": 64.34,
+      "selesai": 67.46,
+      "teks": "Klik Barcode, lalu klik Tambah Template.",
+      "sorot": "Tambah Template",
+      "klik": true
+    },
+    {
+      "mulai": 67.81,
+      "selesai": 71.06,
+      "teks": "Isi Nama Template, misalnya A4 tiga kolom.",
+      "sorot": "Nama Template",
+      "klik": true
+    },
+    {
+      "mulai": 71.41,
+      "selesai": 76.5,
+      "teks": "Ukur kertas Anda pakai penggaris, lalu isi angkanya dalam milimeter."
+    },
+    {
+      "mulai": 76.85,
+      "selesai": 81.59,
+      "teks": "Lebar Kertas dan Tinggi Kertas adalah ukuran satu lembar penuh.",
+      "sorot": "Lebar Kertas"
+    },
+    {
+      "mulai": 81.94,
+      "selesai": 86.32,
+      "teks": "Lebar Label dan Tinggi Label adalah ukuran satu stikernya.",
+      "sorot": "Lebar Label"
+    },
+    {
+      "mulai": 86.67,
+      "selesai": 91.2,
+      "teks": "Jumlah Kolom berarti berapa stiker yang berjajar ke samping.",
+      "sorot": "Jumlah Kolom"
+    },
+    {
+      "mulai": 91.55,
+      "selesai": 96.07,
+      "teks": "Jarak Antar Label diisi kalau ada celah di antara stikernya.",
+      "sorot": "Jarak Antar Label"
+    },
+    {
+      "mulai": 96.42,
+      "selesai": 101.3,
+      "teks": "Contoh ini kertas A4, stikernya 64 kali 34 milimeter, tiga kolom."
+    },
+    {
+      "mulai": 101.65,
+      "selesai": 105.9,
+      "teks": "Di bawah langsung kelihatan, satu halaman muat 24 label."
+    },
+    {
+      "mulai": 106.25,
+      "selesai": 111.83,
+      "teks": "Pakai printer label gulungan? Samakan ukuran kertas dengan ukuran labelnya."
+    },
+    {
+      "mulai": 112.18,
+      "selesai": 116.7,
+      "teks": "Misalnya kertas 40 kali 25, label 40 kali 25, kolomnya satu."
+    },
+    {
+      "mulai": 117.4,
+      "selesai": 121.43,
+      "teks": "Margin Isi Label adalah ruang kosong di dalam stiker.",
+      "sorot": "Margin Isi Label"
+    },
+    {
+      "mulai": 121.78,
+      "selesai": 125.04,
+      "teks": "Biarkan 0 supaya jaraknya diatur otomatis."
+    },
+    {
+      "mulai": 125.39,
+      "selesai": 130.83,
+      "teks": "Harga produk bisa dicetak, bisa juga tidak. Hilangkan centangnya di sini.",
+      "sorot": "Harga produk",
+      "klik": true
+    },
+    {
+      "mulai": 131.18,
+      "selesai": 136.34,
+      "teks": "Barangnya dijual lagi oleh mitra? Sebaiknya harga tidak ikut dicetak."
+    },
+    {
+      "mulai": 136.69,
+      "selesai": 140.3,
+      "teks": "Kode tempel adalah nomor urut kecil di atas QR.",
+      "sorot": "Kode tempel"
+    },
+    {
+      "mulai": 140.65,
+      "selesai": 144.33,
+      "teks": "Nomornya mulai dari 1 setiap kali Anda mencetak."
+    },
+    {
+      "mulai": 144.68,
+      "selesai": 149.42,
+      "teks": "Gunanya untuk bagi tugas: Andi nomor 1 sampai 15, Sari sisanya."
+    },
+    {
+      "mulai": 149.77,
+      "selesai": 153.38,
+      "teks": "QR-nya susah di-scan? Geser Ukuran QR ke kanan.",
+      "sorot": "Ukuran QR"
+    },
+    {
+      "mulai": 153.73,
+      "selesai": 156.92,
+      "teks": "Tulisannya kekecilan? Geser Ukuran Huruf.",
+      "sorot": "Ukuran Huruf"
+    },
+    {
+      "mulai": 157.62,
+      "selesai": 160.45,
+      "teks": "Sebelum disimpan, klik Cetak Contoh.",
+      "sorot": "Cetak Contoh",
+      "klik": true
+    },
+    {
+      "mulai": 160.8,
+      "selesai": 165.89,
+      "teks": "Tempelkan hasilnya di atas kertas stiker. Garisnya pas atau meleset?"
+    },
+    {
+      "mulai": 166.24,
+      "selesai": 170.55,
+      "teks": "Kalau meleset, betulkan angkanya, lalu cetak contoh lagi."
+    },
+    {
+      "mulai": 170.9,
+      "selesai": 173.25,
+      "teks": "Kalau sudah pas, klik Simpan.",
+      "sorot": "Simpan",
+      "klik": true
+    },
+    {
+      "mulai": 173.6,
+      "selesai": 178.83,
+      "teks": "Punya beberapa template? Klik Pakai Ini di yang paling sering dipakai.",
+      "sorot": "Pakai Ini",
+      "klik": true
+    },
+    {
+      "mulai": 179.18,
+      "selesai": 184.05,
+      "teks": "Nanti template bertanda Dipakai otomatis terpilih waktu mencetak.",
+      "sorot": "Dipakai"
+    },
+    {
+      "mulai": 184.4,
+      "selesai": 188.93,
+      "teks": "Perlu ukuran yang mirip? Klik Duplikat, lalu ganti angkanya.",
+      "sorot": "Duplikat"
+    },
+    {
+      "mulai": 189.63,
+      "selesai": 191.69,
+      "teks": "Sekarang klik Label Resi.",
+      "sorot": "Label Resi",
+      "klik": true
+    },
+    {
+      "mulai": 192.04,
+      "selesai": 196.42,
+      "teks": "Kalau belum diatur, ukurannya sudah 10 kali 10 sentimeter."
+    },
+    {
+      "mulai": 196.77,
+      "selesai": 201.79,
+      "teks": "Kertas Anda 10 kali 15? Klik Tambah Template, lalu pilih ukurannya.",
+      "sorot": "Tambah Template",
+      "klik": true
+    },
+    {
+      "mulai": 202.14,
+      "selesai": 206.88,
+      "teks": "Margin Cetak untuk printer label biasanya 3 sampai 5 milimeter.",
+      "sorot": "Margin Cetak"
+    },
+    {
+      "mulai": 207.23,
+      "selesai": 210.7,
+      "teks": "Di bawahnya, centang bagian yang mau dicetak."
+    },
+    {
+      "mulai": 211.05,
+      "selesai": 215.01,
+      "teks": "Ada isi paket, pengirim, QR nomor resi, dan catatan."
+    },
+    {
+      "mulai": 215.36,
+      "selesai": 220.31,
+      "teks": "Berat dan biaya ongkir awalnya tidak dicetak. Centang kalau perlu."
+    },
+    {
+      "mulai": 220.66,
+      "selesai": 225.96,
+      "teks": "Hati-hati, di paket dropship ongkirnya ikut terbaca pembeli mitra Anda."
+    },
+    {
+      "mulai": 226.31,
+      "selesai": 230.06,
+      "teks": "Cek hasilnya lewat Contoh Alamat dan Contoh Resi.",
+      "sorot": "Contoh Alamat",
+      "klik": true
+    },
+    {
+      "mulai": 230.76,
+      "selesai": 235.0,
+      "teks": "Klik Surat Jalan. Yang pertama, pilih Mode Cetak Bawaan.",
+      "sorot": "Mode Cetak Bawaan",
+      "klik": true
+    },
+    {
+      "mulai": 235.35,
+      "selesai": 238.47,
+      "teks": "Printer Biasa memakai kertas A5 atau A4.",
+      "sorot": "Printer Biasa"
+    },
+    {
+      "mulai": 238.82,
+      "selesai": 242.36,
+      "teks": "Printer Thermal memakai kertas struk gulungan.",
+      "sorot": "Printer Thermal"
+    },
+    {
+      "mulai": 242.71,
+      "selesai": 247.3,
+      "teks": "Ini cuma pilihan awal. Waktu mencetak, Anda tetap bisa ganti."
+    },
+    {
+      "mulai": 247.65,
+      "selesai": 251.69,
+      "teks": "Klik Tambah Template untuk memilih kertas dan isinya.",
+      "sorot": "Tambah Template",
+      "klik": true
+    },
+    {
+      "mulai": 252.04,
+      "selesai": 257.05,
+      "teks": "Ada rincian tagihan, logo, berat, harga, tanda tangan, dan catatan."
+    },
+    {
+      "mulai": 257.4,
+      "selesai": 262.21,
+      "teks": "Kolom centang packer dipakai kalau barangnya dicek pakai pulpen.",
+      "sorot": "Kolom centang packer"
+    },
+    {
+      "mulai": 262.56,
+      "selesai": 265.68,
+      "teks": "Pastikan QR nomor paket tetap dicentang.",
+      "sorot": "QR nomor paket"
+    },
+    {
+      "mulai": 266.03,
+      "selesai": 269.78,
+      "teks": "QR ini yang nanti di-scan untuk membuka paketnya."
+    },
+    {
+      "mulai": 270.48,
+      "selesai": 274.72,
+      "teks": "Untuk struk, klik Printer Thermal, lalu Tambah Template.",
+      "sorot": "Printer Thermal",
+      "klik": true
+    },
+    {
+      "mulai": 275.07,
+      "selesai": 278.47,
+      "teks": "Pilih lebar kertasnya, 58 atau 80 milimeter."
+    },
+    {
+      "mulai": 278.82,
+      "selesai": 282.71,
+      "teks": "Tulisannya kecil atau pudar? Besarkan Ukuran Huruf.",
+      "sorot": "Ukuran Huruf"
+    },
+    {
+      "mulai": 283.06,
+      "selesai": 286.46,
+      "teks": "Bagian kanan terpotong? Tambah Margin Kanan.",
+      "sorot": "Margin Kanan"
+    },
+    {
+      "mulai": 286.81,
+      "selesai": 290.07,
+      "teks": "Bagian kiri terpotong? Tambah Margin Kiri.",
+      "sorot": "Margin Kiri"
+    },
+    {
+      "mulai": 290.42,
+      "selesai": 295.3,
+      "teks": "Cetak Contoh punya garis ukur, jadi angkanya tidak perlu ditebak.",
+      "sorot": "Cetak Contoh"
+    },
+    {
+      "mulai": 295.65,
+      "selesai": 301.44,
+      "teks": "Paket dropship tetap aman. Logo, harga, dan tagihannya otomatis disembunyikan."
+    },
+    {
+      "mulai": 302.14,
+      "selesai": 307.02,
+      "teks": "Klik Struk Kasir. Pilihan kertas dan marginnya sama seperti tadi.",
+      "sorot": "Struk Kasir",
+      "klik": true
+    },
+    {
+      "mulai": 307.37,
+      "selesai": 311.96,
+      "teks": "Kop dicetak di bawah nama toko, misalnya alamat dan nomor WA.",
+      "sorot": "Kop"
+    },
+    {
+      "mulai": 312.31,
+      "selesai": 316.56,
+      "teks": "Kaki dicetak paling bawah, misalnya ucapan terima kasih.",
+      "sorot": "Kaki"
+    },
+    {
+      "mulai": 316.91,
+      "selesai": 320.45,
+      "teks": "Lalu klik Detail Tagihan. Kertasnya selalu A4.",
+      "sorot": "Detail Tagihan",
+      "klik": true
+    },
+    {
+      "mulai": 320.8,
+      "selesai": 324.76,
+      "teks": "Landscape lebih lega untuk nama varian yang panjang.",
+      "sorot": "Landscape"
+    },
+    {
+      "mulai": 325.11,
+      "selesai": 329.21,
+      "teks": "Portrait memuat lebih banyak baris dalam satu halaman.",
+      "sorot": "Portrait"
+    },
+    {
+      "mulai": 329.56,
+      "selesai": 333.73,
+      "teks": "Zoom Cetak membesarkan atau mengecilkan seluruh isinya.",
+      "sorot": "Zoom Cetak"
+    },
+    {
+      "mulai": 334.08,
+      "selesai": 337.62,
+      "teks": "Klik Lihat Contoh PDF untuk mengecek hasilnya.",
+      "sorot": "Lihat Contoh PDF",
+      "klik": true
+    },
+    {
+      "mulai": 338.32,
+      "selesai": 342.92,
+      "teks": "Ada HP yang tidak mengenal kertas struk 58 atau 80 milimeter."
+    },
+    {
+      "mulai": 343.27,
+      "selesai": 347.94,
+      "teks": "Jalan keluarnya, struk dikirim dari HP, lalu PC yang mencetak."
+    },
+    {
+      "mulai": 348.29,
+      "selesai": 350.56,
+      "teks": "Di atas, klik Stasiun Cetak.",
+      "sorot": "Stasiun Cetak",
+      "klik": true
+    },
+    {
+      "mulai": 350.91,
+      "selesai": 355.86,
+      "teks": "Buka halaman ini di PC Windows yang tersambung ke printer thermal."
+    },
+    {
+      "mulai": 356.21,
+      "selesai": 361.29,
+      "teks": "Isi nama stasiunnya, misalnya PC Gudang, lalu klik Nyalakan Stasiun.",
+      "sorot": "Nyalakan Stasiun",
+      "klik": true
+    },
+    {
+      "mulai": 361.64,
+      "selesai": 366.66,
+      "teks": "Cara menyiapkan PC-nya tertulis lengkap di sini. Cukup sekali saja.",
+      "sorot": "Cara menyiapkan PC",
+      "klik": true
+    },
+    {
+      "mulai": 367.01,
+      "selesai": 370.2,
+      "teks": "Lalu di HP, pilih Kirim ke Stasiun Cetak.",
+      "sorot": "Kirim ke Stasiun Cetak",
+      "klik": true
+    },
+    {
+      "mulai": 370.55,
+      "selesai": 374.65,
+      "teks": "Klik Kirim Cetak Tes untuk memastikan struknya keluar.",
+      "sorot": "Kirim Cetak Tes",
+      "klik": true
+    },
+    {
+      "mulai": 375.0,
+      "selesai": 379.04,
+      "teks": "Biarkan halaman di PC tetap terbuka selama jam kerja."
+    },
+    {
+      "mulai": 379.39,
+      "selesai": 383.77,
+      "teks": "Struk yang menunggu lebih dari 3 menit tidak jadi dicetak."
+    },
+    {
+      "mulai": 384.12,
+      "selesai": 388.08,
+      "teks": "Kalau itu terjadi, klik Cetak Ulang di Antrean toko.",
+      "sorot": "Cetak Ulang"
+    },
+    {
+      "mulai": 388.78,
+      "selesai": 393.38,
+      "teks": "Kertasnya beres. Sekarang kita buat label untuk Khimar Aisha."
+    },
+    {
+      "mulai": 393.73,
+      "selesai": 396.91,
+      "teks": "Kembali ke Akun, lalu klik Cetak Barcode.",
+      "sorot": "Cetak Barcode",
+      "klik": true
+    },
+    {
+      "mulai": 397.26,
+      "selesai": 400.38,
+      "teks": "Ketik nama produknya di kolom pencarian.",
+      "klik": true
+    },
+    {
+      "mulai": 400.73,
+      "selesai": 404.41,
+      "teks": "Yang tampil hanya barang yang stoknya masih ada."
+    },
+    {
+      "mulai": 404.76,
+      "selesai": 410.34,
+      "teks": "Stoknya masih 0? Hilangkan centang Hanya stok tersedia, lalu isi jumlahnya.",
+      "sorot": "Hanya stok tersedia"
+    },
+    {
+      "mulai": 410.69,
+      "selesai": 414.8,
+      "teks": "Klik Pilih semua, atau centang warnanya satu per satu.",
+      "sorot": "Pilih semua",
+      "klik": true
+    },
+    {
+      "mulai": 415.15,
+      "selesai": 419.81,
+      "teks": "Jumlah labelnya otomatis mengikuti stok. Di sini 10 per warna."
+    },
+    {
+      "mulai": 420.16,
+      "selesai": 424.83,
+      "teks": "Boleh lanjut cari produk lain. Pilihan yang tadi tidak hilang."
+    },
+    {
+      "mulai": 425.18,
+      "selesai": 429.99,
+      "teks": "Kalau muncul tulisan Tanpa SKU, isi dulu SKU-nya di Edit Produk.",
+      "sorot": "Tanpa SKU"
+    },
+    {
+      "mulai": 430.69,
+      "selesai": 434.44,
+      "teks": "Klik Daftar untuk melihat semua yang mau dicetak.",
+      "sorot": "Daftar",
+      "klik": true
+    },
+    {
+      "mulai": 434.79,
+      "selesai": 438.4,
+      "teks": "Tombol = Stok mengisi jumlah label sesuai stok.",
+      "sorot": "= Stok"
+    },
+    {
+      "mulai": 438.75,
+      "selesai": 442.78,
+      "teks": "Tombol = 1 mencetak satu label saja untuk tiap warna.",
+      "sorot": "= 1"
+    },
+    {
+      "mulai": 443.13,
+      "selesai": 448.29,
+      "teks": "Kurang satu atau dua label? Atur sendiri lewat tombol plus dan minus."
+    },
+    {
+      "mulai": 448.64,
+      "selesai": 452.6,
+      "teks": "Tutup daftarnya, pilih templatenya, lalu klik Cetak.",
+      "sorot": "Cetak",
+      "klik": true
+    },
+    {
+      "mulai": 452.95,
+      "selesai": 456.35,
+      "teks": "Totalnya 30 label, jadi butuh dua lembar A4."
+    },
+    {
+      "mulai": 456.7,
+      "selesai": 460.38,
+      "teks": "Di labelnya ada nama produk, warna, SKU, dan QR."
+    },
+    {
+      "mulai": 460.73,
+      "selesai": 465.04,
+      "teks": "Tempel satu label di tiap barang, bukan satu per kantong."
+    },
+    {
+      "mulai": 465.39,
+      "selesai": 469.28,
+      "teks": "Label ini juga dipakai untuk Stok Opname dan Kasir."
+    },
+    {
+      "mulai": 469.98,
+      "selesai": 473.59,
+      "teks": "Label juga bisa dicetak tanpa membuka menu ini."
+    },
+    {
+      "mulai": 473.94,
+      "selesai": 479.24,
+      "teks": "Barang PO yang baru datang? Buka detail produksinya, lalu klik Barcode.",
+      "sorot": "Barcode"
+    },
+    {
+      "mulai": 479.59,
+      "selesai": 484.47,
+      "teks": "Di labelnya tertulis nama pemesan, jadi barangnya gampang dibagi."
+    },
+    {
+      "mulai": 484.82,
+      "selesai": 488.92,
+      "teks": "Label satu barang rusak? Cetak lagi dari halaman Stok.",
+      "sorot": "Stok"
+    },
+    {
+      "mulai": 489.62,
+      "selesai": 493.59,
+      "teks": "Barangnya sudah berlabel. Sekarang waktunya packing."
+    },
+    {
+      "mulai": 493.94,
+      "selesai": 496.28,
+      "teks": "Klik Akun, lalu Scan Packing.",
+      "sorot": "Scan Packing",
+      "klik": true
+    },
+    {
+      "mulai": 496.63,
+      "selesai": 499.96,
+      "teks": "Di sini ada semua paket yang belum dikirim."
+    },
+    {
+      "mulai": 500.31,
+      "selesai": 504.55,
+      "teks": "Perlu dipacking berisi paket yang belum selesai di-scan.",
+      "sorot": "Perlu dipacking"
+    },
+    {
+      "mulai": 504.9,
+      "selesai": 508.23,
+      "teks": "Lengkap berisi paket yang isinya sudah pas.",
+      "sorot": "Lengkap"
+    },
+    {
+      "mulai": 508.58,
+      "selesai": 513.17,
+      "teks": "Cara tercepat membuka paket adalah scan QR di surat jalannya."
+    },
+    {
+      "mulai": 513.52,
+      "selesai": 517.77,
+      "teks": "Tidak ada surat jalan? Cari namanya, lalu klik paketnya.",
+      "klik": true
+    },
+    {
+      "mulai": 518.12,
+      "selesai": 522.5,
+      "teks": "Dari halaman Pengiriman, tombolnya juga ada di tiap paket."
+    },
+    {
+      "mulai": 522.85,
+      "selesai": 527.24,
+      "teks": "Kita buka paket Laila. Isinya Dusty 2 pcs dan Black 1 pcs."
+    },
+    {
+      "mulai": 527.94,
+      "selesai": 531.62,
+      "teks": "Klik Kamera, lalu arahkan HP ke label barangnya.",
+      "sorot": "Kamera",
+      "klik": true
+    },
+    {
+      "mulai": 531.97,
+      "selesai": 536.99,
+      "teks": "Punya alat scanner? Langsung scan saja, tidak perlu membuka kamera."
+    },
+    {
+      "mulai": 537.34,
+      "selesai": 540.8,
+      "teks": "Dusty pertama masuk. Tulisannya 1 dari 2 pcs.",
+      "klik": true
+    },
+    {
+      "mulai": 541.15,
+      "selesai": 545.05,
+      "teks": "Scan Dusty yang kedua. Satu barang, satu kali scan.",
+      "klik": true
+    },
+    {
+      "mulai": 545.4,
+      "selesai": 548.87,
+      "teks": "Sekarang coba Navy, yang tidak dipesan Laila.",
+      "klik": true
+    },
+    {
+      "mulai": 549.22,
+      "selesai": 554.02,
+      "teks": "Muncul peringatan merah: Bukan isi paket ini. Kembalikan ke rak.",
+      "sorot": "Bukan isi paket ini"
+    },
+    {
+      "mulai": 554.37,
+      "selesai": 558.55,
+      "teks": "Kalau Dusty di-scan lagi, muncul tulisan Sudah lengkap.",
+      "sorot": "Sudah lengkap",
+      "klik": true
+    },
+    {
+      "mulai": 558.9,
+      "selesai": 564.13,
+      "teks": "Jadi salah warna dan kelebihan barang ketahuan sebelum dusnya ditutup."
+    },
+    {
+      "mulai": 564.48,
+      "selesai": 568.44,
+      "teks": "Tersinkron artinya semua hasil scan sudah tersimpan.",
+      "sorot": "Tersinkron"
+    },
+    {
+      "mulai": 568.79,
+      "selesai": 574.58,
+      "teks": "Internet putus? Jangan tutup halamannya sampai tulisan Tersinkron muncul lagi."
+    },
+    {
+      "mulai": 575.28,
+      "selesai": 581.14,
+      "teks": "Barangnya tidak jadi dimasukkan? Klik Batalkan, dan hitungannya berkurang satu.",
+      "sorot": "Batalkan",
+      "klik": true
+    },
+    {
+      "mulai": 581.49,
+      "selesai": 585.74,
+      "teks": "Mau mengulang dari nol? Pakai Reset scan paket di bawah.",
+      "sorot": "Reset scan paket"
+    },
+    {
+      "mulai": 586.09,
+      "selesai": 591.25,
+      "teks": "Labelnya rusak? Centang Ketik manual, lalu ketik SKU di bawah QR-nya.",
+      "sorot": "Ketik manual",
+      "klik": true
+    },
+    {
+      "mulai": 591.6,
+      "selesai": 595.14,
+      "teks": "Barangnya belum berlabel? Klik Cetak Label QR.",
+      "sorot": "Cetak Label QR",
+      "klik": true
+    },
+    {
+      "mulai": 595.49,
+      "selesai": 599.59,
+      "teks": "Jumlahnya otomatis sebanyak barang yang belum di-scan."
+    },
+    {
+      "mulai": 599.94,
+      "selesai": 604.68,
+      "teks": "Barang tanpa SKU tidak bisa di-scan, jadi pakai Centang manual.",
+      "sorot": "Centang manual"
+    },
+    {
+      "mulai": 605.03,
+      "selesai": 609.97,
+      "teks": "Ada tulisan Menunggu barang? Berarti sebagian isinya belum datang.",
+      "sorot": "Menunggu barang"
+    },
+    {
+      "mulai": 610.32,
+      "selesai": 614.92,
+      "teks": "Paket itu belum bisa dikirim sampai barangnya ditandai ready."
+    },
+    {
+      "mulai": 615.62,
+      "selesai": 619.37,
+      "teks": "Scan Black milik Laila, dan muncul Paket lengkap.",
+      "sorot": "Paket lengkap",
+      "klik": true
+    },
+    {
+      "mulai": 619.72,
+      "selesai": 622.91,
+      "teks": "Sebelum dus ditutup, klik Foto Isi Paket.",
+      "sorot": "Foto Isi Paket",
+      "klik": true
+    },
+    {
+      "mulai": 623.26,
+      "selesai": 627.85,
+      "teks": "Boleh dilewati, tapi fotonya berguna kalau ada yang komplain."
+    },
+    {
+      "mulai": 628.2,
+      "selesai": 631.04,
+      "teks": "Satu paket bisa diisi sampai 5 foto."
+    },
+    {
+      "mulai": 631.39,
+      "selesai": 635.35,
+      "teks": "Pelanggan yang punya akun juga bisa melihat fotonya."
+    },
+    {
+      "mulai": 635.7,
+      "selesai": 640.01,
+      "teks": "Fotonya terhapus otomatis sebulan setelah paket diterima."
+    },
+    {
+      "mulai": 640.36,
+      "selesai": 643.83,
+      "teks": "Klik Cetak Label Resi, lalu tempel di dusnya.",
+      "sorot": "Cetak Label Resi",
+      "klik": true
+    },
+    {
+      "mulai": 644.18,
+      "selesai": 649.48,
+      "teks": "Resinya belum ada? Labelnya tetap bisa dicetak, hanya tanpa nomor resi."
+    },
+    {
+      "mulai": 650.18,
+      "selesai": 653.51,
+      "teks": "Dusnya sudah ditutup? Klik Selesai & Kirim.",
+      "sorot": "Selesai & Kirim",
+      "klik": true
+    },
+    {
+      "mulai": 653.86,
+      "selesai": 658.81,
+      "teks": "Paketnya pindah ke Sedang Dikirim, dan Laila langsung dapat kabar.",
+      "sorot": "Sedang Dikirim"
+    },
+    {
+      "mulai": 659.16,
+      "selesai": 663.54,
+      "teks": "Nomor resinya bisa diisi belakangan di halaman Pengiriman.",
+      "sorot": "Pengiriman"
+    },
+    {
+      "mulai": 663.89,
+      "selesai": 668.21,
+      "teks": "Tombolnya tidak muncul? Biasanya ongkirnya belum dibayar."
+    },
+    {
+      "mulai": 668.56,
+      "selesai": 672.8,
+      "teks": "Paketnya mau dikirim besok? Jangan klik tombol itu dulu."
+    },
+    {
+      "mulai": 673.15,
+      "selesai": 677.82,
+      "teks": "Paket yang lengkap dan ongkirnya beres menunggu di Siap Kirim.",
+      "sorot": "Siap Kirim"
+    },
+    {
+      "mulai": 678.52,
+      "selesai": 682.62,
+      "teks": "Seminggu kemudian Laila bilang, khimarnya kurang satu."
+    },
+    {
+      "mulai": 682.97,
+      "selesai": 686.79,
+      "teks": "Buka Detail paketnya, lalu klik Buka Scan Packing.",
+      "sorot": "Buka Scan Packing",
+      "klik": true
+    },
+    {
+      "mulai": 687.14,
+      "selesai": 691.24,
+      "teks": "Di Riwayat scan ada jam tiap barang dan nama adminnya.",
+      "sorot": "Riwayat scan",
+      "klik": true
+    },
+    {
+      "mulai": 691.59,
+      "selesai": 696.33,
+      "teks": "Cocokkan dengan foto isi paketnya, jadi jawabannya punya bukti."
+    },
+    {
+      "mulai": 696.68,
+      "selesai": 701.77,
+      "teks": "Hasil scan dan fotonya tidak bisa diubah lagi setelah paket dikirim."
+    },
+    {
+      "mulai": 702.47,
+      "selesai": 706.08,
+      "teks": "Tim gudang tidak perlu bisa membuka semua menu."
+    },
+    {
+      "mulai": 706.43,
+      "selesai": 710.53,
+      "teks": "Di Manajemen Admin, beri izin Scan packing pengiriman.",
+      "sorot": "Manajemen Admin",
+      "klik": true
+    },
+    {
+      "mulai": 710.88,
+      "selesai": 715.83,
+      "teks": "Kalau mereka juga mencetak label, tambahkan Cetak dokumen pesanan.",
+      "sorot": "Cetak dokumen pesanan"
+    },
+    {
+      "mulai": 716.18,
+      "selesai": 720.64,
+      "teks": "Dengan izin itu, menu Scan Packing sudah muncul di akunnya."
+    },
+    {
+      "mulai": 721.34,
+      "selesai": 724.59,
+      "teks": "Kita ulang singkat supaya gampang diingat."
+    },
+    {
+      "mulai": 724.94,
+      "selesai": 730.17,
+      "teks": "Pertama, atur ukuran kertas sekali saja, dan selalu Cetak Contoh dulu.",
+      "sorot": "Cetak Contoh"
+    },
+    {
+      "mulai": 730.52,
+      "selesai": 734.91,
+      "teks": "Barang datang, cetak labelnya, lalu tempel di tiap barang."
+    },
+    {
+      "mulai": 735.26,
+      "selesai": 740.35,
+      "teks": "Ada pesanan, buka paketnya di Scan Packing, lalu scan satu per satu.",
+      "sorot": "Scan Packing"
+    },
+    {
+      "mulai": 740.7,
+      "selesai": 745.08,
+      "teks": "Sudah lengkap, foto isinya, tempel label resi, lalu kirim."
+    },
+    {
+      "mulai": 745.43,
+      "selesai": 749.53,
+      "teks": "Mulai dari satu produk terlaris dulu. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Atur kertas sekali, selalu Cetak Contoh dulu",
+    "Tempel satu label di tiap barang",
+    "Scan semua barang sebelum dus ditutup",
+    "Foto isi paket untuk bukti",
+    "Selesai & Kirim kalau dusnya sudah ditutup"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Sering ada komplain salah warna atau isi paket kurang? Ini cara mencetak label barang, mengatur kertasnya, lalu scan isi paket sebelum dikirim.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}

@@ -2528,6 +2528,198 @@
     {
       "istilah": "Promo",
       "tempat": "admin, Promo & Diskon, Pilih yang mana?"
+    },
+    {
+      "istilah": "Label Resi",
+      "tempat": "admin, A21, Buka Pengaturan Print"
+    },
+    {
+      "istilah": "Surat Jalan",
+      "tempat": "admin, A21, Buka Pengaturan Print"
+    },
+    {
+      "istilah": "Struk Kasir",
+      "tempat": "admin, A21, Buka Pengaturan Print"
+    },
+    {
+      "istilah": "Detail Tagihan",
+      "tempat": "admin, A21, Buka Pengaturan Print"
+    },
+    {
+      "istilah": "Tambah Template",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Nama Template",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Lebar Kertas",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Lebar Label",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Jumlah Kolom",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Jarak Antar Label",
+      "tempat": "admin, A21, Ukuran kertas label barang"
+    },
+    {
+      "istilah": "Margin Isi Label",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Harga produk",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Kode tempel",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Ukuran QR",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Ukuran Huruf",
+      "tempat": "admin, A21, Atur isi labelnya"
+    },
+    {
+      "istilah": "Dipakai",
+      "tempat": "admin, A21, Cetak Contoh, baru Simpan"
+    },
+    {
+      "istilah": "Mode Cetak Bawaan",
+      "tempat": "admin, A21, Atur Surat Jalan"
+    },
+    {
+      "istilah": "Printer Thermal",
+      "tempat": "admin, A21, Atur Surat Jalan"
+    },
+    {
+      "istilah": "QR nomor paket",
+      "tempat": "admin, A21, Atur Surat Jalan"
+    },
+    {
+      "istilah": "Margin Kanan",
+      "tempat": "admin, A21, Atur kertas struk thermal"
+    },
+    {
+      "istilah": "Margin Kiri",
+      "tempat": "admin, A21, Atur kertas struk thermal"
+    },
+    {
+      "istilah": "Kop",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Kaki",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Landscape",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Portrait",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Zoom Cetak",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Lihat Contoh PDF",
+      "tempat": "admin, A21, Struk Kasir dan Detail Tagihan"
+    },
+    {
+      "istilah": "Stasiun Cetak",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Nyalakan Stasiun",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Cara menyiapkan PC",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Kirim ke Stasiun Cetak",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Kirim Cetak Tes",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Cetak Ulang",
+      "tempat": "admin, A21, HP tidak bisa cetak struk?"
+    },
+    {
+      "istilah": "Hanya stok tersedia",
+      "tempat": "admin, A21, Pilih barang di Cetak Barcode"
+    },
+    {
+      "istilah": "= Stok",
+      "tempat": "admin, A21, Atur jumlah, lalu Cetak"
+    },
+    {
+      "istilah": "= 1",
+      "tempat": "admin, A21, Atur jumlah, lalu Cetak"
+    },
+    {
+      "istilah": "Perlu dipacking",
+      "tempat": "admin, A21, Buka paket di Scan Packing"
+    },
+    {
+      "istilah": "Lengkap",
+      "tempat": "admin, A21, Buka paket di Scan Packing"
+    },
+    {
+      "istilah": "Kamera",
+      "tempat": "admin, A21, Scan barang satu per satu"
+    },
+    {
+      "istilah": "Tersinkron",
+      "tempat": "admin, A21, Scan barang satu per satu"
+    },
+    {
+      "istilah": "Batalkan",
+      "tempat": "admin, A21, Salah scan atau label rusak"
+    },
+    {
+      "istilah": "Reset scan paket",
+      "tempat": "admin, A21, Salah scan atau label rusak"
+    },
+    {
+      "istilah": "Ketik manual",
+      "tempat": "admin, A21, Salah scan atau label rusak"
+    },
+    {
+      "istilah": "Cetak Label QR",
+      "tempat": "admin, A21, Salah scan atau label rusak"
+    },
+    {
+      "istilah": "Paket lengkap",
+      "tempat": "admin, A21, Paket lengkap: foto dan cetak"
+    },
+    {
+      "istilah": "Foto Isi Paket",
+      "tempat": "admin, A21, Paket lengkap: foto dan cetak"
+    },
+    {
+      "istilah": "Cetak Label Resi",
+      "tempat": "admin, A21, Paket lengkap: foto dan cetak"
+    },
+    {
+      "istilah": "Selesai & Kirim",
+      "tempat": "admin, A21, Selesai & Kirim"
     }
   ]
 }
