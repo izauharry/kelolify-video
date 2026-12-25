@@ -1,0 +1,1050 @@
+{
+  "id": "A23-laporan-dan-biaya",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, dirapikan sesudah suara jadi.",
+  "label": "Tutorial admin · Episode 23",
+  "judul": "Catat biaya, baca laba toko",
+  "sorotJudul": "laba toko",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A23-laporan-dan-biaya",
+  "potong": {
+    "mulai": 0,
+    "selesai": 725.82
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Omzet ramai, untungnya berapa?",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Kenalan dengan Biaya Operasional",
+      "mulai": 27.68
+    },
+    {
+      "nomor": 3,
+      "judul": "Catat Biaya",
+      "mulai": 53.63
+    },
+    {
+      "nomor": 4,
+      "judul": "Pilih jenis Kategori Biaya",
+      "mulai": 96.2
+    },
+    {
+      "nomor": 5,
+      "judul": "Cek lagi di Daftar Biaya",
+      "mulai": 140.8
+    },
+    {
+      "nomor": 6,
+      "judul": "Biaya Rutin tiap bulan",
+      "mulai": 180.9
+    },
+    {
+      "nomor": 7,
+      "judul": "Batasi belanja lewat Anggaran",
+      "mulai": 226.6
+    },
+    {
+      "nomor": 8,
+      "judul": "Barang Keluar untuk endorse",
+      "mulai": 268.44
+    },
+    {
+      "nomor": 9,
+      "judul": "Aset Tetap dan penyusutannya",
+      "mulai": 306.23
+    },
+    {
+      "nomor": 10,
+      "judul": "Prive dan Setoran Modal",
+      "mulai": 348.43
+    },
+    {
+      "nomor": 11,
+      "judul": "Saldo Ekspedisi",
+      "mulai": 381.3
+    },
+    {
+      "nomor": 12,
+      "judul": "Buka halaman Laporan",
+      "mulai": 409.36
+    },
+    {
+      "nomor": 13,
+      "judul": "Pilih tanggal dan Export PDF",
+      "mulai": 436.53
+    },
+    {
+      "nomor": 14,
+      "judul": "Baca Laporan Laba Rugi",
+      "mulai": 456.46
+    },
+    {
+      "nomor": 15,
+      "judul": "Lihat rincian Laba Rugi",
+      "mulai": 498.12
+    },
+    {
+      "nomor": 16,
+      "judul": "Modal produk belum lengkap",
+      "mulai": 525.41
+    },
+    {
+      "nomor": 17,
+      "judul": "Laba dan Uang Masuk",
+      "mulai": 546.22
+    },
+    {
+      "nomor": 18,
+      "judul": "Tutup Buku otomatis",
+      "mulai": 587.78
+    },
+    {
+      "nomor": 19,
+      "judul": "Analisa Laba per Produk",
+      "mulai": 618.3
+    },
+    {
+      "nomor": 20,
+      "judul": "Produk Terlaris dan Piutang",
+      "mulai": 646.29
+    },
+    {
+      "nomor": 21,
+      "judul": "Arus Kas dan Neraca",
+      "mulai": 669.07
+    },
+    {
+      "nomor": 22,
+      "judul": "Izin dan kebiasaan rutin",
+      "mulai": 697.07
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.93,
+      "teks": "Halo! Orderan ramai, uang masuk terus. Tapi untungnya berapa?"
+    },
+    {
+      "mulai": 5.23,
+      "selesai": 9.89,
+      "teks": "Pertanyaan ini sering susah dijawab, karena biayanya tidak tercatat."
+    },
+    {
+      "mulai": 10.19,
+      "selesai": 14.91,
+      "teks": "Listrik, gaji, iklan, lakban. Kecil-kecil, tapi kalau dijumlah besar."
+    },
+    {
+      "mulai": 15.21,
+      "selesai": 19.32,
+      "teks": "Di video ini, kita catat biayanya dulu di Biaya Operasional."
+    },
+    {
+      "mulai": 19.62,
+      "selesai": 23.32,
+      "teks": "Setelah itu, kita baca untungnya di Laporan Laba Rugi."
+    },
+    {
+      "mulai": 23.62,
+      "selesai": 27.73,
+      "teks": "Contohnya satu toko, dari awal sampai ketahuan sisa labanya."
+    },
+    {
+      "mulai": 28.03,
+      "selesai": 31.73,
+      "teks": "Klik Akun di menu bawah, lalu pilih Biaya Operasional."
+    },
+    {
+      "mulai": 32.03,
+      "selesai": 36.39,
+      "teks": "Paling atas ada total biaya bulan ini. Sekarang Rp4.030.000."
+    },
+    {
+      "mulai": 36.69,
+      "selesai": 40.87,
+      "teks": "Di bawah angkanya, kelihatan naik atau turun dari bulan lalu."
+    },
+    {
+      "mulai": 41.17,
+      "selesai": 44.93,
+      "teks": "Grafik kecil ini menunjukkan biaya enam bulan terakhir."
+    },
+    {
+      "mulai": 45.23,
+      "selesai": 49.48,
+      "teks": "Di bawahnya ada menu, dari Daftar Biaya sampai Kategori Biaya."
+    },
+    {
+      "mulai": 49.78,
+      "selesai": 53.68,
+      "teks": "Nanti kita buka satu per satu. Sekarang catat biaya dulu."
+    },
+    {
+      "mulai": 53.98,
+      "selesai": 57.25,
+      "teks": "Misalnya, toko baru bayar listrik Rp450.000."
+    },
+    {
+      "mulai": 57.55,
+      "selesai": 60.22,
+      "teks": "Klik tombol Catat Biaya di kanan bawah."
+    },
+    {
+      "mulai": 60.52,
+      "selesai": 64.63,
+      "teks": "Tanggal sudah terisi hari ini. Ganti kalau bayarnya kemarin."
+    },
+    {
+      "mulai": 64.93,
+      "selesai": 66.78,
+      "teks": "Di Kategori, pilih Listrik."
+    },
+    {
+      "mulai": 67.08,
+      "selesai": 68.83,
+      "teks": "Isi Nominal Rp450.000."
+    },
+    {
+      "mulai": 69.13,
+      "selesai": 73.18,
+      "teks": "Sumber Dana (bayar dari) artinya uangnya diambil dari mana."
+    },
+    {
+      "mulai": 73.48,
+      "selesai": 76.15,
+      "teks": "Pilih BCA kalau tadi transfer dari BCA."
+    },
+    {
+      "mulai": 76.45,
+      "selesai": 80.62,
+      "teks": "Bagian ini wajib, karena saldo BCA di catatan ikut berkurang."
+    },
+    {
+      "mulai": 80.92,
+      "selesai": 83.94,
+      "teks": "Jadi tidak perlu dicatat lagi di Saldo Bank."
+    },
+    {
+      "mulai": 84.24,
+      "selesai": 88.14,
+      "teks": "Di Catatan, tulis listrik Desember supaya gampang dicari."
+    },
+    {
+      "mulai": 88.44,
+      "selesai": 92.14,
+      "teks": "Kalau ada struknya, lampirkan fotonya di bagian Bukti."
+    },
+    {
+      "mulai": 92.44,
+      "selesai": 96.25,
+      "teks": "Klik Simpan Biaya. Total bulan ini jadi Rp4.480.000."
+    },
+    {
+      "mulai": 96.55,
+      "selesai": 100.73,
+      "teks": "Kategori menentukan biaya itu masuk bagian mana di Laba Rugi."
+    },
+    {
+      "mulai": 101.03,
+      "selesai": 104.8,
+      "teks": "Kembali ke Biaya Operasional, lalu buka Kategori Biaya."
+    },
+    {
+      "mulai": 105.1,
+      "selesai": 109.07,
+      "teks": "Sudah ada Gaji Karyawan, Sewa Toko, Internet, dan lainnya."
+    },
+    {
+      "mulai": 109.37,
+      "selesai": 112.73,
+      "teks": "Butuh yang baru? Klik Tambah, lalu tulis namanya."
+    },
+    {
+      "mulai": 113.03,
+      "selesai": 117.27,
+      "teks": "Di tiap kategori ada pilihan jenisnya. Kebanyakan cukup Biasa."
+    },
+    {
+      "mulai": 117.57,
+      "selesai": 121.0,
+      "teks": "Ongkir Jual untuk ongkir yang toko bayar ke kurir."
+    },
+    {
+      "mulai": 121.3,
+      "selesai": 125.48,
+      "teks": "Ongkir Masuk untuk ongkir barang dari supplier atau konveksi."
+    },
+    {
+      "mulai": 125.78,
+      "selesai": 128.86,
+      "teks": "Biaya Produksi untuk foto produk atau sampel."
+    },
+    {
+      "mulai": 129.16,
+      "selesai": 133.4,
+      "teks": "Ongkir Masuk dan Biaya Produksi dihitung sebagai modal barang."
+    },
+    {
+      "mulai": 133.7,
+      "selesai": 137.33,
+      "teks": "Sudah tidak dipakai? Klik Aktif supaya jadi Nonaktif."
+    },
+    {
+      "mulai": 137.63,
+      "selesai": 140.85,
+      "teks": "Biaya lama dengan kategori itu tetap tersimpan."
+    },
+    {
+      "mulai": 141.15,
+      "selesai": 144.24,
+      "teks": "Semua yang sudah dicatat ada di Daftar Biaya."
+    },
+    {
+      "mulai": 144.54,
+      "selesai": 147.96,
+      "teks": "Di atas, pilih Bulan Ini, Bulan Lalu, atau Kustom."
+    },
+    {
+      "mulai": 148.26,
+      "selesai": 151.82,
+      "teks": "Di bawah totalnya, biaya dikelompokkan per kategori."
+    },
+    {
+      "mulai": 152.12,
+      "selesai": 156.28,
+      "teks": "Di toko ini yang paling besar Gaji Karyawan, Rp2.500.000."
+    },
+    {
+      "mulai": 156.58,
+      "selesai": 161.03,
+      "teks": "Mencari satu biaya? Ketik kategori atau catatannya di kotak cari."
+    },
+    {
+      "mulai": 161.33,
+      "selesai": 165.23,
+      "teks": "Gambar corong untuk memilih kategori atau sumber dananya."
+    },
+    {
+      "mulai": 165.53,
+      "selesai": 168.89,
+      "teks": "Salah nominal? Klik gambar pensil, lalu betulkan."
+    },
+    {
+      "mulai": 169.19,
+      "selesai": 171.59,
+      "teks": "Saldo banknya ikut dibetulkan juga."
+    },
+    {
+      "mulai": 171.89,
+      "selesai": 176.54,
+      "teks": "Ada biaya yang mirip? Klik gambar salin, isinya tinggal disesuaikan."
+    },
+    {
+      "mulai": 176.84,
+      "selesai": 180.95,
+      "teks": "Gambar tempat sampah untuk menghapus biaya yang salah catat."
+    },
+    {
+      "mulai": 181.25,
+      "selesai": 184.68,
+      "teks": "Gaji, internet, dan sewa dibayar terus tiap bulan."
+    },
+    {
+      "mulai": 184.98,
+      "selesai": 188.33,
+      "teks": "Daripada dicatat berulang, simpan di Biaya Rutin."
+    },
+    {
+      "mulai": 188.63,
+      "selesai": 192.13,
+      "teks": "Gaji dan internet sudah ada. Kita tambah sewa toko."
+    },
+    {
+      "mulai": 192.43,
+      "selesai": 195.58,
+      "teks": "Klik Tambah Biaya Rutin, lalu pilih Sewa Toko."
+    },
+    {
+      "mulai": 195.88,
+      "selesai": 199.28,
+      "teks": "Isi Nominal Rp1.000.000, dan Tiap tgl diisi 5."
+    },
+    {
+      "mulai": 199.58,
+      "selesai": 202.32,
+      "teks": "Pilih Sumber Dana BCA, lalu klik Simpan."
+    },
+    {
+      "mulai": 202.62,
+      "selesai": 206.59,
+      "teks": "Sewanya sudah tersimpan, tapi masih Belum masuk bulan ini."
+    },
+    {
+      "mulai": 206.89,
+      "selesai": 210.73,
+      "teks": "Klik Buat Sekarang, dan sewa Desember langsung tercatat."
+    },
+    {
+      "mulai": 211.03,
+      "selesai": 214.66,
+      "teks": "Bulan depan, biaya ini dibuat otomatis di awal bulan."
+    },
+    {
+      "mulai": 214.96,
+      "selesai": 218.31,
+      "teks": "Saldo banknya juga berkurang otomatis di catatan."
+    },
+    {
+      "mulai": 218.61,
+      "selesai": 222.52,
+      "teks": "Kalau harga sewanya naik, klik Edit dan ganti nominalnya."
+    },
+    {
+      "mulai": 222.82,
+      "selesai": 226.65,
+      "teks": "Kalau sewanya berhenti, klik Aktif supaya jadi Nonaktif."
+    },
+    {
+      "mulai": 226.95,
+      "selesai": 229.97,
+      "teks": "Biaya yang sering kebablasan biasanya iklan."
+    },
+    {
+      "mulai": 230.27,
+      "selesai": 233.9,
+      "teks": "Supaya ketahuan dari awal, buat batasnya di Anggaran."
+    },
+    {
+      "mulai": 234.2,
+      "selesai": 237.28,
+      "teks": "Klik Tambah Anggaran, lalu pilih Biaya Iklan."
+    },
+    {
+      "mulai": 237.58,
+      "selesai": 240.02,
+      "teks": "Isi Batas per bulan Rp1.000.000."
+    },
+    {
+      "mulai": 240.32,
+      "selesai": 244.16,
+      "teks": "Di Berlaku, pilih Tiap bulan, lalu klik Tambah Anggaran."
+    },
+    {
+      "mulai": 244.46,
+      "selesai": 248.93,
+      "teks": "Iklan sudah terpakai Rp600.000, jadi masih sisa Rp400.000."
+    },
+    {
+      "mulai": 249.23,
+      "selesai": 252.63,
+      "teks": "Sekarang catat iklan lagi, Rp250.000 dari BCA."
+    },
+    {
+      "mulai": 252.93,
+      "selesai": 257.22,
+      "teks": "Lihat, di bawah nominal muncul sisa anggarannya, Rp150.000."
+    },
+    {
+      "mulai": 257.52,
+      "selesai": 261.56,
+      "teks": "Warnanya kuning karena sudah terpakai lebih dari 80 persen."
+    },
+    {
+      "mulai": 261.86,
+      "selesai": 266.59,
+      "teks": "Kalau lewat batas, warnanya merah, tapi biayanya tetap bisa disimpan."
+    },
+    {
+      "mulai": 266.89,
+      "selesai": 268.49,
+      "teks": "Klik Simpan Biaya."
+    },
+    {
+      "mulai": 268.79,
+      "selesai": 271.87,
+      "teks": "Barang yang diambil untuk endorse juga biaya."
+    },
+    {
+      "mulai": 272.17,
+      "selesai": 275.94,
+      "teks": "Uangnya tidak keluar, tapi stok dan modalnya berkurang."
+    },
+    {
+      "mulai": 276.24,
+      "selesai": 280.07,
+      "teks": "Buka Barang Keluar, lalu scan atau ketik nama produknya."
+    },
+    {
+      "mulai": 280.37,
+      "selesai": 284.6,
+      "teks": "Contohnya Gamis Zahra, dua pcs. Modalnya Rp90.000 per pcs."
+    },
+    {
+      "mulai": 284.9,
+      "selesai": 289.28,
+      "teks": "Di Keperluan, pilih Endorse, lalu tulis nama akunnya di Catatan."
+    },
+    {
+      "mulai": 289.58,
+      "selesai": 293.69,
+      "teks": "Klik Proses, cek lagi jumlahnya, lalu klik Ya, Keluarkan."
+    },
+    {
+      "mulai": 293.99,
+      "selesai": 298.42,
+      "teks": "Stoknya berkurang dua, dan Rp180.000 masuk Biaya Operasional."
+    },
+    {
+      "mulai": 298.72,
+      "selesai": 302.55,
+      "teks": "Saldo bank tidak dipotong, karena tidak ada uang keluar."
+    },
+    {
+      "mulai": 302.85,
+      "selesai": 306.28,
+      "teks": "Salah ambil? Buka tab Riwayat, lalu klik Batalkan."
+    },
+    {
+      "mulai": 306.58,
+      "selesai": 310.96,
+      "teks": "Beli etalase, laptop, atau mesin? Jangan dicatat di Catat Biaya."
+    },
+    {
+      "mulai": 311.26,
+      "selesai": 316.33,
+      "teks": "Barang seperti ini dipakai bertahun-tahun, jadi biayanya dibagi per bulan."
+    },
+    {
+      "mulai": 316.63,
+      "selesai": 320.4,
+      "teks": "Buka Aset Tetap & Penyusutan, lalu klik Pembelian Aset."
+    },
+    {
+      "mulai": 320.7,
+      "selesai": 323.3,
+      "teks": "Isi Nama Aset, contohnya etalase kaca."
+    },
+    {
+      "mulai": 323.6,
+      "selesai": 327.07,
+      "teks": "Harga Beli Rp3.600.000, dan sumber dananya BCA."
+    },
+    {
+      "mulai": 327.37,
+      "selesai": 331.55,
+      "teks": "Nilai Residu itu perkiraan harga jualnya nanti. Isi nol dulu."
+    },
+    {
+      "mulai": 331.85,
+      "selesai": 335.13,
+      "teks": "Masa (bln) diisi 36, artinya dipakai tiga tahun."
+    },
+    {
+      "mulai": 335.43,
+      "selesai": 339.18,
+      "teks": "Jadi yang masuk Laba Rugi cuma Rp100.000 per bulan."
+    },
+    {
+      "mulai": 339.48,
+      "selesai": 343.79,
+      "teks": "Klik Simpan Pembelian. Saldo BCA dipotong sesuai harga belinya."
+    },
+    {
+      "mulai": 344.09,
+      "selesai": 348.48,
+      "teks": "Kalau nanti etalasenya dijual, klik Lepas/Jual dan isi hasilnya."
+    },
+    {
+      "mulai": 348.78,
+      "selesai": 351.93,
+      "teks": "Pernah ambil uang toko untuk belanja di rumah?"
+    },
+    {
+      "mulai": 352.23,
+      "selesai": 356.06,
+      "teks": "Itu bukan biaya toko. Catatnya di Prive / Ambil Pemilik."
+    },
+    {
+      "mulai": 356.36,
+      "selesai": 360.33,
+      "teks": "Isi nominalnya, pilih Diambil dari, lalu klik Catat Prive."
+    },
+    {
+      "mulai": 360.63,
+      "selesai": 364.74,
+      "teks": "Labanya tidak berkurang, tapi kas toko di catatan berkurang."
+    },
+    {
+      "mulai": 365.04,
+      "selesai": 368.81,
+      "teks": "Kebalikannya, kalau Anda menambah uang pribadi ke toko."
+    },
+    {
+      "mulai": 369.11,
+      "selesai": 373.02,
+      "teks": "Catat di Setoran Modal, lalu pilih uangnya Masuk ke mana."
+    },
+    {
+      "mulai": 373.32,
+      "selesai": 377.29,
+      "teks": "Uang ini menambah kas toko, tapi tidak dihitung penjualan."
+    },
+    {
+      "mulai": 377.59,
+      "selesai": 381.35,
+      "teks": "Jadi omzetnya tidak kelihatan naik karena uang sendiri."
+    },
+    {
+      "mulai": 381.65,
+      "selesai": 385.56,
+      "teks": "Toko Anda deposit ongkir ke kurir? Pakai Saldo Ekspedisi."
+    },
+    {
+      "mulai": 385.86,
+      "selesai": 389.69,
+      "teks": "Klik Buat Saldo, isi namanya, lalu centang ekspedisinya."
+    },
+    {
+      "mulai": 389.99,
+      "selesai": 393.62,
+      "teks": "Waktu deposit, klik Top Up. Ini belum dihitung biaya."
+    },
+    {
+      "mulai": 393.92,
+      "selesai": 398.1,
+      "teks": "Setiap paket dikirim, saldonya otomatis dipotong biaya kurir."
+    },
+    {
+      "mulai": 398.4,
+      "selesai": 400.94,
+      "teks": "Potongan itulah yang masuk Laba Rugi."
+    },
+    {
+      "mulai": 401.24,
+      "selesai": 405.48,
+      "teks": "Sudah pakai ini? Ongkirnya jangan dicatat lagi di Catat Biaya."
+    },
+    {
+      "mulai": 405.78,
+      "selesai": 409.41,
+      "teks": "Kalau tidak pakai deposit, bagian ini boleh dilewati."
+    },
+    {
+      "mulai": 409.71,
+      "selesai": 413.34,
+      "teks": "Biayanya sudah lengkap. Sekarang kita lihat hasilnya."
+    },
+    {
+      "mulai": 413.64,
+      "selesai": 415.7,
+      "teks": "Klik Akun, lalu pilih Laporan."
+    },
+    {
+      "mulai": 416.0,
+      "selesai": 419.35,
+      "teks": "Laporannya banyak, tapi tidak harus dibuka semua."
+    },
+    {
+      "mulai": 419.65,
+      "selesai": 424.45,
+      "teks": "Kelompoknya Keuangan, Penjualan, Produk & Katalog, sampai Operasional."
+    },
+    {
+      "mulai": 424.75,
+      "selesai": 428.38,
+      "teks": "Paling cepat, ketik di Cari laporan. Contohnya, laba."
+    },
+    {
+      "mulai": 428.68,
+      "selesai": 432.52,
+      "teks": "Laporan yang baru dibuka muncul lagi di Terakhir dibuka."
+    },
+    {
+      "mulai": 432.82,
+      "selesai": 436.58,
+      "teks": "Kita mulai dari yang paling penting, Laporan Laba Rugi."
+    },
+    {
+      "mulai": 436.88,
+      "selesai": 441.47,
+      "teks": "Pertama, pilih tanggalnya. Untuk laba, paling pas satu bulan penuh."
+    },
+    {
+      "mulai": 441.77,
+      "selesai": 445.54,
+      "teks": "Klik Bulan Ini, atau Bulan Lalu untuk bulan sebelumnya."
+    },
+    {
+      "mulai": 445.84,
+      "selesai": 449.33,
+      "teks": "Tanggal lain bisa diisi sendiri di Dari dan Sampai."
+    },
+    {
+      "mulai": 449.63,
+      "selesai": 452.78,
+      "teks": "Perlu dikirim ke rekan usaha? Klik Export PDF."
+    },
+    {
+      "mulai": 453.08,
+      "selesai": 456.51,
+      "teks": "Laporannya siap dicetak atau disimpan sebagai PDF."
+    },
+    {
+      "mulai": 456.81,
+      "selesai": 459.07,
+      "teks": "Sekarang baca angkanya dari atas."
+    },
+    {
+      "mulai": 459.37,
+      "selesai": 463.52,
+      "teks": "Penjualan Bersih Rp26.000.000. Ini sudah dikurangi retur."
+    },
+    {
+      "mulai": 463.82,
+      "selesai": 467.73,
+      "teks": "Yang dihitung barang yang sudah lunas dan sudah tersedia."
+    },
+    {
+      "mulai": 468.03,
+      "selesai": 470.6,
+      "teks": "Modal Barang Terjual Rp15.600.000."
+    },
+    {
+      "mulai": 470.9,
+      "selesai": 474.53,
+      "teks": "Ini modal barang yang laku, bukan semua belanja stok."
+    },
+    {
+      "mulai": 474.83,
+      "selesai": 478.92,
+      "teks": "Penjualan dikurangi modal, jadi Laba Kotor Rp10.400.000."
+    },
+    {
+      "mulai": 479.22,
+      "selesai": 483.4,
+      "teks": "Tapi itu belum untung bersih, karena biayanya belum dipotong."
+    },
+    {
+      "mulai": 483.7,
+      "selesai": 488.06,
+      "teks": "Biaya Operasional Rp6.010.000, dari semua yang dicatat tadi."
+    },
+    {
+      "mulai": 488.36,
+      "selesai": 492.92,
+      "teks": "Sisanya Laba Bersih, Rp4.390.000. Inilah untung toko bulan ini."
+    },
+    {
+      "mulai": 493.22,
+      "selesai": 498.17,
+      "teks": "Margin 16,9 persen, artinya sekitar Rp17.000 dari tiap Rp100.000."
+    },
+    {
+      "mulai": 498.47,
+      "selesai": 502.1,
+      "teks": "Turun ke Rincian Desember 2026 untuk melihat asalnya."
+    },
+    {
+      "mulai": 502.4,
+      "selesai": 505.97,
+      "teks": "Penjualan dipisah, dari pelanggan, kasir, dan ongkir."
+    },
+    {
+      "mulai": 506.27,
+      "selesai": 510.1,
+      "teks": "Di Beban Operasional, tiap kategori punya baris sendiri."
+    },
+    {
+      "mulai": 510.4,
+      "selesai": 514.49,
+      "teks": "Ada gaji, sewa, iklan, sampai Penyusutan Aset Rp100.000."
+    },
+    {
+      "mulai": 514.79,
+      "selesai": 517.39,
+      "teks": "Barang Keluar tadi juga masuk di sini."
+    },
+    {
+      "mulai": 517.69,
+      "selesai": 521.25,
+      "teks": "Prive ada di Catatan, karena tidak memengaruhi laba."
+    },
+    {
+      "mulai": 521.55,
+      "selesai": 525.46,
+      "teks": "Laba turun? Bandingkan baris-baris ini dengan bulan lalu."
+    },
+    {
+      "mulai": 525.76,
+      "selesai": 529.66,
+      "teks": "Kalau muncul Modal produk belum lengkap, jangan dilewati."
+    },
+    {
+      "mulai": 529.96,
+      "selesai": 533.45,
+      "teks": "Artinya ada barang laku yang modalnya masih kosong."
+    },
+    {
+      "mulai": 533.75,
+      "selesai": 538.14,
+      "teks": "Modal kosong dihitung nol, jadi labanya kelihatan terlalu besar."
+    },
+    {
+      "mulai": 538.44,
+      "selesai": 542.14,
+      "teks": "Klik nama produknya, lalu isi modal di tiap variannya."
+    },
+    {
+      "mulai": 542.44,
+      "selesai": 546.27,
+      "teks": "Sesudah itu, buka lagi laporannya. Labanya lebih akurat."
+    },
+    {
+      "mulai": 546.57,
+      "selesai": 550.27,
+      "teks": "Sering ada yang tanya, labanya ada, tapi uangnya mana?"
+    },
+    {
+      "mulai": 550.57,
+      "selesai": 554.06,
+      "teks": "Laba dan uang di rekening memang tidak selalu sama."
+    },
+    {
+      "mulai": 554.36,
+      "selesai": 558.61,
+      "teks": "Pelanggan bayar DP hari ini, barang PO-nya datang bulan depan."
+    },
+    {
+      "mulai": 558.91,
+      "selesai": 562.4,
+      "teks": "Uangnya sudah masuk, tapi belum dihitung penjualan."
+    },
+    {
+      "mulai": 562.7,
+      "selesai": 566.47,
+      "teks": "Klik Uang Masuk (Kas) untuk melihat uang yang diterima."
+    },
+    {
+      "mulai": 566.77,
+      "selesai": 571.06,
+      "teks": "Di contoh ini, uang masuk dari tagihan dan DP Rp23.500.000."
+    },
+    {
+      "mulai": 571.36,
+      "selesai": 575.63,
+      "teks": "Penjualan dari tagihannya Rp24.400.000. Beda Rp900.000."
+    },
+    {
+      "mulai": 575.93,
+      "selesai": 579.83,
+      "teks": "Mau tahu bedanya dari mana? Klik Penjualan vs Uang Masuk."
+    },
+    {
+      "mulai": 580.13,
+      "selesai": 584.24,
+      "teks": "Ada yang dibayar bulan sebelumnya, dan ada yang pakai saldo."
+    },
+    {
+      "mulai": 584.54,
+      "selesai": 587.83,
+      "teks": "Di bawahnya ada daftar tagihannya satu per satu."
+    },
+    {
+      "mulai": 588.13,
+      "selesai": 592.1,
+      "teks": "Kembali ke Laba Rugi. Di atas kartu angka, ada Tutup Buku."
+    },
+    {
+      "mulai": 592.4,
+      "selesai": 596.17,
+      "teks": "Tiap tanggal 1, buku bulan sebelumnya ditutup otomatis."
+    },
+    {
+      "mulai": 596.47,
+      "selesai": 600.37,
+      "teks": "Setelah ditutup, angka laba bulan itu tidak berubah lagi."
+    },
+    {
+      "mulai": 600.67,
+      "selesai": 605.06,
+      "teks": "Jadi sebelum tanggal 1, lengkapi dulu biaya dan modal produknya."
+    },
+    {
+      "mulai": 605.36,
+      "selesai": 610.08,
+      "teks": "Ada yang telat dicatat? Selisihnya masuk Koreksi di bulan berikutnya."
+    },
+    {
+      "mulai": 610.38,
+      "selesai": 613.74,
+      "teks": "Kalau memang harus dibetulkan, klik Buka Kembali."
+    },
+    {
+      "mulai": 614.04,
+      "selesai": 618.35,
+      "teks": "Alasannya wajib diisi, dan bulan itu harus ditutup manual lagi."
+    },
+    {
+      "mulai": 618.65,
+      "selesai": 622.28,
+      "teks": "Toko untung, tapi belum tentu semua produknya untung."
+    },
+    {
+      "mulai": 622.58,
+      "selesai": 626.28,
+      "teks": "Kembali ke Laporan, lalu buka Analisa Laba per Produk."
+    },
+    {
+      "mulai": 626.58,
+      "selesai": 630.21,
+      "teks": "Yang dijual di bawah modal ada di urutan paling atas."
+    },
+    {
+      "mulai": 630.51,
+      "selesai": 635.05,
+      "teks": "Contohnya Khimar Salma. Modalnya Rp60.000, dijual Rp55.000."
+    },
+    {
+      "mulai": 635.35,
+      "selesai": 638.69,
+      "teks": "Laku 10 pcs, jadi rugi Rp50.000 tanpa terasa."
+    },
+    {
+      "mulai": 638.99,
+      "selesai": 642.0,
+      "teks": "Cek harga jual, diskon level, atau promonya."
+    },
+    {
+      "mulai": 642.3,
+      "selesai": 646.34,
+      "teks": "Kalau ingin lihat per tagihan, buka Laba per Tagihan Lunas."
+    },
+    {
+      "mulai": 646.64,
+      "selesai": 650.68,
+      "teks": "Mau menambah stok atau PO lagi? Lihat Produk Terlaris dulu."
+    },
+    {
+      "mulai": 650.98,
+      "selesai": 655.37,
+      "teks": "Urutkan menurut Pcs atau Nilai, lalu buka untuk lihat variannya."
+    },
+    {
+      "mulai": 655.67,
+      "selesai": 658.54,
+      "teks": "Untuk menagih, buka Piutang per Pelanggan."
+    },
+    {
+      "mulai": 658.84,
+      "selesai": 662.47,
+      "teks": "Di sini kelihatan siapa yang belum lunas, dan berapa."
+    },
+    {
+      "mulai": 662.77,
+      "selesai": 667.22,
+      "teks": "Pilih Sudah terkirim. Ini barang yang dikirim tapi belum dibayar."
+    },
+    {
+      "mulai": 667.52,
+      "selesai": 669.12,
+      "teks": "Tagih yang ini duluan."
+    },
+    {
+      "mulai": 669.42,
+      "selesai": 672.99,
+      "teks": "Dua laporan lagi untuk pemilik, Arus Kas dan Neraca."
+    },
+    {
+      "mulai": 673.29,
+      "selesai": 677.33,
+      "teks": "Arus Kas menunjukkan uang masuk dan keluar di satu periode."
+    },
+    {
+      "mulai": 677.63,
+      "selesai": 681.19,
+      "teks": "Kalau hasilnya minus, uang yang keluar lebih banyak."
+    },
+    {
+      "mulai": 681.49,
+      "selesai": 684.37,
+      "teks": "Neraca menunjukkan kekayaan toko saat ini."
+    },
+    {
+      "mulai": 684.67,
+      "selesai": 688.91,
+      "teks": "Total Aset berisi uang, stok, dan barang seperti etalase tadi."
+    },
+    {
+      "mulai": 689.21,
+      "selesai": 693.53,
+      "teks": "Total Kewajiban berisi titipan pelanggan, seperti saldo dan DP."
+    },
+    {
+      "mulai": 693.83,
+      "selesai": 697.12,
+      "teks": "Selisihnya Ekuitas, yang benar-benar milik Anda."
+    },
+    {
+      "mulai": 697.42,
+      "selesai": 701.25,
+      "teks": "Laba Rugi, Arus Kas, dan Neraca hanya untuk Super Admin."
+    },
+    {
+      "mulai": 701.55,
+      "selesai": 705.8,
+      "teks": "Admin yang mencatat biaya cukup diberi izin Biaya Operasional."
+    },
+    {
+      "mulai": 706.1,
+      "selesai": 707.95,
+      "teks": "Aturnya di Manajemen Admin."
+    },
+    {
+      "mulai": 708.25,
+      "selesai": 711.74,
+      "teks": "Biar tidak menumpuk, catat biaya di hari yang sama."
+    },
+    {
+      "mulai": 712.04,
+      "selesai": 715.4,
+      "teks": "Seminggu sekali, lihat Daftar Biaya dan Anggaran."
+    },
+    {
+      "mulai": 715.7,
+      "selesai": 719.19,
+      "teks": "Akhir bulan, cek modal produk, lalu baca Laba Rugi."
+    },
+    {
+      "mulai": 719.49,
+      "selesai": 723.12,
+      "teks": "Jadi Anda tahu untungnya berapa, bukan cuma omzetnya."
+    },
+    {
+      "mulai": 723.42,
+      "selesai": 725.02,
+      "teks": "Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Catat biaya di hari yang sama",
+    "Yang berulang masuk Biaya Rutin",
+    "Prive bukan biaya toko",
+    "Lengkapi modal sebelum tanggal 1",
+    "Baca Laba Bersih, bukan omzet"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Orderan ramai, tapi untungnya berapa? Ini cara mencatat biaya toko dan membaca Laporan Laba Rugi sampai ketahuan sisa labanya.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
