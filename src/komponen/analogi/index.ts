@@ -2,6 +2,8 @@ export * from "./Alat";
 export * from "./Barang";
 export * from "./Buku";
 export * from "./Kresek";
+export * from "./Sari";
+export * from "./Sarimbit";
 export * from "./Surat";
 export * from "./Tanda";
 export * from "./waktu";

@@ -122,7 +122,7 @@ Tangan.displayName = "Tangan";
 /** Pelanggan berhijab, setengah badan, 220 × 250. Wajahnya sengaja polos dan ramah. `badan` = px tambahan
  *  di bawah bahu, untuk orang yang berdiri lebih tinggi (mis. sedang memegang paket). */
 export const UKURAN_ORANG = { w: 220, h: 250 } as const;
-export const Orang: React.FC<{ warnaKain: WarnaKain; baju?: WarnaKain; badan?: number }> = memo(({ warnaKain, baju = "krem", badan = 0 }) => {
+export const Orang: React.FC<{ warnaKain: WarnaKain; baju?: WarnaKain; badan?: number; kesal?: boolean }> = memo(({ warnaKain, baju = "krem", badan = 0, kesal = false }) => {
   const k = kain[warnaKain];
   const b = kain[baju];
   return (
@@ -137,8 +137,8 @@ export const Orang: React.FC<{ warnaKain: WarnaKain; baju?: WarnaKain; badan?: n
       <path d="M76 140 C96 162 124 162 144 140 M58 168 C92 190 128 190 162 168" stroke={k.gelap} strokeWidth="3.5" fill="none" strokeLinecap="round" />
       <ellipse cx="94" cy="94" rx="4.6" ry="5.6" fill={warna.tinta} />
       <ellipse cx="126" cy="94" rx="4.6" ry="5.6" fill={warna.tinta} />
-      <path d="M86 80 Q94 75 101 79 M119 79 Q126 75 134 80" stroke="#6B4A34" strokeWidth="3" fill="none" strokeLinecap="round" />
-      <path d="M99 114 Q110 124 121 114" stroke="#9C4A3C" strokeWidth="4" fill="none" strokeLinecap="round" />
+      <path d={kesal ? "M85 76 L102 83 M118 83 L135 76" : "M86 80 Q94 75 101 79 M119 79 Q126 75 134 80"} stroke="#6B4A34" strokeWidth="3" fill="none" strokeLinecap="round" />
+      <path d={kesal ? "M99 121 Q110 110 121 121" : "M99 114 Q110 124 121 114"} stroke="#9C4A3C" strokeWidth="4" fill="none" strokeLinecap="round" />
       <circle cx="82" cy="108" r="7" fill="#E8A08C" opacity="0.5" />
       <circle cx="138" cy="108" r="7" fill="#E8A08C" opacity="0.5" />
     </svg>

@@ -7,7 +7,7 @@ const titik = (p: number[]) => p.reduce((s, n, i) => s + n + (i % 2 ? " " : ",")
 
 /** Kardus kiriman supplier, 440 × 360. `buka` 0..1: tutup atas membuka ke luar. `children` = isi yang keluar. */
 export const UKURAN_KARDUS = { w: 440, h: 360 } as const;
-export const Kardus: React.FC<{ buka: number; isi: string; children?: React.ReactNode; muka?: React.ReactNode }> = ({ buka, isi, children, muka }) => {
+export const Kardus: React.FC<{ buka: number; isi: string; judul?: string; tembus?: number; children?: React.ReactNode; muka?: React.ReactNode }> = ({ buka, isi, judul = "DARI SUPPLIER", tembus = 0, children, muka }) => {
   const u = Math.min(1, Math.max(0, buka));
   return (
     <div style={{ position: "relative", width: 440, height: 360 }}>
@@ -25,13 +25,16 @@ export const Kardus: React.FC<{ buka: number; isi: string; children?: React.Reac
         <polygon points={titik(campur([420, 104, 368, 64, 218, 64, 220, 104], [420, 104, 368, 64, 448, 30, 516, 78], u))} fill={bahan.kardusTerang} />
         <polygon points={titik(campur([420, 104, 368, 64, 218, 64, 220, 104], [420, 104, 368, 64, 448, 30, 516, 78], u))} fill="rgba(94,65,31,0.14)" />
         {/* muka depan */}
-        <rect x="20" y="104" width="400" height="248" rx="4" fill={bahan.kardus} />
-        <path d="M352 104 L420 104 L420 348 Q420 352 416 352 L336 352 Z" fill={bahan.kardusGelap} opacity="0.35" />
+        <g opacity={1 - 0.82 * tembus}>
+          <rect x="20" y="104" width="400" height="248" rx="4" fill={bahan.kardus} />
+          <path d="M352 104 L420 104 L420 348 Q420 352 416 352 L336 352 Z" fill={bahan.kardusGelap} opacity="0.35" />
+        </g>
+        {tembus > 0 ? <rect x="23" y="107" width="394" height="242" rx="4" fill="none" stroke={bahan.kardusTerang} strokeWidth="7" opacity={tembus} /> : null}
         <rect x="20" y="104" width="400" height="7" fill={bahan.kardusTerang} />
         {u < 0.4 ? <rect x="196" y="64" width="48" height="98" fill={bahan.lakbanTerang} opacity={1 - u * 2.5} /> : null}
       </svg>
-      <div style={{ position: "absolute", left: 46, top: 226, color: bahan.tulisanKardus }}>
-        <div style={{ ...gayaPadat, fontSize: 48, letterSpacing: "0.02em" }}>DARI SUPPLIER</div>
+      <div style={{ position: "absolute", left: 46, top: 226, color: bahan.tulisanKardus, opacity: 1 - tembus }}>
+        <div style={{ ...gayaPadat, fontSize: 48, letterSpacing: "0.02em" }}>{judul}</div>
         <div style={{ ...gayaSemiPadat, fontSize: 32, marginTop: 8 }}>{isi}</div>
       </div>
       {muka}
@@ -277,3 +280,17 @@ export const Situs: React.FC<{ foto: React.ReactNode[] }> = memo(({ foto }) => (
   </div>
 ));
 Situs.displayName = "Situs";
+
+/** Karung kiriman konveksi, 400 × 470. `gepeng` 0..1 = tertekan saat mendarat. */
+export const Karung: React.FC<{ gepeng: number; judul: string; isi: string }> = ({ gepeng, judul, isi }) => (
+  <svg width="400" height="470" viewBox="0 0 400 470" style={{ display: "block", overflow: "visible", transform: `scale(${1 + 0.1 * gepeng}, ${1 - 0.14 * gepeng})`, transformOrigin: "50% 100%" }} aria-hidden>
+    <ellipse cx="200" cy="462" rx="200" ry="15" fill="rgba(8,6,40,0.5)" />
+    <path d="M150 84 C70 120 8 220 14 350 C18 440 52 462 200 462 C348 462 382 440 386 350 C392 220 330 120 250 84 Z" fill={bahan.kardusTerang} />
+    <path d="M250 84 C330 120 392 220 386 350 C382 440 348 462 250 462 C330 400 330 210 236 84 Z" fill={bahan.kardus} />
+    <path d="M150 84 C120 50 118 26 136 8 Q200 34 264 8 C282 26 280 50 250 84 Z" fill={bahan.kardusTerang} />
+    <rect x="138" y="70" width="124" height="28" rx="14" fill={bahan.lakban} />
+    <path d="M70 200 Q200 240 330 200 M50 390 Q200 424 350 390" stroke={bahan.kardus} strokeWidth="6" fill="none" strokeLinecap="round" />
+    <text x="200" y="306" textAnchor="middle" style={{ ...gayaJudul, fontSize: 70, letterSpacing: "0.01em" }} fill={bahan.tulisanKardus}>{judul}</text>
+    <text x="200" y="358" textAnchor="middle" style={{ ...gayaSemiPadat, fontSize: 38 }} fill={bahan.tulisanKardus}>{isi}</text>
+  </svg>
+);

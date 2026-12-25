@@ -8,6 +8,9 @@ export const kain = {
   dusty: { utama: "#D79DA8", gelap: "#BC7F8C", terang: "#E7B9C1" },
   sage: { utama: "#A9B8A0", gelap: "#8A9B81", terang: "#C2CEBB" },
   krem: { utama: "#E8D9C3", gelap: "#CDBB9F", terang: "#F4EADB" },
+  /** Varian "Navy" dan "Black" di label barang; dibuat cukup beda walau sama-sama gelap. */
+  navy: { utama: "#3A5BA8", gelap: "#27427F", terang: "#5C7CC6" },
+  hitam: { utama: "#35343C", gelap: "#1D1C22", terang: "#54535E" },
 } as const;
 
 export type WarnaKain = keyof typeof kain;
