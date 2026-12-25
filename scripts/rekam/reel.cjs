@@ -98,6 +98,8 @@ async function alat(page, akar) {
       fs.mkdirSync(map, { recursive: true }); butir = [];
       tambah({ jenis: 'awal', gambar: tulisGambar(await tenang()) });
     },
+    /** Banyaknya butir yang memenuhi syarat, mis. semua butir sebelum kalimat 44. */
+    jumlah: (f) => butir.filter((b) => b.jenis === 'awal' || f(b)).length,
     /** Buang butir mulai nomor `no` (bagian itu dipotret ulang). */
     butir: () => butir,
     potong: (no) => { butir = butir.filter((b) => b.no < no); simpan(); },
