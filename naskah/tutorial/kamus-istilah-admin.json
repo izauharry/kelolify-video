@@ -4888,6 +4888,30 @@
     {
       "istilah": "DP 2",
       "tempat": "admin, Detail Produksi, Biaya Produksi"
+    },
+    {
+      "istilah": "Cetak Semua",
+      "tempat": "admin, Produksi, cetak barcode"
+    },
+    {
+      "istilah": "Belanja Supplier",
+      "tempat": "admin, Detail Produksi, Biaya Produksi"
+    },
+    {
+      "istilah": "Produksi Sendiri",
+      "tempat": "admin, Detail Produksi, Biaya Produksi"
+    },
+    {
+      "istilah": "Bahan Baku",
+      "tempat": "admin, Detail Produksi, Biaya Produksi"
+    },
+    {
+      "istilah": "Ya, pindah",
+      "tempat": "admin, Detail Produksi, Biaya Produksi"
+    },
+    {
+      "istilah": "Setelan Biaya Produksi",
+      "tempat": "admin, menu Akun, Biaya Produksi"
     }
   ]
 }

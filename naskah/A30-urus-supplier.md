@@ -1,6 +1,6 @@
 # A30 · Patokan admin urus supplier (serial tutorial admin)
 
-- **Status:** naskah versi 1 (110 kalimat, 15 langkah, perkiraan ±8 menit), menunggu persetujuan pemilik. Suara dan layar belum dibuat.
+- **Status:** naskah versi 2 (152 kalimat, 18 langkah, perkiraan ±11 menit). Versi 1 disetujui pemilik 25 Des 2026 22.24 WIB dengan tambahan: dua arti setor, dua mode Biaya Produksi, dan Cetak Barcode. Tambahannya menunggu dibaca pemilik. Suara dan layar belum dibuat.
 - **Data:** `naskah/tutorial/A30-urus-supplier.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Penonton:** admin yang mengurus supplier. Permintaan pemilik 25 Des 2026: patokan belum disetor, belum ready, datang sebagian, catat DP dan riwayatnya, ditambah Pusat Tindakan untuk barang yang lewat estimasi.
 - **Batas dengan episode lain:** A07 = cara kerja halaman PreOrder; A29 = Biaya Produksi lengkap (Saldo Merek, tagihan supplier, ongkir, HPP). Di sini hanya di mana mengeceknya dan apa yang langsung dicatat.
@@ -13,6 +13,8 @@
 | Sudah disetor, belum lengkap | Produksi › Dalam Produksi | Isi Estimasi Ready |
 | Datang sebagian | Produksi › Belum Ready, Pusat Tindakan › Ready Sebagian | Tagih sisanya |
 | Lewat estimasi | Pusat Tindakan › PO Lewat Estimasi Ready | Tanya supplier, Ubah Estimasi Ready |
+| Brand, dijahit di konveksi | Detail Produksi › Barcode › Cetak Semua | Titip label ke konveksi |
+| Barang datang, mau dibagi | Detail Produksi › Barcode › Hanya yang Sudah Ready | Tempel per variasi, sortir per admin, bagi per pelanggan |
 | DP dan riwayatnya | Detail Produksi › Biaya Produksi, Laporan Biaya Produksi | Catat di DP 1, DP 2, Pelunasan |
 | Kapan barang datang | Detail Produksi › Riwayat › Produksi & barang | Cocokkan dengan surat jalan |
 | Lengkap, belum lunas | Produksi › Ready, saringan Belum Lunas | Catat Pelunasan |
@@ -28,6 +30,11 @@ Dari kode Kelolify `04e85f1` dan dilihat (tanpa mengubah data) di toko contoh 25
 - PO Lewat Estimasi Ready juga memuat produk yang sudah datang sebagian. Ubah Estimasi Ready butuh izin kelola produk.
 - Salin & Kirim WA di Detail Produksi mencantumkan "Tiba x/y pcs". WhatsApp terbuka tanpa nomor, kontaknya dipilih sendiri.
 - Riwayat mencatat pcs per varian, jam, dan nama admin. Catatan kedatangan TIDAK tampil di Riwayat, jadi tidak dijanjikan.
+- Setor ada dua (pemilik): online shop order ke supplier, brand order ke konveksi. Narasi memakai kata "supplier" untuk keduanya.
+- Biaya Produksi: Belanja Supplier (DP 1/2/3, Pelunasan) dan Produksi Sendiri (Bahan Baku, Aksesoris, Produksi, Lain-lain, Ongkir). Pindah pilihan berlaku untuk satu produk; catatan lama tidak dihapus (`COST_MODE_META`, `ProductionDetailClient.tsx`).
+- Barcode di Detail Produksi: Cetak Semua, Hanya yang Sudah Ready, Hanya yang Belum Ready; satu label per pcs pesanan, urut varian lalu nama pemesan; berisi varian, nama pemesan, dan nama admin handler pelanggan bila ada. Varian tanpa SKU dilewati (`ProductionBarcodeModal.tsx`, `barcodeLabel.ts`).
+- Barcode massal di daftar Produksi tidak punya pilihan sudah/belum ready (`BulkBarcodeModal.tsx`).
+- Serah terima dengan A31 dan A32: gudang menempel dan menyortir per nama admin, admin pembeli membagi per nama pelanggan.
 - Biaya Produksi dan laporannya butuh izin Biaya produksi & HPP. Laporan tidak menampilkan produk yang sudah ready dan lunas.
 
 ## Angka contoh
@@ -44,9 +51,11 @@ Dari kode Kelolify `04e85f1` dan dilihat (tanpa mengubah data) di toko contoh 25
 - Tanggal tutup Outer Aluna diatur supaya umurnya lima hari saat direkam. Data lain di Pusat Tindakan disamarkan.
 - WhatsApp hanya diperlihatkan sampai isi pesan, tidak dikirim. Alur dicoba dulu di layar sebelum suara dibuat, termasuk Admin Handler, submit, dan Ubah Estimasi Ready.
 
+- Pelanggan contoh diberi admin handler supaya nama admin tercetak. Jendela cetak ditiru; Pengaturan Print dan Setelan Biaya Produksi tidak disimpan.
+
 ## Tidak dibahas
 - Tambahan stok, barang gagal produksi, batal submit, dan membagi barang datang ke pelanggan (A07).
 - Pelunasan massal, Saldo Merek, ongkir, HPP, setelan biaya (A29). Retur ke supplier (A22).
 
 ## Teks WA pengantar
-Halo Kak, ini video untuk admin yang mengurus supplier: cek PO yang belum disetor, barang yang telat atau baru datang sebagian, sampai catatan DP-nya. Setelah nonton, coba buka Closed PO dan lihat ada yang tertinggal atau tidak ya.
+Halo Kak, ini video untuk admin yang mengurus supplier: cek PO yang belum disetor, barang yang telat atau baru datang sebagian, label nama pelanggan untuk membagi barang, sampai catatan DP-nya. Setelah nonton, coba buka Closed PO dan lihat ada yang tertinggal atau tidak ya.
