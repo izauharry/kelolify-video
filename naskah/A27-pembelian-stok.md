@@ -1,6 +1,6 @@
 # A27 · Belanja stok dari supplier (serial tutorial admin)
 
-- **Status:** naskah versi 1 (139 kalimat, 18 langkah, perkiraan ±10 menit) DISETUJUI pemilik 25 Des 2026 07.35 WIB. Suara, rekaman, dan render belum ada.
+- **Status:** naskah versi 1 (139 kalimat, 18 langkah, perkiraan ±10 menit) DISETUJUI pemilik 25 Des 2026 07.35 WIB. Suara Laras 9:24 DI-ACC pemilik 25 Des 17.27 WIB. Layar 18 langkah direkam 25 Des malam (Khimar Medina, pembelian f5c16aaa dan f9001549). Pratinjau belum ada.
 - **Data:** `naskah/tutorial/A27-pembelian-stok.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan:** Akun › Pembelian Stok (`/admin/purchases`): Beli Stok, Edit, Batalkan, Cetak Barcode, jalan cepat dari Stok, impor Excel, Laporan Pembelian Stok.
 - **Batas dengan episode lain:** Biaya Produksi (uang untuk supplier PO) jadi episode sendiri. A19 = Tambah/Kurangi stok dan Stok Opname; A18 = Saldo Bank;

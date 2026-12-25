@@ -19,9 +19,18 @@ export const muatTemplate = async () => {
   try { return await import(pathToFileURL(berkas).href); } finally { rmSync(berkas, { force: true }); }
 };
 
-/** Tiap potongan layar punya kameranya sendiri (`Bergantian.tsx`); episode biasa = satu potongan. */
+/** Potongan yang bersambung (episode layar terus) = satu bagian: render tidak memutus kameranya di sana (A21, A24). */
+const gabungBersambung = (potongan) =>
+  potongan.reduce((h, p) => {
+    const q = h[h.length - 1];
+    if (q && Math.abs(p.mulai - q.selesai) < 0.05) q.selesai = p.selesai;
+    else h.push({ ...p });
+    return h;
+  }, []);
+
+/** Tiap bagian layar punya kameranya sendiri (`Bergantian.tsx`); episode biasa = satu bagian. */
 export const potonganLayar = (rek, bentuk = "tegak") =>
-  (rek.potongan ?? [{ mulai: -Infinity, selesai: Infinity }]).map((p) => ({ ...rek, bentuk, akhir: rek.potongan ? p.selesai : undefined, ketukan: rek.ketukan.filter((k) => k.t >= p.mulai && k.t < p.selesai) }));
+  gabungBersambung(rek.potongan ?? [{ mulai: -Infinity, selesai: Infinity }]).map((p) => ({ ...rek, bentuk, akhir: rek.potongan ? p.selesai : undefined, ketukan: rek.ketukan.filter((k) => k.t >= p.mulai && k.t < p.selesai) }));
 
 /** Bentuk video yang dirender episode ini (`bentuk` di naskah). */
 export const bentukEpisode = (nas) => nas.bentuk ?? ["tegak"];
