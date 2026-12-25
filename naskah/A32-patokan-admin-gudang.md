@@ -1,10 +1,11 @@
 # A32 · Patokan kerja admin gudang (serial tutorial admin)
 
 - **Status:** naskah versi 1, draf, menunggu persetujuan pemilik.
-- **Data:** `naskah/tutorial/A32-patokan-admin-gudang.json` (12 langkah, 109 kalimat, perkiraan 8 menit). SOP: skill `buat-episode` §7b dan §9.
+- **Data:** `naskah/tutorial/A32-patokan-admin-gudang.json` (13 langkah, 121 kalimat, perkiraan 9,5 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** admin gudang dan pemilik toko penyewa, sapaan Anda.
 - **Permintaan pemilik 25 Des 2026:** admin gudang menyiapkan barang yang diminta admin pembeli, dilihat dari rekap barang di Pengiriman, supaya sekali jalan ke rak.
   Perannya opsional, kadang dirangkap admin pembeli.
+- **Tambahan pemilik 25 Des 2026:** masukkan Scan Packing (langkah 9). Opsional, tetapi berguna supaya tidak salah memasukkan barang ke paket.
 - **Seri patokan per peran:** A30 supplier, A31 pembeli, A32 gudang.
 
 ## Serah terima dengan A31 (disepakati kedua utas)
@@ -26,6 +27,8 @@ Dibaca dari kode aplikasi 25 Des 2026 (commit 04e85f1), belum dicoba di layar. D
 - Jumlah berubah sesudah dicentang: centang lepas, label "Tadi 1 → sekarang 3". Bisa turun karena batal atau sudah di dus.
 - Salin untuk WA dan Cetak / PDF; lembarnya punya kotak centang, nomor paket, Diambil oleh, Dicek oleh.
 - Kartu Siap Kirim menampilkan "Ditandai siap: tanggal · nama admin". Penandanya lepas sendiri bila isi, alamat, atau ongkir berubah.
+- Scan Packing: tombolnya di kartu Siap Kirim dan di Detail paket (izin `pesanan.packing`). SKU asing "Bukan isi paket ini", SKU yang sudah penuh "Sudah lengkap: …", selesai "Paket lengkap ✓"
+  (`PackingScanClient.tsx`; layarnya sudah terekam di A21). Selesai & Kirim langsung memindahkan paket ke Sedang Dikirim. Reset atau membatalkan scan melepas Siap Kirim, jadi tidak diperagakan.
 - Izin: Rekap Produk terbuka untuk Kelola pesanan, Kelola pengiriman, atau Scan packing, tetapi halaman Pengiriman (tempat tombolnya) dan Tandai Sedang Dikirim butuh
   Kelola pengiriman. Label alamat: Cetak dokumen pesanan. Susunan izin ini sama dengan contoh orang gudang di A15.
 
@@ -44,10 +47,11 @@ Awal: 3 paket, 10 pcs (6 + 1 + 3). Di rak Black hanya 5, cukup untuk Vera (2) da
 - Tandai siap berurutan Vera, Desi, Rosa supaya sarannya sama dengan narasi. Tami ditandai sesudah Mocca dicentang.
 - Paket episode lain di Siap Kirim disaring dari layar rekaman, supaya angkanya tetap 3 paket dan 10 pcs.
 - Cek saat latihan: pilihan paket masih tercentang sesudah Cetak Label Alamat.
-- Hanya disorot: Hapus Centang, Stok Opname, Perizinan Admin. Jendela cetak dan WhatsApp ditiru.
+- Scan paket Vera: Black, lalu Mocca (ditolak), Black, Navy sampai Paket lengkap. Kamera ditiru seperti A21. Pcs yang sudah di-scan hilang dari Rekap Produk, jadi rekam langkah 3 sampai 7 dulu.
+- Hanya disorot: Selesai & Kirim, Hapus Centang, Stok Opname, Perizinan Admin. Jendela cetak dan WhatsApp ditiru.
 
 ## Tidak dibahas
 Memilah paket, ongkir, dan resi (A16, A31), ukuran kertas dan rincian Scan Packing (A21), barang datang dari supplier (A07, A30), cara Stok Opname (A19).
 
 ## Teks WA pengantar
-Halo Kak, ini video patokan kerja admin gudang: lihat paket Siap Kirim, ambil barang sekali jalan lewat Rekap Produk, sampai paketnya ditandai dikirim. Kalau ada yang belum jelas, langsung chat ya.
+Halo Kak, ini video patokan kerja admin gudang: lihat paket Siap Kirim, ambil barang sekali jalan lewat Rekap Produk, cek isinya dengan Scan Packing, sampai paketnya ditandai dikirim. Kalau ada yang belum jelas, langsung chat ya.
