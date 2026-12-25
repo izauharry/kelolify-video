@@ -1,6 +1,6 @@
 # A24 · Layani pembeli pakai Kasir di laptop (serial tutorial admin)
 
-- **Status:** versi 1 (110 kalimat, 17 langkah) DISETUJUI pemilik 25 Des 2026 07.25 WIB. Suara Laras 7:50 dibuat lewat API akun lama (diizinkan pemilik khusus episode ini), menunggu ACC.
+- **Status:** versi 1 (110 kalimat, 17 langkah) DISETUJUI pemilik 25 Des 2026 07.25 WIB. Suara Laras 7:50 dibuat lewat API akun lama (diizinkan pemilik khusus episode ini), di-ACC 07.45 WIB. Pratinjau disetujui 10.47 WIB, versi akhir (mendatar dan tegak, 8:00) disetujui 13.49 WIB.
 - **Data:** `naskah/tutorial/A24-kasir-di-laptop.json`. SOP: skill `buat-episode` §7b dan §9.
 - **Asal topik:** pemilik 25 Des 2026 minta lanjut ke episode berikutnya; topik Kasir diambil dari usulan urutan sesudah A16.
 - **Cakupan:** Penjualan & Pembelian › Kasir (POS) (`/admin/kasir`) dan Riwayat Kasir (`/admin/kasir/riwayat`).

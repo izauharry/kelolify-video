@@ -283,6 +283,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    selesai ±27 menit. Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
    **Memori PC tetap bisa habis dengan 4 tab** (A12, 24 Des 2026: kode 0xC000012D, gagal tiga kali karena aplikasi Android/WSA dan Chrome terbuka): cek sisa commit
    Windows sebelum mulai; di bawah ±4 GB pakai `--serentak 2` dan `--cache-video 300` (A15: 12 bingkai/dtk, episode 11 menit selesai 54 menit tanpa gagal). Jalankan ulang perintah yang sama: potongan yang jadi dipakai lagi.
+   **Antrean di PC dipasang terlepas dari sesi** (A19, 25 Des 2026): sesi PC bisa dijeda saat menganggur dan penantian di dalamnya ikut berhenti. Pakai `antre.ps1` di `out/kirim-<id>`
+   yang menunggu mp4 episode sebelumnya, lalu merender dan mengulang sendiri kalau gagal (A19 gagal dua kali karena memori walaupun `--serentak 2`, lolos di ulangan ketiga).
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
@@ -336,6 +338,10 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 - **Pelajaran A07** (24 Des 2026): di langkah rekam, tunggu isi halaman sesudah klik (`muat` = teks yang hanya ada di layar tujuan, lalu tunggu angka saringan dan label kartu terisi).
   Nama produk ada di daftar dan di detail, jadi tidak cukup sebagai tanda. Potret yang meleset ditukar berkasnya di folder reel lalu `--segmen N`. `w2` berupa angka positif dihitung dari
   awal kalimat, bukan sesudah kata `w`; pakai `-0.05` untuk "sampai kalimatnya habis". `potong(n)` membuang butir nomor n ke atas.
+- **Pelajaran A19** (25 Des 2026): label yang diterangkan narasi dilihat di layar toko contoh sebelum suara dibuat, bukan dari kode saja (di Kartu Stok, Tambah dan Kurangi
+  tertulis "Penyesuaian", bukan "Edit Manual"; dua kalimat harus dibuat ulang). Kata yang disebut dua kali di satu kalimat dipilih dengan `#2` (`"w": "terapkan#2"`), tanda bacanya
+  tidak membedakan. Lembar Excel dibuat tiruannya di atas halaman dari kolom berkas export asli (`A19-lembar.js`), berkas yang diunggah tetap asli. Kotak sorot di tabel
+  bergaris maksimal 3 kolom kalau tepinya jatuh di garis baris, supaya tidak dianggap memotong tulisan.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).
@@ -386,3 +392,11 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   otomatis dijaga di antara bar langkah dan subtitle. Kata yang disebut beruntun (harga, modal, diskon, …) memakai satu kotak gabungan lewat `kotak` + `buang`
   di `A06-geser.json`, bukan satu kotak per kata. Urutan perapihan: rapikan-kotak, panjangkan-sorot, bersihkan-garis, tampil-sampai, kamera-kosong.
   Aturan "satu versi" tetap berarti: tidak ada versi tanpa narasi.
+- **Halaman uang: semua data tiruan, jam ikut digeser** (A18, 25 Des 2026): Pengaturan Rekening dan Saldo Bank toko contoh tidak boleh berubah, jadi saldo dan
+  riwayatnya dihitung `A18-tiruan.cjs` dari satu daftar kejadian (`kejadian: 0–6`), sehingga angka antarlangkah selalu nyambung dan tiap langkah bisa direkam ulang
+  sendiri. Direkam lewat tengah malam → jam halaman digeser ke siang, kalau tidak "Hari Ini" kosong. Setelan yang disimpan di satu langkah ikut dibawa ke langkah
+  berikutnya. Teks ber-huruf besar dari gaya (`uppercase`) dicari dengan RegExp `/i`. Sorot tidak dimulai saat guliran belum berhenti (`cek-sop` membacanya sebagai garis memotong tulisan).
+  Kata pemicu klik yang muncul dua kali dalam satu kalimat ("Manajemen Admin, bagian Perizinan Admin") ditulis `Admin#2` atau dengan detik; `susun-reel.py` berhenti kalau urutan kliknya terbalik.
+- **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
+  belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
+  dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
