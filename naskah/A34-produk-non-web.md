@@ -1,6 +1,6 @@
 # A34 · Pesanan lama? Produk Non Web (serial tutorial admin)
 
-- **Status:** naskah versi 1, MENUNGGU persetujuan pemilik. Suara dan rekaman belum dibuat.
+- **Status:** naskah versi 2 (pemilik 26 Des 2026: pesanan lama biasanya tercatat di Excel atau di buku, bukan di chat), MENUNGGU persetujuan pemilik. Suara dan rekaman belum dibuat.
 - **Data:** `naskah/tutorial/A34-produk-non-web.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan (pemilik 25 Des 2026):** Produk Non Web untuk pesanan yang sudah ada sebelum toko memakai Kelolify, atau untuk produk simpel, beserta konsekuensinya.
 - **Batas dengan episode lain:** A08 dan A14 hanya menyinggungnya satu kalimat, A09 sengaja tidak membahasnya. Upload produk biasa ada di A04/A05, menambah pelanggan di A12.
@@ -39,4 +39,4 @@ Dicoba di layar contoh.kelolify.com 26 Des 2026 dini hari, kecuali yang ditandai
 Kasir, pesanan tamu, SKU bersama di Excel, Hadiah, pengiriman sampai resi (A16).
 
 ## Teks WA pengantar
-Halo Kak, ini video cara memasukkan pesanan lama dari chat ke Kelolify, tanpa upload produknya dulu. Ada juga konsekuensinya, jadi Kakak tahu kapan sebaiknya produk tetap di-upload.
+Halo Kak, ini video cara memasukkan pesanan lama dari Excel atau buku catatan ke Kelolify, tanpa upload produknya dulu. Ada juga konsekuensinya, jadi Kakak tahu kapan sebaiknya produk tetap di-upload.
