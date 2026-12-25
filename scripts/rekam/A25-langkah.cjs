@@ -44,7 +44,7 @@ const gbr = (n) => `data:image/jpeg;base64,${fs.readFileSync(path.join(__dirname
 /** Contoh ukuran gambar banner: polos putih, bukan layar Kelolify. */
 const GAYA = `<style>#lapis{position:fixed;inset:0;z-index:2147483000;background:#fff;font-family:Inter,sans-serif;color:#222126;padding:210px 20px 0}#lapis h3{font-size:20px;font-weight:800;margin:0 0 26px;text-align:center}
  #lapis .x{display:flex;align-items:center;gap:8px;margin-bottom:10px;margin-right:52px;font-weight:700;font-size:16px}#lapis .x i{flex:1;height:2px;background:#27228F}#lapis .r{display:flex;gap:10px}#lapis .y{display:flex;flex-direction:column;align-items:center;gap:6px;width:42px;font-weight:700;font-size:16px}#lapis .y i{flex:1;width:2px;background:#27228F}
- #lapis img{display:block;width:100%}#lapis .b{position:relative;flex:1;overflow:hidden;border-radius:10px}#lapis .g{position:absolute;left:0;right:0;background:rgba(20,18,40,.72);color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}</style>`;
+ #lapis img{display:block;width:100%}#lapis .b{position:relative;flex:1;overflow:hidden;border-radius:10px}#lapis .g{position:absolute;left:0;right:0;background:rgba(20,18,40,.88);color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}</style>`;
 const ukuran = `${GAYA}<h3>Ukuran gambar banner</h3><div class=x><i></i><span id=lbr>1500 piksel</span><i></i></div><div class=r><div class=b id=bn><img src="${gbr('gamis')}"></div><div class=y><i></i><span id=tgi>600</span><i></i></div></div>`;
 /** Lembar pilih gambar di HP (tiruan). */
 const galeri = `<style>#lapis{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.5);font-family:Inter,sans-serif;color:#222126}#lapis>div{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:20px 20px 0 0;padding:18px 16px 190px}#lapis h3{font-size:17px;font-weight:800;margin:0 0 14px}
@@ -76,12 +76,12 @@ const halamanRail = async (R) => {
 const nama = { css: 'input[placeholder="Koleksi Lebaran"]' }, slug = { css: 'input[placeholder="koleksi-lebaran"]' }, cari = { css: 'input[placeholder="Cari produk…"]' }, opsi = (t) => ({ css: 'button', t: new RegExp(`^${t}`) });
 const hasil = (t) => ({ css: '.max-h-44 button', t: new RegExp(`^${t}( |$)`) }), chip = (t) => ({ css: 'span.rounded-full', t }), kolom = (l) => ({ css: 'label', t: l, naik: 1 });
 const tulis = async (R, d, v) => { await (await R.el(d)).evaluate((e) => { e.focus({ preventScroll: true }); e.select?.(); }); await R.page.keyboard.type(v); await R.jeda(700); };
+const pilihEmpat = async (R) => { for (const n of ['Gamis Zahira', 'Gamis Zahra', 'Tunik Kirana', 'Khimar Hanum']) { await tulis(R, cari, n); await (await R.el(hasil(n))).evaluate((e) => e.click()); await R.jeda(200); } await lepas(R); };
 const formulir = async (R, sampai) => {
   await siap(R, { ...tokoJadi(), sections: susun(URUT, ['brands']), rails: [] }); await R.buka('/admin/rails/new'); if (sampai < 1) return;
   await tulis(R, nama, 'Koleksi Lebaran'); await lepas(R); await (await R.el({ css: 'button[aria-label=star]' })).evaluate((e) => e.click()); if (sampai < 2) return;
   await (await R.el(opsi('Produk tertentu'))).evaluate((e) => e.click()); await R.jeda(200);
-  for (const n of ['Gamis Zahira', 'Gamis Zahra', 'Tunik Kirana', 'Khimar Hanum']) { await tulis(R, cari, n); await (await R.el(hasil(n))).evaluate((e) => e.click()); await R.jeda(200); }
-  await lepas(R); if (sampai < 3) return;
+  await pilihEmpat(R); if (sampai < 3) return;
   await (await R.el(opsi('Ready Stock'))).evaluate((e) => e.click()); if (sampai < 4) return;
   await (await R.el(opsi('Urutan pilihan saya'))).evaluate((e) => e.click()); await R.jeda(500);
 };
@@ -97,7 +97,7 @@ module.exports = {
     await R.gulir(barisToko('Koleksi Lebaran'), 420, { k: 3, w: 0.4, ms: 900 });
     await R.sorot(barisToko('Koleksi Lebaran'), { k: 3, w: 'baris', nama: 'Koleksi Lebaran', tepi: 0 });
     await siap(R, {}); await R.buka('/admin'); await R.diam({ k: 4, w: 0.05, label: 'halaman admin' });
-    await R.klik(R.nav('Akun'), { k: 4, w: 'Akun', nama: 'Akun', muat: 'Akun Saya' });
+    await R.klik(R.nav('Akun'), { k: 4, w: 'Akun', nama: 'Akun', muat: () => R.el({ t: 'admin@tokocontoh.id' }, 20000) });
     await R.gulir(menu('Tampilan Website'), 400, { k: 5, w: 'Geser', ms: 1000 });
     await R.klik(menu('Tampilan Website'), { k: 5, w: 'Tampilan', nama: 'Tampilan Website', muat: h2('Warna Tema') });
     await R.gulir(tombol('Simpan Susunan'), 480, { k: 6, w: 'empat', ms: 1700 });
@@ -156,7 +156,7 @@ module.exports = {
     const tab = (t) => ({ css: '.fixed button.rounded-full', t }), isian = { css: '.fixed input' };
     await R.sorot(link(0), { k: 30, w: 'link', nama: 'Link tujuan', tepi: 3 });
     await R.klik(rantai(0), { k: 31, w: 'rantai', nama: 'gambar rantai', muat: 'Pilih Tujuan Link' });
-    await R.sorot([tab('URL Manual'), tab('Merek')], { k: 32, w: 'lima', nama: 'lima pilihan', tepi: 5 });
+    await R.sorot(['Halaman', 'Produk', 'Kategori', 'Merek', 'URL Manual'].map(tab), { k: 32, w: 'lima', nama: 'lima pilihan', tepi: 5 });
     await R.sorot(tab('Halaman'), { k: 33, w: 'Halaman,', w2: 'membuka', nama: 'Halaman' });
     await R.gulir({ css: '.fixed button', t: /^Cari Mitra/ }, 560, { k: 33, w: 'menu', ms: 450 });
     await R.sorot({ css: '.fixed button', t: /^Cari Mitra/ }, { k: 33, w: 'misalnya', nama: 'Cari Mitra', tepi: 0 });
@@ -246,7 +246,7 @@ module.exports = {
     await R.sorot(judulToko('Koleksi Lebaran'), { k: 80, w: 'Rail', nama: 'Koleksi Lebaran', tepi: 6 });
     await R.gulir({ css: 'main section a', t: /Khimar Hanum/ }, -1, { k: 81, w: 'digeser', ms: 900 });
     await siap(R, D); await R.buka(TW); await R.diam({ k: 82, w: 0.05, label: 'Tampilan Website' });
-    await R.klik(R.nav('Akun'), { k: 82, w: 'Akun,', nama: 'Akun', muat: 'Akun Saya' });
+    await R.klik(R.nav('Akun'), { k: 82, w: 'Akun,', nama: 'Akun', muat: () => R.el({ t: 'admin@tokocontoh.id' }, 20000) });
     await R.gulir(menu('Rail Custom Beranda'), 400, { k: 82, w: 'geser', ms: 1000 });
     await R.klik(menu('Rail Custom Beranda'), { k: 83, w: 'Rail', nama: 'Rail Custom Beranda', muat: 'Belum ada rail custom' });
     await R.klik(opsi('Buat Rail Baru').css ? { css: 'main a', t: 'Buat Rail Baru' } : 0, { k: 83, w: 'Buat', nama: 'Buat Rail Baru', muat: nama });
@@ -274,13 +274,13 @@ module.exports = {
     await R.gulir(cari, 420, { k: 94, w: 0, ms: 350 });
     await (await R.el(cari)).evaluate((e) => e.focus({ preventScroll: true }));
     await R.ketik('gamis zahira', { k: 94, w: 0.5, per: 0.12, label: 'cari produk' });
-    await R.klik(hasil('Gamis Zahira'), { k: 94, w: 'klik', nama: 'Gamis Zahira' });
+    await R.el(hasil('Gamis Zahira')); await R.diam({ k: 94, w: 2.0, label: 'hasil cari' }); await R.klik(hasil('Gamis Zahira'), { k: 94, w: 'klik', nama: 'Gamis Zahira' });
     for (const [n, w0, w] of [['Gamis Zahra', 1.9, 'Zahra,'], ['Tunik Kirana', 3.1, 'Kirana,'], ['Khimar Hanum', 4.35, 'Hanum.']]) {
       await tulis(R, cari, n.toLowerCase()); await R.el(hasil(n)); await R.diam({ k: 95, w: w0, label: `cari ${n}`, ...T }); await R.klik(hasil(n), { k: 95, w, nama: n });
     }
     await lepas(R);
     await R.sorot({ css: 'button', dalam: chip('Khimar Hanum') }, { k: 96, w: 'tanda', nama: 'tanda silang', tepi: 5 });
-    await R.sorot([chip('Gamis Zahira'), chip('Khimar Hanum'), chip('Gamis Zahra')], { k: 97, w: 'barang', nama: 'empat barang', tepi: 4 });
+    await R.sorot(['Gamis Zahira', 'Gamis Zahra', 'Tunik Kirana', 'Khimar Hanum'].map(chip), { k: 97, w: 'barang', nama: 'empat barang', tepi: 4 });
   },
   s12: async (R) => {
     await formulir(R, 2); await letak(R, opsi('Kategori tertentu'), 320); await R.segmen('12');
@@ -297,7 +297,9 @@ module.exports = {
     await R.sorot([K, M], { k: 101, w: 'boleh', nama: 'boleh lebih dari satu', tepi: 3 });
     await R.sorot(chip('Naura Daily'), { k: 102, w: 'barang', w2: 'kategori', nama: 'Naura Daily', tepi: 4 });
     await R.sorot([K, M], { k: 102, w: 'merek', nama: 'ikut masuk sendiri', tepi: 3 });
-    await R.klik(P, { k: 103, w: 'Produk', nama: 'Produk tertentu', muat: chip('Khimar Hanum') });
+    await R.klik(P, { k: 103, w: 'Produk', nama: 'Produk tertentu', muat: cari });
+    // aplikasi membuang pilihan produk begitu kategori/merek dipilih, jadi empat produk dipilih lagi di luar kamera
+    await pilihEmpat(R); await letak(R, K, 320); await R.diam({ k: 103, w: 2.75, label: 'empat produk dipilih lagi', ...T });
   },
   s13: async (R) => {
     await formulir(R, 2); await letak(R, opsi('Kategori tertentu'), 320); await R.segmen('13');
@@ -316,7 +318,7 @@ module.exports = {
     await R.klik(A, { k: 110, w: 'pilihan', nama: 'Urutan pilihan saya' });
     await R.sorot(A, { k: 110, w: 'sesuai', nama: 'Urutan pilihan saya', tepi: 1 });
     await R.gulir(chip('Tunik Kirana'), 400, { k: 111, w: 0.2, ms: 700 });
-    await R.sorot([chip('Gamis Zahira'), chip('Khimar Hanum'), chip('Gamis Zahra')], { k: 111, w: 'produknya,', nama: 'produk pilihan', tepi: 4 });
+    await R.sorot(['Gamis Zahira', 'Gamis Zahra', 'Tunik Kirana', 'Khimar Hanum'].map(chip), { k: 111, w: 'produknya,', nama: 'produk pilihan', tepi: 4 });
     await R.sorot(opsi('Produk tertentu'), { k: 112, w: 'khusus', nama: 'Produk tertentu', tepi: 1 });
     await R.gulir(B, 400, { k: 113, w: 0, ms: 600 });
     await R.sorot(B, { k: 113, w: 'barang', nama: 'Terbaru', tepi: 1 }); await R.sorot(C, { k: 114, w: 'PO#2', nama: 'PO segera ditutup', tepi: 1 });
