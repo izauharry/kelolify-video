@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A31-patokan-admin-pembeli",
   "potong": {
     "mulai": 0,
-    "selesai": 557.86
+    "selesai": 557.83
   },
   "langkah": [
     {
@@ -51,47 +51,47 @@
     {
       "nomor": 8,
       "judul": "Tandai Sudah Dihubungi",
-      "mulai": 246.141
+      "mulai": 246.031
     },
     {
       "nomor": 9,
       "judul": "Chat WA: satu pesan saja",
-      "mulai": 275.631
+      "mulai": 275.521
     },
     {
       "nomor": 10,
       "judul": "Patokan 4: Lunas belum dikirim",
-      "mulai": 296.031
+      "mulai": 295.921
     },
     {
       "nomor": 11,
       "judul": "Patokan 5: Ongkir belum beres",
-      "mulai": 331.471
+      "mulai": 331.361
     },
     {
       "nomor": 12,
       "judul": "Siap Kirim: serahkan ke gudang",
-      "mulai": 356.121
+      "mulai": 356.011
     },
     {
       "nomor": 13,
       "judul": "Isi Resi, lalu Kabari",
-      "mulai": 417.921
+      "mulai": 417.811
     },
     {
       "nomor": 14,
       "judul": "Pelanggan tanya barangnya",
-      "mulai": 447.302
+      "mulai": 447.192
     },
     {
       "nomor": 15,
       "judul": "Cek Pusat Tindakan tiap minggu",
-      "mulai": 480.922
+      "mulai": 480.812
     },
     {
       "nomor": 16,
       "judul": "Urutan kerja Pusat Tindakan",
-      "mulai": 519.953
+      "mulai": 519.923
     }
   ],
   "kalimat": [
@@ -461,572 +461,572 @@
     },
     {
       "mulai": 223.761,
-      "selesai": 228.481,
+      "selesai": 228.491,
       "teks": "Klik Belum Lunas. Isinya tagihan Barang, DP, dan Ongkir.",
       "sorot": "Belum Lunas",
       "narasiDari": "[friendly] Klik Belum Lunas. Isinya tagihan Barang, d.p., dan Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/050.mp3"
     },
     {
-      "mulai": 228.781,
-      "selesai": 232.681,
+      "mulai": 228.791,
+      "selesai": 232.571,
       "teks": "Klik DP untuk melihat siapa yang belum bayar uang muka PO.",
       "sorot": "DP",
       "narasiDari": "[warmly] Klik d.p. untuk melihat siapa yang belum bayar uang muka p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/051.mp3"
     },
     {
-      "mulai": 232.981,
-      "selesai": 237.301,
+      "mulai": 232.871,
+      "selesai": 237.191,
       "teks": "Contohnya Indah, tagihannya masih sisa Rp350.000.",
       "narasiDari": "[friendly] Contohnya Indah, tagihannya masih sisa tiga ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/052.mp3"
     },
     {
-      "mulai": 237.601,
-      "selesai": 241.901,
+      "mulai": 237.491,
+      "selesai": 241.791,
       "teks": "Klik Chat WA. Pesannya sudah dibuatkan, lengkap dengan link bayarnya.",
       "sorot": "Chat WA",
       "narasiDari": "[friendly] Klik Chat w.a. Pesannya sudah dibuatkan, lengkap dengan link bayarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/053.mp3"
     },
     {
-      "mulai": 242.201,
-      "selesai": 246.041,
+      "mulai": 242.091,
+      "selesai": 245.931,
       "teks": "Baca dulu pesannya, klik Buka WhatsApp, lalu kirim.",
       "sorot": "Buka WhatsApp",
       "narasiDari": "[friendly] Baca dulu pesannya, klik Buka WhatsApp, lalu kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/054.mp3"
     },
     {
-      "mulai": 246.491,
-      "selesai": 251.031,
+      "mulai": 246.381,
+      "selesai": 250.921,
       "teks": "Waktu Anda kembali dari WhatsApp, muncul pertanyaan: sudah menghubungi Indah?",
       "narasiDari": "[cheerfully] Waktu Anda kembali dari WhatsApp, muncul pertanyaan: sudah menghubungi Indah? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/055.mp3"
     },
     {
-      "mulai": 251.331,
-      "selesai": 255.111,
+      "mulai": 251.221,
+      "selesai": 255.001,
       "teks": "Indah janji bayar tiga hari lagi, jadi pilih 3 hari.",
       "sorot": "3 hari",
       "narasiDari": "[friendly] Indah janji bayar tiga hari lagi, jadi pilih tiga hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/056.mp3"
     },
     {
-      "mulai": 255.411,
-      "selesai": 258.861,
+      "mulai": 255.301,
+      "selesai": 258.751,
       "teks": "Tulis janjinya di Catatan, supaya admin lain juga tahu.",
       "sorot": "Catatan",
       "narasiDari": "[friendly] Tulis janjinya di Catatan, supaya admin lain juga tahu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/057.mp3"
     },
     {
-      "mulai": 259.161,
-      "selesai": 263.511,
+      "mulai": 259.051,
+      "selesai": 263.401,
       "teks": "Klik Tandai Sudah Dihubungi. Tagihan Indah pindah ke tab Ditunda.",
       "sorot": "Tandai Sudah Dihubungi",
       "narasiDari": "[friendly] Klik Tandai Sudah Dihubungi. Tagihan Indah pindah ke tab Ditunda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/058.mp3"
     },
     {
-      "mulai": 263.811,
-      "selesai": 267.631,
+      "mulai": 263.701,
+      "selesai": 267.521,
       "teks": "Tiga hari lagi, tagihannya muncul sendiri di Perlu dihubungi.",
       "sorot": "Perlu dihubungi",
       "narasiDari": "[friendly] Tiga hari lagi, tagihannya muncul sendiri di Perlu dihubungi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/059.mp3"
     },
     {
-      "mulai": 267.931,
-      "selesai": 272.001,
+      "mulai": 267.821,
+      "selesai": 271.891,
       "teks": "Jadi Indah tidak ditagih dua kali oleh admin yang berbeda.",
       "narasiDari": "[warmly] Jadi Indah tidak ditagih dua kali oleh admin yang berbeda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/060.mp3"
     },
     {
-      "mulai": 272.301,
-      "selesai": 275.531,
+      "mulai": 272.191,
+      "selesai": 275.421,
       "teks": "Mau menghubungi Indah lebih cepat? Klik Munculkan Sekarang.",
       "sorot": "Munculkan Sekarang",
       "narasiDari": "[friendly] Mau menghubungi Indah lebih cepat? Klik Munculkan Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/061.mp3"
     },
     {
-      "mulai": 275.981,
-      "selesai": 279.231,
+      "mulai": 275.871,
+      "selesai": 279.121,
       "teks": "Kadang satu pelanggan punya beberapa urusan sekaligus.",
       "narasiDari": "[cheerfully] Kadang satu pelanggan punya beberapa urusan sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/062.mp3"
     },
     {
-      "mulai": 279.531,
-      "selesai": 282.521,
+      "mulai": 279.421,
+      "selesai": 282.411,
       "teks": "Klik nama pelanggannya. Kita coba klik nama Indah.",
       "narasiDari": "[friendly] Klik nama pelanggannya. Kita coba klik nama Indah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/063.mp3"
     },
     {
-      "mulai": 282.821,
-      "selesai": 286.681,
+      "mulai": 282.711,
+      "selesai": 286.571,
       "teks": "Barang ready, tagihan, dan ongkirnya tampil di satu halaman.",
       "narasiDari": "[friendly] Barang redi, tagihan, dan ongkirnya tampil di satu halaman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/064.mp3"
     },
     {
-      "mulai": 286.981,
-      "selesai": 291.901,
+      "mulai": 286.871,
+      "selesai": 291.791,
       "teks": "Di bawah ada Pesan WA yang disiapkan, isinya rangkuman semua urusan tadi.",
       "sorot": "Pesan WA yang disiapkan",
       "narasiDari": "[friendly] Di bawah ada Pesan w.a. yang disiapkan, isinya rangkuman semua urusan tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/065.mp3"
     },
     {
-      "mulai": 292.201,
-      "selesai": 295.931,
+      "mulai": 292.091,
+      "selesai": 295.821,
       "teks": "Jadi Indah cukup dikirimi satu pesan, bukan tiga.",
       "narasiDari": "[friendly] Jadi Indah cukup dikirimi satu pesan, bukan tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/066.mp3"
     },
     {
-      "mulai": 296.381,
-      "selesai": 300.911,
+      "mulai": 296.271,
+      "selesai": 300.801,
       "teks": "Patokan keempat, barang yang sudah lunas tapi belum diatur pengirimannya.",
       "narasiDari": "[cheerfully] Patokan keempat, barang yang sudah lunas tapi belum diatur pengirimannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/067.mp3"
     },
     {
-      "mulai": 301.211,
-      "selesai": 305.461,
+      "mulai": 301.101,
+      "selesai": 305.351,
       "teks": "Kembali ke Keep Sudah Ready, lalu klik Lunas belum dikirim.",
       "sorot": "Lunas belum dikirim",
       "narasiDari": "[friendly] Kembali ke kip Sudah redi, lalu klik Lunas belum dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/068.mp3"
     },
     {
-      "mulai": 305.761,
-      "selesai": 310.151,
+      "mulai": 305.651,
+      "selesai": 310.041,
       "teks": "Di sini ada barang Rara, yang pembayarannya tadi sudah dikonfirmasi.",
       "narasiDari": "[warmly] Di sini ada barang Rara, yang pembayarannya tadi sudah dikonfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/069.mp3"
     },
     {
-      "mulai": 310.451,
-      "selesai": 314.381,
+      "mulai": 310.341,
+      "selesai": 314.271,
       "teks": "Tanya dulu ke Rara, mau dikirim sekarang atau dititip dulu.",
       "narasiDari": "[friendly] Tanya dulu ke Rara, mau dikirim sekarang atau dititip dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/070.mp3"
     },
     {
-      "mulai": 314.681,
-      "selesai": 319.201,
+      "mulai": 314.571,
+      "selesai": 319.091,
       "teks": "Kalau mau dikirim, klik Buat Pengiriman, lalu pilih alamat dan kurirnya.",
       "sorot": "Buat Pengiriman",
       "narasiDari": "[friendly] Kalau mau dikirim, klik Buat Pengiriman, lalu pilih alamat dan kurirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/071.mp3"
     },
     {
-      "mulai": 319.501,
-      "selesai": 323.591,
+      "mulai": 319.391,
+      "selesai": 323.481,
       "teks": "Ada juga pelanggan yang sudah lunas, tapi alamatnya belum ada.",
       "narasiDari": "[friendly] Ada juga pelanggan yang sudah lunas, tapi alamatnya belum ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/072.mp3"
     },
     {
-      "mulai": 323.891,
-      "selesai": 327.271,
+      "mulai": 323.781,
+      "selesai": 327.161,
       "teks": "Daftarnya di kartu Alamat Belum Ada, kelompok Pengiriman.",
       "sorot": "Alamat Belum Ada",
       "narasiDari": "[friendly] Daftarnya di kartu Alamat Belum Ada, kelompok Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/073.mp3"
     },
     {
-      "mulai": 327.571,
-      "selesai": 331.371,
+      "mulai": 327.461,
+      "selesai": 331.261,
       "teks": "Klik Chat WA, dan pesan untuk meminta alamatnya sudah siap.",
       "sorot": "Chat WA",
       "narasiDari": "[friendly] Klik Chat w.a., dan pesan untuk meminta alamatnya sudah siap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/074.mp3"
     },
     {
-      "mulai": 331.821,
-      "selesai": 335.541,
+      "mulai": 331.711,
+      "selesai": 335.431,
       "teks": "Patokan kelima, paket yang masih tertahan karena ongkir.",
       "narasiDari": "[cheerfully] Patokan kelima, paket yang masih tertahan karena ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/075.mp3"
     },
     {
-      "mulai": 335.841,
-      "selesai": 339.881,
+      "mulai": 335.731,
+      "selesai": 339.771,
       "teks": "Perlu Atur Ongkir artinya ongkirnya belum Anda isi.",
       "sorot": "Perlu Atur Ongkir",
       "narasiDari": "[friendly] Perlu Atur Ongkir artinya ongkirnya belum Anda isi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/076.mp3"
     },
     {
-      "mulai": 340.181,
-      "selesai": 343.131,
+      "mulai": 340.071,
+      "selesai": 343.021,
       "teks": "Klik Detail Kiriman, lalu Set Ongkir.",
       "sorot": "Detail Kiriman",
       "narasiDari": "[friendly] Klik Detail Kiriman, lalu Set Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/077.mp3"
     },
     {
-      "mulai": 343.431,
-      "selesai": 347.891,
+      "mulai": 343.321,
+      "selesai": 347.781,
       "teks": "Menunggu Ongkir Dibayar artinya pelanggan belum membayar ongkirnya.",
       "sorot": "Menunggu Ongkir Dibayar",
       "narasiDari": "[warmly] Menunggu Ongkir Dibayar artinya pelanggan belum membayar ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/078.mp3"
     },
     {
-      "mulai": 348.191,
-      "selesai": 352.261,
+      "mulai": 348.081,
+      "selesai": 352.151,
       "teks": "Klik Chat WA untuk mengingatkan, sama seperti menagih Indah tadi.",
       "sorot": "Chat WA",
       "narasiDari": "[friendly] Klik Chat w.a. untuk mengingatkan, sama seperti menagih Indah tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/079.mp3"
     },
     {
-      "mulai": 352.561,
-      "selesai": 356.021,
+      "mulai": 352.451,
+      "selesai": 355.911,
       "teks": "Kalau ongkirnya sudah beres, paketnya pindah ke Siap Packing.",
       "sorot": "Siap Packing",
       "narasiDari": "[friendly] Kalau ongkirnya sudah beres, paketnya pindah ke Siap Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/080.mp3"
     },
     {
-      "mulai": 356.471,
-      "selesai": 361.211,
+      "mulai": 356.361,
+      "selesai": 361.101,
       "teks": "Siap Packing belum tentu dikirim hari ini, jadi paketnya dipilah dulu.",
       "narasiDari": "[cheerfully] Siap Packing belum tentu dikirim hari ini, jadi paketnya dipilah dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/081.mp3"
     },
     {
-      "mulai": 361.511,
-      "selesai": 366.741,
+      "mulai": 361.401,
+      "selesai": 366.631,
       "teks": "Klik Keep & Kirim, lalu pilih tab Pengiriman. Mulai dari bagian Dikemas.",
       "sorot": "Pengiriman",
       "narasiDari": "[friendly] Klik kip dan Kirim, lalu pilih tab Pengiriman. Mulai dari bagian Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/082.mp3"
     },
     {
-      "mulai": 367.041,
-      "selesai": 371.621,
+      "mulai": 366.931,
+      "selesai": 371.511,
       "teks": "Baca catatan paketnya, karena ada pelanggan yang minta dikirim tanggal tertentu.",
       "narasiDari": "[friendly] Baca catatan paketnya, karena ada pelanggan yang minta dikirim tanggal tertentu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/083.mp3"
     },
     {
-      "mulai": 371.921,
-      "selesai": 376.621,
+      "mulai": 371.811,
+      "selesai": 376.511,
       "teks": "Centang paket yang pasti dikirim hari ini, lalu klik Tandai Siap Kirim.",
       "sorot": "Tandai Siap Kirim",
       "narasiDari": "[friendly] Centang paket yang pasti dikirim hari ini, lalu klik Tandai Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/084.mp3"
     },
     {
-      "mulai": 376.921,
-      "selesai": 381.091,
+      "mulai": 376.811,
+      "selesai": 380.981,
       "teks": "Siap Kirim itu tanda ke gudang bahwa barangnya boleh disiapkan.",
       "sorot": "Siap Kirim",
       "narasiDari": "[friendly] Siap Kirim itu tanda ke gudang bahwa barangnya boleh disiapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/085.mp3"
     },
     {
-      "mulai": 381.391,
-      "selesai": 384.621,
+      "mulai": 381.281,
+      "selesai": 384.511,
       "teks": "Dari situ, admin gudang membuka Rekap Produk.",
       "sorot": "Rekap Produk",
       "narasiDari": "[friendly] Dari situ, admin gudang membuka Rekap Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/086.mp3"
     },
     {
-      "mulai": 384.921,
-      "selesai": 388.811,
+      "mulai": 384.811,
+      "selesai": 388.701,
       "teks": "Isinya daftar barang yang harus diambil dari rak untuk semua paket.",
       "narasiDari": "[warmly] Isinya daftar barang yang harus diambil dari rak untuk semua paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/087.mp3"
     },
     {
-      "mulai": 389.111,
-      "selesai": 392.521,
+      "mulai": 389.001,
+      "selesai": 392.411,
       "teks": "Jadi ambil barangnya sekali jalan, tidak bolak-balik.",
       "narasiDari": "[friendly] Jadi ambil barangnya sekali jalan, tidak bolak-balik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/088.mp3"
     },
     {
-      "mulai": 392.821,
-      "selesai": 397.231,
+      "mulai": 392.711,
+      "selesai": 397.121,
       "teks": "Siang waktunya menyiapkan pesanan, jadi sepakati jam batasnya.",
       "narasiDari": "[friendly] Siang waktunya menyiapkan pesanan, jadi sepakati jam batasnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/089.mp3"
     },
     {
-      "mulai": 397.531,
-      "selesai": 401.481,
+      "mulai": 397.421,
+      "selesai": 401.371,
       "teks": "Misalnya, semua paket ditandai sebelum jam 1 siang.",
       "narasiDari": "[friendly] Misalnya, semua paket ditandai sebelum jam satu siang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/090.mp3"
     },
     {
-      "mulai": 401.781,
-      "selesai": 404.831,
+      "mulai": 401.671,
+      "selesai": 404.721,
       "teks": "Kalau barang di rak kurang, gudang mengabari Anda.",
       "narasiDari": "[friendly] Kalau barang di rak kurang, gudang mengabari Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/091.mp3"
     },
     {
-      "mulai": 405.131,
-      "selesai": 409.451,
+      "mulai": 405.021,
+      "selesai": 409.341,
       "teks": "Anda yang tanya ke pelanggan, mau menunggu atau isi paketnya diubah.",
       "narasiDari": "[friendly] Anda yang tanya ke pelanggan, mau menunggu atau isi paketnya diubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/092.mp3"
     },
     {
-      "mulai": 409.751,
-      "selesai": 414.051,
+      "mulai": 409.641,
+      "selesai": 413.941,
       "teks": "Tidak ada admin gudang? Anda kerjakan sendiri, urutannya tetap sama.",
       "narasiDari": "[friendly] Tidak ada admin gudang? Anda kerjakan sendiri, urutannya tetap sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/093.mp3"
     },
     {
-      "mulai": 414.351,
-      "selesai": 417.821,
+      "mulai": 414.241,
+      "selesai": 417.711,
       "teks": "Cara kerja admin gudang kita bahas lengkap di video berikutnya.",
       "narasiDari": "[friendly] Cara kerja admin gudang kita bahas lengkap di video berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/094.mp3"
     },
     {
-      "mulai": 418.271,
-      "selesai": 423.262,
+      "mulai": 418.161,
+      "selesai": 423.152,
       "teks": "Gudang mengemas dan menandai paketnya dikirim, lalu sore kurir datang.",
       "narasiDari": "[cheerfully] Gudang mengemas dan menandai paketnya dikirim, lalu sore kurir datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/095.mp3"
     },
     {
-      "mulai": 423.562,
-      "selesai": 428.202,
+      "mulai": 423.452,
+      "selesai": 428.092,
       "teks": "Nomor resinya biasanya baru keluar besok, jadi diisinya besok pagi.",
       "narasiDari": "[warmly] Nomor resinya biasanya baru keluar besok, jadi diisinya besok pagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/096.mp3"
     },
     {
-      "mulai": 428.502,
-      "selesai": 433.412,
+      "mulai": 428.392,
+      "selesai": 433.302,
       "teks": "Besok paginya, klik Sedang Dikirim, lalu centang paket yang kemarin dikirim.",
       "sorot": "Sedang Dikirim",
       "narasiDari": "[friendly] Besok paginya, klik Sedang Dikirim, lalu centang paket yang kemarin dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/097.mp3"
     },
     {
-      "mulai": 433.712,
-      "selesai": 438.162,
+      "mulai": 433.602,
+      "selesai": 438.052,
       "teks": "Klik Isi Resi, tempel nomor resinya, lalu klik Simpan Resi.",
       "sorot": "Isi Resi",
       "narasiDari": "[friendly] Klik Isi Resi, tempel nomor resinya, lalu klik Simpan Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/098.mp3"
     },
     {
-      "mulai": 438.462,
-      "selesai": 442.462,
+      "mulai": 438.352,
+      "selesai": 442.352,
       "teks": "Setelah itu, klik Kabari. Pesan resinya sudah siap di WhatsApp.",
       "sorot": "Kabari",
       "narasiDari": "[friendly] Setelah itu, klik Kabari. Pesan resinya sudah siap di WhatsApp. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/099.mp3"
     },
     {
-      "mulai": 442.762,
-      "selesai": 447.202,
+      "mulai": 442.652,
+      "selesai": 447.092,
       "teks": "Kerjakan ini sebelum membalas chat, supaya yang bertanya resi berkurang.",
       "narasiDari": "[friendly] Kerjakan ini sebelum membalas chat, supaya yang bertanya resi berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/100.mp3"
     },
     {
-      "mulai": 447.652,
-      "selesai": 451.012,
+      "mulai": 447.542,
+      "selesai": 450.902,
       "teks": "Pelanggan sering tanya, \"Kak, barangku sudah sampai mana?\"",
       "narasiDari": "[friendly] Pelanggan sering tanya, \"Kak, barangku sudah sampai mana?\" {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/101.mp3"
     },
     {
-      "mulai": 451.312,
-      "selesai": 455.502,
+      "mulai": 451.202,
+      "selesai": 455.392,
       "teks": "Klik Keep & Kirim, lalu cari nama pelanggannya di tab Keep.",
       "sorot": "Keep",
       "narasiDari": "[friendly] Klik kip dan Kirim, lalu cari nama pelanggannya di tab kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/102.mp3"
     },
     {
-      "mulai": 455.802,
-      "selesai": 459.632,
+      "mulai": 455.692,
+      "selesai": 459.522,
       "teks": "Kalau ada di Belum Ready, barangnya masih ditunggu dari supplier.",
       "sorot": "Belum Ready",
       "narasiDari": "[friendly] Kalau ada di Belum redi, barangnya masih ditunggu dari supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/103.mp3"
     },
     {
-      "mulai": 459.932,
-      "selesai": 465.132,
+      "mulai": 459.822,
+      "selesai": 465.022,
       "teks": "Lihat labelnya: PO-nya masih buka, sudah ditutup, atau sedang diproduksi.",
       "narasiDari": "[friendly] Lihat labelnya: p.o.-nya masih buka, sudah ditutup, atau sedang diproduksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/104.mp3"
     },
     {
-      "mulai": 465.432,
-      "selesai": 469.162,
+      "mulai": 465.322,
+      "selesai": 469.052,
       "teks": "Perlu perkiraan datangnya? Tanyakan ke admin yang mengurus supplier.",
       "narasiDari": "[warmly] Perlu perkiraan datangnya? Tanyakan ke admin yang mengurus supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/105.mp3"
     },
     {
-      "mulai": 469.462,
-      "selesai": 473.682,
+      "mulai": 469.352,
+      "selesai": 473.572,
       "teks": "Kalau ada di Sudah Ready, cek labelnya: sudah lunas atau belum.",
       "sorot": "Sudah Ready",
       "narasiDari": "[friendly] Kalau ada di Sudah redi, cek labelnya: sudah lunas atau belum. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/106.mp3"
     },
     {
-      "mulai": 473.982,
-      "selesai": 477.282,
+      "mulai": 473.872,
+      "selesai": 477.172,
       "teks": "Kalau tidak ada di Keep, cari namanya di tab Pengiriman.",
       "sorot": "Pengiriman",
       "narasiDari": "[friendly] Kalau tidak ada di kip, cari namanya di tab Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/107.mp3"
     },
     {
-      "mulai": 477.582,
-      "selesai": 480.822,
+      "mulai": 477.472,
+      "selesai": 480.712,
       "teks": "Kalau paketnya sudah dikirim, nomor resinya ada di sana.",
       "narasiDari": "[friendly] Kalau paketnya sudah dikirim, nomor resinya ada di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/108.mp3"
     },
     {
-      "mulai": 481.272,
-      "selesai": 484.302,
+      "mulai": 481.162,
+      "selesai": 484.192,
       "teks": "Ada tiga kartu yang cukup dicek seminggu sekali.",
       "narasiDari": "[cheerfully] Ada tiga kartu yang cukup dicek seminggu sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/109.mp3"
     },
     {
-      "mulai": 484.602,
-      "selesai": 489.112,
+      "mulai": 484.492,
+      "selesai": 489.002,
       "teks": "Paket Belum Diterima, isinya paket yang sudah dikirim 14 hari lebih.",
       "sorot": "Paket Belum Diterima",
       "narasiDari": "[friendly] Paket Belum Diterima, isinya paket yang sudah dikirim empat belas hari lebih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/110.mp3"
     },
     {
-      "mulai": 489.412,
-      "selesai": 493.062,
+      "mulai": 489.302,
+      "selesai": 492.952,
       "teks": "Klik Chat WA untuk bertanya apakah paketnya sudah sampai.",
       "sorot": "Chat WA",
       "narasiDari": "[friendly] Klik Chat w.a. untuk bertanya apakah paketnya sudah sampai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/111.mp3"
     },
     {
-      "mulai": 493.362,
-      "selesai": 497.402,
+      "mulai": 493.252,
+      "selesai": 497.292,
       "teks": "Kalau sudah, klik Detail Pengiriman, lalu Tandai Diterima.",
       "sorot": "Tandai Diterima",
       "narasiDari": "[friendly] Kalau sudah, klik Detail Pengiriman, lalu Tandai Diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/112.mp3"
     },
     {
-      "mulai": 497.702,
-      "selesai": 500.972,
+      "mulai": 497.592,
+      "selesai": 500.862,
       "teks": "Kalau kartu ini belum ada di toko Anda, lewati saja.",
       "narasiDari": "[friendly] Kalau kartu ini belum ada di toko Anda, lewati saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/113.mp3"
     },
     {
-      "mulai": 501.272,
-      "selesai": 506.733,
+      "mulai": 501.162,
+      "selesai": 506.623,
       "teks": "Piutang Kirim Tanpa Lunas, artinya barangnya sudah dikirim tapi belum lunas.",
       "sorot": "Piutang Kirim Tanpa Lunas",
       "narasiDari": "[warmly] Piutang Kirim Tanpa Lunas, artinya barangnya sudah dikirim tapi belum lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/114.mp3"
     },
     {
-      "mulai": 507.033,
-      "selesai": 510.903,
+      "mulai": 506.923,
+      "selesai": 510.793,
       "teks": "Tagih yang paling lama dulu, karena barangnya sudah keluar dari toko.",
       "narasiDari": "[friendly] Tagih yang paling lama dulu, karena barangnya sudah keluar dari toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/115.mp3"
     },
     {
-      "mulai": 511.203,
-      "selesai": 515.653,
+      "mulai": 511.093,
+      "selesai": 515.623,
       "teks": "Kelebihan DP, artinya uang muka pelanggan masih ada sisanya.",
       "sorot": "Kelebihan DP",
       "narasiDari": "[friendly] Kelebihan dé-pé, artinya uang muka pelanggan masih ada sisanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/116.mp3"
     },
     {
-      "mulai": 515.953,
-      "selesai": 519.853,
+      "mulai": 515.923,
+      "selesai": 519.823,
       "teks": "Klik Buka Tagihan, lalu kembalikan sisanya ke saldo pelanggan.",
       "sorot": "Buka Tagihan",
       "narasiDari": "[friendly] Klik Buka Tagihan, lalu kembalikan sisanya ke saldo pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/117.mp3"
     },
     {
-      "mulai": 520.303,
-      "selesai": 523.873,
+      "mulai": 520.273,
+      "selesai": 523.843,
       "teks": "Jadi, ini urutan kerja admin pembeli setiap hari.",
       "narasiDari": "[cheerfully] Jadi, ini urutan kerja admin pembeli setiap hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/118.mp3"
     },
     {
-      "mulai": 524.173,
-      "selesai": 528.153,
+      "mulai": 524.143,
+      "selesai": 528.123,
       "teks": "Pagi, isi dulu resi paket kemarin, lalu klik Kabari.",
       "sorot": "Kabari",
       "narasiDari": "[friendly] Pagi, isi dulu resi paket kemarin, lalu klik Kabari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/119.mp3"
     },
     {
-      "mulai": 528.453,
-      "selesai": 533.223,
+      "mulai": 528.423,
+      "selesai": 533.193,
       "teks": "Sambil membalas chat, buka Pusat Tindakan dan konfirmasi pembayaran yang masuk.",
       "sorot": "Pusat Tindakan",
       "narasiDari": "[friendly] Sambil membalas chat, buka Pusat Tindakan dan konfirmasi pembayaran yang masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/120.mp3"
     },
     {
-      "mulai": 533.523,
-      "selesai": 538.193,
+      "mulai": 533.493,
+      "selesai": 538.163,
       "teks": "Setelah itu, buat tagihan yang belum ada, dan ingatkan yang Belum Lunas.",
       "sorot": "Belum Lunas",
       "narasiDari": "[friendly] Setelah itu, buat tagihan yang belum ada, dan ingatkan yang Belum Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/121.mp3"
     },
     {
-      "mulai": 538.493,
-      "selesai": 542.803,
+      "mulai": 538.463,
+      "selesai": 542.773,
       "teks": "Lanjut atur pengiriman barang yang sudah lunas, dan bereskan ongkirnya.",
       "narasiDari": "[friendly] Lanjut atur pengiriman barang yang sudah lunas, dan bereskan ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/122.mp3"
     },
     {
-      "mulai": 543.103,
-      "selesai": 546.913,
+      "mulai": 543.073,
+      "selesai": 546.883,
       "teks": "Sebelum jam batas, tandai paket hari ini jadi Siap Kirim.",
       "sorot": "Siap Kirim",
       "narasiDari": "[warmly] Sebelum jam batas, tandai paket hari ini jadi Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/123.mp3"
     },
     {
-      "mulai": 547.213,
-      "selesai": 552.143,
+      "mulai": 547.183,
+      "selesai": 552.113,
       "teks": "Siang, pesanannya disiapkan. Sore, kurir datang mengambil paketnya.",
       "narasiDari": "[cheerfully] Siang, pesanannya disiapkan. Sore, kurir datang mengambil paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A31-patokan-admin-pembeli/124.mp3"
     },
     {
-      "mulai": 552.443,
-      "selesai": 557.063,
+      "mulai": 552.413,
+      "selesai": 557.033,
       "teks": "Bingung mulai dari mana? Lihat Kerjakan Dulu. Selamat bekerja!",
       "sorot": "Kerjakan Dulu",
       "narasiDari": "[cheerfully] Bingung mulai dari mana? Lihat Kerjakan Dulu. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
