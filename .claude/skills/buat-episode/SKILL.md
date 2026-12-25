@@ -283,6 +283,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    selesai ±27 menit. Tiap episode memakai worktree sendiri (`out/kerja-<id>`, `node_modules` = junction), jadi cabang di folder utama tidak perlu diganti.
    **Memori PC tetap bisa habis dengan 4 tab** (A12, 24 Des 2026: kode 0xC000012D, gagal tiga kali karena aplikasi Android/WSA dan Chrome terbuka): cek sisa commit
    Windows sebelum mulai; di bawah ±4 GB pakai `--serentak 2` dan `--cache-video 300` (A15: 12 bingkai/dtk, episode 11 menit selesai 54 menit tanpa gagal). Jalankan ulang perintah yang sama: potongan yang jadi dipakai lagi.
+   **RAM PC 32 GB sejak 25 Des 2026:** `--serentak 4 --cache-video 600` lancar (A23, 16–19 bingkai/dtk). PC mati di tengah render: cek jumlah bingkai tiap potongan, lalu jalankan ulang.
+   **Tanda lolos dibuat sesudah commit terakhir:** kuncinya ikut berubah bila `scripts/rekam/` berubah, jadi jalankan cek-sop pada commit yang dikirim ke PC, baru bungkus asetnya.
 8. **Render**: kirim pratinjau ringan (`--scale=0.5`, ±8 menit) dulu; render penuh satu versi bernarasi
    hanya sesudah pratinjau di-OK. Audio saja yang berubah → ganti trek audio, jangan render ulang video.
 
