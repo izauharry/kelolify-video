@@ -41,6 +41,7 @@ const Pecah: React.FC<{ t: number }> = ({ t }) => {
       {t > 0 && t < 0.5 ? (
         <svg width="1080" height="900" viewBox="-540 -450 1080 900" style={{ position: "absolute", left: 0, top: 480, overflow: "visible" }} aria-hidden>
           {Array.from({ length: 12 }, (_, i) => {
+            if (i > 3 && i < 8) return null; // tepat di bawah judul
             const a = Math.PI + (i / 11) * Math.PI;
             const d = 260 + 330 * maju01(t, 0, 0.5);
             const p = 110 * (1 - t / 0.5);

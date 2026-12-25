@@ -1,6 +1,6 @@
 # R06 · Salah kirim warna
 
-- **Status:** naskah disetujui pemilik 25 Des 2026; suara di-ACC 25 Des 19.06 WIB; pratinjau animasi menunggu ACC
+- **Status:** naskah disetujui pemilik 25 Des 2026; suara di-ACC 25 Des 19.06 WIB; pratinjau di-ACC 25 Des 19.31 WIB, render penuh
 - **Seri:** Sehari Jadi Admin PO, episode 6 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SalahKirimWarna`
 - **Durasi:** perkiraan 50 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
