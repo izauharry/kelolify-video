@@ -148,7 +148,7 @@ const LayarScan: React.FC<{ t: number }> = ({ t }) => {
   const salah = t > BIP.navy && t < 25.75;
   const hitung = (t >= BIP.hijab ? 1 : 0) + (t >= BIP.black ? 1 : 0);
   const lengkap = hitung === 2;
-  const lonjak = 1 + 0.35 * (Math.max(0, 1 - Math.abs(t - BIP.hijab - 0.08) / 0.16) + Math.max(0, 1 - Math.abs(t - BIP.black - 0.08) / 0.16));
+  const lonjak = 1 + 0.1 * (Math.max(0, 1 - Math.abs(t - BIP.hijab - 0.08) / 0.16) + Math.max(0, 1 - Math.abs(t - BIP.black - 0.08) / 0.16));
   const kedip = salah && t < 23.9 ? 0.5 + 0.5 * Math.cos((t - BIP.navy) * 18) : 1;
   return (
     <div style={{ position: "absolute", inset: "58px 0 0 0", backgroundColor: warna.kertas, overflow: "hidden" }}>
