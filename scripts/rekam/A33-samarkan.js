@@ -9,6 +9,10 @@
   const daun = (a, re) => [...a.querySelectorAll('*')].some((e) => e.children.length === 0 && re.test(isi(e)));
   const saring = () => {
     const l = location.pathname;
+    // Pusat Tindakan: daftar pelanggan disembunyikan; Harga Belum Diisi menyisakan satu barang coba yang namanya diganti Khimar Kinanti.
+    if (l === '/admin/pusat-tindakan') { for (const e of document.querySelectorAll('main *')) if (e.children.length === 0 && isi(e) === 'Kerjakan Dulu') { let k = e; while (k && parseFloat(getComputedStyle(k).borderTopLeftRadius) < 12) k = k.parentElement; tutup(k); } }
+    if (l === '/admin/pusat-tindakan/harga-belum-diisi') for (const a of document.querySelectorAll('main article')) if (!/Khimar Kinanti|UJI T4 1207/.test(a.innerText)) tutup(a);
+    if (/^\/admin\/pusat-tindakan/.test(l)) for (const e of document.querySelectorAll('main *')) if (e.children.length === 0) { if (/^3 produk · 8 pcs/.test(isi(e))) e.textContent = '1 produk · 2 pcs menunggu harga'; if (isi(e) === 'terlama 42 hari') e.textContent = 'terlama 19 hari'; }
     if (/^\/admin\/(preorder|products)$/.test(l)) {
       let ada = 0;
       for (const h of document.querySelectorAll('main a, main article, main li, main div')) {
@@ -23,6 +27,7 @@
     }
   };
   const ganti = (s) => s
+    .replace(/UJI T4 1207 Gamis PO/g, 'Khimar Kinanti')
     .replace(/(?<![\d.#])0\d{9,15}(?!\d)/g, (n) => `08xx-xxxx-${n.slice(-4)}`)
     .replace(/(?<![\d.#])62\d{9,13}(?!\d)/g, (n) => `628xx-xxxx-${n.slice(-4)}`)
     .replace(/[\w.]+@(kelolify\.com|mitrahub\.\w+)/g, 'admin@tokocontoh.id');

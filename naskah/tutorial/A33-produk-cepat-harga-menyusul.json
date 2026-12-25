@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A33-produk-cepat-harga-menyusul",
   "potong": {
     "mulai": 0,
-    "selesai": 375.48
+    "selesai": 373.19
   },
   "langkah": [
     {
@@ -36,52 +36,52 @@
     {
       "nomor": 5,
       "judul": "Selama harga kosong",
-      "mulai": 126.571
+      "mulai": 124.681
     },
     {
       "nomor": 6,
       "judul": "DP nominal atau persen",
-      "mulai": 160.501
+      "mulai": 158.611
     },
     {
       "nomor": 7,
       "judul": "Isi yang dipesan saja",
-      "mulai": 184.281
+      "mulai": 182.391
     },
     {
       "nomor": 8,
       "judul": "Kalau nolnya kelebihan",
-      "mulai": 215.421
+      "mulai": 213.531
     },
     {
       "nomor": 9,
       "judul": "Sebelum dan sesudah",
-      "mulai": 236.941
+      "mulai": 235.051
     },
     {
       "nomor": 10,
       "judul": "Telanjur DP persen",
-      "mulai": 274.022
+      "mulai": 271.732
     },
     {
       "nomor": 11,
       "judul": "Kapan harga harus diisi",
-      "mulai": 293.072
+      "mulai": 290.782
     },
     {
       "nomor": 12,
       "judul": "Untungnya buat toko Anda",
-      "mulai": 313.942
+      "mulai": 311.652
     },
     {
       "nomor": 13,
       "judul": "Yang perlu dijaga",
-      "mulai": 332.173
+      "mulai": 329.883
     },
     {
       "nomor": 14,
       "judul": "Pilih cara yang pas",
-      "mulai": 360.113
+      "mulai": 357.823
     }
   ],
   "kalimat": [
@@ -283,441 +283,441 @@
     },
     {
       "mulai": 112.481,
-      "selesai": 117.341,
-      "teks": "Misalnya Hesti, levelnya Reseller, pesan gamis ibu dan koko ayah.",
-      "narasiDari": "[friendly] Misalnya Hesti, levelnya Reseller, pesan gamis ibu dan koko ayah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "selesai": 115.911,
+      "teks": "Misalnya Hesti, pesan gamis ibu dan koko ayah.",
+      "narasiDari": "[friendly] Misalnya Hesti, pesan gamis ibu dan koko ayah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/029.mp3"
     },
     {
-      "mulai": 117.641,
-      "selesai": 122.161,
+      "mulai": 116.211,
+      "selesai": 120.731,
       "teks": "Lalu Yuni, levelnya Agen, pesan gamis ibu dan gamis anak.",
       "narasiDari": "[friendly] Lalu Yuni, levelnya Agen, pesan gamis ibu dan gamis anak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/030.mp3"
     },
     {
-      "mulai": 122.461,
-      "selesai": 126.471,
-      "teks": "Dari 16 pilihan tadi, yang dipesan ternyata cuma 3.",
-      "narasiDari": "[friendly] Dari enam belas pilihan tadi, yang dipesan ternyata cuma tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 121.031,
+      "selesai": 124.581,
+      "teks": "Dari 16 pilihan tadi, yang dipesan cuma 3.",
+      "narasiDari": "[friendly] Dari enam belas pilihan tadi, yang dipesan cuma tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/031.mp3"
     },
     {
-      "mulai": 126.921,
-      "selesai": 130.891,
+      "mulai": 125.031,
+      "selesai": 129.001,
       "teks": "Sekarang buka menu PreOrder, lalu klik Sarimbit Kinanti.",
       "narasiDari": "[cheerfully] Sekarang buka menu pri-order, lalu klik Sarimbit Kinanti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/032.mp3"
     },
     {
-      "mulai": 131.191,
-      "selesai": 135.821,
+      "mulai": 129.301,
+      "selesai": 133.931,
       "teks": "Pesanannya sudah 4 pcs, tapi Total Transaksi masih Rp0.",
       "narasiDari": "[warmly] Pesanannya sudah empat pis, tapi Total Transaksi masih nol rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/033.mp3"
     },
     {
-      "mulai": 136.121,
-      "selesai": 138.691,
+      "mulai": 134.231,
+      "selesai": 136.801,
       "teks": "Estimasi Profit juga belum bisa dihitung.",
       "narasiDari": "[friendly] Estimasi Profit juga belum bisa dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/034.mp3"
     },
     {
-      "mulai": 138.991,
-      "selesai": 142.731,
+      "mulai": 137.101,
+      "selesai": 140.841,
       "teks": "Jadi jangan kaget kalau angka penjualannya kelihatan kecil.",
       "narasiDari": "[friendly] Jadi jangan kaget kalau angka penjualannya kelihatan kecil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/035.mp3"
     },
     {
-      "mulai": 143.031,
-      "selesai": 146.901,
+      "mulai": 141.141,
+      "selesai": 145.011,
       "teks": "Di keep Hesti, barangnya juga masih tertulis Harga menyusul.",
       "narasiDari": "[friendly] Di kip Hesti, barangnya juga masih tertulis Harga menyusul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/036.mp3"
     },
     {
-      "mulai": 147.201,
-      "selesai": 151.301,
+      "mulai": 145.311,
+      "selesai": 149.411,
       "teks": "Kalau dibuatkan tagihan sekarang, Anda harus mengetik harganya sendiri.",
       "narasiDari": "[friendly] Kalau dibuatkan tagihan sekarang, Anda harus mengetik harganya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/037.mp3"
     },
     {
-      "mulai": 151.601,
-      "selesai": 155.851,
+      "mulai": 149.711,
+      "selesai": 153.961,
       "teks": "Hati-hati, angka 0 di sini artinya barangnya gratis.",
       "narasiDari": "[friendly] Hati-hati, angka nol di sini artinya barangnya gratis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/038.mp3"
     },
     {
-      "mulai": 156.151,
-      "selesai": 160.401,
+      "mulai": 154.261,
+      "selesai": 158.511,
       "teks": "Jadi lebih aman isi harga produknya dulu, baru buat tagihan.",
       "narasiDari": "[friendly] Jadi lebih aman isi harga produknya dulu, baru buat tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/039.mp3"
     },
     {
-      "mulai": 160.851,
-      "selesai": 164.581,
+      "mulai": 158.961,
+      "selesai": 162.691,
       "teks": "Setelah PO ditutup, DP nominal langsung ditagih.",
       "narasiDari": "[cheerfully] Setelah p.o. ditutup, d.p. nominal langsung ditagih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/040.mp3"
     },
     {
-      "mulai": 164.881,
-      "selesai": 168.881,
+      "mulai": 162.991,
+      "selesai": 166.991,
       "teks": "Hesti pesan 2 pcs, jadi tagihan DP-nya Rp100.000.",
       "narasiDari": "[friendly] Hesti pesan dua pis, jadi tagihan dé-pé-nya seratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/041.mp3"
     },
     {
-      "mulai": 169.181,
-      "selesai": 173.061,
+      "mulai": 167.291,
+      "selesai": 171.171,
       "teks": "Bandingkan dengan Gamis Kinanti yang DP-nya 30 persen.",
       "narasiDari": "[warmly] Bandingkan dengan Gamis Kinanti yang d.p.-nya tiga puluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/042.mp3"
     },
     {
-      "mulai": 173.361,
-      "selesai": 177.301,
+      "mulai": 171.471,
+      "selesai": 175.411,
       "teks": "Harganya belum ada, jadi DP-nya terhitung Rp0.",
       "narasiDari": "[friendly] Harganya belum ada, jadi d.p.-nya terhitung nol rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/043.mp3"
     },
     {
-      "mulai": 177.601,
-      "selesai": 179.941,
+      "mulai": 175.711,
+      "selesai": 178.051,
       "teks": "Tagihan DP-nya juga tidak dibuat.",
       "narasiDari": "[friendly] Tagihan dé-pé-nya juga tidak dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/044.mp3"
     },
     {
-      "mulai": 180.241,
-      "selesai": 184.181,
+      "mulai": 178.351,
+      "selesai": 182.291,
       "teks": "Makanya untuk harga menyusul, pakai DP nominal saja.",
       "narasiDari": "[friendly] Makanya untuk harga menyusul, pakai d.p. nominal saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/045.mp3"
     },
     {
-      "mulai": 184.631,
-      "selesai": 187.831,
+      "mulai": 182.741,
+      "selesai": 185.941,
       "teks": "Harga dari supplier sudah ada? Sekarang kita isi.",
       "narasiDari": "[cheerfully] Harga dari supplier sudah ada? Sekarang kita isi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/046.mp3"
     },
     {
-      "mulai": 188.131,
-      "selesai": 191.751,
+      "mulai": 186.241,
+      "selesai": 189.861,
       "teks": "PO-nya sudah ditutup, dan pesanannya sudah masuk Produksi.",
       "narasiDari": "[friendly] p.o.-nya sudah ditutup, dan pesanannya sudah masuk Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/047.mp3"
     },
     {
-      "mulai": 192.051,
-      "selesai": 194.931,
+      "mulai": 190.161,
+      "selesai": 193.041,
       "teks": "Buka produknya, lalu klik Atur Harga.",
       "narasiDari": "[friendly] Buka produknya, lalu klik Atur Harga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/048.mp3"
     },
     {
-      "mulai": 195.231,
-      "selesai": 199.091,
+      "mulai": 193.341,
+      "selesai": 197.201,
       "teks": "Lihat, yang muncul cuma 3 varian, bukan 16.",
       "narasiDari": "[friendly] Lihat, yang muncul cuma tiga varian, bukan enam belas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/049.mp3"
     },
     {
-      "mulai": 199.391,
-      "selesai": 203.631,
+      "mulai": 197.501,
+      "selesai": 201.741,
       "teks": "Gamis ibu ukuran M, isi Rp285.000.",
       "narasiDari": "[friendly] Gamis ibu ukuran M, isi dua ratus delapan puluh lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/050.mp3"
     },
     {
-      "mulai": 203.931,
-      "selesai": 210.651,
+      "mulai": 202.041,
+      "selesai": 208.761,
       "teks": "Koko ayah XL, Rp195.000, ditambah Rp15.000 di kolom Tambahan.",
       "narasiDari": "[warmly] Koko ayah XL, seratus sembilan puluh lima ribu rupiah, ditambah lima belas ribu rupiah di kolom Tambahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/051.mp3"
     },
     {
-      "mulai": 210.951,
-      "selesai": 215.321,
+      "mulai": 209.061,
+      "selesai": 213.431,
       "teks": "Gamis anak ukuran S, harganya Rp175.000.",
       "narasiDari": "[friendly] Gamis anak ukuran S, harganya seratus tujuh puluh lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/052.mp3"
     },
     {
-      "mulai": 215.771,
-      "selesai": 219.161,
+      "mulai": 213.881,
+      "selesai": 217.271,
       "teks": "Bagaimana kalau salah ketik, nolnya kelebihan satu?",
       "narasiDari": "[cheerfully] Bagaimana kalau salah ketik, nolnya kelebihan satu? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/053.mp3"
     },
     {
-      "mulai": 219.461,
-      "selesai": 224.411,
+      "mulai": 217.571,
+      "selesai": 222.521,
       "teks": "Misalnya gamis anak terketik Rp1.750.000.",
       "narasiDari": "[friendly] Misalnya gamis anak terketik satu juta tujuh ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/054.mp3"
     },
     {
-      "mulai": 224.711,
-      "selesai": 228.581,
+      "mulai": 222.821,
+      "selesai": 226.691,
       "teks": "Waktu klik Simpan, muncul pertanyaan, Harganya sudah benar?",
       "narasiDari": "[friendly] Waktu klik Simpan, muncul pertanyaan, Harganya sudah benar? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/055.mp3"
     },
     {
-      "mulai": 228.881,
-      "selesai": 232.671,
+      "mulai": 226.991,
+      "selesai": 230.781,
       "teks": "Klik Perbaiki, betulkan angkanya, lalu Simpan lagi.",
       "narasiDari": "[friendly] Klik Perbaiki, betulkan angkanya, lalu Simpan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/056.mp3"
     },
     {
-      "mulai": 232.971,
-      "selesai": 236.841,
+      "mulai": 231.081,
+      "selesai": 234.951,
       "teks": "Tetap cek sendiri, karena harganya langsung masuk ke pesanan.",
       "narasiDari": "[friendly] Tetap cek sendiri, karena harganya langsung masuk ke pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/057.mp3"
     },
     {
-      "mulai": 237.291,
-      "selesai": 239.382,
+      "mulai": 235.401,
+      "selesai": 237.492,
       "teks": "Sekarang buka lagi keep Hesti.",
       "narasiDari": "[cheerfully] Sekarang buka lagi kip Hesti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/058.mp3"
     },
     {
-      "mulai": 239.682,
-      "selesai": 245.312,
+      "mulai": 237.792,
+      "selesai": 243.422,
       "teks": "Tadi tertulis Harga menyusul, sekarang totalnya Rp447.000.",
       "narasiDari": "[friendly] Tadi tertulis Harga menyusul, sekarang totalnya empat ratus empat puluh tujuh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/059.mp3"
     },
     {
-      "mulai": 245.612,
-      "selesai": 248.902,
-      "teks": "Diskon Reseller 10 persen sudah dihitung otomatis.",
-      "narasiDari": "[warmly] Diskon Reseller sepuluh persen sudah dihitung otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 243.722,
+      "selesai": 246.612,
+      "teks": "Diskon 10 persen sudah dihitung otomatis.",
+      "narasiDari": "[warmly] Diskon sepuluh persen sudah dihitung otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/060.mp3"
     },
     {
-      "mulai": 249.202,
-      "selesai": 255.292,
+      "mulai": 246.912,
+      "selesai": 253.002,
       "teks": "Yuni levelnya Agen, diskonnya 15 persen, totalnya Rp391.000.",
       "narasiDari": "[friendly] Yuni levelnya Agen, diskonnya lima belas persen, totalnya tiga ratus sembilan puluh satu ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/061.mp3"
     },
     {
-      "mulai": 255.592,
-      "selesai": 259.922,
+      "mulai": 253.302,
+      "selesai": 257.632,
       "teks": "Gamis ibunya sama, tapi harga mereka beda sesuai levelnya.",
       "narasiDari": "[friendly] Gamis ibunya sama, tapi harga mereka beda sesuai levelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/062.mp3"
     },
     {
-      "mulai": 260.222,
-      "selesai": 263.922,
+      "mulai": 257.932,
+      "selesai": 261.632,
       "teks": "Anda cukup isi harga sekali, tidak perlu menghitung satu-satu.",
       "narasiDari": "[friendly] Anda cukup isi harga sekali, tidak perlu menghitung satu-satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/063.mp3"
     },
     {
-      "mulai": 264.222,
-      "selesai": 269.252,
+      "mulai": 261.932,
+      "selesai": 266.962,
       "teks": "Di PreOrder, Total Transaksi sekarang jadi Rp838.000.",
       "narasiDari": "[friendly] Di pri-order, Total Transaksi sekarang jadi delapan ratus tiga puluh delapan ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/064.mp3"
     },
     {
-      "mulai": 269.552,
-      "selesai": 273.922,
+      "mulai": 267.262,
+      "selesai": 271.632,
       "teks": "Estimasi Profit juga sudah keluar, Rp259.000.",
       "narasiDari": "[friendly] Estimasi Profit juga sudah keluar, dua ratus lima puluh sembilan ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/065.mp3"
     },
     {
-      "mulai": 274.372,
-      "selesai": 277.722,
+      "mulai": 272.082,
+      "selesai": 275.432,
       "teks": "Lalu Gamis Kinanti tadi, yang DP-nya pakai persen?",
       "narasiDari": "[cheerfully] Lalu Gamis Kinanti tadi, yang d.p.-nya pakai persen? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/066.mp3"
     },
     {
-      "mulai": 278.022,
-      "selesai": 282.582,
+      "mulai": 275.732,
+      "selesai": 280.292,
       "teks": "Setelah harganya diisi, DP Hesti terhitung Rp54.000.",
       "narasiDari": "[friendly] Setelah harganya diisi, d.p. Hesti terhitung lima puluh empat ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/067.mp3"
     },
     {
-      "mulai": 282.882,
-      "selesai": 285.252,
+      "mulai": 280.592,
+      "selesai": 282.962,
       "teks": "Tapi tagihannya tidak keluar sendiri.",
       "narasiDari": "[friendly] Tapi tagihannya tidak keluar sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/068.mp3"
     },
     {
-      "mulai": 285.552,
-      "selesai": 289.082,
+      "mulai": 283.262,
+      "selesai": 286.792,
       "teks": "Buka keep Hesti, lalu klik Terbitkan Tagihan DP.",
       "narasiDari": "[warmly] Buka kip Hesti, lalu klik Terbitkan Tagihan dé-pé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/069.mp3"
     },
     {
-      "mulai": 289.382,
-      "selesai": 292.972,
+      "mulai": 287.092,
+      "selesai": 290.682,
       "teks": "Kalau yang pesan banyak, ini harus diulang tiap pelanggan.",
       "narasiDari": "[friendly] Kalau yang pesan banyak, ini harus diulang tiap pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/070.mp3"
     },
     {
-      "mulai": 293.422,
-      "selesai": 296.932,
+      "mulai": 291.132,
+      "selesai": 294.642,
       "teks": "Paling lambat, isi harganya sebelum tagihan barang dibuat.",
       "narasiDari": "[cheerfully] Paling lambat, isi harganya sebelum tagihan barang dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/071.mp3"
     },
     {
-      "mulai": 297.232,
-      "selesai": 301.032,
+      "mulai": 294.942,
+      "selesai": 298.742,
       "teks": "Lebih bagus lagi, langsung isi begitu supplier memberi harga.",
       "narasiDari": "[friendly] Lebih bagus lagi, langsung isi begitu supplier memberi harga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/072.mp3"
     },
     {
-      "mulai": 301.332,
-      "selesai": 305.532,
+      "mulai": 299.042,
+      "selesai": 303.242,
       "teks": "Ada yang kelewat? Buka Pusat Tindakan, lalu Harga Belum Diisi.",
       "narasiDari": "[friendly] Ada yang kelewat? Buka Pusat Tindakan, lalu Harga Belum Diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/073.mp3"
     },
     {
-      "mulai": 305.832,
-      "selesai": 309.942,
+      "mulai": 303.542,
+      "selesai": 307.652,
       "teks": "Di situ ada barang yang sudah ready, tapi harganya masih kosong.",
       "narasiDari": "[friendly] Di situ ada barang yang sudah redi, tapi harganya masih kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/074.mp3"
     },
     {
-      "mulai": 310.242,
-      "selesai": 313.842,
+      "mulai": 307.952,
+      "selesai": 311.552,
       "teks": "Klik Atur Harga, dan Anda langsung masuk ke produknya.",
       "narasiDari": "[friendly] Klik Atur Harga, dan Anda langsung masuk ke produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/075.mp3"
     },
     {
-      "mulai": 314.292,
-      "selesai": 316.942,
+      "mulai": 312.002,
+      "selesai": 314.652,
       "teks": "Jadi, apa untungnya pakai cara ini?",
       "narasiDari": "[cheerfully] Jadi, apa untungnya pakai cara ini? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/076.mp3"
     },
     {
-      "mulai": 317.242,
-      "selesai": 321.042,
+      "mulai": 314.952,
+      "selesai": 318.752,
       "teks": "PO bisa dibuka hari itu juga, tanpa menunggu semua harga.",
       "narasiDari": "[friendly] p.o. bisa dibuka hari itu juga, tanpa menunggu semua harga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/077.mp3"
     },
     {
-      "mulai": 321.342,
-      "selesai": 324.713,
+      "mulai": 319.052,
+      "selesai": 322.423,
       "teks": "Admin tidak perlu mengisi harga produk yang tidak dipesan.",
       "narasiDari": "[warmly] Admin tidak perlu mengisi harga produk yang tidak dipesan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/078.mp3"
     },
     {
-      "mulai": 325.013,
-      "selesai": 329.193,
+      "mulai": 322.723,
+      "selesai": 326.903,
       "teks": "Contohnya tadi, dari 16 harga, yang diisi cukup 3.",
       "narasiDari": "[friendly] Contohnya tadi, dari enam belas harga, yang diisi cukup tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/079.mp3"
     },
     {
-      "mulai": 329.493,
-      "selesai": 332.073,
+      "mulai": 327.203,
+      "selesai": 329.783,
       "teks": "Harga tiap level juga terhitung otomatis.",
       "narasiDari": "[friendly] Harga tiap level juga terhitung otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/080.mp3"
     },
     {
-      "mulai": 332.523,
-      "selesai": 335.393,
+      "mulai": 330.233,
+      "selesai": 333.103,
       "teks": "Tapi ada juga yang perlu Anda perhatikan.",
       "narasiDari": "[cheerfully] Tapi ada juga yang perlu Anda perhatikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/081.mp3"
     },
     {
-      "mulai": 335.693,
-      "selesai": 339.693,
+      "mulai": 333.403,
+      "selesai": 337.403,
       "teks": "Pelanggan belum tahu harganya, jadi pasti ada yang bertanya.",
       "narasiDari": "[friendly] Pelanggan belum tahu harganya, jadi pasti ada yang bertanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/082.mp3"
     },
     {
-      "mulai": 339.993,
-      "selesai": 344.223,
+      "mulai": 337.703,
+      "selesai": 341.933,
       "teks": "Sudah punya kisaran harga? Klik Edit, lalu isi Harga Perkiraan.",
       "narasiDari": "[friendly] Sudah punya kisaran harga? Klik Edit, lalu isi Harga Perkiraan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/083.mp3"
     },
     {
-      "mulai": 344.523,
-      "selesai": 348.243,
+      "mulai": 342.233,
+      "selesai": 345.953,
       "teks": "Angkanya tampil sebagai perkiraan, dan tidak ikut ditagih.",
       "narasiDari": "[friendly] Angkanya tampil sebagai perkiraan, dan tidak ikut ditagih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/084.mp3"
     },
     {
-      "mulai": 348.543,
-      "selesai": 352.213,
+      "mulai": 346.253,
+      "selesai": 349.923,
       "teks": "Kabari pelanggan setelah harganya diisi, sebelum mereka ditagih.",
       "narasiDari": "[friendly] Kabari pelanggan setelah harganya diisi, sebelum mereka ditagih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/085.mp3"
     },
     {
-      "mulai": 352.513,
-      "selesai": 356.143,
+      "mulai": 350.223,
+      "selesai": 353.853,
       "teks": "Satu lagi, harga yang menyusul tidak ikut dipotong promo.",
       "narasiDari": "[friendly] Satu lagi, harga yang menyusul tidak ikut dipotong promo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/086.mp3"
     },
     {
-      "mulai": 356.443,
-      "selesai": 360.013,
+      "mulai": 354.153,
+      "selesai": 357.723,
       "teks": "Jadi untuk produk promo, isi harganya dari awal.",
       "narasiDari": "[warmly] Jadi untuk produk promo, isi harganya dari awal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/087.mp3"
     },
     {
-      "mulai": 360.463,
-      "selesai": 365.043,
+      "mulai": 358.173,
+      "selesai": 362.753,
       "teks": "Kalau produknya sedikit dan harganya sudah pasti, pakai Tambah Produk.",
       "narasiDari": "[cheerfully] Kalau produknya sedikit dan harganya sudah pasti, pakai Tambah Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/088.mp3"
     },
     {
-      "mulai": 365.343,
-      "selesai": 369.203,
+      "mulai": 363.053,
+      "selesai": 366.913,
       "teks": "Kalau tiap hari buka banyak PO, pakai Buat Produk Cepat.",
       "narasiDari": "[friendly] Kalau tiap hari buka banyak p.o., pakai Buat Produk Cepat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/089.mp3"
     },
     {
-      "mulai": 369.503,
-      "selesai": 373.103,
+      "mulai": 367.213,
+      "selesai": 370.813,
       "teks": "Coba dulu dari satu sarimbit yang mau Anda buka hari ini.",
       "narasiDari": "[cheerfully] Coba dulu dari satu sarimbit yang mau Anda buka hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/090.mp3"
     },
     {
-      "mulai": 373.403,
-      "selesai": 374.953,
+      "mulai": 371.113,
+      "selesai": 372.663,
       "teks": "Selamat bekerja!",
       "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A33-produk-cepat-harga-menyusul/091.mp3"
