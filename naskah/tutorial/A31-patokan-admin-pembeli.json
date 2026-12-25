@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A31-patokan-admin-pembeli",
   "potong": {
     "mulai": 0,
-    "selesai": 555.52
+    "selesai": 588.47
   },
   "langkah": [
     {
@@ -30,63 +30,68 @@
     },
     {
       "nomor": 4,
-      "judul": "Patokan 2: Belum ditagih",
+      "judul": "Barang datang: bagi per nama",
       "mulai": 116.33
     },
     {
       "nomor": 5,
-      "judul": "Buat Tagihan Sekaligus",
-      "mulai": 163.98
+      "judul": "Patokan 2: Belum ditagih",
+      "mulai": 149.28
     },
     {
       "nomor": 6,
-      "judul": "Patokan 3: Belum Lunas",
-      "mulai": 197.42
+      "judul": "Buat Tagihan Sekaligus",
+      "mulai": 196.93
     },
     {
       "nomor": 7,
-      "judul": "Tandai Sudah Dihubungi",
-      "mulai": 223.09
+      "judul": "Patokan 3: Belum Lunas",
+      "mulai": 230.36
     },
     {
       "nomor": 8,
-      "judul": "Chat WA: satu pesan saja",
-      "mulai": 255.26
+      "judul": "Tandai Sudah Dihubungi",
+      "mulai": 256.04
     },
     {
       "nomor": 9,
-      "judul": "Patokan 4: Lunas belum dikirim",
-      "mulai": 276.9
+      "judul": "Chat WA: satu pesan saja",
+      "mulai": 288.21
     },
     {
       "nomor": 10,
-      "judul": "Patokan 5: Ongkir belum beres",
-      "mulai": 315.15
+      "judul": "Patokan 4: Lunas belum dikirim",
+      "mulai": 309.85
     },
     {
       "nomor": 11,
-      "judul": "Siap Kirim: serahkan ke gudang",
-      "mulai": 340.68
+      "judul": "Patokan 5: Ongkir belum beres",
+      "mulai": 348.09
     },
     {
       "nomor": 12,
-      "judul": "Isi Resi, lalu Kabari",
-      "mulai": 407.06
+      "judul": "Siap Kirim: serahkan ke gudang",
+      "mulai": 373.63
     },
     {
       "nomor": 13,
-      "judul": "Pelanggan tanya barangnya",
-      "mulai": 437.53
+      "judul": "Isi Resi, lalu Kabari",
+      "mulai": 440.01
     },
     {
       "nomor": 14,
-      "judul": "Cek Pusat Tindakan tiap minggu",
-      "mulai": 475.0
+      "judul": "Pelanggan tanya barangnya",
+      "mulai": 470.47
     },
     {
       "nomor": 15,
+      "judul": "Cek Pusat Tindakan tiap minggu",
+      "mulai": 507.94
+    },
+    {
+      "nomor": 16,
       "judul": "Urutan kerja Pusat Tindakan",
-      "mulai": 516.43
+      "mulai": 549.37
     }
   ],
   "kalimat": [
@@ -221,524 +226,559 @@
     },
     {
       "mulai": 116.68,
-      "selesai": 120.77,
+      "selesai": 120.91,
+      "teks": "Waktu barang PO datang, ada satu tugas dulu sebelum menagih."
+    },
+    {
+      "mulai": 121.21,
+      "selesai": 126.42,
+      "teks": "Tiap barang ditempeli label. Di situ ada nama pelanggan dan nama adminnya."
+    },
+    {
+      "mulai": 126.72,
+      "selesai": 131.51,
+      "teks": "Gudang menyortir barangnya per nama admin. Ambil yang ada nama Anda."
+    },
+    {
+      "mulai": 131.81,
+      "selesai": 134.7,
+      "teks": "Lalu bagi lagi menurut nama pelanggannya."
+    },
+    {
+      "mulai": 135.0,
+      "selesai": 140.14,
+      "teks": "Contohnya 2 khimar pesanan Lita. Kumpulkan jadi satu, lalu simpan di rak."
+    },
+    {
+      "mulai": 140.44,
+      "selesai": 144.52,
+      "teks": "Jadi tidak perlu mengabsen satu per satu siapa yang pesan."
+    },
+    {
+      "mulai": 144.82,
+      "selesai": 149.33,
+      "teks": "Cara mencetak labelnya sudah kita bahas di video admin supplier."
+    },
+    {
+      "mulai": 149.63,
+      "selesai": 153.71,
       "teks": "Patokan kedua, barang yang sudah ready tapi belum ditagih."
     },
     {
-      "mulai": 121.07,
-      "selesai": 125.29,
+      "mulai": 154.01,
+      "selesai": 158.24,
       "teks": "Klik Keep Sudah Ready. Di atas ada pilihan status barangnya.",
       "sorot": "Keep Sudah Ready"
     },
     {
-      "mulai": 125.59,
-      "selesai": 129.25,
+      "mulai": 158.54,
+      "selesai": 162.2,
       "teks": "Belum ditagih artinya Anda perlu membuat tagihannya.",
       "sorot": "Belum ditagih"
     },
     {
-      "mulai": 129.55,
-      "selesai": 134.34,
+      "mulai": 162.5,
+      "selesai": 167.29,
       "teks": "Belum lunas artinya sudah ditagih, tinggal menunggu pelanggan bayar.",
       "sorot": "Belum lunas"
     },
     {
-      "mulai": 134.64,
-      "selesai": 139.36,
+      "mulai": 167.59,
+      "selesai": 172.31,
       "teks": "Lunas belum dikirim artinya barangnya tinggal diatur pengirimannya.",
       "sorot": "Lunas belum dikirim"
     },
     {
-      "mulai": 139.66,
-      "selesai": 144.24,
+      "mulai": 172.61,
+      "selesai": 177.18,
       "teks": "Klik Belum ditagih. Contohnya Lita, 2 khimar, totalnya Rp170.000.",
       "sorot": "Belum ditagih"
     },
     {
-      "mulai": 144.54,
-      "selesai": 148.55,
+      "mulai": 177.48,
+      "selesai": 181.5,
       "teks": "Klik Buat Tagihan, dan halaman Keep Lita langsung tampil.",
       "sorot": "Buat Tagihan"
     },
     {
-      "mulai": 148.85,
-      "selesai": 153.99,
+      "mulai": 181.8,
+      "selesai": 186.94,
       "teks": "Centang barangnya, lalu klik Buat Tagihan Saja atau Buat Tagihan + Kirim.",
       "sorot": "Buat Tagihan Saja"
     },
     {
-      "mulai": 154.29,
-      "selesai": 159.79,
+      "mulai": 187.24,
+      "selesai": 192.73,
       "teks": "Barang ready stock punya batas waktu. Kalau lewat, barangnya dilepas otomatis."
     },
     {
-      "mulai": 160.09,
-      "selesai": 164.03,
+      "mulai": 193.03,
+      "selesai": 196.98,
       "teks": "Klik Hangus ≤ 2 hari, lalu hubungi pelanggan itu duluan.",
       "sorot": "Hangus ≤ 2 hari"
     },
     {
-      "mulai": 164.33,
-      "selesai": 168.56,
+      "mulai": 197.28,
+      "selesai": 201.5,
       "teks": "Yang belum ditagih ada puluhan? Klik Buat Tagihan Sekaligus.",
       "sorot": "Buat Tagihan Sekaligus"
     },
     {
-      "mulai": 168.86,
-      "selesai": 173.93,
+      "mulai": 201.8,
+      "selesai": 206.87,
       "teks": "Sekali buat bisa sampai 20 pelanggan, satu tagihan untuk tiap pelanggan."
     },
     {
-      "mulai": 174.23,
-      "selesai": 178.94,
+      "mulai": 207.17,
+      "selesai": 211.89,
       "teks": "Cek yang tercentang. Yang belum mau ditagih, lepas dulu centangnya."
     },
     {
-      "mulai": 179.24,
-      "selesai": 183.33,
+      "mulai": 212.19,
+      "selesai": 216.27,
       "teks": "Klik Lanjut, lalu pilih Tagihan Saja atau Tagihan + Kirim.",
       "sorot": "Lanjut"
     },
     {
-      "mulai": 183.63,
-      "selesai": 187.36,
+      "mulai": 216.57,
+      "selesai": 220.31,
       "teks": "Cek totalnya, lalu klik tombol Buat Tagihan di bawah."
     },
     {
-      "mulai": 187.66,
-      "selesai": 192.1,
+      "mulai": 220.61,
+      "selesai": 225.04,
       "teks": "Kalau tertulis Belum bisa ditagih, baca alasannya di kartu itu.",
       "sorot": "Belum bisa ditagih"
     },
     {
-      "mulai": 192.4,
-      "selesai": 197.47,
+      "mulai": 225.34,
+      "selesai": 230.41,
       "teks": "Paling sering karena harganya kosong. Isi lewat kartu Harga Belum Diisi.",
       "sorot": "Harga Belum Diisi"
     },
     {
-      "mulai": 197.77,
-      "selesai": 201.71,
+      "mulai": 230.71,
+      "selesai": 234.66,
       "teks": "Patokan ketiga, tagihannya sudah ada tapi belum dibayar."
     },
     {
-      "mulai": 202.01,
-      "selesai": 205.96,
+      "mulai": 234.96,
+      "selesai": 238.9,
       "teks": "Klik Belum Lunas. Isinya tagihan Barang, DP, dan Ongkir.",
       "sorot": "Belum Lunas"
     },
     {
-      "mulai": 206.26,
-      "selesai": 210.34,
+      "mulai": 239.2,
+      "selesai": 243.29,
       "teks": "Klik DP untuk melihat siapa yang belum bayar uang muka PO.",
       "sorot": "DP"
     },
     {
-      "mulai": 210.64,
-      "selesai": 214.09,
+      "mulai": 243.59,
+      "selesai": 247.04,
       "teks": "Contohnya Indah, tagihannya masih sisa Rp350.000."
     },
     {
-      "mulai": 214.39,
-      "selesai": 219.25,
+      "mulai": 247.34,
+      "selesai": 252.2,
       "teks": "Klik Chat WA. Pesannya sudah dibuatkan, lengkap dengan link bayarnya.",
       "sorot": "Chat WA"
     },
     {
-      "mulai": 219.55,
-      "selesai": 223.14,
+      "mulai": 252.5,
+      "selesai": 256.09,
       "teks": "Baca dulu pesannya, klik Buka WhatsApp, lalu kirim.",
       "sorot": "Buka WhatsApp"
     },
     {
-      "mulai": 223.44,
-      "selesai": 228.86,
+      "mulai": 256.39,
+      "selesai": 261.81,
       "teks": "Waktu Anda kembali dari WhatsApp, muncul pertanyaan: sudah menghubungi Indah?"
     },
     {
-      "mulai": 229.16,
-      "selesai": 232.83,
+      "mulai": 262.11,
+      "selesai": 265.77,
       "teks": "Indah janji bayar tiga hari lagi, jadi pilih 3 hari.",
       "sorot": "3 hari"
     },
     {
-      "mulai": 233.13,
-      "selesai": 237.0,
+      "mulai": 266.07,
+      "selesai": 269.94,
       "teks": "Tulis janjinya di Catatan, supaya admin lain juga tahu.",
       "sorot": "Catatan"
     },
     {
-      "mulai": 237.3,
-      "selesai": 241.88,
+      "mulai": 270.24,
+      "selesai": 274.82,
       "teks": "Klik Tandai Sudah Dihubungi. Tagihan Indah pindah ke tab Ditunda.",
       "sorot": "Tandai Sudah Dihubungi"
     },
     {
-      "mulai": 242.18,
-      "selesai": 246.47,
+      "mulai": 275.12,
+      "selesai": 279.42,
       "teks": "Tiga hari lagi, tagihannya muncul sendiri di Perlu dihubungi.",
       "sorot": "Perlu dihubungi"
     },
     {
-      "mulai": 246.77,
-      "selesai": 250.86,
+      "mulai": 279.72,
+      "selesai": 283.8,
       "teks": "Jadi Indah tidak ditagih dua kali oleh admin yang berbeda."
     },
     {
-      "mulai": 251.16,
-      "selesai": 255.31,
+      "mulai": 284.1,
+      "selesai": 288.26,
       "teks": "Mau menghubungi Indah lebih cepat? Klik Munculkan Sekarang.",
       "sorot": "Munculkan Sekarang"
     },
     {
-      "mulai": 255.61,
-      "selesai": 259.41,
+      "mulai": 288.56,
+      "selesai": 292.36,
       "teks": "Kadang satu pelanggan punya beberapa urusan sekaligus."
     },
     {
-      "mulai": 259.71,
-      "selesai": 263.24,
+      "mulai": 292.66,
+      "selesai": 296.18,
       "teks": "Klik nama pelanggannya. Kita coba klik nama Indah."
     },
     {
-      "mulai": 263.54,
-      "selesai": 267.76,
+      "mulai": 296.48,
+      "selesai": 300.71,
       "teks": "Barang ready, tagihan, dan ongkirnya tampil di satu halaman."
     },
     {
-      "mulai": 268.06,
-      "selesai": 273.2,
+      "mulai": 301.01,
+      "selesai": 306.15,
       "teks": "Di bawah ada Pesan WA yang disiapkan, isinya rangkuman semua urusan tadi.",
       "sorot": "Pesan WA yang disiapkan"
     },
     {
-      "mulai": 273.5,
-      "selesai": 276.95,
+      "mulai": 306.45,
+      "selesai": 309.9,
       "teks": "Jadi Indah cukup dikirimi satu pesan, bukan tiga."
     },
     {
-      "mulai": 277.25,
-      "selesai": 282.39,
+      "mulai": 310.2,
+      "selesai": 315.34,
       "teks": "Patokan keempat, barang yang sudah lunas tapi belum diatur pengirimannya."
     },
     {
-      "mulai": 282.69,
-      "selesai": 286.85,
+      "mulai": 315.64,
+      "selesai": 319.79,
       "teks": "Kembali ke Keep Sudah Ready, lalu klik Lunas belum dikirim.",
       "sorot": "Lunas belum dikirim"
     },
     {
-      "mulai": 287.15,
-      "selesai": 291.94,
+      "mulai": 320.09,
+      "selesai": 324.88,
       "teks": "Di sini ada barang Rara, yang pembayarannya tadi sudah dikonfirmasi."
     },
     {
-      "mulai": 292.24,
-      "selesai": 296.39,
+      "mulai": 325.18,
+      "selesai": 329.34,
       "teks": "Tanya dulu ke Rara, mau dikirim sekarang atau dititip dulu."
     },
     {
-      "mulai": 296.69,
-      "selesai": 301.76,
+      "mulai": 329.64,
+      "selesai": 334.71,
       "teks": "Kalau mau dikirim, klik Buat Pengiriman, lalu pilih alamat dan kurirnya.",
       "sorot": "Buat Pengiriman"
     },
     {
-      "mulai": 302.06,
-      "selesai": 306.43,
+      "mulai": 335.01,
+      "selesai": 339.37,
       "teks": "Ada juga pelanggan yang sudah lunas, tapi alamatnya belum ada."
     },
     {
-      "mulai": 306.73,
-      "selesai": 310.74,
+      "mulai": 339.67,
+      "selesai": 343.69,
       "teks": "Daftarnya di kartu Alamat Belum Ada, kelompok Pengiriman.",
       "sorot": "Alamat Belum Ada"
     },
     {
-      "mulai": 311.04,
-      "selesai": 315.2,
+      "mulai": 343.99,
+      "selesai": 348.14,
       "teks": "Klik Chat WA, dan pesan untuk meminta alamatnya sudah siap.",
       "sorot": "Chat WA"
     },
     {
-      "mulai": 315.5,
-      "selesai": 319.44,
+      "mulai": 348.44,
+      "selesai": 352.39,
       "teks": "Patokan kelima, paket yang masih tertahan karena ongkir."
     },
     {
-      "mulai": 319.74,
-      "selesai": 323.33,
+      "mulai": 352.69,
+      "selesai": 356.28,
       "teks": "Perlu Atur Ongkir artinya ongkirnya belum Anda isi.",
       "sorot": "Perlu Atur Ongkir"
     },
     {
-      "mulai": 323.63,
-      "selesai": 326.24,
+      "mulai": 356.58,
+      "selesai": 359.18,
       "teks": "Klik Detail Kiriman, lalu Set Ongkir.",
       "sorot": "Detail Kiriman"
     },
     {
-      "mulai": 326.54,
-      "selesai": 331.26,
+      "mulai": 359.48,
+      "selesai": 364.2,
       "teks": "Menunggu Ongkir Dibayar artinya pelanggan belum membayar ongkirnya.",
       "sorot": "Menunggu Ongkir Dibayar"
     },
     {
-      "mulai": 331.56,
-      "selesai": 336.13,
+      "mulai": 364.5,
+      "selesai": 369.08,
       "teks": "Klik Chat WA untuk mengingatkan, sama seperti menagih Indah tadi.",
       "sorot": "Chat WA"
     },
     {
-      "mulai": 336.43,
-      "selesai": 340.73,
+      "mulai": 369.38,
+      "selesai": 373.68,
       "teks": "Kalau ongkirnya sudah beres, paketnya pindah ke Siap Packing.",
       "sorot": "Siap Packing"
     },
     {
-      "mulai": 341.03,
-      "selesai": 345.96,
+      "mulai": 373.98,
+      "selesai": 378.9,
       "teks": "Siap Packing belum tentu dikirim hari ini, jadi paketnya dipilah dulu."
     },
     {
-      "mulai": 346.26,
-      "selesai": 351.33,
+      "mulai": 379.2,
+      "selesai": 384.28,
       "teks": "Klik Keep & Kirim, lalu pilih tab Pengiriman. Mulai dari bagian Dikemas.",
       "sorot": "Pengiriman"
     },
     {
-      "mulai": 351.63,
-      "selesai": 357.26,
+      "mulai": 384.58,
+      "selesai": 390.21,
       "teks": "Baca catatan paketnya, karena ada pelanggan yang minta dikirim tanggal tertentu."
     },
     {
-      "mulai": 357.56,
-      "selesai": 362.56,
+      "mulai": 390.51,
+      "selesai": 395.51,
       "teks": "Centang paket yang pasti dikirim hari ini, lalu klik Tandai Siap Kirim.",
       "sorot": "Tandai Siap Kirim"
     },
     {
-      "mulai": 362.86,
-      "selesai": 367.3,
+      "mulai": 395.81,
+      "selesai": 400.25,
       "teks": "Siap Kirim itu tanda ke gudang bahwa barangnya boleh disiapkan.",
       "sorot": "Siap Kirim"
     },
     {
-      "mulai": 367.6,
-      "selesai": 370.77,
+      "mulai": 400.55,
+      "selesai": 403.71,
       "teks": "Dari situ, admin gudang membuka Rekap Produk.",
       "sorot": "Rekap Produk"
     },
     {
-      "mulai": 371.07,
-      "selesai": 375.79,
+      "mulai": 404.01,
+      "selesai": 408.73,
       "teks": "Isinya daftar barang yang harus diambil dari rak untuk semua paket."
     },
     {
-      "mulai": 376.09,
-      "selesai": 379.82,
+      "mulai": 409.03,
+      "selesai": 412.77,
       "teks": "Jadi ambil barangnya sekali jalan, tidak bolak-balik."
     },
     {
-      "mulai": 380.12,
-      "selesai": 384.49,
+      "mulai": 413.07,
+      "selesai": 417.43,
       "teks": "Siang waktunya menyiapkan pesanan, jadi sepakati jam batasnya."
     },
     {
-      "mulai": 384.79,
-      "selesai": 388.38,
+      "mulai": 417.73,
+      "selesai": 421.32,
       "teks": "Misalnya, semua paket ditandai sebelum jam 1 siang."
     },
     {
-      "mulai": 388.68,
-      "selesai": 392.2,
+      "mulai": 421.62,
+      "selesai": 425.14,
       "teks": "Kalau barang di rak kurang, gudang mengabari Anda."
     },
     {
-      "mulai": 392.5,
-      "selesai": 397.29,
+      "mulai": 425.44,
+      "selesai": 430.23,
       "teks": "Anda yang tanya ke pelanggan, mau menunggu atau isi paketnya diubah."
     },
     {
-      "mulai": 397.59,
-      "selesai": 402.38,
+      "mulai": 430.53,
+      "selesai": 435.32,
       "teks": "Tidak ada admin gudang? Anda kerjakan sendiri, urutannya tetap sama."
     },
     {
-      "mulai": 402.68,
-      "selesai": 407.11,
+      "mulai": 435.62,
+      "selesai": 440.06,
       "teks": "Cara kerja admin gudang kita bahas lengkap di video berikutnya."
     },
     {
-      "mulai": 407.41,
-      "selesai": 412.34,
+      "mulai": 440.36,
+      "selesai": 445.29,
       "teks": "Gudang mengemas dan menandai paketnya dikirim, lalu sore kurir datang."
     },
     {
-      "mulai": 412.64,
-      "selesai": 417.36,
+      "mulai": 445.59,
+      "selesai": 450.31,
       "teks": "Nomor resinya biasanya baru keluar besok, jadi diisinya besok pagi."
     },
     {
-      "mulai": 417.66,
-      "selesai": 423.01,
+      "mulai": 450.61,
+      "selesai": 455.96,
       "teks": "Besok paginya, klik Sedang Dikirim, lalu centang paket yang kemarin dikirim.",
       "sorot": "Sedang Dikirim"
     },
     {
-      "mulai": 423.31,
-      "selesai": 427.47,
+      "mulai": 456.26,
+      "selesai": 460.41,
       "teks": "Klik Isi Resi, tempel nomor resinya, lalu klik Simpan Resi.",
       "sorot": "Isi Resi"
     },
     {
-      "mulai": 427.77,
-      "selesai": 432.2,
+      "mulai": 460.71,
+      "selesai": 465.15,
       "teks": "Setelah itu, klik Kabari. Pesan resinya sudah siap di WhatsApp.",
       "sorot": "Kabari"
     },
     {
-      "mulai": 432.5,
-      "selesai": 437.58,
+      "mulai": 465.45,
+      "selesai": 470.52,
       "teks": "Kerjakan ini sebelum membalas chat, supaya yang bertanya resi berkurang."
     },
     {
-      "mulai": 437.88,
-      "selesai": 441.96,
+      "mulai": 470.82,
+      "selesai": 474.9,
       "teks": "Pelanggan sering tanya, \"Kak, barangku sudah sampai mana?\""
     },
     {
-      "mulai": 442.26,
-      "selesai": 446.41,
+      "mulai": 475.2,
+      "selesai": 479.36,
       "teks": "Klik Keep & Kirim, lalu cari nama pelanggannya di tab Keep.",
       "sorot": "Keep"
     },
     {
-      "mulai": 446.71,
-      "selesai": 451.29,
+      "mulai": 479.66,
+      "selesai": 484.24,
       "teks": "Kalau ada di Belum Ready, barangnya masih ditunggu dari supplier.",
       "sorot": "Belum Ready"
     },
     {
-      "mulai": 451.59,
-      "selesai": 456.73,
+      "mulai": 484.54,
+      "selesai": 489.68,
       "teks": "Lihat labelnya: PO-nya masih buka, sudah ditutup, atau sedang diproduksi."
     },
     {
-      "mulai": 457.03,
-      "selesai": 461.82,
+      "mulai": 489.98,
+      "selesai": 494.77,
       "teks": "Perlu perkiraan datangnya? Tanyakan ke admin yang mengurus supplier."
     },
     {
-      "mulai": 462.12,
-      "selesai": 466.56,
+      "mulai": 495.07,
+      "selesai": 499.5,
       "teks": "Kalau ada di Sudah Ready, cek labelnya: sudah lunas atau belum.",
       "sorot": "Sudah Ready"
     },
     {
-      "mulai": 466.86,
-      "selesai": 470.8,
+      "mulai": 499.8,
+      "selesai": 503.75,
       "teks": "Kalau tidak ada di Keep, cari namanya di tab Pengiriman.",
       "sorot": "Pengiriman"
     },
     {
-      "mulai": 471.1,
-      "selesai": 475.05,
+      "mulai": 504.05,
+      "selesai": 507.99,
       "teks": "Kalau paketnya sudah dikirim, nomor resinya ada di sana."
     },
     {
-      "mulai": 475.35,
-      "selesai": 478.73,
+      "mulai": 508.29,
+      "selesai": 511.67,
       "teks": "Ada tiga kartu yang cukup dicek seminggu sekali."
     },
     {
-      "mulai": 479.03,
-      "selesai": 483.81,
+      "mulai": 511.97,
+      "selesai": 516.76,
       "teks": "Paket Belum Diterima, isinya paket yang sudah dikirim 14 hari lebih.",
       "sorot": "Paket Belum Diterima"
     },
     {
-      "mulai": 484.11,
-      "selesai": 488.13,
+      "mulai": 517.06,
+      "selesai": 521.07,
       "teks": "Klik Chat WA untuk bertanya apakah paketnya sudah sampai.",
       "sorot": "Chat WA"
     },
     {
-      "mulai": 488.43,
-      "selesai": 492.51,
+      "mulai": 521.37,
+      "selesai": 525.46,
       "teks": "Kalau sudah, klik Detail Pengiriman, lalu Tandai Diterima.",
       "sorot": "Tandai Diterima"
     },
     {
-      "mulai": 492.81,
-      "selesai": 496.48,
+      "mulai": 525.76,
+      "selesai": 529.42,
       "teks": "Kalau kartu ini belum ada di toko Anda, lewati saja."
     },
     {
-      "mulai": 496.78,
-      "selesai": 502.13,
+      "mulai": 529.72,
+      "selesai": 535.07,
       "teks": "Piutang Kirim Tanpa Lunas, artinya barangnya sudah dikirim tapi belum lunas.",
       "sorot": "Piutang Kirim Tanpa Lunas"
     },
     {
-      "mulai": 502.43,
-      "selesai": 507.29,
+      "mulai": 535.37,
+      "selesai": 540.23,
       "teks": "Tagih yang paling lama dulu, karena barangnya sudah keluar dari toko."
     },
     {
-      "mulai": 507.59,
-      "selesai": 511.81,
+      "mulai": 540.53,
+      "selesai": 544.76,
       "teks": "Kelebihan DP, artinya uang muka pelanggan masih ada sisanya.",
       "sorot": "Kelebihan DP"
     },
     {
-      "mulai": 512.11,
-      "selesai": 516.48,
+      "mulai": 545.06,
+      "selesai": 549.42,
       "teks": "Klik Buka Tagihan, lalu kembalikan sisanya ke saldo pelanggan.",
       "sorot": "Buka Tagihan"
     },
     {
-      "mulai": 516.78,
-      "selesai": 520.23,
+      "mulai": 549.72,
+      "selesai": 553.17,
       "teks": "Jadi, ini urutan kerja admin pembeli setiap hari."
     },
     {
-      "mulai": 520.53,
-      "selesai": 524.19,
+      "mulai": 553.47,
+      "selesai": 557.14,
       "teks": "Pagi, isi dulu resi paket kemarin, lalu klik Kabari.",
       "sorot": "Kabari"
     },
     {
-      "mulai": 524.49,
-      "selesai": 530.05,
+      "mulai": 557.44,
+      "selesai": 563.0,
       "teks": "Sambil membalas chat, buka Pusat Tindakan dan konfirmasi pembayaran yang masuk.",
       "sorot": "Pusat Tindakan"
     },
     {
-      "mulai": 530.35,
-      "selesai": 535.42,
+      "mulai": 563.3,
+      "selesai": 568.37,
       "teks": "Setelah itu, buat tagihan yang belum ada, dan ingatkan yang Belum Lunas.",
       "sorot": "Belum Lunas"
     },
     {
-      "mulai": 535.72,
-      "selesai": 540.72,
+      "mulai": 568.67,
+      "selesai": 573.67,
       "teks": "Lanjut atur pengiriman barang yang sudah lunas, dan bereskan ongkirnya."
     },
     {
-      "mulai": 541.02,
-      "selesai": 545.04,
+      "mulai": 573.97,
+      "selesai": 577.98,
       "teks": "Sebelum jam batas, tandai paket hari ini jadi Siap Kirim.",
       "sorot": "Siap Kirim"
     },
     {
-      "mulai": 545.34,
-      "selesai": 550.06,
+      "mulai": 578.28,
+      "selesai": 583.0,
       "teks": "Siang, pesanannya disiapkan. Sore, kurir datang mengambil paketnya."
     },
     {
-      "mulai": 550.36,
-      "selesai": 554.72,
+      "mulai": 583.3,
+      "selesai": 587.67,
       "teks": "Bingung mulai dari mana? Lihat Kerjakan Dulu. Selamat bekerja!",
       "sorot": "Kerjakan Dulu"
     }

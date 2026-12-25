@@ -1,10 +1,12 @@
 # A31 · Patokan kerja admin pembeli (serial tutorial admin)
 
-- **Status:** naskah versi 2 (118 kalimat, 15 langkah), MENUNGGU persetujuan pemilik. Diminta pemilik 25 Des 2026.
+- **Status:** naskah versi 3 (125 kalimat, 16 langkah), MENUNGGU persetujuan pemilik. Diminta pemilik 25 Des 2026.
 - **Data:** `naskah/tutorial/A31-patokan-admin-pembeli.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Permintaan pemilik:** patokan kerja admin yang melayani pembeli (pasangan A30, admin supplier), termasuk serah terima ke admin gudang
   lewat rekap barang di Pengiriman supaya barang diambil dari rak sekali jalan. Admin gudang opsional, kadang dirangkap.
 - **Revisi pemilik 25 Des 2026 22.16 WIB:** resi biasanya keluar H+1, jadi diisi besok paginya. Pagi sibuk balas chat, siang menyiapkan pesanan, sore kurir datang.
+- **Tambahan pemilik 25 Des 2026 22.24 WIB (ditulis di utas A30):** barang datang sudah berlabel nama pembeli dan nama admin; disortir per nama admin,
+  lalu admin pembeli membaginya per nama pembeli, tanpa absen siapa yang pesan.
 
 ## Fakta yang dipegang naskah
 Dari kode Kelolify `04e85f1` (`src/lib/actionCenter*.ts`, `src/components/admin/pusat-tindakan/*`, `docs/pusat-tindakan/DESAIN.md`) dan layar contoh.kelolify.com 25 Des 2026.
@@ -16,11 +18,13 @@ Dari kode Kelolify `04e85f1` (`src/lib/actionCenter*.ts`, `src/components/admin/
 - Chat WA → Buka WhatsApp; kembali dalam 30 menit → "Sudah menghubungi …?" dengan pilihan Besok, 3 hari, 7 hari, Pilih tanggal. Catatan terlihat semua admin.
 - Klik nama pelanggan → satu halaman semua urusannya + "Pesan WA yang disiapkan".
 - Paket Belum Diterima (dikirim ≥ 14 hari) belum menyala di semua toko, karena itu ada kalimat "kalau kartu ini belum ada di toko Anda, lewati saja".
+- Label dari Cetak Barcode di Produksi memuat nama pemesan dan nama admin handler-nya (`ProductionBarcodeModal`); label manual tidak memuat keduanya (`manualBarcode.ts`).
 - Nama layar di Pengiriman = "Rekap Produk". "Rekap Barang" adalah tombol lain, di Keep pelanggan.
 
 ## Serah terima (disepakati dengan A32)
 Siap Kirim = permintaan ke gudang. Gudang: Rekap Produk, kemas, cetak alamat, Tandai Sedang Dikirim (siang), kurir datang sore. Barang kurang: gudang mengabari admin pembeli,
 admin pembeli yang bicara ke pelanggan. Resi dan Kabari: admin pembeli, besok paginya (resi keluar H+1). Jam batas contoh: jam 1 siang. Merangkap: urutannya sama.
+Barang PO datang: gudang menyortir per nama admin, admin pembeli membagi per nama pelanggan.
 
 ## Tidak dibahas
 Cara lengkap Keep (A08), Tagihan (A09), Pengiriman (A16), Rekap Produk dan mengemas (A32), urusan supplier (A30). Kartu Pusat Tindakan lain: Pelanggan Tidak

@@ -439,3 +439,5 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   lewat Rekap Produk sekali jalan. Sebut juga bahwa peran gudang opsional dan bisa dirangkap. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
 - **Ritme harian toko** (pemilik 25 Des 2026, A31): pagi sibuk balas chat, siang menyiapkan pesanan, sore kurir datang. Resi biasanya keluar H+1, jadi diisi
   dan dikabari besok paginya, bukan sore itu juga. Berlaku untuk semua naskah yang menyebut jam kerja atau resi. Dicek dengan membaca naskah.
+- **Barang datang dibagi lewat label** (pemilik 25 Des 2026, A30/A31): label barcode memuat nama pelanggan dan nama adminnya. Barang disortir per nama admin, lalu
+  admin pembeli membaginya per nama pelanggan. Jangan menulis cara absen "produk ini siapa yang pesan". Dicek dengan membaca naskah.
