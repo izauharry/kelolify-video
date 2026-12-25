@@ -275,7 +275,7 @@ module.exports = {
     if (process.env.JADI) { await tap(R, YA, 500); await R.el({ t: 'Retur diproses' }, 40000); await R.jeda(1500); await R.foto('vina-jadi'); }
     await R.buka(TAGIHAN_VINA); await R.diam({ k: 79, w: 0.05, label: 'tagihan Vina' });
     await R.sorot(bar('Total tagihan'), { k: 79, w: 'total', w2: H, nama: 'Total tagihan', tepi: 4 });
-    await R.gulir(e, 380, { k: 80, w: 0.05, ms: 450 });
+    await R.gulir(e, 380, { k: 80, w: 0.05, ms: 700 });
     await R.klik(e, { k: 80, w: 'Edit', nama: 'Edit Tagihan', muat: ada(R, { t: 'Perkiraan total' }, 900) });
     await tap(R, { t: /Tambah Diskon/, naik: 'tombol' }, 800); const n = { css: 'main input[placeholder^="Mis: Diskon"]' }; await isi(R, n, 'Retur Gamis M'); await R.page.keyboard.press('Tab'); await R.page.keyboard.type('150000'); await lepas(R);
     /* kolom nominal di layar HP terlalu sempit untuk 6 angka (perbaikan-aplikasi): lebarkan supaya terbaca */ await (await R.el(n)).evaluate((e) => { let w = e; while (w.parentElement.querySelectorAll('input').length < 2) w = w.parentElement; e.style.minWidth = '0'; w.style.flex = '1 1 0'; const o = [...w.parentElement.children].find((x) => x !== w && x.querySelector('input')); o.style.flex = '0 0 118px'; o.style.width = '118px'; }); await R.jeda(500);
