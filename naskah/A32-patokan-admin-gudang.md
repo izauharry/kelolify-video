@@ -1,0 +1,50 @@
+# A32 · Patokan kerja admin gudang (serial tutorial admin)
+
+- **Status:** naskah versi 1, draf, menunggu persetujuan pemilik.
+- **Data:** `naskah/tutorial/A32-patokan-admin-gudang.json` (12 langkah, 105 kalimat, perkiraan 8 menit). SOP: skill `buat-episode` §7b dan §9.
+- **Penonton:** admin gudang dan pemilik toko penyewa, sapaan Anda.
+- **Permintaan pemilik 25 Des 2026:** admin gudang menyiapkan barang yang diminta admin pembeli, dilihat dari rekap barang di Pengiriman, supaya sekali jalan ke rak.
+  Perannya opsional, kadang dirangkap admin pembeli.
+- **Seri patokan per peran:** A30 supplier, A31 pembeli, A32 gudang.
+
+## Serah terima dengan A31 (disepakati kedua utas)
+1. Admin pembeli memilah di Dikemas, membereskan ongkir, lalu menandai Siap Kirim hanya untuk paket yang benar-benar dikirim.
+2. Admin gudang bekerja dari Siap Kirim (Semua Orderan): Rekap Produk, kemas, cetak alamat, Tandai Sedang Dikirim.
+3. Barang kurang di rak: gudang mengabari admin pembeli, admin pembeli yang menghubungi pelanggan.
+4. Resi dan Kabari: admin pembeli, di Sedang Dikirim.
+5. Jam batas menandai Siap Kirim, contohnya jam 1 siang.
+
+## Fakta yang dipegang naskah
+Dibaca dari kode aplikasi 25 Des 2026 (commit 04e85f1), belum dicoba di layar. Dicoba dulu di toko contoh sebelum suara dibuat.
+- Nama di layar: **Rekap Produk**, tombolnya di Pengiriman › Siap Kirim (`OrderBoard.tsx`). "Rekap Barang" adalah tombol lain di Keep pelanggan (pesan WhatsApp).
+- Isi rekap hanya paket Siap Kirim, mengikuti pilihan Orderan Saya / Semua Orderan (`ShipmentProductRecapClient.tsx`).
+- Centang di Semua Orderan dibagi antar-admin dengan nama dan jam; di Orderan Saya hanya di perangkat itu. Hapus Centang di Semua Orderan menghapus centang semua admin.
+- Barang kurang: klik angka pcs, tombol minus, label "Kurang N pcs", saran paket yang bisa dikemas utuh (yang lebih dulu ditandai siap didahulukan), saringan Kurang barang, Ada semua.
+- Jumlah berubah sesudah dicentang: centang lepas, label "Tadi 1 → sekarang 3". Bisa turun karena batal atau sudah di dus.
+- Salin untuk WA dan Cetak / PDF; lembarnya punya kotak centang, nomor paket, Diambil oleh, Dicek oleh.
+- Kartu Siap Kirim menampilkan "Ditandai siap: tanggal · nama admin". Penandanya lepas sendiri bila isi, alamat, atau ongkir berubah.
+- Izin: Rekap Produk terbuka untuk Kelola pesanan, Kelola pengiriman, atau Scan packing, tetapi halaman Pengiriman (tempat tombolnya) dan Tandai Sedang Dikirim butuh
+  Kelola pengiriman. Label alamat: Cetak dokumen pesanan. Susunan izin ini sama dengan contoh orang gudang di A15.
+
+## Angka contoh
+| Paket | Khimar Adiba Black | Khimar Adiba Mocca | Tunik Adiba Navy |
+|---|---|---|---|
+| Vera | 2 | | 1 |
+| Desi | 3 | 1 | |
+| Rosa | 1 | | 2 |
+| Tami (susulan) | | 2 | |
+
+Awal: 3 paket, 10 pcs (6 + 1 + 3). Di rak Black hanya 5, cukup untuk Vera (2) dan Desi (3). Sesudah Tami masuk, Mocca dari 1 jadi 3.
+
+## Rencana rekam (sesudah naskah dan suara disetujui)
+- Data baru khusus A32: produk Khimar Adiba dan Tunik Adiba, pelanggan Vera, Desi, Rosa, Tami. Data episode lain tidak dipakai.
+- Tandai siap berurutan Vera, Desi, Rosa supaya sarannya sama dengan narasi. Tami ditandai sesudah Mocca dicentang.
+- Paket episode lain di Siap Kirim disaring dari layar rekaman, supaya angkanya tetap 3 paket dan 10 pcs.
+- Cek saat latihan: pilihan paket masih tercentang sesudah Cetak Label Alamat.
+- Hanya disorot: Hapus Centang, Stok Opname, Perizinan Admin. Jendela cetak dan WhatsApp ditiru.
+
+## Tidak dibahas
+Memilah paket, ongkir, dan resi (A16, A31), ukuran kertas dan rincian Scan Packing (A21), barang datang dari supplier (A07, A30), cara Stok Opname (A19).
+
+## Teks WA pengantar
+Halo Kak, ini video patokan kerja admin gudang: lihat paket Siap Kirim, ambil barang sekali jalan lewat Rekap Produk, sampai paketnya ditandai dikirim. Kalau ada yang belum jelas, langsung chat ya.
