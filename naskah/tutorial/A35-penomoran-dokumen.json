@@ -1,0 +1,1036 @@
+{
+  "id": "A35-penomoran-dokumen",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN (sapaan Anda). Tiap langkah: analogi buku, nota, dan kresek, lalu layar Kelolify (SOP 7c). Waktu masih perkiraan.",
+  "label": "Tutorial admin · Episode 35",
+  "judul": "Penomoran Dokumen dan cara mencarinya",
+  "sorotJudul": "Dokumen",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A35-penomoran-dokumen",
+  "potong": {
+    "mulai": 0,
+    "selesai": 505.46
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Letak Penomoran Dokumen",
+      "mulai": 25.72
+    },
+    {
+      "nomor": 2,
+      "judul": "Nomor pesanan: baris di buku",
+      "mulai": 67.44
+    },
+    {
+      "nomor": 3,
+      "judul": "Nomor tagihan: nomor nota",
+      "mulai": 107.62
+    },
+    {
+      "nomor": 4,
+      "judul": "Nomor kirim: nomor kresek",
+      "mulai": 164.18
+    },
+    {
+      "nomor": 5,
+      "judul": "Nomor resi: dari kurir",
+      "mulai": 203.21
+    },
+    {
+      "nomor": 6,
+      "judul": "Nomor kasir: nomor struk",
+      "mulai": 228.4
+    },
+    {
+      "nomor": 7,
+      "judul": "Atur bentuk nomornya",
+      "mulai": 255.66
+    },
+    {
+      "nomor": 8,
+      "judul": "Huruf depan dibuat beda",
+      "mulai": 306.42
+    },
+    {
+      "nomor": 9,
+      "judul": "Nomor urut mulai dari 1 lagi",
+      "mulai": 338.74
+    },
+    {
+      "nomor": 10,
+      "judul": "Lanjutkan nomor yang lama",
+      "mulai": 365.65
+    },
+    {
+      "nomor": 11,
+      "judul": "Format bulan Romawi",
+      "mulai": 396.99
+    },
+    {
+      "nomor": 12,
+      "judul": "Simulasi: chat screenshot",
+      "mulai": 418.78
+    },
+    {
+      "nomor": 13,
+      "judul": "Ringkasnya",
+      "mulai": 487.11
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.4,
+      "selesai": 5.03,
+      "teks": "Halo! Pernah ada pelanggan chat, \"Kak, pesananku sampai mana?\"",
+      "tampilan": "analogi",
+      "adegan": "nomor-pembuka",
+      "narasiDari": "[cheerfully] Halo! Pernah ada pelanggan chat, \"Kak, pesananku sampai mana?\" {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 5.38,
+      "selesai": 9.52,
+      "teks": "Padahal minggu ini pelanggan itu sudah pesan tiga kali.",
+      "tampilan": "analogi",
+      "adegan": "nomor-pembuka",
+      "narasiDari": "[warmly] Padahal minggu ini pelanggan itu sudah pesan tiga kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 9.87,
+      "selesai": 14.63,
+      "teks": "Yang ditanyakan yang mana? Anda jadi membuka chat satu per satu.",
+      "tampilan": "analogi",
+      "adegan": "nomor-pembuka",
+      "narasiDari": "[friendly] Yang ditanyakan yang mana? Anda jadi membuka chat satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 14.98,
+      "selesai": 19.61,
+      "teks": "Kalau semuanya bernomor, Anda cukup minta nomornya, lalu cari.",
+      "tampilan": "analogi",
+      "adegan": "nomor-pembuka",
+      "narasiDari": "[cheerfully] Kalau semuanya bernomor, Anda cukup minta nomornya, lalu cari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 19.96,
+      "selesai": 25.07,
+      "teks": "Di Kelolify, nomornya dibuat otomatis, dan bentuknya bisa Anda atur.",
+      "tampilan": "analogi",
+      "adegan": "nomor-pembuka",
+      "narasiDari": "[friendly] Di Kelolifai, nomornya dibuat otomatis, dan bentuknya bisa Anda atur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 25.72,
+      "selesai": 29.38,
+      "teks": "Bayangkan toko yang masih pakai buku dan kresek.",
+      "tampilan": "analogi",
+      "adegan": "nomor-empat",
+      "narasiDari": "[warmly] Bayangkan toko yang masih pakai buku dan krésék. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 29.73,
+      "selesai": 32.84,
+      "teks": "Ada empat benda yang perlu diberi nomor.",
+      "tampilan": "analogi",
+      "adegan": "nomor-empat",
+      "narasiDari": "[friendly] Ada empat benda yang perlu diberi nomor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 33.19,
+      "selesai": 37.61,
+      "teks": "Baris di buku pesanan, nota, kresek kirim, dan struk kasir.",
+      "tampilan": "analogi",
+      "adegan": "nomor-empat",
+      "narasiDari": "[cheerfully] Baris di buku pesanan, nota, krésék kirim, dan struk kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 37.96,
+      "selesai": 41.62,
+      "teks": "Di Kelolify, keempatnya diatur di satu halaman.",
+      "tampilan": "layar",
+      "adegan": "nomor-empat",
+      "narasiDari": "[friendly] Di Kelolifai, keempatnya diatur di satu halaman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 41.97,
+      "selesai": 45.63,
+      "teks": "Klik menu Akun, lalu geser ke bagian Pengaturan.",
+      "tampilan": "layar",
+      "adegan": "nomor-empat",
+      "narasiDari": "[warmly] Klik menu Akun, lalu geser ke bagian Pengaturan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 45.98,
+      "selesai": 47.92,
+      "teks": "Klik Penomoran Dokumen.",
+      "tampilan": "layar",
+      "adegan": "nomor-empat",
+      "narasiDari": "[friendly] Klik Penomoran Dokumen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 48.27,
+      "selesai": 52.83,
+      "teks": "Menunya terlalu banyak? Ketik saja \"penomoran\" di kotak cari.",
+      "tampilan": "layar",
+      "adegan": "nomor-empat",
+      "narasiDari": "[cheerfully] Menunya terlalu banyak? Ketik saja \"penomoran\" di kotak cari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 53.18,
+      "selesai": 57.67,
+      "teks": "Kartunya ada empat: pesanan, tagihan, pengiriman, dan kasir.",
+      "tampilan": "layar",
+      "adegan": "nomor-empat",
+      "narasiDari": "[friendly] Kartunya ada empat: pesanan, tagihan, pengiriman, dan kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 58.02,
+      "selesai": 62.78,
+      "teks": "Selama Aktif belum dicentang, nomornya memakai bawaan Kelolify.",
+      "tampilan": "layar",
+      "adegan": "nomor-empat",
+      "narasiDari": "[warmly] Selama Aktif belum dicentang, nomornya memakai bawaan Kelolifai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 63.13,
+      "selesai": 66.79,
+      "teks": "Kita kenalan dulu dengan nomornya satu per satu.",
+      "tampilan": "layar",
+      "adegan": "nomor-empat",
+      "narasiDari": "[friendly] Kita kenalan dulu dengan nomornya satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 67.44,
+      "selesai": 71.51,
+      "teks": "Nomor pesanan itu seperti nomor baris di buku pesanan.",
+      "tampilan": "analogi",
+      "adegan": "nomor-buku",
+      "narasiDari": "[cheerfully] Nomor pesanan itu seperti nomor baris di buku pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 71.86,
+      "selesai": 76.21,
+      "teks": "Nabila pesan gamis, Anda tulis di buku, lalu diberi nomor.",
+      "tampilan": "analogi",
+      "adegan": "nomor-buku",
+      "narasiDari": "[friendly] Nabila pesan gamis, Anda tulis di buku, lalu diberi nomor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 76.56,
+      "selesai": 80.7,
+      "teks": "Besoknya pesan lagi? Barisnya baru, nomornya juga baru.",
+      "tampilan": "analogi",
+      "adegan": "nomor-buku",
+      "narasiDari": "[warmly] Besoknya pesan lagi? Barisnya baru, nomornya juga baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 81.05,
+      "selesai": 85.12,
+      "teks": "Di Kelolify, kartunya bernama No Pesanan / PO.",
+      "tampilan": "layar",
+      "adegan": "nomor-buku",
+      "narasiDari": "[friendly] Di Kelolifai, kartunya bernama Nomor Pesanan atau p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 85.47,
+      "selesai": 90.16,
+      "teks": "Depannya memang PO, tapi pesanan ready stock juga memakainya.",
+      "tampilan": "layar",
+      "adegan": "nomor-buku",
+      "narasiDari": "[cheerfully] Depannya memang p.o., tapi pesanan ready stock juga memakainya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 90.51,
+      "selesai": 94.93,
+      "teks": "Mau mencarinya? Klik Keep & Kirim, lalu ketik nama Nabila.",
+      "tampilan": "layar",
+      "adegan": "nomor-buku",
+      "narasiDari": "[friendly] Mau mencarinya? Klik kip dan Kirim, lalu ketik nama Nabila. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 95.28,
+      "selesai": 99.29,
+      "teks": "Klik kartunya. Nomor pesanan tertulis di tiap barang.",
+      "tampilan": "layar",
+      "adegan": "nomor-buku",
+      "narasiDari": "[warmly] Klik kartunya. Nomor pesanan tertulis di tiap barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 99.64,
+      "selesai": 103.51,
+      "teks": "Nomor pesanan belum bisa diketik di kotak cari Keep.",
+      "tampilan": "layar",
+      "adegan": "nomor-buku",
+      "narasiDari": "[friendly] Nomor pesanan belum bisa diketik di kotak cari kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 103.86,
+      "selesai": 106.97,
+      "teks": "Jadi, carinya lewat nama pelanggan dulu.",
+      "tampilan": "layar",
+      "adegan": "nomor-buku",
+      "narasiDari": "[cheerfully] Jadi, carinya lewat nama pelanggan dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 107.62,
+      "selesai": 110.18,
+      "teks": "Nomor tagihan itu nomor notanya.",
+      "tampilan": "analogi",
+      "adegan": "nomor-nota",
+      "narasiDari": "[friendly] Nomor tagihan itu nomor notanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 110.53,
+      "selesai": 114.81,
+      "teks": "Satu nota boleh berisi beberapa barang dari buku pesanan.",
+      "tampilan": "analogi",
+      "adegan": "nomor-nota",
+      "narasiDari": "[warmly] Satu nota boleh berisi beberapa barang dari buku pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 115.16,
+      "selesai": 120.2,
+      "teks": "Waktu Nabila transfer, Anda tinggal tanya, \"Nota nomor berapa, Kak?\"",
+      "tampilan": "analogi",
+      "adegan": "nomor-nota",
+      "narasiDari": "[friendly] Waktu Nabila transfer, Anda tinggal tanya, \"Nota nomor berapa, Kak?\" {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 120.55,
+      "selesai": 124.28,
+      "teks": "Di Kelolify, nomornya tertulis di judul tagihan.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[cheerfully] Di Kelolifai, nomornya tertulis di judul tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 124.63,
+      "selesai": 130.15,
+      "teks": "Tagihan Barang, Tagihan DP, dan Tagihan Ongkir punya nomor masing-masing.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[friendly] Tagihan Barang, Tagihan d.p., dan Tagihan Ongkir punya nomor masing-masing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 130.5,
+      "selesai": 134.64,
+      "teks": "Mau mencarinya? Klik menu Tagihan, lalu ketik nomornya.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[warmly] Mau mencarinya? Klik menu Tagihan, lalu ketik nomornya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 134.99,
+      "selesai": 138.51,
+      "teks": "Yang muncul kartu Nabila, pemilik tagihan itu.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[friendly] Yang muncul kartu Nabila, pemilik tagihan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 138.86,
+      "selesai": 141.9,
+      "teks": "Klik kartunya, tagihannya ada di dalam.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[cheerfully] Klik kartunya, tagihannya ada di dalam. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 142.25,
+      "selesai": 147.08,
+      "teks": "Belum ketemu? Klik Semua Orderan, siapa tahu dipegang admin lain.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[friendly] Belum ketemu? Klik Semua Orderan, siapa tahu dipegang admin lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 147.43,
+      "selesai": 152.12,
+      "teks": "Kalau tagihannya sudah lama lunas, cari dulu nama pelanggannya.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[warmly] Kalau tagihannya sudah lama lunas, cari dulu nama pelanggannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 152.47,
+      "selesai": 156.06,
+      "teks": "Klik Riwayat, pilih Semua, lalu ketik nomornya.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[friendly] Klik Riwayat, pilih Semua, lalu ketik nomornya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 156.41,
+      "selesai": 159.59,
+      "teks": "Tagihan dari bulan mana saja ikut dicari.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[cheerfully] Tagihan dari bulan mana saja ikut dicari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 159.94,
+      "selesai": 163.53,
+      "teks": "Nabila juga melihat nomor yang sama di akunnya.",
+      "tampilan": "layar",
+      "adegan": "nomor-nota",
+      "narasiDari": "[friendly] Nabila juga melihat nomor yang sama di akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 164.18,
+      "selesai": 167.7,
+      "teks": "Nomor pengiriman itu nomor di kresek kirimnya.",
+      "tampilan": "analogi",
+      "adegan": "nomor-kresek",
+      "narasiDari": "[warmly] Nomor pengiriman itu nomor di krésék kirimnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 168.05,
+      "selesai": 172.54,
+      "teks": "Nabila punya dua kresek? Nomornya beda, jadi tidak tertukar.",
+      "tampilan": "analogi",
+      "adegan": "nomor-kresek",
+      "narasiDari": "[friendly] Nabila punya dua krésék? Nomornya beda, jadi tidak tertukar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 172.89,
+      "selesai": 176.76,
+      "teks": "Satu kresek boleh berisi barang dari beberapa nota.",
+      "tampilan": "analogi",
+      "adegan": "nomor-kresek",
+      "narasiDari": "[cheerfully] Satu krésék boleh berisi barang dari beberapa nota. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 177.11,
+      "selesai": 180.01,
+      "teks": "Di Kelolify, tulisannya No. Kirim.",
+      "tampilan": "layar",
+      "adegan": "nomor-kresek",
+      "narasiDari": "[friendly] Di Kelolifai, tulisannya Nomor Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 180.36,
+      "selesai": 183.54,
+      "teks": "Klik Keep & Kirim, lalu klik Pengiriman.",
+      "tampilan": "layar",
+      "adegan": "nomor-kresek",
+      "narasiDari": "[warmly] Klik kip dan Kirim, lalu klik Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 183.89,
+      "selesai": 188.45,
+      "teks": "Nomornya ada di kartu paket, dan bisa ikut tercetak di label.",
+      "tampilan": "layar",
+      "adegan": "nomor-kresek",
+      "narasiDari": "[friendly] Nomornya ada di kartu paket, dan bisa ikut tercetak di label. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 188.8,
+      "selesai": 192.67,
+      "teks": "Mau mencarinya? Ketik nomor kirimnya di kotak cari.",
+      "tampilan": "layar",
+      "adegan": "nomor-kresek",
+      "narasiDari": "[cheerfully] Mau mencarinya? Ketik nomor kirimnya di kotak cari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 193.02,
+      "selesai": 197.65,
+      "teks": "Yang dicari hanya bagian yang sedang dibuka, misalnya Dikemas.",
+      "tampilan": "layar",
+      "adegan": "nomor-kresek",
+      "narasiDari": "[friendly] Yang dicari hanya bagian yang sedang dibuka, misalnya Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 198.0,
+      "selesai": 202.56,
+      "teks": "Belum ketemu? Klik Siap Kirim, Sedang Dikirim, atau Terkirim.",
+      "tampilan": "layar",
+      "adegan": "nomor-kresek",
+      "narasiDari": "[warmly] Belum ketemu? Klik Siap Kirim, Sedang Dikirim, atau Terkirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 203.21,
+      "selesai": 207.08,
+      "teks": "Waktu kreseknya dibawa kurir, ada satu nomor lagi.",
+      "tampilan": "analogi",
+      "adegan": "nomor-resi",
+      "narasiDari": "[friendly] Waktu krésék-nya dibawa kurir, ada satu nomor lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 207.43,
+      "selesai": 211.57,
+      "teks": "Itu nomor resi. Yang membuat kurirnya, bukan toko Anda.",
+      "tampilan": "analogi",
+      "adegan": "nomor-resi",
+      "narasiDari": "[cheerfully] Itu nomor resi. Yang membuat kurirnya, bukan toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 211.92,
+      "selesai": 215.58,
+      "teks": "Jadi, nomor resi tidak ada di Penomoran Dokumen.",
+      "tampilan": "layar",
+      "adegan": "nomor-resi",
+      "narasiDari": "[friendly] Jadi, nomor resi tidak ada di Penomoran Dokumen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 215.93,
+      "selesai": 220.28,
+      "teks": "Anda mengisinya di Pengiriman, lewat Input Resi & Kirim.",
+      "tampilan": "layar",
+      "adegan": "nomor-resi",
+      "narasiDari": "[warmly] Anda mengisinya di Pengiriman, lewat Input Resi dan Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 220.63,
+      "selesai": 225.05,
+      "teks": "Setelah itu, klik Sedang Dikirim, lalu ketik nomor resinya.",
+      "tampilan": "layar",
+      "adegan": "nomor-resi",
+      "narasiDari": "[friendly] Setelah itu, klik Sedang Dikirim, lalu ketik nomor resinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 225.4,
+      "selesai": 227.75,
+      "teks": "Paket Nabila langsung ketemu.",
+      "tampilan": "layar",
+      "adegan": "nomor-resi",
+      "narasiDari": "[cheerfully] Paket Nabila langsung ketemu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 228.4,
+      "selesai": 232.96,
+      "teks": "Yang terakhir, nomor struk untuk pembeli yang datang ke toko.",
+      "tampilan": "analogi",
+      "adegan": "nomor-struk",
+      "narasiDari": "[friendly] Yang terakhir, nomor struk untuk pembeli yang datang ke toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 233.31,
+      "selesai": 237.38,
+      "teks": "Mau tukar ukuran? Minta struknya, lalu lihat nomornya.",
+      "tampilan": "analogi",
+      "adegan": "nomor-struk",
+      "narasiDari": "[warmly] Mau tukar ukuran? Minta struknya, lalu lihat nomornya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 237.73,
+      "selesai": 240.56,
+      "teks": "Klik menu Akun, lalu klik Kasir (POS).",
+      "tampilan": "layar",
+      "adegan": "nomor-struk",
+      "narasiDari": "[friendly] Klik menu Akun, lalu klik Kasir pos. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 240.91,
+      "selesai": 242.98,
+      "teks": "Klik Lihat Riwayat Kasir.",
+      "tampilan": "layar",
+      "adegan": "nomor-struk",
+      "narasiDari": "[cheerfully] Klik Lihat Riwayat Kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 243.33,
+      "selesai": 247.47,
+      "teks": "Di sini belum ada kotak cari, jadi pilih dulu waktunya.",
+      "tampilan": "layar",
+      "adegan": "nomor-struk",
+      "narasiDari": "[friendly] Di sini belum ada kotak cari, jadi pilih dulu waktunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 247.82,
+      "selesai": 251.62,
+      "teks": "Misalnya 7 Hari, lalu cocokkan nomor struknya.",
+      "tampilan": "layar",
+      "adegan": "nomor-struk",
+      "narasiDari": "[warmly] Misalnya tujuh Hari, lalu cocokkan nomor struknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 251.97,
+      "selesai": 255.01,
+      "teks": "Klik transaksinya untuk melihat isinya.",
+      "tampilan": "layar",
+      "adegan": "nomor-struk",
+      "narasiDari": "[friendly] Klik transaksinya untuk melihat isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 255.66,
+      "selesai": 260.22,
+      "teks": "Sekarang bentuk nomornya. Bayangkan Anda punya stempel nomor.",
+      "tampilan": "analogi",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[cheerfully] Sekarang bentuk nomornya. Bayangkan Anda punya stempel nomor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 260.57,
+      "selesai": 264.92,
+      "teks": "Depannya huruf, tengahnya tanggal, belakangnya nomor urut.",
+      "tampilan": "analogi",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[friendly] Depannya huruf, tengahnya tanggal, belakangnya nomor urut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 265.27,
+      "selesai": 269.48,
+      "teks": "Dari hurufnya saja, sudah ketahuan itu nota atau kresek.",
+      "tampilan": "analogi",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[warmly] Dari hurufnya saja, sudah ketahuan itu nota atau krésék. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 269.83,
+      "selesai": 274.87,
+      "teks": "Kembali ke Penomoran Dokumen. Di kartu Nomor Tagihan, centang Aktif.",
+      "tampilan": "layar",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[friendly] Kembali ke Penomoran Dokumen. Di kartu Nomor Tagihan, centang Aktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 275.22,
+      "selesai": 279.78,
+      "teks": "Prefix itu huruf depannya. Untuk tagihan, sudah terisi INV.",
+      "tampilan": "layar",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[cheerfully] Prefix itu huruf depannya. Untuk tagihan, sudah terisi i.n.v. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 280.13,
+      "selesai": 283.31,
+      "teks": "Di Panjang nomor urut, pilih 4 digit.",
+      "tampilan": "layar",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[friendly] Di Panjang nomor urut, pilih empat digit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 283.66,
+      "selesai": 287.25,
+      "teks": "Jadi tagihan pertama bernomor 0001.",
+      "tampilan": "layar",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[warmly] Jadi tagihan pertama bernomor nol nol nol satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 287.6,
+      "selesai": 291.33,
+      "teks": "Di Komponen tanggal, pilih Tahun+Bulan+Tanggal.",
+      "tampilan": "layar",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[friendly] Di Komponen tanggal, pilih Tahun, Bulan, Tanggal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 291.68,
+      "selesai": 295.13,
+      "teks": "Hasilnya terlihat di Contoh nomor berikutnya.",
+      "tampilan": "layar",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[cheerfully] Hasilnya terlihat di Contoh nomor berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 295.48,
+      "selesai": 302.17,
+      "teks": "INV, lalu 27 Desember 2026, lalu urutan pertama hari itu.",
+      "tampilan": "layar",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[friendly] i.n.v., lalu dua puluh tujuh Desember dua ribu dua puluh enam, lalu urutan pertama hari itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 302.52,
+      "selesai": 305.77,
+      "teks": "Nomornya kepanjangan? Pilih Tanpa tanggal.",
+      "tampilan": "layar",
+      "adegan": "nomor-stempel",
+      "narasiDari": "[warmly] Nomornya kepanjangan? Pilih Tanpa tanggal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 306.42,
+      "selesai": 311.05,
+      "teks": "Tiap benda pakai huruf depan yang beda, supaya tidak tertukar.",
+      "tampilan": "analogi",
+      "adegan": "nomor-huruf",
+      "narasiDari": "[friendly] Tiap benda pakai huruf depan yang beda, supaya tidak tertukar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 311.4,
+      "selesai": 314.58,
+      "teks": "Centang juga Aktif di tiga kartu lainnya.",
+      "tampilan": "layar",
+      "adegan": "nomor-huruf",
+      "narasiDari": "[cheerfully] Centang juga Aktif di tiga kartu lainnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 314.93,
+      "selesai": 318.45,
+      "teks": "Pesanan memakai PO, dan kasir memakai TRX.",
+      "tampilan": "layar",
+      "adegan": "nomor-huruf",
+      "narasiDari": "[friendly] Pesanan memakai p.o., dan kasir memakai t.r.x. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 318.8,
+      "selesai": 323.08,
+      "teks": "Pengiriman sudah terisi SJ, singkatan dari surat jalan.",
+      "tampilan": "layar",
+      "adegan": "nomor-huruf",
+      "narasiDari": "[warmly] Pengiriman sudah terisi s.j., singkatan dari surat jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 323.43,
+      "selesai": 327.85,
+      "teks": "Boleh Anda ganti. Misalnya KRM, supaya ingat kata kirim.",
+      "tampilan": "layar",
+      "adegan": "nomor-huruf",
+      "narasiDari": "[friendly] Boleh Anda ganti. Misalnya k.r.m., supaya ingat kata kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 328.2,
+      "selesai": 331.31,
+      "teks": "Kalau sudah pas, klik Simpan Pengaturan.",
+      "tampilan": "layar",
+      "adegan": "nomor-huruf",
+      "narasiDari": "[cheerfully] Kalau sudah pas, klik Simpan Pengaturan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 331.66,
+      "selesai": 335.32,
+      "teks": "Nomor baru ini berlaku untuk dokumen berikutnya.",
+      "tampilan": "layar",
+      "adegan": "nomor-huruf",
+      "narasiDari": "[friendly] Nomor baru ini berlaku untuk dokumen berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 335.67,
+      "selesai": 338.09,
+      "teks": "Nomor yang lama tidak berubah.",
+      "tampilan": "layar",
+      "adegan": "nomor-huruf",
+      "narasiDari": "[warmly] Nomor yang lama tidak berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 338.74,
+      "selesai": 342.68,
+      "teks": "Banyak toko memakai buku nota baru tiap ganti bulan.",
+      "tampilan": "analogi",
+      "adegan": "nomor-ulang",
+      "narasiDari": "[friendly] Banyak toko memakai buku nota baru tiap ganti bulan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 343.03,
+      "selesai": 345.79,
+      "teks": "Nomor urutnya mulai dari 1 lagi.",
+      "tampilan": "analogi",
+      "adegan": "nomor-ulang",
+      "narasiDari": "[cheerfully] Nomor urutnya mulai dari satu lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 346.14,
+      "selesai": 350.49,
+      "teks": "Di Kelolify, itu otomatis kalau nomornya memakai tanggal.",
+      "tampilan": "layar",
+      "adegan": "nomor-ulang",
+      "narasiDari": "[friendly] Di Kelolifai, itu otomatis kalau nomornya memakai tanggal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 350.84,
+      "selesai": 355.67,
+      "teks": "Pilih Tahun+Bulan, nomornya mulai dari 1 tiap ganti bulan.",
+      "tampilan": "layar",
+      "adegan": "nomor-ulang",
+      "narasiDari": "[warmly] Pilih Tahun dan Bulan, nomornya mulai dari satu tiap ganti bulan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 356.02,
+      "selesai": 360.3,
+      "teks": "Pilih sampai tanggal, nomornya mulai dari 1 tiap hari.",
+      "tampilan": "layar",
+      "adegan": "nomor-ulang",
+      "narasiDari": "[friendly] Pilih sampai tanggal, nomornya mulai dari satu tiap hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 360.65,
+      "selesai": 365.0,
+      "teks": "Mau nomornya jalan terus? Hapus centang reset otomatisnya.",
+      "tampilan": "layar",
+      "adegan": "nomor-ulang",
+      "narasiDari": "[cheerfully] Mau nomornya jalan terus? Hapus centang reset otomatisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 365.65,
+      "selesai": 369.31,
+      "teks": "Nota di buku lama sudah sampai nomor 500?",
+      "tampilan": "analogi",
+      "adegan": "nomor-lanjut",
+      "narasiDari": "[friendly] Nota di buku lama sudah sampai nomor lima ratus? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 369.66,
+      "selesai": 372.22,
+      "teks": "Tidak perlu mengulang dari 1.",
+      "tampilan": "analogi",
+      "adegan": "nomor-lanjut",
+      "narasiDari": "[warmly] Tidak perlu mengulang dari satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 372.57,
+      "selesai": 376.64,
+      "teks": "Pilih Tanpa tanggal, lalu klik Simpan Pengaturan dulu.",
+      "tampilan": "layar",
+      "adegan": "nomor-lanjut",
+      "narasiDari": "[friendly] Pilih Tanpa tanggal, lalu klik Simpan Pengaturan dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 376.99,
+      "selesai": 379.75,
+      "teks": "Setelah itu, klik Reset Nomor Urut.",
+      "tampilan": "layar",
+      "adegan": "nomor-lanjut",
+      "narasiDari": "[cheerfully] Setelah itu, klik Reset Nomor Urut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 380.1,
+      "selesai": 383.55,
+      "teks": "Isi 500, lalu klik Ya, Reset Sekarang.",
+      "tampilan": "layar",
+      "adegan": "nomor-lanjut",
+      "narasiDari": "[friendly] Isi lima ratus, lalu klik Ya, Reset Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 383.9,
+      "selesai": 387.63,
+      "teks": "Tagihan berikutnya memakai nomor 501.",
+      "tampilan": "layar",
+      "adegan": "nomor-lanjut",
+      "narasiDari": "[warmly] Tagihan berikutnya memakai nomor lima ratus satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 387.98,
+      "selesai": 392.74,
+      "teks": "Hati-hati, kalau kolomnya kosong, nomornya mulai dari 1 lagi.",
+      "tampilan": "layar",
+      "adegan": "nomor-lanjut",
+      "narasiDari": "[friendly] Hati-hati, kalau kolomnya kosong, nomornya mulai dari satu lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 393.09,
+      "selesai": 396.34,
+      "teks": "Tombol ini hanya muncul untuk super admin.",
+      "tampilan": "layar",
+      "adegan": "nomor-lanjut",
+      "narasiDari": "[cheerfully] Tombol ini hanya muncul untuk super admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 396.99,
+      "selesai": 401.82,
+      "teks": "Ada juga toko yang notanya memakai garis miring dan bulan Romawi.",
+      "tampilan": "analogi",
+      "adegan": "nomor-romawi",
+      "narasiDari": "[friendly] Ada juga toko yang notanya memakai garis miring dan bulan Romawi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 402.17,
+      "selesai": 406.59,
+      "teks": "Klik Pakai format bulan Romawi. Susunannya langsung terisi.",
+      "tampilan": "layar",
+      "adegan": "nomor-romawi",
+      "narasiDari": "[warmly] Klik Pakai format bulan Romawi. Susunannya langsung terisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 406.94,
+      "selesai": 410.6,
+      "teks": "Urutannya nomor urut, INV, bulan, lalu tahun.",
+      "tampilan": "layar",
+      "adegan": "nomor-romawi",
+      "narasiDari": "[friendly] Urutannya nomor urut, i.n.v., bulan, lalu tahun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 410.95,
+      "selesai": 413.02,
+      "teks": "Desember ditulis XII.",
+      "tampilan": "layar",
+      "adegan": "nomor-romawi",
+      "narasiDari": "[cheerfully] Desember ditulis eks i i. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 413.37,
+      "selesai": 418.13,
+      "teks": "Tidak butuh? Kosongkan kolomnya, bentuknya kembali seperti tadi.",
+      "tampilan": "layar",
+      "adegan": "nomor-romawi",
+      "narasiDari": "[friendly] Tidak butuh? Kosongkan kolomnya, bentuknya kembali seperti tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 418.78,
+      "selesai": 422.44,
+      "teks": "Sekarang kita simulasikan dengan pesanan Nabila.",
+      "tampilan": "analogi",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[warmly] Sekarang kita simulasikan dengan pesanan Nabila. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 422.79,
+      "selesai": 425.83,
+      "teks": "Gamisnya ditulis di buku. Nomornya PO.",
+      "tampilan": "analogi",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[friendly] Gamisnya ditulis di buku. Nomornya p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 426.18,
+      "selesai": 428.67,
+      "teks": "Dibuatkan nota. Nomornya INV.",
+      "tampilan": "analogi",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[cheerfully] Dibuatkan nota. Nomornya i.n.v. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 429.02,
+      "selesai": 431.78,
+      "teks": "Masuk kresek kirim. Nomornya KRM.",
+      "tampilan": "analogi",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[friendly] Masuk krésék kirim. Nomornya k.r.m. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 432.13,
+      "selesai": 434.96,
+      "teks": "Dibawa kurir, lalu dapat nomor resi.",
+      "tampilan": "analogi",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[warmly] Dibawa kurir, lalu dapat nomor resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 435.31,
+      "selesai": 439.94,
+      "teks": "Besoknya Nabila chat, \"Kak, paketku yang ini sampai mana, ya?\"",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[friendly] Besoknya Nabila chat, \"Kak, paketku yang ini sampai mana, ya?\" {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 440.29,
+      "selesai": 443.74,
+      "teks": "Nabila juga mengirim screenshot dari akunnya.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[cheerfully] Nabila juga mengirim screenshot dari akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 444.09,
+      "selesai": 449.2,
+      "teks": "Lihat tulisan Nomor Pengiriman. Itu nomor kreseknya, depannya KRM.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[friendly] Lihat tulisan Nomor Pengiriman. Itu nomor krésék-nya, depannya k.r.m. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 449.55,
+      "selesai": 453.56,
+      "teks": "Di screenshot itu juga ada statusnya, Sedang Dikirim.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[warmly] Di screenshot itu juga ada statusnya, Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 453.91,
+      "selesai": 458.26,
+      "teks": "Jadi, klik Keep & Kirim, Pengiriman, lalu Sedang Dikirim.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[friendly] Jadi, klik kip dan Kirim, Pengiriman, lalu Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 458.61,
+      "selesai": 463.03,
+      "teks": "Ketik nomornya di kotak cari, persis seperti di screenshot.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[cheerfully] Ketik nomornya di kotak cari, persis seperti di screenshot. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 463.38,
+      "selesai": 468.28,
+      "teks": "Yang muncul satu paket. Cocokkan dulu namanya, benar milik Nabila.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[friendly] Yang muncul satu paket. Cocokkan dulu namanya, benar milik Nabila. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 468.63,
+      "selesai": 472.64,
+      "teks": "Klik Detail. Isi paket dan nomor resinya ada di sini.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[warmly] Klik Detail. Isi paket dan nomor resinya ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 472.99,
+      "selesai": 477.2,
+      "teks": "Lalu klik Kabari Resi ke WhatsApp untuk membalas Nabila.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[friendly] Lalu klik Kabari Resi ke WhatsApp untuk membalas Nabila. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 477.55,
+      "selesai": 482.24,
+      "teks": "Kalau yang di screenshot nomor INV, carinya di menu Tagihan.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[cheerfully] Kalau yang di screenshot nomor i.n.v., carinya di menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 482.59,
+      "selesai": 486.46,
+      "teks": "Jadi, lihat dulu huruf depannya, baru buka menunya.",
+      "tampilan": "layar",
+      "adegan": "nomor-perjalanan",
+      "narasiDari": "[friendly] Jadi, lihat dulu huruf depannya, baru buka menunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 487.11,
+      "selesai": 491.18,
+      "teks": "Jadi, PO untuk baris di buku, dan INV untuk nota.",
+      "tampilan": "analogi",
+      "adegan": "nomor-ringkas",
+      "narasiDari": "[warmly] Jadi, p.o. untuk baris di buku, dan i.n.v. untuk nota. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 491.53,
+      "selesai": 495.74,
+      "teks": "KRM untuk kresek kirim, dan TRX untuk struk kasir.",
+      "tampilan": "analogi",
+      "adegan": "nomor-ringkas",
+      "narasiDari": "[friendly] k.r.m. untuk krésék kirim, dan t.r.x. untuk struk kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 496.09,
+      "selesai": 498.65,
+      "teks": "Kalau resi, nomornya dari kurir.",
+      "tampilan": "analogi",
+      "adegan": "nomor-ringkas",
+      "narasiDari": "[cheerfully] Kalau resi, nomornya dari kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 499.0,
+      "selesai": 504.11,
+      "teks": "Pelanggan bertanya? Minta nomor atau screenshot-nya. Selamat bekerja!",
+      "tampilan": "analogi",
+      "adegan": "nomor-ringkas",
+      "narasiDari": "[friendly] Pelanggan bertanya? Minta nomor atau screenshot-nya. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    }
+  ],
+  "ringkasan": [
+    "PO: nomor baris di buku pesanan",
+    "INV: nomor nota, cari di menu Tagihan",
+    "KRM: nomor kresek, cari di Pengiriman",
+    "TRX: nomor struk di Riwayat Kasir",
+    "Resi: nomor dari kurir"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Pelanggan tanya pesanan, tapi bingung yang mana? Kenali nomor pesanan, tagihan, kirim, resi, dan struk di Kelolify, lalu atur bentuknya sendiri.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
