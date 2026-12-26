@@ -359,6 +359,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   tertulis "Penyesuaian", bukan "Edit Manual"; dua kalimat harus dibuat ulang). Kata yang disebut dua kali di satu kalimat dipilih dengan `#2` (`"w": "terapkan#2"`), tanda bacanya
   tidak membedakan. Lembar Excel dibuat tiruannya di atas halaman dari kolom berkas export asli (`A19-lembar.js`), berkas yang diunggah tetap asli. Kotak sorot di tabel
   bergaris maksimal 3 kolom kalau tepinya jatuh di garis baris, supaya tidak dianggap memotong tulisan.
+- **Revisi A34** (pemilik 26 Des 2026): "pesanan lama biasanya di excel atau di buku". Pesanan yang ada sebelum toko memakai Kelolify digambarkan tercatat di
+  Excel atau buku, bukan di chat WhatsApp.
 
 ## 8. Laporan
 Kirim ke pemilik: kedua MP4, sampul, caption, lembar kontak, hasil QA (LOLOS/GAGAL per baris).
