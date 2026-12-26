@@ -1,0 +1,947 @@
+{
+  "id": "A32-patokan-admin-gudang",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton admin gudang dan pemilik toko (sapaan Anda). Bagian ketiga patokan kerja per peran (A30 supplier, A31 pembeli). Waktu masih perkiraan.",
+  "label": "Tutorial admin · Episode 32",
+  "judul": "Patokan Kerja Admin Gudang",
+  "sorotJudul": "Admin Gudang",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A32-patokan-admin-gudang",
+  "potong": {
+    "mulai": 0,
+    "selesai": 501.11
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Tugas admin gudang",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Patokannya Siap Kirim",
+      "mulai": 30.51
+    },
+    {
+      "nomor": 3,
+      "judul": "Buka Rekap Produk",
+      "mulai": 69.611
+    },
+    {
+      "nomor": 4,
+      "judul": "Ambil sambil dicentang",
+      "mulai": 111.151
+    },
+    {
+      "nomor": 5,
+      "judul": "Kalau barang di rak kurang",
+      "mulai": 165.001
+    },
+    {
+      "nomor": 6,
+      "judul": "Kalau ada paket susulan",
+      "mulai": 206.601
+    },
+    {
+      "nomor": 7,
+      "judul": "Kirim daftarnya ke tim",
+      "mulai": 243.801
+    },
+    {
+      "nomor": 8,
+      "judul": "Kemas per paket",
+      "mulai": 273.312
+    },
+    {
+      "nomor": 9,
+      "judul": "Scan Packing supaya tidak salah isi",
+      "mulai": 297.742
+    },
+    {
+      "nomor": 10,
+      "judul": "Tempel alamat, lalu tandai",
+      "mulai": 354.252
+    },
+    {
+      "nomor": 11,
+      "judul": "Paket yang belum berangkat",
+      "mulai": 391.682
+    },
+    {
+      "nomor": 12,
+      "judul": "Kalau tugasnya dirangkap",
+      "mulai": 427.643
+    },
+    {
+      "nomor": 13,
+      "judul": "Urutan kerja tiap hari",
+      "mulai": 463.433
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.64,
+      "teks": "Halo! Sering bolak-balik ke rak karena barangnya diambil per paket?",
+      "narasiDari": "[cheerfully] Halo! Sering bolak-balik ke rak karena barangnya diambil per paket? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/001.mp3"
+    },
+    {
+      "mulai": 4.94,
+      "selesai": 9.48,
+      "teks": "Yuk, kita bahas patokan kerja admin gudang, supaya cukup sekali jalan.",
+      "narasiDari": "[cheerfully] Yuk, kita bahas patokan kerja admin gudang, supaya cukup sekali jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/002.mp3"
+    },
+    {
+      "mulai": 9.78,
+      "selesai": 14.3,
+      "teks": "Tugasnya mengambil barang di rak, mengemas, lalu menyiapkannya untuk kurir.",
+      "narasiDari": "[friendly] Tugasnya mengambil barang di rak, mengemas, lalu menyiapkannya untuk kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/003.mp3"
+    },
+    {
+      "mulai": 14.6,
+      "selesai": 18.3,
+      "teks": "Paket mana yang dikirim hari ini, ditentukan oleh admin pembeli.",
+      "narasiDari": "[friendly] Paket mana yang dikirim hari ini, ditentukan oleh admin pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/004.mp3"
+    },
+    {
+      "mulai": 18.6,
+      "selesai": 23.04,
+      "teks": "Admin pembeli itu yang melayani chat, tagihan, dan ongkir pelanggan.",
+      "narasiDari": "[friendly] Admin pembeli itu yang melayani chat, tagihan, dan ongkir pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/005.mp3"
+    },
+    {
+      "mulai": 23.34,
+      "selesai": 26.98,
+      "teks": "Di sebagian toko, dua tugas ini dipegang satu orang.",
+      "narasiDari": "[warmly] Di sebagian toko, dua tugas ini dipegang satu orang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/006.mp3"
+    },
+    {
+      "mulai": 27.28,
+      "selesai": 30.41,
+      "teks": "Tidak masalah, karena urutan kerjanya sama.",
+      "narasiDari": "[friendly] Tidak masalah, karena urutan kerjanya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/007.mp3"
+    },
+    {
+      "mulai": 30.86,
+      "selesai": 35.68,
+      "teks": "Di menu bawah, klik Keep & Kirim, lalu pilih tab Pengiriman.",
+      "narasiDari": "[cheerfully] Di menu bawah, klik kip dan Kirim, lalu pilih tab Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/008.mp3"
+    },
+    {
+      "mulai": 35.98,
+      "selesai": 39.72,
+      "teks": "Klik Semua Orderan, supaya paket dari semua admin kelihatan.",
+      "narasiDari": "[friendly] Klik Semua Orderan, supaya paket dari semua admin kelihatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/009.mp3"
+    },
+    {
+      "mulai": 40.02,
+      "selesai": 43.98,
+      "teks": "Kalau Orderan Saya, yang tampil hanya pelanggan yang Anda pegang.",
+      "narasiDari": "[friendly] Kalau Orderan Saya, yang tampil hanya pelanggan yang Anda pegang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/010.mp3"
+    },
+    {
+      "mulai": 44.28,
+      "selesai": 48.25,
+      "teks": "Sekarang buka Siap Kirim. Ini daftar kerja admin gudang.",
+      "narasiDari": "[friendly] Sekarang buka Siap Kirim. Ini daftar kerja admin gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/011.mp3"
+    },
+    {
+      "mulai": 48.55,
+      "selesai": 51.76,
+      "teks": "Isinya paket yang barangnya lengkap dan boleh dikirim.",
+      "narasiDari": "[friendly] Isinya paket yang barangnya lengkap dan boleh dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/012.mp3"
+    },
+    {
+      "mulai": 52.06,
+      "selesai": 55.44,
+      "teks": "Di kartunya tertulis siapa admin yang menandainya siap.",
+      "narasiDari": "[friendly] Di kartunya tertulis siapa admin yang menandainya siap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/013.mp3"
+    },
+    {
+      "mulai": 55.74,
+      "selesai": 59.4,
+      "teks": "Kalau paketnya masih di Dikemas, barangnya jangan diambil dulu.",
+      "narasiDari": "[friendly] Kalau paketnya masih di Dikemas, barangnya jangan diambil dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/014.mp3"
+    },
+    {
+      "mulai": 59.7,
+      "selesai": 64.351,
+      "teks": "Bisa jadi pelanggannya minta dikirim lain hari, atau menunggu barang lain.",
+      "narasiDari": "[warmly] Bisa jadi pelanggannya minta dikirim lain hari, atau menunggu barang lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/015.mp3"
+    },
+    {
+      "mulai": 64.651,
+      "selesai": 69.511,
+      "teks": "Contohnya, hari ini ada tiga paket: punya Vera, Desi, dan Rosa.",
+      "narasiDari": "[friendly] Contohnya, hari ini ada tiga paket: punya Vera, Desi, dan Rosa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/016.mp3"
+    },
+    {
+      "mulai": 69.961,
+      "selesai": 72.351,
+      "teks": "Sebelum ke rak, klik Rekap Produk.",
+      "narasiDari": "[cheerfully] Sebelum ke rak, klik Rekap Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/017.mp3"
+    },
+    {
+      "mulai": 72.651,
+      "selesai": 76.101,
+      "teks": "Isi semua paket di Siap Kirim sudah dijumlahkan per barang.",
+      "narasiDari": "[friendly] Isi semua paket di Siap Kirim sudah dijumlahkan per barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/018.mp3"
+    },
+    {
+      "mulai": 76.401,
+      "selesai": 80.321,
+      "teks": "Di atas tertulis 3 paket, dan 10 pcs perlu diambil.",
+      "narasiDari": "[friendly] Di atas tertulis tiga paket, dan sepuluh pis perlu diambil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/019.mp3"
+    },
+    {
+      "mulai": 80.621,
+      "selesai": 86.271,
+      "teks": "Contohnya Khimar Adiba warna Black. Vera pesan 2, Desi 3, Rosa 1.",
+      "narasiDari": "[friendly] Contohnya Khimar Adiba warna Black. Vera pesan dua, Desi tiga, Rosa satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/020.mp3"
+    },
+    {
+      "mulai": 86.571,
+      "selesai": 90.541,
+      "teks": "Di sini langsung tertulis 6 pcs, jadi diambil sekalian.",
+      "narasiDari": "[friendly] Di sini langsung tertulis enam pis, jadi diambil sekalian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/021.mp3"
+    },
+    {
+      "mulai": 90.841,
+      "selesai": 93.691,
+      "teks": "Mau tahu untuk siapa saja? Klik panah di kanannya.",
+      "narasiDari": "[friendly] Mau tahu untuk siapa saja? Klik panah di kanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/022.mp3"
+    },
+    {
+      "mulai": 93.991,
+      "selesai": 97.861,
+      "teks": "Muncul nama pelanggan, nomor kirim, dan jumlah di tiap paket.",
+      "narasiDari": "[friendly] Muncul nama pelanggan, nomor kirim, dan jumlah di tiap paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/023.mp3"
+    },
+    {
+      "mulai": 98.161,
+      "selesai": 102.791,
+      "teks": "Daftarnya panjang? Cari nama produk, warna, atau SKU-nya.",
+      "narasiDari": "[warmly] Daftarnya panjang? Cari nama produk, warna, atau s.k.u.-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/024.mp3"
+    },
+    {
+      "mulai": 103.091,
+      "selesai": 107.101,
+      "teks": "Urutannya bisa dari A sampai Z, atau dari pcs terbanyak.",
+      "narasiDari": "[friendly] Urutannya bisa dari A sampai Z, atau dari pis terbanyak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/025.mp3"
+    },
+    {
+      "mulai": 107.401,
+      "selesai": 111.051,
+      "teks": "Kalau punya gudang cabang, daftarnya dikelompokkan per gudang.",
+      "narasiDari": "[friendly] Kalau punya gudang cabang, daftarnya dikelompokkan per gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/026.mp3"
+    },
+    {
+      "mulai": 111.501,
+      "selesai": 115.181,
+      "teks": "Bawa HP ke rak, lalu ambil barangnya sesuai daftar.",
+      "narasiDari": "[cheerfully] Bawa hapé ke rak, lalu ambil barangnya sesuai daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/027.mp3"
+    },
+    {
+      "mulai": 115.481,
+      "selesai": 119.321,
+      "teks": "Barang PO yang datang, sortir dulu per nama admin di labelnya.",
+      "narasiDari": "[friendly] Barang p.o. yang datang, sortir dulu per nama admin di labelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/028.mp3"
+    },
+    {
+      "mulai": 119.621,
+      "selesai": 122.871,
+      "teks": "Nanti admin pembeli yang membaginya per nama pembeli.",
+      "narasiDari": "[friendly] Nanti admin pembeli yang membaginya per nama pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/029.mp3"
+    },
+    {
+      "mulai": 123.171,
+      "selesai": 127.511,
+      "teks": "Jadi waktu mengambil, cocokkan nama di label dengan nama di paketnya.",
+      "narasiDari": "[friendly] Jadi waktu mengambil, cocokkan nama di label dengan nama di paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/030.mp3"
+    },
+    {
+      "mulai": 127.811,
+      "selesai": 131.451,
+      "teks": "Tunik Adiba Navy sudah diambil 3 pcs? Klik kotak di kirinya.",
+      "narasiDari": "[friendly] Tunik Adiba Navy sudah diambil tiga pis? Klik kotak di kirinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/031.mp3"
+    },
+    {
+      "mulai": 131.751,
+      "selesai": 135.911,
+      "teks": "Lanjut ke Khimar Adiba Mocca, 1 pcs, lalu centang juga.",
+      "narasiDari": "[friendly] Lanjut ke Khimar Adiba Mocca, satu pis, lalu centang juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/032.mp3"
+    },
+    {
+      "mulai": 136.211,
+      "selesai": 140.431,
+      "teks": "Di atas tertulis Sudah dicek 2 dari 3 SKU.",
+      "narasiDari": "[warmly] Di atas tertulis Sudah dicek dua dari tiga s.k.u. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/033.mp3"
+    },
+    {
+      "mulai": 140.731,
+      "selesai": 144.041,
+      "teks": "Jadi kelihatan berapa jenis barang yang belum diambil.",
+      "narasiDari": "[friendly] Jadi kelihatan berapa jenis barang yang belum diambil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/034.mp3"
+    },
+    {
+      "mulai": 144.341,
+      "selesai": 148.571,
+      "teks": "Gudangnya dikerjakan berdua? Pastikan dua-duanya membuka Semua Orderan.",
+      "narasiDari": "[friendly] Gudangnya dikerjakan berdua? Pastikan dua-duanya membuka Semua Orderan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/035.mp3"
+    },
+    {
+      "mulai": 148.871,
+      "selesai": 151.861,
+      "teks": "Centang Anda langsung terlihat di HP teman Anda.",
+      "narasiDari": "[friendly] Centang Anda langsung terlihat di hapé teman Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/036.mp3"
+    },
+    {
+      "mulai": 152.161,
+      "selesai": 156.591,
+      "teks": "Ada nama dan jamnya, jadi barang yang sama tidak diambil dua kali.",
+      "narasiDari": "[friendly] Ada nama dan jamnya, jadi barang yang sama tidak diambil dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/037.mp3"
+    },
+    {
+      "mulai": 156.891,
+      "selesai": 160.741,
+      "teks": "Kalau Orderan Saya, centangnya hanya tersimpan di HP itu.",
+      "narasiDari": "[friendly] Kalau Orderan Saya, centangnya hanya tersimpan di hapé itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/038.mp3"
+    },
+    {
+      "mulai": 161.041,
+      "selesai": 164.901,
+      "teks": "Hati-hati, Hapus Centang juga menghapus centang admin lain.",
+      "narasiDari": "[friendly] Hati-hati, Hapus Centang juga menghapus centang admin lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/039.mp3"
+    },
+    {
+      "mulai": 165.351,
+      "selesai": 169.461,
+      "teks": "Khimar Adiba Black butuh 6, tapi di rak cuma ada 5.",
+      "narasiDari": "[cheerfully] Khimar Adiba Black butuh enam, tapi di rak cuma ada lima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/040.mp3"
+    },
+    {
+      "mulai": 169.761,
+      "selesai": 173.151,
+      "teks": "Jangan dicentang. Klik angka 6 pcs di kanannya.",
+      "narasiDari": "[friendly] Jangan dicentang. Klik angka enam pis di kanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/041.mp3"
+    },
+    {
+      "mulai": 173.451,
+      "selesai": 176.231,
+      "teks": "Klik tombol minus sampai angkanya jadi 5.",
+      "narasiDari": "[warmly] Klik tombol minus sampai angkanya jadi lima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/042.mp3"
+    },
+    {
+      "mulai": 176.531,
+      "selesai": 179.081,
+      "teks": "Sekarang tertulis Kurang 1 pcs.",
+      "narasiDari": "[friendly] Sekarang tertulis Kurang satu pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/043.mp3"
+    },
+    {
+      "mulai": 179.381,
+      "selesai": 182.661,
+      "teks": "Di bawahnya ada saran paket mana yang dikemas dulu.",
+      "narasiDari": "[friendly] Di bawahnya ada saran paket mana yang dikemas dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/044.mp3"
+    },
+    {
+      "mulai": 182.961,
+      "selesai": 187.181,
+      "teks": "5 pcs ini cukup untuk Vera dan Desi. Paket Rosa menunggu barang.",
+      "narasiDari": "[friendly] Lima pis ini cukup untuk Vera dan Desi. Paket Rosa menunggu barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/045.mp3"
+    },
+    {
+      "mulai": 187.481,
+      "selesai": 190.791,
+      "teks": "Kabari admin pembeli, supaya dia yang menghubungi Rosa.",
+      "narasiDari": "[friendly] Kabari admin pembeli, supaya dia yang menghubungi Rosa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/046.mp3"
+    },
+    {
+      "mulai": 191.091,
+      "selesai": 194.311,
+      "teks": "Mau menunggu atau ganti barang, biar Rosa yang memilih.",
+      "narasiDari": "[friendly] Mau menunggu atau ganti barang, biar Rosa yang memilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/047.mp3"
+    },
+    {
+      "mulai": 194.611,
+      "selesai": 198.451,
+      "teks": "Kalau yang kurang banyak, klik Kurang barang untuk melihat semuanya.",
+      "narasiDari": "[friendly] Kalau yang kurang banyak, klik Kurang barang untuk melihat semuanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/048.mp3"
+    },
+    {
+      "mulai": 198.751,
+      "selesai": 202.541,
+      "teks": "Oh, barangnya masih ada di rak belakang? Klik Ada semua.",
+      "narasiDari": "[friendly] Oh, barangnya masih ada di rak belakang? Klik Ada semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/049.mp3"
+    },
+    {
+      "mulai": 202.841,
+      "selesai": 206.501,
+      "teks": "Kalau memang tidak ada, cocokkan stoknya lewat Stok Opname.",
+      "narasiDari": "[friendly] Kalau memang tidak ada, cocokkan stoknya lewat Stok Opname. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/050.mp3"
+    },
+    {
+      "mulai": 206.951,
+      "selesai": 210.991,
+      "teks": "Admin pembeli baru saja menandai satu paket lagi, punya Tami.",
+      "narasiDari": "[cheerfully] Admin pembeli baru saja menandai satu paket lagi, punya Tami. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/051.mp3"
+    },
+    {
+      "mulai": 211.291,
+      "selesai": 216.231,
+      "teks": "Isinya Khimar Adiba Mocca 2 pcs. Padahal Mocca tadi sudah dicentang.",
+      "narasiDari": "[friendly] Isinya Khimar Adiba Mocca dua pis. Padahal Mocca tadi sudah dicentang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/052.mp3"
+    },
+    {
+      "mulai": 216.531,
+      "selesai": 221.241,
+      "teks": "Centangnya lepas sendiri, dan tertulis Tadi 1, sekarang 3.",
+      "narasiDari": "[friendly] Centangnya lepas sendiri, dan tertulis Tadi satu, sekarang tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/053.mp3"
+    },
+    {
+      "mulai": 221.541,
+      "selesai": 225.161,
+      "teks": "Berarti tinggal ambil 2 lagi, lalu centang ulang.",
+      "narasiDari": "[friendly] Berarti tinggal ambil dua lagi, lalu centang ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/054.mp3"
+    },
+    {
+      "mulai": 225.461,
+      "selesai": 230.341,
+      "teks": "Angkanya juga bisa turun, karena paketnya batal atau sebagian sudah dikemas.",
+      "narasiDari": "[friendly] Angkanya juga bisa turun, karena paketnya batal atau sebagian sudah dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/055.mp3"
+    },
+    {
+      "mulai": 230.641,
+      "selesai": 234.661,
+      "teks": "Supaya tidak bolak-balik, sepakati jam batas dengan admin pembeli.",
+      "narasiDari": "[friendly] Supaya tidak bolak-balik, sepakati jam batas dengan admin pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/056.mp3"
+    },
+    {
+      "mulai": 234.961,
+      "selesai": 239.631,
+      "teks": "Misalnya jam 1 siang. Setelah itu, paketnya untuk besok.",
+      "narasiDari": "[friendly] Misalnya jam satu siang. Setelah itu, paketnya untuk besok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/057.mp3"
+    },
+    {
+      "mulai": 239.931,
+      "selesai": 243.701,
+      "teks": "Lewat jam 1, klik Muat ulang, baru berangkat ke rak.",
+      "narasiDari": "[friendly] Lewat jam satu, klik Muat ulang, baru berangkat ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/058.mp3"
+    },
+    {
+      "mulai": 244.151,
+      "selesai": 247.862,
+      "teks": "Yang mengambil barang tidak punya akun? Kirim saja daftarnya.",
+      "narasiDari": "[cheerfully] Yang mengambil barang tidak punya akun? Kirim saja daftarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/059.mp3"
+    },
+    {
+      "mulai": 248.162,
+      "selesai": 251.782,
+      "teks": "Klik Salin untuk WA, lalu tempel di chat orangnya.",
+      "narasiDari": "[warmly] Klik Salin untuk w.a., lalu tempel di chat orangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/060.mp3"
+    },
+    {
+      "mulai": 252.082,
+      "selesai": 256.982,
+      "teks": "Isinya nama barang, SKU, warna, dan jumlah yang harus diambil.",
+      "narasiDari": "[friendly] Isinya nama barang, s.k.u., warna, dan jumlah yang harus diambil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/061.mp3"
+    },
+    {
+      "mulai": 257.282,
+      "selesai": 260.742,
+      "teks": "Lebih suka pakai kertas? Klik Cetak / PDF.",
+      "narasiDari": "[friendly] Lebih suka pakai kertas? Klik Cetak atau pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/062.mp3"
+    },
+    {
+      "mulai": 261.042,
+      "selesai": 264.932,
+      "teks": "Di kertasnya ada kotak centang dan nomor paket untuk tiap barang.",
+      "narasiDari": "[friendly] Di kertasnya ada kotak centang dan nomor paket untuk tiap barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/063.mp3"
+    },
+    {
+      "mulai": 265.232,
+      "selesai": 268.862,
+      "teks": "Ada juga tempat menulis nama yang mengambil dan yang mengecek.",
+      "narasiDari": "[friendly] Ada juga tempat menulis nama yang mengambil dan yang mengecek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/064.mp3"
+    },
+    {
+      "mulai": 269.162,
+      "selesai": 273.212,
+      "teks": "Daftar ini tidak berubah sendiri. Ada paket susulan? Kirim ulang.",
+      "narasiDari": "[friendly] Daftar ini tidak berubah sendiri. Ada paket susulan? Kirim ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/065.mp3"
+    },
+    {
+      "mulai": 273.662,
+      "selesai": 277.212,
+      "teks": "Barangnya sudah terkumpul di meja. Sekarang dibagi per paket.",
+      "narasiDari": "[cheerfully] Barangnya sudah terkumpul di meja. Sekarang dibagi per paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/066.mp3"
+    },
+    {
+      "mulai": 277.512,
+      "selesai": 281.162,
+      "teks": "Kembali ke Siap Kirim, lalu klik Detail di paket Vera.",
+      "narasiDari": "[friendly] Kembali ke Siap Kirim, lalu klik Detail di paket Vera. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/067.mp3"
+    },
+    {
+      "mulai": 281.462,
+      "selesai": 286.052,
+      "teks": "Isinya Khimar Adiba Black 2 pcs dan Tunik Adiba Navy 1 pcs.",
+      "narasiDari": "[friendly] Isinya Khimar Adiba Black dua pis dan Tunik Adiba Navy satu pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/068.mp3"
+    },
+    {
+      "mulai": 286.352,
+      "selesai": 290.692,
+      "teks": "Cocokkan nama, warna, dan jumlahnya, baru masukkan ke dus.",
+      "narasiDari": "[warmly] Cocokkan nama, warna, dan jumlahnya, baru masukkan ke dus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/069.mp3"
+    },
+    {
+      "mulai": 290.992,
+      "selesai": 293.492,
+      "teks": "Paket Desi dan Tami caranya sama.",
+      "narasiDari": "[friendly] Paket Desi dan Tami caranya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/070.mp3"
+    },
+    {
+      "mulai": 293.792,
+      "selesai": 297.642,
+      "teks": "Paket Rosa jangan dikemas dulu, karena barangnya masih kurang.",
+      "narasiDari": "[friendly] Paket Rosa jangan dikemas dulu, karena barangnya masih kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/071.mp3"
+    },
+    {
+      "mulai": 298.092,
+      "selesai": 304.002,
+      "teks": "Paketnya banyak, atau warnanya mirip-mirip? Isinya bisa dicek dengan Scan Packing.",
+      "narasiDari": "[cheerfully] Paketnya banyak, atau warnanya mirip-mirip? Isinya bisa dicek dengan Scan Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/072.mp3"
+    },
+    {
+      "mulai": 304.302,
+      "selesai": 308.802,
+      "teks": "Ini opsional. Tapi berguna supaya tidak ada barang yang salah masuk paket.",
+      "narasiDari": "[friendly] Ini opsional. Tapi berguna supaya tidak ada barang yang salah masuk paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/073.mp3"
+    },
+    {
+      "mulai": 309.102,
+      "selesai": 312.662,
+      "teks": "Syaratnya, barangnya sudah ditempeli label QR.",
+      "narasiDari": "[friendly] Syaratnya, barangnya sudah ditempeli label ki-er. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/074.mp3"
+    },
+    {
+      "mulai": 312.962,
+      "selesai": 315.392,
+      "teks": "Di paket Vera, klik Scan Packing.",
+      "narasiDari": "[friendly] Di paket Vera, klik Scan Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/075.mp3"
+    },
+    {
+      "mulai": 315.692,
+      "selesai": 319.142,
+      "teks": "Klik Kamera, lalu arahkan HP ke label barangnya.",
+      "narasiDari": "[friendly] Klik Kamera, lalu arahkan hapé ke label barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/076.mp3"
+    },
+    {
+      "mulai": 319.442,
+      "selesai": 322.892,
+      "teks": "Satu barang, satu kali scan, lalu masukkan ke dus.",
+      "narasiDari": "[friendly] Satu barang, satu kali scan, lalu masukkan ke dus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/077.mp3"
+    },
+    {
+      "mulai": 323.192,
+      "selesai": 327.902,
+      "teks": "Misalnya yang terambil Khimar Adiba Mocca, padahal Vera pesan Black.",
+      "narasiDari": "[warmly] Misalnya yang terambil Khimar Adiba Mocca, padahal Vera pesan Black. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/078.mp3"
+    },
+    {
+      "mulai": 328.202,
+      "selesai": 332.162,
+      "teks": "Muncul peringatan merah: Bukan isi paket ini. Tinggal ditukar.",
+      "narasiDari": "[friendly] Muncul peringatan merah: Bukan isi paket ini. Tinggal ditukar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/079.mp3"
+    },
+    {
+      "mulai": 332.462,
+      "selesai": 335.872,
+      "teks": "Kalau jumlahnya lebih, muncul tulisan Sudah lengkap.",
+      "narasiDari": "[friendly] Kalau jumlahnya lebih, muncul tulisan Sudah lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/080.mp3"
+    },
+    {
+      "mulai": 336.172,
+      "selesai": 340.382,
+      "teks": "Semua barang Vera sudah di-scan? Muncul tulisan Paket lengkap.",
+      "narasiDari": "[friendly] Semua barang Vera sudah di-scan? Muncul tulisan Paket lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/081.mp3"
+    },
+    {
+      "mulai": 340.682,
+      "selesai": 344.152,
+      "teks": "Dusnya boleh ditutup, lalu lanjut ke paket berikutnya.",
+      "narasiDari": "[friendly] Dusnya boleh ditutup, lalu lanjut ke paket berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/082.mp3"
+    },
+    {
+      "mulai": 344.452,
+      "selesai": 349.222,
+      "teks": "Selesai & Kirim jangan diklik dulu, karena alamatnya belum ditempel.",
+      "narasiDari": "[friendly] Selesai dan Kirim jangan diklik dulu, karena alamatnya belum ditempel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/083.mp3"
+    },
+    {
+      "mulai": 349.522,
+      "selesai": 354.152,
+      "teks": "Cara lengkapnya ada di episode 21, termasuk cetak label QR.",
+      "narasiDari": "[friendly] Cara lengkapnya ada di episode dua puluh satu, termasuk cetak label ki-er. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/084.mp3"
+    },
+    {
+      "mulai": 354.602,
+      "selesai": 359.382,
+      "teks": "Kembali ke Siap Kirim, lalu centang paket Vera, Desi, dan Tami.",
+      "narasiDari": "[cheerfully] Kembali ke Siap Kirim, lalu centang paket Vera, Desi, dan Tami. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/085.mp3"
+    },
+    {
+      "mulai": 359.682,
+      "selesai": 362.232,
+      "teks": "Paket Rosa jangan ikut dicentang.",
+      "narasiDari": "[friendly] Paket Rosa jangan ikut dicentang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/086.mp3"
+    },
+    {
+      "mulai": 362.532,
+      "selesai": 366.492,
+      "teks": "Klik Cetak Label Alamat, lalu tempel labelnya di tiap dus.",
+      "narasiDari": "[warmly] Klik Cetak Label Alamat, lalu tempel labelnya di tiap dus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/087.mp3"
+    },
+    {
+      "mulai": 366.792,
+      "selesai": 370.772,
+      "teks": "Cocokkan lagi nama di label dengan isi dusnya supaya tidak tertukar.",
+      "narasiDari": "[friendly] Cocokkan lagi nama di label dengan isi dusnya supaya tidak tertukar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/088.mp3"
+    },
+    {
+      "mulai": 371.072,
+      "selesai": 374.132,
+      "teks": "Semua sudah ditempel? Klik Tandai Sedang Dikirim.",
+      "narasiDari": "[friendly] Semua sudah ditempel? Klik Tandai Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/089.mp3"
+    },
+    {
+      "mulai": 374.432,
+      "selesai": 378.422,
+      "teks": "Baca dulu keterangannya, lalu klik Ya, Tandai Dikirim.",
+      "narasiDari": "[friendly] Baca dulu keterangannya, lalu klik Ya, Tandai Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/090.mp3"
+    },
+    {
+      "mulai": 378.722,
+      "selesai": 383.172,
+      "teks": "Ketiga paketnya pindah, dan pelanggannya otomatis dapat pemberitahuan.",
+      "narasiDari": "[friendly] Ketiga paketnya pindah, dan pelanggannya otomatis dapat pemberitahuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/091.mp3"
+    },
+    {
+      "mulai": 383.472,
+      "selesai": 386.712,
+      "teks": "Sore, waktu kurir datang, serahkan semua dusnya.",
+      "narasiDari": "[friendly] Sore, waktu kurir datang, serahkan semua dusnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/092.mp3"
+    },
+    {
+      "mulai": 387.012,
+      "selesai": 391.582,
+      "teks": "Resinya biasanya keluar besok. Admin pembeli yang mengisinya besok pagi.",
+      "narasiDari": "[friendly] Resinya biasanya keluar besok. Admin pembeli yang mengisinya besok pagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/093.mp3"
+    },
+    {
+      "mulai": 392.032,
+      "selesai": 394.892,
+      "teks": "Sekarang di Siap Kirim tinggal paket Rosa.",
+      "narasiDari": "[cheerfully] Sekarang di Siap Kirim tinggal paket Rosa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/094.mp3"
+    },
+    {
+      "mulai": 395.192,
+      "selesai": 398.852,
+      "teks": "Kata admin pembeli, Rosa mau menunggu sampai barangnya lengkap.",
+      "narasiDari": "[friendly] Kata admin pembeli, Rosa mau menunggu sampai barangnya lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/095.mp3"
+    },
+    {
+      "mulai": 399.152,
+      "selesai": 403.012,
+      "teks": "Buka Detail paketnya, lalu klik Batalkan Siap Kirim.",
+      "narasiDari": "[warmly] Buka Detail paketnya, lalu klik Batalkan Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/096.mp3"
+    },
+    {
+      "mulai": 403.312,
+      "selesai": 406.802,
+      "teks": "Paketnya kembali ke Dikemas, jadi tidak ikut terkirim.",
+      "narasiDari": "[friendly] Paketnya kembali ke Dikemas, jadi tidak ikut terkirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/097.mp3"
+    },
+    {
+      "mulai": 407.102,
+      "selesai": 410.372,
+      "teks": "Dua Tunik Adiba untuk Rosa dikembalikan dulu ke rak.",
+      "narasiDari": "[friendly] Dua Tunik Adiba untuk Rosa dikembalikan dulu ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/098.mp3"
+    },
+    {
+      "mulai": 410.672,
+      "selesai": 414.512,
+      "teks": "Nanti kalau paketnya ditandai lagi, barangnya muncul lagi di rekap.",
+      "narasiDari": "[friendly] Nanti kalau paketnya ditandai lagi, barangnya muncul lagi di rekap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/099.mp3"
+    },
+    {
+      "mulai": 414.812,
+      "selesai": 417.902,
+      "teks": "Pernah ada paket yang tiba-tiba hilang dari Siap Kirim?",
+      "narasiDari": "[friendly] Pernah ada paket yang tiba-tiba hilang dari Siap Kirim? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/100.mp3"
+    },
+    {
+      "mulai": 418.202,
+      "selesai": 423.062,
+      "teks": "Biasanya isi, alamat, atau ongkirnya baru diubah admin pembeli.",
+      "narasiDari": "[friendly] Biasanya isi, alamat, atau ongkirnya baru diubah admin pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/101.mp3"
+    },
+    {
+      "mulai": 423.362,
+      "selesai": 427.543,
+      "teks": "Dusnya jangan dikirim dulu. Tanya admin pembeli apa yang berubah.",
+      "narasiDari": "[friendly] Dusnya jangan dikirim dulu. Tanya admin pembeli apa yang berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/102.mp3"
+    },
+    {
+      "mulai": 427.993,
+      "selesai": 431.763,
+      "teks": "Anda merangkap jadi admin pembeli? Kerjakan satu per satu.",
+      "narasiDari": "[cheerfully] Anda merangkap jadi admin pembeli? Kerjakan satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/103.mp3"
+    },
+    {
+      "mulai": 432.063,
+      "selesai": 436.813,
+      "teks": "Pagi, balas chat, bereskan ongkirnya, lalu tandai yang Siap Kirim.",
+      "narasiDari": "[friendly] Pagi, balas chat, bereskan ongkirnya, lalu tandai yang Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/104.mp3"
+    },
+    {
+      "mulai": 437.113,
+      "selesai": 440.213,
+      "teks": "Siangnya baru buka Rekap Produk dan ambil barangnya.",
+      "narasiDari": "[warmly] Siangnya baru buka Rekap Produk dan ambil barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/105.mp3"
+    },
+    {
+      "mulai": 440.513,
+      "selesai": 444.223,
+      "teks": "Kalau baru satu paket sudah ke rak, nanti bolak-balik lagi.",
+      "narasiDari": "[friendly] Kalau baru satu paket sudah ke rak, nanti bolak-balik lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/106.mp3"
+    },
+    {
+      "mulai": 444.523,
+      "selesai": 448.443,
+      "teks": "Punya orang khusus gudang? Buatkan akun sendiri di Manajemen Admin.",
+      "narasiDari": "[friendly] Punya orang khusus gudang? Buatkan akun sendiri di Manajemen Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/107.mp3"
+    },
+    {
+      "mulai": 448.743,
+      "selesai": 454.093,
+      "teks": "Nyalakan izin Kelola pengiriman, Scan packing pengiriman, dan Cetak dokumen pesanan.",
+      "narasiDari": "[friendly] Nyalakan izin Kelola pengiriman, Scan packing pengiriman, dan Cetak dokumen pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/108.mp3"
+    },
+    {
+      "mulai": 454.393,
+      "selesai": 458.633,
+      "teks": "Kalau cuma Scan packing pengiriman, halaman Pengiriman tidak bisa dibuka.",
+      "narasiDari": "[friendly] Kalau cuma Scan packing pengiriman, halaman Pengiriman tidak bisa dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/109.mp3"
+    },
+    {
+      "mulai": 458.933,
+      "selesai": 463.333,
+      "teks": "Tapi Kelola pengiriman juga bisa mengubah ongkir, jadi pilih orangnya.",
+      "narasiDari": "[friendly] Tapi Kelola pengiriman juga bisa mengubah ongkir, jadi pilih orangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/110.mp3"
+    },
+    {
+      "mulai": 463.783,
+      "selesai": 465.303,
+      "teks": "Kita ulang sebentar, ya.",
+      "narasiDari": "[cheerfully] Kita ulang sebentar, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/111.mp3"
+    },
+    {
+      "mulai": 465.493,
+      "selesai": 468.253,
+      "teks": "Patokan admin gudang adalah Siap Kirim.",
+      "narasiDari": "[friendly] Patokan admin gudang adalah Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/112.mp3"
+    },
+    {
+      "mulai": 468.553,
+      "selesai": 473.513,
+      "teks": "Siang, lewat jam batas, buka Rekap Produk, lalu ambil semua barangnya.",
+      "narasiDari": "[friendly] Siang, lewat jam batas, buka Rekap Produk, lalu ambil semua barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/113.mp3"
+    },
+    {
+      "mulai": 473.813,
+      "selesai": 477.533,
+      "teks": "Ada yang kurang? Catat jumlahnya, lalu kabari admin pembeli.",
+      "narasiDari": "[warmly] Ada yang kurang? Catat jumlahnya, lalu kabari admin pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/114.mp3"
+    },
+    {
+      "mulai": 477.833,
+      "selesai": 481.893,
+      "teks": "Kemas per paket. Kalau barangnya berlabel, cek dengan Scan Packing.",
+      "narasiDari": "[friendly] Kemas per paket. Kalau barangnya berlabel, cek dengan Scan Packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/115.mp3"
+    },
+    {
+      "mulai": 482.193,
+      "selesai": 485.453,
+      "teks": "Tempel alamatnya, baru Tandai Sedang Dikirim.",
+      "narasiDari": "[friendly] Tempel alamatnya, baru Tandai Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/116.mp3"
+    },
+    {
+      "mulai": 485.753,
+      "selesai": 487.833,
+      "teks": "Sore, serahkan dusnya ke kurir.",
+      "narasiDari": "[friendly] Sore, serahkan dusnya ke kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/117.mp3"
+    },
+    {
+      "mulai": 488.133,
+      "selesai": 490.653,
+      "teks": "Sebelum pulang, cek lagi Siap Kirim.",
+      "narasiDari": "[friendly] Sebelum pulang, cek lagi Siap Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/118.mp3"
+    },
+    {
+      "mulai": 490.953,
+      "selesai": 494.353,
+      "teks": "Kalau masih ada paket di situ, berarti belum dikirim.",
+      "narasiDari": "[friendly] Kalau masih ada paket di situ, berarti belum dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/119.mp3"
+    },
+    {
+      "mulai": 494.653,
+      "selesai": 497.123,
+      "teks": "Pastikan Anda tahu alasannya.",
+      "narasiDari": "[cheerfully] Pastikan Anda tahu alasannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/120.mp3"
+    },
+    {
+      "mulai": 497.423,
+      "selesai": 500.313,
+      "teks": "Coba mulai dari paket hari ini. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Coba mulai dari paket hari ini. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A32-patokan-admin-gudang/121.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Patokannya paket di Siap Kirim",
+    "Rekap Produk: ambil sekali jalan",
+    "Kurang? Kabari admin pembeli",
+    "Alamat ditempel, baru tandai dikirim",
+    "Cek Siap Kirim sebelum pulang"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Admin gudang masih bolak-balik ke rak? Pakai Rekap Produk: semua barang yang harus diambil sudah dijumlahkan dari paket Siap Kirim.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
