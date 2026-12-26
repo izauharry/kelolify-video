@@ -275,7 +275,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    kode pos dan kecamatan di alamat tersimpan jadi titik, resi `JX••••••••`, rekening semua titik. Nama orang, kota, dan daftar pilihan wilayah boleh tampil.
    Titik memakai warna tulisan aslinya, bukan kotak blur. Berlaku juga saat angka sedang diketik, di chat tiruan, label kirim, dan halaman yang digelapkan di belakang
    lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py` (rekening dan kecamatan tidak dicari sendiri: sebutkan di `--rahasia`, A34, A08), lalu susun ulang dengan `susun-reel.py`.
-   Sesudahnya lihat potret yang berubah (angka kelima bisa tersisa sepotong) dan render ulang hanya langkah itu.
+   Sesudahnya lihat potret yang berubah (angka kelima bisa tersisa sepotong) dan render ulang langkah itu **beserta langkah sesudahnya**:
+   awal langkah berikutnya masih memutar layar terakhir langkah sebelumnya ±0,5 dtk (`--ulang` menambahkannya sendiri; A08 dan A21 sempat tayang dengan nomor asli terlihat sekejap).
+   Periksa **video jadi**, bukan hanya rekamannya: `cek-data-pribadi.py <mp4> --fps 10` di ±1 dtk tiap sambungan, dan `--fps 1` untuk seluruh video.
    Rekaman jadi yang bahan mentahnya tidak disusun ulang (ep13): `python3 scripts/rekam/samarkan-rekaman.py <masuk.mp4> <keluar.mp4>`; waktu dan suara tetap.
    Video hasil render diperiksa lagi: `python3 scripts/cek-data-pribadi.py <video.mp4>` harus BERSIH.
    Narasi, subtitle, ringkasan, dan caption tidak menyebut nomor atau alamat lengkap, dan caption tidak menyuruh "kirim password" (tulis "kirim data login").

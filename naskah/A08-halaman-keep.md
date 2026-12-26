@@ -27,6 +27,7 @@ Dilihat 24 Des 2026 di contoh.kelolify.com (tanpa menyimpan apa pun) dan dicek k
 ## Versi tersamar (26 Des 2026)
 YouTube menganggap data contoh sebagai informasi pribadi, jadi nomor WA, alamat, email admin, dan rekening di langkah 4, 7, 9, 12, 13, dan 14 diganti titik (SOP 5ah): 120 potret lewat
 `samarkan-data.py --rahasia` berisi kecamatan dan nomor rekening contoh. Suara, waktu klik, dan teks tidak berubah.
+Render pertama masih memperlihatkan nomor asli ±0,5 dtk di 3:01 dan 5:05 (awal langkah 5 dan 8 dari render lama); dibetulkan 27 Des dengan merender ulang langkah 5, 8, 10, dan 15.
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Data khusus A08, sudah dibuat, jangan dibuat ulang: pelanggan **Tika** dan **Nisa** (jangan pakai Maya, Wulan, Ratna, Lina, Putri: dipakai A07/A09).
