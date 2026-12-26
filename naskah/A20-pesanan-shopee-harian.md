@@ -1,6 +1,6 @@
 # A20 · Urus pesanan Shopee tiap hari (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. Rencananya disetujui 27 Des 2026 02.20 WIB (satu video).
+- **Status:** naskah disetujui pemilik 27 Des 2026 06.35 WIB; suara dibuat 27 Des 06.45 WIB (16:29), menunggu ACC. Rencananya disetujui 27 Des 2026 02.20 WIB (satu video).
 - **Data:** `naskah/tutorial/A20-pesanan-shopee-harian.json` (19 langkah, 266 kalimat, perkiraan 17 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Menggantikan** `A20-shopee-dan-tiktok-shop` (25 Des 2026), karena tampilan aplikasinya berubah. Berkas lama tetap disimpan sampai video penggantinya tayang.
 - **Penonton:** admin yang memegang pesanan Shopee setiap hari, sapaan Anda. Orang yang belanja disebut "pembeli", sama dengan tulisan di layar.
