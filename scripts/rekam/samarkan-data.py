@@ -114,7 +114,7 @@ def cari(g, f):
         for t, x0, y0, x1, y1 in l:
             if t in RAHASIA: H.append((x0, y0, x1, y1)); continue
             # Nomor bertanda hubung di chat ("0812-0000-3112") dan resi ("JX3100261187"): empat angka atau dua huruf awal tetap (A31).
-            m = re.fullmatch(r'\W?(?:(0\d{3})-\d{4}-\d{3,5}|(J[XPT])[\dOl]{8,})\W?', t)
+            m = re.fullmatch(r'\W?(?:(0\d{3})-\d{4}-\d{3,5}|(JNE|J[XPTZO]|TK|SPX|TLJ|CM)[A-Z]{0,2}[\dOl]{6,})\W?', t)
             if m:
                 k = huruf(g, x0, y0, x1, y1); n = len(m[1] or m[2]); H.append((k[n][0] if len(k) >= len(t) - 1 else round(x0 + (x1 - x0) * n / len(t)), y0, x1, y1)); continue
             if re.fullmatch(r'[\w.-]+@[\w.]+', t):
