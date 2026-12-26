@@ -277,7 +277,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py` (rekening dan kecamatan tidak dicari sendiri: sebutkan di `--rahasia`, A34, A08), lalu susun ulang dengan `susun-reel.py`.
    `susun-reel.py` dijalankan tanpa `--data`, karena pilihan itu tidak menulis ulang videonya (A22).
    Sesudahnya lihat potret yang berubah (angka kelima bisa tersisa sepotong). Render ulang langkah itu DAN langkah sesudahnya (awal potongan masih memutar layar terakhir
-   potongan sebelumnya ±0,5 detik, A21), atau semuanya: `--ulang semua`.
+   potongan sebelumnya ±0,5 detik, A08 dan A21; `--ulang` menambahkannya sendiri), atau semuanya: `--ulang semua`.
+   Periksa **video jadi ukuran penuh**, bukan hanya rekamannya dan bukan pratinjau: `cek-data-pribadi.py <mp4> --fps 10` di ±1 dtk tiap sambungan, dan `--fps 1` untuk seluruh video.
    Rekaman jadi yang bahan mentahnya tidak disusun ulang (ep13): `python3 scripts/rekam/samarkan-rekaman.py <masuk.mp4> <keluar.mp4>`; waktu dan suara tetap.
    Video hasil render diperiksa lagi: `python3 scripts/cek-data-pribadi.py <video.mp4>` harus BERSIH.
    Narasi, subtitle, ringkasan, dan caption tidak menyebut nomor atau alamat lengkap, dan caption tidak menyuruh "kirim password" (tulis "kirim data login").
