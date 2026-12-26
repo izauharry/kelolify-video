@@ -94,14 +94,16 @@ def cari(g, f):
     """Kotak yang harus ditutup: (x0, y0, x1, y1)."""
     H = []
     for l in baris(f):
-        teks = ' '.join(w[0] for w in l); jl = next((i for i, w in enumerate(l) if re.fullmatch(r'Jl\.?', w[0])), None)
+        teks = ' '.join(w[0] for w in l); jl = next((i for i, w in enumerate(l) if re.fullmatch(r'J[lI1][.,]?', w[0])), None)
         if jl is not None and jl + 1 < len(l) and l[jl + 1][0] != '...':
             r = l[jl + 1:]; H.append((r[0][1], min(w[2] for w in r), max(w[3] for w in r), max(w[4] for w in r))); continue
         for t, x0, y0, x1, y1 in l:
-            if t in RAHASIA: H.append((x0, y0, x1, y1)); continue
+            if t.strip('.,') in RAHASIA: H.append((x0, y0, x1, y1)); continue
             if re.fullmatch(r'[\w.]+@[\w.]+', t):
                 k = huruf(g, x0, y0, x1, y1); H.append((k[1][0], y0, x1, y1)); continue
-            m = re.search(r'(08[\d]{3,})$', t)
+            if re.fullmatch(r'J(NE|X|P|T)\d{6,}', t):  # resi: tiga huruf awalnya saja
+                k = huruf(g, x0, y0, x1, y1); H.append((k[3][0] if len(k) == len(t) else round(x0 + (x1 - x0) * 3 / len(t)), y0, x1, y1)); continue
+            m = re.search(r'(08[\d-]{3,})$', t)  # juga 0812-0000-0000
             if m and len(m[1]) > 4:
                 n = len(m[1]); k = huruf(g, x0, y0, x1, y1)[-n:]  # huruf yang menempel: taksir dari lebar rata-rata
                 H.append((k[4][0] if len(k) == n else round(x1 - (x1 - x0) * (n - 4) / len(t)), y0, x1, y1)); continue
