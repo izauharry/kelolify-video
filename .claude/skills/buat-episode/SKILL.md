@@ -434,6 +434,12 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   sertifikat dibuat sendiri, jangan di-commit), jadi tidak perlu giliran antarutas dan tidak kena cek robot. `NO_PROXY` untuk contoh.kelolify.com **wajib**
   (`--proxy-bypass-list` tidak berlaku bila proxy datang dari env), dan perekam berhenti sendiri bila jawabannya tidak bertanda `x-salinan`. Tulisan tetap dicegat tiruan.
   Pesan hijau yang hilang sesudah beberapa detik ditahan dulu (s07), dan status yang tingginya berbeda diberi ruang di bawah supaya kartunya tidak melompat (s12).
+<<<<<<< HEAD
 - **Episode patokan per peran** (pemilik 25 Des 2026, A30 supplier, A31 pembeli, A32 gudang): isinya di halaman mana melihat apa, lalu tindakannya apa, bukan mengulang
   semua tombol halaman itu. Serah terima antarperan ditulis sama di semua naskahnya: admin pembeli menandai Siap Kirim, admin gudang mengambil lewat Rekap Produk sekali jalan sampai
   Tandai Sedang Dikirim, resi dan Kabari kembali ke admin pembeli. Peran gudang opsional, jadi sebut juga caranya kalau dirangkap. Patokan gudang memuat Scan Packing, disebut opsional tetapi berguna supaya tidak salah isi paket. Dicek dengan membaca naskah.
+=======
+- **Pelajaran A29** (25 Des 2026): daftar pilihan (Sumber Dana) atau pemilih foto yang dibuka dari lembar bawah dibaca `susun-reel.py` sebagai "lembar turun",
+  sehingga layarnya berkedip gelap ±0,2 dtk. Beri `"gerak": "lebur"` di `<kode>-geser.json` untuk klik itu. `cek-hasil.py` tidak menandainya: lihat baris "lembar turun"
+  di keluaran `susun-reel.py --cek`, tiap barisnya harus benar-benar menutup lembar.
+>>>>>>> origin/main
