@@ -28,8 +28,8 @@ import { ChatNabila, EmpatBenda, GambarBenda, INV, KRM, PO } from "./nomor";
 
 // ─── 7. Stempel nomor ───────────────────────────────────────────────────────────────────────────────
 export const NomorStempel: Adegan = ({ t }) => {
-  const K = [0, 4.91, 9.61];
-  const CAP = 3.0;
+  const K = [0, 4.42, 8.6];
+  const CAP = 3.1;
   const y = lintasan(t, [
     [0.9, { x: 0, y: 372 }],
     [1.4, { x: 0, y: 440 }],
@@ -41,13 +41,13 @@ export const NomorStempel: Adegan = ({ t }) => {
   const pisah = maju01(t, K[1] + 0.05, 0.4, halus) * (1 - maju01(t, K[2] - 0.1, 0.4, halus));
   const ruas = [
     { isi: "INV", nama: "Huruf", mulai: K[1] + 0.5, w: 190 },
-    { isi: "261227", nama: "Tanggal", mulai: K[1] + 1.9, w: 330 },
+    { isi: "261227", nama: "Tanggal", mulai: K[1] + 2.0, w: 330 },
     { isi: "0001", nama: "Nomor urut", mulai: K[1] + 3.2, w: 230 },
   ];
   const tinta = maju01(t, CAP, 0.12);
   const pasangan = [
-    { cx: 290, mulai: K[2] + 1.6, n: INV, isi: <Benda p={{ x: -100, y: -240, s: 1.2 }} w={200} h={240} asal="50% 100%"><NotaMungil /></Benda> },
-    { cx: 734, mulai: K[2] + 2.6, n: KRM, isi: <GambarBenda id="kresek" /> },
+    { cx: 290, mulai: K[2] + 1.5, sebut: K[2] + 3.1, n: INV, isi: <Benda p={{ x: -100, y: -240, s: 1.2 }} w={200} h={240} asal="50% 100%"><NotaMungil /></Benda> },
+    { cx: 734, mulai: K[2] + 2.1, sebut: K[2] + 3.75, n: KRM, isi: <GambarBenda id="kresek" /> },
   ];
   return (
     <>
@@ -75,7 +75,7 @@ export const NomorStempel: Adegan = ({ t }) => {
         return p <= 0 ? null : (
           <div key={b.cx} style={{ position: "absolute", left: b.cx, top: LANTAI, opacity: Math.min(1, p * 2), transform: `translateY(${(1 - p) * -60}px)` }}>
             {b.isi}
-            <div style={{ position: "absolute", left: 0, top: 38 }}><TagNomor n={b.n} ukuran={42} besarHuruf={denyut(t, b.mulai + 0.35, 0.7)} /></div>
+            <div style={{ position: "absolute", left: 0, top: 38 }}><TagNomor n={b.n} ukuran={42} besarHuruf={denyut(t, b.sebut, 0.7)} /></div>
           </div>
         );
       })}
@@ -86,14 +86,14 @@ export const NomorStempel: Adegan = ({ t }) => {
 // ─── 8. Huruf depan dibuat beda ─────────────────────────────────────────────────────────────────────
 export const NomorHuruf: Adegan = ({ t }) => {
   const saat = (i: number) => 0.7 + i * 0.7;
-  return <EmpatBenda huruf={(i) => maju01(t, saat(i), 0.3) * (1 - maju01(t, 4.4, 0.4))} nyala={(i) => denyut(t, saat(i), 0.6)} />;
+  return <EmpatBenda huruf={(i) => maju01(t, saat(i), 0.3) * (1 - maju01(t, 3.5, 0.4))} nyala={(i) => denyut(t, saat(i), 0.6)} />;
 };
 
 // ─── 9. Nomor urut mulai dari 1 lagi ────────────────────────────────────────────────────────────────
 const AKHIR_DES: NomorDokumen = { huruf: "INV", tengah: "2612", urut: "0148" };
 const AWAL_JAN: NomorDokumen = { huruf: "INV", tengah: "2701", urut: "0001" };
 export const NomorUlang: Adegan = ({ t }) => {
-  const K = [0, 4.29];
+  const K = [0, 3.52];
   const GANTI = 2.3;
   const geser = maju01(t, GANTI, 0.6, halus);
   const baru = taruh(t, GANTI + 0.5, 0.5);
@@ -107,7 +107,7 @@ export const NomorUlang: Adegan = ({ t }) => {
       {baru > 0 ? (
         <>
           <Benda p={{ x: 584 + (1 - baru) * 420, y: LANTAI - 380, s: 1.2 }} w={300} h={380} asal="50% 100%"><BukuNota sub="Buku nota" judul="Januari" /></Benda>
-          <div style={{ position: "absolute", left: 734, top: LANTAI + 38 }}><TagNomor n={AWAL_JAN} ukuran={42} kosong p={taruh(t, K[1] + 0.3, 0.4)} sorot={maju01(t, K[1] + 1.1, 0.4)} /></div>
+          <div style={{ position: "absolute", left: 734, top: LANTAI + 38 }}><TagNomor n={AWAL_JAN} ukuran={42} kosong p={taruh(t, K[1] + 0.9, 0.4)} sorot={maju01(t, K[1] + 1.7, 0.4)} /></div>
         </>
       ) : null}
     </>
@@ -116,15 +116,15 @@ export const NomorUlang: Adegan = ({ t }) => {
 
 // ─── 10. Lanjutkan nomor yang lama ──────────────────────────────────────────────────────────────────
 export const NomorLanjut: Adegan = ({ t }) => {
-  const K = [0, 4.01];
-  const satu = taruh(t, K[1] - 0.5, 0.35);
-  const silang = maju01(t, K[1] + 0.3, 0.45, (n) => n);
-  const TERUS = K[1] + 1.2;
+  const K = [0, 3.19];
+  const satu = taruh(t, K[1], 0.35);
+  const silang = maju01(t, K[1] + 0.4, 0.45, (n) => n);
+  const TERUS = K[1] + 1.4;
   return (
     <>
       <Benda p={{ x: 130, y: LANTAI - 380, s: 1.2 }} w={300} h={380} asal="50% 100%"><BukuNota sub="Buku nota" judul="Yang lama" /></Benda>
-      <div style={{ position: "absolute", left: 280, top: LANTAI + 38 }}><TagNomor n={{ huruf: "", urut: "Nota ke-500" }} ukuran={42} p={taruh(t, 1.6, 0.4)} /></div>
-      <Benda p={{ x: 584 + (1 - maju01(t, 2.6, 0.55)) * 640, y: LANTAI - 380, s: 1.2 }} w={300} h={380} asal="50% 100%"><BukuNota sub="Di Kelolify" judul="Nota baru" /></Benda>
+      <div style={{ position: "absolute", left: 280, top: LANTAI + 38 }}><TagNomor n={{ huruf: "", urut: "Nota ke-500" }} ukuran={42} p={taruh(t, 1.9, 0.4)} /></div>
+      <Benda p={{ x: 584 + (1 - maju01(t, 2.45, 0.55)) * 640, y: LANTAI - 380, s: 1.2 }} w={300} h={380} asal="50% 100%"><BukuNota sub="Di Kelolify" judul="Nota baru" /></Benda>
       {satu > 0 && t < TERUS ? (
         <div style={{ position: "absolute", left: 734, top: LANTAI + 38, opacity: 1 - maju01(t, TERUS - 0.15, 0.15) }}>
           <TagNomor n={{ huruf: "", urut: "Nota ke-1" }} ukuran={42} p={satu} />
@@ -140,7 +140,7 @@ export const NomorLanjut: Adegan = ({ t }) => {
 // ─── 11. Bulan Romawi ───────────────────────────────────────────────────────────────────────────────
 export const NomorRomawi: Adegan = ({ t }) => {
   const ruas = ["0001", "/", "INV", "/", "XII", "/", "2026"];
-  const GARIS_MIRING = 2.0;
+  const GARIS_MIRING = 2.1;
   const BULAN = 3.4;
   const sorot = maju01(t, BULAN, 0.45);
   return (
@@ -165,8 +165,8 @@ export const NomorRomawi: Adegan = ({ t }) => {
 
 // ─── 12. Perjalanan pesanan Nabila ──────────────────────────────────────────────────────────────────
 export const NomorPerjalanan: Adegan = ({ t }) => {
-  const K = [0, 4.01, 7.4, 10.24, 13.35];
-  const NOMOR = [K[1] + 2.0, K[2] + 1.5, K[3] + 1.8, K[4] + 1.6];
+  const K = [0, 3.34, 7.0, 10.61, 14.42];
+  const NOMOR = [K[1] + 2.7, K[2] + 2.1, K[3] + 2.2, K[4] + 2.1];
   const TEMPAT = [
     { cx: 270, alas: 745, n: PO, isi: <GambarBenda id="buku" /> },
     { cx: 714, alas: 745, n: INV, isi: <GambarBenda id="nota" /> },
@@ -180,8 +180,8 @@ export const NomorPerjalanan: Adegan = ({ t }) => {
     [K[2] + 0.1, DI(270, 745)],
     [K[2] + 0.8, DI(714, 745), 50],
     [K[3] + 0.1, DI(714, 745)],
-    [K[3] + 0.75, { x: 195, y: 790, s: 0.86 }],
-    [K[3] + 1.1, { x: 195, y: 940, s: 0.7, o: 0 }],
+    [K[3] + 0.75, { x: 480, y: 850, s: 0.8 }],
+    [K[3] + 1.15, { x: 215, y: 900, s: 0.6, o: 0 }],
   ]);
   const ada = (i: number) => (i === 0 ? taruh(t, K[1] - 0.1, 0.45) : taruh(t, K[i + 1] - 0.1, 0.45));
   return (
@@ -202,19 +202,19 @@ export const NomorPerjalanan: Adegan = ({ t }) => {
           </div>
         );
       })}
-      <Benda p={gamis} w={150} h={180}><Barang warnaKain="navy" nama="Nabila" stiker={taruh(t, 1.6, 0.4)} /></Benda>
+      <Benda p={gamis} w={150} h={180}><Barang warnaKain="navy" nama="Nabila" stiker={taruh(t, 2.2, 0.4)} /></Benda>
     </>
   );
 };
 
 // ─── 13. Ringkasnya ─────────────────────────────────────────────────────────────────────────────────
 export const NomorRingkas: Adegan = ({ t }) => {
-  const K = [0, 4.42, 8.98, 11.89];
-  const SEBUT = [0.8, 2.9, K[1] + 0.3, K[1] + 2.5];
+  const K = [0, 5.35, 10.43, 13.3];
+  const SEBUT = [0.9, 3.4, K[1] + 0.15, K[1] + 2.8];
   const pergi = maju01(t, K[3] - 0.1, 0.35, halus);
   const S = 1.1;
   const kresek = taruh(t, K[3] + 0.2, 0.5);
-  const lompat = denyut(t, K[3] + 4.2, 0.45);
+  const lompat = denyut(t, K[3] + 3.2, 0.45);
   return (
     <>
       {pergi < 1 ? (
@@ -226,13 +226,13 @@ export const NomorRingkas: Adegan = ({ t }) => {
             redup={(i) => (i === 2 ? 0 : tampilSelama(t, K[2] + 0.1, K[3] + 1, 0.35))}
             labelKresek={<LabelKresek nama="Nabila" resi={taruh(t, K[2] + 0.4, 0.4)} />}
           />
-          {t > K[2] + 1 ? <div style={{ position: "absolute", left: 392, top: 1016, opacity: maju01(t, K[2] + 1.0, 0.3) }}><LabelBenda ukuran={36}>Dari kurir</LabelBenda></div> : null}
+          {t > K[2] + 1.6 ? <div style={{ position: "absolute", left: 392, top: 1016, opacity: maju01(t, K[2] + 1.6, 0.3) }}><LabelBenda ukuran={36}>Dari kurir</LabelBenda></div> : null}
         </div>
       ) : null}
-      <ChatNabila t={t} pesan="Ini KRM2612270001, Kak" jam="09.14" mulai={K[3] + 1.3} y={390} />
+      <ChatNabila t={t} pesan="Ini KRM2612270001, Kak" jam="09.14" mulai={K[3] + 1.0} y={390} />
       {kresek > 0 ? (
         <Benda p={{ x: 330, y: LANTAI + 8 - 470 * S - (1 - kresek) * 120 - 30 * lompat, s: S, o: Math.min(1, kresek * 2) }} w={330} h={470} asal="0 0">
-          <KresekKirim tutup={1} lakban={1} label={<LabelKresek nama="Nabila" n={KRM} resi={1} sorot={maju01(t, K[3] + 2.4, 0.5)} />} />
+          <KresekKirim tutup={1} lakban={1} label={<LabelKresek nama="Nabila" n={KRM} resi={1} sorot={maju01(t, K[3] + 2.1, 0.5)} />} />
         </Benda>
       ) : null}
     </>

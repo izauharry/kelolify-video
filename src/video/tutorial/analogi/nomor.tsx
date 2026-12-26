@@ -68,7 +68,7 @@ const PESANAN = [
 ] as const;
 
 export const NomorPembuka: Adegan = ({ t }) => {
-  const K = [0, 4.98, 9.47, 14.58, 19.56];
+  const K = [0, 4.44, 8.41, 12.43, 16.96];
   const NOMOR = K[3] + 0.75;
   const KETEMU = K[3] + 3.6;
   const label = taruh(t, K[4] + 0.35, 0.45);
@@ -82,7 +82,7 @@ export const NomorPembuka: Adegan = ({ t }) => {
         </div>
       ) : null}
       {PESANAN.map((b, i) => {
-        const p = taruh(t, K[1] + 1.6 + i * 0.5, 0.45);
+        const p = taruh(t, K[1] + 2.1 + i * 0.5, 0.45);
         if (p <= 0) return null;
         const pilih = i === 2 ? maju01(t, KETEMU, 0.4, halus) * (1 - maju01(t, K[4], 0.4, halus)) : 0;
         const redup = i === 2 ? 0 : maju01(t, KETEMU, 0.4) * (1 - maju01(t, K[4], 0.4));
@@ -150,24 +150,24 @@ export const EmpatBenda: React.FC<{
 
 // ─── 1. Empat benda ─────────────────────────────────────────────────────────────────────────────────
 export const NomorEmpat: Adegan = ({ t }) => {
-  const K = [0, 4.01, 7.47];
+  const K = [0, 3.73, 6.48];
   const MUNCUL = [0.5, K[1] + 0.3, 2.4, K[1] + 0.65];
-  const SEBUT = [K[2] + 0.35, K[2] + 1.75, K[2] + 2.3, K[2] + 3.3];
+  const SEBUT = [K[2] + 0.6, K[2] + 1.7, K[2] + 2.5, K[2] + 3.7];
   return <EmpatBenda kosong ada={(i) => taruh(t, MUNCUL[i], 0.45)} nomor={(i) => taruh(t, SEBUT[i], 0.4)} nyala={(i) => denyut(t, SEBUT[i], 0.7)} />;
 };
 
 // ─── 2. Nomor pesanan: baris di buku ────────────────────────────────────────────────────────────────
 export const NomorBuku: Adegan = ({ t }) => {
-  const K = [0, 4.42, 9.12];
-  const TULIS1 = [K[1] + 1.4, 1.5] as const;
+  const K = [0, 3.62, 7.86];
+  const TULIS1 = [K[1] + 1.6, 1.3] as const;
   const TULIS2 = [K[2] + 1.5, 1.2] as const;
   const p1 = maju01(t, ...TULIS1, (n) => n);
   const p2 = maju01(t, ...TULIS2, (n) => n);
   const baris: BarisNomor[] = [
     { nomor: { huruf: "PO", tengah: "261226", urut: "0007" }, nama: "Rina", barang: "Khimar Sage" },
     { nomor: { huruf: "PO", tengah: "261226", urut: "0008" }, nama: "Dewi", barang: "Tunik Olive" },
-    { nomor: PO, nama: "Nabila", barang: "Gamis Navy", tulis: p1, cap: taruh(t, K[1] + 3.4, 0.4) },
-    { nomor: PO2, nama: "Nabila", barang: "Khimar", tulis: p2, cap: taruh(t, K[2] + 3.1, 0.4) },
+    { nomor: PO, nama: "Nabila", barang: "Gamis Navy", tulis: p1, cap: taruh(t, K[1] + 3.3, 0.4) },
+    { nomor: PO2, nama: "Nabila", barang: "Khimar", tulis: p2, cap: taruh(t, K[2] + 2.9, 0.4) },
   ];
   const X = 60;
   const Y = LANTAI - 556;
@@ -192,7 +192,7 @@ export const NomorBuku: Adegan = ({ t }) => {
 
 // ─── 3. Nomor tagihan: nomor nota ───────────────────────────────────────────────────────────────────
 export const NomorNota: Adegan = ({ t }) => {
-  const K = [0, 2.91, 7.54];
+  const K = [0, 2.79, 6.75];
   const TIBA = [K[1] + 1.9, K[1] + 3.0];
   const baris = [
     { n: PO, isi: "Gamis Navy", nilai: "185.000" },
@@ -203,7 +203,7 @@ export const NomorNota: Adegan = ({ t }) => {
   return (
     <>
       <Benda p={{ x: 470, y: 392, s: 1 + 0.02 * denyut(t, 0.4) }} w={490} h={480} asal="50% 0">
-        <NotaNomor n={INV} nama="Nabila" lebar={490} baris={baris} total="Rp250.000" tampak={maju01(t, TIBA[0], 0.25) + maju01(t, TIBA[1], 0.25)} sorot={maju01(t, 1.1, 0.5)} denyutNomor={denyut(t, K[2] + 3.6, 0.9)} />
+        <NotaNomor n={INV} nama="Nabila" lebar={490} baris={baris} total="Rp250.000" tampak={maju01(t, TIBA[0], 0.25) + maju01(t, TIBA[1], 0.25)} sorot={maju01(t, 1.1, 0.5)} denyutNomor={denyut(t, K[2] + 3.1, 0.8)} />
       </Benda>
       <Benda p={{ x: 130 - 500 * pergi, y: LANTAI - 250, s: 1.15 }} w={200} h={250} asal="50% 100%"><BukuPesananMungil /></Benda>
       {baris.map((b, i) => {
@@ -233,7 +233,7 @@ export const NomorNota: Adegan = ({ t }) => {
 
 // ─── 4. Nomor kirim: nomor kresek ───────────────────────────────────────────────────────────────────
 export const NomorKresek: Adegan = ({ t }) => {
-  const K = [0, 3.87, 8.71];
+  const K = [0, 3.52, 8.21];
   const S = 1.15;
   const Y = LANTAI + 8 - 470 * S;
   const x1 = lintasan(t, [[K[1] + 0.1, { x: 320, y: 0 }], [K[1] + 0.7, { x: 64, y: 0 }], [K[2], { x: 64, y: 0 }], [K[2] + 0.55, { x: 320, y: 0 }]]).x;
@@ -241,8 +241,8 @@ export const NomorKresek: Adegan = ({ t }) => {
   const k: Wadah = { x: x1, y: Y, s: S };
   const buka = maju01(t, K[2] + 0.55, 0.4, halus);
   const isi = [
-    { jenis: "baju" as const, kain: "navy" as const, n: INV, x: 60, mulai: K[2] + 1.9 },
-    { jenis: "hijab" as const, kain: "dusty" as const, n: INV2, x: 620, mulai: K[2] + 2.6 },
+    { jenis: "baju" as const, kain: "navy" as const, n: INV, x: 60, mulai: K[2] + 1.4 },
+    { jenis: "hijab" as const, kain: "dusty" as const, n: INV2, x: 620, mulai: K[2] + 2.0 },
   ];
   const pindah = isi.map((b): Pindah & { masuk: number } => {
     const { w, h } = UKURAN_BARANG[b.jenis];
@@ -254,7 +254,7 @@ export const NomorKresek: Adegan = ({ t }) => {
   return (
     <>
       <Benda p={{ x: x1, y: Y, s: S }} w={330} h={470} asal="0 0">
-        <KresekKirim tutup={1 - buka} lakban={t < K[2] + 0.5 ? 1 : 0} label={<LabelKresek nama="Nabila" n={KRM} sorot={maju01(t, 1.2, 0.5)} besar={denyut(t, K[1] + 1.9, 0.6)} />}>
+        <KresekKirim tutup={1 - buka} lakban={t < K[2] + 0.5 ? 1 : 0} label={<LabelKresek nama="Nabila" n={KRM} sorot={maju01(t, 1.6, 0.5)} besar={denyut(t, K[1] + 1.9, 0.6)} />}>
           {pindah.map((b, i) => (t >= b.masuk && t < b.masuk + 0.4 ? <DiWadah key={i} t={t} b={b} k={k}>{barang[i]}</DiWadah> : null))}
         </KresekKirim>
       </Benda>
@@ -264,7 +264,7 @@ export const NomorKresek: Adegan = ({ t }) => {
         </Benda>
       ) : null}
       {isi.map((b, i) => {
-        const p = taruh(t, K[2] + 0.8 + i * 0.4, 0.45);
+        const p = taruh(t, K[2] + 0.6 + i * 0.35, 0.45);
         return p <= 0 ? null : (
           <Benda key={b.n.tengah} p={{ x: b.x, y: 392 + (1 - p) * 60, o: Math.min(1, p * 2) }} w={340} h={150}>
             <Kertas style={{ width: 340, overflow: "hidden", paddingBottom: 20 }}>
@@ -281,12 +281,12 @@ export const NomorKresek: Adegan = ({ t }) => {
 
 // ─── 5. Nomor resi: dari kurir ──────────────────────────────────────────────────────────────────────
 export const NomorResi: Adegan = ({ t }) => {
-  const K = [0, 4.22];
+  const K = [0, 3.59];
   const S = 1.05;
   const XK = 612;
   const Y = LANTAI + 8 - 470 * S;
   const mobil = -640 + 664 * maju01(t, 0.3, 1.0);
-  const TEMPEL = 3.3;
+  const TEMPEL = 3.15;
   const stiker = lintasan(t, [
     [2.1, { x: 250, y: 860, s: 0.4, o: 0 }],
     [2.4, { x: 230, y: 700, s: 1.25, o: 1 }],
@@ -321,7 +321,7 @@ export const NomorResi: Adegan = ({ t }) => {
 
 // ─── 6. Nomor kasir: nomor struk ────────────────────────────────────────────────────────────────────
 export const NomorStruk: Adegan = ({ t }) => {
-  const K = [0, 4.91];
+  const K = [0, 3.92];
   const cetak = maju01(t, 1.2, 1.4, (n) => n);
   const LEPAS = 2.9;
   const orang = maju01(t, 2.4, 0.6);
