@@ -1,0 +1,1181 @@
+{
+  "id": "A36-uang-shopee",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, dirapikan sesudah suara jadi.",
+  "label": "Tutorial admin · Episode 36",
+  "judul": "Uang Shopee, untungnya berapa?",
+  "sorotJudul": "untungnya berapa?",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A36-uang-shopee",
+  "potong": {
+    "mulai": 0,
+    "selesai": 933.47
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Shopee ramai, untungnya berapa?",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Izin Keuangan marketplace",
+      "mulai": 36.79
+    },
+    {
+      "nomor": 3,
+      "judul": "Buka Pesanan Marketplace",
+      "mulai": 71.73
+    },
+    {
+      "nomor": 4,
+      "judul": "Contoh satu pesanan",
+      "mulai": 99.41
+    },
+    {
+      "nomor": 5,
+      "judul": "Input Biaya terisi sendiri",
+      "mulai": 128.52
+    },
+    {
+      "nomor": 6,
+      "judul": "Baca Menunggu Biaya",
+      "mulai": 155.13
+    },
+    {
+      "nomor": 7,
+      "judul": "Perlu laporan, lalu impor",
+      "mulai": 188.0
+    },
+    {
+      "nomor": 8,
+      "judul": "Tempel Dana Diterima",
+      "mulai": 220.96
+    },
+    {
+      "nomor": 9,
+      "judul": "Retur: uangnya ke mana?",
+      "mulai": 248.51
+    },
+    {
+      "nomor": 10,
+      "judul": "Cek retur yang menggantung",
+      "mulai": 297.04
+    },
+    {
+      "nomor": 11,
+      "judul": "Saldo: uangnya di mana?",
+      "mulai": 329.74
+    },
+    {
+      "nomor": 12,
+      "judul": "Pilih Rekening Tarik Dana",
+      "mulai": 364.81
+    },
+    {
+      "nomor": 13,
+      "judul": "Perlu dicek di Saldo",
+      "mulai": 414.47
+    },
+    {
+      "nomor": 14,
+      "judul": "Catat Potongan sendiri",
+      "mulai": 459.72
+    },
+    {
+      "nomor": 15,
+      "judul": "Samakan Saldo",
+      "mulai": 479.32
+    },
+    {
+      "nomor": 16,
+      "judul": "Buka tab Iklan",
+      "mulai": 523.05
+    },
+    {
+      "nomor": 17,
+      "judul": "Delapan angka iklan",
+      "mulai": 551.9
+    },
+    {
+      "nomor": 18,
+      "judul": "ROAS impas, batas aman",
+      "mulai": 595.05
+    },
+    {
+      "nomor": 19,
+      "judul": "Daftar Iklan: yang untung",
+      "mulai": 631.54
+    },
+    {
+      "nomor": 20,
+      "judul": "Klik Rugi, lalu perbaiki",
+      "mulai": 658.23
+    },
+    {
+      "nomor": 21,
+      "judul": "Modal kosong dan hasil 7 hari",
+      "mulai": 694.62
+    },
+    {
+      "nomor": 22,
+      "judul": "Laporan: pilih tanggalnya",
+      "mulai": 727.15
+    },
+    {
+      "nomor": 23,
+      "judul": "Baca Ringkasan laba",
+      "mulai": 753.31
+    },
+    {
+      "nomor": 24,
+      "judul": "Bandingkan Per toko",
+      "mulai": 796.42
+    },
+    {
+      "nomor": 25,
+      "judul": "Perlu ditindak di Laporan",
+      "mulai": 819.58
+    },
+    {
+      "nomor": 26,
+      "judul": "Per produk dan rinciannya",
+      "mulai": 844.21
+    },
+    {
+      "nomor": 27,
+      "judul": "Beda dengan Laba Rugi?",
+      "mulai": 876.84
+    },
+    {
+      "nomor": 28,
+      "judul": "Jadwal cek untuk owner",
+      "mulai": 894.54
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.7,
+      "selesai": 5.62,
+      "teks": "Halo! Pesanan Shopee ramai terus, tapi uang di rekening terasa sedikit?"
+    },
+    {
+      "mulai": 5.92,
+      "selesai": 11.43,
+      "teks": "Banyak pemilik toko merasa begitu, karena uangnya tidak langsung masuk rekening."
+    },
+    {
+      "mulai": 11.73,
+      "selesai": 16.79,
+      "teks": "Pembeli bayar ke Shopee dulu, dan uangnya ditahan sampai pesanan selesai."
+    },
+    {
+      "mulai": 17.09,
+      "selesai": 21.02,
+      "teks": "Setelah itu dipotong biaya, baru masuk ke saldo penjual."
+    },
+    {
+      "mulai": 21.32,
+      "selesai": 26.18,
+      "teks": "Dari saldo itu masih bisa kepotong iklan, baru Anda tarik ke rekening."
+    },
+    {
+      "mulai": 26.48,
+      "selesai": 31.46,
+      "teks": "Di video ini, kita ikuti uangnya satu per satu sampai kelihatan labanya."
+    },
+    {
+      "mulai": 31.76,
+      "selesai": 36.49,
+      "teks": "Cara memproses pesanan sudah ada di video Shopee untuk admin harian."
+    },
+    {
+      "mulai": 37.09,
+      "selesai": 41.94,
+      "teks": "Sebelum mulai, pastikan dulu siapa saja yang boleh melihat angka uang."
+    },
+    {
+      "mulai": 42.24,
+      "selesai": 47.23,
+      "teks": "Klik Akun, buka Manajemen Admin, lalu buka izin admin yang bersangkutan."
+    },
+    {
+      "mulai": 47.53,
+      "selesai": 52.25,
+      "teks": "Admin yang memproses pesanan cukup diberi Catat pesanan marketplace."
+    },
+    {
+      "mulai": 52.55,
+      "selesai": 57.28,
+      "teks": "Keuangan marketplace membuka Input Biaya, Saldo, Iklan, dan Laporan.",
+      "sorot": "Keuangan marketplace"
+    },
+    {
+      "mulai": 57.58,
+      "selesai": 62.89,
+      "teks": "Modal dan laba baru kelihatan kalau ada izin Laporan penjualan & operasional."
+    },
+    {
+      "mulai": 63.19,
+      "selesai": 67.78,
+      "teks": "Untuk mencatat tarik dana, tambahkan izin Kelola Saldo Bank / Kas."
+    },
+    {
+      "mulai": 68.08,
+      "selesai": 71.43,
+      "teks": "Kalau Anda Super Admin, semuanya sudah terbuka."
+    },
+    {
+      "mulai": 72.03,
+      "selesai": 75.63,
+      "teks": "Sekarang klik Akun, lalu pilih Pesanan Marketplace.",
+      "sorot": "Pesanan Marketplace"
+    },
+    {
+      "mulai": 75.93,
+      "selesai": 80.39,
+      "teks": "Di atas ada barisan tab. Untuk urusan uang, kita pakai lima tab."
+    },
+    {
+      "mulai": 80.69,
+      "selesai": 85.61,
+      "teks": "Input Biaya untuk potongan Shopee, dan Retur untuk barang yang kembali."
+    },
+    {
+      "mulai": 85.91,
+      "selesai": 90.64,
+      "teks": "Saldo untuk uang yang ada di Shopee, dan Iklan untuk hasil iklannya."
+    },
+    {
+      "mulai": 90.94,
+      "selesai": 94.67,
+      "teks": "Terakhir Laporan, tempat melihat untung atau ruginya."
+    },
+    {
+      "mulai": 94.97,
+      "selesai": 99.11,
+      "teks": "Contohnya toko ini punya dua akun Shopee, Utama dan Cabang."
+    },
+    {
+      "mulai": 99.71,
+      "selesai": 104.36,
+      "teks": "Kita mulai dari satu pesanan dulu, supaya angkanya gampang diikuti."
+    },
+    {
+      "mulai": 104.66,
+      "selesai": 108.02,
+      "teks": "Gamis Aruna dijual Rp200.000 di Shopee."
+    },
+    {
+      "mulai": 108.32,
+      "selesai": 113.9,
+      "teks": "Shopee memotong biaya Rp30.000, jadi dana yang diterima Rp170.000."
+    },
+    {
+      "mulai": 114.2,
+      "selesai": 118.8,
+      "teks": "Modal gamisnya Rp110.000. Berarti sisanya Rp60.000."
+    },
+    {
+      "mulai": 119.1,
+      "selesai": 124.12,
+      "teks": "Rp60.000 itu 30 persen dari harga jualnya. Ingat angka ini, ya."
+    },
+    {
+      "mulai": 124.42,
+      "selesai": 128.22,
+      "teks": "Nanti dipakai untuk menilai iklannya untung atau rugi."
+    },
+    {
+      "mulai": 128.82,
+      "selesai": 132.96,
+      "teks": "Klik tab Input Biaya. Paling atas ada kartu Biaya otomatis.",
+      "sorot": "Input Biaya"
+    },
+    {
+      "mulai": 133.26,
+      "selesai": 138.04,
+      "teks": "Setelah Shopee melepas dananya, biaya pesanan terisi sendiri di sini."
+    },
+    {
+      "mulai": 138.34,
+      "selesai": 143.46,
+      "teks": "Tiap toko menampilkan jumlah pesanan yang terisi dan kapan terakhir dicek."
+    },
+    {
+      "mulai": 143.76,
+      "selesai": 149.14,
+      "teks": "Kalau tandanya kuning, baca keterangannya, lalu klik Buka pengaturan bila ada."
+    },
+    {
+      "mulai": 149.44,
+      "selesai": 154.83,
+      "teks": "Biasanya karena koneksinya perlu dihubungkan ulang, atau pesanannya dimatikan."
+    },
+    {
+      "mulai": 155.43,
+      "selesai": 160.08,
+      "teks": "Geser ke Menunggu Biaya. Isinya pesanan yang dananya belum dilepas.",
+      "sorot": "Menunggu Biaya"
+    },
+    {
+      "mulai": 160.38,
+      "selesai": 165.37,
+      "teks": "Daftarnya dikelompokkan menurut umur, dihitung sejak pesanannya dikemas."
+    },
+    {
+      "mulai": 165.67,
+      "selesai": 169.92,
+      "teks": "0–7 hari masih wajar, karena paketnya mungkin baru sampai."
+    },
+    {
+      "mulai": 170.22,
+      "selesai": 172.84,
+      "teks": "8–14 hari dilihat sesekali saja."
+    },
+    {
+      "mulai": 173.14,
+      "selesai": 177.78,
+      "teks": "Yang Lebih dari 14 hari, cek pesanannya satu per satu di Shopee."
+    },
+    {
+      "mulai": 178.08,
+      "selesai": 182.67,
+      "teks": "Bisa jadi paketnya tertahan, atau pembeli sedang mengajukan retur."
+    },
+    {
+      "mulai": 182.97,
+      "selesai": 187.7,
+      "teks": "Uangnya belum hilang, tapi juga belum boleh dihitung sebagai untung."
+    },
+    {
+      "mulai": 188.3,
+      "selesai": 193.29,
+      "teks": "Kadang ada pesanan yang rinciannya tidak cocok. Itu masuk Perlu laporan."
+    },
+    {
+      "mulai": 193.59,
+      "selesai": 198.51,
+      "teks": "Contohnya di sini ada satu. Unduh dulu laporan Penghasilan dari Shopee."
+    },
+    {
+      "mulai": 198.81,
+      "selesai": 203.53,
+      "teks": "Pilih laporan yang dananya sudah dilepas, dan filenya jangan diubah."
+    },
+    {
+      "mulai": 203.83,
+      "selesai": 208.36,
+      "teks": "Kembali ke Kelolify, klik Impor laporan, lalu Pilih file laporan.",
+      "sorot": "Impor laporan"
+    },
+    {
+      "mulai": 208.66,
+      "selesai": 212.72,
+      "teks": "Cek hasilnya dulu. Tertulis satu pesanan jadi Biaya Final."
+    },
+    {
+      "mulai": 213.02,
+      "selesai": 215.71,
+      "teks": "Kalau sudah benar, klik Simpan impor."
+    },
+    {
+      "mulai": 216.01,
+      "selesai": 220.66,
+      "teks": "Tidak sengaja mengimpor file yang sama? Aman, angkanya tidak dobel."
+    },
+    {
+      "mulai": 221.26,
+      "selesai": 224.87,
+      "teks": "Tidak punya file laporannya? Ada dua cara cadangan."
+    },
+    {
+      "mulai": 225.17,
+      "selesai": 230.29,
+      "teks": "Pertama, Tempel Dana Diterima. Salin nomor pesanan dan dananya dari Excel.",
+      "sorot": "Tempel Dana Diterima"
+    },
+    {
+      "mulai": 230.59,
+      "selesai": 233.54,
+      "teks": "Klik Cocokkan, cek hasilnya, baru simpan."
+    },
+    {
+      "mulai": 233.84,
+      "selesai": 238.62,
+      "teks": "Kedua, Ketik cepat. Tulis nomor pesanannya, lalu isi dananya di situ."
+    },
+    {
+      "mulai": 238.92,
+      "selesai": 243.65,
+      "teks": "Angka dari laporan resmi tetap menang, tidak tertimpa angka ketikan."
+    },
+    {
+      "mulai": 243.95,
+      "selesai": 248.21,
+      "teks": "Selama tokonya terhubung, dua cara ini jarang sekali dipakai."
+    },
+    {
+      "mulai": 248.81,
+      "selesai": 254.52,
+      "teks": "Sekarang tab Retur. Barangnya diterima admin, tapi akibat uangnya perlu Anda paham.",
+      "sorot": "Retur"
+    },
+    {
+      "mulai": 254.82,
+      "selesai": 257.57,
+      "teks": "Ada tiga jenis, dan akibatnya berbeda."
+    },
+    {
+      "mulai": 257.87,
+      "selesai": 262.6,
+      "teks": "Pertama, Gagal Kirim. Paketnya balik karena tidak sampai ke pembeli."
+    },
+    {
+      "mulai": 262.9,
+      "selesai": 267.09,
+      "teks": "Penjualannya jadi nol. Kalau gamisnya utuh, stoknya kembali."
+    },
+    {
+      "mulai": 267.39,
+      "selesai": 271.6,
+      "teks": "Kalau rusak, modal Rp110.000 itu jadi kerugian toko."
+    },
+    {
+      "mulai": 271.9,
+      "selesai": 276.5,
+      "teks": "Kalau Shopee tetap memotong biaya, angka dari Shopee yang dipakai."
+    },
+    {
+      "mulai": 276.8,
+      "selesai": 281.65,
+      "teks": "Kedua, Retur Pembeli. Misalnya beli dua gamis, yang dikembalikan satu.",
+      "sorot": "Retur"
+    },
+    {
+      "mulai": 281.95,
+      "selesai": 287.41,
+      "teks": "Uang Rp200.000 dikembalikan ke pembeli, jadi yang terjual tinggal satu."
+    },
+    {
+      "mulai": 287.71,
+      "selesai": 292.24,
+      "teks": "Ketiga, Refund Saja. Uangnya kembali ke pembeli, barangnya tidak."
+    },
+    {
+      "mulai": 292.54,
+      "selesai": 296.74,
+      "teks": "Kalau refund-nya penuh, uang dan barangnya sama-sama hilang."
+    },
+    {
+      "mulai": 297.34,
+      "selesai": 300.61,
+      "teks": "Yang perlu Anda pantau adalah Menunggu barang.",
+      "sorot": "Menunggu barang"
+    },
+    {
+      "mulai": 300.91,
+      "selesai": 305.83,
+      "teks": "Isinya retur dan paket gagal kirim yang barangnya belum dicatat datang."
+    },
+    {
+      "mulai": 306.13,
+      "selesai": 309.74,
+      "teks": "Selama belum dicatat, stoknya belum bertambah lagi."
+    },
+    {
+      "mulai": 310.04,
+      "selesai": 315.22,
+      "teks": "Tulisan merah berarti batas waktunya sudah dekat atau lewat. Dahulukan itu."
+    },
+    {
+      "mulai": 315.52,
+      "selesai": 319.72,
+      "teks": "Tanyakan ke admin gudang, barangnya sudah sampai atau belum."
+    },
+    {
+      "mulai": 320.02,
+      "selesai": 323.63,
+      "teks": "Kalau sudah datang, minta admin klik Terima Barang."
+    },
+    {
+      "mulai": 323.93,
+      "selesai": 329.44,
+      "teks": "Lihat juga alasan returnya. Sering karena ukuran? Perbaiki keterangan produknya."
+    },
+    {
+      "mulai": 330.04,
+      "selesai": 334.1,
+      "teks": "Lanjut ke tab Saldo. Isinya uang yang masih ada di Shopee.",
+      "sorot": "Saldo"
+    },
+    {
+      "mulai": 334.4,
+      "selesai": 339.13,
+      "teks": "Saldo di website adalah hitungan Kelolify, dan ikut masuk ke Neraca.",
+      "sorot": "Saldo"
+    },
+    {
+      "mulai": 339.43,
+      "selesai": 343.89,
+      "teks": "Perkiraan dana belum cair adalah uang yang masih ditahan Shopee."
+    },
+    {
+      "mulai": 344.19,
+      "selesai": 348.34,
+      "teks": "Contohnya 12 pesanan, perkiraannya Rp2.040.000."
+    },
+    {
+      "mulai": 348.64,
+      "selesai": 352.97,
+      "teks": "Di bawahnya ada kartu tiap toko. Kita lihat Toko Contoh Utama."
+    },
+    {
+      "mulai": 353.27,
+      "selesai": 359.25,
+      "teks": "Saldo di website Rp4.840.000, tapi Saldo asli di Shopee Rp1.800.000.",
+      "sorot": "Saldo"
+    },
+    {
+      "mulai": 359.55,
+      "selesai": 364.51,
+      "teks": "Selisihnya Rp3.040.000. Jangan panik dulu, kita cari sebabnya."
+    },
+    {
+      "mulai": 365.11,
+      "selesai": 369.11,
+      "teks": "Paling sering, karena ada tarik dana yang belum tercatat."
+    },
+    {
+      "mulai": 369.41,
+      "selesai": 373.74,
+      "teks": "Di kartu ini memang tertulis rekening tujuannya belum dipilih."
+    },
+    {
+      "mulai": 374.04,
+      "selesai": 378.96,
+      "teks": "Klik Pilih Rekening Tarik Dana, lalu pilih rekening yang biasa dipakai.",
+      "sorot": "Rekening Tarik Dana"
+    },
+    {
+      "mulai": 379.26,
+      "selesai": 384.35,
+      "teks": "Muncul satu penarikan yang belum dicatat, jumlahnya Rp3.000.000."
+    },
+    {
+      "mulai": 384.65,
+      "selesai": 388.65,
+      "teks": "Kalau uangnya belum ada di Saldo Bank, pilih Catat Semua."
+    },
+    {
+      "mulai": 388.95,
+      "selesai": 392.82,
+      "teks": "Kalau dulu sudah dicatat lewat Kas Masuk, pilih Lewati."
+    },
+    {
+      "mulai": 393.12,
+      "selesai": 397.91,
+      "teks": "Di contoh ini belum, jadi pilih Catat Semua, lalu Pakai Rekening Ini."
+    },
+    {
+      "mulai": 398.21,
+      "selesai": 403.79,
+      "teks": "Mulai sekarang, tarik dana berikutnya tercatat sendiri, dan Saldo Bank ikut naik."
+    },
+    {
+      "mulai": 404.09,
+      "selesai": 409.27,
+      "teks": "Jadi jangan dicatat lagi lewat Kas Masuk, nanti uangnya terhitung dua kali."
+    },
+    {
+      "mulai": 409.57,
+      "selesai": 414.17,
+      "teks": "Menarik uangnya tetap di aplikasi Shopee. Kelolify hanya mencatat."
+    },
+    {
+      "mulai": 414.77,
+      "selesai": 419.08,
+      "teks": "Kembali ke Saldo. Selisihnya sekarang tinggal Rp40.000."
+    },
+    {
+      "mulai": 419.38,
+      "selesai": 424.5,
+      "teks": "Iklan, kompensasi, dan penyesuaian dari Shopee biasanya tercatat otomatis."
+    },
+    {
+      "mulai": 424.8,
+      "selesai": 428.28,
+      "teks": "Yang jenisnya belum dikenal masuk ke Perlu dicek.",
+      "sorot": "Perlu dicek"
+    },
+    {
+      "mulai": 428.58,
+      "selesai": 433.75,
+      "teks": "Di sini ada potongan Rp25.000. Cek dulu di Shopee, itu potongan apa."
+    },
+    {
+      "mulai": 434.05,
+      "selesai": 438.58,
+      "teks": "Kalau sudah tahu, klik Catat. Jumlah dan tanggalnya sudah terisi."
+    },
+    {
+      "mulai": 438.88,
+      "selesai": 442.02,
+      "teks": "Pilih jenisnya. Iklan untuk isi saldo iklan."
+    },
+    {
+      "mulai": 442.32,
+      "selesai": 446.58,
+      "teks": "Biaya tarik dana untuk ongkos penarikan yang dipotong Shopee."
+    },
+    {
+      "mulai": 446.88,
+      "selesai": 450.82,
+      "teks": "Kompensasi untuk ganti rugi, misalnya paket yang hilang."
+    },
+    {
+      "mulai": 451.12,
+      "selesai": 455.32,
+      "teks": "Selain itu, pilih Penyesuaian lain, dan tulis keterangannya."
+    },
+    {
+      "mulai": 455.62,
+      "selesai": 459.42,
+      "teks": "Klik Simpan potongan. Potongan ini masuk ke Laba Rugi."
+    },
+    {
+      "mulai": 460.02,
+      "selesai": 465.01,
+      "teks": "Ada juga tombol Catat Potongan, untuk potongan lama yang belum tercatat.",
+      "sorot": "Catat Potongan"
+    },
+    {
+      "mulai": 465.31,
+      "selesai": 469.31,
+      "teks": "Pakai ini hanya kalau uangnya diambil dari saldo penjual."
+    },
+    {
+      "mulai": 469.61,
+      "selesai": 474.0,
+      "teks": "Iklan yang dibayar lewat transfer dicatat di Biaya Operasional."
+    },
+    {
+      "mulai": 474.3,
+      "selesai": 479.02,
+      "teks": "Kalau muncul peringatan sudah tercatat, cek dulu supaya tidak dobel."
+    },
+    {
+      "mulai": 479.62,
+      "selesai": 484.86,
+      "teks": "Sekarang selisihnya tinggal Rp15.000, dan sudah tidak ada yang dicek."
+    },
+    {
+      "mulai": 485.16,
+      "selesai": 489.95,
+      "teks": "Sisa kecil seperti ini biasanya dari catatan lama yang sulit dilacak."
+    },
+    {
+      "mulai": 490.25,
+      "selesai": 494.25,
+      "teks": "Klik Samakan Saldo. Lihat lagi saldo asli dan selisihnya.",
+      "sorot": "Samakan Saldo"
+    },
+    {
+      "mulai": 494.55,
+      "selesai": 499.8,
+      "teks": "Kalau masih ada penarikan yang belum dicatat, catat dulu lewat tombol Catat."
+    },
+    {
+      "mulai": 500.1,
+      "selesai": 504.17,
+      "teks": "Selama masih ada Perlu dicek, tombolnya belum bisa diklik."
+    },
+    {
+      "mulai": 504.47,
+      "selesai": 507.81,
+      "teks": "Kalau sudah yakin, klik Samakan Saldo di bawah.",
+      "sorot": "Samakan Saldo"
+    },
+    {
+      "mulai": 508.11,
+      "selesai": 512.18,
+      "teks": "Yang berubah hanya Neraca. Laba Rugi dan Saldo Bank tetap."
+    },
+    {
+      "mulai": 512.48,
+      "selesai": 517.13,
+      "teks": "Karena itu, cari dulu sebabnya. Samakan Saldo dipakai paling akhir.",
+      "sorot": "Samakan Saldo"
+    },
+    {
+      "mulai": 517.43,
+      "selesai": 522.75,
+      "teks": "Salah catat? Geser ke Riwayat saldo marketplace, lalu klik Batalkan dua kali."
+    },
+    {
+      "mulai": 523.35,
+      "selesai": 527.68,
+      "teks": "Sekarang bagian yang paling sering menguras uang, yaitu iklan."
+    },
+    {
+      "mulai": 527.98,
+      "selesai": 532.83,
+      "teks": "Klik tab Iklan. Di atas ada saldo iklan dan waktu terakhir diperbarui.",
+      "sorot": "Iklan"
+    },
+    {
+      "mulai": 533.13,
+      "selesai": 538.01,
+      "teks": "Angkanya disalin dari Shopee tiap 6 jam, jadi tidak langsung berubah."
+    },
+    {
+      "mulai": 538.31,
+      "selesai": 543.37,
+      "teks": "Pilih periodenya. Untuk menilai iklan, pakai 7 atau 30 hari terakhir."
+    },
+    {
+      "mulai": 543.67,
+      "selesai": 546.78,
+      "teks": "Di contoh ini, kita pilih 7 hari terakhir."
+    },
+    {
+      "mulai": 547.08,
+      "selesai": 551.6,
+      "teks": "Punya lebih dari satu toko? Pilih tokonya di barisan paling atas."
+    },
+    {
+      "mulai": 552.2,
+      "selesai": 555.35,
+      "teks": "Ada delapan angka, kita baca dari kiri atas."
+    },
+    {
+      "mulai": 555.65,
+      "selesai": 561.03,
+      "teks": "Iklan Dilihat, berapa kali iklannya tampil. Jumlah Klik, berapa yang mengklik."
+    },
+    {
+      "mulai": 561.33,
+      "selesai": 565.79,
+      "teks": "Persentase Klik, dari yang melihat, berapa persen yang mengklik."
+    },
+    {
+      "mulai": 566.09,
+      "selesai": 569.56,
+      "teks": "Kalau ini kecil, coba ganti foto utama produknya."
+    },
+    {
+      "mulai": 569.86,
+      "selesai": 573.86,
+      "teks": "Pesanan dan Produk Terjual, hasil yang datang dari iklan."
+    },
+    {
+      "mulai": 574.16,
+      "selesai": 579.53,
+      "teks": "Penjualan dari Iklan Rp2.000.000, dan Biaya Iklan Rp500.000."
+    },
+    {
+      "mulai": 579.83,
+      "selesai": 584.51,
+      "teks": "ROAS adalah penjualan dari iklan dibagi biaya iklannya. Di sini 4.",
+      "sorot": "ROAS"
+    },
+    {
+      "mulai": 584.81,
+      "selesai": 590.06,
+      "teks": "Artinya, tiap Rp1.000 untuk iklan menghasilkan penjualan Rp4.000."
+    },
+    {
+      "mulai": 590.36,
+      "selesai": 594.75,
+      "teks": "Klik salah satu angkanya, dan grafik per harinya ikut berganti."
+    },
+    {
+      "mulai": 595.35,
+      "selesai": 600.04,
+      "teks": "ROAS 4 kelihatannya bagus. Tapi itu penjualan, belum tentu untung."
+    },
+    {
+      "mulai": 600.34,
+      "selesai": 604.4,
+      "teks": "Dari penjualan itu masih ada modal gamis dan biaya Shopee."
+    },
+    {
+      "mulai": 604.7,
+      "selesai": 609.49,
+      "teks": "Ingat contoh tadi? Dari Rp200.000, sisanya cuma 30 persen."
+    },
+    {
+      "mulai": 609.79,
+      "selesai": 612.85,
+      "teks": "Isi saldo iklan juga kena PPN 11 persen."
+    },
+    {
+      "mulai": 613.15,
+      "selesai": 617.83,
+      "teks": "Jadi iklan Rp100.000 sebenarnya memotong Rp111.000."
+    },
+    {
+      "mulai": 618.13,
+      "selesai": 622.64,
+      "teks": "Kelolify menghitung batasnya, namanya ROAS impas. Di sini 3,7.",
+      "sorot": "ROAS impas"
+    },
+    {
+      "mulai": 622.94,
+      "selesai": 626.81,
+      "teks": "Di grafik, batas itu digambar dengan garis putus-putus."
+    },
+    {
+      "mulai": 627.11,
+      "selesai": 631.24,
+      "teks": "ROAS di atas garis berarti untung. Di bawahnya, iklan rugi."
+    },
+    {
+      "mulai": 631.84,
+      "selesai": 636.39,
+      "teks": "Rata-rata tokonya 4, jadi aman? Belum tentu. Lihat Daftar Iklan.",
+      "sorot": "Daftar Iklan"
+    },
+    {
+      "mulai": 636.69,
+      "selesai": 642.92,
+      "teks": "Iklan pertama, Gamis Aruna. Biayanya Rp200.000, penjualannya Rp1.000.000."
+    },
+    {
+      "mulai": 643.22,
+      "selesai": 647.16,
+      "teks": "ROAS-nya 5, di atas batas 3,7, jadi labelnya Untung."
+    },
+    {
+      "mulai": 647.46,
+      "selesai": 652.64,
+      "teks": "Hitungannya begini. Sisa 30 persen dari sejuta adalah Rp300.000."
+    },
+    {
+      "mulai": 652.94,
+      "selesai": 657.93,
+      "teks": "Dikurangi iklan dan PPN Rp222.000, masih untung Rp78.000."
+    },
+    {
+      "mulai": 658.53,
+      "selesai": 662.79,
+      "teks": "Sekarang klik Rugi, supaya yang tampil hanya iklan yang rugi.",
+      "sorot": "Rugi"
+    },
+    {
+      "mulai": 663.09,
+      "selesai": 668.03,
+      "teks": "Khimar Naura, biaya iklannya sama, tapi penjualannya Rp600.000."
+    },
+    {
+      "mulai": 668.33,
+      "selesai": 673.69,
+      "teks": "ROAS-nya 3. Sisanya Rp180.000, sedangkan iklannya Rp222.000."
+    },
+    {
+      "mulai": 673.99,
+      "selesai": 679.04,
+      "teks": "Jadi tiap minggu iklan ini rugi Rp42.000, walaupun barangnya laku."
+    },
+    {
+      "mulai": 679.34,
+      "selesai": 684.47,
+      "teks": "Supaya tidak rugi, biaya iklannya paling banyak sekitar Rp162.000."
+    },
+    {
+      "mulai": 684.77,
+      "selesai": 690.28,
+      "teks": "Pilihannya tiga: naikkan target ROAS, cek harga jualnya, atau hentikan iklannya."
+    },
+    {
+      "mulai": 690.58,
+      "selesai": 694.32,
+      "teks": "Mengubahnya di aplikasi Shopee, bukan di halaman ini."
+    },
+    {
+      "mulai": 694.92,
+      "selesai": 699.9,
+      "teks": "Ada juga label Modal kosong. Artinya hasil iklannya belum bisa dihitung.",
+      "sorot": "Modal kosong"
+    },
+    {
+      "mulai": 700.2,
+      "selesai": 703.42,
+      "teks": "Klik Isi modal, dan isi modal produknya dulu."
+    },
+    {
+      "mulai": 703.72,
+      "selesai": 708.18,
+      "teks": "Belum bisa dihitung artinya belum ada pesanan yang dananya cair."
+    },
+    {
+      "mulai": 708.48,
+      "selesai": 712.87,
+      "teks": "Jangan buru-buru menghentikan iklan karena angka kemarin jelek."
+    },
+    {
+      "mulai": 713.17,
+      "selesai": 718.25,
+      "teks": "Penjualannya masih bisa bertambah sampai 7 hari sesudah iklannya diklik."
+    },
+    {
+      "mulai": 718.55,
+      "selesai": 721.63,
+      "teks": "Butuh dibahas bareng tim? Klik Unduh Excel."
+    },
+    {
+      "mulai": 721.93,
+      "selesai": 726.85,
+      "teks": "Yang masuk Laba Rugi adalah isi saldo iklannya, bukan angka harian ini."
+    },
+    {
+      "mulai": 727.45,
+      "selesai": 731.64,
+      "teks": "Sekarang ke pertanyaan utama tadi. Sebenarnya untung berapa?"
+    },
+    {
+      "mulai": 731.94,
+      "selesai": 734.76,
+      "teks": "Klik tab Laporan, lalu pilih Bulan Ini.",
+      "sorot": "Laporan"
+    },
+    {
+      "mulai": 735.06,
+      "selesai": 738.53,
+      "teks": "Ada dua dasar tanggal, dan hasilnya bisa berbeda."
+    },
+    {
+      "mulai": 738.83,
+      "selesai": 743.56,
+      "teks": "Tanggal Dana Diterima menghitung pesanan yang uangnya sudah dilepas."
+    },
+    {
+      "mulai": 743.86,
+      "selesai": 748.38,
+      "teks": "Pakai ini untuk melihat laba, karena sama dengan dasar Laba Rugi."
+    },
+    {
+      "mulai": 748.68,
+      "selesai": 753.01,
+      "teks": "Tanggal kemas dipakai untuk melihat seberapa ramai pesanannya."
+    },
+    {
+      "mulai": 753.61,
+      "selesai": 758.14,
+      "teks": "Di Ringkasan, Penjualan bersih bulan ini Rp10.000.000."
+    },
+    {
+      "mulai": 758.44,
+      "selesai": 762.52,
+      "teks": "Biaya marketplace Rp1.500.000, atau 15 persen."
+    },
+    {
+      "mulai": 762.82,
+      "selesai": 766.33,
+      "teks": "HPP, yaitu modal barangnya, Rp5.500.000."
+    },
+    {
+      "mulai": 766.63,
+      "selesai": 769.82,
+      "teks": "Iklan & potongan saldo Rp1.135.000."
+    },
+    {
+      "mulai": 770.12,
+      "selesai": 775.66,
+      "teks": "Itu dari isi saldo iklan Rp1.110.000 dan potongan Rp25.000 tadi."
+    },
+    {
+      "mulai": 775.96,
+      "selesai": 779.15,
+      "teks": "Kalau ada PPh 22, itu juga ikut dikurangi."
+    },
+    {
+      "mulai": 779.45,
+      "selesai": 782.83,
+      "teks": "Sisanya Laba marketplace, Rp1.865.000.",
+      "sorot": "Laba marketplace"
+    },
+    {
+      "mulai": 783.13,
+      "selesai": 788.18,
+      "teks": "Jadi dari penjualan sepuluh juta, yang benar-benar untung belum dua juta."
+    },
+    {
+      "mulai": 788.48,
+      "selesai": 791.89,
+      "teks": "Itu belum dikurangi gaji dan biaya toko lainnya."
+    },
+    {
+      "mulai": 792.19,
+      "selesai": 796.12,
+      "teks": "Untuk laba bersih seluruh toko, klik Lihat di Laba Rugi."
+    },
+    {
+      "mulai": 796.72,
+      "selesai": 800.0,
+      "teks": "Geser ke Per toko. Di sini sering ada kejutan.",
+      "sorot": "Per toko"
+    },
+    {
+      "mulai": 800.3,
+      "selesai": 805.6,
+      "teks": "Toko Utama penjualannya Rp7.000.000, dan labanya Rp965.000."
+    },
+    {
+      "mulai": 805.9,
+      "selesai": 810.81,
+      "teks": "Toko Cabang cuma Rp3.000.000, tapi labanya Rp900.000."
+    },
+    {
+      "mulai": 811.11,
+      "selesai": 814.85,
+      "teks": "Hampir sama, karena semua iklannya ada di Toko Utama."
+    },
+    {
+      "mulai": 815.15,
+      "selesai": 819.28,
+      "teks": "Jadi jangan menilai toko dari ramainya saja. Lihat labanya."
+    },
+    {
+      "mulai": 819.88,
+      "selesai": 825.0,
+      "teks": "Kalau ada peringatan di atas, artinya sebagian pesanan belum ada biayanya."
+    },
+    {
+      "mulai": 825.3,
+      "selesai": 828.9,
+      "teks": "Jadi labanya belum lengkap, dan masih bisa berubah."
+    },
+    {
+      "mulai": 829.2,
+      "selesai": 834.06,
+      "teks": "Lalu lihat Perlu ditindak. Contohnya ada pesanan yang di-refund penuh.",
+      "sorot": "Perlu ditindak"
+    },
+    {
+      "mulai": 834.36,
+      "selesai": 838.82,
+      "teks": "Pastikan barangnya sudah kembali dan sudah dicatat di tab Retur."
+    },
+    {
+      "mulai": 839.12,
+      "selesai": 843.91,
+      "teks": "Ada juga pesanan yang dananya minus, biasanya refund ditambah ongkir."
+    },
+    {
+      "mulai": 844.51,
+      "selesai": 848.31,
+      "teks": "Per hari menunjukkan tanggal yang ramai dan yang sepi."
+    },
+    {
+      "mulai": 848.61,
+      "selesai": 853.6,
+      "teks": "Per produk menunjukkan barang yang paling banyak menghasilkan penjualan.",
+      "sorot": "Per produk"
+    },
+    {
+      "mulai": 853.9,
+      "selesai": 858.16,
+      "teks": "Per admin menunjukkan berapa pesanan yang dikemas tiap admin."
+    },
+    {
+      "mulai": 858.46,
+      "selesai": 863.38,
+      "teks": "Rincian biaya memecah potongan Shopee, dari biaya admin sampai layanan."
+    },
+    {
+      "mulai": 863.68,
+      "selesai": 868.4,
+      "teks": "Kalau satu biaya tiba-tiba naik, cek program Shopee yang Anda ikuti."
+    },
+    {
+      "mulai": 868.7,
+      "selesai": 872.7,
+      "teks": "Di Retur & pembatalan, kelihatan modal barang yang rusak."
+    },
+    {
+      "mulai": 873.0,
+      "selesai": 876.54,
+      "teks": "Untuk arsip atau orang keuangan, klik Unduh Excel."
+    },
+    {
+      "mulai": 877.14,
+      "selesai": 881.14,
+      "teks": "Kadang angka di sini berbeda dengan Laba Rugi bulan lalu.",
+      "sorot": "Laba Rugi"
+    },
+    {
+      "mulai": 881.44,
+      "selesai": 884.59,
+      "teks": "Itu wajar kalau bulan lalu sudah tutup buku."
+    },
+    {
+      "mulai": 884.89,
+      "selesai": 888.82,
+      "teks": "Angka yang berubah sesudahnya masuk ke bulan berikutnya."
+    },
+    {
+      "mulai": 889.12,
+      "selesai": 894.24,
+      "teks": "Kelolify menampilkan dua angkanya berdampingan, jadi selisihnya kelihatan."
+    },
+    {
+      "mulai": 894.84,
+      "selesai": 898.25,
+      "teks": "Supaya tidak menumpuk, ini usulan jadwal ceknya."
+    },
+    {
+      "mulai": 898.55,
+      "selesai": 902.61,
+      "teks": "Seminggu sekali, buka Iklan, dan lihat yang labelnya Rugi."
+    },
+    {
+      "mulai": 902.91,
+      "selesai": 907.9,
+      "teks": "Sekalian cek retur yang masih Menunggu barang, dan Perlu dicek di Saldo.",
+      "sorot": "Saldo"
+    },
+    {
+      "mulai": 908.2,
+      "selesai": 913.58,
+      "teks": "Tiap selesai tarik dana, pastikan sudah tercatat di Riwayat saldo marketplace."
+    },
+    {
+      "mulai": 913.88,
+      "selesai": 918.13,
+      "teks": "Akhir bulan, lihat Menunggu Biaya yang Lebih dari 14 hari."
+    },
+    {
+      "mulai": 918.43,
+      "selesai": 922.76,
+      "teks": "Samakan Saldo kalau masih ada sisa selisih, baru baca Laporan.",
+      "sorot": "Saldo"
+    },
+    {
+      "mulai": 923.06,
+      "selesai": 927.39,
+      "teks": "Setelan toko dan produk Shopee kita bahas di video berikutnya."
+    },
+    {
+      "mulai": 927.69,
+      "selesai": 932.67,
+      "teks": "Coba buka tab Laporan sekarang, lihat untungnya berapa. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Tiap minggu: cek iklan yang Rugi",
+    "Tarik Dana tercatat sendiri",
+    "Cari sebabnya, baru Samakan Saldo",
+    "Akhir bulan: baca Laporan"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Pesanan Shopee ramai, untungnya berapa? Ini cara owner mengecek biaya, retur, saldo, iklan, sampai laba Shopee di Kelolify.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#jualandishopee"
+    ]
+  }
+}
