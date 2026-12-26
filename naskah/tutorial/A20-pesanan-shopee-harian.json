@@ -1,0 +1,1571 @@
+{
+  "id": "A20-pesanan-shopee-harian",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton admin yang memegang pesanan Shopee setiap hari (sapaan Anda). Menggantikan A20-shopee-dan-tiktok-shop. Waktu masih perkiraan.",
+  "label": "Tutorial admin · Episode 20",
+  "judul": "Urus pesanan Shopee tiap hari",
+  "sorotJudul": "tiap hari",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A20-pesanan-shopee-harian",
+  "potong": {
+    "mulai": 0,
+    "selesai": 991.34
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Tugas admin Shopee",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Pesanan Marketplace",
+      "mulai": 38.35
+    },
+    {
+      "nomor": 3,
+      "judul": "Baca kartu pesanan",
+      "mulai": 101.34
+    },
+    {
+      "nomor": 4,
+      "judul": "Batas terdekat dulu",
+      "mulai": 182.09
+    },
+    {
+      "nomor": 5,
+      "judul": "Cek dua peringatan",
+      "mulai": 215.78
+    },
+    {
+      "nomor": 6,
+      "judul": "Atur Pengiriman satuan",
+      "mulai": 278.87
+    },
+    {
+      "nomor": 7,
+      "judul": "Pengiriman Massal",
+      "mulai": 343.45
+    },
+    {
+      "nomor": 8,
+      "judul": "Buat Dokumen",
+      "mulai": 404.8
+    },
+    {
+      "nomor": 9,
+      "judul": "Ambil Barang di rak",
+      "mulai": 453.4
+    },
+    {
+      "nomor": 10,
+      "judul": "Kalau barang kurang",
+      "mulai": 526.85
+    },
+    {
+      "nomor": 11,
+      "judul": "Scan Kemas",
+      "mulai": 576.66
+    },
+    {
+      "nomor": 12,
+      "judul": "Kalau salah scan",
+      "mulai": 647.37
+    },
+    {
+      "nomor": 13,
+      "judul": "Foto Paket",
+      "mulai": 688.94
+    },
+    {
+      "nomor": 14,
+      "judul": "Serahkan ke kurir",
+      "mulai": 720.7
+    },
+    {
+      "nomor": 15,
+      "judul": "Jawab Pembatalan",
+      "mulai": 754.27
+    },
+    {
+      "nomor": 16,
+      "judul": "Batal setelah dikemas",
+      "mulai": 800.74
+    },
+    {
+      "nomor": 17,
+      "judul": "Catat Manual",
+      "mulai": 836.6
+    },
+    {
+      "nomor": 18,
+      "judul": "Terima paket retur",
+      "mulai": 887.8
+    },
+    {
+      "nomor": 19,
+      "judul": "Urutan kerja harian",
+      "mulai": 958.81
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 4.64,
+      "teks": "Halo! Pesanan Shopee ramai, tapi masih bolak-balik ke rak?"
+    },
+    {
+      "mulai": 4.94,
+      "selesai": 7.76,
+      "teks": "Belum lagi kalau ada paket yang salah isi."
+    },
+    {
+      "mulai": 8.06,
+      "selesai": 12.22,
+      "teks": "Yuk, kita rapikan cara kerjanya dari pagi sampai kurir datang."
+    },
+    {
+      "mulai": 12.52,
+      "selesai": 16.08,
+      "teks": "Kerjaannya ada tujuh, dan urutannya sama setiap hari."
+    },
+    {
+      "mulai": 16.38,
+      "selesai": 18.86,
+      "teks": "Pertama, cek pesanan yang bermasalah."
+    },
+    {
+      "mulai": 19.16,
+      "selesai": 22.52,
+      "teks": "Kedua, atur pengirimannya. Ketiga, cetak labelnya."
+    },
+    {
+      "mulai": 22.82,
+      "selesai": 25.97,
+      "teks": "Keempat, ambil barangnya dari rak sekali jalan."
+    },
+    {
+      "mulai": 26.27,
+      "selesai": 29.69,
+      "teks": "Kelima, scan isi paketnya supaya tidak salah kirim."
+    },
+    {
+      "mulai": 29.99,
+      "selesai": 33.08,
+      "teks": "Keenam, foto paketnya, lalu serahkan ke kurir."
+    },
+    {
+      "mulai": 33.38,
+      "selesai": 35.8,
+      "teks": "Terakhir, terima paket yang kembali."
+    },
+    {
+      "mulai": 36.1,
+      "selesai": 38.05,
+      "teks": "Kita bahas satu per satu, ya."
+    },
+    {
+      "mulai": 38.35,
+      "selesai": 42.04,
+      "teks": "Buka menu Akun, lalu cari bagian Penjualan & Pembelian."
+    },
+    {
+      "mulai": 42.34,
+      "selesai": 46.17,
+      "teks": "Klik Pesanan Marketplace. Dulu namanya Kasir Marketplace.",
+      "sorot": "Pesanan Marketplace"
+    },
+    {
+      "mulai": 46.47,
+      "selesai": 48.48,
+      "teks": "Kita pakai tab Pesanan Shopee.",
+      "sorot": "Pesanan Shopee"
+    },
+    {
+      "mulai": 48.78,
+      "selesai": 52.27,
+      "teks": "Angka di tab ini jumlah pesanan yang perlu diproses."
+    },
+    {
+      "mulai": 52.57,
+      "selesai": 56.93,
+      "teks": "Kalau ada tanda peringatan, berarti ada pesanan yang perlu dicek."
+    },
+    {
+      "mulai": 57.23,
+      "selesai": 61.79,
+      "teks": "Daftarnya dibuat mirip Seller Centre, jadi tidak perlu belajar lagi."
+    },
+    {
+      "mulai": 62.09,
+      "selesai": 67.06,
+      "teks": "Belum Bayar artinya pembelinya belum transfer. Tidak perlu disiapkan dulu.",
+      "sorot": "Belum Bayar"
+    },
+    {
+      "mulai": 67.36,
+      "selesai": 70.38,
+      "teks": "Perlu Dikirim isinya pekerjaan Anda hari ini.",
+      "sorot": "Perlu Dikirim"
+    },
+    {
+      "mulai": 70.68,
+      "selesai": 73.63,
+      "teks": "Dikirim untuk paket yang sudah dibawa kurir.",
+      "sorot": "Dikirim"
+    },
+    {
+      "mulai": 73.93,
+      "selesai": 77.29,
+      "teks": "Selesai untuk pesanan yang sudah diterima pembeli.",
+      "sorot": "Selesai"
+    },
+    {
+      "mulai": 77.59,
+      "selesai": 81.28,
+      "teks": "Yang batal atau diretur ada di Pengembalian/Pembatalan.",
+      "sorot": "Pengembalian/Pembatalan"
+    },
+    {
+      "mulai": 81.58,
+      "selesai": 85.47,
+      "teks": "Pengiriman Gagal untuk paket yang tidak sampai ke pembeli.",
+      "sorot": "Pengiriman Gagal"
+    },
+    {
+      "mulai": 85.77,
+      "selesai": 88.32,
+      "teks": "Di Perlu Dikirim, ada dua bagian lagi."
+    },
+    {
+      "mulai": 88.62,
+      "selesai": 91.98,
+      "teks": "Perlu diproses berarti pengirimannya belum diatur.",
+      "sorot": "Perlu diproses"
+    },
+    {
+      "mulai": 92.28,
+      "selesai": 96.58,
+      "teks": "Telah diproses berarti sudah diatur, tinggal disiapkan paketnya.",
+      "sorot": "Telah diproses"
+    },
+    {
+      "mulai": 96.88,
+      "selesai": 101.04,
+      "teks": "Punya lebih dari satu toko Shopee? Pilih nama tokonya di sini."
+    },
+    {
+      "mulai": 101.34,
+      "selesai": 104.56,
+      "teks": "Sekarang kita baca satu kartu. Ini pesanan Rina."
+    },
+    {
+      "mulai": 104.86,
+      "selesai": 107.54,
+      "teks": "Isinya dua gamis: satu Black, satu Navy."
+    },
+    {
+      "mulai": 107.84,
+      "selesai": 111.67,
+      "teks": "Dibayar Pembeli adalah total yang dibayar Rina di Shopee.",
+      "sorot": "Dibayar Pembeli"
+    },
+    {
+      "mulai": 111.97,
+      "selesai": 115.46,
+      "teks": "Tanggal di sini batas kirimnya. Jangan sampai lewat."
+    },
+    {
+      "mulai": 115.76,
+      "selesai": 118.78,
+      "teks": "Di bawahnya ada jasa kirim dan nomor resinya."
+    },
+    {
+      "mulai": 119.08,
+      "selesai": 122.57,
+      "teks": "Pesan pembeli wajib dibaca sebelum mengambil barang.",
+      "sorot": "Pesan pembeli"
+    },
+    {
+      "mulai": 122.87,
+      "selesai": 126.16,
+      "teks": "Siapa tahu ada permintaan khusus dari pembelinya."
+    },
+    {
+      "mulai": 126.46,
+      "selesai": 130.55,
+      "teks": "Statusnya Perlu Dikirim, jadi paketnya sudah boleh disiapkan."
+    },
+    {
+      "mulai": 130.85,
+      "selesai": 135.08,
+      "teks": "Sedang diperiksa Shopee: tunggu dulu sampai jadi Perlu Dikirim.",
+      "sorot": "Sedang diperiksa Shopee"
+    },
+    {
+      "mulai": 135.38,
+      "selesai": 140.35,
+      "teks": "Dibatalkan: jangan dikirim. Pengembalian diajukan: pembelinya minta retur.",
+      "sorot": "Dibatalkan"
+    },
+    {
+      "mulai": 140.65,
+      "selesai": 145.01,
+      "teks": "Label Belum dikemas berubah setelah isi paketnya selesai di-scan.",
+      "sorot": "Belum dikemas"
+    },
+    {
+      "mulai": 145.31,
+      "selesai": 149.2,
+      "teks": "Label di sebelahnya menunjukkan sampai mana pengirimannya."
+    },
+    {
+      "mulai": 149.5,
+      "selesai": 152.65,
+      "teks": "Belum diatur: Anda belum memilih cara kirimnya.",
+      "sorot": "Belum diatur"
+    },
+    {
+      "mulai": 152.95,
+      "selesai": 156.1,
+      "teks": "Sedang diatur: tunggu sebentar, masih diproses.",
+      "sorot": "Sedang diatur"
+    },
+    {
+      "mulai": 156.4,
+      "selesai": 159.42,
+      "teks": "Gagal diatur: baca alasannya, lalu coba lagi.",
+      "sorot": "Gagal diatur"
+    },
+    {
+      "mulai": 159.72,
+      "selesai": 164.35,
+      "teks": "Perlu dicek: jawaban Shopee belum jelas, jadi cek Seller Centre dulu.",
+      "sorot": "Perlu dicek"
+    },
+    {
+      "mulai": 164.65,
+      "selesai": 169.48,
+      "teks": "Resi belum dicetak: sudah diatur, tapi labelnya belum dicetak dari sini.",
+      "sorot": "Resi belum dicetak"
+    },
+    {
+      "mulai": 169.78,
+      "selesai": 173.2,
+      "teks": "Resi dicetak: labelnya sudah dicetak dari Kelolify.",
+      "sorot": "Resi dicetak"
+    },
+    {
+      "mulai": 173.5,
+      "selesai": 177.26,
+      "teks": "Gagal dijemput: kurirnya belum berhasil mengambil paket.",
+      "sorot": "Gagal dijemput"
+    },
+    {
+      "mulai": 177.56,
+      "selesai": 181.79,
+      "teks": "Jadwal diubah: jadwal jemput yang baru sudah dikirim ke Shopee.",
+      "sorot": "Jadwal diubah"
+    },
+    {
+      "mulai": 182.09,
+      "selesai": 185.98,
+      "teks": "Pesanan mana yang dikerjakan duluan? Lihat batas kirimnya."
+    },
+    {
+      "mulai": 186.28,
+      "selesai": 188.76,
+      "teks": "Di menu urutan, pilih Batas terdekat.",
+      "sorot": "Batas terdekat"
+    },
+    {
+      "mulai": 189.06,
+      "selesai": 192.08,
+      "teks": "Yang paling mendesak langsung pindah ke atas."
+    },
+    {
+      "mulai": 192.38,
+      "selesai": 196.47,
+      "teks": "Tulisan merah berarti waktunya hampir habis atau sudah lewat."
+    },
+    {
+      "mulai": 196.77,
+      "selesai": 199.92,
+      "teks": "Mau mencari satu pesanan? Klik Cari dan saring.",
+      "sorot": "Cari dan saring"
+    },
+    {
+      "mulai": 200.22,
+      "selesai": 204.11,
+      "teks": "Bisa cari dari nomor pesanan, resi, nama produk, atau SKU."
+    },
+    {
+      "mulai": 204.41,
+      "selesai": 208.1,
+      "teks": "Saring Jasa Kirim kalau kurirnya datang di jam berbeda.",
+      "sorot": "Jasa Kirim"
+    },
+    {
+      "mulai": 208.4,
+      "selesai": 212.29,
+      "teks": "Saring Status Kemas untuk melihat yang belum dikemas saja.",
+      "sorot": "Status Kemas"
+    },
+    {
+      "mulai": 212.59,
+      "selesai": 215.48,
+      "teks": "Klik Reset untuk menampilkan semuanya lagi.",
+      "sorot": "Reset"
+    },
+    {
+      "mulai": 215.78,
+      "selesai": 219.2,
+      "teks": "Sebelum mulai, lihat dua peringatan di atas daftar."
+    },
+    {
+      "mulai": 219.5,
+      "selesai": 224.53,
+      "teks": "Yang merah Overselling. Artinya, barang yang terjual melebihi stok website.",
+      "sorot": "Overselling"
+    },
+    {
+      "mulai": 224.83,
+      "selesai": 226.57,
+      "teks": "Cek dulu barangnya di rak."
+    },
+    {
+      "mulai": 226.87,
+      "selesai": 230.16,
+      "teks": "Kalau barangnya ada, betulkan stoknya di website."
+    },
+    {
+      "mulai": 230.46,
+      "selesai": 234.35,
+      "teks": "Kalau memang habis, kabari pembelinya lewat Seller Centre."
+    },
+    {
+      "mulai": 234.65,
+      "selesai": 238.61,
+      "teks": "Yang kuning Perlu perhatian. Klik untuk melihat pesanannya.",
+      "sorot": "Perlu perhatian"
+    },
+    {
+      "mulai": 238.91,
+      "selesai": 243.07,
+      "teks": "Pembeli minta batal: jangan dikemas dulu, jawab permintaannya.",
+      "sorot": "Pembeli minta batal"
+    },
+    {
+      "mulai": 243.37,
+      "selesai": 248.27,
+      "teks": "Batal, stok belum kembali: paketnya sudah dikemas, lalu pesanannya batal.",
+      "sorot": "Batal, stok belum kembali"
+    },
+    {
+      "mulai": 248.57,
+      "selesai": 252.8,
+      "teks": "Stok belum dipotong: pesanan ini belum mengurangi stok website.",
+      "sorot": "Stok belum dipotong"
+    },
+    {
+      "mulai": 253.1,
+      "selesai": 257.46,
+      "teks": "Ada barang belum tertaut: produknya belum dihubungkan ke website.",
+      "sorot": "Ada barang belum tertaut"
+    },
+    {
+      "mulai": 257.76,
+      "selesai": 262.06,
+      "teks": "Dua label tadi diurus lewat Catat Manual. Nanti kita praktikkan."
+    },
+    {
+      "mulai": 262.36,
+      "selesai": 266.66,
+      "teks": "Stok jadi minus: hitung barangnya di rak, lalu perbarui stoknya.",
+      "sorot": "Stok jadi minus"
+    },
+    {
+      "mulai": 266.96,
+      "selesai": 270.52,
+      "teks": "Stok sempat minus: sekarang stoknya sudah cukup lagi.",
+      "sorot": "Stok sempat minus"
+    },
+    {
+      "mulai": 270.82,
+      "selesai": 274.31,
+      "teks": "Pesanan lain yang normal tidak perlu dicatat manual."
+    },
+    {
+      "mulai": 274.61,
+      "selesai": 278.57,
+      "teks": "Stoknya sudah terpotong sendiri waktu pesanan siap dikirim."
+    },
+    {
+      "mulai": 278.87,
+      "selesai": 281.76,
+      "teks": "Sekarang kita atur pengiriman pesanan Rina."
+    },
+    {
+      "mulai": 282.06,
+      "selesai": 284.27,
+      "teks": "Klik Atur Pengiriman di kartunya.",
+      "sorot": "Atur Pengiriman"
+    },
+    {
+      "mulai": 284.57,
+      "selesai": 288.4,
+      "teks": "Kelolify mengambil pilihan kirimnya langsung dari Shopee."
+    },
+    {
+      "mulai": 288.7,
+      "selesai": 291.99,
+      "teks": "Dijemput Kurir: kurir datang ke alamat toko Anda.",
+      "sorot": "Dijemput Kurir"
+    },
+    {
+      "mulai": 292.29,
+      "selesai": 295.38,
+      "teks": "Pilih Alamat jemput, lalu pilih Jadwal jemput.",
+      "sorot": "Alamat jemput"
+    },
+    {
+      "mulai": 295.68,
+      "selesai": 299.57,
+      "teks": "Pastikan alamatnya benar, supaya kurir tidak salah tempat."
+    },
+    {
+      "mulai": 299.87,
+      "selesai": 303.63,
+      "teks": "Antar ke Counter: Anda yang membawa paketnya ke counter.",
+      "sorot": "Antar ke Counter"
+    },
+    {
+      "mulai": 303.93,
+      "selesai": 308.16,
+      "teks": "Kurir Toko Sendiri: pakai kurir pilihan toko, lalu isi resinya.",
+      "sorot": "Kurir Toko Sendiri"
+    },
+    {
+      "mulai": 308.46,
+      "selesai": 311.68,
+      "teks": "Yang muncul hanya cara kirim yang dibuka Shopee."
+    },
+    {
+      "mulai": 311.98,
+      "selesai": 315.4,
+      "teks": "Untuk Rina, kita pilih Dijemput Kurir. Klik Lanjut.",
+      "sorot": "Lanjut"
+    },
+    {
+      "mulai": 315.7,
+      "selesai": 318.79,
+      "teks": "Baca lagi alamat dan jadwalnya sebelum lanjut."
+    },
+    {
+      "mulai": 319.09,
+      "selesai": 323.05,
+      "teks": "Setelah diatur, pengiriman tidak bisa dibatalkan dari sini."
+    },
+    {
+      "mulai": 323.35,
+      "selesai": 326.03,
+      "teks": "Kalau sudah benar, klik Atur Pengiriman."
+    },
+    {
+      "mulai": 326.33,
+      "selesai": 330.16,
+      "teks": "Selesai! Labelnya bisa langsung dicetak lewat Cetak Resi.",
+      "sorot": "Cetak Resi"
+    },
+    {
+      "mulai": 330.46,
+      "selesai": 335.36,
+      "teks": "Hati-hati dengan kurir instan. Kurirnya langsung dipanggil saat itu juga."
+    },
+    {
+      "mulai": 335.66,
+      "selesai": 338.55,
+      "teks": "Jadi, siapkan dulu paketnya sebelum diatur."
+    },
+    {
+      "mulai": 338.85,
+      "selesai": 343.15,
+      "teks": "Pesanan yang belum satu jam juga masih bebas dibatalkan pembeli."
+    },
+    {
+      "mulai": 343.45,
+      "selesai": 347.41,
+      "teks": "Kalau pesanannya puluhan, tidak perlu diatur satu per satu."
+    },
+    {
+      "mulai": 347.71,
+      "selesai": 350.26,
+      "teks": "Klik Pengiriman Massal di atas daftar.",
+      "sorot": "Pengiriman Massal"
+    },
+    {
+      "mulai": 350.56,
+      "selesai": 353.71,
+      "teks": "Pesanan dari semua toko Anda terkumpul di sini."
+    },
+    {
+      "mulai": 354.01,
+      "selesai": 358.98,
+      "teks": "Di Batas Pengiriman, pilih Kurang dari 24 jam supaya yang mendesak duluan.",
+      "sorot": "Batas Pengiriman"
+    },
+    {
+      "mulai": 359.28,
+      "selesai": 361.83,
+      "teks": "Bisa juga disaring menurut Jasa Kirim.",
+      "sorot": "Jasa Kirim"
+    },
+    {
+      "mulai": 362.13,
+      "selesai": 366.43,
+      "teks": "Tipe Pesanan memisahkan pesanan satu produk dan beberapa produk.",
+      "sorot": "Tipe Pesanan"
+    },
+    {
+      "mulai": 366.73,
+      "selesai": 370.09,
+      "teks": "Pesanan satu produk biasanya paling cepat dikemas."
+    },
+    {
+      "mulai": 370.39,
+      "selesai": 372.74,
+      "teks": "Centang Pilih semua di halaman ini.",
+      "sorot": "Pilih semua di halaman ini"
+    },
+    {
+      "mulai": 373.04,
+      "selesai": 376.13,
+      "teks": "Ada empat pesanan: Sari, Dewi, Wati, dan Lina."
+    },
+    {
+      "mulai": 376.43,
+      "selesai": 378.17,
+      "teks": "Lalu klik Atur Pengiriman.",
+      "sorot": "Atur Pengiriman"
+    },
+    {
+      "mulai": 378.47,
+      "selesai": 381.69,
+      "teks": "Pesanannya dikelompokkan per toko dan per kurir."
+    },
+    {
+      "mulai": 381.99,
+      "selesai": 385.28,
+      "teks": "Pilih cara kirim tiap kelompok, lalu klik Lanjut.",
+      "sorot": "Lanjut"
+    },
+    {
+      "mulai": 385.58,
+      "selesai": 388.47,
+      "teks": "Cek sekali lagi, lalu klik Atur Pengiriman."
+    },
+    {
+      "mulai": 388.77,
+      "selesai": 392.26,
+      "teks": "Tunggu sampai selesai. Jangan tutup halamannya dulu."
+    },
+    {
+      "mulai": 392.56,
+      "selesai": 396.59,
+      "teks": "Di hasilnya terlihat mana yang berhasil dan mana yang gagal."
+    },
+    {
+      "mulai": 396.89,
+      "selesai": 400.04,
+      "teks": "Sekali jalan, paling banyak lima puluh pesanan."
+    },
+    {
+      "mulai": 400.34,
+      "selesai": 404.5,
+      "teks": "Kurir instan dan pesanan yang baru masuk diatur satu per satu."
+    },
+    {
+      "mulai": 404.8,
+      "selesai": 406.88,
+      "teks": "Setelah itu, klik Buat Dokumen.",
+      "sorot": "Buat Dokumen"
+    },
+    {
+      "mulai": 407.18,
+      "selesai": 411.61,
+      "teks": "Empat pesanan tadi sudah tercentang, jadi tidak perlu dicari lagi."
+    },
+    {
+      "mulai": 411.91,
+      "selesai": 414.19,
+      "teks": "Ada tiga dokumen yang bisa dibuat."
+    },
+    {
+      "mulai": 414.49,
+      "selesai": 418.18,
+      "teks": "Label Pengiriman untuk ditempel di paket. Ukurannya A6.",
+      "sorot": "Label Pengiriman"
+    },
+    {
+      "mulai": 418.48,
+      "selesai": 423.25,
+      "teks": "Daftar Pesanan per Produk berisi jumlah tiap barang yang harus diambil.",
+      "sorot": "Daftar Pesanan per Produk"
+    },
+    {
+      "mulai": 423.55,
+      "selesai": 427.58,
+      "teks": "Daftar Pesanan berisi isi paket, resi, dan pesan pembelinya.",
+      "sorot": "Daftar Pesanan"
+    },
+    {
+      "mulai": 427.88,
+      "selesai": 431.71,
+      "teks": "Centang yang diperlukan, lalu klik Buat Dokumen Terpilih.",
+      "sorot": "Buat Dokumen Terpilih"
+    },
+    {
+      "mulai": 432.01,
+      "selesai": 435.3,
+      "teks": "Di Rincian Hasil, klik Buka, lalu cetak labelnya.",
+      "sorot": "Rincian Hasil"
+    },
+    {
+      "mulai": 435.6,
+      "selesai": 438.55,
+      "teks": "Label Shopee dipisah per toko dan per kurir."
+    },
+    {
+      "mulai": 438.85,
+      "selesai": 441.47,
+      "teks": "Takut ada label yang tercetak dua kali?"
+    },
+    {
+      "mulai": 441.77,
+      "selesai": 444.25,
+      "teks": "Di Status Cetak, pilih Belum Dicetak.",
+      "sorot": "Status Cetak"
+    },
+    {
+      "mulai": 444.55,
+      "selesai": 448.44,
+      "teks": "Tapi yang dihitung hanya label yang dicetak dari Kelolify."
+    },
+    {
+      "mulai": 448.74,
+      "selesai": 453.1,
+      "teks": "Jadi kalau sudah mencetak di Shopee, jangan dicetak lagi di sini."
+    },
+    {
+      "mulai": 453.4,
+      "selesai": 457.16,
+      "teks": "Labelnya sudah siap. Sekarang waktunya mengambil barang."
+    },
+    {
+      "mulai": 457.46,
+      "selesai": 460.55,
+      "teks": "Klik Buka Rekap Produk di bagian Ambil Barang.",
+      "sorot": "Buka Rekap Produk"
+    },
+    {
+      "mulai": 460.85,
+      "selesai": 463.6,
+      "teks": "Bisa juga lewat tab Rekap Produk di atas.",
+      "sorot": "Rekap Produk"
+    },
+    {
+      "mulai": 463.9,
+      "selesai": 467.52,
+      "teks": "Ada lima pesanan. Tapi Anda cukup sekali jalan ke rak."
+    },
+    {
+      "mulai": 467.82,
+      "selesai": 471.44,
+      "teks": "Barang yang sama sudah dijumlahkan dari semua pesanan."
+    },
+    {
+      "mulai": 471.74,
+      "selesai": 475.83,
+      "teks": "Gamis Aruna Black ada empat, Navy dua, dan Khimar Naura tiga."
+    },
+    {
+      "mulai": 476.13,
+      "selesai": 477.94,
+      "teks": "Jadi totalnya sembilan pcs."
+    },
+    {
+      "mulai": 478.24,
+      "selesai": 480.66,
+      "teks": "Barang sudah diambil? Klik barisnya."
+    },
+    {
+      "mulai": 480.96,
+      "selesai": 484.92,
+      "teks": "Barangnya pindah ke tab Diambil, dan hitungannya bertambah.",
+      "sorot": "Diambil"
+    },
+    {
+      "mulai": 485.22,
+      "selesai": 488.84,
+      "teks": "Salah klik? Buka tab Diambil, lalu klik barisnya lagi."
+    },
+    {
+      "mulai": 489.14,
+      "selesai": 493.17,
+      "teks": "Admin lain ikut melihat siapa yang mengambil dan jam berapa."
+    },
+    {
+      "mulai": 493.47,
+      "selesai": 496.76,
+      "teks": "Jadi, dua orang tidak mengambil barang yang sama."
+    },
+    {
+      "mulai": 497.06,
+      "selesai": 501.69,
+      "teks": "Waktunya mepet? Klik Kirim hari ini supaya yang mendesak saja tampil.",
+      "sorot": "Kirim hari ini"
+    },
+    {
+      "mulai": 501.99,
+      "selesai": 506.02,
+      "teks": "Pesanan yang belum diatur pengirimannya belum ikut dihitung."
+    },
+    {
+      "mulai": 506.32,
+      "selesai": 508.74,
+      "teks": "Mau sekalian diambil? Klik Sertakan.",
+      "sorot": "Sertakan"
+    },
+    {
+      "mulai": 509.04,
+      "selesai": 510.92,
+      "teks": "Klik Lepas kalau tidak jadi.",
+      "sorot": "Lepas"
+    },
+    {
+      "mulai": 511.22,
+      "selesai": 514.84,
+      "teks": "Salin untuk WA untuk mengirim daftarnya ke tim gudang.",
+      "sorot": "Salin untuk WA"
+    },
+    {
+      "mulai": 515.14,
+      "selesai": 518.16,
+      "teks": "Cetak kalau Anda lebih nyaman memakai kertas.",
+      "sorot": "Cetak"
+    },
+    {
+      "mulai": 518.46,
+      "selesai": 521.82,
+      "teks": "Pesanan TikTok Shop juga ikut dijumlahkan di sini."
+    },
+    {
+      "mulai": 522.12,
+      "selesai": 526.55,
+      "teks": "Tenang, tanda di sini tidak mengubah stok. Ini catatan kerja saja."
+    },
+    {
+      "mulai": 526.85,
+      "selesai": 530.21,
+      "teks": "Khimar Naura perlu tiga, tapi di rak cuma ada dua."
+    },
+    {
+      "mulai": 530.51,
+      "selesai": 532.66,
+      "teks": "Klik Rincian di baris barangnya.",
+      "sorot": "Rincian"
+    },
+    {
+      "mulai": 532.96,
+      "selesai": 534.97,
+      "teks": "Ketemu berapa di rak? Isi dua.",
+      "sorot": "Ketemu berapa di rak?"
+    },
+    {
+      "mulai": 535.27,
+      "selesai": 536.95,
+      "teks": "Lalu klik Catat kurang 1.",
+      "sorot": "Catat kurang 1"
+    },
+    {
+      "mulai": 537.25,
+      "selesai": 539.33,
+      "teks": "Barangnya pindah ke tab Kurang.",
+      "sorot": "Kurang"
+    },
+    {
+      "mulai": 539.63,
+      "selesai": 542.92,
+      "teks": "Di Rincian, terlihat siapa yang butuh barang ini."
+    },
+    {
+      "mulai": 543.22,
+      "selesai": 546.44,
+      "teks": "Pesanan dengan batas kirim terdekat didahulukan."
+    },
+    {
+      "mulai": 546.74,
+      "selesai": 550.77,
+      "teks": "Jadi Wati Kebagian, sedangkan Lina baru dapat satu dari dua.",
+      "sorot": "Kebagian"
+    },
+    {
+      "mulai": 551.07,
+      "selesai": 553.15,
+      "teks": "Paket Wati bisa lanjut dikemas."
+    },
+    {
+      "mulai": 553.45,
+      "selesai": 557.14,
+      "teks": "Untuk Lina, cari barangnya dulu atau kabari pembelinya."
+    },
+    {
+      "mulai": 557.44,
+      "selesai": 561.13,
+      "teks": "Barangnya ketemu belakangan? Klik Hapus catatan kurang.",
+      "sorot": "Hapus catatan kurang"
+    },
+    {
+      "mulai": 561.43,
+      "selesai": 565.46,
+      "teks": "Khimarnya sudah ketemu, jadi kita klik barisnya sekali lagi."
+    },
+    {
+      "mulai": 565.76,
+      "selesai": 568.31,
+      "teks": "Kadang muncul kartu Kembalikan ke rak.",
+      "sorot": "Kembalikan ke rak"
+    },
+    {
+      "mulai": 568.61,
+      "selesai": 573.17,
+      "teks": "Itu barang yang sudah diambil, tapi pesanannya batal atau berkurang."
+    },
+    {
+      "mulai": 573.47,
+      "selesai": 576.36,
+      "teks": "Taruh lagi di rak, lalu klik Sudah kembali.",
+      "sorot": "Sudah kembali"
+    },
+    {
+      "mulai": 576.66,
+      "selesai": 580.82,
+      "teks": "Semua barang sudah di meja. Sekarang kita kemas satu per satu."
+    },
+    {
+      "mulai": 581.12,
+      "selesai": 584.14,
+      "teks": "Klik Scan Kemas, lalu ambil label paket Rina.",
+      "sorot": "Scan Kemas"
+    },
+    {
+      "mulai": 584.44,
+      "selesai": 587.19,
+      "teks": "Scan nomor pesanan atau resi di labelnya."
+    },
+    {
+      "mulai": 587.49,
+      "selesai": 591.65,
+      "teks": "Pesanan Rina langsung muncul, lengkap dengan daftar barangnya."
+    },
+    {
+      "mulai": 591.95,
+      "selesai": 595.98,
+      "teks": "Sekarang scan label SKU di gamis Black. Satu scan, satu pcs."
+    },
+    {
+      "mulai": 596.28,
+      "selesai": 598.36,
+      "teks": "Hitungannya jadi satu dari dua."
+    },
+    {
+      "mulai": 598.66,
+      "selesai": 600.26,
+      "teks": "Lanjut scan gamis Navy."
+    },
+    {
+      "mulai": 600.56,
+      "selesai": 604.72,
+      "teks": "Muncul Semua barang lengkap. Berarti isi paketnya sudah cocok.",
+      "sorot": "Semua barang lengkap"
+    },
+    {
+      "mulai": 605.02,
+      "selesai": 606.62,
+      "teks": "Klik Selesai Dikemas.",
+      "sorot": "Selesai Dikemas"
+    },
+    {
+      "mulai": 606.92,
+      "selesai": 610.34,
+      "teks": "Bisa juga dengan scan nomor pesanannya sekali lagi."
+    },
+    {
+      "mulai": 610.64,
+      "selesai": 614.13,
+      "teks": "Jadi, tangan Anda tidak perlu pindah dari alat scan."
+    },
+    {
+      "mulai": 614.43,
+      "selesai": 618.26,
+      "teks": "Lalu scan label berikutnya. Pesanannya langsung berganti."
+    },
+    {
+      "mulai": 618.56,
+      "selesai": 622.65,
+      "teks": "Tidak punya alat scan? Klik Kamera, lalu arahkan ke labelnya.",
+      "sorot": "Kamera"
+    },
+    {
+      "mulai": 622.95,
+      "selesai": 626.37,
+      "teks": "Labelnya rusak? Centang Ketik, lalu tulis nomornya.",
+      "sorot": "Ketik"
+    },
+    {
+      "mulai": 626.67,
+      "selesai": 631.23,
+      "teks": "Nyalakan Bunyi supaya ketahuan benar atau salah tanpa melihat layar.",
+      "sorot": "Bunyi"
+    },
+    {
+      "mulai": 631.53,
+      "selesai": 635.36,
+      "teks": "Menemukan satu barang, tapi lupa itu untuk pesanan siapa?"
+    },
+    {
+      "mulai": 635.66,
+      "selesai": 638.68,
+      "teks": "Scan SKU-nya langsung, tanpa membuka pesanan."
+    },
+    {
+      "mulai": 638.98,
+      "selesai": 642.27,
+      "teks": "Pesanan yang berisi barang itu akan muncul semua."
+    },
+    {
+      "mulai": 642.57,
+      "selesai": 647.07,
+      "teks": "Scan ini tidak memotong stok dua kali. Hanya mencocokkan isi paket."
+    },
+    {
+      "mulai": 647.37,
+      "selesai": 649.72,
+      "teks": "Bagaimana kalau salah ambil barang?"
+    },
+    {
+      "mulai": 650.02,
+      "selesai": 652.97,
+      "teks": "Muncul tulisan merah: Bukan isi pesanan ini.",
+      "sorot": "Bukan isi pesanan ini"
+    },
+    {
+      "mulai": 653.27,
+      "selesai": 657.43,
+      "teks": "Jangan masukkan ke paket. Tukar dulu dengan barang yang benar."
+    },
+    {
+      "mulai": 657.73,
+      "selesai": 662.03,
+      "teks": "Kalau muncul Jumlahnya sudah cukup, berarti barangnya kelebihan.",
+      "sorot": "Jumlahnya sudah cukup"
+    },
+    {
+      "mulai": 662.33,
+      "selesai": 666.16,
+      "teks": "Dua-duanya tidak ikut dihitung, jadi tidak perlu dihapus."
+    },
+    {
+      "mulai": 666.46,
+      "selesai": 669.82,
+      "teks": "Salah scan satu kali? Klik Batalkan Scan Terakhir.",
+      "sorot": "Batalkan Scan Terakhir"
+    },
+    {
+      "mulai": 670.12,
+      "selesai": 672.87,
+      "teks": "Mau mengulang dari awal? Klik Ulang Scan.",
+      "sorot": "Ulang Scan"
+    },
+    {
+      "mulai": 673.17,
+      "selesai": 677.6,
+      "teks": "Paketnya sudah selesai, tapi harus dibongkar? Klik Batalkan Kemas.",
+      "sorot": "Batalkan Kemas"
+    },
+    {
+      "mulai": 677.9,
+      "selesai": 680.99,
+      "teks": "Ini hanya bisa sebelum paketnya diambil kurir."
+    },
+    {
+      "mulai": 681.29,
+      "selesai": 683.91,
+      "teks": "Internet putus? Lanjutkan saja scannya."
+    },
+    {
+      "mulai": 684.21,
+      "selesai": 688.64,
+      "teks": "Hasilnya tersimpan di HP, lalu terkirim waktu internetnya kembali."
+    },
+    {
+      "mulai": 688.94,
+      "selesai": 691.76,
+      "teks": "Setelah dikemas, muncul bagian Foto Paket.",
+      "sorot": "Foto Paket"
+    },
+    {
+      "mulai": 692.06,
+      "selesai": 694.88,
+      "teks": "Boleh dilewati, tapi sebaiknya dibiasakan."
+    },
+    {
+      "mulai": 695.18,
+      "selesai": 697.86,
+      "teks": "Klik Ambil Foto, atau pilih dari Galeri.",
+      "sorot": "Ambil Foto"
+    },
+    {
+      "mulai": 698.16,
+      "selesai": 701.18,
+      "teks": "Pastikan barang dan labelnya kelihatan jelas."
+    },
+    {
+      "mulai": 701.48,
+      "selesai": 705.31,
+      "teks": "Kalau pembelinya komplain, Anda punya bukti isi paketnya."
+    },
+    {
+      "mulai": 705.61,
+      "selesai": 708.36,
+      "teks": "Fotonya bisa sekalian dikirim ke pembeli."
+    },
+    {
+      "mulai": 708.66,
+      "selesai": 712.49,
+      "teks": "Klik Simpan Foto & Salin Pesan, lalu klik Buka di Shopee.",
+      "sorot": "Simpan Foto & Salin Pesan"
+    },
+    {
+      "mulai": 712.79,
+      "selesai": 715.94,
+      "teks": "Tempel pesannya di chat, dan lampirkan fotonya."
+    },
+    {
+      "mulai": 716.24,
+      "selesai": 720.4,
+      "teks": "Kalau pesanannya sudah diretur, fotonya dikunci sebagai bukti."
+    },
+    {
+      "mulai": 720.7,
+      "selesai": 722.51,
+      "teks": "Sore harinya, kurir datang."
+    },
+    {
+      "mulai": 722.81,
+      "selesai": 726.03,
+      "teks": "Cocokkan jumlah paket dengan yang sudah dikemas."
+    },
+    {
+      "mulai": 726.33,
+      "selesai": 729.48,
+      "teks": "Di sini Anda tidak perlu menandai apa-apa lagi."
+    },
+    {
+      "mulai": 729.78,
+      "selesai": 734.21,
+      "teks": "Setelah paket diproses kurir, statusnya pindah sendiri ke Dikirim.",
+      "sorot": "Dikirim"
+    },
+    {
+      "mulai": 734.51,
+      "selesai": 738.47,
+      "teks": "Setelah pesanannya beres di Shopee, statusnya jadi Selesai.",
+      "sorot": "Selesai"
+    },
+    {
+      "mulai": 738.77,
+      "selesai": 743.13,
+      "teks": "Kurirnya tidak jadi datang? Labelnya berubah jadi Gagal dijemput."
+    },
+    {
+      "mulai": 743.43,
+      "selesai": 746.99,
+      "teks": "Klik Ubah Jadwal Jemput, lalu pilih jadwal yang baru.",
+      "sorot": "Ubah Jadwal Jemput"
+    },
+    {
+      "mulai": 747.29,
+      "selesai": 749.91,
+      "teks": "Sebelum pulang, cek lagi Perlu Dikirim."
+    },
+    {
+      "mulai": 750.21,
+      "selesai": 753.97,
+      "teks": "Pastikan tidak ada batas kirim hari ini yang tertinggal."
+    },
+    {
+      "mulai": 754.27,
+      "selesai": 758.83,
+      "teks": "Sekarang kita bahas kalau ada masalah. Pertama, pembeli minta batal."
+    },
+    {
+      "mulai": 759.13,
+      "selesai": 762.28,
+      "teks": "Maya minta batal, dan paketnya belum disiapkan."
+    },
+    {
+      "mulai": 762.58,
+      "selesai": 764.86,
+      "teks": "Klik Jawab Pembatalan di kartunya.",
+      "sorot": "Jawab Pembatalan"
+    },
+    {
+      "mulai": 765.16,
+      "selesai": 766.84,
+      "teks": "Baca dulu Alasan pembeli.",
+      "sorot": "Alasan pembeli"
+    },
+    {
+      "mulai": 767.14,
+      "selesai": 769.49,
+      "teks": "Ada dua pilihan: Terima atau Tolak."
+    },
+    {
+      "mulai": 769.79,
+      "selesai": 772.0,
+      "teks": "Kalau diterima, pesanannya batal."
+    },
+    {
+      "mulai": 772.3,
+      "selesai": 776.33,
+      "teks": "Kalau Maya sudah membayar, uangnya dikembalikan oleh Shopee."
+    },
+    {
+      "mulai": 776.63,
+      "selesai": 780.05,
+      "teks": "Stoknya juga kembali sendiri, karena belum dikemas."
+    },
+    {
+      "mulai": 780.35,
+      "selesai": 783.44,
+      "teks": "Kalau ditolak, pesanannya tetap wajib dikirim."
+    },
+    {
+      "mulai": 783.74,
+      "selesai": 786.29,
+      "teks": "Maya juga tidak bisa minta batal lagi."
+    },
+    {
+      "mulai": 786.59,
+      "selesai": 789.34,
+      "teks": "Kita terima saja. Klik Terima Pembatalan.",
+      "sorot": "Terima Pembatalan"
+    },
+    {
+      "mulai": 789.64,
+      "selesai": 793.94,
+      "teks": "Pikirkan dulu sebelum klik, karena jawabannya tidak bisa diubah."
+    },
+    {
+      "mulai": 794.24,
+      "selesai": 795.84,
+      "teks": "Jangan dibiarkan juga."
+    },
+    {
+      "mulai": 796.14,
+      "selesai": 800.44,
+      "teks": "Kalau tidak dijawab dalam 24 jam, Shopee membatalkan pesanannya."
+    },
+    {
+      "mulai": 800.74,
+      "selesai": 804.9,
+      "teks": "Bagaimana kalau paketnya sudah dikemas, lalu pesanannya batal?"
+    },
+    {
+      "mulai": 805.2,
+      "selesai": 809.03,
+      "teks": "Contohnya paket Dewi. Labelnya Batal, stok belum kembali."
+    },
+    {
+      "mulai": 809.33,
+      "selesai": 813.22,
+      "teks": "Pertama, pisahkan paketnya supaya tidak ikut dibawa kurir."
+    },
+    {
+      "mulai": 813.52,
+      "selesai": 816.94,
+      "teks": "Bongkar paketnya, lalu kembalikan barangnya ke rak."
+    },
+    {
+      "mulai": 817.24,
+      "selesai": 821.0,
+      "teks": "Setelah itu, buka pesanannya. Klik Cari di Catat Manual.",
+      "sorot": "Cari di Catat Manual"
+    },
+    {
+      "mulai": 821.3,
+      "selesai": 825.33,
+      "teks": "Di kartu pesanannya, klik Batal, lalu klik Batalkan Pesanan."
+    },
+    {
+      "mulai": 825.63,
+      "selesai": 828.11,
+      "teks": "Sekarang stok gamisnya sudah kembali."
+    },
+    {
+      "mulai": 828.41,
+      "selesai": 832.71,
+      "teks": "Kalau paketnya telanjur dibawa kurir, jangan dibatalkan di sini."
+    },
+    {
+      "mulai": 833.01,
+      "selesai": 836.3,
+      "teks": "Tunggu paketnya pulang, lalu terima di tab Retur."
+    },
+    {
+      "mulai": 836.6,
+      "selesai": 840.09,
+      "teks": "Masalah berikutnya, pesanannya tidak masuk otomatis."
+    },
+    {
+      "mulai": 840.39,
+      "selesai": 844.95,
+      "teks": "Kalau nomornya belum dikenal, tunggu beberapa menit, lalu scan lagi."
+    },
+    {
+      "mulai": 845.25,
+      "selesai": 847.6,
+      "teks": "Masih belum ada? Klik Catat Manual.",
+      "sorot": "Catat Manual"
+    },
+    {
+      "mulai": 847.9,
+      "selesai": 851.66,
+      "teks": "Pilih jenisnya: Shopee Reguler atau Shopee Instan/Kilat.",
+      "sorot": "Shopee Reguler"
+    },
+    {
+      "mulai": 851.96,
+      "selesai": 855.25,
+      "teks": "Scan nomor pesanannya, lalu scan SKU tiap barang."
+    },
+    {
+      "mulai": 855.55,
+      "selesai": 859.44,
+      "teks": "Jumlahnya salah? Betulkan dengan tombol tambah dan kurang."
+    },
+    {
+      "mulai": 859.74,
+      "selesai": 863.83,
+      "teks": "Lalu klik Simpan Pesanan. Di sini stoknya langsung terpotong.",
+      "sorot": "Simpan Pesanan"
+    },
+    {
+      "mulai": 864.13,
+      "selesai": 867.62,
+      "teks": "Cara ini juga dipakai kalau barangnya belum tertaut."
+    },
+    {
+      "mulai": 867.92,
+      "selesai": 873.02,
+      "teks": "Setelah dicatat, tautkan produknya supaya pesanan berikutnya masuk otomatis."
+    },
+    {
+      "mulai": 873.32,
+      "selesai": 877.01,
+      "teks": "Belum sempat disimpan? Klik Lanjutkan untuk meneruskan.",
+      "sorot": "Lanjutkan"
+    },
+    {
+      "mulai": 877.31,
+      "selesai": 880.73,
+      "teks": "Salah scan nomor? Klik Hapus Scan, stoknya kembali.",
+      "sorot": "Hapus Scan"
+    },
+    {
+      "mulai": 881.03,
+      "selesai": 882.64,
+      "teks": "Tidak perlu takut dobel."
+    },
+    {
+      "mulai": 882.94,
+      "selesai": 887.5,
+      "teks": "Kalau pesanannya sudah masuk, Anda langsung diarahkan ke pesanannya."
+    },
+    {
+      "mulai": 887.8,
+      "selesai": 890.82,
+      "teks": "Terakhir, paket yang kembali. Buka tab Retur.",
+      "sorot": "Retur"
+    },
+    {
+      "mulai": 891.12,
+      "selesai": 894.95,
+      "teks": "Angkanya menunjukkan retur yang barangnya masih ditunggu."
+    },
+    {
+      "mulai": 895.25,
+      "selesai": 898.87,
+      "teks": "Menunggu barang berarti paketnya belum sampai di toko.",
+      "sorot": "Menunggu barang"
+    },
+    {
+      "mulai": 899.17,
+      "selesai": 903.0,
+      "teks": "Sudah diterima berarti barangnya sudah dicek dan dicatat.",
+      "sorot": "Sudah diterima"
+    },
+    {
+      "mulai": 903.3,
+      "selesai": 907.13,
+      "teks": "Scan nomor pesanan atau resinya, atau klik Terima Barang.",
+      "sorot": "Terima Barang"
+    },
+    {
+      "mulai": 907.43,
+      "selesai": 909.03,
+      "teks": "Ada tiga jenis retur."
+    },
+    {
+      "mulai": 909.33,
+      "selesai": 913.16,
+      "teks": "Gagal Kirim: paketnya tidak sampai, lalu kembali ke toko.",
+      "sorot": "Gagal Kirim"
+    },
+    {
+      "mulai": 913.46,
+      "selesai": 917.76,
+      "teks": "Retur Pembeli: barang sudah diterima, lalu dikembalikan pembeli.",
+      "sorot": "Retur Pembeli"
+    },
+    {
+      "mulai": 918.06,
+      "selesai": 921.48,
+      "teks": "Refund Saja: uangnya kembali, tapi barangnya tidak.",
+      "sorot": "Refund Saja"
+    },
+    {
+      "mulai": 921.78,
+      "selesai": 924.73,
+      "teks": "Contohnya, ada dua gamis Black yang kembali."
+    },
+    {
+      "mulai": 925.03,
+      "selesai": 928.25,
+      "teks": "Buka paketnya, dan cek kondisinya satu per satu."
+    },
+    {
+      "mulai": 928.55,
+      "selesai": 932.31,
+      "teks": "Yang pertama masih bagus. Scan SKU-nya, dan masuk Layak.",
+      "sorot": "Layak"
+    },
+    {
+      "mulai": 932.61,
+      "selesai": 935.56,
+      "teks": "Yang kedua sobek, jadi tambah satu di Rusak.",
+      "sorot": "Rusak"
+    },
+    {
+      "mulai": 935.86,
+      "selesai": 938.88,
+      "teks": "Isi catatannya kalau perlu, lalu klik Simpan.",
+      "sorot": "Simpan"
+    },
+    {
+      "mulai": 939.18,
+      "selesai": 942.2,
+      "teks": "Yang layak kembali ke stok. Yang rusak tidak."
+    },
+    {
+      "mulai": 942.5,
+      "selesai": 946.53,
+      "teks": "Kalau semuanya bagus, cukup klik Semua barang kembali layak.",
+      "sorot": "Semua barang kembali layak"
+    },
+    {
+      "mulai": 946.83,
+      "selesai": 950.66,
+      "teks": "Ada tulisan Tanggapi sebelum? Pengajuannya belum dijawab.",
+      "sorot": "Tanggapi sebelum"
+    },
+    {
+      "mulai": 950.96,
+      "selesai": 954.05,
+      "teks": "Jawab di Seller Centre sebelum waktunya habis."
+    },
+    {
+      "mulai": 954.35,
+      "selesai": 958.51,
+      "teks": "Urusan uang retur dan laporannya dibahas di video untuk owner."
+    },
+    {
+      "mulai": 958.81,
+      "selesai": 961.76,
+      "teks": "Banyak, ya? Tapi kerja hariannya cuma tujuh."
+    },
+    {
+      "mulai": 962.06,
+      "selesai": 965.21,
+      "teks": "Satu, bereskan Overselling dan Perlu perhatian."
+    },
+    {
+      "mulai": 965.51,
+      "selesai": 968.73,
+      "teks": "Dua, atur pengiriman, mulai dari Batas terdekat."
+    },
+    {
+      "mulai": 969.03,
+      "selesai": 971.51,
+      "teks": "Tiga, cetak label lewat Buat Dokumen."
+    },
+    {
+      "mulai": 971.81,
+      "selesai": 974.43,
+      "teks": "Empat, ambil barang lewat Rekap Produk."
+    },
+    {
+      "mulai": 974.73,
+      "selesai": 977.88,
+      "teks": "Lima, scan isi paketnya sampai Selesai Dikemas."
+    },
+    {
+      "mulai": 978.18,
+      "selesai": 981.13,
+      "teks": "Enam, foto paketnya, lalu serahkan ke kurir."
+    },
+    {
+      "mulai": 981.43,
+      "selesai": 984.58,
+      "teks": "Tujuh, terima barang yang kembali di tab Retur."
+    },
+    {
+      "mulai": 984.88,
+      "selesai": 988.64,
+      "teks": "Coba mulai besok pagi dari pesanan yang paling mendesak."
+    },
+    {
+      "mulai": 988.94,
+      "selesai": 990.54,
+      "teks": "Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Bereskan peringatan dulu",
+    "Dahulukan Batas terdekat",
+    "Ambil barang lewat Rekap Produk",
+    "Scan isi paket, baru Selesai Dikemas",
+    "Jawab pembatalan sebelum 24 jam"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Pesanan Shopee ramai, tapi masih bolak-balik ke rak? Ini cara kerja admin dari pagi sampai kurir datang: atur pengiriman, cetak label, ambil barang, scan isi paket, sampai terima retur.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}

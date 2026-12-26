@@ -43,7 +43,7 @@ ep.kalimat.forEach((k, i) => {
   if (k.sorot && !istilah.includes(k.sorot.toLowerCase())) peringatan(`${n}: sorot "${k.sorot}" belum ada di kamus istilah`);
   for (const h of kamus.hindari) if (new RegExp(`\\b${h.kata}\\b`, "i").test(k.teks)) gagal(`${n}: "${h.kata}" → pakai "${h.ganti}"`);
   if (!admin && /\b(Anda)\b/.test(k.teks)) gagal(`${n}: sapaan pembeli = "kamu", bukan "Anda"`);
-  if (admin && /\b(kamu\w*|\w+mu)\b/i.test(k.teks.replace(/\b(kemu|temu|ilmu|semu|tamu|jamu)\b/gi, ""))) gagal(`${n}: sapaan admin = "Anda", bukan "kamu"`);
+  if (admin && /\b(kamu\w*|\w+mu)\b/i.test(k.teks.replace(/\b(kemu|temu|ketemu|ilmu|semu|tamu|jamu)\b/gi, ""))) gagal(`${n}: sapaan admin = "Anda", bukan "kamu"`);
   if (/[A-Z]{4,}/.test(k.teks.replace(/\b(PO|DP)\b/g, ""))) peringatan(`${n}: ada HURUF KAPITAL untuk penekanan`);
   if (k.narasi && !existsSync(`public/${k.narasi}`)) gagal(`${n}: berkas narasi public/${k.narasi} tidak ada`);
 });
