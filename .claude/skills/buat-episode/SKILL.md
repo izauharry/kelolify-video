@@ -277,6 +277,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py`, lalu susun ulang dengan `susun-reel.py`.
    Narasi, subtitle, ringkasan, dan caption tidak menyebut nomor atau alamat lengkap, dan caption tidak menyuruh "kirim password" (tulis "kirim data login").
    Diperiksa cek-sop 4r (OCR tiap layar); rekamannya tetap dilihat sendiri, karena OCR bisa melewatkan tulisan separuh.
+   Hasil `samarkan-data.py` di-OCR ulang (`--ocr-saja` ke folder baru) dan potret diamnya dilihat berjajar: di A32 nomor yang terpotong bilah bawah dan nomor saat menggulir di atas
+   bilah aksi yang diam sempat lolos (alatnya sudah diperbaiki). Kalimat naskah tidak berubah: salin `.json` lama sesudah `susun-reel.py`, supaya letak kotak sorotnya tetap.
 5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
   potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
