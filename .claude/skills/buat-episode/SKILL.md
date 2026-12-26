@@ -208,7 +208,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    dengan HP sungguhan disebut di laporan.
 5r. **Sebutan umum = "mitra", bukan "reseller"** (pemilik 23 Des 2026, ep9): nama level (Reseller, Agen, …) tergantung kebijakan tiap
    toko. Narasi, judul, ringkasan, dan caption memakai "mitra"; level di layar disebut "yang ini"/"levelnya". cek-sop GAGAL
-   pada "reseller" mulai episode 09.
+   pada "reseller" mulai episode 09. `cek-naskah.mjs` tidak menangkapnya: cari "reseller" dan "ternyata" di naskah sebelum suara dibuat
+   (A33, 26 Des 2026: baru ketahuan sesudah suara jadi, tiga kata terpaksa dipotong dari mp3).
 5s. **Syarat yang berbeda tiap toko tidak dijanjikan di video** (pemilik 23 Des 2026, ep9): satu video umum mengajarkan langkahnya;
    angka/syarat disebut sebagai contoh ("Contohnya di toko ini, …") dan jalur lain disinggung singkat. Syarat tiap toko ditulis di
    teks WA pengantar yang diisi toko (simpan di naskah .md). cek-sop GAGAL pada "nggak perlu nunggu admin" mulai episode 09.
