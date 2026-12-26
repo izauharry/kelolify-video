@@ -277,6 +277,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py`, lalu susun ulang dengan `susun-reel.py`.
    Narasi, subtitle, ringkasan, dan caption tidak menyebut nomor atau alamat lengkap, dan caption tidak menyuruh "kirim password" (tulis "kirim data login").
    Diperiksa cek-sop 4r (OCR tiap layar); rekamannya tetap dilihat sendiri, karena OCR bisa melewatkan tulisan separuh.
+   **Render ulang sebagian: potongan SESUDAHNYA ikut dirender ulang** (`--ulang 6,7`, bukan `--ulang 6`), karena awal tiap potongan masih memutar layar terakhir
+   potongan sebelumnya (A21, 27 Des 2026: nomor asli terlihat ±0,5 detik di menit 3:32, padahal cek-sop lolos). Sesudah render, baca video jadinya:
+   `python3 scripts/cek-video-pribadi.py <mp4> --titik <detik awal tiap potongan dari --daftar>` wajib 0 temuan sebelum dikirim.
 5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
   potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
