@@ -10,7 +10,7 @@ const GAMBAR = path.join(__dirname, 'aset/A26/gamis-nayra.jpg');
 const JUDUL = 'PO Gamis Nayra tutup besok', ISI = 'Yang mau ikut, pesan hari ini ya, Kak.', LINK = '/product/gamis-nayra', TUTUP = '2026-12-26T23:59';
 const TUTUP_ISO = new Date(`${TUTUP}:00+07:00`).toISOString();
 const ORANG = [['Bunga Lestari', 'Bunga Hijab'], ['Dewi Anggraini', 'Dewi Collection'], ['Fitri Handayani', 'Fitri Fashion'], ['Maya Safitri', 'Maya Busana'], ['Rina Amelia', 'Rina Hijab'], ['Siska Permata', 'Siska Store']]
-  .map(([full_name, store_name], i) => ({ id: id(100 + i), full_name, store_name, phone: `08120000260${i + 1}` }));
+  .map(([full_name, store_name], i) => ({ id: id(100 + i), full_name, store_name, phone: '0812••••••••' }));
 const ADMIN = [['Andi Pratama', 1], ['Nia Kartika', 2]].map(([full_name, n]) => ({ id: id(n), full_name }));
 const RIWAYAT = (grup) => [
   { id: id(301), audience: 'by_group', group_id: grup, title: JUDUL, body: ISI, link: LINK, important: false, status: 'sent', scheduled_at: null, sent_at: lalu(2), recipient_count: 9, created_at: lalu(2) },
@@ -87,7 +87,7 @@ module.exports = async function tiruan(page, awal = {}) {
         if (t === 'products' && /^name,\s*slug,\s*brand$/.test(c.get('select') || '')) { const k = (c.get('name') || '').replace(/^ilike\.%|%$/g, '').toLowerCase(); return jawab(r, [['Gamis Nayra', 'gamis-nayra', null], ['Rok Laila', 'rok-laila', 'Naura Daily'], ['Tunik Alnaira', 'tunik-alnaira', 'Naura Daily']].filter((x) => x[0].toLowerCase().includes(k)).map(([name, slug, brand]) => ({ name, slug, brand }))); }
         if (t === 'product_variants' && /^\/product\/gamis-nayra/.test(new URL(page.url()).pathname)) { const h = await r.fetch(); return r.fulfill({ response: h, body: (await h.text()).replace(/"price_normal":null/g, '"price_normal":189000') }); }
         if (t === 'customers' && c.has('auth_user_id') && /^eq\./.test(c.get('auth_user_id'))) { // Bu Rina = sesi mitra contoh (Ratna)
-          const h = await r.fetch(), b = await h.json(), ubah = (x) => x && ({ ...x, full_name: 'Rina Amelia', store_name: 'Rina Hijab', phone: '081200002605', customer_level: 'Agen', ...(D.grup ? { group_id: D.grup, reseller_groups: { id: D.grup, slot: 2, name: 'Agen', discount_persen: 0, is_active: true } } : {}) });
+          const h = await r.fetch(), b = await h.json(), ubah = (x) => x && ({ ...x, full_name: 'Rina Amelia', store_name: 'Rina Hijab', phone: '0812••••••••', customer_level: 'Agen', ...(D.grup ? { group_id: D.grup, reseller_groups: { id: D.grup, slot: 2, name: 'Agen', discount_persen: 0, is_active: true } } : {}) });
           return r.fulfill({ response: h, json: Array.isArray(b) ? b.map(ubah) : ubah(b) });
         }
         if (t === 'customers' && /\/admin\/broadcast/.test(page.url())) {
