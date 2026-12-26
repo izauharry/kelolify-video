@@ -18,6 +18,7 @@ import { EPISODE } from "./video/tutorial/daftar";
 import { durasiEpisode } from "./video/tutorial/episode";
 import { EpisodeTutorial, metadataEpisode } from "./video/tutorial/EpisodeTutorial";
 import { SampulTutorial } from "./video/tutorial/Sampul";
+import { SampulSerial } from "./video/tutorial/SampulSerial";
 
 /**
  * Daftar semua video. Satu `<Composition>` per video; id = nama komponennya
@@ -181,5 +182,7 @@ export const RemotionRoot: React.FC = () => (
           ]
         : []),
     ])}
+    {/* Satu sampul untuk seluruh serial tutorial pembeli. */}
+    <Still id="SampulSerial" component={SampulSerial} width={LEBAR} height={TINGGI} />
   </>
 );
