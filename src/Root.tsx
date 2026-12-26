@@ -3,6 +3,12 @@ import { FPS, FPS_TUTORIAL, LEBAR, TINGGI, UKURAN_VIDEO } from "./brand";
 import { DURASI_OUTRO, OutroMandiri } from "./komponen";
 import { CekTransfer, DURASI_CEK_TRANSFER } from "./video/CekTransfer";
 import { DURASI_REKAP_PO, RekapPoDariChat } from "./video/RekapPoDariChat";
+import { BarangReadyLupaDitagih, DURASI_BARANG_READY } from "./video/BarangReadyLupaDitagih";
+import { DURASI_RESELLER_FOTO, ResellerMintaFoto } from "./video/ResellerMintaFoto";
+import { DURASI_OMZET, OmzetBesarUntungnyaBerapa } from "./video/OmzetBesarUntungnyaBerapa";
+import { DURASI_TIGA_TEMPAT, TigaTempatSatuStok } from "./video/TigaTempatSatuStok";
+import { DURASI_SATU_BARANG, SatuBarangTerjualDuaKali } from "./video/SatuBarangTerjualDuaKali";
+import { DURASI_SIAPA_BELUM_BAYAR, SiapaYangBelumBayar } from "./video/SiapaYangBelumBayar";
 import { DURASI_SALAH_KIRIM, SalahKirimWarna } from "./video/SalahKirimWarna";
 import { BarangDatangPunyaSiapa, DURASI_BARANG_DATANG } from "./video/BarangDatangPunyaSiapa";
 import { BarangkuSampaiMana, DURASI_BARANGKU } from "./video/BarangkuSampaiMana";
@@ -57,6 +63,54 @@ export const RemotionRoot: React.FC = () => (
       id="CekMutasiSatuSatu"
       component={CekMutasiSatuSatu}
       durationInFrames={DURASI_CEK_MUTASI}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="BarangReadyLupaDitagih"
+      component={BarangReadyLupaDitagih}
+      durationInFrames={DURASI_BARANG_READY}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="OmzetBesarUntungnyaBerapa"
+      component={OmzetBesarUntungnyaBerapa}
+      durationInFrames={DURASI_OMZET}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="TigaTempatSatuStok"
+      component={TigaTempatSatuStok}
+      durationInFrames={DURASI_TIGA_TEMPAT}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="SatuBarangTerjualDuaKali"
+      component={SatuBarangTerjualDuaKali}
+      durationInFrames={DURASI_SATU_BARANG}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="SiapaYangBelumBayar"
+      component={SiapaYangBelumBayar}
+      durationInFrames={DURASI_SIAPA_BELUM_BAYAR}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="ResellerMintaFoto"
+      component={ResellerMintaFoto}
+      durationInFrames={DURASI_RESELLER_FOTO}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}
