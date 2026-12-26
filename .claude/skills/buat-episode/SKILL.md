@@ -208,7 +208,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    dengan HP sungguhan disebut di laporan.
 5r. **Sebutan umum = "mitra", bukan "reseller"** (pemilik 23 Des 2026, ep9): nama level (Reseller, Agen, …) tergantung kebijakan tiap
    toko. Narasi, judul, ringkasan, dan caption memakai "mitra"; level di layar disebut "yang ini"/"levelnya". cek-sop GAGAL
-   pada "reseller" mulai episode 09.
+   pada "reseller" mulai episode 09. `cek-naskah.mjs` tidak menangkapnya: cari "reseller" dan "ternyata" di naskah sebelum suara dibuat
+   (A33, 26 Des 2026: baru ketahuan sesudah suara jadi, tiga kata terpaksa dipotong dari mp3).
 5s. **Syarat yang berbeda tiap toko tidak dijanjikan di video** (pemilik 23 Des 2026, ep9): satu video umum mengajarkan langkahnya;
    angka/syarat disebut sebagai contoh ("Contohnya di toko ini, …") dan jalur lain disinggung singkat. Syarat tiap toko ditulis di
    teks WA pengantar yang diisi toko (simpan di naskah .md). cek-sop GAGAL pada "nggak perlu nunggu admin" mulai episode 09.
@@ -434,9 +435,17 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   sertifikat dibuat sendiri, jangan di-commit), jadi tidak perlu giliran antarutas dan tidak kena cek robot. `NO_PROXY` untuk contoh.kelolify.com **wajib**
   (`--proxy-bypass-list` tidak berlaku bila proxy datang dari env), dan perekam berhenti sendiri bila jawabannya tidak bertanda `x-salinan`. Tulisan tetap dicegat tiruan.
   Pesan hijau yang hilang sesudah beberapa detik ditahan dulu (s07), dan status yang tingginya berbeda diberi ruang di bawah supaya kartunya tidak melompat (s12).
-- **Episode patokan per peran** (pemilik 25 Des 2026, A30 supplier, A31 pembeli, A32 gudang): isinya di halaman mana melihat apa, lalu tindakannya apa, bukan mengulang
-  semua tombol halaman itu. Serah terima antarperan ditulis sama di semua naskahnya: admin pembeli menandai Siap Kirim, admin gudang mengambil lewat Rekap Produk sekali jalan sampai
-  Tandai Sedang Dikirim, resi dan Kabari kembali ke admin pembeli. Peran gudang opsional, jadi sebut juga caranya kalau dirangkap. Patokan gudang memuat Scan Packing, disebut opsional tetapi berguna supaya tidak salah isi paket. Dicek dengan membaca naskah.
+- **Episode per peran = patokan kerja** (pemilik 25 Des 2026, A31): isinya bukan keliling menu, tetapi "lihat di bagian mana, lalu kerjakan apa", diurutkan
+  menurut kerja sehari, dan ditutup ringkasan urutannya. Serah terima antarperan wajib disebut: admin pembeli menandai Siap Kirim, admin gudang mengambil barang
+  lewat Rekap Produk sekali jalan. Sebut juga bahwa peran gudang opsional dan bisa dirangkap. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+  Serah terimanya ditulis sama di A30, A31, dan A32: gudang memegang paket sampai Tandai Sedang Dikirim, lalu resi dan Kabari kembali ke admin pembeli.
+  Patokan gudang memuat Scan Packing, disebut opsional tetapi berguna supaya tidak salah isi paket (A32).
+- **Ritme harian toko** (pemilik 25 Des 2026, A31): pagi sibuk balas chat, siang menyiapkan pesanan, sore kurir datang. Resi biasanya keluar H+1, jadi diisi
+  dan dikabari besok paginya, bukan sore itu juga. Berlaku untuk semua naskah yang menyebut jam kerja atau resi. Dicek dengan membaca naskah.
+- **Barang datang dibagi lewat label** (pemilik 25 Des 2026, A30/A31): label barcode memuat nama pelanggan dan nama adminnya. Barang disortir per nama admin, lalu
+  admin pembeli membaginya per nama pelanggan. Jangan menulis cara absen "produk ini siapa yang pesan". Dicek dengan membaca naskah.
+- **Pelajaran A32** (26 Des 2026): kotak sorot di bagian bawah layar kamera membuat label QR di atasnya tertutup bar judul langkah. Beri `"fokusY"` di `<kode>-geser.json`
+  supaya label dan pesannya terlihat bersamaan. Beberapa nama yang disebut cepat berurutan ("Vera, Desi, dan Rosa") disorot dari satu posisi gulir, bukan digulir untuk tiap nama.
 - **Pelajaran A29** (25 Des 2026): daftar pilihan (Sumber Dana) atau pemilih foto yang dibuka dari lembar bawah dibaca `susun-reel.py` sebagai "lembar turun",
   sehingga layarnya berkedip gelap ±0,2 dtk. Beri `"gerak": "lebur"` di `<kode>-geser.json` untuk klik itu. `cek-hasil.py` tidak menandainya: lihat baris "lembar turun"
   di keluaran `susun-reel.py --cek`, tiap barisnya harus benar-benar menutup lembar.
