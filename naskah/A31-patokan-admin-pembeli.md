@@ -37,3 +37,8 @@ Aktif, dana masuk, gagal sinkron.
 
 ## Teks WA pengantar
 Halo Kak, ini video patokan kerja harian untuk admin yang melayani pembeli: mulai dari Pusat Tindakan, cek pembayaran, menagih, sampai menyerahkan paket ke gudang dan mengabari resi.
+
+## Penyamaran data pribadi (26 Des 2026)
+YouTube menghapus A12 karena data contohnya dianggap data pribadi, jadi nomor HP, email, alamat, resi, dan rekening di layar A31 diganti titik (SOP 5ah). Suara, waktu, dan
+kotak sorot tidak berubah. Diulang dari potret rekaman asli dengan `samarkan-data.py --rahasia 1234567890,40132,40512,44151` dan dua kotak `--tambah` di layar resi
+tersimpan (`13/017.png`, `16/p-13-017.png`: 183,1997 sampai 433,2029), lalu `susun-reel.py`; berkas `.json` rekaman tetap yang lama.
