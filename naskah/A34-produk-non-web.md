@@ -40,3 +40,6 @@ Kasir, pesanan tamu, SKU bersama di Excel, Hadiah, pengiriman sampai resi (A16).
 
 ## Teks WA pengantar
 Halo Kak, ini video cara memasukkan pesanan lama dari Excel atau buku catatan ke Kelolify, tanpa upload produknya dulu. Ada juga konsekuensinya, jadi Kakak tahu kapan sebaiknya produk tetap di-upload.
+
+## Versi tersamar (26 Des 2026)
+Nomor WhatsApp Rahma, email admin, dan nomor rekening di 144 potret layar diganti titik (SOP 5ah). Waktu, kotak sorot, dan suara tidak berubah.
