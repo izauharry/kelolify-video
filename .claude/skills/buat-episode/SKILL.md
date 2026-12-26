@@ -108,7 +108,7 @@ jangan render ulang video. Musik latar tutorial rata dan kecil (`VOLUME_MUSIK_TU
 ## 7b. Daftar cek wajib sebelum mengirim (pelajaran revisi episode 1, 17–18 Des 2026)
 Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya format.
 1. **Data akun demo**: nama profil di Akun Saya benar ("Rima"), tidak ada salah ketik. Login: nomor
-   WhatsApp TIDAK diburamkan (kolom password tetap titik-titik).
+   WhatsApp dan password wajib disamarkan dengan titik (butir 5ah; mengganti aturan 18 Des 2026 "tidak diburamkan").
    Kecuali episode yang menunjukkan pendaftaran akun baru (ep9): pakai nama fiktif lain (Nina Kartika, Dewi Anggraini).
 2. **Kamera**: zoom sekali lalu bergeser antar tombol; zoom out hanya bila jeda > 7 dtk (bukan di sambungan, 5j). Kamera
    tidak mengarah ke elemen yang tidak dibahas (ketukan pendukung pakai `ketuk(..., { diam: true })`).
@@ -269,6 +269,16 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   dan angka contoh di pembuka: harus sama dengan yang diisi di langkah-langkahnya.
    Judul pembuka juga dilihat di potret detik 2: tiap baris di `judul` paling lebar 900 px (±15 huruf), supaya tidak lewat zona aman kanan (A13: "promo dan diskon"
    lewat 38 px dan baru ketahuan sesudah render penuh).
+5ah. **Data pribadi tidak boleh terbaca, walaupun fiktif** (26 Des 2026: YouTube menghapus A12 karena chat contoh berisi nomor WA + password, TikTok menghapus
+   episode 13 pembeli karena informasi pribadi; pemilik setuju disamarkan). Berlaku untuk semua serial, juga Reels:
+   nomor HP `0899•••••••` (empat angka awal saja), password semua titik (termasuk password bawaan 123456789), email `s••••••`, jalan `Jl. ••••••••`,
+   kode pos dan kecamatan di alamat tersimpan jadi titik, resi `JX••••••••`, rekening semua titik. Nama orang, kota, dan daftar pilihan wilayah boleh tampil.
+   Titik memakai warna tulisan aslinya, bukan kotak blur. Berlaku juga saat angka sedang diketik, di chat tiruan, label kirim, dan halaman yang digelapkan di belakang
+   lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py`, lalu susun ulang dengan `susun-reel.py`.
+   Rekaman jadi yang bahan mentahnya tidak disusun ulang (ep13): `python3 scripts/rekam/samarkan-rekaman.py <masuk.mp4> <keluar.mp4>`; waktu dan suara tetap.
+   Video hasil render diperiksa lagi: `python3 scripts/cek-data-pribadi.py <video.mp4>` harus BERSIH.
+   Narasi, subtitle, ringkasan, dan caption tidak menyebut nomor atau alamat lengkap, dan caption tidak menyuruh "kirim password" (tulis "kirim data login").
+   Diperiksa cek-sop 4r (OCR tiap layar); rekamannya tetap dilihat sendiri, karena OCR bisa melewatkan tulisan separuh.
 5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
   potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
