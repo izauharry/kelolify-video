@@ -274,7 +274,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    nomor HP `0899•••••••` (empat angka awal saja), password semua titik (termasuk password bawaan 123456789), email `s••••••`, jalan `Jl. ••••••••`,
    kode pos dan kecamatan di alamat tersimpan jadi titik, resi `JX••••••••`, rekening semua titik. Nama orang, kota, dan daftar pilihan wilayah boleh tampil.
    Titik memakai warna tulisan aslinya, bukan kotak blur. Berlaku juga saat angka sedang diketik, di chat tiruan, label kirim, dan halaman yang digelapkan di belakang
-   lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py`, lalu susun ulang dengan `susun-reel.py`.
+   lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py` (rekening tidak dicari sendiri: sebut nomornya di `--rahasia`, A34), lalu susun ulang dengan `susun-reel.py`.
    Rekaman jadi yang bahan mentahnya tidak disusun ulang (ep13): `python3 scripts/rekam/samarkan-rekaman.py <masuk.mp4> <keluar.mp4>`; waktu dan suara tetap.
    Video hasil render diperiksa lagi: `python3 scripts/cek-data-pribadi.py <video.mp4>` harus BERSIH.
    Narasi, subtitle, ringkasan, dan caption tidak menyebut nomor atau alamat lengkap, dan caption tidak menyuruh "kirim password" (tulis "kirim data login").
