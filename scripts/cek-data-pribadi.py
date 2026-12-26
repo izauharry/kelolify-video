@@ -10,7 +10,7 @@ import cv2, numpy as np
 POLA = [('nomor HP', re.compile(r'(?<!\d)(?:\+?62[ -]?8|0 ?8)\d(?:[ -]?\d){3,}')),
         ('alamat', re.compile(r'\bJ[lI1]\. ?[A-Z][a-z]{2,}|\bNo\. ?\d+, ?RT|\bRT ?[0O]?\d+ ?[/,]? ?RW|\bRW ?[0O]?\d{1,2}\b')),
         ('kode pos', re.compile(r'(?:Barat|Tengah|Timur|Banten|Jakarta|Bali|Yogyakarta)\.? ?,? ?\d{5}\b')),
-        ('resi', re.compile(r'\b(?:J[XPZOT]|TK|SPX|TLJ|CM)[A-Z]{0,2}\d{5,}')),
+        ('resi', re.compile(r'\b(?:J[XPZOTN]|TK|SPX|TLJ|CM|SICEPAT|IDE|TG|NLID)[A-Z]{0,2}\d{5,}')),
         ('rekening', re.compile(r'(?<![\d.])\d{10,16}(?![\d.])')),
         ('email', re.compile(r'[\w.]{3,}@\w{2,}\.\w{2,}'))]
 
@@ -46,8 +46,9 @@ if __name__ == '__main__':
             for b in baris:
                 for jenis, r in POLA:
                     m = r.search(b)
-                    # Titik penyamaran kerap terbaca sebagai deretan 0/o: bukan temuan.
-                    if m and not re.search(r'[0oO]{4,}|08990 ', m[0]): temuan.setdefault((jenis, b[:70]), []).append(t)
+                    # Titik penyamaran kerap terbaca sebagai deretan 0/o: hanya "08xx lalu nol semua" atau nol seluruhnya yang dianggap titik,
+                    # supaya nomor asli yang memuat 0000 (081200002601) tetap ketahuan (A26).
+                    if m and not re.fullmatch(r'\D*0 ?8 ?\d ?\d[0oO ]*|[0oO ]+', m[0]): temuan.setdefault((jenis, b[:70]), []).append(t)
     for (jenis, b), w in sorted(temuan.items(), key=lambda q: q[1][0]):
         print(f'{jenis:9} {int(w[0] // 60)}:{w[0] % 60:04.1f} sampai {int(w[-1] // 60)}:{w[-1] % 60:04.1f} ({len(w)}x)  {b}')
     print(f'{n} layar diperiksa, ' + (f'{len(temuan)} baris masih memuat data pribadi' if temuan else 'BERSIH'))
