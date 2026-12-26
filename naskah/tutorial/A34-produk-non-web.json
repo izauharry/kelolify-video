@@ -1,0 +1,783 @@
+{
+  "id": "A34-produk-non-web",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko yang baru pindah ke Kelolify (sapaan Anda). Waktu masih perkiraan, mengikuti suara jadi.",
+  "label": "Tutorial admin · Episode 34",
+  "judul": "Pesanan lama? Produk Non Web",
+  "sorotJudul": "Produk Non Web",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A34-produk-non-web",
+  "potong": {
+    "mulai": 0,
+    "selesai": 388.28
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Pesanan lama di catatan",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Buka Keep pelanggan",
+      "mulai": 31.98
+    },
+    {
+      "nomor": 3,
+      "judul": "Barang sudah ada: Ready",
+      "mulai": 50.44
+    },
+    {
+      "nomor": 4,
+      "judul": "Pengaturan Diskon",
+      "mulai": 86.3
+    },
+    {
+      "nomor": 5,
+      "judul": "Belum datang: Belum Ready",
+      "mulai": 125.13
+    },
+    {
+      "nomor": 6,
+      "judul": "DP yang sudah dibayar",
+      "mulai": 148.71
+    },
+    {
+      "nomor": 7,
+      "judul": "Harga menyusul",
+      "mulai": 176.99
+    },
+    {
+      "nomor": 8,
+      "judul": "Barang datang",
+      "mulai": 202.24
+    },
+    {
+      "nomor": 9,
+      "judul": "Buat tagihannya",
+      "mulai": 216.76
+    },
+    {
+      "nomor": 10,
+      "judul": "Sudah di Excel? Import",
+      "mulai": 246.06
+    },
+    {
+      "nomor": 11,
+      "judul": "Tidak tampil di website",
+      "mulai": 286.431
+    },
+    {
+      "nomor": 12,
+      "judul": "Diurus satu per satu",
+      "mulai": 311.361
+    },
+    {
+      "nomor": 13,
+      "judul": "Berat dan sisa barang",
+      "mulai": 331.931
+    },
+    {
+      "nomor": 14,
+      "judul": "Non Web atau upload?",
+      "mulai": 360.741
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 3.95,
+      "teks": "Halo! Toko Anda baru pindah ke website Kelolify?",
+      "narasiDari": "[cheerfully] Halo! Toko Anda baru pindah ke website Kelolifai? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/001.mp3"
+    },
+    {
+      "mulai": 4.25,
+      "selesai": 8.31,
+      "teks": "Biasanya pesanan lama masih tercatat di Excel atau di buku.",
+      "narasiDari": "[cheerfully] Biasanya pesanan lama masih tercatat di Excel atau di buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/002.mp3"
+    },
+    {
+      "mulai": 8.61,
+      "selesai": 12.01,
+      "teks": "Ada yang barangnya sudah siap, ada yang masih ditunggu.",
+      "narasiDari": "[friendly] Ada yang barangnya sudah siap, ada yang masih ditunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/003.mp3"
+    },
+    {
+      "mulai": 12.31,
+      "selesai": 16.44,
+      "teks": "Produknya belum di-upload, padahal tagihannya harus tetap jalan.",
+      "narasiDari": "[friendly] Produknya belum di-upload, padahal tagihannya harus tetap jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/004.mp3"
+    },
+    {
+      "mulai": 16.74,
+      "selesai": 19.51,
+      "teks": "Untuk pesanan seperti itu, pakai Produk Non Web.",
+      "sorot": "Produk Non Web",
+      "narasiDari": "[friendly] Untuk pesanan seperti itu, pakai Produk Non Web. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/005.mp3"
+    },
+    {
+      "mulai": 19.81,
+      "selesai": 23.85,
+      "teks": "Pesanannya langsung masuk ke Keep pelanggan, tanpa upload produk dulu.",
+      "narasiDari": "[warmly] Pesanannya langsung masuk ke kip pelanggan, tanpa upload produk dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/006.mp3"
+    },
+    {
+      "mulai": 24.15,
+      "selesai": 27.8,
+      "teks": "Cocok juga untuk barang simpel yang cuma dipesan satu orang.",
+      "narasiDari": "[friendly] Cocok juga untuk barang simpel yang cuma dipesan satu orang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/007.mp3"
+    },
+    {
+      "mulai": 28.1,
+      "selesai": 31.88,
+      "teks": "Tapi ada konsekuensinya, jadi tonton sampai selesai, ya.",
+      "narasiDari": "[friendly] Tapi ada konsekuensinya, jadi tonton sampai selesai, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/008.mp3"
+    },
+    {
+      "mulai": 32.33,
+      "selesai": 36.5,
+      "teks": "Contohnya Rahma, pelanggan lama dengan diskon level 10 persen.",
+      "narasiDari": "[cheerfully] Contohnya Rahma, pelanggan lama dengan diskon level sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/009.mp3"
+    },
+    {
+      "mulai": 36.8,
+      "selesai": 41.47,
+      "teks": "Pastikan Rahma sudah punya akun. Cara menambahnya ada di episode 12.",
+      "narasiDari": "[friendly] Pastikan Rahma sudah punya akun. Cara menambahnya ada di episode dua belas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/010.mp3"
+    },
+    {
+      "mulai": 41.77,
+      "selesai": 45.16,
+      "teks": "Klik menu Keep & Kirim, lalu cari nama Rahma.",
+      "sorot": "Keep & Kirim",
+      "narasiDari": "[friendly] Klik menu kip dan Kirim, lalu cari nama Rahma. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/011.mp3"
+    },
+    {
+      "mulai": 45.46,
+      "selesai": 47.82,
+      "teks": "Keep-nya masih kosong. Klik kartunya.",
+      "narasiDari": "[friendly] Kip-nya masih kosong. Klik kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/012.mp3"
+    },
+    {
+      "mulai": 48.12,
+      "selesai": 50.34,
+      "teks": "Lalu klik Tambah Produk Non Web.",
+      "sorot": "Tambah Produk Non Web",
+      "narasiDari": "[friendly] Lalu klik Tambah Produk Non Web. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/013.mp3"
+    },
+    {
+      "mulai": 50.79,
+      "selesai": 54.79,
+      "teks": "Pesanan pertama Rahma, 3 gamis, dan barangnya sudah ada.",
+      "narasiDari": "[cheerfully] Pesanan pertama Rahma, tiga gamis, dan barangnya sudah ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/014.mp3"
+    },
+    {
+      "mulai": 55.09,
+      "selesai": 59.05,
+      "teks": "Isi Nama Produk, misalnya Gamis Aleena Navy L.",
+      "sorot": "Nama Produk",
+      "narasiDari": "[warmly] Isi Nama Produk, misalnya Gamis Aleena Navy L. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/015.mp3"
+    },
+    {
+      "mulai": 59.35,
+      "selesai": 63.44,
+      "teks": "Warna dan ukuran ditulis di nama, karena tidak ada isian variasi.",
+      "narasiDari": "[friendly] Warna dan ukuran ditulis di nama, karena tidak ada isian variasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/016.mp3"
+    },
+    {
+      "mulai": 63.74,
+      "selesai": 68.63,
+      "teks": "Isi Harga Jual dengan harga normal, misalnya Rp250.000.",
+      "sorot": "Harga Jual",
+      "narasiDari": "[friendly] Isi Harga Jual dengan harga normal, misalnya dua ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/017.mp3"
+    },
+    {
+      "mulai": 68.93,
+      "selesai": 73.54,
+      "teks": "Diskon level Rahma dipotong otomatis, jadi jangan Anda potong sendiri.",
+      "narasiDari": "[friendly] Diskon level Rahma dipotong otomatis, jadi jangan Anda potong sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/018.mp3"
+    },
+    {
+      "mulai": 73.84,
+      "selesai": 78.5,
+      "teks": "HPP itu modal per pcs. Isi supaya labanya ikut terhitung.",
+      "sorot": "HPP",
+      "narasiDari": "[friendly] h.p.p. itu modal per pis. Isi supaya labanya ikut terhitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/019.mp3"
+    },
+    {
+      "mulai": 78.8,
+      "selesai": 83.68,
+      "teks": "Jumlahnya 3. SKU boleh dikosongkan, nanti dibuatkan otomatis.",
+      "narasiDari": "[friendly] Jumlahnya tiga. s.k.u. boleh dikosongkan, nanti dibuatkan otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/020.mp3"
+    },
+    {
+      "mulai": 83.98,
+      "selesai": 86.2,
+      "teks": "Di bagian Jenis, pilih Ready.",
+      "sorot": "Ready",
+      "narasiDari": "[friendly] Di bagian Jenis, pilih redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/021.mp3"
+    },
+    {
+      "mulai": 86.65,
+      "selesai": 90.27,
+      "teks": "Di Pengaturan Diskon, semua kolomnya boleh dikosongkan.",
+      "sorot": "Pengaturan Diskon",
+      "narasiDari": "[cheerfully] Di Pengaturan Diskon, semua kolomnya boleh dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/022.mp3"
+    },
+    {
+      "mulai": 90.57,
+      "selesai": 95.78,
+      "teks": "Rahma otomatis ikut diskon levelnya, jadi bayar Rp225.000.",
+      "narasiDari": "[friendly] Rahma otomatis ikut diskon levelnya, jadi bayar dua ratus dua puluh lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/023.mp3"
+    },
+    {
+      "mulai": 96.08,
+      "selesai": 100.12,
+      "teks": "Kalau dulu janjinya beda, isi diskon khususnya di sini.",
+      "narasiDari": "[warmly] Kalau dulu janjinya beda, isi diskon khususnya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/024.mp3"
+    },
+    {
+      "mulai": 100.42,
+      "selesai": 105.48,
+      "teks": "Pilih Persen, lalu isi 20. Harganya jadi Rp200.000.",
+      "sorot": "Persen",
+      "narasiDari": "[friendly] Pilih Persen, lalu isi dua puluh. Harganya jadi dua ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/025.mp3"
+    },
+    {
+      "mulai": 105.78,
+      "selesai": 111.94,
+      "teks": "Pilih Nominal, lalu isi Rp30.000. Harganya jadi Rp220.000.",
+      "sorot": "Nominal",
+      "narasiDari": "[friendly] Pilih Nominal, lalu isi tiga puluh ribu rupiah. Harganya jadi dua ratus dua puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/026.mp3"
+    },
+    {
+      "mulai": 112.24,
+      "selesai": 115.37,
+      "teks": "Hasilnya langsung terlihat di kotak Yang dibayar pembeli.",
+      "sorot": "Yang dibayar pembeli",
+      "narasiDari": "[friendly] Hasilnya langsung terlihat di kotak Yang dibayar pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/027.mp3"
+    },
+    {
+      "mulai": 115.67,
+      "selesai": 118.55,
+      "teks": "Untuk Rahma, diskonnya kita kosongkan lagi.",
+      "narasiDari": "[friendly] Untuk Rahma, diskonnya kita kosongkan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/028.mp3"
+    },
+    {
+      "mulai": 118.85,
+      "selesai": 125.03,
+      "teks": "Klik Tambah ke Keep. Gamisnya masuk Sudah Ready, totalnya Rp675.000.",
+      "sorot": "Tambah ke Keep",
+      "narasiDari": "[friendly] Klik Tambah ke kip. Gamisnya masuk Sudah redi, totalnya enam ratus tujuh puluh lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/029.mp3"
+    },
+    {
+      "mulai": 125.48,
+      "selesai": 129.5,
+      "teks": "Pesanan kedua, 2 abaya, barangnya masih di supplier.",
+      "narasiDari": "[cheerfully] Pesanan kedua, dua abaya, barangnya masih di supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/030.mp3"
+    },
+    {
+      "mulai": 129.8,
+      "selesai": 133.59,
+      "teks": "Klik Tambah Produk Non Web lagi, lalu isi seperti tadi.",
+      "sorot": "Tambah Produk Non Web",
+      "narasiDari": "[friendly] Klik Tambah Produk Non Web lagi, lalu isi seperti tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/031.mp3"
+    },
+    {
+      "mulai": 133.89,
+      "selesai": 139.37,
+      "teks": "Namanya Abaya Alma Hitam M, harganya Rp200.000, jumlahnya 2.",
+      "narasiDari": "[friendly] Namanya Abaya Alma Hitam M, harganya dua ratus ribu rupiah, jumlahnya dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/032.mp3"
+    },
+    {
+      "mulai": 139.67,
+      "selesai": 143.39,
+      "teks": "Bedanya di Jenis. Kali ini pilih Belum Ready.",
+      "sorot": "Belum Ready",
+      "narasiDari": "[warmly] Bedanya di Jenis. Kali ini pilih Belum redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/033.mp3"
+    },
+    {
+      "mulai": 143.69,
+      "selesai": 148.61,
+      "teks": "Setelah disimpan, abayanya masuk Belum Ready dengan label Menunggu Barang.",
+      "sorot": "Menunggu Barang",
+      "narasiDari": "[friendly] Setelah disimpan, abayanya masuk Belum redi dengan label Menunggu Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/034.mp3"
+    },
+    {
+      "mulai": 149.06,
+      "selesai": 152.48,
+      "teks": "Rahma dulu sudah transfer DP Rp100.000.",
+      "narasiDari": "[cheerfully] Rahma dulu sudah transfer d.p. seratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/035.mp3"
+    },
+    {
+      "mulai": 152.78,
+      "selesai": 155.86,
+      "teks": "Klik Tetapkan DP, lalu isi nominalnya.",
+      "sorot": "Tetapkan DP",
+      "narasiDari": "[friendly] Klik Tetapkan dé-pé, lalu isi nominalnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/036.mp3"
+    },
+    {
+      "mulai": 156.16,
+      "selesai": 158.92,
+      "teks": "Di Diterima ke, pilih rekening atau tunai.",
+      "sorot": "Diterima ke",
+      "narasiDari": "[friendly] Di Diterima ke, pilih rekening atau tunai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/037.mp3"
+    },
+    {
+      "mulai": 159.22,
+      "selesai": 163.42,
+      "teks": "Klik Simpan DP (Lunas). DP-nya langsung tercatat lunas.",
+      "sorot": "Simpan DP (Lunas)",
+      "narasiDari": "[friendly] Klik Simpan dé-pé Lunas. Dé-pé-nya langsung tercatat lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/038.mp3"
+    },
+    {
+      "mulai": 163.72,
+      "selesai": 167.93,
+      "teks": "Jadi, pakai tombol ini hanya kalau uangnya sudah Anda terima.",
+      "narasiDari": "[friendly] Jadi, pakai tombol ini hanya kalau uangnya sudah Anda terima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/039.mp3"
+    },
+    {
+      "mulai": 168.23,
+      "selesai": 171.81,
+      "teks": "Nominalnya juga menambah Saldo Bank di hari Anda mencatatnya.",
+      "narasiDari": "[friendly] Nominalnya juga menambah Saldo Bank di hari Anda mencatatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/040.mp3"
+    },
+    {
+      "mulai": 172.11,
+      "selesai": 176.89,
+      "teks": "Kalau DP itu sudah termasuk saldo awal, cocokkan supaya tidak dobel.",
+      "narasiDari": "[friendly] Kalau d.p. itu sudah termasuk saldo awal, cocokkan supaya tidak dobel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/041.mp3"
+    },
+    {
+      "mulai": 177.34,
+      "selesai": 182.16,
+      "teks": "Pesanan ketiga, 4 koko, belum datang dan harganya belum pasti.",
+      "narasiDari": "[cheerfully] Pesanan ketiga, empat koko, belum datang dan harganya belum pasti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/042.mp3"
+    },
+    {
+      "mulai": 182.46,
+      "selesai": 187.15,
+      "teks": "Kosongkan saja Harga Jual dan HPP. Jenisnya Belum Ready.",
+      "sorot": "Belum Ready",
+      "narasiDari": "[friendly] Kosongkan saja Harga Jual dan h.p.p. Jenisnya Belum redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/043.mp3"
+    },
+    {
+      "mulai": 187.45,
+      "selesai": 190.62,
+      "teks": "Di Keep, tulisannya jadi Harga menyusul.",
+      "sorot": "Harga menyusul",
+      "narasiDari": "[friendly] Di kip, tulisannya jadi Harga menyusul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/044.mp3"
+    },
+    {
+      "mulai": 190.92,
+      "selesai": 193.7,
+      "teks": "Setelah harganya pasti, klik Atur Harga.",
+      "sorot": "Atur Harga",
+      "narasiDari": "[friendly] Setelah harganya pasti, klik Atur Harga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/045.mp3"
+    },
+    {
+      "mulai": 194.0,
+      "selesai": 197.83,
+      "teks": "Isi Rp150.000, lalu klik Simpan Harga.",
+      "sorot": "Simpan Harga",
+      "narasiDari": "[friendly] Isi seratus lima puluh ribu rupiah, lalu klik Simpan Harga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/046.mp3"
+    },
+    {
+      "mulai": 198.13,
+      "selesai": 202.14,
+      "teks": "Harga untuk Rahma jadi Rp135.000 per pcs.",
+      "narasiDari": "[friendly] Harga untuk Rahma jadi seratus tiga puluh lima ribu rupiah per pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/047.mp3"
+    },
+    {
+      "mulai": 202.59,
+      "selesai": 205.32,
+      "teks": "Abayanya sudah datang? Klik Tandai Ready.",
+      "sorot": "Tandai Ready",
+      "narasiDari": "[cheerfully] Abayanya sudah datang? Klik Tandai redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/048.mp3"
+    },
+    {
+      "mulai": 205.62,
+      "selesai": 207.76,
+      "teks": "Di kotak yang muncul, klik OK.",
+      "narasiDari": "[friendly] Di kotak yang muncul, klik oke. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/049.mp3"
+    },
+    {
+      "mulai": 208.06,
+      "selesai": 211.96,
+      "teks": "Abayanya pindah ke Sudah Ready, dan Rahma dapat notifikasi.",
+      "narasiDari": "[friendly] Abayanya pindah ke Sudah redi, dan Rahma dapat notifikasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/050.mp3"
+    },
+    {
+      "mulai": 212.26,
+      "selesai": 216.66,
+      "teks": "Salah klik? Pakai Tandai Belum Ready, selama tagihannya belum dibuat.",
+      "sorot": "Tandai Belum Ready",
+      "narasiDari": "[warmly] Salah klik? Pakai Tandai Belum redi, selama tagihannya belum dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/051.mp3"
+    },
+    {
+      "mulai": 217.11,
+      "selesai": 221.43,
+      "teks": "Sekarang kita tagih. Buka Sudah Ready, lalu centang Semua.",
+      "sorot": "Sudah Ready",
+      "narasiDari": "[cheerfully] Sekarang kita tagih. Buka Sudah redi, lalu centang Semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/052.mp3"
+    },
+    {
+      "mulai": 221.73,
+      "selesai": 223.39,
+      "teks": "Klik Buat Tagihan Saja.",
+      "sorot": "Buat Tagihan Saja",
+      "narasiDari": "[friendly] Klik Buat Tagihan Saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/053.mp3"
+    },
+    {
+      "mulai": 223.69,
+      "selesai": 232.12,
+      "teks": "Gamis Rp675.000 ditambah abaya Rp360.000, totalnya Rp1.035.000.",
+      "narasiDari": "[friendly] Gamis enam ratus tujuh puluh lima ribu rupiah ditambah abaya tiga ratus enam puluh ribu rupiah, totalnya satu juta tiga puluh lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/054.mp3"
+    },
+    {
+      "mulai": 232.42,
+      "selesai": 236.21,
+      "teks": "Klik Lanjut. DP Rp100.000 dipotong otomatis.",
+      "sorot": "Lanjut",
+      "narasiDari": "[friendly] Klik Lanjut. Dé-pé seratus ribu rupiah dipotong otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/055.mp3"
+    },
+    {
+      "mulai": 236.51,
+      "selesai": 241.98,
+      "teks": "Jadi yang ditagih Rp935.000. Klik Terbitkan Tagihan.",
+      "sorot": "Terbitkan Tagihan",
+      "narasiDari": "[friendly] Jadi yang ditagih sembilan ratus tiga puluh lima ribu rupiah. Klik Terbitkan Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/056.mp3"
+    },
+    {
+      "mulai": 242.28,
+      "selesai": 245.96,
+      "teks": "Rahma bisa melihat pesanan dan tagihannya dari akunnya sendiri.",
+      "narasiDari": "[friendly] Rahma bisa melihat pesanan dan tagihannya dari akunnya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/057.mp3"
+    },
+    {
+      "mulai": 246.41,
+      "selesai": 250.18,
+      "teks": "Catatannya di buku dan cuma beberapa? Isi lewat form tadi.",
+      "narasiDari": "[cheerfully] Catatannya di buku dan cuma beberapa? Isi lewat form tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/058.mp3"
+    },
+    {
+      "mulai": 250.48,
+      "selesai": 254.43,
+      "teks": "Sudah di Excel, atau pesanannya puluhan? Masukkan sekaligus.",
+      "narasiDari": "[friendly] Sudah di Excel, atau pesanannya puluhan? Masukkan sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/059.mp3"
+    },
+    {
+      "mulai": 254.73,
+      "selesai": 258.38,
+      "teks": "Klik menu Akun, lalu Import & Export Data.",
+      "sorot": "Import & Export Data",
+      "narasiDari": "[warmly] Klik menu Akun, lalu Impor dan Ekspor Data. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/060.mp3"
+    },
+    {
+      "mulai": 258.68,
+      "selesai": 261.63,
+      "teks": "Cari Produk Non Web → Keep, lalu klik Template.",
+      "sorot": "Produk Non Web → Keep",
+      "narasiDari": "[friendly] Cari Produk Non Web ke kip, lalu klik Template. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/061.mp3"
+    },
+    {
+      "mulai": 261.93,
+      "selesai": 267.17,
+      "teks": "Salin dari catatan Anda: nomor WhatsApp, nama produk, harga, dan jumlah.",
+      "narasiDari": "[friendly] Salin dari catatan Anda: nomor WhatsApp, nama produk, harga, dan jumlah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/062.mp3"
+    },
+    {
+      "mulai": 267.47,
+      "selesai": 269.561,
+      "teks": "Satu baris untuk satu produk.",
+      "narasiDari": "[friendly] Satu baris untuk satu produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/063.mp3"
+    },
+    {
+      "mulai": 269.861,
+      "selesai": 273.051,
+      "teks": "Nomor WhatsApp-nya harus sudah terdaftar sebagai pelanggan.",
+      "narasiDari": "[friendly] Nomor WhatsApp-nya harus sudah terdaftar sebagai pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/064.mp3"
+    },
+    {
+      "mulai": 273.351,
+      "selesai": 276.571,
+      "teks": "Kolom Jenis diisi Ready atau Belum Ready.",
+      "narasiDari": "[friendly] Kolom Jenis diisi redi atau Belum redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/065.mp3"
+    },
+    {
+      "mulai": 276.871,
+      "selesai": 281.631,
+      "teks": "Klik Pilih File Excel untuk Import. Isinya diperiksa dulu sebelum disimpan.",
+      "sorot": "Pilih File Excel untuk Import",
+      "narasiDari": "[friendly] Klik Pilih File Excel untuk Impor. Isinya diperiksa dulu sebelum disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/066.mp3"
+    },
+    {
+      "mulai": 281.931,
+      "selesai": 286.331,
+      "teks": "DP lamanya tetap dicatat dari Keep, lewat Tetapkan DP.",
+      "narasiDari": "[friendly] Dé-pé lamanya tetap dicatat dari kip, lewat Tetapkan dé-pé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/067.mp3"
+    },
+    {
+      "mulai": 286.781,
+      "selesai": 291.501,
+      "teks": "Sekarang konsekuensinya. Pertama, produknya tidak tampil di website.",
+      "narasiDari": "[cheerfully] Sekarang konsekuensinya. Pertama, produknya tidak tampil di website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/068.mp3"
+    },
+    {
+      "mulai": 291.801,
+      "selesai": 295.971,
+      "teks": "Pelanggan lain tidak bisa menemukannya, apalagi order sendiri.",
+      "narasiDari": "[warmly] Pelanggan lain tidak bisa menemukannya, apalagi order sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/069.mp3"
+    },
+    {
+      "mulai": 296.271,
+      "selesai": 300.331,
+      "teks": "Di menu Produk juga tidak ada, jadi tidak bisa ditambah foto.",
+      "narasiDari": "[friendly] Di menu Produk juga tidak ada, jadi tidak bisa ditambah foto. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/070.mp3"
+    },
+    {
+      "mulai": 300.631,
+      "selesai": 303.411,
+      "teks": "Merek dan pilihan variasinya juga tidak ada.",
+      "narasiDari": "[friendly] Merek dan pilihan variasinya juga tidak ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/071.mp3"
+    },
+    {
+      "mulai": 303.711,
+      "selesai": 306.741,
+      "teks": "Di laporan, penjualannya masuk ke Tanpa Merek.",
+      "sorot": "Tanpa Merek",
+      "narasiDari": "[friendly] Di laporan, penjualannya masuk ke Tanpa Merek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/072.mp3"
+    },
+    {
+      "mulai": 307.041,
+      "selesai": 311.261,
+      "teks": "Nama dan harganya masih bisa diganti, tapi dari Keep pelanggannya.",
+      "narasiDari": "[friendly] Nama dan harganya masih bisa diganti, tapi dari kip pelanggannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/073.mp3"
+    },
+    {
+      "mulai": 311.711,
+      "selesai": 315.371,
+      "teks": "Konsekuensi kedua, barangnya diurus satu per satu.",
+      "narasiDari": "[cheerfully] Konsekuensi kedua, barangnya diurus satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/074.mp3"
+    },
+    {
+      "mulai": 315.671,
+      "selesai": 319.481,
+      "teks": "Sepuluh orang menunggu abaya yang sama? Pesanannya ada di sepuluh Keep.",
+      "narasiDari": "[friendly] Sepuluh orang menunggu abaya yang sama? Pesanannya ada di sepuluh kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/075.mp3"
+    },
+    {
+      "mulai": 319.781,
+      "selesai": 323.861,
+      "teks": "Barangnya tidak muncul di menu PreOrder, jadi tidak ada rekapnya.",
+      "narasiDari": "[friendly] Barangnya tidak muncul di menu pri-order, jadi tidak ada rekapnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/076.mp3"
+    },
+    {
+      "mulai": 324.161,
+      "selesai": 327.871,
+      "teks": "Waktu barangnya datang, Anda klik Tandai Ready di tiap Keep.",
+      "narasiDari": "[friendly] Waktu barangnya datang, Anda klik Tandai redi di tiap kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/077.mp3"
+    },
+    {
+      "mulai": 328.171,
+      "selesai": 331.831,
+      "teks": "Kalau ada yang terlewat, pelanggannya tidak dapat notifikasi.",
+      "narasiDari": "[warmly] Kalau ada yang terlewat, pelanggannya tidak dapat notifikasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/078.mp3"
+    },
+    {
+      "mulai": 332.281,
+      "selesai": 335.441,
+      "teks": "Konsekuensi ketiga, berat barangnya kosong.",
+      "narasiDari": "[cheerfully] Konsekuensi ketiga, berat barangnya kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/079.mp3"
+    },
+    {
+      "mulai": 335.741,
+      "selesai": 339.961,
+      "teks": "Waktu mau kirim, timbang dulu, lalu isi Berat kiriman sendiri.",
+      "sorot": "Berat kiriman",
+      "narasiDari": "[friendly] Waktu mau kirim, timbang dulu, lalu isi Berat kiriman sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/080.mp3"
+    },
+    {
+      "mulai": 340.261,
+      "selesai": 344.381,
+      "teks": "Keempat, kalau pelanggan batal, sisa barangnya susah dijual.",
+      "narasiDari": "[friendly] Keempat, kalau pelanggan batal, sisa barangnya susah dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/081.mp3"
+    },
+    {
+      "mulai": 344.681,
+      "selesai": 348.471,
+      "teks": "Misalnya Rahma pesan 5 bros, lalu dibatalkan.",
+      "narasiDari": "[friendly] Misalnya Rahma pesan lima bros, lalu dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/082.mp3"
+    },
+    {
+      "mulai": 348.771,
+      "selesai": 352.471,
+      "teks": "Stok bros kembali 5, dan masih terlihat di halaman Stok.",
+      "narasiDari": "[friendly] Stok bros kembali lima, dan masih terlihat di halaman Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/083.mp3"
+    },
+    {
+      "mulai": 352.771,
+      "selesai": 356.791,
+      "teks": "Tapi waktu dicari untuk pesanan pelanggan lain, brosnya tidak ada.",
+      "narasiDari": "[friendly] Tapi waktu dicari untuk pesanan pelanggan lain, brosnya tidak ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/084.mp3"
+    },
+    {
+      "mulai": 357.091,
+      "selesai": 360.641,
+      "teks": "Kalau mau dijual lagi, upload dulu sebagai produk biasa.",
+      "narasiDari": "[friendly] Kalau mau dijual lagi, upload dulu sebagai produk biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/085.mp3"
+    },
+    {
+      "mulai": 361.091,
+      "selesai": 363.281,
+      "teks": "Jadi, kapan pakai yang mana?",
+      "narasiDari": "[cheerfully] Jadi, kapan pakai yang mana? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/086.mp3"
+    },
+    {
+      "mulai": 363.581,
+      "selesai": 367.431,
+      "teks": "Pakai Produk Non Web untuk pesanan lama yang tinggal diselesaikan.",
+      "narasiDari": "[warmly] Pakai Produk Non Web untuk pesanan lama yang tinggal diselesaikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/087.mp3"
+    },
+    {
+      "mulai": 367.731,
+      "selesai": 370.841,
+      "teks": "Boleh juga untuk barang simpel yang dipesan sekali saja.",
+      "narasiDari": "[friendly] Boleh juga untuk barang simpel yang dipesan sekali saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/088.mp3"
+    },
+    {
+      "mulai": 371.141,
+      "selesai": 375.591,
+      "teks": "Kalau mau dijual lagi atau pemesannya banyak, upload jadi produk biasa.",
+      "narasiDari": "[friendly] Kalau mau dijual lagi atau pemesannya banyak, upload jadi produk biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/089.mp3"
+    },
+    {
+      "mulai": 375.891,
+      "selesai": 379.281,
+      "teks": "Pesanan lamanya bisa dimasukkan lewat tombol Produk di Keep.",
+      "sorot": "Produk",
+      "narasiDari": "[friendly] Pesanan lamanya bisa dimasukkan lewat tombol Produk di kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/090.mp3"
+    },
+    {
+      "mulai": 379.581,
+      "selesai": 382.911,
+      "teks": "Cara upload produknya ada di episode 4 dan 5.",
+      "narasiDari": "[cheerfully] Cara upload produknya ada di episode empat dan lima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/091.mp3"
+    },
+    {
+      "mulai": 383.211,
+      "selesai": 387.481,
+      "teks": "Pesanan lama beres, pesanan baru lewat website. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Pesanan lama beres, pesanan baru lewat website. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A34-produk-non-web/092.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Pesanan lama masuk Keep tanpa upload produk",
+    "Pilih Ready atau Belum Ready",
+    "DP lama dicatat lewat Tetapkan DP",
+    "Tidak tampil di website dan menu Produk",
+    "Mau dijual lagi? Upload jadi produk biasa"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Masih punya pesanan lama di Excel atau di buku, tapi produknya belum di-upload? Catat lewat Produk Non Web. Tonton juga konsekuensinya sebelum dipakai.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
