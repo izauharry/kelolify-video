@@ -98,6 +98,9 @@ def cari(g, f):
         if jl is not None and jl + 1 < len(l) and l[jl + 1][0] != '...':
             r = l[jl + 1:]; H.append((r[0][1], min(w[2] for w in r), max(w[3] for w in r), max(w[4] for w in r))); continue
         for t, x0, y0, x1, y1 in l:
+            m = re.fullmatch(r'(JNE|J[XPTZO]|TK|SPX|TLJ|CM)[A-Z]{0,2}[\dO]{6,}', t)  # nomor resi, awalan ekspedisinya tetap (A26)
+            if m:
+                k = huruf(g, x0, y0, x1, y1); n = len(m[1]); H.append((k[n][0] if len(k) == len(t) else round(x0 + (x1 - x0) * n / len(t)), y0, x1, y1)); continue
             if t in RAHASIA: H.append((x0, y0, x1, y1)); continue
             if re.fullmatch(r'[\w.]+@[\w.]+', t):
                 k = huruf(g, x0, y0, x1, y1); H.append((k[1][0], y0, x1, y1)); continue
