@@ -435,6 +435,13 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   sertifikat dibuat sendiri, jangan di-commit), jadi tidak perlu giliran antarutas dan tidak kena cek robot. `NO_PROXY` untuk contoh.kelolify.com **wajib**
   (`--proxy-bypass-list` tidak berlaku bila proxy datang dari env), dan perekam berhenti sendiri bila jawabannya tidak bertanda `x-salinan`. Tulisan tetap dicegat tiruan.
   Pesan hijau yang hilang sesudah beberapa detik ditahan dulu (s07), dan status yang tingginya berbeda diberi ruang di bawah supaya kartunya tidak melompat (s12).
+- **Episode per peran = patokan kerja** (pemilik 25 Des 2026, A31): isinya bukan keliling menu, tetapi "lihat di bagian mana, lalu kerjakan apa", diurutkan
+  menurut kerja sehari, dan ditutup ringkasan urutannya. Serah terima antarperan wajib disebut: admin pembeli menandai Siap Kirim, admin gudang mengambil barang
+  lewat Rekap Produk sekali jalan. Sebut juga bahwa peran gudang opsional dan bisa dirangkap. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
+- **Ritme harian toko** (pemilik 25 Des 2026, A31): pagi sibuk balas chat, siang menyiapkan pesanan, sore kurir datang. Resi biasanya keluar H+1, jadi diisi
+  dan dikabari besok paginya, bukan sore itu juga. Berlaku untuk semua naskah yang menyebut jam kerja atau resi. Dicek dengan membaca naskah.
+- **Barang datang dibagi lewat label** (pemilik 25 Des 2026, A30/A31): label barcode memuat nama pelanggan dan nama adminnya. Barang disortir per nama admin, lalu
+  admin pembeli membaginya per nama pelanggan. Jangan menulis cara absen "produk ini siapa yang pesan". Dicek dengan membaca naskah.
 - **Pelajaran A29** (25 Des 2026): daftar pilihan (Sumber Dana) atau pemilih foto yang dibuka dari lembar bawah dibaca `susun-reel.py` sebagai "lembar turun",
   sehingga layarnya berkedip gelap ±0,2 dtk. Beri `"gerak": "lebur"` di `<kode>-geser.json` untuk klik itu. `cek-hasil.py` tidak menandainya: lihat baris "lembar turun"
   di keluaran `susun-reel.py --cek`, tiap barisnya harus benar-benar menutup lembar.
