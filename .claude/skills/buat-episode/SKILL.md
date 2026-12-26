@@ -208,7 +208,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    dengan HP sungguhan disebut di laporan.
 5r. **Sebutan umum = "mitra", bukan "reseller"** (pemilik 23 Des 2026, ep9): nama level (Reseller, Agen, …) tergantung kebijakan tiap
    toko. Narasi, judul, ringkasan, dan caption memakai "mitra"; level di layar disebut "yang ini"/"levelnya". cek-sop GAGAL
-   pada "reseller" mulai episode 09.
+   pada "reseller" mulai episode 09. `cek-naskah.mjs` tidak menangkapnya: cari "reseller" dan "ternyata" di naskah sebelum suara dibuat
+   (A33, 26 Des 2026: baru ketahuan sesudah suara jadi, tiga kata terpaksa dipotong dari mp3).
 5s. **Syarat yang berbeda tiap toko tidak dijanjikan di video** (pemilik 23 Des 2026, ep9): satu video umum mengajarkan langkahnya;
    angka/syarat disebut sebagai contoh ("Contohnya di toko ini, …") dan jalur lain disinggung singkat. Syarat tiap toko ditulis di
    teks WA pengantar yang diisi toko (simpan di naskah .md). cek-sop GAGAL pada "nggak perlu nunggu admin" mulai episode 09.
@@ -434,3 +435,6 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   sertifikat dibuat sendiri, jangan di-commit), jadi tidak perlu giliran antarutas dan tidak kena cek robot. `NO_PROXY` untuk contoh.kelolify.com **wajib**
   (`--proxy-bypass-list` tidak berlaku bila proxy datang dari env), dan perekam berhenti sendiri bila jawabannya tidak bertanda `x-salinan`. Tulisan tetap dicegat tiruan.
   Pesan hijau yang hilang sesudah beberapa detik ditahan dulu (s07), dan status yang tingginya berbeda diberi ruang di bawah supaya kartunya tidak melompat (s12).
+- **Pelajaran A29** (25 Des 2026): daftar pilihan (Sumber Dana) atau pemilih foto yang dibuka dari lembar bawah dibaca `susun-reel.py` sebagai "lembar turun",
+  sehingga layarnya berkedip gelap ±0,2 dtk. Beri `"gerak": "lebur"` di `<kode>-geser.json` untuk klik itu. `cek-hasil.py` tidak menandainya: lihat baris "lembar turun"
+  di keluaran `susun-reel.py --cek`, tiap barisnya harus benar-benar menutup lembar.

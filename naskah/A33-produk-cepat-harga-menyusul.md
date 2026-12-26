@@ -1,6 +1,6 @@
 # A33 · Buka PO dulu, harga menyusul (serial tutorial admin)
 
-- **Status:** naskah versi 1 DISETUJUI pemilik 25 Des 2026 23.03 WIB. Suara Laras sedang dibuat bertahap (batas harian ElevenLabs), rekaman belum.
+- **Status:** naskah, suara (versi 2, 6:12), dan pratinjau DISETUJUI pemilik; render penuh selesai 26 Des 2026 08.17 WIB (6:23, 1080×1920, 60 fps). Tiga kata dipotong dari suara agar sesuai SOP: `scripts/rekam/A33-potong-kata.py`.
 - **Data:** `naskah/tutorial/A33-produk-cepat-harga-menyusul.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Cakupan (pemilik 25 Des 2026):** Buat Produk Cepat, simulasi saat Atur Harga, apa yang terjadi selama harga menyusul, dampak dan keuntungannya. Penontonnya online shop yang tiap hari buka ±20 PO baru; harga sarimbit banyak dan rumit; tidak semua produk ada yang pesan.
 - **Batas dengan episode lain:** A05 tidak diubah (sudah 13 menit). A05 = form lengkap + cara Atur Harga (menit 10:13–12:38); A33 = simulasi, dampak, untung, risiko.
