@@ -1,6 +1,8 @@
 import { AmbilDariRak, MasukKresek, PoDatang, TempelStiker } from "./barang";
 import type { Adegan } from "./bersama";
 import { Kirim, mejaRingkas, Ringkas } from "./kirim";
+import { NomorBuku, NomorEmpat, NomorKresek, NomorNota, NomorPembuka, NomorResi, NomorStruk } from "./nomor";
+import { NomorHuruf, NomorLanjut, NomorPerjalanan, NomorRingkas, NomorRomawi, NomorStempel, NomorUlang } from "./nomorAtur";
 import { mejaPembuka, Pembuka } from "./pembuka";
 import { ClosedPO, OpenPO, PesanSupplier, TagihanDP } from "./pesanan";
 import { CancelProduk, TagihanBatal, TagihanLunas } from "./tagihan";
@@ -31,4 +33,19 @@ export const ADEGAN: Record<string, AdeganAnalogi> = {
   cancel: { Isi: CancelProduk },
   kirim: { Isi: Kirim },
   ringkas: { Isi: Ringkas, meja: mejaRingkas },
+  // A35 penomoran dokumen
+  "nomor-pembuka": { Isi: NomorPembuka },
+  "nomor-empat": { Isi: NomorEmpat },
+  "nomor-buku": { Isi: NomorBuku },
+  "nomor-nota": { Isi: NomorNota },
+  "nomor-kresek": { Isi: NomorKresek },
+  "nomor-resi": { Isi: NomorResi },
+  "nomor-struk": { Isi: NomorStruk },
+  "nomor-stempel": { Isi: NomorStempel },
+  "nomor-huruf": { Isi: NomorHuruf },
+  "nomor-ulang": { Isi: NomorUlang },
+  "nomor-lanjut": { Isi: NomorLanjut },
+  "nomor-romawi": { Isi: NomorRomawi },
+  "nomor-perjalanan": { Isi: NomorPerjalanan },
+  "nomor-ringkas": { Isi: NomorRingkas },
 };

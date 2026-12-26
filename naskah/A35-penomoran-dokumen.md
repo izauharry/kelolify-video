@@ -1,6 +1,6 @@
 # A35 · Penomoran Dokumen (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik (26 Des 2026). Suara, adegan analogi, dan rekaman belum dibuat.
+- **Status:** naskah disetujui pemilik (27 Des 2026, 00.20 WIB). Contoh gerak analogi dikirim, menunggu OK; suara dan rekaman belum dibuat.
 - **Data:** `naskah/tutorial/A35-penomoran-dokumen.json`. SOP: skill `buat-episode` §7b, §7c (analogi lalu layar), §9. Layar HP 9:16, sapaan Anda.
 - **Permintaan pemilik 26 Des 2026:** letak halamannya, analoginya (nomor kirim = nomor kresek packing, nomor tagihan = nomor nota, dan lainnya), contohnya,
   dan cara mencarinya. Susulan 20.30 WIB: simulasi admin menerima chat screenshot nomor kirim, lalu mencarinya.
