@@ -27,7 +27,7 @@ Dilihat di contoh.kelolify.com 26 Des 2026 (tidak ada yang disimpan), kecuali ya
 - Tagihan: kotak cari memunculkan kartu pelanggan pemilik nomor itu. Yang dicakup: semua yang belum lunas + 200 tagihan terbaru (kode); yang lama lewat Riwayat di halaman pelanggan, yang mencari di semua bulan.
 - Pengiriman: kotak cari menerima nama, nomor HP, nomor kirim, dan resi, hanya di bagian yang sedang dibuka. Nomornya tercetak di label pengiriman dan surat jalan (kode).
 - Keep: kotak cari hanya nama, nomor HP, admin, atau produk. Riwayat Kasir tidak punya kotak cari.
-- Halaman paket di akun pelanggan menampilkan Nomor Pengiriman dan statusnya (kode, `ShipmentDetailClient.tsx`).
+- Halaman paket di akun pelanggan menampilkan Nomor Pengiriman dan status di sebelahnya; status "Dikirim" di sana = Sedang Dikirim di admin (kode, `ShipmentDetailClient.tsx`).
 - Kabari Resi ke WhatsApp ada di Detail paket yang berstatus Sedang Dikirim dan sudah beresi (kode).
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)

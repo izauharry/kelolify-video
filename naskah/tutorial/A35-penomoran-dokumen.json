@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A35-penomoran-dokumen",
   "potong": {
     "mulai": 0,
-    "selesai": 505.46
+    "selesai": 504.49
   },
   "langkah": [
     {
@@ -76,7 +76,7 @@
     {
       "nomor": 13,
       "judul": "Ringkasnya",
-      "mulai": 487.11
+      "mulai": 486.14
     }
   ],
   "kalimat": [
@@ -922,95 +922,95 @@
     },
     {
       "mulai": 449.55,
-      "selesai": 453.56,
-      "teks": "Di screenshot itu juga ada statusnya, Sedang Dikirim.",
+      "selesai": 453.28,
+      "teks": "Di sebelahnya ada status paketnya, yaitu Dikirim.",
       "tampilan": "layar",
       "adegan": "nomor-perjalanan",
-      "narasiDari": "[warmly] Di screenshot itu juga ada statusnya, Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Di sebelahnya ada status paketnya, yaitu Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 453.91,
-      "selesai": 458.26,
-      "teks": "Jadi, klik Keep & Kirim, Pengiriman, lalu Sedang Dikirim.",
+      "mulai": 453.63,
+      "selesai": 457.29,
+      "teks": "Jadi, buka Pengiriman, lalu klik Sedang Dikirim.",
       "tampilan": "layar",
       "adegan": "nomor-perjalanan",
-      "narasiDari": "[friendly] Jadi, klik kip dan Kirim, Pengiriman, lalu Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Jadi, buka Pengiriman, lalu klik Sedang Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 458.61,
-      "selesai": 463.03,
+      "mulai": 457.64,
+      "selesai": 462.06,
       "teks": "Ketik nomornya di kotak cari, persis seperti di screenshot.",
       "tampilan": "layar",
       "adegan": "nomor-perjalanan",
       "narasiDari": "[cheerfully] Ketik nomornya di kotak cari, persis seperti di screenshot. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 463.38,
-      "selesai": 468.28,
+      "mulai": 462.41,
+      "selesai": 467.31,
       "teks": "Yang muncul satu paket. Cocokkan dulu namanya, benar milik Nabila.",
       "tampilan": "layar",
       "adegan": "nomor-perjalanan",
       "narasiDari": "[friendly] Yang muncul satu paket. Cocokkan dulu namanya, benar milik Nabila. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 468.63,
-      "selesai": 472.64,
+      "mulai": 467.66,
+      "selesai": 471.67,
       "teks": "Klik Detail. Isi paket dan nomor resinya ada di sini.",
       "tampilan": "layar",
       "adegan": "nomor-perjalanan",
       "narasiDari": "[warmly] Klik Detail. Isi paket dan nomor resinya ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 472.99,
-      "selesai": 477.2,
+      "mulai": 472.02,
+      "selesai": 476.23,
       "teks": "Lalu klik Kabari Resi ke WhatsApp untuk membalas Nabila.",
       "tampilan": "layar",
       "adegan": "nomor-perjalanan",
       "narasiDari": "[friendly] Lalu klik Kabari Resi ke WhatsApp untuk membalas Nabila. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 477.55,
-      "selesai": 482.24,
+      "mulai": 476.58,
+      "selesai": 481.27,
       "teks": "Kalau yang di screenshot nomor INV, carinya di menu Tagihan.",
       "tampilan": "layar",
       "adegan": "nomor-perjalanan",
       "narasiDari": "[cheerfully] Kalau yang di screenshot nomor i.n.v., carinya di menu Tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 482.59,
-      "selesai": 486.46,
+      "mulai": 481.62,
+      "selesai": 485.49,
       "teks": "Jadi, lihat dulu huruf depannya, baru buka menunya.",
       "tampilan": "layar",
       "adegan": "nomor-perjalanan",
       "narasiDari": "[friendly] Jadi, lihat dulu huruf depannya, baru buka menunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 487.11,
-      "selesai": 491.18,
+      "mulai": 486.14,
+      "selesai": 490.21,
       "teks": "Jadi, PO untuk baris di buku, dan INV untuk nota.",
       "tampilan": "analogi",
       "adegan": "nomor-ringkas",
       "narasiDari": "[warmly] Jadi, p.o. untuk baris di buku, dan i.n.v. untuk nota. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 491.53,
-      "selesai": 495.74,
+      "mulai": 490.56,
+      "selesai": 494.77,
       "teks": "KRM untuk kresek kirim, dan TRX untuk struk kasir.",
       "tampilan": "analogi",
       "adegan": "nomor-ringkas",
       "narasiDari": "[friendly] k.r.m. untuk krésék kirim, dan t.r.x. untuk struk kasir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 496.09,
-      "selesai": 498.65,
+      "mulai": 495.12,
+      "selesai": 497.68,
       "teks": "Kalau resi, nomornya dari kurir.",
       "tampilan": "analogi",
       "adegan": "nomor-ringkas",
       "narasiDari": "[cheerfully] Kalau resi, nomornya dari kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 499.0,
-      "selesai": 504.11,
+      "mulai": 498.03,
+      "selesai": 503.14,
       "teks": "Pelanggan bertanya? Minta nomor atau screenshot-nya. Selamat bekerja!",
       "tampilan": "analogi",
       "adegan": "nomor-ringkas",
