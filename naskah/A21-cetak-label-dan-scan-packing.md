@@ -1,6 +1,7 @@
 # A21 · Cetak label barang dan Scan Packing (serial tutorial admin)
 
 - **Status:** versi 1 disetujui pemilik 25 Des 2026, 07.21 WIB.
+- **Diperbarui 26 Des 2026:** nomor WA, email, alamat, dan resi contoh diganti titik di semua layar (`samarkan-data.py`, SOP 5ah) sebelum diunggah ke YouTube. Suara dan waktu tetap.
 - **Data:** `naskah/tutorial/A21-cetak-label-dan-scan-packing.json` (21 langkah, 162 kalimat, perkiraan 12,5 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda.
 - **Topik:** ditafsirkan dari usulan urutan di episode 16 (barcode, Pengaturan Print, Scan Packing); belum dikonfirmasi pemilik.
