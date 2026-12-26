@@ -275,6 +275,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    kode pos dan kecamatan di alamat tersimpan jadi titik, resi `JX••••••••`, rekening semua titik. Nama orang, kota, dan daftar pilihan wilayah boleh tampil.
    Titik memakai warna tulisan aslinya, bukan kotak blur. Berlaku juga saat angka sedang diketik, di chat tiruan, label kirim, dan halaman yang digelapkan di belakang
    lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py`, lalu susun ulang dengan `susun-reel.py`.
+   Resi J&T (`JP…`) ikut tertutup sendiri; kecamatan dan kode pos di baris sambungan alamat diisi lewat `--rahasia 40132,Coblong` (A22). Sesudahnya `susun-reel.py`
+   tanpa `--data` (pilihan itu tidak menulis ulang videonya), lalu render semua potongan: `--ulang semua`.
    Narasi, subtitle, ringkasan, dan caption tidak menyebut nomor atau alamat lengkap, dan caption tidak menyuruh "kirim password" (tulis "kirim data login").
    Diperiksa cek-sop 4r (OCR tiap layar); rekamannya tetap dilihat sendiri, karena OCR bisa melewatkan tulisan separuh.
 5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
