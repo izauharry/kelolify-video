@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A30-urus-supplier",
   "potong": {
     "mulai": 0,
-    "selesai": 780.43
+    "selesai": 780.31
   },
   "langkah": [
     {
@@ -51,72 +51,72 @@
     {
       "nomor": 8,
       "judul": "Belum ready ada di Produksi",
-      "mulai": 248.592
+      "mulai": 248.222
     },
     {
       "nomor": 9,
       "judul": "Brand: titip Barcode ke konveksi",
-      "mulai": 283.552
+      "mulai": 283.182
     },
     {
       "nomor": 10,
       "judul": "Dua mode Biaya Produksi",
-      "mulai": 333.922
+      "mulai": 333.552
     },
     {
       "nomor": 11,
       "judul": "Catat DP 1 ke supplier",
-      "mulai": 397.432
+      "mulai": 397.062
     },
     {
       "nomor": 12,
       "judul": "Lihat riwayat DP dan Pelunasan",
-      "mulai": 428.363
+      "mulai": 427.993
     },
     {
       "nomor": 13,
       "judul": "Datang sebagian? Tandai Ready",
-      "mulai": 467.813
+      "mulai": 467.443
     },
     {
       "nomor": 14,
       "judul": "Bagi barang pakai Barcode",
-      "mulai": 500.473
+      "mulai": 500.103
     },
     {
       "nomor": 15,
       "judul": "Pembagian Tambahan stok",
-      "mulai": 550.563
+      "mulai": 550.193
     },
     {
       "nomor": 16,
       "judul": "Cari sisa di Ready Sebagian",
-      "mulai": 612.874
+      "mulai": 612.504
     },
     {
       "nomor": 17,
       "judul": "PO Lewat Estimasi Ready",
-      "mulai": 647.674
+      "mulai": 647.304
     },
     {
       "nomor": 18,
       "judul": "Cek tanggal datang di Riwayat",
-      "mulai": 684.984
+      "mulai": 684.864
     },
     {
       "nomor": 19,
       "judul": "Lihat riwayat Tambahan stok",
-      "mulai": 711.214
+      "mulai": 711.094
     },
     {
       "nomor": 20,
       "judul": "Lengkap, tapi Belum Lunas?",
-      "mulai": 741.494
+      "mulai": 741.374
     },
     {
       "nomor": 21,
       "judul": "Urutan cek dari Closed PO",
-      "mulai": 757.474
+      "mulai": 757.354
     }
   ],
   "kalimat": [
@@ -530,992 +530,992 @@
     },
     {
       "mulai": 223.462,
-      "selesai": 227.382,
-      "teks": "Outer Aluna ternyata sudah ditutup, tapi belum disubmit.",
-      "narasiDari": "[friendly] Outer Aluna ternyata sudah ditutup, tapi belum disubmit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "selesai": 227.012,
+      "teks": "Outer Aluna sudah ditutup, tapi belum disubmit.",
+      "narasiDari": "[friendly] Outer Aluna sudah ditutup, tapi belum disubmit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/056.mp3"
     },
     {
-      "mulai": 227.682,
-      "selesai": 231.442,
+      "mulai": 227.312,
+      "selesai": 231.072,
       "teks": "Klik Submit ke Produksi di Detail PO untuk membuka produknya.",
       "sorot": "Submit ke Produksi di Detail PO",
       "narasiDari": "[friendly] Klik Submit ke Produksi di Detail p.o. untuk membuka produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/057.mp3"
     },
     {
-      "mulai": 231.742,
-      "selesai": 235.752,
+      "mulai": 231.372,
+      "selesai": 235.382,
       "teks": "Pastikan dulu pesanannya sudah dikirim ke supplier, baru disubmit.",
       "narasiDari": "[friendly] Pastikan dulu pesanannya sudah dikirim ke supplier, baru disubmit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/058.mp3"
     },
     {
-      "mulai": 236.052,
-      "selesai": 240.262,
+      "mulai": 235.682,
+      "selesai": 239.892,
       "teks": "Label Lewat jadwal tutup beda lagi. PO-nya memang belum ditutup.",
       "sorot": "Lewat jadwal tutup",
       "narasiDari": "[friendly] Label Lewat jadwal tutup beda lagi. p.o.-nya memang belum ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/059.mp3"
     },
     {
-      "mulai": 240.562,
-      "selesai": 245.322,
+      "mulai": 240.192,
+      "selesai": 244.952,
       "teks": "Mau siap-siap untuk besok? Buka Closed PO Hari Ini, lalu klik Besok.",
       "sorot": "Closed PO Hari Ini",
       "narasiDari": "[warmly] Mau siap-siap untuk besok? Buka Closed pé-o Hari Ini, lalu klik Besok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/060.mp3"
     },
     {
-      "mulai": 245.622,
-      "selesai": 248.492,
+      "mulai": 245.252,
+      "selesai": 248.122,
       "teks": "Di situ ada daftar PO yang tutup besok.",
       "narasiDari": "[friendly] Di situ ada daftar p.o. yang tutup besok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/061.mp3"
     },
     {
-      "mulai": 248.942,
-      "selesai": 253.822,
+      "mulai": 248.572,
+      "selesai": 253.452,
       "teks": "Sekarang barang yang sudah disetor. Buka PreOrder, lalu klik Produksi.",
       "sorot": "Produksi",
       "narasiDari": "[cheerfully] Sekarang barang yang sudah disetor. Buka pri-order, lalu klik Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/062.mp3"
     },
     {
-      "mulai": 254.122,
-      "selesai": 257.902,
+      "mulai": 253.752,
+      "selesai": 257.532,
       "teks": "Dalam Produksi berisi barang yang sudah dipesan dan belum lengkap.",
       "sorot": "Dalam Produksi",
       "narasiDari": "[friendly] Dalam Produksi berisi barang yang sudah dipesan dan belum lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/063.mp3"
     },
     {
-      "mulai": 258.202,
-      "selesai": 261.372,
+      "mulai": 257.832,
+      "selesai": 261.002,
       "teks": "Di kartunya ada tanggal submit dan Estimasi Ready.",
       "sorot": "Estimasi Ready",
       "narasiDari": "[friendly] Di kartunya ada tanggal submit dan Estimasi redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/064.mp3"
     },
     {
-      "mulai": 261.672,
-      "selesai": 265.102,
+      "mulai": 261.302,
+      "selesai": 264.732,
       "teks": "Estimasi Ready itu perkiraan kapan barangnya jadi.",
       "narasiDari": "[friendly] Estimasi redi itu perkiraan kapan barangnya jadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/065.mp3"
     },
     {
-      "mulai": 265.402,
-      "selesai": 269.752,
+      "mulai": 265.032,
+      "selesai": 269.382,
       "teks": "Masih kosong? Tanya supplier, buka produknya, lalu klik Edit.",
       "narasiDari": "[friendly] Masih kosong? Tanya supplier, buka produknya, lalu klik Edit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/066.mp3"
     },
     {
-      "mulai": 270.052,
-      "selesai": 275.632,
+      "mulai": 269.682,
+      "selesai": 275.262,
       "teks": "Di Estimasi Ready, pilih Awal, Tengah, atau Akhir, lalu bulan dan tahunnya.",
       "sorot": "Awal",
       "narasiDari": "[friendly] Di Estimasi redi, pilih Awal, Tengah, atau Akhir, lalu bulan dan tahunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/067.mp3"
     },
     {
-      "mulai": 275.932,
-      "selesai": 279.952,
+      "mulai": 275.562,
+      "selesai": 279.582,
       "teks": "Awal dihitung sampai tanggal 10, Tengah sampai tanggal 20.",
       "narasiDari": "[friendly] Awal dihitung sampai tanggal sepuluh, Tengah sampai tanggal dua puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/068.mp3"
     },
     {
-      "mulai": 280.252,
-      "selesai": 283.452,
+      "mulai": 279.882,
+      "selesai": 283.082,
       "teks": "Kalau Akhir, sampai hari terakhir di bulan itu.",
       "narasiDari": "[warmly] Kalau Akhir, sampai hari terakhir di bulan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/069.mp3"
     },
     {
-      "mulai": 283.902,
-      "selesai": 287.682,
+      "mulai": 283.532,
+      "selesai": 287.312,
       "teks": "Punya brand yang dijahit di konveksi? Cetak labelnya dari sekarang.",
       "narasiDari": "[cheerfully] Punya brand yang dijahit di konveksi? Cetak labelnya dari sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/070.mp3"
     },
     {
-      "mulai": 287.982,
-      "selesai": 291.592,
+      "mulai": 287.612,
+      "selesai": 291.222,
       "teks": "Tanya dulu, konveksinya bersedia menempel label atau tidak.",
       "narasiDari": "[friendly] Tanya dulu, konveksinya bersedia menempel label atau tidak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/071.mp3"
     },
     {
-      "mulai": 291.892,
-      "selesai": 296.152,
+      "mulai": 291.522,
+      "selesai": 295.782,
       "teks": "Kalau bersedia, buka Gamis Aluna di Produksi, lalu klik Barcode.",
       "sorot": "Barcode",
       "narasiDari": "[friendly] Kalau bersedia, buka Gamis Aluna di Produksi, lalu klik Barcode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/072.mp3"
     },
     {
-      "mulai": 296.452,
-      "selesai": 299.862,
+      "mulai": 296.082,
+      "selesai": 299.492,
       "teks": "Pilih Cetak Semua, karena barangnya memang belum datang.",
       "sorot": "Cetak Semua",
       "narasiDari": "[friendly] Pilih Cetak Semua, karena barangnya memang belum datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/073.mp3"
     },
     {
-      "mulai": 300.162,
-      "selesai": 304.702,
+      "mulai": 299.792,
+      "selesai": 304.332,
       "teks": "Satu label untuk satu pcs pesanan pelanggan. Gamis Aluna ada 20.",
       "narasiDari": "[friendly] Satu label untuk satu pis pesanan pelanggan. Gamis Aluna ada dua puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/074.mp3"
     },
     {
-      "mulai": 305.002,
-      "selesai": 308.812,
+      "mulai": 304.632,
+      "selesai": 308.442,
       "teks": "Pilih template kertasnya, lalu klik Cetak 20 Label.",
       "narasiDari": "[friendly] Pilih template kertasnya, lalu klik Cetak dua puluh Label. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/075.mp3"
     },
     {
-      "mulai": 309.112,
-      "selesai": 313.722,
+      "mulai": 308.742,
+      "selesai": 313.352,
       "teks": "Di labelnya ada warna, ukuran, nama pelanggan, dan nama adminnya.",
       "narasiDari": "[friendly] Di labelnya ada warna, ukuran, nama pelanggan, dan nama adminnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/076.mp3"
     },
     {
-      "mulai": 314.022,
-      "selesai": 317.692,
+      "mulai": 313.652,
+      "selesai": 317.322,
       "teks": "Nama admin muncul kalau pelanggannya sudah punya Admin Handler.",
       "sorot": "Admin Handler",
       "narasiDari": "[friendly] Nama admin muncul kalau pelanggannya sudah punya Admin Handler. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/077.mp3"
     },
     {
-      "mulai": 317.992,
-      "selesai": 322.182,
+      "mulai": 317.622,
+      "selesai": 321.812,
       "teks": "Kirim labelnya ke konveksi untuk ditempel sesuai warna dan ukuran.",
       "narasiDari": "[warmly] Kirim labelnya ke konveksi untuk ditempel sesuai warna dan ukuran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/078.mp3"
     },
     {
-      "mulai": 322.482,
-      "selesai": 325.962,
+      "mulai": 322.112,
+      "selesai": 325.592,
       "teks": "Bisa juga sekalian minta barangnya dikelompokkan per pelanggan.",
       "narasiDari": "[friendly] Bisa juga sekalian minta barangnya dikelompokkan per pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/079.mp3"
     },
     {
-      "mulai": 326.262,
-      "selesai": 329.812,
+      "mulai": 325.892,
+      "selesai": 329.442,
       "teks": "Jadi waktu sampai di gudang, barangnya tinggal dibagi.",
       "narasiDari": "[friendly] Jadi waktu sampai di gudang, barangnya tinggal dibagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/080.mp3"
     },
     {
-      "mulai": 330.112,
-      "selesai": 333.822,
+      "mulai": 329.742,
+      "selesai": 333.452,
       "teks": "Ada pesanan yang berubah setelah dicetak? Cetak lagi label yang berubah.",
       "narasiDari": "[friendly] Ada pesanan yang berubah setelah dicetak? Cetak lagi label yang berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/081.mp3"
     },
     {
-      "mulai": 334.272,
-      "selesai": 339.132,
+      "mulai": 333.902,
+      "selesai": 338.762,
       "teks": "Sekarang uangnya. Klik Tunik Aluna, lalu turun ke Biaya Produksi.",
       "sorot": "Biaya Produksi",
       "narasiDari": "[cheerfully] Sekarang uangnya. Klik Tunik Aluna, lalu turun ke Biaya Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/082.mp3"
     },
     {
-      "mulai": 339.432,
-      "selesai": 343.282,
+      "mulai": 339.062,
+      "selesai": 342.912,
       "teks": "Ada dua pilihan: Belanja Supplier dan Produksi Sendiri.",
       "sorot": "Belanja Supplier",
       "narasiDari": "[friendly] Ada dua pilihan: Belanja Supplier dan Produksi Sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/083.mp3"
     },
     {
-      "mulai": 343.582,
-      "selesai": 348.482,
+      "mulai": 343.212,
+      "selesai": 348.112,
       "teks": "Belanja Supplier dipakai kalau Anda membeli barang jadi, harganya per pcs.",
       "narasiDari": "[friendly] Belanja Supplier dipakai kalau Anda membeli barang jadi, harganya per pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/084.mp3"
     },
     {
-      "mulai": 348.782,
-      "selesai": 352.402,
+      "mulai": 348.412,
+      "selesai": 352.032,
       "teks": "Bayarnya bertahap: DP dulu, lalu Pelunasan.",
       "narasiDari": "[friendly] Bayarnya bertahap: d.p. dulu, lalu Pelunasan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/085.mp3"
     },
     {
-      "mulai": 352.702,
-      "selesai": 355.772,
+      "mulai": 352.332,
+      "selesai": 355.402,
       "teks": "Online shop yang order ke supplier pakai pilihan ini.",
       "narasiDari": "[friendly] Online shop yang order ke supplier pakai pilihan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/086.mp3"
     },
     {
-      "mulai": 356.072,
-      "selesai": 359.122,
+      "mulai": 355.702,
+      "selesai": 358.752,
       "teks": "Brand yang terima beres dari konveksi juga pakai ini.",
       "narasiDari": "[warmly] Brand yang terima beres dari konveksi juga pakai ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/087.mp3"
     },
     {
-      "mulai": 359.422,
-      "selesai": 363.242,
+      "mulai": 359.052,
+      "selesai": 362.872,
       "teks": "Produksi Sendiri dipakai kalau brand Anda beli kain sendiri.",
       "sorot": "Produksi Sendiri",
       "narasiDari": "[friendly] Produksi Sendiri dipakai kalau brand Anda beli kain sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/088.mp3"
     },
     {
-      "mulai": 363.542,
-      "selesai": 368.792,
+      "mulai": 363.172,
+      "selesai": 368.422,
       "teks": "Kolomnya jadi Bahan Baku, Aksesoris, Produksi, Lain-lain, dan Ongkir.",
       "sorot": "Bahan Baku",
       "narasiDari": "[friendly] Kolomnya jadi Bahan Baku, Aksesoris, Produksi, Lain-lain, dan Ongkir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/089.mp3"
     },
     {
-      "mulai": 369.092,
-      "selesai": 373.542,
+      "mulai": 368.722,
+      "selesai": 373.172,
       "teks": "Kain masuk Bahan Baku. Kancing dan label masuk Aksesoris.",
       "narasiDari": "[friendly] Kain masuk Bahan Baku. Kancing dan label masuk Aksesoris. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/090.mp3"
     },
     {
-      "mulai": 373.842,
-      "selesai": 376.632,
+      "mulai": 373.472,
+      "selesai": 376.262,
       "teks": "Ongkos jahit ke konveksi masuk Produksi.",
       "narasiDari": "[friendly] Ongkos jahit ke konveksi masuk Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/091.mp3"
     },
     {
-      "mulai": 376.932,
-      "selesai": 380.342,
+      "mulai": 376.562,
+      "selesai": 379.972,
       "teks": "Kalau semua biaya sudah tercatat, klik Hitung HPP.",
       "sorot": "Hitung HPP",
       "narasiDari": "[friendly] Kalau semua biaya sudah tercatat, klik Hitung h.p.p. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/092.mp3"
     },
     {
-      "mulai": 380.642,
-      "selesai": 385.582,
+      "mulai": 380.272,
+      "selesai": 385.212,
       "teks": "HPP itu modal per pcs, dari total biaya dibagi jumlah barangnya.",
       "narasiDari": "[friendly] H.p.p. itu modal per pis, dari total biaya dibagi jumlah barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/093.mp3"
     },
     {
-      "mulai": 385.882,
-      "selesai": 390.002,
+      "mulai": 385.512,
+      "selesai": 389.632,
       "teks": "Mau pindah pilihan? Klik pilihannya, lalu klik Ya, pindah.",
       "sorot": "Ya, pindah",
       "narasiDari": "[friendly] Mau pindah pilihan? Klik pilihannya, lalu klik Ya, pindah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/094.mp3"
     },
     {
-      "mulai": 390.302,
-      "selesai": 393.102,
+      "mulai": 389.932,
+      "selesai": 392.732,
       "teks": "Ini hanya berlaku untuk produk yang sedang dibuka.",
       "narasiDari": "[friendly] Ini hanya berlaku untuk produk yang sedang dibuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/095.mp3"
     },
     {
-      "mulai": 393.402,
-      "selesai": 397.332,
+      "mulai": 393.032,
+      "selesai": 396.962,
       "teks": "Semua produk Anda sama? Atur sekali di Setelan Biaya Produksi.",
       "sorot": "Setelan Biaya Produksi",
       "narasiDari": "[warmly] Semua produk Anda sama? Atur sekali di Setelan Biaya Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/096.mp3"
     },
     {
-      "mulai": 397.782,
-      "selesai": 402.092,
+      "mulai": 397.412,
+      "selesai": 401.722,
       "teks": "Tunik Aluna pakai Belanja Supplier, dan suppliernya minta DP.",
       "narasiDari": "[cheerfully] Tunik Aluna pakai Belanja Supplier, dan suppliernya minta d.p. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/097.mp3"
     },
     {
-      "mulai": 402.392,
-      "selesai": 407.132,
+      "mulai": 402.022,
+      "selesai": 406.762,
       "teks": "Habis transfer, klik DP 1, lalu isi Rp300.000.",
       "sorot": "DP 1",
       "narasiDari": "[friendly] Habis transfer, klik d.p. satu, lalu isi tiga ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/098.mp3"
     },
     {
-      "mulai": 407.432,
-      "selesai": 412.602,
+      "mulai": 407.062,
+      "selesai": 412.232,
       "teks": "Pilih Sumber Dana, lampirkan bukti transfernya, lalu klik Simpan DP 1.",
       "sorot": "Sumber Dana",
       "narasiDari": "[friendly] Pilih Sumber Dana, lampirkan bukti transfernya, lalu klik Simpan dé-pé satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/099.mp3"
     },
     {
-      "mulai": 412.902,
-      "selesai": 418.833,
+      "mulai": 412.532,
+      "selesai": 418.463,
       "teks": "Tadinya kurang Rp840.000, sekarang tinggal Rp540.000.",
       "narasiDari": "[friendly] Tadinya kurang delapan ratus empat puluh ribu rupiah, sekarang tinggal lima ratus empat puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/100.mp3"
     },
     {
-      "mulai": 419.133,
-      "selesai": 422.763,
+      "mulai": 418.763,
+      "selesai": 422.393,
       "teks": "Bayar DP lagi? Catat di DP 2, caranya sama.",
       "sorot": "DP 2",
       "narasiDari": "[friendly] Bayar d.p. lagi? Catat di d.p. dua, caranya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/101.mp3"
     },
     {
-      "mulai": 423.063,
-      "selesai": 428.263,
+      "mulai": 422.693,
+      "selesai": 427.893,
       "teks": "Pelunasan, ongkir, dan Saldo Merek dibahas lengkap di episode 29.",
       "narasiDari": "[friendly] Pelunasan, ongkir, dan Saldo Merek dibahas lengkap di episode dua puluh sembilan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/102.mp3"
     },
     {
-      "mulai": 428.713,
-      "selesai": 431.973,
+      "mulai": 428.343,
+      "selesai": 431.603,
       "teks": "Supplier bilang DP-nya belum masuk? Buka catatannya.",
       "narasiDari": "[cheerfully] Supplier bilang d.p.-nya belum masuk? Buka catatannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/103.mp3"
     },
     {
-      "mulai": 432.273,
-      "selesai": 436.413,
+      "mulai": 431.903,
+      "selesai": 436.043,
       "teks": "Klik lagi DP 1. Riwayat pembayarannya muncul di bawahnya.",
       "sorot": "DP 1",
       "narasiDari": "[friendly] Klik lagi d.p. satu. Riwayat pembayarannya muncul di bawahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/104.mp3"
     },
     {
-      "mulai": 436.713,
-      "selesai": 440.993,
+      "mulai": 436.343,
+      "selesai": 440.623,
       "teks": "Ada tanggal, nominal, sumber dana, dan bukti transfernya.",
       "narasiDari": "[warmly] Ada tanggal, nominal, sumber dana, dan bukti transfernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/105.mp3"
     },
     {
-      "mulai": 441.293,
-      "selesai": 443.563,
+      "mulai": 440.923,
+      "selesai": 443.193,
       "teks": "Mau lihat semua produk dari satu supplier?",
       "narasiDari": "[friendly] Mau lihat semua produk dari satu supplier? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/106.mp3"
     },
     {
-      "mulai": 443.863,
-      "selesai": 448.183,
+      "mulai": 443.493,
+      "selesai": 447.813,
       "teks": "Buka Akun, Biaya Produksi, lalu Laporan Biaya Produksi.",
       "sorot": "Laporan Biaya Produksi",
       "narasiDari": "[friendly] Buka Akun, Biaya Produksi, lalu Laporan Biaya Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/107.mp3"
     },
     {
-      "mulai": 448.483,
-      "selesai": 450.943,
+      "mulai": 448.113,
+      "selesai": 450.573,
       "teks": "Ketik Aluna Daily di kolom pencarian.",
       "narasiDari": "[friendly] Ketik Aluna Daily di kolom pencarian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/108.mp3"
     },
     {
-      "mulai": 451.243,
-      "selesai": 455.243,
+      "mulai": 450.873,
+      "selesai": 454.873,
       "teks": "DP yang sudah dibayar dan Kekurangan tiap produk kelihatan di sini.",
       "sorot": "Kekurangan",
       "narasiDari": "[friendly] Dé-pé yang sudah dibayar dan Kekurangan tiap produk kelihatan di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/109.mp3"
     },
     {
-      "mulai": 455.543,
-      "selesai": 459.093,
+      "mulai": 455.173,
+      "selesai": 458.723,
       "teks": "Yang muncul cuma produk yang pembayarannya sudah pernah dicatat.",
       "narasiDari": "[friendly] Yang muncul cuma produk yang pembayarannya sudah pernah dicatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/110.mp3"
     },
     {
-      "mulai": 459.393,
-      "selesai": 463.453,
+      "mulai": 459.023,
+      "selesai": 463.083,
       "teks": "Mau dicocokkan dengan catatan supplier? Klik PDF untuk mengunduhnya.",
       "sorot": "PDF",
       "narasiDari": "[friendly] Mau dicocokkan dengan catatan supplier? Klik pe de ef untuk mengunduhnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/111.mp3"
     },
     {
-      "mulai": 463.753,
-      "selesai": 467.713,
+      "mulai": 463.383,
+      "selesai": 467.343,
       "teks": "Menunya tidak ada? Minta izin Biaya Produksi ke pemilik toko.",
       "narasiDari": "[friendly] Menunya tidak ada? Minta izin Biaya Produksi ke pemilik toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/112.mp3"
     },
     {
-      "mulai": 468.163,
-      "selesai": 471.703,
+      "mulai": 467.793,
+      "selesai": 471.333,
       "teks": "Sekarang paketnya datang, tapi baru sebagian.",
       "narasiDari": "[cheerfully] Sekarang paketnya datang, tapi baru sebagian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/113.mp3"
     },
     {
-      "mulai": 472.003,
-      "selesai": 475.973,
+      "mulai": 471.633,
+      "selesai": 475.603,
       "teks": "Rok Aluna dipesan 10 pcs. Yang datang baru 6.",
       "narasiDari": "[warmly] Rok Aluna dipesan sepuluh pis. Yang datang baru enam. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/114.mp3"
     },
     {
-      "mulai": 476.273,
-      "selesai": 479.153,
+      "mulai": 475.903,
+      "selesai": 478.783,
       "teks": "Hitung dulu isinya, baru klik produknya.",
       "narasiDari": "[friendly] Hitung dulu isinya, baru klik produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/115.mp3"
     },
     {
-      "mulai": 479.453,
-      "selesai": 484.083,
+      "mulai": 479.083,
+      "selesai": 483.713,
       "teks": "Di Rekap Varian, centang varian yang datang, lalu klik Tandai Ready.",
       "sorot": "Rekap Varian",
       "narasiDari": "[friendly] Di Rekap Varian, centang varian yang datang, lalu klik Tandai redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/116.mp3"
     },
     {
-      "mulai": 484.383,
-      "selesai": 488.513,
+      "mulai": 484.013,
+      "selesai": 488.143,
       "teks": "Isi jumlah yang datang. Nomor paketnya tulis di Catatan kedatangan.",
       "sorot": "Catatan kedatangan",
       "narasiDari": "[friendly] Isi jumlah yang datang. Nomor paketnya tulis di Catatan kedatangan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/117.mp3"
     },
     {
-      "mulai": 488.813,
-      "selesai": 491.583,
+      "mulai": 488.443,
+      "selesai": 491.213,
       "teks": "Klik Tandai Ready sekali lagi untuk menyimpan.",
       "sorot": "Tandai Ready",
       "narasiDari": "[friendly] Klik Tandai redi sekali lagi untuk menyimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/118.mp3"
     },
     {
-      "mulai": 491.883,
-      "selesai": 494.793,
+      "mulai": 491.513,
+      "selesai": 494.423,
       "teks": "Rok Aluna sekarang muncul juga di Belum Ready.",
       "sorot": "Belum Ready",
       "narasiDari": "[friendly] Rok Aluna sekarang muncul juga di Belum redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/119.mp3"
     },
     {
-      "mulai": 495.093,
-      "selesai": 500.373,
+      "mulai": 494.723,
+      "selesai": 500.003,
       "teks": "Di kartunya tertulis Ready 6/10 pcs. Jadi masih kurang 4 pcs.",
       "narasiDari": "[friendly] Di kartunya tertulis redi enam dari sepuluh pis. Jadi masih kurang empat pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/120.mp3"
     },
     {
-      "mulai": 500.823,
-      "selesai": 504.313,
+      "mulai": 500.453,
+      "selesai": 503.943,
       "teks": "Barangnya sudah datang. Sekarang dibagi ke pelanggan.",
       "narasiDari": "[cheerfully] Barangnya sudah datang. Sekarang dibagi ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/121.mp3"
     },
     {
-      "mulai": 504.613,
-      "selesai": 508.543,
+      "mulai": 504.243,
+      "selesai": 508.173,
       "teks": "Biasanya diabsen satu-satu: produk ini siapa saja yang pesan?",
       "narasiDari": "[friendly] Biasanya diabsen satu-satu: produk ini siapa saja yang pesan? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/122.mp3"
     },
     {
-      "mulai": 508.843,
-      "selesai": 512.383,
+      "mulai": 508.473,
+      "selesai": 512.013,
       "teks": "Lebih cepat pakai label. Di Rok Aluna, klik Barcode.",
       "sorot": "Barcode",
       "narasiDari": "[warmly] Lebih cepat pakai label. Di Rok Aluna, klik Barcode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/123.mp3"
     },
     {
-      "mulai": 512.683,
-      "selesai": 516.603,
+      "mulai": 512.313,
+      "selesai": 516.233,
       "teks": "Pilih Hanya yang Sudah Ready. Yang tercetak cuma 6 label.",
       "sorot": "Hanya yang Sudah Ready",
       "narasiDari": "[friendly] Pilih Hanya yang Sudah redi. Yang tercetak cuma enam label. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/124.mp3"
     },
     {
-      "mulai": 516.903,
-      "selesai": 521.273,
+      "mulai": 516.533,
+      "selesai": 520.903,
       "teks": "Labelnya sudah urut per variasi. Tempel sesuai warna dan ukurannya.",
       "narasiDari": "[friendly] Labelnya sudah urut per variasi. Tempel sesuai warna dan ukurannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/125.mp3"
     },
     {
-      "mulai": 521.573,
-      "selesai": 525.523,
+      "mulai": 521.203,
+      "selesai": 525.153,
       "teks": "Tidak perlu mencari pemesannya lagi. Namanya sudah ada di label.",
       "narasiDari": "[friendly] Tidak perlu mencari pemesannya lagi. Namanya sudah ada di label. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/126.mp3"
     },
     {
-      "mulai": 525.823,
-      "selesai": 529.543,
+      "mulai": 525.453,
+      "selesai": 529.173,
       "teks": "Selesai ditempel, sortir barangnya berdasarkan nama admin.",
       "narasiDari": "[friendly] Selesai ditempel, sortir barangnya berdasarkan nama admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/127.mp3"
     },
     {
-      "mulai": 529.843,
-      "selesai": 533.293,
+      "mulai": 529.473,
+      "selesai": 532.923,
       "teks": "Lalu tiap admin membagi barangnya sesuai nama pelanggan.",
       "narasiDari": "[friendly] Lalu tiap admin membagi barangnya sesuai nama pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/128.mp3"
     },
     {
-      "mulai": 533.593,
-      "selesai": 537.533,
+      "mulai": 533.223,
+      "selesai": 537.163,
       "teks": "Produknya banyak? Centang di daftar Produksi, lalu klik Barcode.",
       "sorot": "Barcode",
       "narasiDari": "[friendly] Produknya banyak? Centang di daftar Produksi, lalu klik Barcode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/129.mp3"
     },
     {
-      "mulai": 537.833,
-      "selesai": 542.033,
+      "mulai": 537.463,
+      "selesai": 541.663,
       "teks": "Tapi cara ini mencetak semua pesanan, termasuk yang belum datang.",
       "narasiDari": "[friendly] Tapi cara ini mencetak semua pesanan, termasuk yang belum datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/130.mp3"
     },
     {
-      "mulai": 542.333,
-      "selesai": 546.633,
+      "mulai": 541.963,
+      "selesai": 546.263,
       "teks": "Varian tanpa SKU tidak ikut tercetak. Isi dulu SKU-nya.",
       "narasiDari": "[friendly] Varian tanpa s.k.u. tidak ikut tercetak. Isi dulu s.k.u.-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/131.mp3"
     },
     {
-      "mulai": 546.933,
-      "selesai": 550.463,
+      "mulai": 546.563,
+      "selesai": 550.093,
       "teks": "Cara mengatur kertas labelnya ada di episode 21.",
       "narasiDari": "[warmly] Cara mengatur kertas labelnya ada di episode dua puluh satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/132.mp3"
     },
     {
-      "mulai": 550.913,
-      "selesai": 555.943,
+      "mulai": 550.543,
+      "selesai": 555.573,
       "teks": "Barang datang, isinya pesanan pelanggan dan stok toko. Dibaginya bagaimana?",
       "narasiDari": "[cheerfully] Barang datang, isinya pesanan pelanggan dan stok toko. Dibaginya bagaimana? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/133.mp3"
     },
     {
-      "mulai": 556.243,
-      "selesai": 560.263,
+      "mulai": 555.873,
+      "selesai": 559.893,
       "teks": "Hitam L dipesan 13 pcs, tapi yang datang baru 10.",
       "narasiDari": "[friendly] Hitam L dipesan tiga belas pis, tapi yang datang baru sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/134.mp3"
     },
     {
-      "mulai": 560.563,
-      "selesai": 564.543,
+      "mulai": 560.193,
+      "selesai": 564.173,
       "teks": "Centang Hitam L, klik Tandai Ready, lalu isi 10.",
       "sorot": "Tandai Ready",
       "narasiDari": "[friendly] Centang Hitam L, klik Tandai redi, lalu isi sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/135.mp3"
     },
     {
-      "mulai": 564.843,
-      "selesai": 568.214,
+      "mulai": 564.473,
+      "selesai": 567.844,
       "teks": "Isi semua yang datang. Tidak perlu Anda pisah sendiri.",
       "narasiDari": "[friendly] Isi semua yang datang. Tidak perlu Anda pisah sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/136.mp3"
     },
     {
-      "mulai": 568.514,
-      "selesai": 573.294,
+      "mulai": 568.144,
+      "selesai": 572.924,
       "teks": "Pesanan pelanggan dipenuhi dulu, 8 pcs. Yang pesan duluan, dapat duluan.",
       "narasiDari": "[friendly] Pesanan pelanggan dipenuhi dulu, delapan pis. Yang pesan duluan, dapat duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/137.mp3"
     },
     {
-      "mulai": 573.594,
-      "selesai": 577.884,
+      "mulai": 573.224,
+      "selesai": 577.514,
       "teks": "Sisanya 2 pcs otomatis masuk Ready Stok dan bisa langsung dijual.",
       "sorot": "Ready Stok",
       "narasiDari": "[friendly] Sisanya dua pis otomatis masuk redi Stok dan bisa langsung dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/138.mp3"
     },
     {
-      "mulai": 578.184,
-      "selesai": 582.174,
+      "mulai": 577.814,
+      "selesai": 581.804,
       "teks": "Nama produknya sama, cuma ditambah tulisan Ready di belakangnya.",
       "narasiDari": "[friendly] Nama produknya sama, cuma ditambah tulisan redi di belakangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/139.mp3"
     },
     {
-      "mulai": 582.474,
-      "selesai": 585.164,
+      "mulai": 582.104,
+      "selesai": 584.794,
       "teks": "Tambahan yang masih ditunggu tinggal 3 pcs.",
       "narasiDari": "[friendly] Tambahan yang masih ditunggu tinggal tiga pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/140.mp3"
     },
     {
-      "mulai": 585.464,
-      "selesai": 589.034,
+      "mulai": 585.094,
+      "selesai": 588.664,
       "teks": "Kalau yang datang cuma 6? Semuanya untuk pelanggan dulu.",
       "narasiDari": "[warmly] Kalau yang datang cuma enam? Semuanya untuk pelanggan dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/141.mp3"
     },
     {
-      "mulai": 589.334,
-      "selesai": 591.804,
+      "mulai": 588.964,
+      "selesai": 591.434,
       "teks": "Labelnya juga cuma untuk pesanan pelanggan.",
       "narasiDari": "[friendly] Labelnya juga cuma untuk pesanan pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/142.mp3"
     },
     {
-      "mulai": 592.104,
-      "selesai": 596.484,
+      "mulai": 591.734,
+      "selesai": 596.114,
       "teks": "Jadi barang yang tidak kebagian label nama, simpan sebagai stok toko.",
       "narasiDari": "[friendly] Jadi barang yang tidak kebagian label nama, simpan sebagai stok toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/143.mp3"
     },
     {
-      "mulai": 596.784,
-      "selesai": 600.544,
+      "mulai": 596.414,
+      "selesai": 600.174,
       "teks": "Supplier kirim lebih dari 13? Isi sesuai yang datang.",
       "narasiDari": "[friendly] Supplier kirim lebih dari tiga belas? Isi sesuai yang datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/144.mp3"
     },
     {
-      "mulai": 600.844,
-      "selesai": 604.924,
+      "mulai": 600.474,
+      "selesai": 604.554,
       "teks": "Lebihnya ikut masuk stok, dan ikut dihitung di pesanan ke supplier.",
       "narasiDari": "[friendly] Lebihnya ikut masuk stok, dan ikut dihitung di pesanan ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/145.mp3"
     },
     {
-      "mulai": 605.224,
-      "selesai": 609.344,
+      "mulai": 604.854,
+      "selesai": 608.974,
       "teks": "Stoknya tidak masuk otomatis? Cek kartu Sisa PO di produk itu.",
       "sorot": "Sisa PO",
       "narasiDari": "[friendly] Stoknya tidak masuk otomatis? Cek kartu sisa p.o. di produk itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/146.mp3"
     },
     {
-      "mulai": 609.644,
-      "selesai": 612.774,
+      "mulai": 609.274,
+      "selesai": 612.404,
       "teks": "Klik Pindahkan Otomatis supaya masuk ke Ready Stok.",
       "sorot": "Pindahkan Otomatis",
       "narasiDari": "[friendly] Klik Pindahkan Otomatis supaya masuk ke redi Stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/147.mp3"
     },
     {
-      "mulai": 613.224,
-      "selesai": 617.494,
+      "mulai": 612.854,
+      "selesai": 617.124,
       "teks": "Yang kurang warna apa? Klik produknya, lalu lihat Rekap Varian.",
       "narasiDari": "[cheerfully] Yang kurang warna apa? Klik produknya, lalu lihat Rekap Varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/148.mp3"
     },
     {
-      "mulai": 617.794,
-      "selesai": 620.824,
+      "mulai": 617.424,
+      "selesai": 620.454,
       "teks": "Klik Sebagian untuk varian yang datangnya belum lengkap.",
       "sorot": "Sebagian",
       "narasiDari": "[friendly] Klik Sebagian untuk varian yang datangnya belum lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/149.mp3"
     },
     {
-      "mulai": 621.124,
-      "selesai": 624.384,
+      "mulai": 620.754,
+      "selesai": 624.014,
       "teks": "Klik Belum untuk varian yang belum datang sama sekali.",
       "sorot": "Belum",
       "narasiDari": "[warmly] Klik Belum untuk varian yang belum datang sama sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/150.mp3"
     },
     {
-      "mulai": 624.684,
-      "selesai": 629.454,
+      "mulai": 624.314,
+      "selesai": 629.084,
       "teks": "Mau mengecek semua produk? Buka Pusat Tindakan, lalu klik Ready Sebagian.",
       "sorot": "Ready Sebagian",
       "narasiDari": "[friendly] Mau mengecek semua produk? Buka Pusat Tindakan, lalu klik redi Sebagian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/151.mp3"
     },
     {
-      "mulai": 629.754,
-      "selesai": 633.244,
+      "mulai": 629.384,
+      "selesai": 632.874,
       "teks": "Varian yang kurang langsung disebut, lengkap dengan jumlahnya.",
       "narasiDari": "[friendly] Varian yang kurang langsung disebut, lengkap dengan jumlahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/152.mp3"
     },
     {
-      "mulai": 633.544,
-      "selesai": 636.094,
+      "mulai": 633.174,
+      "selesai": 635.724,
       "teks": "Jumlah pelanggan yang masih menunggu juga ada.",
       "narasiDari": "[friendly] Jumlah pelanggan yang masih menunggu juga ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/153.mp3"
     },
     {
-      "mulai": 636.394,
-      "selesai": 639.494,
+      "mulai": 636.024,
+      "selesai": 639.124,
       "teks": "Mau menagih sisanya? Klik Buka Detail Produksi.",
       "sorot": "Buka Detail Produksi",
       "narasiDari": "[friendly] Mau menagih sisanya? Klik Buka Detail Produksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/154.mp3"
     },
     {
-      "mulai": 639.794,
-      "selesai": 643.474,
+      "mulai": 639.424,
+      "selesai": 643.104,
       "teks": "Klik Salin & Kirim WA, lalu kirim ke suppliernya.",
       "sorot": "Salin & Kirim WA",
       "narasiDari": "[friendly] Klik Salin dan Kirim w.a., lalu kirim ke suppliernya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/155.mp3"
     },
     {
-      "mulai": 643.774,
-      "selesai": 647.574,
+      "mulai": 643.404,
+      "selesai": 647.204,
       "teks": "Di pesannya sudah tertulis berapa yang datang dari total pesanan.",
       "narasiDari": "[friendly] Di pesannya sudah tertulis berapa yang datang dari total pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/156.mp3"
     },
     {
-      "mulai": 648.024,
-      "selesai": 650.444,
+      "mulai": 647.654,
+      "selesai": 650.074,
       "teks": "Lalu bagaimana dengan barang yang telat?",
       "narasiDari": "[cheerfully] Lalu bagaimana dengan barang yang telat? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/157.mp3"
     },
     {
-      "mulai": 650.744,
-      "selesai": 654.554,
+      "mulai": 650.374,
+      "selesai": 654.184,
       "teks": "Di Pusat Tindakan, klik PO Lewat Estimasi Ready.",
       "sorot": "PO Lewat Estimasi Ready",
       "narasiDari": "[friendly] Di Pusat Tindakan, klik p.o. Lewat Estimasi redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/158.mp3"
     },
     {
-      "mulai": 654.854,
-      "selesai": 659.794,
-      "teks": "Khimar Aluna estimasinya awal Desember, tapi belum datang satu pun.",
-      "narasiDari": "[warmly] Khimar Aluna estimasinya awal Desember, tapi belum datang satu pun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 654.484,
+      "selesai": 659.674,
+      "teks": "Khimar Aluna estimasinya awal Desember, tapi sampai sekarang belum datang.",
+      "narasiDari": "[warmly] Khimar Aluna estimasinya awal Desember, tapi sampai sekarang belum datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/159.mp3"
     },
     {
-      "mulai": 660.094,
-      "selesai": 662.844,
+      "mulai": 659.974,
+      "selesai": 662.724,
       "teks": "Di kartunya tertulis sudah lewat berapa hari.",
       "narasiDari": "[friendly] Di kartunya tertulis sudah lewat berapa hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/160.mp3"
     },
     {
-      "mulai": 663.144,
-      "selesai": 667.184,
+      "mulai": 663.024,
+      "selesai": 667.064,
       "teks": "Yang datang sebagian juga masuk sini kalau estimasinya sudah lewat.",
       "narasiDari": "[friendly] Yang datang sebagian juga masuk sini kalau estimasinya sudah lewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/161.mp3"
     },
     {
-      "mulai": 667.484,
-      "selesai": 669.474,
+      "mulai": 667.364,
+      "selesai": 669.354,
       "teks": "Tanya dulu kabarnya ke supplier.",
       "narasiDari": "[friendly] Tanya dulu kabarnya ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/162.mp3"
     },
     {
-      "mulai": 669.774,
-      "selesai": 673.044,
+      "mulai": 669.654,
+      "selesai": 672.924,
       "teks": "Kalau dapat tanggal baru, klik Ubah Estimasi Ready.",
       "sorot": "Ubah Estimasi Ready",
       "narasiDari": "[friendly] Kalau dapat tanggal baru, klik Ubah Estimasi redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/163.mp3"
     },
     {
-      "mulai": 673.344,
-      "selesai": 676.274,
+      "mulai": 673.224,
+      "selesai": 676.154,
       "teks": "Ganti periode atau bulannya, lalu simpan.",
       "narasiDari": "[friendly] Ganti periode atau bulannya, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/164.mp3"
     },
     {
-      "mulai": 676.574,
-      "selesai": 680.024,
+      "mulai": 676.454,
+      "selesai": 679.904,
       "teks": "Produk tanpa Estimasi Ready tidak pernah muncul di sini.",
       "narasiDari": "[friendly] Produk tanpa Estimasi redi tidak pernah muncul di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/165.mp3"
     },
     {
-      "mulai": 680.324,
-      "selesai": 684.884,
+      "mulai": 680.204,
+      "selesai": 684.764,
       "teks": "Makanya, tiap habis submit, cek estimasinya sudah diisi belum.",
       "narasiDari": "[friendly] Makanya, tiap habis submit, cek estimasinya sudah diisi belum. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/166.mp3"
     },
     {
-      "mulai": 685.334,
-      "selesai": 689.054,
+      "mulai": 685.214,
+      "selesai": 688.934,
       "teks": "Supplier merasa sudah kirim, tapi hitungan Anda beda?",
       "narasiDari": "[cheerfully] Supplier merasa sudah kirim, tapi hitungan Anda beda? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/167.mp3"
     },
     {
-      "mulai": 689.354,
-      "selesai": 694.184,
+      "mulai": 689.234,
+      "selesai": 694.064,
       "teks": "Buka produknya, klik tab Riwayat, lalu pilih Produksi & barang.",
       "sorot": "Riwayat",
       "narasiDari": "[warmly] Buka produknya, klik tab Riwayat, lalu pilih Produksi dan barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/168.mp3"
     },
     {
-      "mulai": 694.484,
-      "selesai": 698.484,
+      "mulai": 694.364,
+      "selesai": 698.364,
       "teks": "Cari tulisan Barang datang. Jumlah tiap varian ada di situ.",
       "sorot": "Barang datang",
       "narasiDari": "[friendly] Cari tulisan Barang datang. Jumlah tiap varian ada di situ. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/169.mp3"
     },
     {
-      "mulai": 698.784,
-      "selesai": 703.404,
+      "mulai": 698.664,
+      "selesai": 703.284,
       "teks": "Yang dihitung cuma pesanan pelanggan. Tambahan stok dicatat di tempat lain.",
       "narasiDari": "[friendly] Yang dihitung cuma pesanan pelanggan. Tambahan stok dicatat di tempat lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/170.mp3"
     },
     {
-      "mulai": 703.704,
-      "selesai": 707.344,
+      "mulai": 703.584,
+      "selesai": 707.224,
       "teks": "Tanggal, jam, dan nama admin yang mencatat juga ada.",
       "narasiDari": "[friendly] Tanggal, jam, dan nama admin yang mencatat juga ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/171.mp3"
     },
     {
-      "mulai": 707.644,
-      "selesai": 711.114,
+      "mulai": 707.524,
+      "selesai": 710.994,
       "teks": "Jadi gampang dicocokkan dengan surat jalan dari supplier.",
       "narasiDari": "[friendly] Jadi gampang dicocokkan dengan surat jalan dari supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/172.mp3"
     },
     {
-      "mulai": 711.564,
-      "selesai": 715.154,
+      "mulai": 711.444,
+      "selesai": 715.034,
       "teks": "Lupa siapa yang menambah stok, dan berapa jumlahnya?",
       "narasiDari": "[cheerfully] Lupa siapa yang menambah stok, dan berapa jumlahnya? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/173.mp3"
     },
     {
-      "mulai": 715.454,
-      "selesai": 719.094,
+      "mulai": 715.334,
+      "selesai": 718.974,
       "teks": "Klik Atur lagi, lalu buka Riwayat di bagian bawah.",
       "sorot": "Atur",
       "narasiDari": "[friendly] Klik Atur lagi, lalu buka Riwayat di bagian bawah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/174.mp3"
     },
     {
-      "mulai": 719.394,
-      "selesai": 723.804,
+      "mulai": 719.274,
+      "selesai": 723.684,
       "teks": "Tertulis Hitam L dari 0 jadi 5 pcs, plus nama adminnya.",
       "narasiDari": "[friendly] Tertulis Hitam L dari nol jadi lima pis, plus nama adminnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/175.mp3"
     },
     {
-      "mulai": 724.104,
-      "selesai": 727.784,
+      "mulai": 723.984,
+      "selesai": 727.664,
       "teks": "Yang 2 pcs tadi ke mana? Buka Riwayat di kartu Sisa PO.",
       "sorot": "Sisa PO",
       "narasiDari": "[friendly] Yang dua pis tadi ke mana? Buka Riwayat di kartu sisa p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/176.mp3"
     },
     {
-      "mulai": 728.084,
-      "selesai": 731.304,
+      "mulai": 727.964,
+      "selesai": 731.184,
       "teks": "Jumlah yang masuk dan tujuannya tertulis di situ.",
       "narasiDari": "[warmly] Jumlah yang masuk dan tujuannya tertulis di situ. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/177.mp3"
     },
     {
-      "mulai": 731.604,
-      "selesai": 736.134,
+      "mulai": 731.484,
+      "selesai": 736.014,
       "teks": "Bisa juga dicek dari halaman Stok. Cari barangnya, lalu klik Kartu.",
       "sorot": "Stok",
       "narasiDari": "[friendly] Bisa juga dicek dari halaman Stok. Cari barangnya, lalu klik Kartu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/178.mp3"
     },
     {
-      "mulai": 736.434,
-      "selesai": 741.394,
+      "mulai": 736.314,
+      "selesai": 741.274,
       "teks": "Tulisan Masuk dari Sisa PO artinya stok itu datang dari PO.",
       "sorot": "Masuk dari Sisa PO",
       "narasiDari": "[friendly] Tulisan Masuk dari sisa p.o. artinya stok itu datang dari p.o. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/179.mp3"
     },
     {
-      "mulai": 741.844,
-      "selesai": 745.334,
+      "mulai": 741.724,
+      "selesai": 745.214,
       "teks": "Semua barang sudah datang? Produknya ada di bagian Ready.",
       "sorot": "Ready",
       "narasiDari": "[cheerfully] Semua barang sudah datang? Produknya ada di bagian redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/180.mp3"
     },
     {
-      "mulai": 745.634,
-      "selesai": 748.944,
+      "mulai": 745.514,
+      "selesai": 748.824,
       "teks": "Sebelum ditinggal, klik Belum Lunas di atas daftarnya.",
       "sorot": "Belum Lunas",
       "narasiDari": "[friendly] Sebelum ditinggal, klik Belum Lunas di atas daftarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/181.mp3"
     },
     {
-      "mulai": 749.244,
-      "selesai": 752.724,
+      "mulai": 749.124,
+      "selesai": 752.604,
       "teks": "Yang muncul berarti masih ada kekurangan ke supplier.",
       "narasiDari": "[friendly] Yang muncul berarti masih ada kekurangan ke supplier. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/182.mp3"
     },
     {
-      "mulai": 753.024,
-      "selesai": 757.374,
+      "mulai": 752.904,
+      "selesai": 757.254,
       "teks": "Cocokkan jumlah barangnya dulu, baru bayar dan catat di Pelunasan.",
       "sorot": "Pelunasan",
       "narasiDari": "[friendly] Cocokkan jumlah barangnya dulu, baru bayar dan catat di Pelunasan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/183.mp3"
     },
     {
-      "mulai": 757.824,
-      "selesai": 762.074,
+      "mulai": 757.704,
+      "selesai": 761.954,
       "teks": "Jadi tiap pagi, mulai dari Closed PO. Ada yang belum disetor?",
       "sorot": "Closed PO",
       "narasiDari": "[cheerfully] Jadi tiap pagi, mulai dari Closed pé-o. Ada yang belum disetor? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/184.mp3"
     },
     {
-      "mulai": 762.374,
-      "selesai": 766.454,
+      "mulai": 762.254,
+      "selesai": 766.334,
       "teks": "Lanjut ke Pusat Tindakan. Ada yang telat atau baru datang sebagian?",
       "sorot": "Pusat Tindakan",
       "narasiDari": "[friendly] Lanjut ke Pusat Tindakan. Ada yang telat atau baru datang sebagian? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/185.mp3"
     },
     {
-      "mulai": 766.754,
-      "selesai": 770.104,
+      "mulai": 766.634,
+      "selesai": 769.984,
       "teks": "Habis setor, submit. Habis transfer, catat.",
       "narasiDari": "[warmly] Habis setor, submit. Habis transfer, catat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/186.mp3"
     },
     {
-      "mulai": 770.404,
-      "selesai": 774.154,
+      "mulai": 770.284,
+      "selesai": 774.034,
       "teks": "Paket datang, tandai ready, lalu tempel label Barcode.",
       "sorot": "Barcode",
       "narasiDari": "[friendly] Paket datang, tandai redi, lalu tempel label Barcode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/187.mp3"
     },
     {
-      "mulai": 774.454,
-      "selesai": 778.034,
+      "mulai": 774.334,
+      "selesai": 777.914,
       "teks": "Coba buka Closed PO Anda sekarang, masih ada yang tertinggal?",
       "narasiDari": "[cheerfully] Coba buka Closed pé-o Anda sekarang, masih ada yang tertinggal? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/188.mp3"
     },
     {
-      "mulai": 778.334,
-      "selesai": 779.884,
+      "mulai": 778.214,
+      "selesai": 779.764,
       "teks": "Selamat bekerja!",
       "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A30-urus-supplier/189.mp3"

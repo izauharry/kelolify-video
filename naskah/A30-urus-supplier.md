@@ -1,6 +1,6 @@
 # A30 · Patokan admin urus supplier (serial tutorial admin)
 
-- **Status:** naskah versi 3 (186 kalimat, 21 langkah, perkiraan ±14 menit), DISETUJUI pemilik 25 Des 2026 23.04 WIB. Versi 1 disetujui pemilik 25 Des 2026 22.24 WIB dengan tambahan (dua arti setor, dua mode Biaya Produksi, Cetak Barcode); 22.35 WIB ditambah tambahan stok, pembagiannya, dan riwayatnya. Alur dicoba di toko contoh 26 Des 2026 00.20 WIB: cocok, empat penyesuaian kecil (jadi 189 kalimat; lihat Hasil uji alur). Suara dan layar belum dibuat.
+- **Status:** naskah versi 3 (189 kalimat, 21 langkah, 12:59), DISETUJUI pemilik 25 Des 2026 23.04 WIB. Versi 1 disetujui pemilik 25 Des 2026 22.24 WIB dengan tambahan (dua arti setor, dua mode Biaya Produksi, Cetak Barcode); 22.35 WIB ditambah tambahan stok, pembagiannya, dan riwayatnya. Alur dicoba di toko contoh 26 Des 2026 00.20 WIB: cocok, empat penyesuaian kecil (jadi 189 kalimat; lihat Hasil uji alur). Suara 12:59 dikirim 26 Des ±10.45 WIB (menunggu persetujuan), layar 21 langkah direkam 26 Des.
 - **Data:** `naskah/tutorial/A30-urus-supplier.json`. SOP: skill `buat-episode` §9 dan §7b. Layar HP 9:16, sapaan Anda.
 - **Penonton:** admin yang mengurus supplier. Permintaan pemilik 25 Des 2026: patokan belum disetor, belum ready, datang sebagian, catat DP dan riwayatnya, ditambah Pusat Tindakan untuk barang yang lewat estimasi.
 - **Batas dengan episode lain:** A07 = cara kerja halaman PreOrder; A29 = Biaya Produksi lengkap (Saldo Merek, tagihan supplier, ongkir, HPP). Di sini hanya di mana mengeceknya dan apa yang langsung dicatat.
