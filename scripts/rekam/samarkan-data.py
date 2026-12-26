@@ -98,7 +98,7 @@ def cari(g, f):
         if jl is not None and jl + 1 < len(l) and l[jl + 1][0] != '...':
             r = l[jl + 1:]; H.append((r[0][1], min(w[2] for w in r), max(w[3] for w in r), max(w[4] for w in r))); continue
         for t, x0, y0, x1, y1 in l:
-            if t in RAHASIA: H.append((x0, y0, x1, y1)); continue
+            if t.strip('.,') in RAHASIA: H.append((x0, y0, x1, y1)); continue
             if re.fullmatch(r'[\w.]+@[\w.]+', t):
                 k = huruf(g, x0, y0, x1, y1); H.append((k[1][0], y0, x1, y1)); continue
             m = re.search(r'(08[\d]{3,})$', t)
