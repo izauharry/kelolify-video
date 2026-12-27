@@ -1,0 +1,354 @@
+{
+ "01": {
+  "tambah": [
+   {
+    "no": 9.5,
+    "jenis": "sorot",
+    "label": "uangnya satu per satu",
+    "k": 6,
+    "w": "uangnya",
+    "w2": "satu#2",
+    "kotak": {
+     "x": 200,
+     "y": 239,
+     "w": 161,
+     "h": 84
+    }
+   }
+  ]
+ },
+ "02": {
+  "2": {
+   "w": "pastikan",
+   "w2": "saja"
+  }
+ },
+ "04": {
+  "tambah": [
+   {
+    "no": 4.5,
+    "jenis": "sorot",
+    "label": "harga jual",
+    "k": 22,
+    "w": "Rp200.000",
+    "w2": "Shopee.",
+    "kotak": {
+     "x": 33,
+     "y": 281.0,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 5.5,
+    "jenis": "sorot",
+    "label": "biaya Shopee",
+    "k": 23,
+    "w": "Rp30.000,",
+    "w2": "Rp30.000,",
+    "kotak": {
+     "x": 33,
+     "y": 330.6,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 6.5,
+    "jenis": "sorot",
+    "label": "dana diterima",
+    "k": 23,
+    "w": "diterima",
+    "w2": "Rp170.000.",
+    "kotak": {
+     "x": 33,
+     "y": 380.2,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 7.5,
+    "jenis": "sorot",
+    "label": "modal gamis",
+    "k": 24,
+    "w": "Rp110.000.",
+    "w2": "Rp110.000.",
+    "kotak": {
+     "x": 33,
+     "y": 429.8,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 8.5,
+    "jenis": "sorot",
+    "label": "sisa",
+    "k": 24,
+    "w": "sisanya",
+    "w2": "Rp60.000.",
+    "kotak": {
+     "x": 33,
+     "y": 479.4,
+     "w": 324,
+     "h": 56
+    }
+   }
+  ]
+ },
+ "07": {
+  "tambah": [
+   {
+    "no": 2.5,
+    "jenis": "sorot",
+    "label": "rincian tidak cocok",
+    "k": 39,
+    "w": "rinciannya",
+    "w2": "cocok.",
+    "kotak": {
+     "x": 30,
+     "y": 328,
+     "w": 330,
+     "h": 80
+    }
+   }
+  ]
+ },
+ "09": {
+  "3": {
+   "kotak": {
+    "x": 183,
+    "y": 337,
+    "w": 146,
+    "h": 48
+   }
+  },
+  "tambah": [
+   {
+    "no": 3.5,
+    "jenis": "sorot",
+    "label": "menunggu barang",
+    "k": 52,
+    "w": "akibat",
+    "w2": "paham.",
+    "kotak": {
+     "x": 32,
+     "y": 337,
+     "w": 149,
+     "h": 48
+    }
+   },
+   {
+    "no": 7.5,
+    "jenis": "sorot",
+    "label": "penjualan nol",
+    "k": 55,
+    "w": "nol.",
+    "w2": "nol.",
+    "kotak": {
+     "x": 33,
+     "y": 281.0,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 8.5,
+    "jenis": "sorot",
+    "label": "stok kembali",
+    "k": 55,
+    "w": "stoknya",
+    "w2": "kembali.",
+    "kotak": {
+     "x": 33,
+     "y": 330.6,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 9.5,
+    "jenis": "sorot",
+    "label": "rugi modal",
+    "k": 56,
+    "w": "modal",
+    "w2": 0,
+    "kotak": {
+     "x": 33,
+     "y": 380.2,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 13.5,
+    "jenis": "sorot",
+    "label": "beli dua",
+    "k": 58,
+    "w": "dua",
+    "w2": "gamis,",
+    "kotak": {
+     "x": 33,
+     "y": 281.0,
+     "w": 324,
+     "h": 56
+    }
+   }
+  ]
+ },
+ "12": {
+  "tambah": [
+   {
+    "no": 13.5,
+    "jenis": "sorot",
+    "label": "rekening BCA dipakai",
+    "k": 83,
+    "w": "sekarang,",
+    "w2": "berikutnya",
+    "kotak": {
+     "x": 28,
+     "y": 186,
+     "w": 334,
+     "h": 38
+    }
+   }
+  ]
+ },
+ "13": {
+  "tambah": [
+   {
+    "no": 13.5,
+    "jenis": "sorot",
+    "label": "ongkos penarikan",
+    "k": 92,
+    "w": "ongkos",
+    "w2": "penarikan",
+    "kotak": {
+     "x": 11,
+     "y": 562,
+     "w": 368,
+     "h": 30
+    }
+   },
+   {
+    "no": 14.5,
+    "jenis": "sorot",
+    "label": "ganti rugi",
+    "k": 93,
+    "w": "ganti",
+    "w2": "rugi,",
+    "kotak": {
+     "x": 11,
+     "y": 562,
+     "w": 368,
+     "h": 30
+    }
+   }
+  ]
+ },
+ "18": {
+  "tambah": [
+   {
+    "no": 9.5,
+    "jenis": "sorot",
+    "label": "PPN 11 persen",
+    "k": 127,
+    "w": "11",
+    "w2": "persen.",
+    "kotak": {
+     "x": 33,
+     "y": 318.6,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 9.7,
+    "jenis": "sorot",
+    "label": "iklan Rp100.000",
+    "k": 128,
+    "w": "iklan",
+    "w2": "Rp100.000",
+    "kotak": {
+     "x": 33,
+     "y": 269.0,
+     "w": 324,
+     "h": 56
+    }
+   }
+  ]
+ },
+ "19": {
+  "tambah": [
+   {
+    "no": 10.5,
+    "jenis": "sorot",
+    "label": "sisa 30 persen",
+    "k": 135,
+    "w": "persen",
+    "w2": "Rp300.000.",
+    "kotak": {
+     "x": 33,
+     "y": 280.0,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 11.5,
+    "jenis": "sorot",
+    "label": "iklan dan PPN",
+    "k": 136,
+    "w": "iklan",
+    "w2": "Rp222.000,",
+    "kotak": {
+     "x": 33,
+     "y": 329.6,
+     "w": 324,
+     "h": 56
+    }
+   }
+  ]
+ },
+ "20": {
+  "tambah": [
+   {
+    "no": 7.5,
+    "jenis": "sorot",
+    "label": "sisa",
+    "k": 139,
+    "w": "Rp180.000,",
+    "w2": "Rp180.000,",
+    "kotak": {
+     "x": 33,
+     "y": 280.0,
+     "w": 324,
+     "h": 56
+    }
+   },
+   {
+    "no": 8.5,
+    "jenis": "sorot",
+    "label": "iklannya",
+    "k": 139,
+    "w": "Rp222.000.",
+    "w2": "Rp222.000.",
+    "kotak": {
+     "x": 33,
+     "y": 329.6,
+     "w": 324,
+     "h": 56
+    }
+   }
+  ],
+  "10": {
+   "w": "Rp42.000,"
+  }
+ },
+ "26": {
+  "2": {
+   "w": 0.25
+  }
+ }
+}
