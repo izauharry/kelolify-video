@@ -352,6 +352,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   selebar layar tidak muat dan gambar di bawah tengah tertutup subtitle, padahal cek-sop lolos. Persempit kotaknya ke bagian yang dibahas lewat `-geser.json`.
   Sorot baru di `"tambah"` memakai `no` pecahan (2.5); nomor yang sama dengan butir lain tercampur isinya. Sorot di atas gambar yang baru berganti mulai ±0,2 dtk sesudahnya.
 - **Transaksi yang sudah dibatalkan atau dibayar tidak bisa direkam ulang**: siapkan cara memotret "sebelum" di berkas langkahnya (`SEBELUM=<nomor struk>` di `A24-langkah.cjs`).
+- **Kertas hitungan yang barisnya muncul satu per satu** (A36, 27 Des 2026): `panjangkan-sorot.py` memajukan sorot yang singkat ke layar yang masih kosong, jadi kotaknya
+  menyorot baris yang belum ada lalu hilang saat barisnya muncul. Sorot baris baru minimal 0,2 dtk sesudah gambarnya berganti dan 0,8 dtk lamanya; sesudah panjangkan-sorot,
+  bandingkan `tampilSejak` di JSON dengan keluaran `--cek`. Nomor panjang di contoh isian (placeholder) ikut disamarkan, karena cek-sop membacanya sebagai data pribadi.
 - `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
