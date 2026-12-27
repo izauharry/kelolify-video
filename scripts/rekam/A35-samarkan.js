@@ -11,6 +11,7 @@
     .replace(/(?<![\d.#])62(8\d{2})\d{6,11}(?!\d)/g, (n, a) => `62${a}` + titik.repeat(7))
     .replace(/\bJ[XPO]\d{6,}\b/g, 'JX' + titik.repeat(7))
     .replace(/\bJl\.? [^,\n]+/g, 'Jl. ' + titik.repeat(6))
+    .replace(/Coblong/g, titik.repeat(6)).replace(/\b40131\b/g, titik.repeat(5))
     .replace(/UJI [A-Z0-9]+( [A-Z0-9]*\d+)?( [A-Za-z]+\d*)?/g, (x) => (peta[x] ??= NAMA[ke++ % NAMA.length]));
   let jalan = false;
   const sapu = () => {

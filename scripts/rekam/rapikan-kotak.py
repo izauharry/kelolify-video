@@ -8,7 +8,7 @@ F = f'public/rekaman/{sys.argv[1]}'
 d = json.load(open(F + '.json')); L, T = d['lebar'], d['tinggi']
 
 def bingkai(k):
-    return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(max(0, round(k['t'] - .1, 3))), '-i', F + '.mp4', '-frames:v', '1', '-vf', f'scale={L}:{T},format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout, np.uint8).reshape(T, L).astype(int)
+    return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(max(0, round(k['t'] + (.15 if k.get('sorot') else -.1), 3))), '-i', F + '.mp4', '-frames:v', '1', '-vf', f'scale={L}:{T},format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout, np.uint8).reshape(T, L).astype(int)
 
 with ThreadPoolExecutor(4) as p: gambar = list(p.map(bingkai, d['ketukan']))
 for k, g in zip(d['ketukan'], gambar):
@@ -24,5 +24,22 @@ for k, g in zip(d['ketukan'], gambar):
         print('  TIDAK KETEMU', k['label'], k['t']); return tepi
     a, b = cari(atas, -3.5, -.5), cari(bawah, .5, 3.5)
     if (a, b) != (atas, bawah): print(k['t'], k['label'], 'atas', round(a - atas), 'bawah', round(b - bawah)); k['y'], k['h'] = a, b - a
+# Tepi kiri/kanan sorot pendek di tengah tulisan (potongan nomor, mis. "0001" di INV2612270001): geser ke sela huruf terdekat, dengan ukuran cek-sop yang sama.
+def skor(g, x, y, h):
+    ys = np.clip(np.floor(np.linspace(y, y + h, max(2, round(h))) + .5).astype(int), 0, T - 1)
+    def n(q):
+        c = int((np.abs(np.diff(g[ys, min(L - 1, max(0, int(q + .5)))].astype(int))) > 40).sum())
+        return 0 if len(ys) < 40 and c < 2 else c / len(ys)
+    return min(n(x - 3), n(x), n(x + 3)), n(x)
+for k, g in zip(d['ketukan'], gambar):
+    if not k.get('sorot'): continue
+    for sisi in ('kiri', 'kanan'):
+        x = k['x'] + (k['w'] if sisi == 'kanan' else 0)
+        if x <= 1 or x >= L - 1 or skor(g, x, k['y'], k['h'])[0] <= .02: continue
+        baik = [o / 2 for o in range(-10, 11) if skor(g, x + o / 2, k['y'], k['h'])[1] <= .02]
+        if not baik: print('  TIDAK KETEMU', sisi, k['label'], k['t']); continue
+        o = min(baik, key=abs); print(k['t'], k['label'], sisi, o)
+        if sisi == 'kiri': k['x'] += o; k['w'] -= o
+        else: k['w'] += o
 json.dump(d, open(F + '.json', 'w'), indent=1, ensure_ascii=False)
 subprocess.run(['python3', 'scripts/rekam/tampil-sampai.py', sys.argv[1]], check=True)
