@@ -1,6 +1,6 @@
 # A37 · Stok website dan Shopee selalu sama (serial tutorial admin)
 
-- **Status:** naskah disetujui pemilik 27 Des 2026 15.40 WIB. Suara Laras 185 kalimat jadi (13:43), menunggu persetujuan pemilik. Rekaman belum dibuat.
+- **Status:** naskah disetujui pemilik 27 Des 2026 15.40 WIB. Suara Laras 185 kalimat jadi (13:44), menunggu persetujuan pemilik. Rekaman belum dibuat.
 - **Data:** `naskah/tutorial/A37-setelan-produk-shopee.json` (23 langkah, 185 kalimat, perkiraan 15 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Asal:** pemilik 27 Des 2026: bagian owner untuk Shopee dibuat dua video, A36 uang dan A37 setelan serta produk. Rencana disetujui 27 Des 2026.
 - **Batas isi:** memproses pesanan di A20 baru; biaya, retur, saldo, iklan, dan laporan di A36.

@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A37-setelan-produk-shopee",
   "potong": {
     "mulai": 0,
-    "selesai": 823.51
+    "selesai": 824.63
   },
   "langkah": [
     {
@@ -31,102 +31,102 @@
     {
       "nomor": 4,
       "judul": "Nyalakan Pesanan Shopee",
-      "mulai": 133.36
+      "mulai": 133.57
     },
     {
       "nomor": 5,
       "judul": "Nyalakan Sinkron stok",
-      "mulai": 174.06
+      "mulai": 174.27
     },
     {
       "nomor": 6,
       "judul": "Cek tabel Stok berbeda",
-      "mulai": 200.8
+      "mulai": 201.01
     },
     {
       "nomor": 7,
       "judul": "Kenaikan harga di Shopee",
-      "mulai": 241.15
+      "mulai": 241.69
     },
     {
       "nomor": 8,
       "judul": "Sesudah dibuat, tampil atau tidak",
-      "mulai": 268.48
+      "mulai": 269.02
     },
     {
       "nomor": 9,
       "judul": "Deskripsi dan ukuran paket",
-      "mulai": 291.19
+      "mulai": 291.73
     },
     {
       "nomor": 10,
       "judul": "Tombol Order Via Shopee",
-      "mulai": 328.47
+      "mulai": 329.01
     },
     {
       "nomor": 11,
       "judul": "Foto paket untuk bukti retur",
-      "mulai": 356.61
+      "mulai": 357.15
     },
     {
       "nomor": 12,
       "judul": "Arti logo di daftar Produk",
-      "mulai": 373.45
+      "mulai": 373.99
     },
     {
       "nomor": 13,
       "judul": "Buka tab Marketplace",
-      "mulai": 410.22
+      "mulai": 410.76
     },
     {
       "nomor": 14,
       "judul": "Buat produk baru di Shopee",
-      "mulai": 442.87
+      "mulai": 443.321
     },
     {
       "nomor": 15,
       "judul": "Tautkan ke produk yang sudah ada",
-      "mulai": 491.49
+      "mulai": 491.941
     },
     {
       "nomor": 16,
       "judul": "Varian yang belum tertaut",
-      "mulai": 522.29
+      "mulai": 522.741
     },
     {
       "nomor": 17,
       "judul": "Jeda sinkron saat flash sale",
-      "mulai": 558.99
+      "mulai": 559.671
     },
     {
       "nomor": 18,
       "judul": "Lepas tautan",
-      "mulai": 594.46
+      "mulai": 595.141
     },
     {
       "nomor": 19,
       "judul": "Tautan produk sekaligus",
-      "mulai": 611.67
+      "mulai": 612.791
     },
     {
       "nomor": 20,
       "judul": "Buat banyak produk di Shopee",
-      "mulai": 672.3
+      "mulai": 673.421
     },
     {
       "nomor": 21,
       "judul": "Impor dari Shopee",
-      "mulai": 716.84
+      "mulai": 717.961
     },
     {
       "nomor": 22,
       "judul": "Izin toko di Koneksi",
-      "mulai": 760.96
+      "mulai": 762.081
     },
     {
       "nomor": 23,
       "judul": "Patokan owner",
-      "mulai": 797.31
+      "mulai": 798.431
     }
   ],
   "kalimat": [
@@ -307,1120 +307,1120 @@
     },
     {
       "mulai": 110.85,
-      "selesai": 114.34,
+      "selesai": 114.55,
       "teks": "Klik Lihat kiriman stok untuk melihat stok yang dikirim ke Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/026.mp3",
-      "narasiDari": "[friendly] Klik Lihat kiriman stok untuk melihat stok yang dikirim ke Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Klik Lihat kiriman stok, untuk melihat stok yang dikirim ke Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 114.64,
-      "selesai": 119.87,
+      "mulai": 114.85,
+      "selesai": 120.08,
       "teks": "Menunggu artinya masih antre. Gagal artinya perlu dikirim ulang.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/027.mp3",
       "narasiDari": "[warmly] Menunggu artinya masih antre. Gagal artinya perlu dikirim ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 120.17,
-      "selesai": 124.63,
+      "mulai": 120.38,
+      "selesai": 124.84,
       "teks": "Ada juga Periksa Semua Sekarang, untuk mencocokkan stok saat itu juga.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/028.mp3",
       "narasiDari": "[friendly] Ada juga Periksa Semua Sekarang, untuk mencocokkan stok saat itu juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 124.93,
-      "selesai": 128.26,
+      "mulai": 125.14,
+      "selesai": 128.47,
       "teks": "Angka yang berbeda di Shopee diganti dengan stok website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/029.mp3",
       "narasiDari": "[cheerfully] Angka yang berbeda di Shopee diganti dengan stok website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 128.56,
-      "selesai": 133.26,
+      "mulai": 128.77,
+      "selesai": 133.47,
       "teks": "Tiap malam stoknya juga diperiksa otomatis, jadi tidak perlu sering diklik.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/030.mp3",
       "narasiDari": "[friendly] Tiap malam stoknya juga diperiksa otomatis, jadi tidak perlu sering diklik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 133.71,
-      "selesai": 139.16,
+      "mulai": 133.92,
+      "selesai": 139.37,
       "teks": "Sekarang kita nyalakan Toko Contoh Cabang. Klik tab Setelan, lalu pilih tokonya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/031.mp3",
       "narasiDari": "[warmly] Sekarang kita nyalakan Toko Contoh Cabang. Klik tab Setelan, lalu pilih tokonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 139.46,
-      "selesai": 143.67,
+      "mulai": 139.67,
+      "selesai": 143.88,
       "teks": "Di Sinkron otomatis ada dua saklar, dan arahnya berlawanan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/032.mp3",
       "narasiDari": "[friendly] Di Sinkron otomatis ada dua saklar, dan arahnya berlawanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 143.97,
-      "selesai": 147.43,
+      "mulai": 144.18,
+      "selesai": 147.64,
       "teks": "Pesanan Shopee arahnya dari Shopee ke website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/033.mp3",
       "narasiDari": "[cheerfully] Pesanan Shopee arahnya dari Shopee ke website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 147.73,
-      "selesai": 151.02,
+      "mulai": 147.94,
+      "selesai": 151.23,
       "teks": "Ada yang beli di Shopee, stok website ikut berkurang.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/034.mp3",
       "narasiDari": "[friendly] Ada yang beli di Shopee, stok website ikut berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 151.32,
-      "selesai": 155.48,
+      "mulai": 151.53,
+      "selesai": 155.69,
       "teks": "Klik saklarnya, baca keterangannya, lalu klik Nyalakan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/035.mp3",
       "narasiDari": "[warmly] Klik saklarnya, baca keterangannya, lalu klik Nyalakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 155.78,
-      "selesai": 158.96,
+      "mulai": 155.99,
+      "selesai": 159.17,
       "teks": "Stoknya berkurang saat pesanan sudah siap dikirim.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/036.mp3",
       "narasiDari": "[friendly] Stoknya berkurang saat pesanan sudah siap dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 159.26,
-      "selesai": 162.32,
+      "mulai": 159.47,
+      "selesai": 162.53,
       "teks": "Yang dihitung hanya pesanan yang dibuat mulai sekarang.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/037.mp3",
       "narasiDari": "[cheerfully] Yang dihitung hanya pesanan yang dibuat mulai sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 162.62,
-      "selesai": 165.66,
+      "mulai": 162.83,
+      "selesai": 165.87,
       "teks": "Pesanan sebelum itu dimasukkan lewat Catat Manual.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/038.mp3",
       "narasiDari": "[friendly] Pesanan sebelum itu dimasukkan lewat Catat Manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 165.96,
-      "selesai": 169.23,
+      "mulai": 166.17,
+      "selesai": 169.44,
       "teks": "Kalau muncul tombol Nyalakan Potong Stok, klik juga.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/039.mp3",
       "narasiDari": "[warmly] Kalau muncul tombol Nyalakan Potong Stok, klik juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 169.53,
-      "selesai": 173.96,
+      "mulai": 169.74,
+      "selesai": 174.17,
       "teks": "Tanpa itu, pesanannya masuk, tapi stok website belum berkurang.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/040.mp3",
       "narasiDari": "[friendly] Tanpa itu, pesanannya masuk, tapi stok website belum berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 174.41,
-      "selesai": 178.84,
+      "mulai": 174.62,
+      "selesai": 179.05,
       "teks": "Saklar kedua, Sinkron stok. Arahnya dari website ke Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/041.mp3",
       "narasiDari": "[cheerfully] Saklar kedua, Sinkron stok. Arahnya dari website ke Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 179.14,
-      "selesai": 183.21,
+      "mulai": 179.35,
+      "selesai": 183.42,
       "teks": "Barang laku di website atau di toko, stok Shopee ikut berkurang.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/042.mp3",
       "narasiDari": "[friendly] Barang laku di website atau di toko, stok Shopee ikut berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 183.51,
-      "selesai": 188.25,
+      "mulai": 183.72,
+      "selesai": 188.46,
       "teks": "Barang baru datang dan stoknya ditambah, Shopee juga ikut bertambah.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/043.mp3",
       "narasiDari": "[warmly] Barang baru datang dan stoknya ditambah, Shopee juga ikut bertambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 188.55,
-      "selesai": 192.17,
+      "mulai": 188.76,
+      "selesai": 192.38,
       "teks": "Yang dikirim hanya stok. Harga di Shopee tidak ikut berubah.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/044.mp3",
       "narasiDari": "[friendly] Yang dikirim hanya stok. Harga di Shopee tidak ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 192.47,
-      "selesai": 196.54,
+      "mulai": 192.68,
+      "selesai": 196.75,
       "teks": "Saklar ini baru bisa dinyalakan kalau Pesanan Shopee sudah menyala.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/045.mp3",
       "narasiDari": "[cheerfully] Saklar ini baru bisa dinyalakan kalau Pesanan Shopee sudah menyala. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 196.84,
-      "selesai": 200.7,
+      "mulai": 197.05,
+      "selesai": 200.91,
       "teks": "Kalau Pesanan Shopee dimatikan, Sinkron stok juga ikut mati.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/046.mp3",
       "narasiDari": "[friendly] Kalau Pesanan Shopee dimatikan, Sinkron stok juga ikut mati. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 201.15,
-      "selesai": 205.14,
+      "mulai": 201.36,
+      "selesai": 205.35,
       "teks": "Klik saklarnya. Sebelum menyala, muncul tabel Stok berbeda.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/047.mp3",
       "narasiDari": "[warmly] Klik saklarnya. Sebelum menyala, muncul tabel Stok berbeda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 205.44,
-      "selesai": 210.14,
+      "mulai": 205.65,
+      "selesai": 210.35,
       "teks": "Sekarang adalah stok di Shopee. Jadi adalah stok sesudah disamakan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/048.mp3",
       "narasiDari": "[friendly] Sekarang adalah stok di Shopee. Jadi adalah stok sesudah disamakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 210.44,
-      "selesai": 214.5,
+      "mulai": 210.65,
+      "selesai": 214.71,
       "teks": "Gamis Aruna Black M di Shopee 12, nanti jadi 8.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/049.mp3",
       "narasiDari": "[cheerfully] Gamis Aruna Black M di Shopee dua belas, nanti jadi delapan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 214.8,
-      "selesai": 218.43,
+      "mulai": 215.01,
+      "selesai": 218.64,
       "teks": "Gamis Aruna Navy L di Shopee 3, nanti jadi 5.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/050.mp3",
       "narasiDari": "[friendly] Gamis Aruna Navy L di Shopee tiga, nanti jadi lima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 218.73,
-      "selesai": 224.06,
+      "mulai": 218.94,
+      "selesai": 224.6,
       "teks": "Khimar Naura di Shopee 4, padahal di website habis. Nanti jadi 0.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/051.mp3",
-      "narasiDari": "[warmly] Khimar Naura di Shopee empat, padahal di website habis. Nanti jadi nol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[warmly] Khimar Naura di Shopee empat, padahal di website habis. Nanti, jadi nol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 224.36,
-      "selesai": 228.59,
+      "mulai": 224.9,
+      "selesai": 229.13,
       "teks": "Patokannya stok website, jadi pastikan stok websitenya yang benar.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/052.mp3",
       "narasiDari": "[friendly] Patokannya stok website, jadi pastikan stok websitenya yang benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 228.89,
-      "selesai": 233.69,
+      "mulai": 229.43,
+      "selesai": 234.23,
       "teks": "Kalau ragu, tutup dulu, hitung barangnya, lalu betulkan stok website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/053.mp3",
       "narasiDari": "[cheerfully] Kalau ragu, tutup dulu, hitung barangnya, lalu betulkan stok website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 233.99,
-      "selesai": 236.5,
+      "mulai": 234.53,
+      "selesai": 237.04,
       "teks": "Kalau sudah benar, baru klik Nyalakan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/054.mp3",
       "narasiDari": "[friendly] Kalau sudah benar, baru klik Nyalakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 236.8,
-      "selesai": 241.05,
+      "mulai": 237.34,
+      "selesai": 241.59,
       "teks": "Tabelnya bilang belum ada produk yang tertaut? Tautkan dulu produknya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/055.mp3",
       "narasiDari": "[warmly] Tabelnya bilang belum ada produk yang tertaut? Tautkan dulu produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 241.5,
-      "selesai": 245.6,
+      "mulai": 242.04,
+      "selesai": 246.14,
       "teks": "Geser ke Produk baru di Shopee. Ini aturan untuk produk dari website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/056.mp3",
       "narasiDari": "[friendly] Geser ke Produk baru di Shopee. Ini aturan untuk produk dari website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 245.9,
-      "selesai": 251.06,
+      "mulai": 246.44,
+      "selesai": 251.6,
       "teks": "Pertama, Kenaikan harga, karena Shopee memotong biaya dari tiap penjualan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/057.mp3",
       "narasiDari": "[cheerfully] Pertama, Kenaikan harga, karena Shopee memotong biaya dari tiap penjualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 251.36,
-      "selesai": 254.03,
+      "mulai": 251.9,
+      "selesai": 254.57,
       "teks": "Misalnya kita isi 10 persen.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/058.mp3",
       "narasiDari": "[friendly] Misalnya kita isi sepuluh persen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 254.33,
-      "selesai": 260.17,
+      "mulai": 254.87,
+      "selesai": 260.71,
       "teks": "Gamis Aruna di website Rp200.000, di Shopee jadi Rp220.000.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/059.mp3",
       "narasiDari": "[warmly] Gamis Aruna di website dua ratus ribu rupiah, di Shopee jadi dua ratus dua puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 260.47,
-      "selesai": 264.27,
+      "mulai": 261.01,
+      "selesai": 264.81,
       "teks": "Kalau harganya mau sama, isi 0. Jangan dikosongkan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/060.mp3",
       "narasiDari": "[friendly] Kalau harganya mau sama, isi nol. Jangan dikosongkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 264.57,
-      "selesai": 268.38,
+      "mulai": 265.11,
+      "selesai": 268.92,
       "teks": "Selama masih kosong, produk baru belum bisa dibuat di Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/061.mp3",
       "narasiDari": "[cheerfully] Selama masih kosong, produk baru belum bisa dibuat di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 268.83,
-      "selesai": 272.37,
+      "mulai": 269.37,
+      "selesai": 272.91,
       "teks": "Berikutnya, Sesudah dibuat. Pilihannya ada dua.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/062.mp3",
       "narasiDari": "[friendly] Berikutnya, Sesudah dibuat. Pilihannya ada dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 272.67,
-      "selesai": 278.27,
+      "mulai": 273.21,
+      "selesai": 278.81,
       "teks": "Tersembunyi dulu: produknya sudah ada di Shopee, tapi pembeli belum bisa melihatnya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/063.mp3",
       "narasiDari": "[warmly] Tersembunyi dulu: produknya sudah ada di Shopee, tapi pembeli belum bisa melihatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 278.57,
-      "selesai": 282.97,
+      "mulai": 279.11,
+      "selesai": 283.51,
       "teks": "Pilih ini kalau baru mulai, supaya foto dan harganya bisa dicek dulu.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/064.mp3",
       "narasiDari": "[friendly] Pilih ini kalau baru mulai, supaya foto dan harganya bisa dicek dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 283.27,
-      "selesai": 286.28,
+      "mulai": 283.81,
+      "selesai": 286.82,
       "teks": "Langsung tampil: produknya bisa langsung dibeli.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/065.mp3",
       "narasiDari": "[cheerfully] Langsung tampil: produknya bisa langsung dibeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 286.58,
-      "selesai": 291.09,
+      "mulai": 287.12,
+      "selesai": 291.63,
       "teks": "Yang stoknya 0 tetap tersembunyi, walaupun pilihannya Langsung tampil.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/066.mp3",
       "narasiDari": "[friendly] Yang stoknya nol tetap tersembunyi, walaupun pilihannya Langsung tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 291.54,
-      "selesai": 296.33,
+      "mulai": 292.08,
+      "selesai": 296.87,
       "teks": "Sekarang Deskripsi. Di website, isinya sering ada nomor WA.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/067.mp3",
       "narasiDari": "[warmly] Sekarang Deskripsi. Di website, isinya sering ada nomor w.a. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 296.63,
-      "selesai": 299.34,
+      "mulai": 297.17,
+      "selesai": 299.88,
       "teks": "Centang baris yang tidak boleh ikut ke Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/068.mp3",
       "narasiDari": "[friendly] Centang baris yang tidak boleh ikut ke Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 299.64,
-      "selesai": 305.16,
+      "mulai": 300.18,
+      "selesai": 305.7,
       "teks": "Bisa daftar harga, minimal order, harga grosir, nomor WA, dan tautan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/069.mp3",
       "narasiDari": "[cheerfully] Bisa daftar harga, minimal order, harga grosir, nomor w.a., dan tautan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 305.46,
-      "selesai": 310.48,
+      "mulai": 306.0,
+      "selesai": 311.02,
       "teks": "Deskripsi di website tetap utuh. Aturan ini berlaku untuk semua toko Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/070.mp3",
       "narasiDari": "[friendly] Deskripsi di website tetap utuh. Aturan ini berlaku untuk semua toko Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 310.78,
-      "selesai": 315.93,
+      "mulai": 311.32,
+      "selesai": 316.47,
       "teks": "Ukuran paket diisi panjang, lebar, dan tinggi kemasan yang biasa dipakai.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/071.mp3",
       "narasiDari": "[warmly] Ukuran paket diisi panjang, lebar, dan tinggi kemasan yang biasa dipakai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 316.23,
-      "selesai": 319.52,
+      "mulai": 316.77,
+      "selesai": 320.06,
       "teks": "Panduan ukuran diisi gambar tabel ukuran baju.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/072.mp3",
       "narasiDari": "[friendly] Panduan ukuran diisi gambar tabel ukuran baju. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 319.82,
-      "selesai": 323.15,
+      "mulai": 320.36,
+      "selesai": 323.69,
       "teks": "Dua-duanya dipakai kalau kategorinya mewajibkan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/073.mp3",
       "narasiDari": "[cheerfully] Dua-duanya dipakai kalau kategorinya mewajibkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 323.45,
-      "selesai": 328.37,
+      "mulai": 323.99,
+      "selesai": 328.91,
       "teks": "Selesai mengisi, klik Simpan di bawah. Saklar dan gambar tersimpan sendiri.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/074.mp3",
       "narasiDari": "[friendly] Selesai mengisi, klik Simpan di bawah. Saklar dan gambar tersimpan sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 328.82,
-      "selesai": 333.23,
+      "mulai": 329.36,
+      "selesai": 333.77,
       "teks": "Geser lagi ke Halaman produk website. Ada Tombol Order Via Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/075.mp3",
       "narasiDari": "[warmly] Geser lagi ke Halaman produk website. Ada Tombol Order Via Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 333.53,
-      "selesai": 337.87,
+      "mulai": 334.07,
+      "selesai": 338.41,
       "teks": "Dengan tombol ini, pembeli langsung dibawa ke produk yang sama di Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/076.mp3",
       "narasiDari": "[friendly] Dengan tombol ini, pembeli langsung dibawa ke produk yang sama di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 338.17,
-      "selesai": 343.11,
+      "mulai": 338.71,
+      "selesai": 343.65,
       "teks": "Tombolnya muncul kalau produknya tertaut, tampil di Shopee, dan ada stoknya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/077.mp3",
       "narasiDari": "[cheerfully] Tombolnya muncul kalau produknya tertaut, tampil di Shopee, dan ada stoknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 343.41,
-      "selesai": 347.07,
+      "mulai": 343.95,
+      "selesai": 347.61,
       "teks": "Punya dua toko Shopee? Tujuannya hanya bisa satu toko.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/078.mp3",
       "narasiDari": "[friendly] Punya dua toko Shopee? Tujuannya hanya bisa satu toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 347.37,
-      "selesai": 351.21,
+      "mulai": 347.91,
+      "selesai": 351.75,
       "teks": "Di bawahnya ada saklar untuk pembeli yang punya harga khusus.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/079.mp3",
       "narasiDari": "[warmly] Di bawahnya ada saklar untuk pembeli yang punya harga khusus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 351.51,
-      "selesai": 356.51,
+      "mulai": 352.05,
+      "selesai": 357.05,
       "teks": "Harga di Shopee adalah harga umum, jadi untuk mitra biasanya dimatikan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/080.mp3",
       "narasiDari": "[friendly] Harga di Shopee adalah harga umum, jadi untuk mitra biasanya dimatikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 356.96,
-      "selesai": 361.73,
+      "mulai": 357.5,
+      "selesai": 362.27,
       "teks": "Berikutnya Foto paket. Fotonya diambil sesudah klik Selesai Dikemas.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/081.mp3",
       "narasiDari": "[cheerfully] Berikutnya Foto paket. Fotonya diambil sesudah klik Selesai Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 362.03,
-      "selesai": 364.83,
+      "mulai": 362.57,
+      "selesai": 365.37,
       "teks": "Nyalakan Lampirkan sebagai bukti retur.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/082.mp3",
       "narasiDari": "[friendly] Nyalakan Lampirkan sebagai bukti retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 365.13,
-      "selesai": 369.41,
+      "mulai": 365.67,
+      "selesai": 369.95,
       "teks": "Kalau ada retur dan Shopee meminta bukti, fotonya terkirim sendiri.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/083.mp3",
       "narasiDari": "[warmly] Kalau ada retur dan Shopee meminta bukti, fotonya terkirim sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 369.71,
-      "selesai": 373.35,
+      "mulai": 370.25,
+      "selesai": 373.89,
       "teks": "Jadi biasakan admin memotret isi paket sebelum ditutup.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/084.mp3",
       "narasiDari": "[friendly] Jadi biasakan admin memotret isi paket sebelum ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 373.8,
-      "selesai": 377.28,
+      "mulai": 374.34,
+      "selesai": 377.82,
       "teks": "Setelan tokonya selesai. Sekarang kita urus produknya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/085.mp3",
       "narasiDari": "[cheerfully] Setelan tokonya selesai. Sekarang kita urus produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 377.58,
-      "selesai": 380.9,
+      "mulai": 378.12,
+      "selesai": 381.44,
       "teks": "Buka daftar Produk, lalu pilih tab Ready Stock.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/086.mp3",
       "narasiDari": "[friendly] Buka daftar Produk, lalu pilih tab redi stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 381.2,
-      "selesai": 384.74,
+      "mulai": 381.74,
+      "selesai": 385.28,
       "teks": "Lihat logo Shopee di tiap produk. Tulisannya ada empat.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/087.mp3",
       "narasiDari": "[warmly] Lihat logo Shopee di tiap produk. Tulisannya ada empat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 385.04,
-      "selesai": 388.7,
+      "mulai": 385.58,
+      "selesai": 389.24,
       "teks": "Tertaut semua: semua variannya sudah tersambung ke Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/088.mp3",
       "narasiDari": "[friendly] Tertaut semua: semua variannya sudah tersambung ke Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 389.0,
-      "selesai": 392.25,
+      "mulai": 389.54,
+      "selesai": 392.79,
       "teks": "Sebagian: ada varian yang belum tersambung.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/089.mp3",
       "narasiDari": "[cheerfully] Sebagian: ada varian yang belum tersambung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 392.55,
-      "selesai": 395.83,
+      "mulai": 393.09,
+      "selesai": 396.37,
       "teks": "Dijeda: stoknya sementara tidak dikirim ke Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/090.mp3",
       "narasiDari": "[friendly] Dijeda: stoknya sementara tidak dikirim ke Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 396.13,
-      "selesai": 400.2,
+      "mulai": 396.67,
+      "selesai": 400.74,
       "teks": "Bermasalah: ada yang gagal. Buka dan cek sebabnya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/091.mp3",
       "narasiDari": "[warmly] Bermasalah: ada yang gagal. Buka dan cek sebabnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 400.5,
-      "selesai": 404.86,
+      "mulai": 401.04,
+      "selesai": 405.4,
       "teks": "Tidak ada logonya? Berarti produk itu belum tertaut sama sekali.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/092.mp3",
       "narasiDari": "[friendly] Tidak ada logonya? Berarti produk itu belum tertaut sama sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 405.16,
-      "selesai": 410.12,
+      "mulai": 405.7,
+      "selesai": 410.66,
       "teks": "Klik saringan di atas, lalu pilih Belum tertaut, supaya terkumpul semuanya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/093.mp3",
       "narasiDari": "[cheerfully] Klik saringan di atas, lalu pilih Belum tertaut, supaya terkumpul semuanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 410.57,
-      "selesai": 415.31,
+      "mulai": 411.11,
+      "selesai": 415.761,
       "teks": "Contohnya Gamis Aruna. Klik produknya, lalu buka tab Marketplace.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/094.mp3",
-      "narasiDari": "[friendly] Contohnya Gamis Aruna. Klik produknya, lalu buka tab Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Contohnya, Gamis Aruna. Klik produknya, lalu buka tab Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 415.61,
-      "selesai": 420.08,
+      "mulai": 416.061,
+      "selesai": 420.531,
       "teks": "Pilih tokonya dulu. Di Toko Contoh Utama tertulis Belum ada.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/095.mp3",
       "narasiDari": "[warmly] Pilih tokonya dulu. Di Toko Contoh Utama tertulis Belum ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 420.38,
-      "selesai": 424.46,
+      "mulai": 420.831,
+      "selesai": 424.911,
       "teks": "Ada dua cara menambahkan, dan ini jangan sampai tertukar.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/096.mp3",
       "narasiDari": "[friendly] Ada dua cara menambahkan, dan ini jangan sampai tertukar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 424.76,
-      "selesai": 429.07,
+      "mulai": 425.211,
+      "selesai": 429.521,
       "teks": "Buat produk baru di Shopee, kalau produknya belum pernah dijual di sana.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/097.mp3",
       "narasiDari": "[cheerfully] Buat produk baru di Shopee, kalau produknya belum pernah dijual di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 429.37,
-      "selesai": 433.21,
+      "mulai": 429.821,
+      "selesai": 433.661,
       "teks": "Tautkan ke produk yang sudah ada, kalau di Shopee sudah dijual.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/098.mp3",
       "narasiDari": "[friendly] Tautkan ke produk yang sudah ada, kalau di Shopee sudah dijual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 433.51,
-      "selesai": 438.11,
+      "mulai": 433.961,
+      "selesai": 438.561,
       "teks": "Produk lama sudah punya penilaian pembeli, jadi sayang kalau dibuat baru.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/099.mp3",
       "narasiDari": "[warmly] Produk lama sudah punya penilaian pembeli, jadi sayang kalau dibuat baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 438.41,
-      "selesai": 442.77,
+      "mulai": 438.861,
+      "selesai": 443.221,
       "teks": "Yang bisa ditautkan hanya produk ready stock. Produk PO belum bisa.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/100.mp3",
       "narasiDari": "[friendly] Yang bisa ditautkan hanya produk redi stok. Produk p.o. belum bisa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 443.22,
-      "selesai": 446.95,
+      "mulai": 443.671,
+      "selesai": 447.401,
       "teks": "Untuk Gamis Aruna, pilih Buat produk baru di Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/101.mp3",
       "narasiDari": "[cheerfully] Untuk Gamis Aruna, pilih Buat produk baru di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 447.25,
-      "selesai": 451.13,
+      "mulai": 447.701,
+      "selesai": 451.581,
       "teks": "Periksa bagian Data yang dikirim. Isinya diambil dari website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/102.mp3",
       "narasiDari": "[friendly] Periksa bagian Data yang dikirim. Isinya diambil dari website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 451.43,
-      "selesai": 457.22,
+      "mulai": 451.881,
+      "selesai": 457.671,
       "teks": "Ada foto, judul, kategori, merek, berat, varian, dan harga.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/103.mp3",
       "narasiDari": "[warmly] Ada foto, judul, kategori, merek, berat, varian, dan harga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 457.52,
-      "selesai": 461.58,
+      "mulai": 457.971,
+      "selesai": 462.031,
       "teks": "Yang belum lengkap diberi tanda. Tombol di bawah juga memberi tahu.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/104.mp3",
       "narasiDari": "[friendly] Yang belum lengkap diberi tanda. Tombol di bawah juga memberi tahu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 461.88,
-      "selesai": 467.24,
+      "mulai": 462.331,
+      "selesai": 467.691,
       "teks": "Di sini tertulis Pilih kategori dulu. Klik, lalu pilih kategori yang cocok.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/105.mp3",
       "narasiDari": "[cheerfully] Di sini tertulis Pilih kategori dulu. Klik, lalu pilih kategori yang cocok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 467.54,
-      "selesai": 469.98,
+      "mulai": 467.991,
+      "selesai": 470.431,
       "teks": "Setelah itu, cek Hasilnya di Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/106.mp3",
       "narasiDari": "[friendly] Setelah itu, cek Hasilnya di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 470.28,
-      "selesai": 474.44,
+      "mulai": 470.731,
+      "selesai": 474.891,
       "teks": "Harganya naik 10 persen, dan stoknya sama dengan website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/107.mp3",
       "narasiDari": "[warmly] Harganya naik sepuluh persen, dan stoknya sama dengan website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 474.74,
-      "selesai": 478.57,
+      "mulai": 475.191,
+      "selesai": 479.021,
       "teks": "Langsung tampilkan kita biarkan dulu, supaya hasilnya bisa dicek.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/108.mp3",
       "narasiDari": "[friendly] Langsung tampilkan kita biarkan dulu, supaya hasilnya bisa dicek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 478.87,
-      "selesai": 482.8,
+      "mulai": 479.321,
+      "selesai": 483.251,
       "teks": "Klik Buat di Shopee, lalu tunggu. Halamannya boleh ditutup.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/109.mp3",
       "narasiDari": "[cheerfully] Klik Buat di Shopee, lalu tunggu. Halamannya boleh ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 483.1,
-      "selesai": 486.52,
+      "mulai": 483.551,
+      "selesai": 486.971,
       "teks": "Selesai. Produknya sudah dibuat, dan langsung tertaut.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/110.mp3",
       "narasiDari": "[friendly] Selesai. Produknya sudah dibuat, dan langsung tertaut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 486.82,
-      "selesai": 491.39,
+      "mulai": 487.271,
+      "selesai": 491.841,
       "teks": "Setelah dicek, baru ditampilkan. Caranya ada di langkah 20.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/111.mp3",
       "narasiDari": "[warmly] Setelah dicek, baru ditampilkan. Caranya ada di langkah dua puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 491.84,
-      "selesai": 496.88,
+      "mulai": 492.291,
+      "selesai": 497.331,
       "teks": "Sekarang Khimar Naura. Di Shopee sudah lama dijual, tapi belum tertaut.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/112.mp3",
       "narasiDari": "[friendly] Sekarang Khimar Naura. Di Shopee sudah lama dijual, tapi belum tertaut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 497.18,
-      "selesai": 499.59,
+      "mulai": 497.631,
+      "selesai": 500.041,
       "teks": "Pilih Tautkan ke produk yang sudah ada.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/113.mp3",
       "narasiDari": "[cheerfully] Pilih Tautkan ke produk yang sudah ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 499.89,
-      "selesai": 505.05,
+      "mulai": 500.341,
+      "selesai": 505.501,
       "teks": "Cari lewat nama, SKU, atau ID produknya, lalu klik Tautkan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/114.mp3",
       "narasiDari": "[friendly] Cari lewat nama, s.k.u., atau ID produknya, lalu klik Tautkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 505.35,
-      "selesai": 509.6,
+      "mulai": 505.801,
+      "selesai": 510.051,
       "teks": "Variannya dicocokkan otomatis, lewat SKU atau namanya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/115.mp3",
       "narasiDari": "[warmly] Variannya dicocokkan otomatis, lewat s.k.u. atau namanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 509.9,
-      "selesai": 514.97,
+      "mulai": 510.351,
+      "selesai": 515.421,
       "teks": "Kalau cocoknya cuma dari nama, periksa lagi. Cream bisa tertukar dengan Mocca.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/116.mp3",
       "narasiDari": "[friendly] Kalau cocoknya cuma dari nama, periksa lagi. Cream bisa tertukar dengan Mocca. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 515.27,
-      "selesai": 517.95,
+      "mulai": 515.721,
+      "selesai": 518.401,
       "teks": "Kalau sudah benar, klik Simpan Tautan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/117.mp3",
       "narasiDari": "[cheerfully] Kalau sudah benar, klik Simpan Tautan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 518.25,
-      "selesai": 522.19,
+      "mulai": 518.701,
+      "selesai": 522.641,
       "teks": "Setelah tersimpan, stok khimar di Shopee mengikuti stok website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/118.mp3",
       "narasiDari": "[friendly] Setelah tersimpan, stok khimar di Shopee mengikuti stok website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 522.64,
-      "selesai": 526.04,
+      "mulai": 523.091,
+      "selesai": 526.491,
       "teks": "Ingat tulisan Sebagian tadi? Contohnya Tunik Kirana.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/119.mp3",
       "narasiDari": "[warmly] Ingat tulisan Sebagian tadi? Contohnya Tunik Kirana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 526.34,
-      "selesai": 530.38,
+      "mulai": 526.791,
+      "selesai": 530.831,
       "teks": "Kemarin ada warna baru di website, tapi belum disambungkan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/120.mp3",
       "narasiDari": "[friendly] Kemarin ada warna baru di website, tapi belum disambungkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 530.68,
-      "selesai": 534.37,
+      "mulai": 531.131,
+      "selesai": 535.051,
       "teks": "Buka tab Marketplace, lalu lihat Varian dan stok.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/121.mp3",
-      "narasiDari": "[cheerfully] Buka tab Marketplace, lalu lihat Varian dan stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Buka tab Marketplace, lalu lihat Varian, dan stok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 534.67,
-      "selesai": 538.93,
+      "mulai": 535.351,
+      "selesai": 539.611,
       "teks": "Di tabel ini, stok website dan stok Shopee ditaruh berdampingan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/122.mp3",
       "narasiDari": "[friendly] Di tabel ini, stok website dan stok Shopee ditaruh berdampingan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 539.23,
-      "selesai": 544.6,
+      "mulai": 539.911,
+      "selesai": 545.281,
       "teks": "Klik Tautkan Otomatis. Yang SKU atau namanya sama langsung dicocokkan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/123.mp3",
       "narasiDari": "[warmly] Klik Tautkan Otomatis. Yang s.k.u. atau namanya sama langsung dicocokkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 544.9,
-      "selesai": 549.0,
+      "mulai": 545.581,
+      "selesai": 549.681,
       "teks": "Yang belum cocok, klik variannya, lalu klik Pilih Variasi.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/124.mp3",
       "narasiDari": "[friendly] Yang belum cocok, klik variannya, lalu klik Pilih Variasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 549.3,
-      "selesai": 554.05,
+      "mulai": 549.981,
+      "selesai": 554.731,
       "teks": "Salah pilih? Klik Ganti Tautan. Terakhir, klik Simpan Tautan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/125.mp3",
       "narasiDari": "[cheerfully] Salah pilih? Klik Ganti Tautan. Terakhir, klik Simpan Tautan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 554.35,
-      "selesai": 558.89,
+      "mulai": 555.031,
+      "selesai": 559.571,
       "teks": "Di sini juga ada Riwayat Stok Varian Ini, kalau stoknya terasa aneh.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/126.mp3",
       "narasiDari": "[friendly] Di sini juga ada Riwayat Stok Varian Ini, kalau stoknya terasa aneh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 559.34,
-      "selesai": 563.76,
+      "mulai": 560.021,
+      "selesai": 564.441,
       "teks": "Mau ikut flash sale Shopee? Biasanya stok promonya diatur khusus.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/127.mp3",
       "narasiDari": "[warmly] Mau ikut flash sale Shopee? Biasanya stok promonya diatur khusus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 564.06,
-      "selesai": 567.64,
+      "mulai": 564.741,
+      "selesai": 568.321,
       "teks": "Supaya tidak tertimpa stok website, jeda dulu produknya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/128.mp3",
       "narasiDari": "[friendly] Supaya tidak tertimpa stok website, jeda dulu produknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 567.94,
-      "selesai": 571.69,
+      "mulai": 568.621,
+      "selesai": 572.371,
       "teks": "Klik Lainnya, lalu Jeda Sinkron Stok Produk Ini.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/129.mp3",
       "narasiDari": "[cheerfully] Klik Lainnya, lalu Jeda Sinkron Stok Produk Ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 571.99,
-      "selesai": 576.84,
+      "mulai": 572.671,
+      "selesai": 577.521,
       "teks": "Pilih alasannya, Promo / flash sale Shopee, lalu klik Jeda.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/130.mp3",
       "narasiDari": "[friendly] Pilih alasannya, Promo, flash sale Shopee, lalu klik Jeda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 577.14,
-      "selesai": 581.26,
+      "mulai": 577.821,
+      "selesai": 581.941,
       "teks": "Tautannya tetap ada. Yang berhenti hanya kiriman stoknya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/131.mp3",
       "narasiDari": "[warmly] Tautannya tetap ada. Yang berhenti hanya kiriman stoknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 581.56,
-      "selesai": 585.84,
+      "mulai": 582.241,
+      "selesai": 586.521,
       "teks": "Selama dijeda, pantau stoknya, karena bisa laku di dua tempat.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/132.mp3",
       "narasiDari": "[friendly] Selama dijeda, pantau stoknya, karena bisa laku di dua tempat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 586.14,
-      "selesai": 589.71,
+      "mulai": 586.821,
+      "selesai": 590.391,
       "teks": "Promonya selesai? Klik Lanjutkan Sinkron Stok Produk Ini.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/133.mp3",
       "narasiDari": "[cheerfully] Promonya selesai? Klik Lanjutkan Sinkron Stok Produk Ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 590.01,
-      "selesai": 594.36,
+      "mulai": 590.691,
+      "selesai": 595.041,
       "teks": "Ini yang paling sering lupa. Cek logonya, masih Dijeda atau tidak.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/134.mp3",
       "narasiDari": "[friendly] Ini yang paling sering lupa. Cek logonya, masih Dijeda atau tidak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 594.81,
-      "selesai": 597.89,
+      "mulai": 595.491,
+      "selesai": 598.571,
       "teks": "Di menu yang sama ada Lepas Tautan Produk Ini.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/135.mp3",
       "narasiDari": "[warmly] Di menu yang sama ada Lepas Tautan Produk Ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 598.19,
-      "selesai": 602.25,
+      "mulai": 598.871,
+      "selesai": 603.171,
       "teks": "Yang putus hanya sambungannya. Produk di Shopee tidak dihapus.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/136.mp3",
-      "narasiDari": "[friendly] Yang putus hanya sambungannya. Produk di Shopee tidak dihapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[friendly] Yang putus, hanya sambungannya. Produk di Shopee tidak dihapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 602.55,
-      "selesai": 606.37,
+      "mulai": 603.471,
+      "selesai": 607.491,
       "teks": "Setelah dilepas, stok di Shopee tidak lagi mengikuti website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/137.mp3",
-      "narasiDari": "[cheerfully] Setelah dilepas, stok di Shopee tidak lagi mengikuti website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+      "narasiDari": "[cheerfully] Setelah dilepas, stok di Shopee, tidak lagi mengikuti website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 606.67,
-      "selesai": 611.57,
+      "mulai": 607.791,
+      "selesai": 612.691,
       "teks": "Menghapus varian di website? Lepas juga tautannya, karena stok Shopee-nya jadi 0.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/138.mp3",
       "narasiDari": "[friendly] Menghapus varian di website? Lepas juga tautannya, karena stok Shopee-nya jadi nol. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 612.02,
-      "selesai": 615.45,
+      "mulai": 613.141,
+      "selesai": 616.571,
       "teks": "Produknya ratusan? Jangan dibuka satu per satu.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/139.mp3",
       "narasiDari": "[warmly] Produknya ratusan? Jangan dibuka satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 615.75,
-      "selesai": 619.51,
+      "mulai": 616.871,
+      "selesai": 620.631,
       "teks": "Kembali ke Akun, Shopee, lalu klik Tautan produk.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/140.mp3",
       "narasiDari": "[friendly] Kembali ke Akun, Shopee, lalu klik Tautan produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 619.81,
-      "selesai": 623.49,
+      "mulai": 620.931,
+      "selesai": 624.611,
       "teks": "Klik Tarik Produk, dan jangan pindah halaman sampai selesai.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/141.mp3",
       "narasiDari": "[cheerfully] Klik Tarik Produk, dan jangan pindah halaman sampai selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 623.79,
-      "selesai": 628.59,
+      "mulai": 624.911,
+      "selesai": 629.711,
       "teks": "Klik Tautkan Semua yang Cocok. Yang dipilih hanya yang SKU-nya sama.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/142.mp3",
       "narasiDari": "[friendly] Klik Tautkan Semua yang Cocok. Yang dipilih hanya yang s.k.u.-nya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 628.89,
-      "selesai": 633.98,
+      "mulai": 630.011,
+      "selesai": 635.101,
       "teks": "Sisanya ada di saringan Perlu tindakan. Tiap baris ada sebabnya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/143.mp3",
       "narasiDari": "[warmly] Sisanya ada di saringan Perlu tindakan. Tiap baris ada sebabnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 634.28,
-      "selesai": 638.92,
+      "mulai": 635.401,
+      "selesai": 640.041,
       "teks": "Tanpa SKU, atau Tidak ada di website: klik Pilih Varian.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/144.mp3",
       "narasiDari": "[friendly] Tanpa s.k.u., atau Tidak ada di website: klik Pilih Varian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 639.22,
-      "selesai": 644.25,
+      "mulai": 640.341,
+      "selesai": 645.371,
       "teks": "SKU sama di website: SKU-nya dipakai dua varian. Pilih yang benar.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/145.mp3",
       "narasiDari": "[cheerfully] S.k.u. sama di website: s.k.u.-nya dipakai dua varian. Pilih yang benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 644.55,
-      "selesai": 649.45,
+      "mulai": 645.671,
+      "selesai": 650.571,
       "teks": "SKU sama di Shopee: SKU-nya dipakai lebih dari satu variasi di sana.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/146.mp3",
       "narasiDari": "[friendly] S.k.u. sama di Shopee: s.k.u.-nya dipakai lebih dari satu variasi di sana. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 649.75,
-      "selesai": 653.31,
+      "mulai": 650.871,
+      "selesai": 654.431,
       "teks": "Kembar: barang yang sama dibuat dua kali di Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/147.mp3",
       "narasiDari": "[warmly] Kembar: barang yang sama dibuat dua kali di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 653.61,
-      "selesai": 656.86,
+      "mulai": 654.731,
+      "selesai": 657.981,
       "teks": "Keduanya boleh ditautkan, dan memakai stok yang sama.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/148.mp3",
       "narasiDari": "[friendly] Keduanya boleh ditautkan, dan memakai stok yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 657.16,
-      "selesai": 662.71,
+      "mulai": 658.281,
+      "selesai": 663.831,
       "teks": "Bukan ready stock: produknya PO atau nonaktif, jadi belum bisa ditautkan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/149.mp3",
       "narasiDari": "[cheerfully] Bukan redi stok: produknya p.o. atau nonaktif, jadi belum bisa ditautkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 663.01,
-      "selesai": 667.37,
+      "mulai": 664.131,
+      "selesai": 668.491,
       "teks": "Barangnya tidak dijual di website? Klik Abaikan supaya tidak muncul terus.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/150.mp3",
       "narasiDari": "[friendly] Barangnya tidak dijual di website? Klik Abaikan supaya tidak muncul terus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 667.67,
-      "selesai": 672.2,
+      "mulai": 668.791,
+      "selesai": 673.321,
       "teks": "Saringan Stok beda dan Stok belum terkirim dipakai untuk mencari selisih.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/151.mp3",
       "narasiDari": "[warmly] Saringan Stok beda dan Stok belum terkirim dipakai untuk mencari selisih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 672.65,
-      "selesai": 676.3,
+      "mulai": 673.771,
+      "selesai": 677.421,
       "teks": "Sekarang kebalikannya, produk website yang belum ada di Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/152.mp3",
       "narasiDari": "[friendly] Sekarang kebalikannya, produk website yang belum ada di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 676.6,
-      "selesai": 678.32,
+      "mulai": 677.721,
+      "selesai": 679.441,
       "teks": "Klik Belum ada di Shopee.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/153.mp3",
       "narasiDari": "[cheerfully] Klik Belum ada di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 678.62,
-      "selesai": 683.67,
+      "mulai": 679.741,
+      "selesai": 684.791,
       "teks": "Syaratnya, satu produk sudah pernah berhasil dibuat, seperti Gamis Aruna tadi.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/154.mp3",
       "narasiDari": "[friendly] Syaratnya, satu produk sudah pernah berhasil dibuat, seperti Gamis Aruna tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 683.97,
-      "selesai": 687.17,
+      "mulai": 685.091,
+      "selesai": 688.291,
       "teks": "Pilih Siap, lalu klik Pilih Semua yang Siap.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/155.mp3",
       "narasiDari": "[warmly] Pilih Siap, lalu klik Pilih Semua yang Siap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 687.47,
-      "selesai": 691.59,
+      "mulai": 688.591,
+      "selesai": 692.711,
       "teks": "Yang Belum siap ada alasannya, misalnya Belum ada kategori.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/156.mp3",
       "narasiDari": "[friendly] Yang Belum siap ada alasannya, misalnya Belum ada kategori. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 691.89,
-      "selesai": 696.65,
+      "mulai": 693.011,
+      "selesai": 697.771,
       "teks": "Kategorinya bisa diisi sekaligus. Pilih produknya, lalu klik Atur.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/157.mp3",
       "narasiDari": "[cheerfully] Kategorinya bisa diisi sekaligus. Pilih produknya, lalu klik Atur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 696.95,
-      "selesai": 701.56,
+      "mulai": 698.071,
+      "selesai": 702.681,
       "teks": "Ada tulisan Mirip produk Shopee? Kalau barangnya sama, tautkan saja.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/158.mp3",
       "narasiDari": "[friendly] Ada tulisan Mirip produk Shopee? Kalau barangnya sama, tautkan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 701.86,
-      "selesai": 706.24,
+      "mulai": 702.981,
+      "selesai": 707.361,
       "teks": "Klik Buat Produk. Halamannya boleh ditutup, prosesnya tetap jalan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/159.mp3",
       "narasiDari": "[warmly] Klik Buat Produk. Halamannya boleh ditutup, prosesnya tetap jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 706.54,
-      "selesai": 711.76,
+      "mulai": 707.661,
+      "selesai": 712.881,
       "teks": "Setelah dicek, buka Tersembunyi, pilih produknya, lalu klik Tampilkan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/160.mp3",
       "narasiDari": "[friendly] Setelah dicek, buka Tersembunyi, pilih produknya, lalu klik Tampilkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 712.06,
-      "selesai": 716.74,
+      "mulai": 713.181,
+      "selesai": 717.861,
       "teks": "Kalau kategorinya punya isian wajib, isi di Atribut kategori. Cukup sekali.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/161.mp3",
       "narasiDari": "[cheerfully] Kalau kategorinya punya isian wajib, isi di Atribut kategori. Cukup sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 717.19,
-      "selesai": 720.75,
+      "mulai": 718.311,
+      "selesai": 721.871,
       "teks": "Ada juga produk yang baru dijual di Shopee, belum di website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/162.mp3",
       "narasiDari": "[friendly] Ada juga produk yang baru dijual di Shopee, belum di website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 721.05,
-      "selesai": 724.95,
+      "mulai": 722.171,
+      "selesai": 726.071,
       "teks": "Klik Impor dari Shopee. Aturannya diisi dulu di Setelan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/163.mp3",
       "narasiDari": "[warmly] Klik Impor dari Shopee. Aturannya diisi dulu di Setelan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 725.25,
-      "selesai": 728.18,
+      "mulai": 726.371,
+      "selesai": 729.301,
       "teks": "HPP diisi persen di bawah harga jual.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/164.mp3",
       "narasiDari": "[friendly] H.p.p. diisi persen di bawah harga jual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 728.48,
-      "selesai": 735.33,
+      "mulai": 729.601,
+      "selesai": 736.451,
       "teks": "Isi 45, berarti baju Rp200.000 modalnya dicatat Rp110.000.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/165.mp3",
       "narasiDari": "[cheerfully] Isi empat puluh lima, berarti baju dua ratus ribu rupiah modalnya dicatat seratus sepuluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 735.63,
-      "selesai": 738.91,
+      "mulai": 736.751,
+      "selesai": 740.031,
       "teks": "Diskon grup dipakai sebagai diskon awal untuk mitra.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/166.mp3",
       "narasiDari": "[friendly] Diskon grup dipakai sebagai diskon awal untuk mitra. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 739.21,
-      "selesai": 744.0,
+      "mulai": 740.331,
+      "selesai": 745.121,
       "teks": "Kata yang dibuang dari nama, misalnya Original atau Termurah.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/167.mp3",
       "narasiDari": "[warmly] Kata yang dibuang dari nama, misalnya Original atau Termurah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 744.3,
-      "selesai": 748.45,
+      "mulai": 745.421,
+      "selesai": 749.571,
       "teks": "Pilih produknya, klik Periksa, lalu pilih kategori website.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/168.mp3",
       "narasiDari": "[friendly] Pilih produknya, klik Periksa, lalu pilih kategori website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 748.75,
-      "selesai": 752.35,
+      "mulai": 749.871,
+      "selesai": 753.471,
       "teks": "Cek nama, harga, dan stoknya, baru klik Impor.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/169.mp3",
       "narasiDari": "[cheerfully] Cek nama, harga, dan stoknya, baru klik Impor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 752.65,
-      "selesai": 756.19,
+      "mulai": 753.771,
+      "selesai": 757.311,
       "teks": "Produknya langsung tertaut, jadi stoknya sudah ikut sinkron.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/170.mp3",
       "narasiDari": "[friendly] Produknya langsung tertaut, jadi stoknya sudah ikut sinkron. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 756.49,
-      "selesai": 760.86,
+      "mulai": 757.611,
+      "selesai": 761.981,
       "teks": "Kalau tertulis Sudah ada di website, klik Tautkan, jangan diimpor.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/171.mp3",
       "narasiDari": "[warmly] Kalau tertulis Sudah ada di website, klik Tautkan, jangan diimpor. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 761.31,
-      "selesai": 765.86,
+      "mulai": 762.431,
+      "selesai": 766.981,
       "teks": "Terakhir, tab Koneksi. Shopee memberi izin yang ada batas waktunya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/172.mp3",
       "narasiDari": "[friendly] Terakhir, tab Koneksi. Shopee memberi izin yang ada batas waktunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 766.16,
-      "selesai": 770.33,
+      "mulai": 767.281,
+      "selesai": 771.451,
       "teks": "Tanggalnya tertulis di sini. Kalau hampir habis, muncul peringatan.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/173.mp3",
       "narasiDari": "[cheerfully] Tanggalnya tertulis di sini. Kalau hampir habis, muncul peringatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 770.63,
-      "selesai": 775.45,
+      "mulai": 771.751,
+      "selesai": 776.571,
       "teks": "Klik Hubungkan Ulang, setujui di Shopee, dan pilih masa izin paling lama.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/174.mp3",
       "narasiDari": "[friendly] Klik Hubungkan Ulang, setujui di Shopee, dan pilih masa izin paling lama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 775.75,
-      "selesai": 779.79,
+      "mulai": 776.871,
+      "selesai": 780.911,
       "teks": "Kalau izinnya sudah berakhir, pesanan dan stok berhenti sinkron.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/175.mp3",
       "narasiDari": "[warmly] Kalau izinnya sudah berakhir, pesanan dan stok berhenti sinkron. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 780.09,
-      "selesai": 784.91,
+      "mulai": 781.211,
+      "selesai": 786.031,
       "teks": "Ada tulisan Koneksi dijeda? Bereskan sebabnya, lalu klik Aktifkan Lagi.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/176.mp3",
       "narasiDari": "[friendly] Ada tulisan Koneksi dijeda? Bereskan sebabnya, lalu klik Aktifkan Lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 785.21,
-      "selesai": 789.04,
+      "mulai": 786.331,
+      "selesai": 790.161,
       "teks": "Putuskan Toko dipakai kalau tokonya memang tidak dipakai lagi.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/177.mp3",
       "narasiDari": "[cheerfully] Putuskan Toko dipakai kalau tokonya memang tidak dipakai lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 789.34,
-      "selesai": 792.47,
+      "mulai": 790.461,
+      "selesai": 793.591,
       "teks": "Pesanan dan tautan yang sudah tercatat tidak dihapus.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/178.mp3",
       "narasiDari": "[friendly] Pesanan dan tautan yang sudah tercatat tidak dihapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 792.77,
-      "selesai": 797.21,
+      "mulai": 793.891,
+      "selesai": 798.331,
       "teks": "Jualan di TikTok Shop juga? Halamannya mirip, ada di menu TikTok Shop.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/179.mp3",
       "narasiDari": "[warmly] Jualan di TikTok Shop juga? Halamannya mirip, ada di menu TikTok Shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 797.66,
-      "selesai": 801.09,
+      "mulai": 798.781,
+      "selesai": 802.211,
       "teks": "Supaya tidak ada yang terlewat, ini usulan jadwal ceknya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/180.mp3",
       "narasiDari": "[friendly] Supaya tidak ada yang terlewat, ini usulan jadwal ceknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 801.39,
-      "selesai": 804.82,
+      "mulai": 802.511,
+      "selesai": 805.941,
       "teks": "Tiap pagi, buka Ringkasan, dan bereskan yang merah.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/181.mp3",
       "narasiDari": "[cheerfully] Tiap pagi, buka Ringkasan, dan bereskan yang merah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 805.12,
-      "selesai": 808.86,
+      "mulai": 806.241,
+      "selesai": 809.981,
       "teks": "Tiap ada produk baru, pastikan logonya sudah Tertaut semua.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/182.mp3",
       "narasiDari": "[friendly] Tiap ada produk baru, pastikan logonya sudah Tertaut semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 809.16,
-      "selesai": 813.48,
+      "mulai": 810.281,
+      "selesai": 814.601,
       "teks": "Sebelum flash sale, jeda produknya. Sesudahnya, lanjutkan lagi.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/183.mp3",
       "narasiDari": "[warmly] Sebelum flash sale, jeda produknya. Sesudahnya, lanjutkan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 813.78,
-      "selesai": 817.5,
+      "mulai": 814.901,
+      "selesai": 818.621,
       "teks": "Tiap awal bulan, buka Koneksi, dan cek izin tokonya.",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/184.mp3",
       "narasiDari": "[friendly] Tiap awal bulan, buka Koneksi, dan cek izin tokonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 817.8,
-      "selesai": 822.71,
+      "mulai": 818.921,
+      "selesai": 823.831,
       "teks": "Coba buka Ringkasan sekarang, lihat ada yang merah atau tidak. Selamat bekerja!",
       "narasi": "suara/tutorial/A37-setelan-produk-shopee/185.mp3",
       "narasiDari": "[cheerfully] Coba buka Ringkasan sekarang, lihat ada yang merah atau tidak. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
