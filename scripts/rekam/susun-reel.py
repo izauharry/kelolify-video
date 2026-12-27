@@ -22,7 +22,7 @@ FPS = 60
 LEBUR, LEMBAR, GESER, TEMPAT = 0.13, 0.28, 0.42, 0.2   # lama pergantian (detik)
 p = argparse.ArgumentParser(); p.add_argument('id'); p.add_argument('--reel', required=True); p.add_argument('--cek', action='store_true'); p.add_argument('--data', action='store_true')
 p.add_argument('--segmen'); p.add_argument('--keluar', default='public/rekaman'); p.add_argument('--kerja', default='out/reel')
-A = p.parse_args(); KODE = A.id.split('-')[0]
+A = p.parse_args(); KODE = os.environ.get('KODE_REKAM') or A.id.split('-')[0]  # KODE_REKAM: episode yang dibuat ulang dengan nomor sama (A20-harian), berkas lamanya tidak tertimpa
 # Ukuran layar dari perekamnya: HP 390 × 844 (video 976 × 2112) atau laptop 1120 × 640 (2240 × 1280, A06).
 _u = next((json.load(open(f'{A.reel}/{d}/reel.json')) for d in sorted(os.listdir(A.reel)) if os.path.exists(f'{A.reel}/{d}/reel.json')), {'lebar': 390, 'tinggi': 844})
 LCSS, TCSS = _u['lebar'], _u['tinggi']; LAPTOP = LCSS > 600; W, H = (LCSS * 2, TCSS * 2) if LAPTOP else (976, 2112)

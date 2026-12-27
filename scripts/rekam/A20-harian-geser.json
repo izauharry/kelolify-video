@@ -1,0 +1,301 @@
+{
+ "01": {
+  "tambah": [
+   {
+    "no": 91,
+    "jenis": "sorot",
+    "k": 3,
+    "w": "pagi",
+    "label": "Pesanan Shopee",
+    "kotak": {
+     "x": 20,
+     "y": 97,
+     "w": 165.83,
+     "h": 36
+    }
+   }
+  ]
+ },
+ "02": {
+  "11": {
+   "w": -0.5
+  },
+  "13": {
+   "w": -0.7
+  },
+  "15": {
+   "w": -0.7
+  },
+  "tambah": [
+   {
+    "no": 92,
+    "jenis": "sorot",
+    "k": 13,
+    "w": "Dulu",
+    "label": "Pesanan Marketplace",
+    "kotak": {
+     "x": 48,
+     "y": 30,
+     "w": 184,
+     "h": 30
+    }
+   },
+   {
+    "no": 93,
+    "jenis": "sorot",
+    "k": 18,
+    "w": "belum#2",
+    "label": "Belum Bayar",
+    "kotak": {
+     "x": 262,
+     "y": 570,
+     "w": 92,
+     "h": 28
+    }
+   },
+   {
+    "no": 94,
+    "jenis": "sorot",
+    "k": 23,
+    "w": "tidak",
+    "label": "Pengiriman Gagal",
+    "kotak": {
+     "x": 236,
+     "y": 572,
+     "w": 116,
+     "h": 28
+    }
+   },
+   {
+    "no": 95,
+    "jenis": "sorot",
+    "k": 25,
+    "w": "belum",
+    "label": "9 pesanan",
+    "kotak": {
+     "x": 20,
+     "y": 519,
+     "w": 76,
+     "h": 30
+    }
+   },
+   {
+    "no": 96,
+    "jenis": "sorot",
+    "k": 26,
+    "w": "disiapkan",
+    "label": "1 pesanan",
+    "kotak": {
+     "x": 20,
+     "y": 519,
+     "w": 76,
+     "h": 30
+    }
+   }
+  ]
+ },
+ "06": {
+  "12": {
+   "w": "lalu"
+  }
+ },
+ "07": {
+  "12": {
+   "w2": "cepat"
+  },
+  "19": {
+   "w": "dikelompokkan",
+   "w2": "toko"
+  },
+  "22": {
+   "w2": "kelompok"
+  },
+  "tambah": [
+   {
+    "no": 97,
+    "jenis": "sorot",
+    "k": 92,
+    "w": "mendesak",
+    "label": "4 pesanan",
+    "kotak": {
+     "x": 26,
+     "y": 435,
+     "w": 78,
+     "h": 30
+    }
+   }
+  ]
+ },
+ "09": {
+  "4": {
+   "w": "Bisa"
+  },
+  "tambah": [
+   {
+    "no": 98,
+    "jenis": "sorot",
+    "k": 135,
+    "w": "daftarnya",
+    "label": "Salin untuk WA",
+    "kotak": {
+     "x": 14,
+     "y": 777,
+     "w": 142.78,
+     "h": 52
+    }
+   }
+  ]
+ },
+ "10": {
+  "tambah": [
+   {
+    "no": 99,
+    "jenis": "sorot",
+    "k": 152,
+    "w": "barang",
+    "label": "Kembalikan ke rak",
+    "kotak": {
+     "x": 13,
+     "y": 336,
+     "w": 364,
+     "h": 112
+    },
+    "w2": "diambil"
+   }
+  ]
+ },
+ "11": {
+  "tambah": [
+   {
+    "no": 100,
+    "jenis": "sorot",
+    "k": 158,
+    "w": "scan",
+    "label": "kolom scan",
+    "kotak": {
+     "x": 12,
+     "y": 118,
+     "w": 366,
+     "h": 59
+    },
+    "w2": "SKU"
+   },
+   {
+    "no": 101,
+    "jenis": "sorot",
+    "k": 172,
+    "w": "stok",
+    "label": "Gamis Aruna",
+    "kotak": {
+     "x": 34,
+     "y": 363,
+     "w": 324,
+     "h": 78
+    },
+    "w2": "kali"
+   }
+  ]
+ },
+ "13": {
+  "12": {
+   "w": 1.72
+  }
+ },
+ "14": {
+  "tambah": [
+   {
+    "no": 102,
+    "jenis": "sorot",
+    "k": 198,
+    "w": "datang",
+    "label": "jadwal kurir",
+    "kotak": {
+     "x": 40,
+     "y": 397,
+     "w": 200,
+     "h": 26
+    }
+   }
+  ]
+ },
+ "15": {
+  "16": {
+   "w2": "minta"
+  },
+  "17": {
+   "k": 211,
+   "w": 2.0
+  }
+ },
+ "16": {
+  "3": {
+   "w": "Contohnya",
+   "w2": "Dewi"
+  },
+  "tambah": [
+   {
+    "no": 103,
+    "jenis": "sorot",
+    "k": 221,
+    "w": "kartu",
+    "label": "kartu pesanan",
+    "kotak": {
+     "x": 26,
+     "y": 598,
+     "w": 140,
+     "h": 28
+    },
+    "w2": "pesanannya"
+   }
+  ]
+ },
+ "17": {
+  "18": {
+   "w": 3.65
+  },
+  "tambah": [
+   {
+    "no": 104,
+    "jenis": "sorot",
+    "k": 225,
+    "w": "pesanannya",
+    "label": "kolom scan",
+    "kotak": {
+     "x": 23,
+     "y": 156,
+     "w": 344,
+     "h": 58
+    }
+   }
+  ]
+ },
+ "18": {
+  "20": {
+   "w": "satu"
+  },
+  "21": {
+   "w": -0.35
+  },
+  "32": {
+   "w": 0.75
+  }
+ },
+ "19": {
+  "tambah": [
+   {
+    "no": 105,
+    "jenis": "sorot",
+    "k": 259,
+    "w": "atur",
+    "label": "Perlu diproses",
+    "kotak": {
+     "x": 103.95,
+     "y": 403,
+     "w": 126.03,
+     "h": 48
+    },
+    "w2": "pengiriman"
+   }
+  ]
+ }
+}
