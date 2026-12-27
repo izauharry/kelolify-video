@@ -1,12 +1,12 @@
 # A37 · Stok website dan Shopee selalu sama (serial tutorial admin)
 
-- **Status:** naskah versi 1, menunggu persetujuan pemilik. Suara dan rekaman belum dibuat.
+- **Status:** naskah disetujui pemilik 27 Des 2026 15.40 WIB. Suara Laras 185 kalimat jadi (13:43), menunggu persetujuan pemilik. Rekaman belum dibuat.
 - **Data:** `naskah/tutorial/A37-setelan-produk-shopee.json` (23 langkah, 185 kalimat, perkiraan 15 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Asal:** pemilik 27 Des 2026: bagian owner untuk Shopee dibuat dua video, A36 uang dan A37 setelan serta produk. Rencana disetujui 27 Des 2026.
 - **Batas isi:** memproses pesanan di A20 baru; biaya, retur, saldo, iklan, dan laporan di A36.
 
 ## Fakta yang dipegang naskah
-Dari kode Kelolify `e9e2986` (27 Des 2026): `components/admin/marketplace/{setelan,produk,tautan,buat,impor}/*`, `lib/marketplace/{switchSheet,settingsForm,productTabText,linkPageText,createPageText,importPageText,createChecklist,linkHealth}.ts`. Belum dilihat di toko tersambung; nama tombol dicek lagi di layar sebelum suara dibuat (pelajaran A19).
+Dari kode Kelolify `e9e2986` (27 Des 2026): `components/admin/marketplace/{setelan,produk,tautan,buat,impor}/*`, `lib/marketplace/{switchSheet,settingsForm,productTabText,linkPageText,createPageText,importPageText,createChecklist,linkHealth}.ts`. Belum dilihat di toko tersambung; nama tombol dicocokkan ke teks di kode sebelum suara dibuat, belum dilihat di layar. Saat merekam dicek lagi; kalimat yang beda dibuat ulang satu per satu dan dilaporkan ke pemilik.
 - Pesanan Shopee memotong stok website saat pesanan siap dikirim, hanya untuk pesanan yang dibuat sejak dinyalakan. Mematikannya ikut mematikan Sinkron stok.
 - Sinkron stok hanya mengirim stok, bukan harga. Kenaikan harga dipakai saat produk dibuat.
 - Kenaikan harga wajib diisi (0–300, bulat). Produk berstok 0 selalu tersembunyi.
