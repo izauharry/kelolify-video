@@ -1,0 +1,1074 @@
+{
+  "id": "A37-setelan-produk-shopee",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, dirapikan sesudah suara jadi.",
+  "label": "Tutorial admin · Episode 37",
+  "judul": "Stok website dan Shopee selalu sama",
+  "sorotJudul": "selalu sama",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A37-setelan-produk-shopee",
+  "potong": {
+    "mulai": 0,
+    "selesai": 914.05
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Stok website dan Shopee",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Perlu dikerjakan",
+      "mulai": 56.63
+    },
+    {
+      "nomor": 3,
+      "judul": "Status tiap toko",
+      "mulai": 106.43
+    },
+    {
+      "nomor": 4,
+      "judul": "Nyalakan Pesanan Shopee",
+      "mulai": 151.28
+    },
+    {
+      "nomor": 5,
+      "judul": "Nyalakan Sinkron stok",
+      "mulai": 196.74
+    },
+    {
+      "nomor": 6,
+      "judul": "Cek tabel Stok berbeda",
+      "mulai": 227.55
+    },
+    {
+      "nomor": 7,
+      "judul": "Kenaikan harga di Shopee",
+      "mulai": 272.46
+    },
+    {
+      "nomor": 8,
+      "judul": "Sesudah dibuat, tampil atau tidak",
+      "mulai": 302.24
+    },
+    {
+      "nomor": 9,
+      "judul": "Deskripsi dan ukuran paket",
+      "mulai": 326.74
+    },
+    {
+      "nomor": 10,
+      "judul": "Tombol Order Via Shopee",
+      "mulai": 366.39
+    },
+    {
+      "nomor": 11,
+      "judul": "Foto paket untuk bukti retur",
+      "mulai": 399.15
+    },
+    {
+      "nomor": 12,
+      "judul": "Arti logo di daftar Produk",
+      "mulai": 417.03
+    },
+    {
+      "nomor": 13,
+      "judul": "Buka tab Marketplace",
+      "mulai": 457.61
+    },
+    {
+      "nomor": 14,
+      "judul": "Buat produk baru di Shopee",
+      "mulai": 495.18
+    },
+    {
+      "nomor": 15,
+      "judul": "Tautkan ke produk yang sudah ada",
+      "mulai": 548.11
+    },
+    {
+      "nomor": 16,
+      "judul": "Varian yang belum tertaut",
+      "mulai": 581.4
+    },
+    {
+      "nomor": 17,
+      "judul": "Jeda sinkron saat flash sale",
+      "mulai": 620.66
+    },
+    {
+      "nomor": 18,
+      "judul": "Lepas tautan",
+      "mulai": 659.53
+    },
+    {
+      "nomor": 19,
+      "judul": "Tautan produk sekaligus",
+      "mulai": 679.94
+    },
+    {
+      "nomor": 20,
+      "judul": "Buat banyak produk di Shopee",
+      "mulai": 746.76
+    },
+    {
+      "nomor": 21,
+      "judul": "Impor dari Shopee",
+      "mulai": 795.42
+    },
+    {
+      "nomor": 22,
+      "judul": "Izin toko di Koneksi",
+      "mulai": 842.7
+    },
+    {
+      "nomor": 23,
+      "judul": "Patokan owner",
+      "mulai": 884.05
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.4,
+      "selesai": 6.03,
+      "teks": "Halo! Gamisnya sudah habis di website, tapi di Shopee masih bisa dibeli?"
+    },
+    {
+      "mulai": 6.38,
+      "selesai": 9.87,
+      "teks": "Pesanannya terpaksa dibatalkan, dan pembeli kecewa."
+    },
+    {
+      "mulai": 10.22,
+      "selesai": 15.85,
+      "teks": "Itu karena stoknya dicatat di dua tempat, dan diubah satu per satu."
+    },
+    {
+      "mulai": 16.2,
+      "selesai": 21.44,
+      "teks": "Di video ini, stok website dan Shopee kita buat selalu sama."
+    },
+    {
+      "mulai": 21.79,
+      "selesai": 26.64,
+      "teks": "Sekalian, produk website kita masukkan ke Shopee tanpa mengetik ulang."
+    },
+    {
+      "mulai": 26.99,
+      "selesai": 32.23,
+      "teks": "Cara memproses pesanannya sudah ada di video Shopee untuk admin harian."
+    },
+    {
+      "mulai": 32.58,
+      "selesai": 35.48,
+      "teks": "Klik Akun, lalu pilih Shopee."
+    },
+    {
+      "mulai": 35.83,
+      "selesai": 39.51,
+      "teks": "Ada tiga tab: Ringkasan, Setelan, dan Koneksi."
+    },
+    {
+      "mulai": 39.86,
+      "selesai": 45.49,
+      "teks": "Admin baru bisa membukanya kalau punya izin Hubungkan & atur sinkron marketplace."
+    },
+    {
+      "mulai": 45.84,
+      "selesai": 51.08,
+      "teks": "Izin ini bisa mengubah stok di Shopee, jadi pilih orangnya baik-baik."
+    },
+    {
+      "mulai": 51.43,
+      "selesai": 56.28,
+      "teks": "Untuk membuat dan mengimpor produk, tambahkan juga izin Kelola produk."
+    },
+    {
+      "mulai": 56.63,
+      "selesai": 61.09,
+      "teks": "Kita mulai dari Ringkasan. Paling atas ada Perlu dikerjakan."
+    },
+    {
+      "mulai": 61.44,
+      "selesai": 65.12,
+      "teks": "Yang merah dibereskan dulu, baru yang kuning."
+    },
+    {
+      "mulai": 65.47,
+      "selesai": 70.34,
+      "teks": "Contohnya merah, Gagal dikirim ke Shopee. Stok terbarunya belum sampai."
+    },
+    {
+      "mulai": 70.69,
+      "selesai": 74.76,
+      "teks": "Klik Kirim Ulang Semua, dan stoknya dikirim lagi."
+    },
+    {
+      "mulai": 75.11,
+      "selesai": 80.74,
+      "teks": "Yang kuning ini produk Shopee yang laku, tapi belum tertaut ke website."
+    },
+    {
+      "mulai": 81.09,
+      "selesai": 85.94,
+      "teks": "Jadi waktu laku di Shopee, stok website tidak ikut berkurang."
+    },
+    {
+      "mulai": 86.29,
+      "selesai": 90.75,
+      "teks": "Klik Buka Tautan produk. Cara menyambungkannya nanti kita bahas."
+    },
+    {
+      "mulai": 91.1,
+      "selesai": 96.85,
+      "teks": "Kadang muncul juga Stok website minus. Artinya barang yang terjual melebihi catatan."
+    },
+    {
+      "mulai": 97.2,
+      "selesai": 101.27,
+      "teks": "Hitung barangnya di rak, lalu klik Perbarui Stok."
+    },
+    {
+      "mulai": 101.62,
+      "selesai": 106.08,
+      "teks": "Kalau semuanya beres, tulisannya Tidak ada yang perlu dikerjakan."
+    },
+    {
+      "mulai": 106.43,
+      "selesai": 110.11,
+      "teks": "Di bawahnya ada daftar toko Shopee Anda."
+    },
+    {
+      "mulai": 110.46,
+      "selesai": 115.7,
+      "teks": "Toko Contoh Utama sudah lengkap: Pesanan menyala, dan Sinkron stok menyala."
+    },
+    {
+      "mulai": 116.05,
+      "selesai": 120.51,
+      "teks": "Toko Contoh Cabang belum dinyalakan. Nanti kita nyalakan bersama."
+    },
+    {
+      "mulai": 120.86,
+      "selesai": 124.54,
+      "teks": "Mau lihat lebih dalam? Klik Rincian sinkron."
+    },
+    {
+      "mulai": 124.89,
+      "selesai": 130.13,
+      "teks": "Klik Lihat kiriman stok untuk melihat stok yang dikirim ke Shopee."
+    },
+    {
+      "mulai": 130.48,
+      "selesai": 134.94,
+      "teks": "Menunggu artinya masih antre. Gagal artinya perlu dikirim ulang."
+    },
+    {
+      "mulai": 135.29,
+      "selesai": 140.53,
+      "teks": "Ada juga Periksa Semua Sekarang, untuk mencocokkan stok saat itu juga."
+    },
+    {
+      "mulai": 140.88,
+      "selesai": 145.34,
+      "teks": "Angka yang berbeda di Shopee diganti dengan stok website."
+    },
+    {
+      "mulai": 145.69,
+      "selesai": 150.93,
+      "teks": "Tiap malam stoknya juga diperiksa otomatis, jadi tidak perlu sering diklik."
+    },
+    {
+      "mulai": 151.28,
+      "selesai": 156.91,
+      "teks": "Sekarang kita nyalakan Toko Contoh Cabang. Klik tab Setelan, lalu pilih tokonya."
+    },
+    {
+      "mulai": 157.26,
+      "selesai": 161.72,
+      "teks": "Di Sinkron otomatis ada dua saklar, dan arahnya berlawanan."
+    },
+    {
+      "mulai": 162.07,
+      "selesai": 165.75,
+      "teks": "Pesanan Shopee arahnya dari Shopee ke website."
+    },
+    {
+      "mulai": 166.1,
+      "selesai": 170.56,
+      "teks": "Ada yang beli di Shopee, stok website ikut berkurang."
+    },
+    {
+      "mulai": 170.91,
+      "selesai": 174.68,
+      "teks": "Klik saklarnya, baca keterangannya, lalu klik Nyalakan."
+    },
+    {
+      "mulai": 175.03,
+      "selesai": 178.71,
+      "teks": "Stoknya berkurang saat pesanan sudah siap dikirim."
+    },
+    {
+      "mulai": 179.06,
+      "selesai": 183.13,
+      "teks": "Yang dihitung hanya pesanan yang dibuat mulai sekarang."
+    },
+    {
+      "mulai": 183.48,
+      "selesai": 187.16,
+      "teks": "Pesanan sebelum itu dimasukkan lewat Catat Manual."
+    },
+    {
+      "mulai": 187.51,
+      "selesai": 191.58,
+      "teks": "Kalau muncul tombol Nyalakan Potong Stok, klik juga."
+    },
+    {
+      "mulai": 191.93,
+      "selesai": 196.39,
+      "teks": "Tanpa itu, pesanannya masuk, tapi stok website belum berkurang."
+    },
+    {
+      "mulai": 196.74,
+      "selesai": 201.2,
+      "teks": "Saklar kedua, Sinkron stok. Arahnya dari website ke Shopee."
+    },
+    {
+      "mulai": 201.55,
+      "selesai": 206.79,
+      "teks": "Barang laku di website atau di toko, stok Shopee ikut berkurang."
+    },
+    {
+      "mulai": 207.14,
+      "selesai": 211.99,
+      "teks": "Barang baru datang dan stoknya ditambah, Shopee juga ikut bertambah."
+    },
+    {
+      "mulai": 212.34,
+      "selesai": 217.19,
+      "teks": "Yang dikirim hanya stok. Harga di Shopee tidak ikut berubah."
+    },
+    {
+      "mulai": 217.54,
+      "selesai": 222.39,
+      "teks": "Saklar ini baru bisa dinyalakan kalau Pesanan Shopee sudah menyala."
+    },
+    {
+      "mulai": 222.74,
+      "selesai": 227.2,
+      "teks": "Kalau Pesanan Shopee dimatikan, Sinkron stok juga ikut mati."
+    },
+    {
+      "mulai": 227.55,
+      "selesai": 231.62,
+      "teks": "Klik saklarnya. Sebelum menyala, muncul tabel Stok berbeda."
+    },
+    {
+      "mulai": 231.97,
+      "selesai": 236.82,
+      "teks": "Sekarang adalah stok di Shopee. Jadi adalah stok sesudah disamakan."
+    },
+    {
+      "mulai": 237.17,
+      "selesai": 242.02,
+      "teks": "Gamis Aruna Black M di Shopee 12, nanti jadi 8."
+    },
+    {
+      "mulai": 242.37,
+      "selesai": 247.22,
+      "teks": "Gamis Aruna Navy L di Shopee 3, nanti jadi 5."
+    },
+    {
+      "mulai": 247.57,
+      "selesai": 253.2,
+      "teks": "Khimar Naura di Shopee 4, padahal di website habis. Nanti jadi 0."
+    },
+    {
+      "mulai": 253.55,
+      "selesai": 258.07,
+      "teks": "Patokannya stok website, jadi pastikan stok websitenya yang benar."
+    },
+    {
+      "mulai": 258.42,
+      "selesai": 263.27,
+      "teks": "Kalau ragu, tutup dulu, hitung barangnya, lalu betulkan stok website."
+    },
+    {
+      "mulai": 263.62,
+      "selesai": 266.91,
+      "teks": "Kalau sudah benar, baru klik Nyalakan."
+    },
+    {
+      "mulai": 267.26,
+      "selesai": 272.11,
+      "teks": "Tabelnya bilang belum ada produk yang tertaut? Tautkan dulu produknya."
+    },
+    {
+      "mulai": 272.46,
+      "selesai": 278.09,
+      "teks": "Geser ke Produk baru di Shopee. Ini aturan untuk produk dari website."
+    },
+    {
+      "mulai": 278.44,
+      "selesai": 283.51,
+      "teks": "Pertama, Kenaikan harga, karena Shopee memotong biaya dari tiap penjualan."
+    },
+    {
+      "mulai": 283.86,
+      "selesai": 286.76,
+      "teks": "Misalnya kita isi 10 persen."
+    },
+    {
+      "mulai": 287.11,
+      "selesai": 292.27,
+      "teks": "Gamis Aruna di website Rp200.000, di Shopee jadi Rp220.000."
+    },
+    {
+      "mulai": 292.62,
+      "selesai": 296.69,
+      "teks": "Kalau harganya mau sama, isi 0. Jangan dikosongkan."
+    },
+    {
+      "mulai": 297.04,
+      "selesai": 301.89,
+      "teks": "Selama masih kosong, produk baru belum bisa dibuat di Shopee."
+    },
+    {
+      "mulai": 302.24,
+      "selesai": 305.53,
+      "teks": "Berikutnya, Sesudah dibuat. Pilihannya ada dua."
+    },
+    {
+      "mulai": 305.88,
+      "selesai": 311.63,
+      "teks": "Tersembunyi dulu: produknya sudah ada di Shopee, tapi pembeli belum bisa melihatnya."
+    },
+    {
+      "mulai": 311.98,
+      "selesai": 317.61,
+      "teks": "Pilih ini kalau baru mulai, supaya foto dan harganya bisa dicek dulu."
+    },
+    {
+      "mulai": 317.96,
+      "selesai": 321.25,
+      "teks": "Langsung tampil: produknya bisa langsung dibeli."
+    },
+    {
+      "mulai": 321.6,
+      "selesai": 326.39,
+      "teks": "Yang stoknya 0 tetap tersembunyi, walaupun pilihannya Langsung tampil."
+    },
+    {
+      "mulai": 326.74,
+      "selesai": 331.2,
+      "teks": "Sekarang Deskripsi. Di website, isinya sering ada nomor WA."
+    },
+    {
+      "mulai": 331.55,
+      "selesai": 335.62,
+      "teks": "Centang baris yang tidak boleh ikut ke Shopee."
+    },
+    {
+      "mulai": 335.97,
+      "selesai": 341.21,
+      "teks": "Bisa daftar harga, minimal order, harga grosir, nomor WA, dan tautan."
+    },
+    {
+      "mulai": 341.56,
+      "selesai": 347.19,
+      "teks": "Deskripsi di website tetap utuh. Aturan ini berlaku untuk semua toko Shopee."
+    },
+    {
+      "mulai": 347.54,
+      "selesai": 352.78,
+      "teks": "Ukuran paket diisi panjang, lebar, dan tinggi kemasan yang biasa dipakai."
+    },
+    {
+      "mulai": 353.13,
+      "selesai": 356.81,
+      "teks": "Panduan ukuran diisi gambar tabel ukuran baju."
+    },
+    {
+      "mulai": 357.16,
+      "selesai": 360.45,
+      "teks": "Dua-duanya dipakai kalau kategorinya mewajibkan."
+    },
+    {
+      "mulai": 360.8,
+      "selesai": 366.04,
+      "teks": "Selesai mengisi, klik Simpan di bawah. Saklar dan gambar tersimpan sendiri."
+    },
+    {
+      "mulai": 366.39,
+      "selesai": 371.63,
+      "teks": "Geser lagi ke Halaman produk website. Ada Tombol Order Via Shopee."
+    },
+    {
+      "mulai": 371.98,
+      "selesai": 377.61,
+      "teks": "Dengan tombol ini, pembeli langsung dibawa ke produk yang sama di Shopee."
+    },
+    {
+      "mulai": 377.96,
+      "selesai": 383.2,
+      "teks": "Tombolnya muncul kalau produknya tertaut, tampil di Shopee, dan ada stoknya."
+    },
+    {
+      "mulai": 383.55,
+      "selesai": 388.01,
+      "teks": "Punya dua toko Shopee? Tujuannya hanya bisa satu toko."
+    },
+    {
+      "mulai": 388.36,
+      "selesai": 393.21,
+      "teks": "Di bawahnya ada saklar untuk pembeli yang punya harga khusus."
+    },
+    {
+      "mulai": 393.56,
+      "selesai": 398.8,
+      "teks": "Harga di Shopee adalah harga umum, jadi untuk mitra biasanya dimatikan."
+    },
+    {
+      "mulai": 399.15,
+      "selesai": 403.81,
+      "teks": "Berikutnya Foto paket. Fotonya diambil sesudah klik Selesai Dikemas."
+    },
+    {
+      "mulai": 404.16,
+      "selesai": 407.06,
+      "teks": "Nyalakan Lampirkan sebagai bukti retur."
+    },
+    {
+      "mulai": 407.41,
+      "selesai": 412.26,
+      "teks": "Kalau ada retur dan Shopee meminta bukti, fotonya terkirim sendiri."
+    },
+    {
+      "mulai": 412.61,
+      "selesai": 416.68,
+      "teks": "Jadi biasakan admin memotret isi paket sebelum ditutup."
+    },
+    {
+      "mulai": 417.03,
+      "selesai": 420.73,
+      "teks": "Setelan tokonya selesai. Sekarang kita urus produknya."
+    },
+    {
+      "mulai": 421.08,
+      "selesai": 425.15,
+      "teks": "Buka daftar Produk, lalu pilih tab Ready Stock."
+    },
+    {
+      "mulai": 425.5,
+      "selesai": 429.96,
+      "teks": "Lihat logo Shopee di tiap produk. Tulisannya ada empat."
+    },
+    {
+      "mulai": 430.31,
+      "selesai": 434.38,
+      "teks": "Tertaut semua: semua variannya sudah tersambung ke Shopee."
+    },
+    {
+      "mulai": 434.73,
+      "selesai": 438.02,
+      "teks": "Sebagian: ada varian yang belum tersambung."
+    },
+    {
+      "mulai": 438.37,
+      "selesai": 442.05,
+      "teks": "Dijeda: stoknya sementara tidak dikirim ke Shopee."
+    },
+    {
+      "mulai": 442.4,
+      "selesai": 446.47,
+      "teks": "Bermasalah: ada yang gagal. Buka dan cek sebabnya."
+    },
+    {
+      "mulai": 446.82,
+      "selesai": 451.67,
+      "teks": "Tidak ada logonya? Berarti produk itu belum tertaut sama sekali."
+    },
+    {
+      "mulai": 452.02,
+      "selesai": 457.26,
+      "teks": "Klik saringan di atas, lalu pilih Belum tertaut, supaya terkumpul semuanya."
+    },
+    {
+      "mulai": 457.61,
+      "selesai": 462.07,
+      "teks": "Contohnya Gamis Aruna. Klik produknya, lalu buka tab Marketplace."
+    },
+    {
+      "mulai": 462.42,
+      "selesai": 467.27,
+      "teks": "Pilih tokonya dulu. Di Toko Contoh Utama tertulis Belum ada."
+    },
+    {
+      "mulai": 467.62,
+      "selesai": 472.08,
+      "teks": "Ada dua cara menambahkan, dan ini jangan sampai tertukar."
+    },
+    {
+      "mulai": 472.43,
+      "selesai": 478.06,
+      "teks": "Buat produk baru di Shopee, kalau produknya belum pernah dijual di sana."
+    },
+    {
+      "mulai": 478.41,
+      "selesai": 483.65,
+      "teks": "Tautkan ke produk yang sudah ada, kalau di Shopee sudah dijual."
+    },
+    {
+      "mulai": 484.0,
+      "selesai": 489.24,
+      "teks": "Produk lama sudah punya penilaian pembeli, jadi sayang kalau dibuat baru."
+    },
+    {
+      "mulai": 489.59,
+      "selesai": 494.83,
+      "teks": "Yang bisa ditautkan hanya produk ready stock. Produk PO belum bisa."
+    },
+    {
+      "mulai": 495.18,
+      "selesai": 499.64,
+      "teks": "Untuk Gamis Aruna, pilih Buat produk baru di Shopee."
+    },
+    {
+      "mulai": 499.99,
+      "selesai": 504.45,
+      "teks": "Periksa bagian Data yang dikirim. Isinya diambil dari website."
+    },
+    {
+      "mulai": 504.8,
+      "selesai": 509.26,
+      "teks": "Ada foto, judul, kategori, merek, berat, varian, dan harga."
+    },
+    {
+      "mulai": 509.61,
+      "selesai": 514.85,
+      "teks": "Yang belum lengkap diberi tanda. Tombol di bawah juga memberi tahu."
+    },
+    {
+      "mulai": 515.2,
+      "selesai": 520.83,
+      "teks": "Di sini tertulis Pilih kategori dulu. Klik, lalu pilih kategori yang cocok."
+    },
+    {
+      "mulai": 521.18,
+      "selesai": 524.47,
+      "teks": "Setelah itu, cek Hasilnya di Shopee."
+    },
+    {
+      "mulai": 524.82,
+      "selesai": 529.28,
+      "teks": "Harganya naik 10 persen, dan stoknya sama dengan website."
+    },
+    {
+      "mulai": 529.63,
+      "selesai": 534.09,
+      "teks": "Langsung tampilkan kita biarkan dulu, supaya hasilnya bisa dicek."
+    },
+    {
+      "mulai": 534.44,
+      "selesai": 538.9,
+      "teks": "Klik Buat di Shopee, lalu tunggu. Halamannya boleh ditutup."
+    },
+    {
+      "mulai": 539.25,
+      "selesai": 542.95,
+      "teks": "Selesai. Produknya sudah dibuat, dan langsung tertaut."
+    },
+    {
+      "mulai": 543.3,
+      "selesai": 547.76,
+      "teks": "Setelah dicek, baru ditampilkan. Caranya ada di langkah 20."
+    },
+    {
+      "mulai": 548.11,
+      "selesai": 553.35,
+      "teks": "Sekarang Khimar Naura. Di Shopee sudah lama dijual, tapi belum tertaut."
+    },
+    {
+      "mulai": 553.7,
+      "selesai": 557.38,
+      "teks": "Pilih Tautkan ke produk yang sudah ada."
+    },
+    {
+      "mulai": 557.73,
+      "selesai": 562.58,
+      "teks": "Cari lewat nama, SKU, atau ID produknya, lalu klik Tautkan."
+    },
+    {
+      "mulai": 562.93,
+      "selesai": 566.62,
+      "teks": "Variannya dicocokkan otomatis, lewat SKU atau namanya."
+    },
+    {
+      "mulai": 566.97,
+      "selesai": 572.6,
+      "teks": "Kalau cocoknya cuma dari nama, periksa lagi. Cream bisa tertukar dengan Mocca."
+    },
+    {
+      "mulai": 572.95,
+      "selesai": 576.24,
+      "teks": "Kalau sudah benar, klik Simpan Tautan."
+    },
+    {
+      "mulai": 576.59,
+      "selesai": 581.05,
+      "teks": "Setelah tersimpan, stok khimar di Shopee mengikuti stok website."
+    },
+    {
+      "mulai": 581.4,
+      "selesai": 585.08,
+      "teks": "Ingat tulisan Sebagian tadi? Contohnya Tunik Kirana."
+    },
+    {
+      "mulai": 585.43,
+      "selesai": 589.89,
+      "teks": "Kemarin ada warna baru di website, tapi belum disambungkan."
+    },
+    {
+      "mulai": 590.24,
+      "selesai": 594.31,
+      "teks": "Buka tab Marketplace, lalu lihat Varian dan stok."
+    },
+    {
+      "mulai": 594.66,
+      "selesai": 599.51,
+      "teks": "Di tabel ini, stok website dan stok Shopee ditaruh berdampingan."
+    },
+    {
+      "mulai": 599.86,
+      "selesai": 604.71,
+      "teks": "Klik Tautkan Otomatis. Yang SKU atau namanya sama langsung dicocokkan."
+    },
+    {
+      "mulai": 605.06,
+      "selesai": 609.52,
+      "teks": "Yang belum cocok, klik variannya, lalu klik Pilih Variasi."
+    },
+    {
+      "mulai": 609.87,
+      "selesai": 614.33,
+      "teks": "Salah pilih? Klik Ganti Tautan. Terakhir, klik Simpan Tautan."
+    },
+    {
+      "mulai": 614.68,
+      "selesai": 620.31,
+      "teks": "Di sini juga ada Riwayat Stok Varian Ini, kalau stoknya terasa aneh."
+    },
+    {
+      "mulai": 620.66,
+      "selesai": 625.51,
+      "teks": "Mau ikut flash sale Shopee? Biasanya stok promonya diatur khusus."
+    },
+    {
+      "mulai": 625.86,
+      "selesai": 629.93,
+      "teks": "Supaya tidak tertimpa stok website, jeda dulu produknya."
+    },
+    {
+      "mulai": 630.28,
+      "selesai": 634.35,
+      "teks": "Klik Lainnya, lalu Jeda Sinkron Stok Produk Ini."
+    },
+    {
+      "mulai": 634.7,
+      "selesai": 639.55,
+      "teks": "Pilih alasannya, Promo / flash sale Shopee, lalu klik Jeda."
+    },
+    {
+      "mulai": 639.9,
+      "selesai": 643.97,
+      "teks": "Tautannya tetap ada. Yang berhenti hanya kiriman stoknya."
+    },
+    {
+      "mulai": 644.32,
+      "selesai": 649.17,
+      "teks": "Selama dijeda, pantau stoknya, karena bisa laku di dua tempat."
+    },
+    {
+      "mulai": 649.52,
+      "selesai": 653.59,
+      "teks": "Promonya selesai? Klik Lanjutkan Sinkron Stok Produk Ini."
+    },
+    {
+      "mulai": 653.94,
+      "selesai": 659.18,
+      "teks": "Ini yang paling sering lupa. Cek logonya, masih Dijeda atau tidak."
+    },
+    {
+      "mulai": 659.53,
+      "selesai": 663.99,
+      "teks": "Di menu yang sama ada Lepas Tautan Produk Ini."
+    },
+    {
+      "mulai": 664.34,
+      "selesai": 668.8,
+      "teks": "Yang putus hanya sambungannya. Produk di Shopee tidak dihapus."
+    },
+    {
+      "mulai": 669.15,
+      "selesai": 673.61,
+      "teks": "Setelah dilepas, stok di Shopee tidak lagi mengikuti website."
+    },
+    {
+      "mulai": 673.96,
+      "selesai": 679.59,
+      "teks": "Menghapus varian di website? Lepas juga tautannya, karena stok Shopee-nya jadi 0."
+    },
+    {
+      "mulai": 679.94,
+      "selesai": 683.62,
+      "teks": "Produknya ratusan? Jangan dibuka satu per satu."
+    },
+    {
+      "mulai": 683.97,
+      "selesai": 688.04,
+      "teks": "Kembali ke Akun, Shopee, lalu klik Tautan produk."
+    },
+    {
+      "mulai": 688.39,
+      "selesai": 692.85,
+      "teks": "Klik Tarik Produk, dan jangan pindah halaman sampai selesai."
+    },
+    {
+      "mulai": 693.2,
+      "selesai": 698.44,
+      "teks": "Klik Tautkan Semua yang Cocok. Yang dipilih hanya yang SKU-nya sama."
+    },
+    {
+      "mulai": 698.79,
+      "selesai": 703.64,
+      "teks": "Sisanya ada di saringan Perlu tindakan. Tiap baris ada sebabnya."
+    },
+    {
+      "mulai": 703.99,
+      "selesai": 708.84,
+      "teks": "Tanpa SKU, atau Tidak ada di website: klik Pilih Varian."
+    },
+    {
+      "mulai": 709.19,
+      "selesai": 714.43,
+      "teks": "SKU sama di website: SKU-nya dipakai dua varian. Pilih yang benar."
+    },
+    {
+      "mulai": 714.78,
+      "selesai": 720.41,
+      "teks": "SKU sama di Shopee: SKU-nya dipakai lebih dari satu variasi di sana."
+    },
+    {
+      "mulai": 720.76,
+      "selesai": 725.22,
+      "teks": "Kembar: barang yang sama dibuat dua kali di Shopee."
+    },
+    {
+      "mulai": 725.57,
+      "selesai": 729.64,
+      "teks": "Keduanya boleh ditautkan, dan memakai stok yang sama."
+    },
+    {
+      "mulai": 729.99,
+      "selesai": 735.23,
+      "teks": "Bukan ready stock: produknya PO atau nonaktif, jadi belum bisa ditautkan."
+    },
+    {
+      "mulai": 735.58,
+      "selesai": 740.82,
+      "teks": "Barangnya tidak dijual di website? Klik Abaikan supaya tidak muncul terus."
+    },
+    {
+      "mulai": 741.17,
+      "selesai": 746.41,
+      "teks": "Saringan Stok beda dan Stok belum terkirim dipakai untuk mencari selisih."
+    },
+    {
+      "mulai": 746.76,
+      "selesai": 751.22,
+      "teks": "Sekarang kebalikannya, produk website yang belum ada di Shopee."
+    },
+    {
+      "mulai": 751.57,
+      "selesai": 754.47,
+      "teks": "Klik Belum ada di Shopee."
+    },
+    {
+      "mulai": 754.82,
+      "selesai": 760.17,
+      "teks": "Syaratnya, satu produk sudah pernah berhasil dibuat, seperti Gamis Aruna tadi."
+    },
+    {
+      "mulai": 760.52,
+      "selesai": 764.59,
+      "teks": "Pilih Siap, lalu klik Pilih Semua yang Siap."
+    },
+    {
+      "mulai": 764.94,
+      "selesai": 769.4,
+      "teks": "Yang Belum siap ada alasannya, misalnya Belum ada kategori."
+    },
+    {
+      "mulai": 769.75,
+      "selesai": 774.27,
+      "teks": "Kategorinya bisa diisi sekaligus. Pilih produknya, lalu klik Atur."
+    },
+    {
+      "mulai": 774.62,
+      "selesai": 779.47,
+      "teks": "Ada tulisan Mirip produk Shopee? Kalau barangnya sama, tautkan saja."
+    },
+    {
+      "mulai": 779.82,
+      "selesai": 784.34,
+      "teks": "Klik Buat Produk. Halamannya boleh ditutup, prosesnya tetap jalan."
+    },
+    {
+      "mulai": 784.69,
+      "selesai": 789.48,
+      "teks": "Setelah dicek, buka Tersembunyi, pilih produknya, lalu klik Tampilkan."
+    },
+    {
+      "mulai": 789.83,
+      "selesai": 795.07,
+      "teks": "Kalau kategorinya punya isian wajib, isi di Atribut kategori. Cukup sekali."
+    },
+    {
+      "mulai": 795.42,
+      "selesai": 800.66,
+      "teks": "Ada juga produk yang baru dijual di Shopee, belum di website."
+    },
+    {
+      "mulai": 801.01,
+      "selesai": 805.47,
+      "teks": "Klik Impor dari Shopee. Aturannya diisi dulu di Setelan."
+    },
+    {
+      "mulai": 805.82,
+      "selesai": 809.5,
+      "teks": "HPP diisi persen di bawah harga jual."
+    },
+    {
+      "mulai": 809.85,
+      "selesai": 814.62,
+      "teks": "Isi 45, berarti baju Rp200.000 modalnya dicatat Rp110.000."
+    },
+    {
+      "mulai": 814.97,
+      "selesai": 819.04,
+      "teks": "Diskon grup dipakai sebagai diskon awal untuk mitra."
+    },
+    {
+      "mulai": 819.39,
+      "selesai": 823.85,
+      "teks": "Kata yang dibuang dari nama, misalnya Original atau Termurah."
+    },
+    {
+      "mulai": 824.2,
+      "selesai": 828.27,
+      "teks": "Pilih produknya, klik Periksa, lalu pilih kategori website."
+    },
+    {
+      "mulai": 828.62,
+      "selesai": 832.69,
+      "teks": "Cek nama, harga, dan stoknya, baru klik Impor."
+    },
+    {
+      "mulai": 833.04,
+      "selesai": 837.15,
+      "teks": "Produknya langsung tertaut, jadi stoknya sudah ikut sinkron."
+    },
+    {
+      "mulai": 837.5,
+      "selesai": 842.35,
+      "teks": "Kalau tertulis Sudah ada di website, klik Tautkan, jangan diimpor."
+    },
+    {
+      "mulai": 842.7,
+      "selesai": 847.55,
+      "teks": "Terakhir, tab Koneksi. Shopee memberi izin yang ada batas waktunya."
+    },
+    {
+      "mulai": 847.9,
+      "selesai": 852.49,
+      "teks": "Tanggalnya tertulis di sini. Kalau hampir habis, muncul peringatan."
+    },
+    {
+      "mulai": 852.84,
+      "selesai": 858.47,
+      "teks": "Klik Hubungkan Ulang, setujui di Shopee, dan pilih masa izin paling lama."
+    },
+    {
+      "mulai": 858.82,
+      "selesai": 863.28,
+      "teks": "Kalau izinnya sudah berakhir, pesanan dan stok berhenti sinkron."
+    },
+    {
+      "mulai": 863.63,
+      "selesai": 868.49,
+      "teks": "Ada tulisan Koneksi dijeda? Bereskan sebabnya, lalu klik Aktifkan Lagi."
+    },
+    {
+      "mulai": 868.84,
+      "selesai": 873.3,
+      "teks": "Putuskan Toko dipakai kalau tokonya memang tidak dipakai lagi."
+    },
+    {
+      "mulai": 873.65,
+      "selesai": 877.72,
+      "teks": "Pesanan dan tautan yang sudah tercatat tidak dihapus."
+    },
+    {
+      "mulai": 878.07,
+      "selesai": 883.7,
+      "teks": "Jualan di TikTok Shop juga? Halamannya mirip, ada di menu TikTok Shop."
+    },
+    {
+      "mulai": 884.05,
+      "selesai": 888.51,
+      "teks": "Supaya tidak ada yang terlewat, ini usulan jadwal ceknya."
+    },
+    {
+      "mulai": 888.86,
+      "selesai": 892.93,
+      "teks": "Tiap pagi, buka Ringkasan, dan bereskan yang merah."
+    },
+    {
+      "mulai": 893.28,
+      "selesai": 897.74,
+      "teks": "Tiap ada produk baru, pastikan logonya sudah Tertaut semua."
+    },
+    {
+      "mulai": 898.09,
+      "selesai": 902.41,
+      "teks": "Sebelum flash sale, jeda produknya. Sesudahnya, lanjutkan lagi."
+    },
+    {
+      "mulai": 902.76,
+      "selesai": 907.22,
+      "teks": "Tiap awal bulan, buka Koneksi, dan cek izin tokonya."
+    },
+    {
+      "mulai": 907.57,
+      "selesai": 913.2,
+      "teks": "Coba buka Ringkasan sekarang, lihat ada yang merah atau tidak. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Tiap pagi: bereskan yang merah",
+    "Produk baru: cek Tertaut semua",
+    "Flash sale: jeda, lalu lanjutkan",
+    "Awal bulan: cek izin toko"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Stok di website habis, di Shopee masih bisa dibeli? Ini cara owner menyamakan stok, memasukkan produk ke Shopee, dan menjaga koneksinya di Kelolify.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#jualandishopee"
+    ]
+  }
+}
