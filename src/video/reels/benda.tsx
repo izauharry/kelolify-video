@@ -1,4 +1,4 @@
-/** Benda bersama episode 10–12 serial konten Reels: gamis di gantungan, lengan yang menarik, kartu angka. */
+/** Benda bersama episode 10–15 serial konten Reels: gamis di gantungan, lengan yang menarik, kartu angka. */
 import { memo } from "react";
 import { gayaJudul, gayaSemiPadat, warna } from "../../brand";
 import { bahan, kain, type WarnaKain } from "../../komponen/analogi";
@@ -48,3 +48,11 @@ export const KartuAngka: React.FC<{ judul: string; angka: string | number; w: nu
 
 /** Merah peringatan yang sama dengan episode 8. */
 export const MERAH = "#A33A2C";
+
+
+/** Sakelar layar HP, 132 × 76. `nyala` 0..1. */
+export const Sakelar: React.FC<{ nyala: number }> = ({ nyala }) => (
+  <div style={{ position: "relative", width: 132, height: 76, borderRadius: 38, flexShrink: 0, backgroundColor: nyala > 0.5 ? warna.navy : warna.mailerTua }}>
+    <div style={{ position: "absolute", top: 8, left: 8 + 56 * nyala, width: 60, height: 60, borderRadius: 30, backgroundColor: warna.kertas, boxShadow: "0 4px 10px rgba(8,6,40,0.35)" }} />
+  </div>
+);
