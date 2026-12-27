@@ -4833,17 +4833,50 @@
       "istilah": "Refund ke saldo",
       "tempat": "admin, Retur"
     },
-    {"istilah": "Nama Produk", "tempat": "admin, Tambah Produk Non Web"},
-    {"istilah": "Harga Jual", "tempat": "admin, Tambah Produk Non Web"},
-    {"istilah": "Tambah ke Keep", "tempat": "admin, Tambah Produk Non Web"},
-    {"istilah": "Tetapkan DP", "tempat": "admin, Keep pelanggan"},
-    {"istilah": "Diterima ke", "tempat": "admin, Tetapkan DP"},
-    {"istilah": "Simpan DP (Lunas)", "tempat": "admin, Tetapkan DP"},
-    {"istilah": "Harga menyusul", "tempat": "admin, Keep pelanggan"},
-    {"istilah": "Simpan Harga", "tempat": "admin, Atur Harga dari Keep"},
-    {"istilah": "Tandai Belum Ready", "tempat": "admin, Keep pelanggan, Sudah Ready"},
-    {"istilah": "Produk Non Web → Keep", "tempat": "admin, Import & Export Data"},
-    {"istilah": "Tanpa Merek", "tempat": "admin, Laporan produk"},
+    {
+      "istilah": "Nama Produk",
+      "tempat": "admin, Tambah Produk Non Web"
+    },
+    {
+      "istilah": "Harga Jual",
+      "tempat": "admin, Tambah Produk Non Web"
+    },
+    {
+      "istilah": "Tambah ke Keep",
+      "tempat": "admin, Tambah Produk Non Web"
+    },
+    {
+      "istilah": "Tetapkan DP",
+      "tempat": "admin, Keep pelanggan"
+    },
+    {
+      "istilah": "Diterima ke",
+      "tempat": "admin, Tetapkan DP"
+    },
+    {
+      "istilah": "Simpan DP (Lunas)",
+      "tempat": "admin, Tetapkan DP"
+    },
+    {
+      "istilah": "Harga menyusul",
+      "tempat": "admin, Keep pelanggan"
+    },
+    {
+      "istilah": "Simpan Harga",
+      "tempat": "admin, Atur Harga dari Keep"
+    },
+    {
+      "istilah": "Tandai Belum Ready",
+      "tempat": "admin, Keep pelanggan, Sudah Ready"
+    },
+    {
+      "istilah": "Produk Non Web → Keep",
+      "tempat": "admin, Import & Export Data"
+    },
+    {
+      "istilah": "Tanpa Merek",
+      "tempat": "admin, Laporan produk"
+    },
     {
       "istilah": "Ada semua",
       "tempat": "admin, Pengiriman, Rekap Produk"
@@ -5144,6 +5177,62 @@
     {"istilah": "Shopee Instan/Kilat", "tempat": "admin, Pesanan Marketplace, Catat Manual"},
     {"istilah": "Retur Pembeli", "tempat": "admin, Pesanan Marketplace, Terima paket retur"},
     {"istilah": "Semua barang kembali layak", "tempat": "admin, Pesanan Marketplace, Terima paket retur"},
-    {"istilah": "Tanggapi sebelum", "tempat": "admin, Pesanan Marketplace, Terima paket retur"}
+    {"istilah": "Tanggapi sebelum", "tempat": "admin, Pesanan Marketplace, Terima paket retur"},
+    {
+      "istilah": "Daftar Iklan",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Impor laporan",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Keuangan marketplace",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Laba marketplace",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Modal kosong",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Per produk",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Per toko",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Pesanan Marketplace",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "ROAS",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "ROAS impas",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Rekening Tarik Dana",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Rugi",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Samakan Saldo",
+      "tempat": "admin, Pesanan Marketplace"
+    },
+    {
+      "istilah": "Tempel Dana Diterima",
+      "tempat": "admin, Pesanan Marketplace"
+    }
   ]
 }

@@ -25,6 +25,8 @@ export type Ketukan = {
    * sentuh dan tanpa efek suara ketuk. Untuk menunjuk info di layar (tanggal tutup PO, harga).
    */
   sorot?: boolean;
+  /** Sorot potongan nomor ("0001" di INV2612270001): hanya garis atas dan bawah, karena garis tegak pasti menutup huruf di sebelahnya. */
+  rapat?: boolean;
   /**
    * Tombol baru terlihat tepat saat ditekan (mis. Playwright menggulir otomatis saat tap): kotak dan titik
    * sentuh tampil mulai saat ketukan, tanpa ancang-ancang, supaya tidak melayang di posisi yang salah.

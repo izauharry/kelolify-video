@@ -169,6 +169,15 @@ const KotakSorot: React.FC<{ data: DataRekaman; i: number; detik: number; skala:
   if (d < awal || d > ekor + pudar) return null;
   const opasitas = interpolate(d, [awal, awal + 0.12, ekor, ekor + pudar], [0, 1, 1, 0], jepit);
   const pad = 6;
+  if (kt.rapat) {
+    const garis = { position: "absolute", left: kt.x * skala, width: kt.w * skala, height: 7, background: warna.stabilo, boxShadow: `0 0 0 2px ${tintaPudar(0.25)}`, opacity: opasitas } as const;
+    return (
+      <>
+        <div style={{ ...garis, top: kt.y * skala - pad }} />
+        <div style={{ ...garis, top: (kt.y + kt.h) * skala - 1 }} />
+      </>
+    );
+  }
   // Elemen yang menempel tepi layar (mis. tab paling kanan): garis kotaknya tetap di dalam layar, tidak terpotong.
   const kiri = Math.max(0, kt.x * skala - pad);
   const kanan = Math.min(lebarLayar, (kt.x + kt.w) * skala + pad);

@@ -290,6 +290,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    bilah aksi yang diam sempat lolos (alatnya sudah diperbaiki). Kalimat naskah tidak berubah: salin `.json` lama sesudah `susun-reel.py`, supaya letak kotak sorotnya tetap.
    Isian berbingkai warna (kolom resi yang sudah tersimpan) tidak terbaca OCR sama sekali (A31): lihat semua layar diam yang memuat nomor, lalu tutup dengan
    `--tambah '{"13/017.png":[[x0,y0,x1,y1]]}'`. Tulisan yang sama di layar tetangganya tidak menjamin layar itu ikut tertutup.
+   Nomor dokumen toko sendiri (`INV2612270001`, `KRM2612270001`) bukan data pribadi dan tidak dihitung cek-sop (A35). Email akun admin di menu Akun ikut disamarkan (A35), juga saat halamannya digulir.
+5ai-2. **Sorot potongan nomor memakai `rapat`** (A35, 27 Des 2026): sela antarhuruf ±1 px, sedangkan garis kotak ±3 px, jadi kotak biasa di "0001" pada INV2612270001 menutupi
+   angka sebelahnya walaupun cek-sop lolos. Isi `kotak: {…, "rapat": true}` di `<EP>-geser.json` dengan letak huruf yang tepat: yang tampil hanya garis atas dan bawah.
 5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
   potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
@@ -355,6 +358,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   selebar layar tidak muat dan gambar di bawah tengah tertutup subtitle, padahal cek-sop lolos. Persempit kotaknya ke bagian yang dibahas lewat `-geser.json`.
   Sorot baru di `"tambah"` memakai `no` pecahan (2.5); nomor yang sama dengan butir lain tercampur isinya. Sorot di atas gambar yang baru berganti mulai ±0,2 dtk sesudahnya.
 - **Transaksi yang sudah dibatalkan atau dibayar tidak bisa direkam ulang**: siapkan cara memotret "sebelum" di berkas langkahnya (`SEBELUM=<nomor struk>` di `A24-langkah.cjs`).
+- **Kertas hitungan yang barisnya muncul satu per satu** (A36, 27 Des 2026): `panjangkan-sorot.py` memajukan sorot yang singkat ke layar yang masih kosong, jadi kotaknya
+  menyorot baris yang belum ada lalu hilang saat barisnya muncul. Sorot baris baru minimal 0,2 dtk sesudah gambarnya berganti dan 0,8 dtk lamanya; sesudah panjangkan-sorot,
+  bandingkan `tampilSejak` di JSON dengan keluaran `--cek`. Nomor panjang di contoh isian (placeholder) ikut disamarkan, karena cek-sop membacanya sebagai data pribadi.
 - `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
