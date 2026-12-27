@@ -60,8 +60,8 @@ const bukaPilihan = async (R, d, o) => R.klik(d, { ...o, gerak: 'lebur', muat: {
 }) });
 const pilih = async (R, t, o) => R.klik({ css: '#pilihan li', t }, { ...o, gerak: 'lebur', aksi: async (h) => { await h.evaluate((l) => { const s = window.__sel, v = l.dataset.v; document.getElementById('pilihan').remove(); Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set.call(s, v); s.dispatchEvent(new Event('change', { bubbles: true })); }); await R.jeda(900); } });
 
-const DUA = { judul: 'Khimar Naura, Cream', ket: 'Stok dicatat di dua tempat', foto: 'naura', isi: [['Stok website', 'Habis'], ['Stok di Shopee', '4 pcs'], ['Pesanan Shopee masuk', 'Dibatalkan', 'min']] };
-const SAMA = { judul: 'Khimar Naura, Cream', ket: 'Stok website dan Shopee disamakan', foto: 'naura', isi: [['Stok website', '0 pcs'], ['Stok di Shopee', '0 pcs', 'hasil']] };
+const DUA = { judul: 'Gamis Zahra', ket: 'Stok dicatat di dua tempat', foto: 'zahra', isi: [['Stok website', 'Habis'], ['Stok di Shopee', '4 pcs'], ['Pesanan Shopee masuk', 'Dibatalkan', 'min']] };
+const SAMA = { judul: 'Gamis Zahra', ket: 'Stok website dan Shopee disamakan', foto: 'zahra', isi: [['Stok website', '0 pcs'], ['Stok di Shopee', '0 pcs', 'hasil']] };
 const DARI = { judul: 'Pesanan Shopee', ket: 'Arahnya dari Shopee ke website', foto: 'black', isi: [['Laku di Shopee', '1 pcs'], ['Stok website semula', '8 pcs'], ['Stok website jadi', '7 pcs', 'hasil']] };
 const KE = { judul: 'Sinkron stok', ket: 'Arahnya dari website ke Shopee', foto: 'black', isi: [['Laku di website atau toko', '1 pcs'], ['Stok website 8, jadi', '7 pcs'], ['Stok di Shopee ikut jadi', '7 pcs', 'hasil'], ['Barang baru datang', '+10 pcs'], ['Stok website dan Shopee', '17 pcs', 'hasil'], ['Harga di Shopee', 'Tidak berubah']] };
 const HARGA = { judul: 'Gamis Aruna', ket: 'Kenaikan harga 10%', foto: 'black', isi: [['Harga di website', 'Rp200.000'], ['Kenaikan 10%', '+Rp20.000'], ['Harga di Shopee', 'Rp220.000', 'hasil']] };
