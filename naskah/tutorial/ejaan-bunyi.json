@@ -130,6 +130,21 @@
       "tulisan": "POS",
       "ucapan": "pos",
       "dengar": false
+    },
+    {
+      "tulisan": "ROAS",
+      "ucapan": "roas",
+      "dengar": true
+    },
+    {
+      "tulisan": "PPN",
+      "ucapan": "p.p.n.",
+      "dengar": true
+    },
+    {
+      "tulisan": "PPh 22",
+      "ucapan": "p.p.h. dua puluh dua",
+      "dengar": true
     }
   ]
 }
