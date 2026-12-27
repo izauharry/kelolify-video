@@ -1,6 +1,6 @@
 # R14 · Sudah keep, kok belum dibayar?
 
-- **Status:** naskah menunggu persetujuan pemilik (dikirim 28 Des 2026 WIB)
+- **Status:** naskah disetujui pemilik 28 Des 2026 03.33 WIB; suara Laras dibuat, menunggu persetujuan
 - **Seri:** Sehari Jadi Admin PO, episode 14 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SudahKeepBelumDibayar`
 - **Durasi:** perkiraan 48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
