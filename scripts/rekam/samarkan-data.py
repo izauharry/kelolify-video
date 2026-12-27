@@ -117,7 +117,7 @@ def cari(g, f):
             m = re.fullmatch(r'\W?(?:(0\d{3})-\d{4}-\d{3,5}|(JNE|J[XPTZO]|TK|SPX|TLJ|CM)[A-Z]{0,2}[\dOl]{6,})\W?', t)
             if m:
                 k = huruf(g, x0, y0, x1, y1); n = len(m[1] or m[2]); H.append((k[n][0] if len(k) >= len(t) - 1 else round(x0 + (x1 - x0) * n / len(t)), y0, x1, y1)); continue
-            if re.fullmatch(r'[\w.-]+@[\w.]+', t):
+            if re.fullmatch(r'[\w.-]+@[\w.-]*\w', t):
                 k = huruf(g, x0, y0, x1, y1); H.append((k[1][0], y0, x1, y1)); continue
             m = re.search(r'(08[\d/]{3,})$', t)
             if m and len(m[1]) > 4:

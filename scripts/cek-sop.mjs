@@ -280,11 +280,11 @@ const zoomKetukan = new Map();
     // "Mencari…" di bawah kotak cari, "Menghitung ulang…", dan sejenisnya = keadaan menunggu, sama dengan "Memuat" (A03).
     // 4r. Data pribadi terbaca di layar (26 Des 2026: YouTube menghapus A12 karena nomor WA + password di chat contoh, TikTok menghapus ep13 karena
     // informasi pribadi, padahal datanya fiktif). Nomor HP, password, email, alamat jalan, kode pos, resi, dan rekening wajib jadi titik
-    // (samarkan-data.py, atau samarkan-rekaman.py untuk rekaman jadi). Titik kerap terbaca OCR sebagai 0000 atau ..oooo: bukan temuan. Video jadi: cek-data-pribadi.py.
+    // (samarkan-data.py, atau samarkan-rekaman.py untuk rekaman jadi). Titik kerap terbaca OCR sebagai 0000, 220 (A15), atau ..oooo: bukan temuan. Video jadi: cek-data-pribadi.py.
     // Nomor dokumen Kelolify (tahun 24-29, bulan, tanggal, 4 angka urut, mis. INV2612270001) yang huruf depannya terpisah di OCR = bukan data pribadi (A35).
     const DOKUMEN = /^2[4-9](?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])\d{4}$/;
     const PRIBADI = /(?<![\d.])(?:\+?62[ -]?|0)8\d{2}[ -]?\d{3,}|[\w.]+@[\w-]+\.\w+|\b[Pp]ass(?:word)?(?: ?:| (?:menjadi|adalah)) ?(?=\S*\d)\w{6,}|\bJ(?:l|alan)\.? [A-Z]\w+(?: \w+)? No\.? ?\d+|\bJ[XPT][A-Z]?\d{8,}|\bJNE(?=[O0]*[1-9])[\dO]{6,}|(?<![\d.])[1-9]\d{9,15}(?![\d.])|(?:Barat|Tengah|Timur|Jakarta|Banten|Bali|Yogyakarta)[.,]? \d{5}\b/g, terlihat = new Map();
-    for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) for (const { 0: m, index } of isi.matchAll(PRIBADI)) if (!terlihat.has(m) && !DOKUMEN.test(m) && !/[0oO]{4,}$/.test(m) && !/^[.oOcs]{3,}/.test(isi.slice(index + m.length))) terlihat.set(m, t);
+    for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) for (const { 0: m, index } of isi.matchAll(PRIBADI)) if (!terlihat.has(m) && !DOKUMEN.test(m) && !/[0oO]{4,}$|^08\d\d[02]{1,3}$/.test(m) && !/^[.oOcs]{3,}/.test(isi.slice(index + m.length))) terlihat.set(m, t);
     if (terlihat.size) GAGAL(`data pribadi terbaca di layar: ${[...terlihat].slice(0, 8).map(([m, t]) => `${komp(t)} "${m}"`).join(", ")}${terlihat.size > 8 ? `, dan ${terlihat.size - 8} lagi` : ""}. Ganti dengan titik lewat scripts/rekam/samarkan-data.py (SOP 5ah)`);
     const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b|\bme(ncari|nghitung|meriksa|mproses|nyimpan|nyiapkan|ngirim|mbuat|nerbitkan)( \w+)? ?(\.{2,3}|…)/i;
     for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) {
