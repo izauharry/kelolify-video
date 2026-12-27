@@ -256,6 +256,7 @@ const zoomKetukan = new Map();
         kiri: (o) => garis(x + o, y, x + o, y + h), kanan: (o) => garis(x + w + o, y, x + w + o, y + h),
       };
       for (const [nama, f] of Object.entries(tepi)) {
+        if (k.rapat && (nama === "kiri" || nama === "kanan")) continue; // tanpa garis tegak
         // Elemen menempel tepi layar (mis. tab paling kanan): di luarnya tidak ada isi yang bisa terpotong.
         if ((nama === "kiri" && x <= 1) || (nama === "kanan" && x + w >= W - 1)) continue;
         // f(0): baris teks yang rapat (stiker barcode, sela 2 px) = tepinya tepat di sela, jadi tidak memotong apa pun.

@@ -32,7 +32,7 @@ def skor(g, x, y, h):
         return 0 if len(ys) < 40 and c < 2 else c / len(ys)
     return min(n(x - 3), n(x), n(x + 3)), n(x)
 for k, g in zip(d['ketukan'], gambar):
-    if not k.get('sorot'): continue
+    if not k.get('sorot') or k.get('rapat'): continue
     for sisi in ('kiri', 'kanan'):
         x = k['x'] + (k['w'] if sisi == 'kanan' else 0)
         if x <= 1 or x >= L - 1 or skor(g, x, k['y'], k['h'])[0] <= .02: continue

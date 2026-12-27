@@ -288,6 +288,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Isian berbingkai warna (kolom resi yang sudah tersimpan) tidak terbaca OCR sama sekali (A31): lihat semua layar diam yang memuat nomor, lalu tutup dengan
    `--tambah '{"13/017.png":[[x0,y0,x1,y1]]}'`. Tulisan yang sama di layar tetangganya tidak menjamin layar itu ikut tertutup.
    Nomor dokumen toko sendiri (`INV2612270001`, `KRM2612270001`) bukan data pribadi dan tidak dihitung cek-sop (A35). Email akun admin di menu Akun ikut disamarkan (A35), juga saat halamannya digulir.
+5ai-2. **Sorot potongan nomor memakai `rapat`** (A35, 27 Des 2026): sela antarhuruf ±1 px, sedangkan garis kotak ±3 px, jadi kotak biasa di "0001" pada INV2612270001 menutupi
+   angka sebelahnya walaupun cek-sop lolos. Isi `kotak: {…, "rapat": true}` di `<EP>-geser.json` dengan letak huruf yang tepat: yang tampil hanya garis atas dan bawah.
 5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
   potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
