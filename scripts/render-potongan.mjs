@@ -4,7 +4,7 @@
  *
  *   node scripts/render-potongan.mjs <id> --pratinjau              # semua potongan yang belum ada → out/pratinjau/<id>-pratinjau.mp4
  *   node scripts/render-potongan.mjs <id> --pratinjau --daftar     # hanya cetak nomor, waktu, bingkai awal, dan isi tiap potongan
- *   node scripts/render-potongan.mjs <id> --pratinjau --ulang 3,14 # render ulang potongan itu saja (atau: --ulang layar | analogi | semua)
+ *   node scripts/render-potongan.mjs <id> --pratinjau --ulang 3,14 # render ulang potongan itu dan satu sesudahnya (atau: --ulang layar | analogi | semua)
  *   … --cache-video 300                                            # batas memori bingkai rekaman (MB); bawaannya dipilih dari sisa memori
  *   … --mendatar                                                    # versi 16:9 (episode dengan "bentuk": ["mendatar", …]); suaranya dipakai bersama
  *   … --serentak 3                                                 # jumlah tab render; bawaannya dipilih dari sisa memori, paling banyak 8 di PC
@@ -135,7 +135,10 @@ if (!pratinjau) pastikanLolos(id);
 mkdirSync(kerja, { recursive: true });
 mkdirSync(resolve(keluar, ".."), { recursive: true });
 const ulang = isi("ulang");
-const kena = (p) => !existsSync(p.berkas) || ulang === "semua" || ulang === p.jenis || (ulang ?? "").split(",").includes(String(p.no));
+// Awal potongan masih memutar layar terakhir potongan sebelumnya ±0,5 dtk, jadi potongan sesudahnya ikut dirender ulang
+// (A08, A21: nomor yang sudah disamarkan muncul lagi sekejap di awal potongan yang tidak dirender ulang).
+const nomorUlang = new Set((ulang ?? "").split(",").filter((n) => /^\d+$/.test(n)).flatMap((n) => [Number(n), Number(n) + 1]));
+const kena = (p) => !existsSync(p.berkas) || ulang === "semua" || ulang === p.jenis || nomorUlang.has(p.no);
 const hanya = isi("hanya"); // render sebagian dulu tanpa menyambung (mis. --hanya analogi)
 const antre = potongan.filter((p) => kena(p) && (!hanya || hanya === p.jenis || hanya.split(",").includes(String(p.no))));
 
