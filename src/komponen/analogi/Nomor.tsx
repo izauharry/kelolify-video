@@ -14,9 +14,14 @@ const angka: React.CSSProperties = { ...gayaSemiPadat, fontWeight: 700, lineHeig
 export const TeksNomor: React.FC<{ n: NomorDokumen; ukuran: number; sorot?: number; besarHuruf?: number }> = ({ n, ukuran, sorot = 0, besarHuruf = 0 }) => (
   <span style={{ ...angka, position: "relative", display: "inline-block", fontSize: ukuran, color: warna.tinta }}>
     {sorot > 0 ? <span style={{ position: "absolute", left: -ukuran * 0.16, right: -ukuran * 0.16, top: -ukuran * 0.12, bottom: -ukuran * 0.14, backgroundColor: warna.stabilo, transform: `scaleX(${sorot})`, transformOrigin: "0 50%" }} /> : null}
-    <span style={{ position: "relative", fontWeight: 800, color: besarHuruf > 0.5 ? warna.kertas : warna.navy }}>
-      {besarHuruf > 0 ? <span style={{ position: "absolute", left: -ukuran * 0.14, right: -ukuran * 0.05, top: -ukuran * 0.16, bottom: -ukuran * 0.18, borderRadius: 4, backgroundColor: warna.navy, transform: `scaleX(${besarHuruf})`, transformOrigin: "0 50%" }} /> : null}
-      <span style={{ position: "relative" }}>{n.huruf}</span>
+    <span style={{ position: "relative", fontWeight: 800, color: warna.navy }}>
+      {n.huruf}
+      {/* Blok navy membawa huruf putihnya sendiri dan dibuka dari kiri, jadi hurufnya terbaca sepanjang sapuan. */}
+      {besarHuruf > 0 ? (
+        <span style={{ position: "absolute", left: -ukuran * 0.14, right: -ukuran * 0.05, top: -ukuran * 0.16, bottom: -ukuran * 0.18, borderRadius: 4, backgroundColor: warna.navy, color: warna.kertas, clipPath: `inset(0 ${(1 - besarHuruf) * 100}% 0 0)` }}>
+          <span style={{ position: "absolute", left: ukuran * 0.14, top: ukuran * 0.16, lineHeight: "normal" }}>{n.huruf}</span>
+        </span>
+      ) : null}
     </span>
     <span style={{ position: "relative" }}>{n.tengah}{n.urut}</span>
   </span>
