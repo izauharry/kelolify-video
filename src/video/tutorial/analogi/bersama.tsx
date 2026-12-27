@@ -35,10 +35,11 @@ export const SARI: BarisBuku = { nama: "Sari", varian: "Mocca M", pcs: "1" };
 export const DEWI: BarisBuku = { nama: "Dewi", varian: "Mocca M", pcs: "2" };
 
 /** Hijab dan baju tiap pelanggan, supaya orangnya sama di semua adegan. */
-export const RUPA: Record<"Rina" | "Sari" | "Dewi", { warnaKain: WarnaKain; baju: WarnaKain }> = {
+export const RUPA: Record<"Rina" | "Sari" | "Dewi" | "Nabila", { warnaKain: WarnaKain; baju: WarnaKain }> = {
   Rina: { warnaKain: "dusty", baju: "krem" },
   Sari: { warnaKain: "sage", baju: "mocca" },
   Dewi: { warnaKain: "krem", baju: "olive" },
+  Nabila: { warnaKain: "navy", baju: "dusty" },
 };
 
 export const halus = (n: number) => n * n * (3 - 2 * n);
