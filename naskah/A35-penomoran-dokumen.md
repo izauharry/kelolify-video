@@ -1,6 +1,6 @@
 # A35 · Penomoran Dokumen (serial tutorial admin)
 
-Status: naskah (27 Des 00.20 WIB), gerak analogi (02.19 WIB), dan suara Laras (06.35 WIB) sudah di-OK pemilik; tahap rekam layar.
+Status: naskah, gerak analogi, suara Laras, dan pratinjau (27 Des 10.50 WIB) sudah di-OK pemilik. Empat kalimat (k34, k35, k45, k46) diganti sesudah suara di-ACC karena pencarian aplikasi berubah 26 Des (PR Kelolify #2545).
 - **Data:** `naskah/tutorial/A35-penomoran-dokumen.json`. SOP: skill `buat-episode` §7b, §7c (analogi lalu layar), §9. Layar HP 9:16, sapaan Anda.
 - **Permintaan pemilik 26 Des 2026:** letak halamannya, analoginya (nomor kirim = nomor kresek packing, nomor tagihan = nomor nota, dan lainnya), contohnya,
   dan cara mencarinya. Susulan 20.30 WIB: simulasi admin menerima chat screenshot nomor kirim, lalu mencarinya.
