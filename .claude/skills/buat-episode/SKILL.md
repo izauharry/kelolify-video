@@ -467,6 +467,9 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   dan dikabari besok paginya, bukan sore itu juga. Berlaku untuk semua naskah yang menyebut jam kerja atau resi. Dicek dengan membaca naskah.
 - **Barang datang dibagi lewat label** (pemilik 25 Des 2026, A30/A31): label barcode memuat nama pelanggan dan nama adminnya. Barang disortir per nama admin, lalu
   admin pembeli membaginya per nama pelanggan. Jangan menulis cara absen "produk ini siapa yang pesan". Dicek dengan membaca naskah.
+- **Pelajaran A37** (27 Des 2026): halaman yang dipakai bersama Shopee dan TikTok Shop punya tombol yang hanya muncul di salah satunya. Saat menulis naskah,
+  cek syarat tampilnya di kode untuk marketplace yang dibahas, bukan hanya teks tombolnya. Klik tab yang berada di luar layar wajib didahului `gulir` ke tab itu;
+  `x` + `w` kotak di `reel.json` tidak boleh melebihi 390.
 - **Pelajaran A32** (26 Des 2026): kotak sorot di bagian bawah layar kamera membuat label QR di atasnya tertutup bar judul langkah. Beri `"fokusY"` di `<kode>-geser.json`
   supaya label dan pesannya terlihat bersamaan. Beberapa nama yang disebut cepat berurutan ("Vera, Desi, dan Rosa") disorot dari satu posisi gulir, bukan digulir untuk tiap nama.
 - **Pelajaran A29** (25 Des 2026): daftar pilihan (Sumber Dana) atau pemilih foto yang dibuka dari lembar bawah dibaca `susun-reel.py` sebagai "lembar turun",
