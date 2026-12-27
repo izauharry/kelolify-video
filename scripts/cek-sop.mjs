@@ -91,8 +91,9 @@ if (id >= "09") {
 }
 const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
 // Ep11 (pemilik 23 Des, SOP 5u): jualan lewat marketplace wajib mengingatkan alamat pickup = alamat toko supplier.
+// Hanya untuk mitra yang menjual barang supplier; admin toko mengirim dari gudangnya sendiri (A20 baru, 27 Des 2026).
 const subtitleSemua = nas.kalimat.map((k) => k.teks).join(" ");
-if (/seller cent(er|re)/i.test(subtitleSemua) && !/alamat pickup/i.test(subtitleSemua))
+if (nas.seri !== "admin" && /seller cent(er|re)/i.test(subtitleSemua) && !/alamat pickup/i.test(subtitleSemua))
   GAGAL('naskah menyebut Seller Center tanpa peringatan "alamat pickup" (SOP 5u)');
 if (nBegitu > 2) GAGAL(`"Begitu …" dipakai ${nBegitu} kali (maks 2): ganti dengan "Setelah …"/"Kalau …"`);
 
@@ -246,6 +247,8 @@ const zoomKetukan = new Map();
         const n = Math.max(2, Math.round(Math.hypot(x1 - x0, y1 - y0)));
         let lompat = 0, sebelum = px(x0, y0);
         for (let i = 1; i < n; i++) { const v = px(x0 + ((x1 - x0) * i) / (n - 1), y0 + ((y1 - y0) * i) / (n - 1)); if (Math.abs(v - sebelum) > 40) lompat++; sebelum = v; }
+        // Tepi tegak sorot pendek (potongan nomor, A35): garis yang membelah huruf selalu berganti minimal dua kali (masuk dan keluar); satu kali = hanya menyentuh pinggir huruf.
+        if (x0 === x1 && n < 40 && lompat < 2) return 0;
         return lompat / n;
       };
       const { x, y, w, h } = k;
@@ -254,6 +257,7 @@ const zoomKetukan = new Map();
         kiri: (o) => garis(x + o, y, x + o, y + h), kanan: (o) => garis(x + w + o, y, x + w + o, y + h),
       };
       for (const [nama, f] of Object.entries(tepi)) {
+        if (k.rapat && (nama === "kiri" || nama === "kanan")) continue; // tanpa garis tegak
         // Elemen menempel tepi layar (mis. tab paling kanan): di luarnya tidak ada isi yang bisa terpotong.
         if ((nama === "kiri" && x <= 1) || (nama === "kanan" && x + w >= W - 1)) continue;
         // f(0): baris teks yang rapat (stiker barcode, sela 2 px) = tepinya tepat di sela, jadi tidak memotong apa pun.
@@ -276,9 +280,11 @@ const zoomKetukan = new Map();
     // "Mencari…" di bawah kotak cari, "Menghitung ulang…", dan sejenisnya = keadaan menunggu, sama dengan "Memuat" (A03).
     // 4r. Data pribadi terbaca di layar (26 Des 2026: YouTube menghapus A12 karena nomor WA + password di chat contoh, TikTok menghapus ep13 karena
     // informasi pribadi, padahal datanya fiktif). Nomor HP, password, email, alamat jalan, kode pos, resi, dan rekening wajib jadi titik
-    // (samarkan-data.py, atau samarkan-rekaman.py untuk rekaman jadi). Titik kerap terbaca OCR sebagai 0000 atau 220 (A15): bukan temuan. Video jadi: cek-data-pribadi.py.
-    const PRIBADI = /(?<![\d.])(?:\+?62[ -]?|0)8\d{2}[ -]?\d{3,}|[\w.]+@[\w-]+\.\w+|\b[Pp]ass(?:word)?(?: ?:| (?:menjadi|adalah)) ?(?=\S*\d)\w{6,}|\bJ(?:l|alan)\.? [A-Z]\w+(?: \w+)? No\.? ?\d+|\bJ[XPT][A-Z]?\d{8,}|(?<![\d.])[1-9]\d{9,15}(?![\d.])|(?:Barat|Tengah|Timur|Jakarta|Banten|Bali|Yogyakarta)[.,]? \d{5}\b/g, terlihat = new Map();
-    for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) for (const [m] of isi.matchAll(PRIBADI)) if (!terlihat.has(m) && !/[0oO]{4,}$|^08\d\d[02]{1,3}$/.test(m)) terlihat.set(m, t);
+    // (samarkan-data.py, atau samarkan-rekaman.py untuk rekaman jadi). Titik kerap terbaca OCR sebagai 0000, 220 (A15), atau ..oooo: bukan temuan. Video jadi: cek-data-pribadi.py.
+    // Nomor dokumen Kelolify (tahun 24-29, bulan, tanggal, 4 angka urut, mis. INV2612270001) yang huruf depannya terpisah di OCR = bukan data pribadi (A35).
+    const DOKUMEN = /^2[4-9](?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])\d{4}$/;
+    const PRIBADI = /(?<![\d.])(?:\+?62[ -]?|0)8\d{2}[ -]?\d{3,}|[\w.]+@[\w-]+\.\w+|\b[Pp]ass(?:word)?(?: ?:| (?:menjadi|adalah)) ?(?=\S*\d)\w{6,}|\bJ(?:l|alan)\.? [A-Z]\w+(?: \w+)? No\.? ?\d+|\bJ[XPT][A-Z]?\d{8,}|\bJNE(?=[O0]*[1-9])[\dO]{6,}|(?<![\d.])[1-9]\d{9,15}(?![\d.])|(?:Barat|Tengah|Timur|Jakarta|Banten|Bali|Yogyakarta)[.,]? \d{5}\b/g, terlihat = new Map();
+    for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) for (const { 0: m, index } of isi.matchAll(PRIBADI)) if (!terlihat.has(m) && !DOKUMEN.test(m) && !/[0oO]{4,}$|^08\d\d[02]{1,3}$/.test(m) && !/^[.oOcs]{3,}/.test(isi.slice(index + m.length))) terlihat.set(m, t);
     if (terlihat.size) GAGAL(`data pribadi terbaca di layar: ${[...terlihat].slice(0, 8).map(([m, t]) => `${komp(t)} "${m}"`).join(", ")}${terlihat.size > 8 ? `, dan ${terlihat.size - 8} lagi` : ""}. Ganti dengan titik lewat scripts/rekam/samarkan-data.py (SOP 5ah)`);
     const POLA = /\b(error|gagal|galat|terjadi kesalahan|something went wrong|not found|tidak ditemukan|pilih minimal|memuat|[0O] dari \d+ item dipilih)\b|\bme(ncari|nghitung|meriksa|mproses|nyimpan|nyiapkan|ngirim|mbuat|nerbitkan)( \w+)? ?(\.{2,3}|…)/i;
     for (const [t, isi] of bacaLayar(mp4, Math.max(0, nas.potong.mulai), nas.potong.selesai)) {
@@ -292,9 +298,11 @@ const zoomKetukan = new Map();
       // "Dikonfirmasi  Ditolak  Gagal" = deretan saringan di tab Pembeli umum, (A09), bukan pesan error.
       // "Gagal bila saldo merek sudah terpakai" = keterangan tetap di lembar Batalkan Retur Produksi, dibahas narasi (A22).
       // Keterangan tetap di form promo, voucher ongkir, bundling, dan kolom cari Diskon Grosir (A13), bukan pesan error.
+      // "Gagal dikirim ke Shopee" = baris di Ringkasan Shopee, dan tombol "Sedang memeriksa…" sesudah Periksa Semua Sekarang, keduanya diterangkan narasi (A37).
       // "pratinjau tidak memuat katalog", isi panduan kode akses Meta, dan status Gagal yang diterangkan narasi (A28), bukan pesan error.
-      const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|(bila|kalau) tinjauan gagal|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/halaman tidak ditemukan(?=\s*alamat ini tidak ada)/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
-          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|gagal bila saldo merek|masih\s+memuat|memuat\s+(lebih banyak|alamat penerima)|memuat\s+katalog\.|memuat halaman dan akun instagram|portofolio bisnis yang\s+memuat|kini memuat ketiga aset|kalau gagal|gagal\s+foto produk ini tidak bisa/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
+      // Tab "Pengiriman Gagal" dan label pesanan "Gagal diatur", "Gagal dijemput" di Pesanan Marketplace, diterangkan narasi (A20 baru), bukan pesan error.
+      const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|pengiriman gagal|gagal (diatur|dijemp\w*)|(bila|kalau) tinjauan gagal|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/halaman tidak ditemukan(?=\s*alamat ini tidak ada)/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
+          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|gagal bila saldo merek|masih\s+memuat|memuat\s+(lebih banyak|alamat penerima)|memuat\s+katalog\.|memuat halaman dan akun instagram|portofolio bisnis yang\s+memuat|kini memuat ketiga aset|kalau gagal|gagal\s+foto produk ini tidak bisa|gagal dikirim ke|sedang memeriksa ?(stok|\.|…)/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }

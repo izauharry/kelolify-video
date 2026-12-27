@@ -1,0 +1,2103 @@
+{
+  "id": "A20-pesanan-shopee-harian",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton admin yang memegang pesanan Shopee setiap hari (sapaan Anda). Menggantikan A20-shopee-dan-tiktok-shop. Waktu masih perkiraan.",
+  "label": "Tutorial admin · Episode 20",
+  "judul": "Urus pesanan Shopee tiap hari",
+  "sorotJudul": "tiap hari",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A20-pesanan-shopee-harian",
+  "potong": {
+    "mulai": 0,
+    "selesai": 989.74
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Tugas admin Shopee",
+      "mulai": 0.4
+    },
+    {
+      "nomor": 2,
+      "judul": "Pesanan Marketplace",
+      "mulai": 39.77
+    },
+    {
+      "nomor": 3,
+      "judul": "Baca kartu pesanan",
+      "mulai": 102.13
+    },
+    {
+      "nomor": 4,
+      "judul": "Batas terdekat dulu",
+      "mulai": 185.07
+    },
+    {
+      "nomor": 5,
+      "judul": "Cek dua peringatan",
+      "mulai": 217.61
+    },
+    {
+      "nomor": 6,
+      "judul": "Atur Pengiriman satuan",
+      "mulai": 278.32
+    },
+    {
+      "nomor": 7,
+      "judul": "Pengiriman Massal",
+      "mulai": 340.55
+    },
+    {
+      "nomor": 8,
+      "judul": "Buat Dokumen",
+      "mulai": 401.571
+    },
+    {
+      "nomor": 9,
+      "judul": "Ambil Barang di rak",
+      "mulai": 450.091
+    },
+    {
+      "nomor": 10,
+      "judul": "Kalau barang kurang",
+      "mulai": 522.561
+    },
+    {
+      "nomor": 11,
+      "judul": "Scan Kemas",
+      "mulai": 573.111
+    },
+    {
+      "nomor": 12,
+      "judul": "Kalau salah scan",
+      "mulai": 642.981
+    },
+    {
+      "nomor": 13,
+      "judul": "Foto Paket",
+      "mulai": 683.421
+    },
+    {
+      "nomor": 14,
+      "judul": "Serahkan ke kurir",
+      "mulai": 715.461
+    },
+    {
+      "nomor": 15,
+      "judul": "Jawab Pembatalan",
+      "mulai": 748.232
+    },
+    {
+      "nomor": 16,
+      "judul": "Batal setelah dikemas",
+      "mulai": 795.682
+    },
+    {
+      "nomor": 17,
+      "judul": "Catat Manual",
+      "mulai": 831.893
+    },
+    {
+      "nomor": 18,
+      "judul": "Terima paket retur",
+      "mulai": 882.323
+    },
+    {
+      "nomor": 19,
+      "judul": "Urutan kerja harian",
+      "mulai": 954.513
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.12,
+      "teks": "Halo! Pesanan Shopee ramai, tapi masih bolak-balik ke rak?",
+      "narasiDari": "[cheerfully] Halo! Pesanan Shopee ramai, tapi masih bolak-balik ke rak? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/001.mp3"
+    },
+    {
+      "mulai": 5.42,
+      "selesai": 8.4,
+      "teks": "Belum lagi kalau ada paket yang salah isi.",
+      "narasiDari": "[cheerfully] Belum lagi kalau ada paket yang salah isi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/002.mp3"
+    },
+    {
+      "mulai": 8.7,
+      "selesai": 12.98,
+      "teks": "Yuk, kita rapikan cara kerjanya dari pagi sampai kurir datang.",
+      "narasiDari": "[cheerfully] Yuk, kita rapikan cara kerjanya dari pagi sampai kurir datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/003.mp3"
+    },
+    {
+      "mulai": 13.28,
+      "selesai": 16.66,
+      "teks": "Kerjaannya ada tujuh, dan urutannya sama setiap hari.",
+      "narasiDari": "[friendly] Kerjaannya ada tujuh, dan urutannya sama setiap hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/004.mp3"
+    },
+    {
+      "mulai": 16.96,
+      "selesai": 19.52,
+      "teks": "Pertama, cek pesanan yang bermasalah.",
+      "narasiDari": "[friendly] Pertama, cek pesanan yang bermasalah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/005.mp3"
+    },
+    {
+      "mulai": 19.82,
+      "selesai": 24.11,
+      "teks": "Kedua, atur pengirimannya. Ketiga, cetak labelnya.",
+      "narasiDari": "[warmly] Kedua, atur pengirimannya. Ketiga, cetak labelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/006.mp3"
+    },
+    {
+      "mulai": 24.41,
+      "selesai": 27.53,
+      "teks": "Keempat, ambil barangnya dari rak sekali jalan.",
+      "narasiDari": "[friendly] Keempat, ambil barangnya dari rak sekali jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/007.mp3"
+    },
+    {
+      "mulai": 27.83,
+      "selesai": 31.48,
+      "teks": "Kelima, scan isi paketnya supaya tidak salah kirim.",
+      "narasiDari": "[friendly] Kelima, scan isi paketnya supaya tidak salah kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/008.mp3"
+    },
+    {
+      "mulai": 31.78,
+      "selesai": 35.22,
+      "teks": "Keenam, foto paketnya, lalu serahkan ke kurir.",
+      "narasiDari": "[friendly] Keenam, foto paketnya, lalu serahkan ke kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/009.mp3"
+    },
+    {
+      "mulai": 35.52,
+      "selesai": 37.78,
+      "teks": "Terakhir, terima paket yang kembali.",
+      "narasiDari": "[friendly] Terakhir, terima paket yang kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/010.mp3"
+    },
+    {
+      "mulai": 38.08,
+      "selesai": 39.67,
+      "teks": "Kita bahas satu per satu, ya.",
+      "narasiDari": "[friendly] Kita bahas satu per satu, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/011.mp3"
+    },
+    {
+      "mulai": 40.12,
+      "selesai": 44.41,
+      "teks": "Buka menu Akun, lalu cari bagian Penjualan & Pembelian.",
+      "narasiDari": "[cheerfully] Buka menu Akun, lalu cari bagian Penjualan dan Pembelian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/012.mp3"
+    },
+    {
+      "mulai": 44.71,
+      "selesai": 48.92,
+      "teks": "Klik Pesanan Marketplace. Dulu namanya Kasir Marketplace.",
+      "sorot": "Pesanan Marketplace",
+      "narasiDari": "[friendly] Klik Pesanan Marketplace. Dulu namanya Kasir Marketplace. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/013.mp3"
+    },
+    {
+      "mulai": 49.22,
+      "selesai": 51.26,
+      "teks": "Kita pakai tab Pesanan Shopee.",
+      "sorot": "Pesanan Shopee",
+      "narasiDari": "[friendly] Kita pakai tab Pesanan Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/014.mp3"
+    },
+    {
+      "mulai": 51.56,
+      "selesai": 55.01,
+      "teks": "Angka di tab ini jumlah pesanan yang perlu diproses.",
+      "narasiDari": "[warmly] Angka di tab ini jumlah pesanan yang perlu diproses. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/015.mp3"
+    },
+    {
+      "mulai": 55.31,
+      "selesai": 59.26,
+      "teks": "Kalau ada tanda peringatan, berarti ada pesanan yang perlu dicek.",
+      "narasiDari": "[friendly] Kalau ada tanda peringatan, berarti ada pesanan yang perlu dicek. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/016.mp3"
+    },
+    {
+      "mulai": 59.56,
+      "selesai": 63.83,
+      "teks": "Daftarnya dibuat mirip Seller Centre, jadi tidak perlu belajar lagi.",
+      "narasiDari": "[friendly] Daftarnya dibuat mirip Seller Centre, jadi tidak perlu belajar lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/017.mp3"
+    },
+    {
+      "mulai": 64.13,
+      "selesai": 69.21,
+      "teks": "Belum Bayar artinya pembelinya belum transfer. Tidak perlu disiapkan dulu.",
+      "sorot": "Belum Bayar",
+      "narasiDari": "[friendly] Belum Bayar artinya pembelinya belum transfer. Tidak perlu disiapkan dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/018.mp3"
+    },
+    {
+      "mulai": 69.51,
+      "selesai": 72.74,
+      "teks": "Perlu Dikirim isinya pekerjaan Anda hari ini.",
+      "sorot": "Perlu Dikirim",
+      "narasiDari": "[friendly] Perlu Dikirim isinya pekerjaan Anda hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/019.mp3"
+    },
+    {
+      "mulai": 73.04,
+      "selesai": 75.44,
+      "teks": "Dikirim untuk paket yang sudah dibawa kurir.",
+      "sorot": "Dikirim",
+      "narasiDari": "[friendly] Dikirim untuk paket yang sudah dibawa kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/020.mp3"
+    },
+    {
+      "mulai": 75.74,
+      "selesai": 78.28,
+      "teks": "Selesai untuk pesanan yang sudah diterima pembeli.",
+      "sorot": "Selesai",
+      "narasiDari": "[friendly] Selesai untuk pesanan yang sudah diterima pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/021.mp3"
+    },
+    {
+      "mulai": 78.58,
+      "selesai": 82.55,
+      "teks": "Yang batal atau diretur ada di Pengembalian/Pembatalan.",
+      "sorot": "Pengembalian/Pembatalan",
+      "narasiDari": "[friendly] Yang batal atau diretur ada di Pengembalian atau Pembatalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/022.mp3"
+    },
+    {
+      "mulai": 82.85,
+      "selesai": 86.41,
+      "teks": "Pengiriman Gagal untuk paket yang tidak sampai ke pembeli.",
+      "sorot": "Pengiriman Gagal",
+      "narasiDari": "[friendly] Pengiriman Gagal untuk paket yang tidak sampai ke pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/023.mp3"
+    },
+    {
+      "mulai": 86.71,
+      "selesai": 89.51,
+      "teks": "Di Perlu Dikirim, ada dua bagian lagi.",
+      "narasiDari": "[warmly] Di Perlu Dikirim, ada dua bagian lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/024.mp3"
+    },
+    {
+      "mulai": 89.81,
+      "selesai": 93.6,
+      "teks": "Perlu diproses berarti pengirimannya belum diatur.",
+      "sorot": "Perlu diproses",
+      "narasiDari": "[friendly] Perlu diproses berarti pengirimannya belum diatur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/025.mp3"
+    },
+    {
+      "mulai": 93.9,
+      "selesai": 98.13,
+      "teks": "Telah diproses berarti sudah diatur, tinggal disiapkan paketnya.",
+      "sorot": "Telah diproses",
+      "narasiDari": "[friendly] Telah diproses berarti sudah diatur, tinggal disiapkan paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/026.mp3"
+    },
+    {
+      "mulai": 98.43,
+      "selesai": 102.03,
+      "teks": "Punya lebih dari satu toko Shopee? Pilih nama tokonya di sini.",
+      "narasiDari": "[friendly] Punya lebih dari satu toko Shopee? Pilih nama tokonya di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/027.mp3"
+    },
+    {
+      "mulai": 102.48,
+      "selesai": 106.08,
+      "teks": "Sekarang kita baca satu kartu. Ini pesanan Rina.",
+      "narasiDari": "[cheerfully] Sekarang kita baca satu kartu. Ini pesanan Rina. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/028.mp3"
+    },
+    {
+      "mulai": 106.38,
+      "selesai": 109.5,
+      "teks": "Isinya dua gamis: satu Black, satu Navy.",
+      "narasiDari": "[friendly] Isinya dua gamis: satu Black, satu Navy. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/029.mp3"
+    },
+    {
+      "mulai": 109.8,
+      "selesai": 113.88,
+      "teks": "Dibayar Pembeli adalah total yang dibayar Rina di Shopee.",
+      "sorot": "Dibayar Pembeli",
+      "narasiDari": "[friendly] Dibayar Pembeli adalah total yang dibayar Rina di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/030.mp3"
+    },
+    {
+      "mulai": 114.18,
+      "selesai": 117.57,
+      "teks": "Tanggal di sini batas kirimnya. Jangan sampai lewat.",
+      "narasiDari": "[friendly] Tanggal di sini batas kirimnya. Jangan sampai lewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/031.mp3"
+    },
+    {
+      "mulai": 118.15,
+      "selesai": 120.24,
+      "teks": "Ada jasa kirim dan nomor resinya.",
+      "narasiDari": "[friendly] Ada jasa kirim dan nomor resinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/032.mp3"
+    },
+    {
+      "mulai": 120.8,
+      "selesai": 124.39,
+      "teks": "Pesan pembeli wajib dibaca sebelum mengambil barang.",
+      "sorot": "Pesan pembeli",
+      "narasiDari": "[warmly] Pesan pembeli wajib dibaca sebelum mengambil barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/033.mp3"
+    },
+    {
+      "mulai": 124.97,
+      "selesai": 128.21,
+      "teks": "Siapa tahu ada permintaan khusus dari pembelinya.",
+      "narasiDari": "[friendly] Siapa tahu ada permintaan khusus dari pembelinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/034.mp3"
+    },
+    {
+      "mulai": 128.51,
+      "selesai": 132.46,
+      "teks": "Statusnya Perlu Dikirim, jadi paketnya sudah boleh disiapkan.",
+      "narasiDari": "[friendly] Statusnya Perlu Dikirim, jadi paketnya sudah boleh disiapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/035.mp3"
+    },
+    {
+      "mulai": 132.76,
+      "selesai": 136.87,
+      "teks": "Sedang diperiksa Shopee: tunggu dulu sampai jadi Perlu Dikirim.",
+      "sorot": "Sedang diperiksa Shopee",
+      "narasiDari": "[friendly] Sedang diperiksa Shopee: tunggu dulu sampai jadi Perlu Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/036.mp3"
+    },
+    {
+      "mulai": 137.17,
+      "selesai": 142.75,
+      "teks": "Dibatalkan: jangan dikirim. Pengembalian diajukan: pembelinya minta retur.",
+      "sorot": "Dibatalkan",
+      "narasiDari": "[friendly] Dibatalkan: jangan dikirim. Pengembalian diajukan: pembelinya minta retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/037.mp3"
+    },
+    {
+      "mulai": 143.05,
+      "selesai": 147.35,
+      "teks": "Label Belum dikemas berubah setelah isi paketnya selesai di-scan.",
+      "sorot": "Belum dikemas",
+      "narasiDari": "[friendly] Label Belum dikemas berubah setelah isi paketnya selesai di-scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/038.mp3"
+    },
+    {
+      "mulai": 147.65,
+      "selesai": 151.08,
+      "teks": "Label di sebelahnya menunjukkan sampai mana pengirimannya.",
+      "narasiDari": "[friendly] Label di sebelahnya menunjukkan sampai mana pengirimannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/039.mp3"
+    },
+    {
+      "mulai": 151.38,
+      "selesai": 154.6,
+      "teks": "Belum diatur: Anda belum memilih cara kirimnya.",
+      "sorot": "Belum diatur",
+      "narasiDari": "[friendly] Belum diatur: Anda belum memilih cara kirimnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/040.mp3"
+    },
+    {
+      "mulai": 154.9,
+      "selesai": 158.13,
+      "teks": "Sedang diatur: tunggu sebentar, masih diproses.",
+      "sorot": "Sedang diatur",
+      "narasiDari": "[friendly] Sedang diatur: tunggu sebentar, masih diproses. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/041.mp3"
+    },
+    {
+      "mulai": 158.43,
+      "selesai": 162.65,
+      "teks": "Gagal diatur: baca alasannya, lalu coba lagi.",
+      "sorot": "Gagal diatur",
+      "narasiDari": "[warmly] Gagal diatur: baca alasannya, lalu coba lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/042.mp3"
+    },
+    {
+      "mulai": 162.95,
+      "selesai": 167.84,
+      "teks": "Perlu dicek: jawaban Shopee belum jelas, jadi cek Seller Centre dulu.",
+      "sorot": "Perlu dicek",
+      "narasiDari": "[friendly] Perlu dicek: jawaban Shopee belum jelas, jadi cek Seller Centre dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/043.mp3"
+    },
+    {
+      "mulai": 168.14,
+      "selesai": 173.19,
+      "teks": "Resi belum dicetak: sudah diatur, tapi labelnya belum dicetak dari sini.",
+      "sorot": "Resi belum dicetak",
+      "narasiDari": "[friendly] Resi belum dicetak: sudah diatur, tapi labelnya belum dicetak dari sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/044.mp3"
+    },
+    {
+      "mulai": 173.49,
+      "selesai": 177.05,
+      "teks": "Resi dicetak: labelnya sudah dicetak dari Kelolify.",
+      "sorot": "Resi dicetak",
+      "narasiDari": "[friendly] Resi dicetak: labelnya sudah dicetak dari Kelolifai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/045.mp3"
+    },
+    {
+      "mulai": 177.35,
+      "selesai": 180.86,
+      "teks": "Gagal dijemput: kurirnya belum berhasil mengambil paket.",
+      "sorot": "Gagal dijemput",
+      "narasiDari": "[friendly] Gagal dijemput: kurirnya belum berhasil mengambil paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/046.mp3"
+    },
+    {
+      "mulai": 181.16,
+      "selesai": 184.97,
+      "teks": "Jadwal diubah: jadwal jemput yang baru sudah dikirim ke Shopee.",
+      "sorot": "Jadwal diubah",
+      "narasiDari": "[friendly] Jadwal diubah: jadwal jemput yang baru sudah dikirim ke Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/047.mp3"
+    },
+    {
+      "mulai": 185.42,
+      "selesai": 188.8,
+      "teks": "Pesanan mana yang dikerjakan duluan? Lihat batas kirimnya.",
+      "narasiDari": "[cheerfully] Pesanan mana yang dikerjakan duluan? Lihat batas kirimnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/048.mp3"
+    },
+    {
+      "mulai": 189.1,
+      "selesai": 191.59,
+      "teks": "Di menu urutan, pilih Batas terdekat.",
+      "sorot": "Batas terdekat",
+      "narasiDari": "[friendly] Di menu urutan, pilih Batas terdekat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/049.mp3"
+    },
+    {
+      "mulai": 191.89,
+      "selesai": 194.6,
+      "teks": "Yang paling mendesak langsung pindah ke atas.",
+      "narasiDari": "[friendly] Yang paling mendesak langsung pindah ke atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/050.mp3"
+    },
+    {
+      "mulai": 194.9,
+      "selesai": 199.04,
+      "teks": "Tulisan merah berarti waktunya hampir habis atau sudah lewat.",
+      "narasiDari": "[warmly] Tulisan merah berarti waktunya hampir habis atau sudah lewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/051.mp3"
+    },
+    {
+      "mulai": 199.34,
+      "selesai": 202.49,
+      "teks": "Mau mencari satu pesanan? Klik Cari dan saring.",
+      "sorot": "Cari dan saring",
+      "narasiDari": "[friendly] Mau mencari satu pesanan? Klik Cari dan saring. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/052.mp3"
+    },
+    {
+      "mulai": 202.79,
+      "selesai": 207.55,
+      "teks": "Bisa cari dari nomor pesanan, resi, nama produk, atau SKU.",
+      "narasiDari": "[friendly] Bisa cari dari nomor pesanan, resi, nama produk, atau s.k.u. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/053.mp3"
+    },
+    {
+      "mulai": 207.85,
+      "selesai": 211.09,
+      "teks": "Saring Jasa Kirim kalau kurirnya datang di jam berbeda.",
+      "sorot": "Jasa Kirim",
+      "narasiDari": "[friendly] Saring Jasa Kirim kalau kurirnya datang di jam berbeda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/054.mp3"
+    },
+    {
+      "mulai": 211.39,
+      "selesai": 214.62,
+      "teks": "Saring Status Kemas untuk melihat yang belum dikemas saja.",
+      "sorot": "Status Kemas",
+      "narasiDari": "[friendly] Saring Status Kemas untuk melihat yang belum dikemas saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/055.mp3"
+    },
+    {
+      "mulai": 214.92,
+      "selesai": 217.51,
+      "teks": "Klik Reset untuk menampilkan semuanya lagi.",
+      "sorot": "Reset",
+      "narasiDari": "[friendly] Klik Reset untuk menampilkan semuanya lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/056.mp3"
+    },
+    {
+      "mulai": 217.96,
+      "selesai": 221.31,
+      "teks": "Sebelum mulai, lihat dua peringatan di atas daftar.",
+      "narasiDari": "[cheerfully] Sebelum mulai, lihat dua peringatan di atas daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/057.mp3"
+    },
+    {
+      "mulai": 221.61,
+      "selesai": 226.96,
+      "teks": "Yang merah Overselling. Artinya, barang yang terjual melebihi stok website.",
+      "sorot": "Overselling",
+      "narasiDari": "[friendly] Yang merah Overselling. Artinya, barang yang terjual melebihi stok website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/058.mp3"
+    },
+    {
+      "mulai": 227.26,
+      "selesai": 228.8,
+      "teks": "Cek dulu barangnya di rak.",
+      "narasiDari": "[friendly] Cek dulu barangnya di rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/059.mp3"
+    },
+    {
+      "mulai": 229.1,
+      "selesai": 232.19,
+      "teks": "Kalau barangnya ada, betulkan stoknya di website.",
+      "narasiDari": "[warmly] Kalau barangnya ada, betulkan stoknya di website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/060.mp3"
+    },
+    {
+      "mulai": 232.49,
+      "selesai": 235.94,
+      "teks": "Kalau memang habis, kabari pembelinya lewat Seller Centre.",
+      "narasiDari": "[friendly] Kalau memang habis, kabari pembelinya lewat Seller Centre. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/061.mp3"
+    },
+    {
+      "mulai": 236.24,
+      "selesai": 239.81,
+      "teks": "Yang kuning Perlu perhatian. Klik untuk melihat pesanannya.",
+      "sorot": "Perlu perhatian",
+      "narasiDari": "[friendly] Yang kuning Perlu perhatian. Klik untuk melihat pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/062.mp3"
+    },
+    {
+      "mulai": 240.11,
+      "selesai": 244.17,
+      "teks": "Pembeli minta batal: jangan dikemas dulu, jawab permintaannya.",
+      "sorot": "Pembeli minta batal",
+      "narasiDari": "[friendly] Pembeli minta batal: jangan dikemas dulu, jawab permintaannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/063.mp3"
+    },
+    {
+      "mulai": 244.47,
+      "selesai": 249.79,
+      "teks": "Batal, stok belum kembali: paketnya sudah dikemas, lalu pesanannya batal.",
+      "sorot": "Batal, stok belum kembali",
+      "narasiDari": "[friendly] Batal, stok belum kembali: paketnya sudah dikemas, lalu pesanannya batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/064.mp3"
+    },
+    {
+      "mulai": 250.09,
+      "selesai": 254.04,
+      "teks": "Stok belum dipotong: pesanan ini belum mengurangi stok website.",
+      "sorot": "Stok belum dipotong",
+      "narasiDari": "[friendly] Stok belum dipotong: pesanan ini belum mengurangi stok website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/065.mp3"
+    },
+    {
+      "mulai": 254.34,
+      "selesai": 258.03,
+      "teks": "Ada barang belum tertaut: produknya belum dihubungkan ke website.",
+      "sorot": "Ada barang belum tertaut",
+      "narasiDari": "[friendly] Ada barang belum tertaut: produknya belum dihubungkan ke website. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/066.mp3"
+    },
+    {
+      "mulai": 258.33,
+      "selesai": 262.48,
+      "teks": "Dua label tadi diurus lewat Catat Manual. Nanti kita praktikkan.",
+      "narasiDari": "[friendly] Dua label tadi diurus lewat Catat Manual. Nanti kita praktikkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/067.mp3"
+    },
+    {
+      "mulai": 262.78,
+      "selesai": 267.05,
+      "teks": "Stok jadi minus: hitung barangnya di rak, lalu perbarui stoknya.",
+      "sorot": "Stok jadi minus",
+      "narasiDari": "[friendly] Stok jadi minus: hitung barangnya di rak, lalu perbarui stoknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/068.mp3"
+    },
+    {
+      "mulai": 267.35,
+      "selesai": 271.05,
+      "teks": "Stok sempat minus: sekarang stoknya sudah cukup lagi.",
+      "sorot": "Stok sempat minus",
+      "narasiDari": "[warmly] Stok sempat minus: sekarang stoknya sudah cukup lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/069.mp3"
+    },
+    {
+      "mulai": 271.35,
+      "selesai": 274.46,
+      "teks": "Pesanan lain yang normal tidak perlu dicatat manual.",
+      "narasiDari": "[friendly] Pesanan lain yang normal tidak perlu dicatat manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/070.mp3"
+    },
+    {
+      "mulai": 274.76,
+      "selesai": 278.22,
+      "teks": "Stoknya sudah terpotong sendiri waktu pesanan siap dikirim.",
+      "narasiDari": "[friendly] Stoknya sudah terpotong sendiri waktu pesanan siap dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/071.mp3"
+    },
+    {
+      "mulai": 278.67,
+      "selesai": 281.28,
+      "teks": "Sekarang kita atur pengiriman pesanan Rina.",
+      "narasiDari": "[cheerfully] Sekarang kita atur pengiriman pesanan Rina. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/072.mp3"
+    },
+    {
+      "mulai": 281.58,
+      "selesai": 283.68,
+      "teks": "Klik Atur Pengiriman di kartunya.",
+      "sorot": "Atur Pengiriman",
+      "narasiDari": "[friendly] Klik Atur Pengiriman di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/073.mp3"
+    },
+    {
+      "mulai": 283.98,
+      "selesai": 287.6,
+      "teks": "Kelolify mengambil pilihan kirimnya langsung dari Shopee.",
+      "narasiDari": "[friendly] Kelolifai mengambil pilihan kirimnya langsung dari Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/074.mp3"
+    },
+    {
+      "mulai": 287.9,
+      "selesai": 291.21,
+      "teks": "Dijemput Kurir: kurir datang ke alamat toko Anda.",
+      "sorot": "Dijemput Kurir",
+      "narasiDari": "[friendly] Dijemput Kurir: kurir datang ke alamat toko Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/075.mp3"
+    },
+    {
+      "mulai": 291.51,
+      "selesai": 294.76,
+      "teks": "Pilih Alamat jemput, lalu pilih Jadwal jemput.",
+      "sorot": "Alamat jemput",
+      "narasiDari": "[friendly] Pilih Alamat jemput, lalu pilih Jadwal jemput. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/076.mp3"
+    },
+    {
+      "mulai": 295.06,
+      "selesai": 298.85,
+      "teks": "Pastikan alamatnya benar, supaya kurir tidak salah tempat.",
+      "narasiDari": "[friendly] Pastikan alamatnya benar, supaya kurir tidak salah tempat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/077.mp3"
+    },
+    {
+      "mulai": 299.15,
+      "selesai": 302.6,
+      "teks": "Antar ke Counter: Anda yang membawa paketnya ke counter.",
+      "sorot": "Antar ke Counter",
+      "narasiDari": "[warmly] Antar ke Counter: Anda yang membawa paketnya ke counter. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/078.mp3"
+    },
+    {
+      "mulai": 302.9,
+      "selesai": 307.45,
+      "teks": "Kurir Toko Sendiri: pakai kurir pilihan toko, lalu isi resinya.",
+      "sorot": "Kurir Toko Sendiri",
+      "narasiDari": "[friendly] Kurir Toko Sendiri: pakai kurir pilihan toko, lalu isi resinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/079.mp3"
+    },
+    {
+      "mulai": 307.75,
+      "selesai": 310.58,
+      "teks": "Yang muncul hanya cara kirim yang dibuka Shopee.",
+      "narasiDari": "[friendly] Yang muncul hanya cara kirim yang dibuka Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/080.mp3"
+    },
+    {
+      "mulai": 310.88,
+      "selesai": 314.26,
+      "teks": "Untuk Rina, kita pilih Dijemput Kurir. Klik Lanjut.",
+      "sorot": "Lanjut",
+      "narasiDari": "[friendly] Untuk Rina, kita pilih Dijemput Kurir. Klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/081.mp3"
+    },
+    {
+      "mulai": 314.56,
+      "selesai": 317.29,
+      "teks": "Baca lagi alamat dan jadwalnya sebelum lanjut.",
+      "narasiDari": "[friendly] Baca lagi alamat dan jadwalnya sebelum lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/082.mp3"
+    },
+    {
+      "mulai": 317.59,
+      "selesai": 321.22,
+      "teks": "Setelah diatur, pengiriman tidak bisa dibatalkan dari sini.",
+      "narasiDari": "[friendly] Setelah diatur, pengiriman tidak bisa dibatalkan dari sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/083.mp3"
+    },
+    {
+      "mulai": 321.52,
+      "selesai": 324.22,
+      "teks": "Kalau sudah benar, klik Atur Pengiriman.",
+      "narasiDari": "[friendly] Kalau sudah benar, klik Atur Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/084.mp3"
+    },
+    {
+      "mulai": 324.52,
+      "selesai": 328.2,
+      "teks": "Selesai! Labelnya bisa langsung dicetak lewat Cetak Resi.",
+      "sorot": "Cetak Resi",
+      "narasiDari": "[friendly] Selesai! Labelnya bisa langsung dicetak lewat Cetak Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/085.mp3"
+    },
+    {
+      "mulai": 328.5,
+      "selesai": 332.99,
+      "teks": "Hati-hati dengan kurir instan. Kurirnya langsung dipanggil saat itu juga.",
+      "narasiDari": "[friendly] Hati-hati dengan kurir instan. Kurirnya langsung dipanggil saat itu juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/086.mp3"
+    },
+    {
+      "mulai": 333.29,
+      "selesai": 336.63,
+      "teks": "Jadi, siapkan dulu paketnya sebelum diatur.",
+      "narasiDari": "[warmly] Jadi, siapkan dulu paketnya sebelum diatur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/087.mp3"
+    },
+    {
+      "mulai": 336.93,
+      "selesai": 340.45,
+      "teks": "Pesanan yang belum satu jam juga masih bebas dibatalkan pembeli.",
+      "narasiDari": "[friendly] Pesanan yang belum satu jam juga masih bebas dibatalkan pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/088.mp3"
+    },
+    {
+      "mulai": 340.9,
+      "selesai": 344.6,
+      "teks": "Kalau pesanannya puluhan, tidak perlu diatur satu per satu.",
+      "narasiDari": "[cheerfully] Kalau pesanannya puluhan, tidak perlu diatur satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/089.mp3"
+    },
+    {
+      "mulai": 344.9,
+      "selesai": 347.18,
+      "teks": "Klik Pengiriman Massal di atas daftar.",
+      "sorot": "Pengiriman Massal",
+      "narasiDari": "[friendly] Klik Pengiriman Massal di atas daftar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/090.mp3"
+    },
+    {
+      "mulai": 347.48,
+      "selesai": 350.28,
+      "teks": "Pesanan dari semua toko Anda terkumpul di sini.",
+      "narasiDari": "[friendly] Pesanan dari semua toko Anda terkumpul di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/091.mp3"
+    },
+    {
+      "mulai": 350.58,
+      "selesai": 355.73,
+      "teks": "Di Batas Pengiriman, pilih Kurang dari 24 jam supaya yang mendesak duluan.",
+      "sorot": "Batas Pengiriman",
+      "narasiDari": "[friendly] Di Batas Pengiriman, pilih Kurang dari dua puluh empat jam supaya yang mendesak duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/092.mp3"
+    },
+    {
+      "mulai": 356.03,
+      "selesai": 358.5,
+      "teks": "Bisa juga disaring menurut Jasa Kirim.",
+      "sorot": "Jasa Kirim",
+      "narasiDari": "[friendly] Bisa juga disaring menurut Jasa Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/093.mp3"
+    },
+    {
+      "mulai": 358.8,
+      "selesai": 362.9,
+      "teks": "Tipe Pesanan memisahkan pesanan satu produk dan beberapa produk.",
+      "sorot": "Tipe Pesanan",
+      "narasiDari": "[friendly] Tipe Pesanan memisahkan pesanan satu produk dan beberapa produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/094.mp3"
+    },
+    {
+      "mulai": 363.2,
+      "selesai": 366.34,
+      "teks": "Pesanan satu produk biasanya paling cepat dikemas.",
+      "narasiDari": "[friendly] Pesanan satu produk biasanya paling cepat dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/095.mp3"
+    },
+    {
+      "mulai": 366.64,
+      "selesai": 368.93,
+      "teks": "Centang Pilih semua di halaman ini.",
+      "sorot": "Pilih semua di halaman ini",
+      "narasiDari": "[warmly] Centang Pilih semua di halaman ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/096.mp3"
+    },
+    {
+      "mulai": 369.23,
+      "selesai": 373.54,
+      "teks": "Ada empat pesanan: Sari, Dewi, Wati, dan Lina.",
+      "narasiDari": "[friendly] Ada empat pesanan: Sari, Dewi, Wati, dan Lina. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/097.mp3"
+    },
+    {
+      "mulai": 373.84,
+      "selesai": 375.801,
+      "teks": "Lalu klik Atur Pengiriman.",
+      "sorot": "Atur Pengiriman",
+      "narasiDari": "[friendly] Lalu klik Atur Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/098.mp3"
+    },
+    {
+      "mulai": 376.101,
+      "selesai": 378.981,
+      "teks": "Pesanannya dikelompokkan per toko dan per kurir.",
+      "narasiDari": "[friendly] Pesanannya dikelompokkan per toko dan per kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/099.mp3"
+    },
+    {
+      "mulai": 379.281,
+      "selesai": 382.411,
+      "teks": "Pilih cara kirim tiap kelompok, lalu klik Lanjut.",
+      "sorot": "Lanjut",
+      "narasiDari": "[friendly] Pilih cara kirim tiap kelompok, lalu klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/100.mp3"
+    },
+    {
+      "mulai": 382.711,
+      "selesai": 385.781,
+      "teks": "Cek sekali lagi, lalu klik Atur Pengiriman.",
+      "narasiDari": "[friendly] Cek sekali lagi, lalu klik Atur Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/101.mp3"
+    },
+    {
+      "mulai": 386.081,
+      "selesai": 389.231,
+      "teks": "Tunggu sampai selesai. Jangan tutup halamannya dulu.",
+      "narasiDari": "[friendly] Tunggu sampai selesai. Jangan tutup halamannya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/102.mp3"
+    },
+    {
+      "mulai": 389.531,
+      "selesai": 393.411,
+      "teks": "Di hasilnya terlihat mana yang berhasil dan mana yang gagal.",
+      "narasiDari": "[friendly] Di hasilnya terlihat mana yang berhasil dan mana yang gagal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/103.mp3"
+    },
+    {
+      "mulai": 393.711,
+      "selesai": 397.091,
+      "teks": "Sekali jalan, paling banyak lima puluh pesanan.",
+      "narasiDari": "[friendly] Sekali jalan, paling banyak lima puluh pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/104.mp3"
+    },
+    {
+      "mulai": 397.391,
+      "selesai": 401.471,
+      "teks": "Kurir instan dan pesanan yang baru masuk diatur satu per satu.",
+      "narasiDari": "[warmly] Kurir instan dan pesanan yang baru masuk diatur satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/105.mp3"
+    },
+    {
+      "mulai": 401.921,
+      "selesai": 404.441,
+      "teks": "Setelah itu, klik Buat Dokumen.",
+      "sorot": "Buat Dokumen",
+      "narasiDari": "[cheerfully] Setelah itu, klik Buat Dokumen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/106.mp3"
+    },
+    {
+      "mulai": 404.741,
+      "selesai": 408.731,
+      "teks": "Empat pesanan tadi sudah tercentang, jadi tidak perlu dicari lagi.",
+      "narasiDari": "[friendly] Empat pesanan tadi sudah tercentang, jadi tidak perlu dicari lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/107.mp3"
+    },
+    {
+      "mulai": 409.031,
+      "selesai": 411.061,
+      "teks": "Ada tiga dokumen yang bisa dibuat.",
+      "narasiDari": "[friendly] Ada tiga dokumen yang bisa dibuat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/108.mp3"
+    },
+    {
+      "mulai": 411.361,
+      "selesai": 415.511,
+      "teks": "Label Pengiriman untuk ditempel di paket. Ukurannya A6.",
+      "sorot": "Label Pengiriman",
+      "narasiDari": "[friendly] Label Pengiriman untuk ditempel di paket. Ukurannya A enam. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/109.mp3"
+    },
+    {
+      "mulai": 415.811,
+      "selesai": 419.961,
+      "teks": "Daftar Pesanan per Produk berisi jumlah tiap barang yang harus diambil.",
+      "sorot": "Daftar Pesanan per Produk",
+      "narasiDari": "[friendly] Daftar Pesanan per Produk berisi jumlah tiap barang yang harus diambil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/110.mp3"
+    },
+    {
+      "mulai": 420.261,
+      "selesai": 424.571,
+      "teks": "Daftar Pesanan berisi isi paket, resi, dan pesan pembelinya.",
+      "sorot": "Daftar Pesanan",
+      "narasiDari": "[friendly] Daftar Pesanan berisi isi paket, resi, dan pesan pembelinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/111.mp3"
+    },
+    {
+      "mulai": 424.871,
+      "selesai": 428.501,
+      "teks": "Centang yang diperlukan, lalu klik Buat Dokumen Terpilih.",
+      "sorot": "Buat Dokumen Terpilih",
+      "narasiDari": "[friendly] Centang yang diperlukan, lalu klik Buat Dokumen Terpilih. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/112.mp3"
+    },
+    {
+      "mulai": 428.801,
+      "selesai": 432.631,
+      "teks": "Di Rincian Hasil, klik Buka, lalu cetak labelnya.",
+      "sorot": "Rincian Hasil",
+      "narasiDari": "[friendly] Di Rincian Hasil, klik Buka, lalu cetak labelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/113.mp3"
+    },
+    {
+      "mulai": 432.931,
+      "selesai": 435.931,
+      "teks": "Label Shopee dipisah per toko dan per kurir.",
+      "narasiDari": "[warmly] Label Shopee dipisah per toko dan per kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/114.mp3"
+    },
+    {
+      "mulai": 436.231,
+      "selesai": 438.531,
+      "teks": "Takut ada label yang tercetak dua kali?",
+      "narasiDari": "[friendly] Takut ada label yang tercetak dua kali? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/115.mp3"
+    },
+    {
+      "mulai": 438.831,
+      "selesai": 441.651,
+      "teks": "Di Status Cetak, pilih Belum Dicetak.",
+      "sorot": "Status Cetak",
+      "narasiDari": "[friendly] Di Status Cetak, pilih Belum Dicetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/116.mp3"
+    },
+    {
+      "mulai": 441.951,
+      "selesai": 445.581,
+      "teks": "Tapi yang dihitung hanya label yang dicetak dari Kelolify.",
+      "narasiDari": "[friendly] Tapi yang dihitung hanya label yang dicetak dari Kelolifai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/117.mp3"
+    },
+    {
+      "mulai": 445.881,
+      "selesai": 449.991,
+      "teks": "Jadi kalau sudah mencetak di Shopee, jangan dicetak lagi di sini.",
+      "narasiDari": "[friendly] Jadi kalau sudah mencetak di Shopee, jangan dicetak lagi di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/118.mp3"
+    },
+    {
+      "mulai": 450.441,
+      "selesai": 454.221,
+      "teks": "Labelnya sudah siap. Sekarang waktunya mengambil barang.",
+      "narasiDari": "[cheerfully] Labelnya sudah siap. Sekarang waktunya mengambil barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/119.mp3"
+    },
+    {
+      "mulai": 454.521,
+      "selesai": 457.431,
+      "teks": "Klik Buka Rekap Produk di bagian Ambil Barang.",
+      "sorot": "Buka Rekap Produk",
+      "narasiDari": "[friendly] Klik Buka Rekap Produk di bagian Ambil Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/120.mp3"
+    },
+    {
+      "mulai": 457.731,
+      "selesai": 460.331,
+      "teks": "Bisa juga lewat tab Rekap Produk di atas.",
+      "sorot": "Rekap Produk",
+      "narasiDari": "[friendly] Bisa juga lewat tab Rekap Produk di atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/121.mp3"
+    },
+    {
+      "mulai": 460.631,
+      "selesai": 464.471,
+      "teks": "Ada lima pesanan. Tapi Anda cukup sekali jalan ke rak.",
+      "narasiDari": "[friendly] Ada lima pesanan. Tapi Anda cukup sekali jalan ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/122.mp3"
+    },
+    {
+      "mulai": 464.771,
+      "selesai": 468.101,
+      "teks": "Barang yang sama sudah dijumlahkan dari semua pesanan.",
+      "narasiDari": "[warmly] Barang yang sama sudah dijumlahkan dari semua pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/123.mp3"
+    },
+    {
+      "mulai": 468.401,
+      "selesai": 472.851,
+      "teks": "Gamis Aruna Black ada empat, Navy dua, dan Khimar Naura tiga.",
+      "narasiDari": "[friendly] Gamis Aruna Black ada empat, Navy dua, dan Khimar Naura tiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/124.mp3"
+    },
+    {
+      "mulai": 473.151,
+      "selesai": 475.391,
+      "teks": "Jadi totalnya sembilan pcs.",
+      "narasiDari": "[friendly] Jadi totalnya sembilan pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/125.mp3"
+    },
+    {
+      "mulai": 475.691,
+      "selesai": 477.921,
+      "teks": "Barang sudah diambil? Klik barisnya.",
+      "narasiDari": "[friendly] Barang sudah diambil? Klik barisnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/126.mp3"
+    },
+    {
+      "mulai": 478.221,
+      "selesai": 481.801,
+      "teks": "Barangnya pindah ke tab Diambil, dan hitungannya bertambah.",
+      "sorot": "Diambil",
+      "narasiDari": "[friendly] Barangnya pindah ke tab Diambil, dan hitungannya bertambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/127.mp3"
+    },
+    {
+      "mulai": 482.101,
+      "selesai": 486.011,
+      "teks": "Salah klik? Buka tab Diambil, lalu klik barisnya lagi.",
+      "narasiDari": "[friendly] Salah klik? Buka tab Diambil, lalu klik barisnya lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/128.mp3"
+    },
+    {
+      "mulai": 486.311,
+      "selesai": 490.161,
+      "teks": "Admin lain ikut melihat siapa yang mengambil dan jam berapa.",
+      "narasiDari": "[friendly] Admin lain ikut melihat siapa yang mengambil dan jam berapa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/129.mp3"
+    },
+    {
+      "mulai": 490.461,
+      "selesai": 493.751,
+      "teks": "Jadi, dua orang tidak mengambil barang yang sama.",
+      "narasiDari": "[friendly] Jadi, dua orang tidak mengambil barang yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/130.mp3"
+    },
+    {
+      "mulai": 494.051,
+      "selesai": 498.341,
+      "teks": "Waktunya mepet? Klik Kirim hari ini supaya yang mendesak saja tampil.",
+      "sorot": "Kirim hari ini",
+      "narasiDari": "[friendly] Waktunya mepet? Klik Kirim hari ini supaya yang mendesak saja tampil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/131.mp3"
+    },
+    {
+      "mulai": 498.641,
+      "selesai": 502.261,
+      "teks": "Pesanan yang belum diatur pengirimannya belum ikut dihitung.",
+      "narasiDari": "[warmly] Pesanan yang belum diatur pengirimannya belum ikut dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/132.mp3"
+    },
+    {
+      "mulai": 502.561,
+      "selesai": 504.971,
+      "teks": "Mau sekalian diambil? Klik Sertakan.",
+      "sorot": "Sertakan",
+      "narasiDari": "[friendly] Mau sekalian diambil? Klik Sertakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/133.mp3"
+    },
+    {
+      "mulai": 505.271,
+      "selesai": 507.181,
+      "teks": "Klik Lepas kalau tidak jadi.",
+      "sorot": "Lepas",
+      "narasiDari": "[friendly] Klik Lepas kalau tidak jadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/134.mp3"
+    },
+    {
+      "mulai": 507.481,
+      "selesai": 511.021,
+      "teks": "Salin untuk WA untuk mengirim daftarnya ke tim gudang.",
+      "sorot": "Salin untuk WA",
+      "narasiDari": "[friendly] Salin untuk w.a. untuk mengirim daftarnya ke tim gudang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/135.mp3"
+    },
+    {
+      "mulai": 511.321,
+      "selesai": 514.231,
+      "teks": "Cetak kalau Anda lebih nyaman memakai kertas.",
+      "sorot": "Cetak",
+      "narasiDari": "[friendly] Cetak kalau Anda lebih nyaman memakai kertas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/136.mp3"
+    },
+    {
+      "mulai": 514.531,
+      "selesai": 517.421,
+      "teks": "Pesanan TikTok Shop juga ikut dijumlahkan di sini.",
+      "narasiDari": "[friendly] Pesanan TikTok Shop juga ikut dijumlahkan di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/137.mp3"
+    },
+    {
+      "mulai": 517.721,
+      "selesai": 522.461,
+      "teks": "Tenang, tanda di sini tidak mengubah stok. Ini catatan kerja saja.",
+      "narasiDari": "[friendly] Tenang, tanda di sini tidak mengubah stok. Ini catatan kerja saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/138.mp3"
+    },
+    {
+      "mulai": 522.911,
+      "selesai": 526.631,
+      "teks": "Khimar Naura perlu tiga, tapi di rak cuma ada dua.",
+      "narasiDari": "[cheerfully] Khimar Naura perlu tiga, tapi di rak cuma ada dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/139.mp3"
+    },
+    {
+      "mulai": 526.931,
+      "selesai": 528.951,
+      "teks": "Klik Rincian di baris barangnya.",
+      "sorot": "Rincian",
+      "narasiDari": "[friendly] Klik Rincian di baris barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/140.mp3"
+    },
+    {
+      "mulai": 529.251,
+      "selesai": 531.531,
+      "teks": "Ketemu berapa di rak? Isi dua.",
+      "sorot": "Ketemu berapa di rak?",
+      "narasiDari": "[warmly] Ketemu berapa di rak? Isi dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/141.mp3"
+    },
+    {
+      "mulai": 531.831,
+      "selesai": 533.941,
+      "teks": "Lalu klik Catat kurang 1.",
+      "sorot": "Catat kurang 1",
+      "narasiDari": "[friendly] Lalu klik Catat kurang satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/142.mp3"
+    },
+    {
+      "mulai": 534.241,
+      "selesai": 536.221,
+      "teks": "Barangnya pindah ke tab Kurang.",
+      "sorot": "Kurang",
+      "narasiDari": "[friendly] Barangnya pindah ke tab Kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/143.mp3"
+    },
+    {
+      "mulai": 536.521,
+      "selesai": 539.611,
+      "teks": "Di Rincian, terlihat siapa yang butuh barang ini.",
+      "narasiDari": "[friendly] Di Rincian, terlihat siapa yang butuh barang ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/144.mp3"
+    },
+    {
+      "mulai": 539.911,
+      "selesai": 542.701,
+      "teks": "Pesanan dengan batas kirim terdekat didahulukan.",
+      "narasiDari": "[friendly] Pesanan dengan batas kirim terdekat didahulukan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/145.mp3"
+    },
+    {
+      "mulai": 543.001,
+      "selesai": 547.331,
+      "teks": "Jadi Wati Kebagian, sedangkan Lina baru dapat satu dari dua.",
+      "sorot": "Kebagian",
+      "narasiDari": "[friendly] Jadi Wati Kebagian, sedangkan Lina baru dapat satu dari dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/146.mp3"
+    },
+    {
+      "mulai": 547.631,
+      "selesai": 549.741,
+      "teks": "Paket Wati bisa lanjut dikemas.",
+      "narasiDari": "[friendly] Paket Wati bisa lanjut dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/147.mp3"
+    },
+    {
+      "mulai": 550.041,
+      "selesai": 553.811,
+      "teks": "Untuk Lina, cari barangnya dulu atau kabari pembelinya.",
+      "narasiDari": "[friendly] Untuk Lina, cari barangnya dulu atau kabari pembelinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/148.mp3"
+    },
+    {
+      "mulai": 554.111,
+      "selesai": 557.581,
+      "teks": "Barangnya ketemu belakangan? Klik Hapus catatan kurang.",
+      "sorot": "Hapus catatan kurang",
+      "narasiDari": "[friendly] Barangnya ketemu belakangan? Klik Hapus catatan kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/149.mp3"
+    },
+    {
+      "mulai": 557.881,
+      "selesai": 561.881,
+      "teks": "Khimarnya sudah ketemu, jadi kita klik barisnya sekali lagi.",
+      "narasiDari": "[warmly] Khimarnya sudah ketemu, jadi kita klik barisnya sekali lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/150.mp3"
+    },
+    {
+      "mulai": 562.181,
+      "selesai": 565.051,
+      "teks": "Kadang muncul kartu Kembalikan ke rak.",
+      "sorot": "Kembalikan ke rak",
+      "narasiDari": "[friendly] Kadang muncul kartu Kembalikan ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/151.mp3"
+    },
+    {
+      "mulai": 565.351,
+      "selesai": 569.851,
+      "teks": "Itu barang yang sudah diambil, tapi pesanannya batal atau berkurang.",
+      "narasiDari": "[friendly] Itu barang yang sudah diambil, tapi pesanannya batal atau berkurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/152.mp3"
+    },
+    {
+      "mulai": 570.151,
+      "selesai": 573.011,
+      "teks": "Taruh lagi di rak, lalu klik Sudah kembali.",
+      "sorot": "Sudah kembali",
+      "narasiDari": "[friendly] Taruh lagi di rak, lalu klik Sudah kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/153.mp3"
+    },
+    {
+      "mulai": 573.461,
+      "selesai": 577.371,
+      "teks": "Semua barang sudah di meja. Sekarang kita kemas satu per satu.",
+      "narasiDari": "[cheerfully] Semua barang sudah di meja. Sekarang kita kemas satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/154.mp3"
+    },
+    {
+      "mulai": 577.671,
+      "selesai": 580.871,
+      "teks": "Klik Scan Kemas, lalu ambil label paket Rina.",
+      "sorot": "Scan Kemas",
+      "narasiDari": "[friendly] Klik Scan Kemas, lalu ambil label paket Rina. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/155.mp3"
+    },
+    {
+      "mulai": 581.171,
+      "selesai": 583.961,
+      "teks": "Scan nomor pesanan atau resi di labelnya.",
+      "narasiDari": "[friendly] Scan nomor pesanan atau resi di labelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/156.mp3"
+    },
+    {
+      "mulai": 584.261,
+      "selesai": 587.821,
+      "teks": "Pesanan Rina langsung muncul, lengkap dengan daftar barangnya.",
+      "narasiDari": "[friendly] Pesanan Rina langsung muncul, lengkap dengan daftar barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/157.mp3"
+    },
+    {
+      "mulai": 588.121,
+      "selesai": 592.951,
+      "teks": "Sekarang scan label SKU di gamis Black. Satu scan, satu pcs.",
+      "narasiDari": "[friendly] Sekarang scan label s.k.u. di gamis Black. Satu scan, satu pis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/158.mp3"
+    },
+    {
+      "mulai": 593.251,
+      "selesai": 595.651,
+      "teks": "Hitungannya jadi satu dari dua.",
+      "narasiDari": "[warmly] Hitungannya jadi satu dari dua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/159.mp3"
+    },
+    {
+      "mulai": 595.951,
+      "selesai": 597.681,
+      "teks": "Lanjut scan gamis Navy.",
+      "narasiDari": "[friendly] Lanjut scan gamis Navy. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/160.mp3"
+    },
+    {
+      "mulai": 597.981,
+      "selesai": 601.991,
+      "teks": "Muncul Semua barang lengkap. Berarti isi paketnya sudah cocok.",
+      "sorot": "Semua barang lengkap",
+      "narasiDari": "[friendly] Muncul Semua barang lengkap. Berarti isi paketnya sudah cocok. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/161.mp3"
+    },
+    {
+      "mulai": 602.291,
+      "selesai": 603.801,
+      "teks": "Klik Selesai Dikemas.",
+      "sorot": "Selesai Dikemas",
+      "narasiDari": "[friendly] Klik Selesai Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/162.mp3"
+    },
+    {
+      "mulai": 604.101,
+      "selesai": 606.971,
+      "teks": "Bisa juga dengan scan nomor pesanannya sekali lagi.",
+      "narasiDari": "[friendly] Bisa juga dengan scan nomor pesanannya sekali lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/163.mp3"
+    },
+    {
+      "mulai": 607.271,
+      "selesai": 610.671,
+      "teks": "Jadi, tangan Anda tidak perlu pindah dari alat scan.",
+      "narasiDari": "[friendly] Jadi, tangan Anda tidak perlu pindah dari alat scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/164.mp3"
+    },
+    {
+      "mulai": 610.971,
+      "selesai": 614.621,
+      "teks": "Lalu scan label berikutnya. Pesanannya langsung berganti.",
+      "narasiDari": "[friendly] Lalu scan label berikutnya. Pesanannya langsung berganti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/165.mp3"
+    },
+    {
+      "mulai": 614.921,
+      "selesai": 618.741,
+      "teks": "Tidak punya alat scan? Klik Kamera, lalu arahkan ke labelnya.",
+      "sorot": "Kamera",
+      "narasiDari": "[friendly] Tidak punya alat scan? Klik Kamera, lalu arahkan ke labelnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/166.mp3"
+    },
+    {
+      "mulai": 619.041,
+      "selesai": 622.671,
+      "teks": "Labelnya rusak? Centang Ketik, lalu tulis nomornya.",
+      "sorot": "Ketik",
+      "narasiDari": "[friendly] Labelnya rusak? Centang Ketik, lalu tulis nomornya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/167.mp3"
+    },
+    {
+      "mulai": 622.971,
+      "selesai": 627.441,
+      "teks": "Nyalakan Bunyi supaya ketahuan benar atau salah tanpa melihat layar.",
+      "sorot": "Bunyi",
+      "narasiDari": "[warmly] Nyalakan Bunyi supaya ketahuan benar atau salah tanpa melihat layar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/168.mp3"
+    },
+    {
+      "mulai": 627.741,
+      "selesai": 631.801,
+      "teks": "Menemukan satu barang, tapi lupa itu untuk pesanan siapa?",
+      "narasiDari": "[friendly] Menemukan satu barang, tapi lupa itu untuk pesanan siapa? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/169.mp3"
+    },
+    {
+      "mulai": 632.101,
+      "selesai": 635.181,
+      "teks": "Scan SKU-nya langsung, tanpa membuka pesanan.",
+      "narasiDari": "[friendly] Scan s.k.u.-nya langsung, tanpa membuka pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/170.mp3"
+    },
+    {
+      "mulai": 635.481,
+      "selesai": 638.371,
+      "teks": "Pesanan yang berisi barang itu akan muncul semua.",
+      "narasiDari": "[friendly] Pesanan yang berisi barang itu akan muncul semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/171.mp3"
+    },
+    {
+      "mulai": 638.671,
+      "selesai": 642.881,
+      "teks": "Scan ini tidak memotong stok dua kali. Hanya mencocokkan isi paket.",
+      "narasiDari": "[friendly] Scan ini tidak memotong stok dua kali. Hanya mencocokkan isi paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/172.mp3"
+    },
+    {
+      "mulai": 643.331,
+      "selesai": 645.401,
+      "teks": "Bagaimana kalau salah ambil barang?",
+      "narasiDari": "[cheerfully] Bagaimana kalau salah ambil barang? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/173.mp3"
+    },
+    {
+      "mulai": 645.701,
+      "selesai": 648.771,
+      "teks": "Muncul tulisan merah: Bukan isi pesanan ini.",
+      "sorot": "Bukan isi pesanan ini",
+      "narasiDari": "[friendly] Muncul tulisan merah: Bukan isi pesanan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/174.mp3"
+    },
+    {
+      "mulai": 649.071,
+      "selesai": 652.621,
+      "teks": "Jangan masukkan ke paket. Tukar dulu dengan barang yang benar.",
+      "narasiDari": "[friendly] Jangan masukkan ke paket. Tukar dulu dengan barang yang benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/175.mp3"
+    },
+    {
+      "mulai": 652.921,
+      "selesai": 657.081,
+      "teks": "Kalau muncul Jumlahnya sudah cukup, berarti barangnya kelebihan.",
+      "sorot": "Jumlahnya sudah cukup",
+      "narasiDari": "[friendly] Kalau muncul Jumlahnya sudah cukup, berarti barangnya kelebihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/176.mp3"
+    },
+    {
+      "mulai": 657.381,
+      "selesai": 661.271,
+      "teks": "Dua-duanya tidak ikut dihitung, jadi tidak perlu dihapus.",
+      "narasiDari": "[warmly] Dua-duanya tidak ikut dihitung, jadi tidak perlu dihapus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/177.mp3"
+    },
+    {
+      "mulai": 661.571,
+      "selesai": 664.751,
+      "teks": "Salah scan satu kali? Klik Batalkan Scan Terakhir.",
+      "sorot": "Batalkan Scan Terakhir",
+      "narasiDari": "[friendly] Salah scan satu kali? Klik Batalkan Scan Terakhir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/178.mp3"
+    },
+    {
+      "mulai": 665.051,
+      "selesai": 667.731,
+      "teks": "Mau mengulang dari awal? Klik Ulang Scan.",
+      "sorot": "Ulang Scan",
+      "narasiDari": "[friendly] Mau mengulang dari awal? Klik Ulang Scan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/179.mp3"
+    },
+    {
+      "mulai": 668.031,
+      "selesai": 672.381,
+      "teks": "Paketnya sudah selesai, tapi harus dibongkar? Klik Batalkan Kemas.",
+      "sorot": "Batalkan Kemas",
+      "narasiDari": "[friendly] Paketnya sudah selesai, tapi harus dibongkar? Klik Batalkan Kemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/180.mp3"
+    },
+    {
+      "mulai": 672.681,
+      "selesai": 675.661,
+      "teks": "Ini hanya bisa sebelum paketnya diambil kurir.",
+      "narasiDari": "[friendly] Ini hanya bisa sebelum paketnya diambil kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/181.mp3"
+    },
+    {
+      "mulai": 675.961,
+      "selesai": 678.791,
+      "teks": "Internet putus? Lanjutkan saja scannya.",
+      "narasiDari": "[friendly] Internet putus? Lanjutkan saja scannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/182.mp3"
+    },
+    {
+      "mulai": 679.091,
+      "selesai": 683.321,
+      "teks": "Hasilnya tersimpan di HP, lalu terkirim waktu internetnya kembali.",
+      "narasiDari": "[friendly] Hasilnya tersimpan di hapé, lalu terkirim waktu internetnya kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/183.mp3"
+    },
+    {
+      "mulai": 683.771,
+      "selesai": 686.691,
+      "teks": "Setelah dikemas, muncul bagian Foto Paket.",
+      "sorot": "Foto Paket",
+      "narasiDari": "[cheerfully] Setelah dikemas, muncul bagian Foto Paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/184.mp3"
+    },
+    {
+      "mulai": 686.991,
+      "selesai": 690.461,
+      "teks": "Boleh dilewati, tapi sebaiknya dibiasakan.",
+      "narasiDari": "[friendly] Boleh dilewati, tapi sebaiknya dibiasakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/185.mp3"
+    },
+    {
+      "mulai": 690.761,
+      "selesai": 694.021,
+      "teks": "Klik Ambil Foto, atau pilih dari Galeri.",
+      "sorot": "Ambil Foto",
+      "narasiDari": "[warmly] Klik Ambil Foto, atau pilih dari Galeri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/186.mp3"
+    },
+    {
+      "mulai": 694.321,
+      "selesai": 697.321,
+      "teks": "Pastikan barang dan labelnya kelihatan jelas.",
+      "narasiDari": "[friendly] Pastikan barang dan labelnya kelihatan jelas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/187.mp3"
+    },
+    {
+      "mulai": 697.621,
+      "selesai": 701.051,
+      "teks": "Kalau pembelinya komplain, Anda punya bukti isi paketnya.",
+      "narasiDari": "[friendly] Kalau pembelinya komplain, Anda punya bukti isi paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/188.mp3"
+    },
+    {
+      "mulai": 701.351,
+      "selesai": 703.671,
+      "teks": "Fotonya bisa sekalian dikirim ke pembeli.",
+      "narasiDari": "[friendly] Fotonya bisa sekalian dikirim ke pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/189.mp3"
+    },
+    {
+      "mulai": 703.971,
+      "selesai": 708.091,
+      "teks": "Klik Simpan Foto & Salin Pesan, lalu klik Buka di Shopee.",
+      "sorot": "Simpan Foto & Salin Pesan",
+      "narasiDari": "[friendly] Klik Simpan Foto dan Salin Pesan, lalu klik Buka di Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/190.mp3"
+    },
+    {
+      "mulai": 708.391,
+      "selesai": 711.301,
+      "teks": "Tempel pesannya di chat, dan lampirkan fotonya.",
+      "narasiDari": "[friendly] Tempel pesannya di chat, dan lampirkan fotonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/191.mp3"
+    },
+    {
+      "mulai": 711.601,
+      "selesai": 715.361,
+      "teks": "Kalau pesanannya sudah diretur, fotonya dikunci sebagai bukti.",
+      "narasiDari": "[friendly] Kalau pesanannya sudah diretur, fotonya dikunci sebagai bukti. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/192.mp3"
+    },
+    {
+      "mulai": 715.811,
+      "selesai": 718.181,
+      "teks": "Sore harinya, kurir datang.",
+      "narasiDari": "[cheerfully] Sore harinya, kurir datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/193.mp3"
+    },
+    {
+      "mulai": 718.481,
+      "selesai": 721.131,
+      "teks": "Cocokkan jumlah paket dengan yang sudah dikemas.",
+      "narasiDari": "[friendly] Cocokkan jumlah paket dengan yang sudah dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/194.mp3"
+    },
+    {
+      "mulai": 721.431,
+      "selesai": 724.691,
+      "teks": "Di sini Anda tidak perlu menandai apa-apa lagi.",
+      "narasiDari": "[warmly] Di sini Anda tidak perlu menandai apa-apa lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/195.mp3"
+    },
+    {
+      "mulai": 724.991,
+      "selesai": 729.031,
+      "teks": "Setelah paket diproses kurir, statusnya pindah sendiri ke Dikirim.",
+      "sorot": "Dikirim",
+      "narasiDari": "[friendly] Setelah paket diproses kurir, statusnya pindah sendiri ke Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/196.mp3"
+    },
+    {
+      "mulai": 729.331,
+      "selesai": 732.981,
+      "teks": "Setelah pesanannya beres di Shopee, statusnya jadi Selesai.",
+      "sorot": "Selesai",
+      "narasiDari": "[friendly] Setelah pesanannya beres di Shopee, statusnya jadi Selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/197.mp3"
+    },
+    {
+      "mulai": 733.281,
+      "selesai": 737.621,
+      "teks": "Kurirnya tidak jadi datang? Labelnya berubah jadi Gagal dijemput.",
+      "narasiDari": "[friendly] Kurirnya tidak jadi datang? Labelnya berubah jadi Gagal dijemput. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/198.mp3"
+    },
+    {
+      "mulai": 737.921,
+      "selesai": 741.541,
+      "teks": "Klik Ubah Jadwal Jemput, lalu pilih jadwal yang baru.",
+      "sorot": "Ubah Jadwal Jemput",
+      "narasiDari": "[friendly] Klik Ubah Jadwal Jemput, lalu pilih jadwal yang baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/199.mp3"
+    },
+    {
+      "mulai": 741.841,
+      "selesai": 744.461,
+      "teks": "Sebelum pulang, cek lagi Perlu Dikirim.",
+      "narasiDari": "[friendly] Sebelum pulang, cek lagi Perlu Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/200.mp3"
+    },
+    {
+      "mulai": 744.761,
+      "selesai": 748.132,
+      "teks": "Pastikan tidak ada batas kirim hari ini yang tertinggal.",
+      "narasiDari": "[friendly] Pastikan tidak ada batas kirim hari ini yang tertinggal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/201.mp3"
+    },
+    {
+      "mulai": 748.582,
+      "selesai": 753.492,
+      "teks": "Sekarang kita bahas kalau ada masalah. Pertama, pembeli minta batal.",
+      "narasiDari": "[cheerfully] Sekarang kita bahas kalau ada masalah. Pertama, pembeli minta batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/202.mp3"
+    },
+    {
+      "mulai": 753.792,
+      "selesai": 757.162,
+      "teks": "Maya minta batal, dan paketnya belum disiapkan.",
+      "narasiDari": "[friendly] Maya minta batal, dan paketnya belum disiapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/203.mp3"
+    },
+    {
+      "mulai": 757.462,
+      "selesai": 759.682,
+      "teks": "Klik Jawab Pembatalan di kartunya.",
+      "sorot": "Jawab Pembatalan",
+      "narasiDari": "[warmly] Klik Jawab Pembatalan di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/204.mp3"
+    },
+    {
+      "mulai": 759.982,
+      "selesai": 761.852,
+      "teks": "Baca dulu Alasan pembeli.",
+      "sorot": "Alasan pembeli",
+      "narasiDari": "[friendly] Baca dulu Alasan pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/205.mp3"
+    },
+    {
+      "mulai": 762.152,
+      "selesai": 764.972,
+      "teks": "Ada dua pilihan: Terima atau Tolak.",
+      "narasiDari": "[friendly] Ada dua pilihan: Terima atau Tolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/206.mp3"
+    },
+    {
+      "mulai": 765.272,
+      "selesai": 767.672,
+      "teks": "Kalau diterima, pesanannya batal.",
+      "narasiDari": "[friendly] Kalau diterima, pesanannya batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/207.mp3"
+    },
+    {
+      "mulai": 767.972,
+      "selesai": 771.422,
+      "teks": "Kalau Maya sudah membayar, uangnya dikembalikan oleh Shopee.",
+      "narasiDari": "[friendly] Kalau Maya sudah membayar, uangnya dikembalikan oleh Shopee. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/208.mp3"
+    },
+    {
+      "mulai": 771.722,
+      "selesai": 775.012,
+      "teks": "Stoknya juga kembali sendiri, karena belum dikemas.",
+      "narasiDari": "[friendly] Stoknya juga kembali sendiri, karena belum dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/209.mp3"
+    },
+    {
+      "mulai": 775.312,
+      "selesai": 778.582,
+      "teks": "Kalau ditolak, pesanannya tetap wajib dikirim.",
+      "narasiDari": "[friendly] Kalau ditolak, pesanannya tetap wajib dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/210.mp3"
+    },
+    {
+      "mulai": 778.882,
+      "selesai": 781.302,
+      "teks": "Maya juga tidak bisa minta batal lagi.",
+      "narasiDari": "[friendly] Maya juga tidak bisa minta batal lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/211.mp3"
+    },
+    {
+      "mulai": 781.602,
+      "selesai": 784.512,
+      "teks": "Kita terima saja. Klik Terima Pembatalan.",
+      "sorot": "Terima Pembatalan",
+      "narasiDari": "[friendly] Kita terima saja. Klik Terima Pembatalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/212.mp3"
+    },
+    {
+      "mulai": 784.812,
+      "selesai": 789.122,
+      "teks": "Pikirkan dulu sebelum klik, karena jawabannya tidak bisa diubah.",
+      "narasiDari": "[warmly] Pikirkan dulu sebelum klik, karena jawabannya tidak bisa diubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/213.mp3"
+    },
+    {
+      "mulai": 789.422,
+      "selesai": 791.082,
+      "teks": "Jangan dibiarkan juga.",
+      "narasiDari": "[friendly] Jangan dibiarkan juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/214.mp3"
+    },
+    {
+      "mulai": 791.382,
+      "selesai": 795.582,
+      "teks": "Kalau tidak dijawab dalam 24 jam, Shopee membatalkan pesanannya.",
+      "narasiDari": "[friendly] Kalau tidak dijawab dalam dua puluh empat jam, Shopee membatalkan pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/215.mp3"
+    },
+    {
+      "mulai": 796.032,
+      "selesai": 800.182,
+      "teks": "Bagaimana kalau paketnya sudah dikemas, lalu pesanannya batal?",
+      "narasiDari": "[cheerfully] Bagaimana kalau paketnya sudah dikemas, lalu pesanannya batal? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/216.mp3"
+    },
+    {
+      "mulai": 800.482,
+      "selesai": 804.922,
+      "teks": "Contohnya paket Dewi. Labelnya Batal, stok belum kembali.",
+      "narasiDari": "[friendly] Contohnya paket Dewi. Labelnya Batal, stok belum kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/217.mp3"
+    },
+    {
+      "mulai": 805.222,
+      "selesai": 809.022,
+      "teks": "Pertama, pisahkan paketnya supaya tidak ikut dibawa kurir.",
+      "narasiDari": "[friendly] Pertama, pisahkan paketnya supaya tidak ikut dibawa kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/218.mp3"
+    },
+    {
+      "mulai": 809.322,
+      "selesai": 812.502,
+      "teks": "Bongkar paketnya, lalu kembalikan barangnya ke rak.",
+      "narasiDari": "[friendly] Bongkar paketnya, lalu kembalikan barangnya ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/219.mp3"
+    },
+    {
+      "mulai": 812.802,
+      "selesai": 816.853,
+      "teks": "Setelah itu, buka pesanannya. Klik Cari di Catat Manual.",
+      "sorot": "Cari di Catat Manual",
+      "narasiDari": "[friendly] Setelah itu, buka pesanannya. Klik Cari di Catat Manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/220.mp3"
+    },
+    {
+      "mulai": 817.153,
+      "selesai": 821.583,
+      "teks": "Di kartu pesanannya, klik Batal, lalu klik Batalkan Pesanan.",
+      "narasiDari": "[friendly] Di kartu pesanannya, klik Batal, lalu klik Batalkan Pesanan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/221.mp3"
+    },
+    {
+      "mulai": 821.883,
+      "selesai": 824.373,
+      "teks": "Sekarang stok gamisnya sudah kembali.",
+      "narasiDari": "[warmly] Sekarang stok gamisnya sudah kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/222.mp3"
+    },
+    {
+      "mulai": 824.673,
+      "selesai": 828.503,
+      "teks": "Kalau paketnya telanjur dibawa kurir, jangan dibatalkan di sini.",
+      "narasiDari": "[friendly] Kalau paketnya telanjur dibawa kurir, jangan dibatalkan di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/223.mp3"
+    },
+    {
+      "mulai": 828.803,
+      "selesai": 831.793,
+      "teks": "Tunggu paketnya pulang, lalu terima di tab Retur.",
+      "narasiDari": "[friendly] Tunggu paketnya pulang, lalu terima di tab Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/224.mp3"
+    },
+    {
+      "mulai": 832.243,
+      "selesai": 835.883,
+      "teks": "Masalah berikutnya, pesanannya tidak masuk otomatis.",
+      "narasiDari": "[cheerfully] Masalah berikutnya, pesanannya tidak masuk otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/225.mp3"
+    },
+    {
+      "mulai": 836.183,
+      "selesai": 840.273,
+      "teks": "Kalau nomornya belum dikenal, tunggu beberapa menit, lalu scan lagi.",
+      "narasiDari": "[friendly] Kalau nomornya belum dikenal, tunggu beberapa menit, lalu scan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/226.mp3"
+    },
+    {
+      "mulai": 840.573,
+      "selesai": 843.023,
+      "teks": "Masih belum ada? Klik Catat Manual.",
+      "sorot": "Catat Manual",
+      "narasiDari": "[friendly] Masih belum ada? Klik Catat Manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/227.mp3"
+    },
+    {
+      "mulai": 843.323,
+      "selesai": 847.153,
+      "teks": "Pilih jenisnya: Shopee Reguler atau Shopee Instan/Kilat.",
+      "sorot": "Shopee Reguler",
+      "narasiDari": "[friendly] Pilih jenisnya: Shopee Reguler, atau Shopee Instan Kilat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/228.mp3"
+    },
+    {
+      "mulai": 847.453,
+      "selesai": 851.253,
+      "teks": "Scan nomor pesanannya, lalu scan SKU tiap barang.",
+      "narasiDari": "[friendly] Scan nomor pesanannya, lalu scan s.k.u. tiap barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/229.mp3"
+    },
+    {
+      "mulai": 851.553,
+      "selesai": 855.253,
+      "teks": "Jumlahnya salah? Betulkan dengan tombol tambah dan kurang.",
+      "narasiDari": "[friendly] Jumlahnya salah? Betulkan dengan tombol tambah dan kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/230.mp3"
+    },
+    {
+      "mulai": 855.553,
+      "selesai": 859.903,
+      "teks": "Lalu klik Simpan Pesanan. Di sini stoknya langsung terpotong.",
+      "sorot": "Simpan Pesanan",
+      "narasiDari": "[warmly] Lalu klik Simpan Pesanan. Di sini stoknya langsung terpotong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/231.mp3"
+    },
+    {
+      "mulai": 860.203,
+      "selesai": 863.473,
+      "teks": "Cara ini juga dipakai kalau barangnya belum tertaut.",
+      "narasiDari": "[friendly] Cara ini juga dipakai kalau barangnya belum tertaut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/232.mp3"
+    },
+    {
+      "mulai": 863.773,
+      "selesai": 868.503,
+      "teks": "Setelah dicatat, tautkan produknya supaya pesanan berikutnya masuk otomatis.",
+      "narasiDari": "[friendly] Setelah dicatat, tautkan produknya supaya pesanan berikutnya masuk otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/233.mp3"
+    },
+    {
+      "mulai": 868.803,
+      "selesai": 872.173,
+      "teks": "Belum sempat disimpan? Klik Lanjutkan untuk meneruskan.",
+      "sorot": "Lanjutkan",
+      "narasiDari": "[friendly] Belum sempat disimpan? Klik Lanjutkan untuk meneruskan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/234.mp3"
+    },
+    {
+      "mulai": 872.473,
+      "selesai": 876.003,
+      "teks": "Salah scan nomor? Klik Hapus Scan, stoknya kembali.",
+      "sorot": "Hapus Scan",
+      "narasiDari": "[friendly] Salah scan nomor? Klik Hapus Scan, stoknya kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/235.mp3"
+    },
+    {
+      "mulai": 876.303,
+      "selesai": 878.173,
+      "teks": "Tidak perlu takut dobel.",
+      "narasiDari": "[friendly] Tidak perlu takut dobel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/236.mp3"
+    },
+    {
+      "mulai": 878.473,
+      "selesai": 882.223,
+      "teks": "Kalau pesanannya sudah masuk, Anda langsung diarahkan ke pesanannya.",
+      "narasiDari": "[friendly] Kalau pesanannya sudah masuk, Anda langsung diarahkan ke pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/237.mp3"
+    },
+    {
+      "mulai": 882.673,
+      "selesai": 886.163,
+      "teks": "Terakhir, paket yang kembali. Buka tab Retur.",
+      "sorot": "Retur",
+      "narasiDari": "[cheerfully] Terakhir, paket yang kembali. Buka tab Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/238.mp3"
+    },
+    {
+      "mulai": 886.463,
+      "selesai": 889.663,
+      "teks": "Angkanya menunjukkan retur yang barangnya masih ditunggu.",
+      "narasiDari": "[friendly] Angkanya menunjukkan retur yang barangnya masih ditunggu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/239.mp3"
+    },
+    {
+      "mulai": 889.963,
+      "selesai": 893.503,
+      "teks": "Menunggu barang berarti paketnya belum sampai di toko.",
+      "sorot": "Menunggu barang",
+      "narasiDari": "[warmly] Menunggu barang berarti paketnya belum sampai di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/240.mp3"
+    },
+    {
+      "mulai": 893.803,
+      "selesai": 897.643,
+      "teks": "Sudah diterima berarti barangnya sudah dicek dan dicatat.",
+      "sorot": "Sudah diterima",
+      "narasiDari": "[friendly] Sudah diterima berarti barangnya sudah dicek dan dicatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/241.mp3"
+    },
+    {
+      "mulai": 897.943,
+      "selesai": 901.993,
+      "teks": "Scan nomor pesanan atau resinya, atau klik Terima Barang.",
+      "sorot": "Terima Barang",
+      "narasiDari": "[friendly] Scan nomor pesanan atau resinya, atau klik Terima Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/242.mp3"
+    },
+    {
+      "mulai": 902.293,
+      "selesai": 903.813,
+      "teks": "Ada tiga jenis retur.",
+      "narasiDari": "[friendly] Ada tiga jenis retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/243.mp3"
+    },
+    {
+      "mulai": 904.083,
+      "selesai": 908.253,
+      "teks": "Gagal Kirim: paketnya tidak sampai, lalu kembali ke toko.",
+      "sorot": "Gagal Kirim",
+      "narasiDari": "[friendly] Gagal Kirim: paketnya tidak sampai, lalu kembali ke toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/244.mp3"
+    },
+    {
+      "mulai": 908.553,
+      "selesai": 912.713,
+      "teks": "Retur Pembeli: barang sudah diterima, lalu dikembalikan pembeli.",
+      "sorot": "Retur Pembeli",
+      "narasiDari": "[friendly] Retur Pembeli: barang sudah diterima, lalu dikembalikan pembeli. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/245.mp3"
+    },
+    {
+      "mulai": 913.013,
+      "selesai": 916.903,
+      "teks": "Refund Saja: uangnya kembali, tapi barangnya tidak.",
+      "sorot": "Refund Saja",
+      "narasiDari": "[friendly] Refund Saja: uangnya kembali, tapi barangnya tidak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/246.mp3"
+    },
+    {
+      "mulai": 917.203,
+      "selesai": 920.163,
+      "teks": "Contohnya, ada dua gamis Black yang kembali.",
+      "narasiDari": "[friendly] Contohnya, ada dua gamis Black yang kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/247.mp3"
+    },
+    {
+      "mulai": 920.463,
+      "selesai": 923.883,
+      "teks": "Buka paketnya, dan cek kondisinya satu per satu.",
+      "narasiDari": "[friendly] Buka paketnya, dan cek kondisinya satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/248.mp3"
+    },
+    {
+      "mulai": 924.183,
+      "selesai": 928.533,
+      "teks": "Yang pertama masih bagus. Scan SKU-nya, dan masuk Layak.",
+      "sorot": "Layak",
+      "narasiDari": "[warmly] Yang pertama masih bagus. Scan s.k.u.-nya, dan masuk Layak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/249.mp3"
+    },
+    {
+      "mulai": 928.833,
+      "selesai": 932.663,
+      "teks": "Yang kedua sobek, jadi tambah satu di Rusak.",
+      "sorot": "Rusak",
+      "narasiDari": "[friendly] Yang kedua sobek, jadi tambah satu di Rusak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/250.mp3"
+    },
+    {
+      "mulai": 932.963,
+      "selesai": 936.003,
+      "teks": "Isi catatannya kalau perlu, lalu klik Simpan.",
+      "sorot": "Simpan",
+      "narasiDari": "[friendly] Isi catatannya kalau perlu, lalu klik Simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/251.mp3"
+    },
+    {
+      "mulai": 936.303,
+      "selesai": 939.293,
+      "teks": "Yang layak kembali ke stok. Yang rusak tidak.",
+      "narasiDari": "[friendly] Yang layak kembali ke stok. Yang rusak tidak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/252.mp3"
+    },
+    {
+      "mulai": 939.593,
+      "selesai": 943.613,
+      "teks": "Kalau semuanya bagus, cukup klik Semua barang kembali layak.",
+      "sorot": "Semua barang kembali layak",
+      "narasiDari": "[friendly] Kalau semuanya bagus, cukup klik Semua barang kembali layak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/253.mp3"
+    },
+    {
+      "mulai": 943.913,
+      "selesai": 947.303,
+      "teks": "Ada tulisan Tanggapi sebelum? Pengajuannya belum dijawab.",
+      "sorot": "Tanggapi sebelum",
+      "narasiDari": "[friendly] Ada tulisan Tanggapi sebelum? Pengajuannya belum dijawab. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/254.mp3"
+    },
+    {
+      "mulai": 947.603,
+      "selesai": 950.413,
+      "teks": "Jawab di Seller Centre sebelum waktunya habis.",
+      "narasiDari": "[friendly] Jawab di Seller Centre sebelum waktunya habis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/255.mp3"
+    },
+    {
+      "mulai": 950.713,
+      "selesai": 954.413,
+      "teks": "Urusan uang retur dan laporannya dibahas di video untuk owner.",
+      "narasiDari": "[friendly] Urusan uang retur dan laporannya dibahas di video untuk owner. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/256.mp3"
+    },
+    {
+      "mulai": 954.863,
+      "selesai": 958.453,
+      "teks": "Banyak, ya? Tapi kerja hariannya cuma tujuh.",
+      "narasiDari": "[cheerfully] Banyak, ya? Tapi kerja hariannya cuma tujuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/257.mp3"
+    },
+    {
+      "mulai": 958.753,
+      "selesai": 962.433,
+      "teks": "Satu, bereskan Overselling dan Perlu perhatian.",
+      "narasiDari": "[warmly] Satu, bereskan Overselling dan Perlu perhatian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/258.mp3"
+    },
+    {
+      "mulai": 962.733,
+      "selesai": 966.293,
+      "teks": "Dua, atur pengiriman, mulai dari Batas terdekat.",
+      "narasiDari": "[friendly] Dua, atur pengiriman, mulai dari Batas terdekat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/259.mp3"
+    },
+    {
+      "mulai": 966.593,
+      "selesai": 969.603,
+      "teks": "Tiga, cetak label lewat Buat Dokumen.",
+      "narasiDari": "[friendly] Tiga, cetak label lewat Buat Dokumen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/260.mp3"
+    },
+    {
+      "mulai": 969.903,
+      "selesai": 972.674,
+      "teks": "Empat, ambil barang lewat Rekap Produk.",
+      "narasiDari": "[friendly] Empat, ambil barang lewat Rekap Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/261.mp3"
+    },
+    {
+      "mulai": 972.974,
+      "selesai": 976.624,
+      "teks": "Lima, scan isi paketnya sampai Selesai Dikemas.",
+      "narasiDari": "[friendly] Lima, scan isi paketnya sampai Selesai Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/262.mp3"
+    },
+    {
+      "mulai": 976.924,
+      "selesai": 980.204,
+      "teks": "Enam, foto paketnya, lalu serahkan ke kurir.",
+      "narasiDari": "[friendly] Enam, foto paketnya, lalu serahkan ke kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/263.mp3"
+    },
+    {
+      "mulai": 980.504,
+      "selesai": 983.604,
+      "teks": "Tujuh, terima barang yang kembali di tab Retur.",
+      "narasiDari": "[friendly] Tujuh, terima barang yang kembali di tab Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/264.mp3"
+    },
+    {
+      "mulai": 983.904,
+      "selesai": 987.374,
+      "teks": "Coba mulai besok pagi dari pesanan yang paling mendesak.",
+      "narasiDari": "[cheerfully] Coba mulai besok pagi dari pesanan yang paling mendesak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/265.mp3"
+    },
+    {
+      "mulai": 987.674,
+      "selesai": 989.224,
+      "teks": "Selamat bekerja!",
+      "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A20-pesanan-shopee-harian/266.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Bereskan peringatan dulu",
+    "Dahulukan Batas terdekat",
+    "Ambil barang lewat Rekap Produk",
+    "Scan isi paket, baru Selesai Dikemas",
+    "Jawab pembatalan sebelum 24 jam"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Pesanan Shopee ramai, tapi masih bolak-balik ke rak? Ini cara kerja admin dari pagi sampai kurir datang: atur pengiriman, cetak label, ambil barang, scan isi paket, sampai terima retur.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}

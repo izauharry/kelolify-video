@@ -31,6 +31,8 @@ Dari kode Kelolify (`AdminBroadcast.tsx`, `broadcast.ts`, `AdminPopups.tsx`, `Po
 - Unggah gambar popup dicegat (langsung tersimpan ke penyimpanan toko). Tab WhatsApp tidak dibuka.
 - Teks konfirmasi digambar dari dialog asli. Nama lain, nomor HP, dan pelanggan "UJI …" disamarkan dengan daftar putih.
 - Gamis Nayra (`/product/gamis-nayra`) berstatus OPEN PO saat dicek; cek lagi tombol dan jadwal PO-nya sebelum rekam.
+- 26 Des 2026 (permintaan pemilik, SOP 5ah): 4 nomor WA pelanggan, email admin di halaman Akun, dan resi contoh JNE di pratinjau Template WhatsApp disamarkan dengan titik
+  di potret rekaman (`samarkan-data.py`), langkah 1, 2, 16, 17, 18. Suara dan waktunya tidak berubah. Rekam ulang: nomornya sudah tersamar di `A26-tiruan.cjs`, email dan resi tetap lewat alat itu.
 
 ## Teks WA pengantar
 Halo Kak, ini video cara kirim kabar ke pelanggan lewat Broadcast, Popup Toko, dan mengubah isi pesan WhatsApp di Kelolify. Mau coba cepat? Mulai dari Broadcast dulu ya.

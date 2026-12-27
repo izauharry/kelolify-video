@@ -221,6 +221,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
 5u. **Jual lewat Shopee/TikTok Shop wajib menyebut alamat pickup** (pemilik 23 Des 2026, ep11): video yang mengajarkan jualan di
    marketplace memuat peringatan untuk mengganti alamat pickup/alamat toko ke alamat toko supplier, supaya kurir tidak salah alamat.
    Ada di narasi, ringkasan, caption, dan teks WA pengantar. cek-sop GAGAL bila naskah menyebut Seller Center tanpa "alamat pickup".
+   Tidak berlaku untuk serial admin: admin toko mengirim dari gudangnya sendiri (A20 baru, 27 Des 2026).
+   **Episode dibuat ulang dengan nomor yang sama** (A20 baru): jalankan `susun-reel.py` dengan `KODE_REKAM=A20-harian` supaya berkas waktu kata dan
+   geser episode lama tidak tertimpa.
 5x. **Label status dijelaskan semua, dan yang bisa diklik ditunjukkan** (pemilik 23 Des 2026, ep12): episode yang mengenalkan satu
    halaman menyebut arti tiap label status di sana (daftar lengkapnya dari kode, bukan hanya yang kebetulan tampil di akun demo),
    dan label yang bisa diklik (mis. nomor Tagihan di Keep) diklik di video. Dicek dengan membaca naskah.
@@ -274,13 +277,24 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    nomor HP `0899•••••••` (empat angka awal saja), password semua titik (termasuk password bawaan 123456789), email `s••••••`, jalan `Jl. ••••••••`,
    kode pos dan kecamatan di alamat tersimpan jadi titik, resi `JX••••••••`, rekening semua titik. Nama orang, kota, dan daftar pilihan wilayah boleh tampil.
    Titik memakai warna tulisan aslinya, bukan kotak blur. Berlaku juga saat angka sedang diketik, di chat tiruan, label kirim, dan halaman yang digelapkan di belakang
-   lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py`, lalu susun ulang dengan `susun-reel.py`.
+   lembar pilihan. Rekaman baru: ganti sejak di `<kode>-samarkan.js`. Rekaman lama: `python3 scripts/rekam/samarkan-data.py` (rekening dan kecamatan tidak dicari sendiri: sebutkan di `--rahasia`, A34, A08), lalu susun ulang dengan `susun-reel.py`.
+   `susun-reel.py` dijalankan tanpa `--data`, karena pilihan itu tidak menulis ulang videonya (A22).
+   Sesudahnya lihat potret yang berubah (angka kelima bisa tersisa sepotong). Render ulang langkah itu DAN langkah sesudahnya (awal potongan masih memutar layar terakhir
+   potongan sebelumnya ±0,5 detik, A08 dan A21; `--ulang` menambahkannya sendiri), atau semuanya: `--ulang semua`.
+   Periksa **video jadi ukuran penuh**, bukan hanya rekamannya dan bukan pratinjau: `cek-data-pribadi.py <mp4> --fps 10` di ±1 dtk tiap sambungan, dan `--fps 1` untuk seluruh video.
    Rekaman jadi yang bahan mentahnya tidak disusun ulang (ep13): `python3 scripts/rekam/samarkan-rekaman.py <masuk.mp4> <keluar.mp4>`; waktu dan suara tetap.
    Video hasil render diperiksa lagi: `python3 scripts/cek-data-pribadi.py <video.mp4>` harus BERSIH.
    Narasi, subtitle, ringkasan, dan caption tidak menyebut nomor atau alamat lengkap, dan caption tidak menyuruh "kirim password" (tulis "kirim data login").
    Diperiksa cek-sop 4r (OCR tiap layar); rekamannya tetap dilihat sendiri, karena OCR bisa melewatkan tulisan separuh.
    Yang luput dari `samarkan-data.py` di A15: email di kepala jendela yang melekat waktu isinya digulir, angka yang sedang diketik (OCR terganggu kursor), dan password
    bawaan 123456789 (isikan di `--rahasia`). Lihat dua potret di tengah tiap gulir, bukan hanya potret diamnya. Contoh tambalannya: `scripts/rekam/A15-samar.py`.
+   Hasil `samarkan-data.py` di-OCR ulang (`--ocr-saja` ke folder baru) dan potret diamnya dilihat berjajar: di A32 nomor yang terpotong bilah bawah dan nomor saat menggulir di atas
+   bilah aksi yang diam sempat lolos (alatnya sudah diperbaiki). Kalimat naskah tidak berubah: salin `.json` lama sesudah `susun-reel.py`, supaya letak kotak sorotnya tetap.
+   Isian berbingkai warna (kolom resi yang sudah tersimpan) tidak terbaca OCR sama sekali (A31): lihat semua layar diam yang memuat nomor, lalu tutup dengan
+   `--tambah '{"13/017.png":[[x0,y0,x1,y1]]}'`. Tulisan yang sama di layar tetangganya tidak menjamin layar itu ikut tertutup.
+   Nomor dokumen toko sendiri (`INV2612270001`, `KRM2612270001`) bukan data pribadi dan tidak dihitung cek-sop (A35). Email akun admin di menu Akun ikut disamarkan (A35), juga saat halamannya digulir.
+5ai-2. **Sorot potongan nomor memakai `rapat`** (A35, 27 Des 2026): sela antarhuruf ±1 px, sedangkan garis kotak ±3 px, jadi kotak biasa di "0001" pada INV2612270001 menutupi
+   angka sebelahnya walaupun cek-sop lolos. Isi `kotak: {…, "rapat": true}` di `<EP>-geser.json` dengan letak huruf yang tepat: yang tampil hanya garis atas dan bawah.
 5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
   potret detik 0 dan 1,5 sebelum render panjang.
 5f. **Angka yang bisa membingungkan pembeli dijelaskan** (mis. kode unik +Rp1 di nominal transfer).
@@ -346,6 +360,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   selebar layar tidak muat dan gambar di bawah tengah tertutup subtitle, padahal cek-sop lolos. Persempit kotaknya ke bagian yang dibahas lewat `-geser.json`.
   Sorot baru di `"tambah"` memakai `no` pecahan (2.5); nomor yang sama dengan butir lain tercampur isinya. Sorot di atas gambar yang baru berganti mulai ±0,2 dtk sesudahnya.
 - **Transaksi yang sudah dibatalkan atau dibayar tidak bisa direkam ulang**: siapkan cara memotret "sebelum" di berkas langkahnya (`SEBELUM=<nomor struk>` di `A24-langkah.cjs`).
+- **Kertas hitungan yang barisnya muncul satu per satu** (A36, 27 Des 2026): `panjangkan-sorot.py` memajukan sorot yang singkat ke layar yang masih kosong, jadi kotaknya
+  menyorot baris yang belum ada lalu hilang saat barisnya muncul. Sorot baris baru minimal 0,2 dtk sesudah gambarnya berganti dan 0,8 dtk lamanya; sesudah panjangkan-sorot,
+  bandingkan `tampilSejak` di JSON dengan keluaran `--cek`. Nomor panjang di contoh isian (placeholder) ikut disamarkan, karena cek-sop membacanya sebagai data pribadi.
 - `susun-reel.py` sudah mengisi `tampilSampai`; jangan menjalankan `tampil-sampai.py` sesudahnya, sebagian nilainya hilang (A11).
 - **Halaman pengaturan** (A11, 24 Des 2026): tidak ada setelan toko contoh yang disimpan. `A11-samarkan.js` mencegat semua tulisan ke server, jadi
   Simpan Setelan boleh diklik dan "Setelan tersimpan." muncul dari jawaban tiruan. Nilai di dalam isian (nomor WhatsApp) tidak memicu
@@ -458,6 +475,9 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   dan dikabari besok paginya, bukan sore itu juga. Berlaku untuk semua naskah yang menyebut jam kerja atau resi. Dicek dengan membaca naskah.
 - **Barang datang dibagi lewat label** (pemilik 25 Des 2026, A30/A31): label barcode memuat nama pelanggan dan nama adminnya. Barang disortir per nama admin, lalu
   admin pembeli membaginya per nama pelanggan. Jangan menulis cara absen "produk ini siapa yang pesan". Dicek dengan membaca naskah.
+- **Pelajaran A37** (27 Des 2026): halaman yang dipakai bersama Shopee dan TikTok Shop punya tombol yang hanya muncul di salah satunya. Saat menulis naskah,
+  cek syarat tampilnya di kode untuk marketplace yang dibahas, bukan hanya teks tombolnya. Klik tab yang berada di luar layar wajib didahului `gulir` ke tab itu;
+  `x` + `w` kotak di `reel.json` tidak boleh melebihi 390.
 - **Pelajaran A32** (26 Des 2026): kotak sorot di bagian bawah layar kamera membuat label QR di atasnya tertutup bar judul langkah. Beri `"fokusY"` di `<kode>-geser.json`
   supaya label dan pesannya terlihat bersamaan. Beberapa nama yang disebut cepat berurutan ("Vera, Desi, dan Rosa") disorot dari satu posisi gulir, bukan digulir untuk tiap nama.
 - **Pelajaran A29** (25 Des 2026): daftar pilihan (Sumber Dana) atau pemilih foto yang dibuka dari lembar bawah dibaca `susun-reel.py` sebagai "lembar turun",
