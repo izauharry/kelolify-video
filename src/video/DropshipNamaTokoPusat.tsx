@@ -98,7 +98,7 @@ const Hook: React.FC<{ t: number }> = ({ t }) => {
   const pergi = maju01(t, 2.6, 0.4, cepat);
   const dekat = 1 + 0.05 * maju01(t, 0, 2.6, lurus);
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `translateX(${-1200 * pergi}px)` }}>
+    <div style={{ position: "absolute", inset: 0, transform: `translateY(${1300 * pergi}px)` }}>
       <Meja />
       <Benda p={{ x: 40, y: 600, s: 2.14 * dekat }} w={440} h={360} asal="0 0"><Dus pengirim="Toko Sari" sorot={0.72 * maju01(t, 0.95, 0.45)} /></Benda>
     </div>
@@ -115,7 +115,7 @@ const Perjalanan: React.FC<{ t: number }> = ({ t }) => {
   const dus = lintasan(t, [[4.75, { x: 1370, y: 1500, s: 0.9 }], [5.15, { x: 1390, y: 1075, s: 0.9 }], [5.85, { x: 1390, y: 1075, s: 0.9 }], [6.95, { x: 2560, y: 1190, s: 0.9 }, 130]]);
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translateX(${1200 * (1 - masuk) - kamera - 1200 * pergi}px)` }}>
-      <div style={{ position: "absolute", left: -600, width: 5000, top: 1310, height: 1200, backgroundColor: "#120E4A" }}><div style={{ height: 12, backgroundColor: warna.navyTerang }} /></div>
+      <div style={{ position: "absolute", left: -2600, width: 8000, top: 1310, height: 1200, backgroundColor: "#120E4A" }}><div style={{ height: 12, backgroundColor: warna.navyTerang }} /></div>
       <Benda p={{ x: 190, y: 560 }} w={640} h={760}><MukaToko nama="Butik Aisyah" tenda="olive"><div style={{ position: "absolute", left: 190, top: 150, transform: "scale(1.1)", transformOrigin: "0 0" }}><Orang warnaKain="olive" baju="krem" badan={300} /></div></MukaToko></Benda>
       <Benda z={3} p={{ x: 180, y: 1215, s: taruh(t, 3.75, 0.35) }} w={660} h={150}><div style={{ ...gayaSemiPadat, fontWeight: 700, height: 130, borderRadius: 26, backgroundColor: warna.kertas, fontSize: 54, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 18px 30px -12px rgba(8,6,40,0.8)" }}>Stoknya dari Toko Sari</div></Benda>
       <Benda p={{ x: 1270, y: 560 }} w={640} h={760}><MukaToko nama="Toko Sari" tenda="dusty"><div style={{ position: "absolute", left: 170, top: 130 }}><SariPanggung t={t} p={{ x: 0, y: 0, s: 1 }} raut="senang" /></div></MukaToko></Benda>
@@ -139,7 +139,8 @@ const Dibuka: React.FC<{ t: number }> = ({ t }) => {
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translateX(${1200 * (1 - masuk)}px) translateY(${1500 * pergi}px)` }}>
       <Benda p={{ x: 345 - 285 * maju01(t, 11.6, 0.4), y: 620 + (kaget ? Math.sin(t * 20) * 3 : 0), s: 1.45 }} w={220} h={250} asal="0 0"><Orang warnaKain="mocca" baju="sage" badan={400} kesal={kaget} /></Benda>
-      <Meja />
+      {/* mejanya naik dari lantai adegan sebelumnya, tidak ikut bergeser dari kanan */}
+      {t > 8.36 ? <div style={{ position: "absolute", inset: 0, transform: `translate(${-1200 * (1 - masuk)}px, ${190 * (1 - maju01(t, 8.36, 0.3, halus))}px)` }}><Meja /></div> : null}
       <Benda z={3} p={{ x: 180, y: 940, s: 1.5 * besar }} w={440} h={360} asal="50% 60%"><Dus pengirim="Toko Sari" sorot={0.72 * maju01(t, 10.2, 0.35)} buka={maju01(t, 8.75, 0.5)} /></Benda>
       {surat > 0 ? <Benda z={6} p={{ x: 90 + 240 * surat, y: 660 - 130 * surat, s: 0.18 + 0.72 * surat + 0.1 * maju, r: 14 * (1 - surat) + 1.5, o: Math.min(1, surat * 5) }} w={620} h={700}><SuratJalan sorotHarga={maju01(t, 13.65, 0.25)} /></Benda> : null}
       {kaget ? <Benda z={7} p={{ x: 70, y: 1290, s: taruh(t, 13.95, 0.3) }} w={600} h={130} asal="10% 0"><div style={{ ...gayaSemiPadat, fontWeight: 700, height: 130, borderRadius: "8px 30px 30px 30px", backgroundColor: warna.stabilo, fontSize: 58, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 18px 30px -12px rgba(8,6,40,0.8)" }}>Kok lebih murah?</div></Benda> : null}
