@@ -5,7 +5,7 @@
   let jalan = false;
   const sapu = () => {
     if (!document.body || jalan) return; jalan = true;
-    try { const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); while (w.nextNode()) { const n = w.currentNode; if (/^(SCRIPT|STYLE)$/.test(n.parentNode?.nodeName)) continue; const g = ganti(n.nodeValue); if (g !== n.nodeValue) n.nodeValue = g; } } finally { jalan = false; }
+    try { const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); while (w.nextNode()) { const n = w.currentNode; if (/^(SCRIPT|STYLE)$/.test(n.parentNode?.nodeName)) continue; const g = ganti(n.nodeValue); if (g !== n.nodeValue) n.nodeValue = g; } for (const t of document.querySelectorAll('textarea[placeholder]')) { const g = t.placeholder.replace(/\d{12,}/g, (x) => x.slice(0, 4) + '•'.repeat(8)); if (g !== t.placeholder) t.placeholder = g; } } finally { jalan = false; }
   };
   const pasang = () => { sapu(); new MutationObserver(sapu).observe(document.body, { childList: true, subtree: true, characterData: true }); };
   if (document.body) pasang(); else document.addEventListener('DOMContentLoaded', pasang);
