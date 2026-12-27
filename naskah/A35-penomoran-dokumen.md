@@ -25,7 +25,7 @@ Dilihat di contoh.kelolify.com 26 Des 2026 (tidak ada yang disimpan), kecuali ya
 - Reset Nomor Urut hanya super admin. Diisi 500 = berikutnya 501, kosong = mulai dari 1. Server memakai setelan yang SUDAH disimpan, jadi Simpan dulu (kode, `admin_reset_document_counter`).
 - Format Romawi: 0001/INV/XII/2026. Menang atas susunan standar selama kolomnya terisi.
 - Tagihan: kotak cari memunculkan kartu pelanggan pemilik nomor itu. Yang dicakup: semua yang belum lunas + 200 tagihan terbaru (kode); yang lama lewat Riwayat di halaman pelanggan, yang mencari di semua bulan.
-- Pengiriman: kotak cari menerima nama, nomor HP, nomor kirim, dan resi, hanya di bagian yang sedang dibuka. Nomornya tercetak di label pengiriman dan surat jalan (kode).
+- Pengiriman: kotak cari menerima nama, nomor HP, nomor kirim, dan resi. Sejak PR Kelolify #2545 (26 Des 2026) paket di bagian lain ikut muncul di bawah ("Ditemukan di kolom lain"), dan halaman depan Tagihan mencari nomor sampai tagihan lama yang lunas (dicek di toko contoh 27 Des); kalimat 34, 35, 45, 46 diganti menurut itu. Nomornya tercetak di label pengiriman dan surat jalan (kode).
 - Keep: kotak cari hanya nama, nomor HP, admin, atau produk. Riwayat Kasir tidak punya kotak cari.
 - Halaman paket di akun pelanggan menampilkan Nomor Pengiriman dan status di sebelahnya; status "Dikirim" di sana = Sedang Dikirim di admin (kode, `ShipmentDetailClient.tsx`).
 - Kabari Resi ke WhatsApp ada di Detail paket yang berstatus Sedang Dikirim dan sudah beresi (kode).
