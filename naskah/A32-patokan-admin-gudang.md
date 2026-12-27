@@ -49,6 +49,7 @@ Awal: 3 paket, 10 pcs (6 + 1 + 3). Di rak Black hanya 5, cukup untuk Vera (2) da
 - Pilihan paket tetap tercentang sesudah Cetak Label Alamat (sudah dicek).
 - Data sudah dibuat: Khimar Adiba bc97457e (Black KHMRT1, Mocca KHMRT2), Tunik Adiba 13f0bfcc (Navy TNKDB1); paket Vera 2b000ad8, Desi 569d3c24, Rosa 8646722f, Tami b5e1d667, semuanya lunas, ongkir Gratis, menunggu di Dikemas.
 - Saring dari layar: paket "UJI S17 1125 Dina" (609a9c39) di Siap Kirim dan Rekap Produk, badge "Label Dicetak" sebelum langkah cetak, nomor HP toko di label alamat.
+- Data contoh disamarkan jadi titik (SOP 5ah, 26 Des 2026, permintaan pemilik sebelum tayang di YouTube): nomor HP, alamat, kode pos, kecamatan, dan email, di semua potret lewat `samarkan-data.py`. Suara dan waktu layar tidak berubah.
 - Scan paket Vera: Black, lalu Mocca (ditolak), Black, Navy sampai Paket lengkap. Kamera ditiru seperti A21. Pcs yang sudah di-scan hilang dari Rekap Produk, jadi rekam langkah 3 sampai 7 dulu.
 - Hanya disorot: Selesai & Kirim, Hapus Centang, Stok Opname, Perizinan Admin. Jendela cetak dan WhatsApp ditiru.
 
