@@ -35,6 +35,7 @@ with ThreadPoolExecutor(4) as p: gambar = list(p.map(bingkai, d['ketukan']))
 geseran = sorted((o / 2 for o in range(-JAUH * 2, JAUH * 2 + 1)), key=lambda o: (abs(o), -o))
 for k, g in zip(d['ketukan'], gambar):
     for sisi in ('atas', 'bawah', 'kiri', 'kanan'):
+        if k.get('rapat') and sisi in ('kiri', 'kanan'): continue
         if sisi == 'kiri' and k['x'] <= 1 or sisi == 'kanan' and k['x'] + k['w'] >= L - 1: continue
         n = tulisan(g, k, sisi, 0, 1.5)
         if n < KOTOR: continue
