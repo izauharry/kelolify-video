@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A38-program-poin",
   "potong": {
     "mulai": 0,
-    "selesai": 703.0
+    "selesai": 702.97
   },
   "langkah": [
     {
@@ -66,62 +66,62 @@
     {
       "nomor": 11,
       "judul": "Atur Kedaluwarsa Poin",
-      "mulai": 334.072
+      "mulai": 334.092
     },
     {
       "nomor": 12,
       "judul": "Atur Tier Poin",
-      "mulai": 361.462
+      "mulai": 361.482
     },
     {
       "nomor": 13,
       "judul": "Tambah Hadiah / Voucher",
-      "mulai": 396.162
+      "mulai": 396.512
     },
     {
       "nomor": 14,
       "judul": "Yang dilihat pelanggan",
-      "mulai": 427.922
+      "mulai": 428.272
     },
     {
       "nomor": 15,
       "judul": "Contoh Tukar Poin ke Saldo",
-      "mulai": 458.042
+      "mulai": 458.392
     },
     {
       "nomor": 16,
       "judul": "Proses Klaim Hadiah",
-      "mulai": 480.742
+      "mulai": 481.092
     },
     {
       "nomor": 17,
       "judul": "Lihat Poin Pelanggan",
-      "mulai": 525.202
+      "mulai": 525.552
     },
     {
       "nomor": 18,
       "judul": "Klik Atur untuk ubah poin",
-      "mulai": 554.182
+      "mulai": 554.532
     },
     {
       "nomor": 19,
       "judul": "Kalau tagihannya dibatalkan",
-      "mulai": 578.142
+      "mulai": 578.112
     },
     {
       "nomor": 20,
       "judul": "Ubah atau matikan Program",
-      "mulai": 618.362
+      "mulai": 618.332
     },
     {
       "nomor": 21,
       "judul": "Laporan Poin dan izin admin",
-      "mulai": 666.522
+      "mulai": 666.492
     },
     {
       "nomor": 22,
       "judul": "Mulai dari yang sederhana",
-      "mulai": 689.422
+      "mulai": 689.392
     }
   ],
   "kalimat": [
@@ -664,728 +664,728 @@
     },
     {
       "mulai": 291.501,
-      "selesai": 296.101,
+      "selesai": 296.121,
       "teks": "Poinnya sudah ada, sekarang tentukan nilainya. Klik tab Penukaran.",
       "sorot": "Penukaran",
-      "narasiDari": "[cheerfully] Poinnya sudah ada, sekarang tentukan nilainya. Klik tab Penukaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[cheerfully] Poinnya sudah ada, sekarang tentukan nilainya. Klik tab penukaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/073.mp3"
     },
     {
-      "mulai": 296.401,
-      "selesai": 300.241,
+      "mulai": 296.421,
+      "selesai": 300.261,
       "teks": "Di Tukar Poin ke Saldo, nyalakan Aktifkan penukaran saldo.",
       "sorot": "Aktifkan penukaran saldo",
       "narasiDari": "[friendly] Di Tukar Poin ke Saldo, nyalakan Aktifkan penukaran saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/074.mp3"
     },
     {
-      "mulai": 300.541,
-      "selesai": 303.511,
+      "mulai": 300.561,
+      "selesai": 303.531,
       "teks": "Isi 1 poin sama dengan Rp100.",
       "narasiDari": "[warmly] Isi satu poin sama dengan seratus rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/075.mp3"
     },
     {
-      "mulai": 303.811,
-      "selesai": 308.041,
+      "mulai": 303.831,
+      "selesai": 308.061,
       "teks": "Min. tukar diisi 100 poin, supaya tidak ditukar sedikit-sedikit.",
       "sorot": "Min. tukar",
       "narasiDari": "[friendly] Minimal tukar diisi seratus poin, supaya tidak ditukar sedikit-sedikit. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/076.mp3"
     },
     {
-      "mulai": 308.341,
-      "selesai": 313.481,
+      "mulai": 308.361,
+      "selesai": 313.501,
       "teks": "Jadi paling sedikit, pelanggan menukar 100 poin jadi saldo Rp10.000.",
       "narasiDari": "[cheerfully] Jadi paling sedikit, pelanggan menukar seratus poin jadi saldo sepuluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/077.mp3"
     },
     {
-      "mulai": 313.781,
-      "selesai": 315.901,
+      "mulai": 313.801,
+      "selesai": 315.921,
       "teks": "Hitung juga biayanya buat toko.",
       "narasiDari": "[friendly] Hitung juga biayanya buat toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/078.mp3"
     },
     {
-      "mulai": 316.201,
-      "selesai": 320.881,
+      "mulai": 316.221,
+      "selesai": 320.901,
       "teks": "Belanja Rp100.000 dapat 10 poin, nilainya Rp1.000.",
       "narasiDari": "[warmly] Belanja seratus ribu rupiah dapat sepuluh poin, nilainya seribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/079.mp3"
     },
     {
-      "mulai": 321.181,
-      "selesai": 324.892,
+      "mulai": 321.201,
+      "selesai": 324.912,
       "teks": "Artinya, Anda memberi kembali satu persen dari belanjanya.",
       "narasiDari": "[friendly] Artinya, Anda memberi kembali satu persen dari belanjanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/080.mp3"
     },
     {
-      "mulai": 325.192,
-      "selesai": 329.522,
+      "mulai": 325.212,
+      "selesai": 329.542,
       "teks": "Kalau dirasa kebesaran, turunkan poinnya atau nilai rupiahnya.",
       "narasiDari": "[cheerfully] Kalau dirasa kebesaran, turunkan poinnya atau nilai rupiahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/081.mp3"
     },
     {
-      "mulai": 329.822,
-      "selesai": 333.972,
+      "mulai": 329.842,
+      "selesai": 333.992,
       "teks": "Kalau 1 poin dibiarkan kosong, pelanggan belum bisa menukar ke saldo.",
       "narasiDari": "[friendly] Kalau satu poin dibiarkan kosong, pelanggan belum bisa menukar ke saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/082.mp3"
     },
     {
-      "mulai": 334.422,
-      "selesai": 336.872,
+      "mulai": 334.442,
+      "selesai": 336.892,
       "teks": "Di bawahnya ada Kedaluwarsa Poin.",
       "sorot": "Kedaluwarsa Poin",
       "narasiDari": "[warmly] Di bawahnya ada Kedaluwarsa Poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/083.mp3"
     },
     {
-      "mulai": 337.172,
-      "selesai": 340.922,
+      "mulai": 337.192,
+      "selesai": 340.942,
       "teks": "Kalau dinyalakan, poin hangus sekian hari sesudah diperoleh.",
       "narasiDari": "[friendly] Kalau dinyalakan, poin hangus sekian hari sesudah diperoleh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/084.mp3"
     },
     {
-      "mulai": 341.222,
-      "selesai": 346.852,
+      "mulai": 341.242,
+      "selesai": 346.872,
       "teks": "Misalnya Masa berlaku diisi 180 hari, atau sekitar enam bulan.",
       "sorot": "Masa berlaku",
       "narasiDari": "[cheerfully] Misalnya Masa berlaku diisi seratus delapan puluh hari, atau sekitar enam bulan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/085.mp3"
     },
     {
-      "mulai": 347.152,
-      "selesai": 350.692,
+      "mulai": 347.172,
+      "selesai": 350.712,
       "teks": "Setelan ini hanya berlaku untuk poin yang didapat sesudahnya.",
       "narasiDari": "[friendly] Setelan ini hanya berlaku untuk poin yang didapat sesudahnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/086.mp3"
     },
     {
-      "mulai": 350.992,
-      "selesai": 354.612,
+      "mulai": 351.012,
+      "selesai": 354.632,
       "teks": "Reward Lebaran tetap ikut tanggal Masa Penukarannya sendiri.",
       "sorot": "Masa Penukaran",
       "narasiDari": "[warmly] Reward Lebaran tetap ikut tanggal Masa Penukarannya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/087.mp3"
     },
     {
-      "mulai": 354.912,
-      "selesai": 358.532,
+      "mulai": 354.932,
+      "selesai": 358.552,
       "teks": "Sehari sebelum hangus, pelanggan dapat notifikasi di akunnya.",
       "narasiDari": "[friendly] Sehari sebelum hangus, pelanggan dapat notifikasi di akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/088.mp3"
     },
     {
-      "mulai": 358.832,
-      "selesai": 361.362,
+      "mulai": 358.852,
+      "selesai": 361.382,
       "teks": "Kalau sudah, klik Simpan Setelan.",
       "sorot": "Simpan Setelan",
       "narasiDari": "[cheerfully] Kalau sudah, klik Simpan Setelan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/089.mp3"
     },
     {
-      "mulai": 361.812,
-      "selesai": 366.192,
+      "mulai": 361.832,
+      "selesai": 366.542,
       "teks": "Berikutnya Tier Poin, yaitu tingkatan pelanggan dari total poinnya.",
       "sorot": "Tier Poin",
-      "narasiDari": "[friendly] Berikutnya tir Poin, yaitu tingkatan pelanggan dari total poinnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[friendly] Berikutnya, tier poin, yaitu tingkatan pelanggan dari total poinnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/090.mp3"
     },
     {
-      "mulai": 366.492,
-      "selesai": 370.372,
+      "mulai": 366.842,
+      "selesai": 370.722,
       "teks": "Bawaannya Bronze, Silver, Gold, dan Platinum.",
       "narasiDari": "[warmly] Bawaannya Bronze, Silver, Gold, dan Platinum. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/091.mp3"
     },
     {
-      "mulai": 370.672,
-      "selesai": 374.472,
+      "mulai": 371.022,
+      "selesai": 374.822,
       "teks": "Angka di sebelahnya adalah total poin untuk masuk ke tingkat itu.",
       "narasiDari": "[friendly] Angka di sebelahnya adalah total poin untuk masuk ke tingkat itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/092.mp3"
     },
     {
-      "mulai": 374.772,
-      "selesai": 377.802,
+      "mulai": 375.122,
+      "selesai": 378.152,
       "teks": "Yang dihitung semua poin yang pernah terkumpul.",
       "narasiDari": "[cheerfully] Yang dihitung semua poin yang pernah terkumpul. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/093.mp3"
     },
     {
-      "mulai": 378.102,
-      "selesai": 381.672,
+      "mulai": 378.452,
+      "selesai": 382.022,
       "teks": "Jadi setelah poinnya ditukar, tingkatnya tidak turun.",
       "narasiDari": "[friendly] Jadi setelah poinnya ditukar, tingkatnya tidak turun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/094.mp3"
     },
     {
-      "mulai": 381.972,
-      "selesai": 386.482,
+      "mulai": 382.322,
+      "selesai": 386.832,
       "teks": "Tier ini hanya label di akun pelanggan. Harga dan level diskonnya tetap.",
       "narasiDari": "[warmly] Tir ini hanya label di akun pelanggan. Harga dan level diskonnya tetap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/095.mp3"
     },
     {
-      "mulai": 386.782,
-      "selesai": 391.762,
+      "mulai": 387.132,
+      "selesai": 392.112,
       "teks": "Nama, warna, dan angkanya bisa Anda ganti, lalu klik Simpan Tier.",
       "sorot": "Simpan Tier",
       "narasiDari": "[friendly] Nama, warna, dan angkanya bisa Anda ganti, lalu klik Simpan tir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/096.mp3"
     },
     {
-      "mulai": 392.062,
-      "selesai": 396.062,
+      "mulai": 392.412,
+      "selesai": 396.412,
       "teks": "Kalau tidak perlu, hapus semua tier, lalu klik Simpan Tier.",
       "sorot": "Simpan Tier",
       "narasiDari": "[cheerfully] Kalau tidak perlu, hapus semua tir, lalu klik Simpan tir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/097.mp3"
     },
     {
-      "mulai": 396.512,
-      "selesai": 400.652,
+      "mulai": 396.862,
+      "selesai": 401.002,
       "teks": "Selain saldo, poin juga bisa ditukar hadiah. Klik tombol Hadiah.",
       "sorot": "Hadiah",
       "narasiDari": "[friendly] Selain saldo, poin juga bisa ditukar hadiah. Klik tombol Hadiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/098.mp3"
     },
     {
-      "mulai": 400.952,
-      "selesai": 404.952,
+      "mulai": 401.302,
+      "selesai": 405.302,
       "teks": "Contohnya Khimar Gratis, dengan Biaya poin 500.",
       "sorot": "Biaya poin",
       "narasiDari": "[warmly] Contohnya Khimar Gratis, dengan Biaya poin lima ratus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/099.mp3"
     },
     {
-      "mulai": 405.252,
-      "selesai": 409.202,
+      "mulai": 405.602,
+      "selesai": 409.552,
       "teks": "Hapus centang Stok tak terbatas, lalu isi stoknya 10.",
       "sorot": "Stok tak terbatas",
       "narasiDari": "[friendly] Hapus centang Stok tak terbatas, lalu isi stoknya sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/100.mp3"
     },
     {
-      "mulai": 409.502,
-      "selesai": 412.832,
+      "mulai": 409.852,
+      "selesai": 413.182,
       "teks": "Setiap ada yang menukar, stoknya berkurang sendiri.",
       "narasiDari": "[cheerfully] Setiap ada yang menukar, stoknya berkurang sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/101.mp3"
     },
     {
-      "mulai": 413.132,
-      "selesai": 417.022,
+      "mulai": 413.482,
+      "selesai": 417.372,
       "teks": "Tambahkan gambarnya supaya menarik, lalu klik Simpan Hadiah.",
       "sorot": "Simpan Hadiah",
       "narasiDari": "[friendly] Tambahkan gambarnya supaya menarik, lalu klik Simpan Hadiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/102.mp3"
     },
     {
-      "mulai": 417.322,
-      "selesai": 420.122,
+      "mulai": 417.672,
+      "selesai": 420.472,
       "teks": "Hadiahnya juga bisa berupa voucher belanja.",
       "narasiDari": "[warmly] Hadiahnya juga bisa berupa voucher belanja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/103.mp3"
     },
     {
-      "mulai": 420.422,
-      "selesai": 423.302,
+      "mulai": 420.772,
+      "selesai": 423.652,
       "teks": "Tapi kode vouchernya tidak dibuat otomatis.",
       "narasiDari": "[friendly] Tapi kode vouchernya tidak dibuat otomatis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/104.mp3"
     },
     {
-      "mulai": 423.602,
-      "selesai": 427.822,
+      "mulai": 423.952,
+      "selesai": 428.172,
       "teks": "Buat dulu di menu Promo & Diskon, lalu kirim kodenya ke pelanggan.",
       "sorot": "Promo & Diskon",
       "narasiDari": "[cheerfully] Buat dulu di menu Promo dan Diskon, lalu kirim kodenya ke pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/105.mp3"
     },
     {
-      "mulai": 428.272,
-      "selesai": 430.652,
+      "mulai": 428.622,
+      "selesai": 431.002,
       "teks": "Sekarang kita lihat dari akun Salma.",
       "narasiDari": "[friendly] Sekarang kita lihat dari akun Salma. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/106.mp3"
     },
     {
-      "mulai": 430.952,
-      "selesai": 435.072,
+      "mulai": 431.302,
+      "selesai": 435.422,
       "teks": "Di beranda, nama program yang sedang berjalan langsung kelihatan.",
       "narasiDari": "[warmly] Di beranda, nama program yang sedang berjalan langsung kelihatan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/107.mp3"
     },
     {
-      "mulai": 435.372,
-      "selesai": 438.772,
+      "mulai": 435.722,
+      "selesai": 439.122,
       "teks": "Klik kartunya, dan Salma masuk ke Poin Saya.",
       "sorot": "Poin Saya",
       "narasiDari": "[friendly] Klik kartunya, dan Salma masuk ke Poin Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/108.mp3"
     },
     {
-      "mulai": 439.072,
-      "selesai": 444.072,
+      "mulai": 439.422,
+      "selesai": 444.422,
       "teks": "Tagihannya belum lunas, jadi 120 poinnya masih di Potensi Poin.",
       "sorot": "Potensi Poin",
       "narasiDari": "[cheerfully] Tagihannya belum lunas, jadi seratus dua puluh poinnya masih di Potensi Poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/109.mp3"
     },
     {
-      "mulai": 444.372,
-      "selesai": 448.852,
+      "mulai": 444.722,
+      "selesai": 449.202,
       "teks": "Di tagihannya juga tertulis, lunasi dan dapat 120 poin.",
       "narasiDari": "[friendly] Di tagihannya juga tertulis, lunasi dan dapat seratus dua puluh poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/110.mp3"
     },
     {
-      "mulai": 449.152,
-      "selesai": 454.132,
+      "mulai": 449.502,
+      "selesai": 454.482,
       "teks": "Setelah lunas, poinnya masuk dan Salma dapat notifikasi Poin Bertambah.",
       "sorot": "Poin Bertambah",
       "narasiDari": "[warmly] Setelah lunas, poinnya masuk dan Salma dapat notifikasi Poin Bertambah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/111.mp3"
     },
     {
-      "mulai": 454.432,
-      "selesai": 457.942,
+      "mulai": 454.782,
+      "selesai": 458.292,
       "teks": "Semua poin masuk dan keluar tercatat di Riwayat Poin.",
       "sorot": "Riwayat Poin",
       "narasiDari": "[friendly] Semua poin masuk dan keluar tercatat di Riwayat Poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/112.mp3"
     },
     {
-      "mulai": 458.392,
-      "selesai": 461.352,
+      "mulai": 458.742,
+      "selesai": 461.702,
       "teks": "Salma mau menukar 100 poinnya jadi saldo.",
       "narasiDari": "[cheerfully] Salma mau menukar seratus poinnya jadi saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/113.mp3"
     },
     {
-      "mulai": 461.652,
-      "selesai": 466.062,
+      "mulai": 462.002,
+      "selesai": 466.412,
       "teks": "Salma mengisi 100, dan langsung kelihatan jadi Rp10.000.",
       "narasiDari": "[friendly] Salma mengisi seratus, dan langsung kelihatan jadi sepuluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/114.mp3"
     },
     {
-      "mulai": 466.362,
-      "selesai": 469.782,
+      "mulai": 466.712,
+      "selesai": 470.132,
       "teks": "Setelah klik Tukar, saldonya masuk saat itu juga.",
       "sorot": "Tukar",
       "narasiDari": "[warmly] Setelah klik Tukar, saldonya masuk saat itu juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/115.mp3"
     },
     {
-      "mulai": 470.082,
-      "selesai": 472.412,
+      "mulai": 470.432,
+      "selesai": 472.762,
       "teks": "Anda tidak perlu menyetujui apa-apa.",
       "narasiDari": "[friendly] Anda tidak perlu menyetujui apa-apa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/116.mp3"
     },
     {
-      "mulai": 472.712,
-      "selesai": 477.652,
+      "mulai": 473.062,
+      "selesai": 478.002,
       "teks": "Poin Salma tinggal 20, dan saldonya bisa dipakai bayar tagihan berikutnya.",
       "narasiDari": "[cheerfully] Poin Salma tinggal dua puluh, dan saldonya bisa dipakai bayar tagihan berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/117.mp3"
     },
     {
-      "mulai": 477.952,
-      "selesai": 480.642,
+      "mulai": 478.302,
+      "selesai": 480.992,
       "teks": "Penukaran ke saldo tidak bisa dibatalkan.",
       "narasiDari": "[friendly] Penukaran ke saldo tidak bisa dibatalkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/118.mp3"
     },
     {
-      "mulai": 481.092,
-      "selesai": 484.302,
+      "mulai": 481.442,
+      "selesai": 484.652,
       "teks": "Kalau yang ditukar hadiah, Anda yang memprosesnya.",
       "narasiDari": "[warmly] Kalau yang ditukar hadiah, Anda yang memprosesnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/119.mp3"
     },
     {
-      "mulai": 484.602,
-      "selesai": 490.672,
+      "mulai": 484.952,
+      "selesai": 491.022,
       "teks": "Misalnya Wulan punya 680 poin, dan 80 di antaranya masih terkunci.",
       "narasiDari": "[friendly] Misalnya Wulan punya enam ratus delapan puluh poin, dan delapan puluh di antaranya masih terkunci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/120.mp3"
     },
     {
-      "mulai": 490.972,
-      "selesai": 494.162,
+      "mulai": 491.322,
+      "selesai": 494.512,
       "teks": "Wulan menukar 500 poin untuk Khimar Gratis.",
       "narasiDari": "[cheerfully] Wulan menukar lima ratus poin untuk Khimar Gratis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/121.mp3"
     },
     {
-      "mulai": 494.462,
-      "selesai": 498.112,
+      "mulai": 494.812,
+      "selesai": 498.462,
       "teks": "Anda dapat notifikasi, lalu buka tab Klaim Hadiah.",
       "sorot": "Klaim Hadiah",
       "narasiDari": "[friendly] Anda dapat notifikasi, lalu buka tab Klaim Hadiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/122.mp3"
     },
     {
-      "mulai": 498.412,
-      "selesai": 502.792,
+      "mulai": 498.762,
+      "selesai": 503.142,
       "teks": "Di sini ada nama hadiahnya, poinnya, dan siapa yang minta.",
       "narasiDari": "[warmly] Di sini ada nama hadiahnya, poinnya, dan siapa yang minta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/123.mp3"
     },
     {
-      "mulai": 503.092,
-      "selesai": 506.832,
+      "mulai": 503.442,
+      "selesai": 507.182,
       "teks": "Siapkan khimarnya, misalnya dikirim bareng pesanan berikutnya.",
       "narasiDari": "[friendly] Siapkan khimarnya, misalnya dikirim bareng pesanan berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/124.mp3"
     },
     {
-      "mulai": 507.132,
-      "selesai": 511.232,
+      "mulai": 507.482,
+      "selesai": 511.582,
       "teks": "Kalau sudah diberikan, klik Penuhi. Wulan langsung dapat kabar.",
       "sorot": "Penuhi",
       "narasiDari": "[cheerfully] Kalau sudah diberikan, klik Penuhi. Wulan langsung dapat kabar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/125.mp3"
     },
     {
-      "mulai": 511.532,
-      "selesai": 516.612,
+      "mulai": 511.882,
+      "selesai": 516.962,
       "teks": "Penuhi tidak bisa dibatalkan, jadi klik setelah hadiahnya benar-benar siap.",
       "sorot": "Penuhi",
       "narasiDari": "[friendly] Penuhi tidak bisa dibatalkan, jadi klik setelah hadiahnya benar-benar siap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/126.mp3"
     },
     {
-      "mulai": 516.912,
-      "selesai": 520.852,
+      "mulai": 517.262,
+      "selesai": 521.202,
       "teks": "Kalau hadiahnya tidak ada, klik Tolak dan tulis alasannya.",
       "sorot": "Tolak",
       "narasiDari": "[warmly] Kalau hadiahnya tidak ada, klik Tolak dan tulis alasannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/127.mp3"
     },
     {
-      "mulai": 521.152,
-      "selesai": 525.102,
+      "mulai": 521.502,
+      "selesai": 525.452,
       "teks": "Poinnya kembali ke pelanggan, dan stok hadiahnya ikut kembali.",
       "narasiDari": "[friendly] Poinnya kembali ke pelanggan, dan stok hadiahnya ikut kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/128.mp3"
     },
     {
-      "mulai": 525.552,
-      "selesai": 529.162,
+      "mulai": 525.902,
+      "selesai": 529.512,
       "teks": "Untuk melihat poin semua orang, klik tab Poin Pelanggan.",
       "sorot": "Poin Pelanggan",
       "narasiDari": "[cheerfully] Untuk melihat poin semua orang, klik tab Poin Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/129.mp3"
     },
     {
-      "mulai": 529.462,
-      "selesai": 533.142,
+      "mulai": 529.812,
+      "selesai": 533.492,
       "teks": "Pilih Poin terbanyak untuk tahu siapa yang poinnya paling besar.",
       "sorot": "Poin terbanyak",
       "narasiDari": "[friendly] Pilih Poin terbanyak untuk tahu siapa yang poinnya paling besar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/130.mp3"
     },
     {
-      "mulai": 533.442,
-      "selesai": 539.112,
+      "mulai": 533.792,
+      "selesai": 539.462,
       "teks": "Di kartu Wulan sekarang ada 180 poin, dari total 680.",
       "narasiDari": "[warmly] Di kartu Wulan sekarang ada seratus delapan puluh poin, dari total enam ratus delapan puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/131.mp3"
     },
     {
-      "mulai": 539.412,
-      "selesai": 543.212,
+      "mulai": 539.762,
+      "selesai": 543.562,
       "teks": "Tulisan Terkunci 80 poin itu dari Reward Lebaran tadi.",
       "sorot": "Terkunci",
       "narasiDari": "[friendly] Tulisan Terkunci delapan puluh poin itu dari Reward Lebaran tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/132.mp3"
     },
     {
-      "mulai": 543.512,
-      "selesai": 545.612,
+      "mulai": 543.862,
+      "selesai": 545.962,
       "teks": "Lalu klik Potensi terbanyak.",
       "sorot": "Potensi terbanyak",
       "narasiDari": "[cheerfully] Lalu klik Potensi terbanyak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/133.mp3"
     },
     {
-      "mulai": 545.912,
-      "selesai": 549.292,
+      "mulai": 546.262,
+      "selesai": 549.642,
       "teks": "Ini poin yang akan masuk kalau tagihan mereka dilunasi.",
       "narasiDari": "[friendly] Ini poin yang akan masuk kalau tagihan mereka dilunasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/134.mp3"
     },
     {
-      "mulai": 549.592,
-      "selesai": 554.082,
+      "mulai": 549.942,
+      "selesai": 554.432,
       "teks": "Jadi Anda bisa mengingatkan, tinggal lunasi dan poinnya masuk.",
       "narasiDari": "[warmly] Jadi Anda bisa mengingatkan, tinggal lunasi dan poinnya masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/135.mp3"
     },
     {
-      "mulai": 554.532,
-      "selesai": 558.222,
+      "mulai": 554.882,
+      "selesai": 558.572,
       "teks": "Poin juga bisa diubah manual, misalnya untuk bonus.",
       "narasiDari": "[friendly] Poin juga bisa diubah manual, misalnya untuk bonus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/136.mp3"
     },
     {
-      "mulai": 558.522,
-      "selesai": 561.082,
+      "mulai": 558.872,
+      "selesai": 561.432,
       "teks": "Cari namanya, lalu klik Atur.",
       "sorot": "Atur",
       "narasiDari": "[cheerfully] Cari namanya, lalu klik Atur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/137.mp3"
     },
     {
-      "mulai": 561.382,
-      "selesai": 565.902,
+      "mulai": 561.732,
+      "selesai": 566.252,
       "teks": "Pilih Tambah poin, lalu isi jumlahnya, misalnya 50.",
       "sorot": "Tambah poin",
       "narasiDari": "[friendly] Pilih Tambah poin, lalu isi jumlahnya, misalnya lima puluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/138.mp3"
     },
     {
-      "mulai": 566.202,
-      "selesai": 569.762,
+      "mulai": 566.552,
+      "selesai": 570.112,
       "teks": "Catatan wajib diisi, misalnya bonus ulang tahun.",
       "sorot": "Catatan",
       "narasiDari": "[warmly] Catatan wajib diisi, misalnya bonus ulang tahun. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/139.mp3"
     },
     {
-      "mulai": 570.062,
-      "selesai": 573.882,
+      "mulai": 570.412,
+      "selesai": 574.232,
       "teks": "Kalau salah memberi, pilih Kurangi poin dengan cara yang sama.",
       "sorot": "Kurangi poin",
       "narasiDari": "[friendly] Kalau salah memberi, pilih Kurangi poin dengan cara yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/140.mp3"
     },
     {
-      "mulai": 574.182,
-      "selesai": 578.042,
+      "mulai": 574.532,
+      "selesai": 578.012,
       "teks": "Poin yang ditambah manual tidak ikut Kedaluwarsa Poin.",
       "sorot": "Kedaluwarsa Poin",
-      "narasiDari": "[cheerfully] Poin yang ditambah manual tidak ikut Kedaluwarsa Poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[cheerfully] Poin yang ditambah manual tidak ikut kedaluwarsa poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/141.mp3"
     },
     {
-      "mulai": 578.492,
-      "selesai": 581.752,
+      "mulai": 578.462,
+      "selesai": 581.722,
       "teks": "Bagaimana kalau tagihan yang sudah lunas dibatalkan?",
       "narasiDari": "[friendly] Bagaimana kalau tagihan yang sudah lunas dibatalkan? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/142.mp3"
     },
     {
-      "mulai": 582.052,
-      "selesai": 585.172,
+      "mulai": 582.022,
+      "selesai": 585.142,
       "teks": "Poin dari tagihan itu otomatis ditarik lagi.",
       "narasiDari": "[warmly] Poin dari tagihan itu otomatis ditarik lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/143.mp3"
     },
     {
-      "mulai": 585.472,
-      "selesai": 591.032,
+      "mulai": 585.442,
+      "selesai": 591.002,
       "teks": "Misalnya tagihan Salma tadi batal, jadi 120 poinnya harus kembali.",
       "narasiDari": "[friendly] Misalnya tagihan Salma tadi batal, jadi seratus dua puluh poinnya harus kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/144.mp3"
     },
     {
-      "mulai": 591.332,
-      "selesai": 596.112,
+      "mulai": 591.302,
+      "selesai": 596.082,
       "teks": "Poinnya tinggal 20, karena yang 100 sudah jadi saldo Rp10.000.",
       "narasiDari": "[cheerfully] Poinnya tinggal dua puluh, karena yang seratus sudah jadi saldo sepuluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/145.mp3"
     },
     {
-      "mulai": 596.412,
-      "selesai": 600.892,
+      "mulai": 596.382,
+      "selesai": 600.862,
       "teks": "Jadi yang ditarik 20 poin, ditambah saldo Rp10.000.",
       "narasiDari": "[friendly] Jadi yang ditarik dua puluh poin, ditambah saldo sepuluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/146.mp3"
     },
     {
-      "mulai": 601.192,
-      "selesai": 605.632,
+      "mulai": 601.162,
+      "selesai": 605.602,
       "teks": "Catatannya ada di tab Klaim Hadiah, bagian Penarikan Poin Tak Tertutup.",
       "sorot": "Penarikan Poin Tak Tertutup",
       "narasiDari": "[warmly] Catatannya ada di tab Klaim Hadiah, bagian Penarikan Poin Tak Tertutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/147.mp3"
     },
     {
-      "mulai": 605.932,
-      "selesai": 609.542,
+      "mulai": 605.902,
+      "selesai": 609.512,
       "teks": "Label Tertutup artinya semuanya sudah kembali.",
       "sorot": "Tertutup",
       "narasiDari": "[friendly] Label Tertutup artinya semuanya sudah kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/148.mp3"
     },
     {
-      "mulai": 609.842,
-      "selesai": 615.012,
+      "mulai": 609.812,
+      "selesai": 614.982,
       "teks": "Perlu koreksi artinya masih ada sisa, misalnya sudah jadi hadiah.",
       "sorot": "Perlu koreksi",
       "narasiDari": "[cheerfully] Perlu koreksi artinya masih ada sisa, misalnya sudah jadi hadiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/149.mp3"
     },
     {
-      "mulai": 615.312,
-      "selesai": 618.262,
+      "mulai": 615.282,
+      "selesai": 618.232,
       "teks": "Untuk yang ini, bicarakan dulu dengan pelanggannya.",
       "narasiDari": "[friendly] Untuk yang ini, bicarakan dulu dengan pelanggannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/150.mp3"
     },
     {
-      "mulai": 618.712,
-      "selesai": 621.872,
+      "mulai": 618.682,
+      "selesai": 621.842,
       "teks": "Mau mengubah program? Klik tombol pensil di kartunya.",
       "narasiDari": "[warmly] Mau mengubah program? Klik tombol pensil di kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/151.mp3"
     },
     {
-      "mulai": 622.172,
-      "selesai": 625.032,
+      "mulai": 622.142,
+      "selesai": 625.002,
       "teks": "Nama dan tanggalnya bisa diubah kapan saja.",
       "narasiDari": "[friendly] Nama dan tanggalnya bisa diubah kapan saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/152.mp3"
     },
     {
-      "mulai": 625.332,
-      "selesai": 629.592,
+      "mulai": 625.302,
+      "selesai": 629.562,
       "teks": "Tapi kalau programnya sudah memberi poin, aturan poinnya terkunci.",
       "narasiDari": "[cheerfully] Tapi kalau programnya sudah memberi poin, aturan poinnya terkunci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/153.mp3"
     },
     {
-      "mulai": 629.892,
-      "selesai": 633.402,
+      "mulai": 629.862,
+      "selesai": 633.372,
       "teks": "Misalnya 10 poin mau dinaikkan jadi 15.",
       "narasiDari": "[friendly] Misalnya sepuluh poin mau dinaikkan jadi lima belas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/154.mp3"
     },
     {
-      "mulai": 633.702,
-      "selesai": 637.612,
+      "mulai": 633.672,
+      "selesai": 637.582,
       "teks": "Nyalakan dulu Terapkan juga ke tagihan yang sudah lunas.",
       "sorot": "Terapkan juga ke tagihan yang sudah lunas",
       "narasiDari": "[warmly] Nyalakan dulu Terapkan juga ke tagihan yang sudah lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/155.mp3"
     },
     {
-      "mulai": 637.912,
-      "selesai": 642.672,
+      "mulai": 637.882,
+      "selesai": 642.642,
       "teks": "Artinya tagihan yang sudah lunas selama periode itu ikut dihitung ulang.",
       "narasiDari": "[friendly] Artinya tagihan yang sudah lunas selama periode itu ikut dihitung ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/156.mp3"
     },
     {
-      "mulai": 642.972,
-      "selesai": 646.622,
+      "mulai": 642.942,
+      "selesai": 646.592,
       "teks": "Poin yang akan ditambahkan ditampilkan dulu sebelum disimpan.",
       "narasiDari": "[cheerfully] Poin yang akan ditambahkan ditampilkan dulu sebelum disimpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/157.mp3"
     },
     {
-      "mulai": 646.922,
-      "selesai": 650.062,
+      "mulai": 646.892,
+      "selesai": 650.032,
       "teks": "Poinnya hanya bisa bertambah, tidak bisa dikurangi.",
       "narasiDari": "[friendly] Poinnya hanya bisa bertambah, tidak bisa dikurangi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/158.mp3"
     },
     {
-      "mulai": 650.362,
-      "selesai": 654.602,
+      "mulai": 650.332,
+      "selesai": 654.572,
       "teks": "Kalau mau menurunkan, matikan program ini, lalu buat yang baru.",
       "narasiDari": "[warmly] Kalau mau menurunkan, matikan program ini, lalu buat yang baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/159.mp3"
     },
     {
-      "mulai": 654.902,
-      "selesai": 658.982,
+      "mulai": 654.872,
+      "selesai": 658.952,
       "teks": "Matikannya lewat tombol daya di kartu. Statusnya jadi Nonaktif.",
       "sorot": "Nonaktif",
       "narasiDari": "[friendly] Matikannya lewat tombol daya di kartu. Statusnya jadi Nonaktif. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/160.mp3"
     },
     {
-      "mulai": 659.282,
-      "selesai": 662.482,
+      "mulai": 659.252,
+      "selesai": 662.452,
       "teks": "Poin yang sudah dimiliki pelanggan tetap bisa ditukar.",
       "narasiDari": "[cheerfully] Poin yang sudah dimiliki pelanggan tetap bisa ditukar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/161.mp3"
     },
     {
-      "mulai": 662.782,
-      "selesai": 666.422,
+      "mulai": 662.752,
+      "selesai": 666.392,
       "teks": "Tombol hapus hanya untuk program yang belum pernah memberi poin.",
       "narasiDari": "[friendly] Tombol hapus hanya untuk program yang belum pernah memberi poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/162.mp3"
     },
     {
-      "mulai": 666.872,
-      "selesai": 670.852,
+      "mulai": 666.842,
+      "selesai": 670.822,
       "teks": "Tiap akhir bulan, buka Laporan, lalu Laporan Poin.",
       "sorot": "Laporan Poin",
       "narasiDari": "[warmly] Tiap akhir bulan, buka Laporan, lalu Laporan Poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/163.mp3"
     },
     {
-      "mulai": 671.152,
-      "selesai": 675.722,
+      "mulai": 671.122,
+      "selesai": 675.692,
       "teks": "Poin Masuk itu yang diberikan, Poin Keluar yang ditukar atau ditarik.",
       "sorot": "Poin Masuk",
       "narasiDari": "[friendly] Poin Masuk itu yang diberikan, Poin Keluar yang ditukar atau ditarik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/164.mp3"
     },
     {
-      "mulai": 676.022,
-      "selesai": 680.842,
+      "mulai": 675.992,
+      "selesai": 680.812,
       "teks": "Kalau poin masuk terus tapi jarang ditukar, ingatkan pelanggan lewat Broadcast.",
       "sorot": "Broadcast",
       "narasiDari": "[cheerfully] Kalau poin masuk terus tapi jarang ditukar, ingatkan pelanggan lewat Broadcast. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/165.mp3"
     },
     {
-      "mulai": 681.142,
-      "selesai": 684.812,
+      "mulai": 681.112,
+      "selesai": 684.782,
       "teks": "Terakhir, tidak semua admin perlu bisa mengubah poin.",
       "narasiDari": "[friendly] Terakhir, tidak semua admin perlu bisa mengubah poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/166.mp3"
     },
     {
-      "mulai": 685.112,
-      "selesai": 689.322,
+      "mulai": 685.082,
+      "selesai": 689.292,
       "teks": "Atur di Manajemen Admin, izin Kelola poin & program poin.",
       "sorot": "Kelola poin & program poin",
       "narasiDari": "[warmly] Atur di Manajemen Admin, izin Kelola poin dan program poin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/167.mp3"
     },
     {
-      "mulai": 689.772,
-      "selesai": 693.472,
+      "mulai": 689.742,
+      "selesai": 693.442,
       "teks": "Kalau baru mulai, cukup satu program dulu untuk semua produk.",
       "narasiDari": "[friendly] Kalau baru mulai, cukup satu program dulu untuk semua produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/168.mp3"
     },
     {
-      "mulai": 693.772,
-      "selesai": 698.132,
+      "mulai": 693.742,
+      "selesai": 698.102,
       "teks": "Setelah terbiasa, baru tambah program musiman seperti Reward Lebaran.",
       "narasiDari": "[cheerfully] Setelah terbiasa, baru tambah program musiman seperti Reward Lebaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A38-program-poin/169.mp3"
     },
     {
-      "mulai": 698.432,
-      "selesai": 702.202,
+      "mulai": 698.402,
+      "selesai": 702.172,
       "teks": "Coba buat Program Poin pertama Anda hari ini. Selamat bekerja!",
       "sorot": "Program Poin",
       "narasiDari": "[friendly] Coba buat Program Poin pertama Anda hari ini. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
