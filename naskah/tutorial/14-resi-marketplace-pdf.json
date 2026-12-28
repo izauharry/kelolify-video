@@ -9,251 +9,327 @@
   "rekaman": "rekaman/14-resi-marketplace-pdf",
   "potong": {
     "mulai": 0,
-    "selesai": 155.19
+    "selesai": 154.95
   },
   "langkah": [
     {
       "nomor": 1,
       "judul": "Unduh dulu resinya",
-      "mulai": 0.6
+      "mulai": 0.4
     },
     {
       "nomor": 2,
       "judul": "Centang barang di Keep",
-      "mulai": 25.36
+      "mulai": 24.08
     },
     {
       "nomor": 3,
       "judul": "Pilih Resi sendiri",
-      "mulai": 40.34
+      "mulai": 39.31
     },
     {
       "nomor": 4,
       "judul": "Pilih Ongkir resinya",
-      "mulai": 67.1
+      "mulai": 67.59
     },
     {
       "nomor": 5,
       "judul": "Bagi barang di Isi Paket",
-      "mulai": 81.81
+      "mulai": 81.44
     },
     {
       "nomor": 6,
       "judul": "Cek sebelum dikirim",
-      "mulai": 106.99
+      "mulai": 106.01
     },
     {
       "nomor": 7,
       "judul": "Bayar Semua di Tagihan",
-      "mulai": 121.42
+      "mulai": 120.74
     }
   ],
   "kalimat": [
     {
-      "mulai": 0.6,
-      "selesai": 4.74,
-      "teks": "Halo! Jualan di Shopee, dan hari ini ada tiga pesanan masuk?"
+      "mulai": 0.4,
+      "selesai": 4.91,
+      "teks": "Halo! Jualan di Shopee, dan hari ini ada tiga pesanan masuk?",
+      "narasiDari": "[cheerfully] Halo! Jualan di Syopi, dan hari ini ada tiga pesanan masuk? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/01.mp3"
     },
     {
-      "mulai": 5.04,
-      "selesai": 8.76,
-      "teks": "Alamat pembelinya nggak perlu kamu ketik lagi di toko."
+      "mulai": 5.26,
+      "selesai": 8.35,
+      "teks": "Alamat pembelinya nggak perlu kamu ketik lagi di toko.",
+      "narasiDari": "[friendly] Alamat pembelinya nggak perlu kamu ketik lagi di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/02.mp3"
     },
     {
-      "mulai": 9.06,
-      "selesai": 11.82,
-      "teks": "Cukup kirim PDF resinya. Yuk, kita coba."
+      "mulai": 8.7,
+      "selesai": 11.64,
+      "teks": "Cukup kirim PDF resinya. Yuk, kita coba.",
+      "narasiDari": "[warmly] Cukup kirim pe de ef resinya. Yuk, kita coba. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/03.mp3"
     },
     {
-      "mulai": 12.12,
-      "selesai": 17.02,
-      "teks": "Unduh dulu resinya dari Seller Center. Satu PDF boleh berisi tiga resi."
+      "mulai": 11.99,
+      "selesai": 16.77,
+      "teks": "Unduh dulu resinya dari Seller Center. Satu PDF boleh berisi tiga resi.",
+      "narasiDari": "[friendly] Unduh dulu resinya dari Seller Center. Satu pe de ef boleh berisi tiga resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/04.mp3"
     },
     {
-      "mulai": 17.32,
-      "selesai": 22.14,
-      "teks": "Cek juga alamat pickup-nya, harus alamat toko yang mengirim barangnya."
+      "mulai": 17.12,
+      "selesai": 21.21,
+      "teks": "Cek juga alamat pickup-nya, harus alamat toko yang mengirim barangnya.",
+      "narasiDari": "[friendly] Cek juga alamat pickup-nya, harus alamat toko yang mengirim barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/05.mp3"
     },
     {
-      "mulai": 22.44,
-      "selesai": 24.86,
-      "teks": "Resi dari TikTok Shop caranya sama."
+      "mulai": 21.56,
+      "selesai": 23.93,
+      "teks": "Resi dari TikTok Shop caranya sama.",
+      "narasiDari": "[friendly] Resi dari TikTok Shop caranya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/06.mp3"
     },
     {
-      "mulai": 25.36,
-      "selesai": 29.08,
-      "teks": "Barangnya sudah kamu order, jadi sekarang ada di Keep."
+      "mulai": 24.43,
+      "selesai": 28.0,
+      "teks": "Barangnya sudah kamu order, jadi sekarang ada di Keep.",
+      "narasiDari": "[warmly] Barangnya sudah kamu order, jadi sekarang ada di kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/07.mp3"
     },
     {
-      "mulai": 29.38,
-      "selesai": 33.59,
-      "teks": "Di contoh ini ada dua gamis dan satu tunik. Centang semuanya."
+      "mulai": 28.35,
+      "selesai": 32.61,
+      "teks": "Di contoh ini ada dua gamis dan satu tunik. Centang semuanya.",
+      "narasiDari": "[friendly] Di contoh ini ada dua gamis dan satu tunik. Centang semuanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/08.mp3"
     },
     {
-      "mulai": 33.89,
-      "selesai": 36.51,
+      "mulai": 32.96,
+      "selesai": 35.96,
       "teks": "Lalu klik Buat Tagihan + Kirim Barang.",
-      "sorot": "Buat Tagihan + Kirim Barang"
+      "sorot": "Buat Tagihan + Kirim Barang",
+      "narasiDari": "[friendly] Lalu klik Buat Tagihan plus Kirim Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/09.mp3"
     },
     {
-      "mulai": 36.81,
-      "selesai": 39.84,
+      "mulai": 36.31,
+      "selesai": 39.16,
       "teks": "Cek jumlahnya. Kalau sudah pas, klik Lanjut.",
-      "sorot": "Lanjut"
+      "sorot": "Lanjut",
+      "narasiDari": "[friendly] Cek jumlahnya. Kalau sudah pas, klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/10.mp3"
     },
     {
-      "mulai": 40.34,
-      "selesai": 45.1,
+      "mulai": 39.66,
+      "selesai": 44.27,
       "teks": "Di sini kamu ditanya, barangnya dikirim pakai apa. Klik Resi sendiri.",
-      "sorot": "Resi sendiri"
+      "sorot": "Resi sendiri",
+      "narasiDari": "[warmly] Di sini kamu ditanya, barangnya dikirim pakai apa. Klik Resi sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/11.mp3"
     },
     {
-      "mulai": 45.4,
-      "selesai": 48.99,
+      "mulai": 44.62,
+      "selesai": 47.86,
       "teks": "Kalau cuma punya nomornya, isi di Tempel nomor resi.",
-      "sorot": "Tempel nomor resi"
+      "sorot": "Tempel nomor resi",
+      "narasiDari": "[friendly] Kalau cuma punya nomornya, isi di Tempel nomor resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/12.mp3"
     },
     {
-      "mulai": 49.29,
-      "selesai": 53.84,
+      "mulai": 48.21,
+      "selesai": 53.72,
       "teks": "Kita punya PDF-nya, jadi klik Unggah PDF resi, lalu pilih filenya.",
-      "sorot": "Unggah PDF resi"
+      "sorot": "Unggah PDF resi",
+      "narasiDari": "[friendly] Kita punya pe de ef-nya, jadi klik Unggah pe de ef resi, lalu pilih filenya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/13.mp3"
     },
     {
-      "mulai": 54.14,
-      "selesai": 57.18,
-      "teks": "Lihat, satu PDF tadi terbaca jadi tiga resi."
+      "mulai": 54.07,
+      "selesai": 58.12,
+      "teks": "Lihat, satu PDF tadi terbaca jadi tiga resi.",
+      "narasiDari": "[cheerfully] Lihat, satu pe de ef tadi terbaca jadi tiga resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/14.mp3"
     },
     {
-      "mulai": 57.48,
-      "selesai": 62.17,
-      "teks": "Alamat pembeli dan nama tokomu sudah ada di resi. Nggak perlu diisi."
+      "mulai": 58.47,
+      "selesai": 62.87,
+      "teks": "Alamat pembeli dan nama tokomu sudah ada di resi. Nggak perlu diisi.",
+      "narasiDari": "[warmly] Alamat pembeli dan nama tokomu sudah ada di resi. Nggak perlu diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/15.mp3"
     },
     {
-      "mulai": 62.47,
-      "selesai": 66.6,
-      "teks": "PDF-nya pakai kata sandi? Buka dulu kuncinya, baru diunggah."
+      "mulai": 63.22,
+      "selesai": 67.44,
+      "teks": "PDF-nya pakai kata sandi? Buka dulu kuncinya, baru diunggah.",
+      "narasiDari": "[friendly] Pe de ef-nya pakai kata sandi? Buka dulu kuncinya, baru diunggah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/16.mp3"
     },
     {
-      "mulai": 67.1,
-      "selesai": 69.66,
+      "mulai": 67.94,
+      "selesai": 70.26,
       "teks": "Sekarang lihat bagian Ongkir resinya.",
-      "sorot": "Ongkir resinya"
+      "sorot": "Ongkir resinya",
+      "narasiDari": "[friendly] Sekarang lihat bagian Ongkir resinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/17.mp3"
     },
     {
-      "mulai": 69.96,
-      "selesai": 73.89,
+      "mulai": 70.61,
+      "selesai": 74.02,
       "teks": "Kalau ongkirnya sudah diurus Shopee, pilih Sudah dibayar.",
-      "sorot": "Sudah dibayar"
+      "sorot": "Sudah dibayar",
+      "narasiDari": "[friendly] Kalau ongkirnya sudah diurus Syopi, pilih Sudah dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/18.mp3"
     },
     {
-      "mulai": 74.19,
-      "selesai": 79.15,
+      "mulai": 74.37,
+      "selesai": 79.21,
       "teks": "Kalau pilih Belum dibayar, admin isi ongkirnya, lalu ditagihkan ke kamu.",
-      "sorot": "Belum dibayar"
+      "sorot": "Belum dibayar",
+      "narasiDari": "[warmly] Kalau pilih Belum dibayar, admin isi ongkirnya, lalu ditagihkan ke kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/19.mp3"
     },
     {
-      "mulai": 79.45,
-      "selesai": 81.31,
+      "mulai": 79.56,
+      "selesai": 81.29,
       "teks": "Sudah dipilih? Klik Lanjut.",
-      "sorot": "Lanjut"
+      "sorot": "Lanjut",
+      "narasiDari": "[friendly] Sudah dipilih? Klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/20.mp3"
     },
     {
-      "mulai": 81.81,
-      "selesai": 85.47,
-      "teks": "Tiga resi berarti tiga paket. Kita isi satu per satu."
+      "mulai": 81.79,
+      "selesai": 85.54,
+      "teks": "Tiga resi berarti tiga paket. Kita isi satu per satu.",
+      "narasiDari": "[friendly] Tiga resi berarti tiga paket. Kita isi satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/21.mp3"
     },
     {
-      "mulai": 85.77,
-      "selesai": 89.98,
-      "teks": "Gambar resinya ikut tampil, jadi kamu tahu ini pesanan siapa."
+      "mulai": 85.89,
+      "selesai": 89.93,
+      "teks": "Gambar resinya ikut tampil, jadi kamu tahu ini pesanan siapa.",
+      "narasiDari": "[friendly] Gambar resinya ikut tampil, jadi kamu tahu ini pesanan siapa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/22.mp3"
     },
     {
       "mulai": 90.28,
-      "selesai": 94.62,
-      "teks": "Paket pertama isinya satu gamis, jadi klik tanda tambah sekali."
+      "selesai": 94.59,
+      "teks": "Paket pertama isinya satu gamis, jadi klik tanda tambah sekali.",
+      "narasiDari": "[warmly] Paket pertama isinya satu gamis, jadi klik tanda tambah sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/23.mp3"
     },
     {
-      "mulai": 94.92,
-      "selesai": 98.71,
+      "mulai": 94.94,
+      "selesai": 98.77,
       "teks": "Klik Paket Berikutnya, lalu isi paket kedua dan ketiga.",
-      "sorot": "Paket Berikutnya"
+      "sorot": "Paket Berikutnya",
+      "narasiDari": "[friendly] Klik Paket Berikutnya, lalu isi paket kedua dan ketiga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/24.mp3"
     },
     {
-      "mulai": 99.01,
-      "selesai": 103.36,
-      "teks": "Ada barang yang belum jadi dikirim? Sisanya tetap aman di Keep."
+      "mulai": 99.12,
+      "selesai": 102.87,
+      "teks": "Ada barang yang belum jadi dikirim? Sisanya tetap aman di Keep.",
+      "narasiDari": "[friendly] Ada barang yang belum jadi dikirim? Sisanya tetap aman di kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/25.mp3"
     },
     {
-      "mulai": 103.66,
-      "selesai": 106.49,
+      "mulai": 103.22,
+      "selesai": 105.86,
       "teks": "Semua paket sudah terisi? Klik Cek Paket.",
-      "sorot": "Cek Paket"
+      "sorot": "Cek Paket",
+      "narasiDari": "[friendly] Semua paket sudah terisi? Klik Cek Paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/26.mp3"
     },
     {
-      "mulai": 106.99,
-      "selesai": 110.23,
-      "teks": "Cocokkan lagi nomor resi dan isi tiap paketnya."
+      "mulai": 106.36,
+      "selesai": 109.41,
+      "teks": "Cocokkan lagi nomor resi dan isi tiap paketnya.",
+      "narasiDari": "[warmly] Cocokkan lagi nomor resi dan isi tiap paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/27.mp3"
     },
     {
-      "mulai": 110.53,
-      "selesai": 113.29,
+      "mulai": 109.76,
+      "selesai": 112.41,
       "teks": "Ada yang keliru? Klik Ubah di paket itu.",
-      "sorot": "Ubah"
+      "sorot": "Ubah",
+      "narasiDari": "[friendly] Ada yang keliru? Klik Ubah di paket itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/28.mp3"
     },
     {
-      "mulai": 113.59,
-      "selesai": 117.52,
-      "teks": "Tiga paket jadi tiga tagihan, tapi bayarnya tetap sekali."
+      "mulai": 112.76,
+      "selesai": 116.78,
+      "teks": "Tiga paket jadi tiga tagihan, tapi bayarnya tetap sekali.",
+      "narasiDari": "[friendly] Tiga paket jadi tiga tagihan, tapi bayarnya tetap sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/29.mp3"
     },
     {
-      "mulai": 117.82,
-      "selesai": 120.92,
+      "mulai": 117.13,
+      "selesai": 120.59,
       "teks": "Kalau sudah cocok, klik Buat Tagihan + Kirim.",
-      "sorot": "Buat Tagihan + Kirim"
+      "sorot": "Buat Tagihan + Kirim",
+      "narasiDari": "[friendly] Kalau sudah cocok, klik Buat Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/30.mp3"
     },
     {
-      "mulai": 121.42,
-      "selesai": 125.63,
-      "teks": "Admin cek dulu tagihannya. Setelah itu, baru bisa kamu bayar."
+      "mulai": 121.09,
+      "selesai": 125.31,
+      "teks": "Admin cek dulu tagihannya. Setelah itu, baru bisa kamu bayar.",
+      "narasiDari": "[warmly] Admin cek dulu tagihannya. Setelah itu, baru bisa kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/31.mp3"
     },
     {
-      "mulai": 125.93,
+      "mulai": 125.66,
       "selesai": 128.76,
       "teks": "Buka menu Tagihan, lalu klik Bayar Semua.",
-      "sorot": "Bayar Semua"
+      "sorot": "Bayar Semua",
+      "narasiDari": "[friendly] Buka menu Tagihan, lalu klik Bayar Semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/32.mp3"
     },
     {
-      "mulai": 129.06,
-      "selesai": 133.54,
-      "teks": "Setelah lunas, toko cetak resimu, tempel di paketnya, lalu kirim."
+      "mulai": 129.11,
+      "selesai": 133.6,
+      "teks": "Setelah lunas, toko cetak resimu, tempel di paketnya, lalu kirim.",
+      "narasiDari": "[friendly] Setelah lunas, toko cetak resimu, tempel di paketnya, lalu kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/33.mp3"
     },
     {
-      "mulai": 133.84,
-      "selesai": 137.98,
+      "mulai": 133.95,
+      "selesai": 138.06,
       "teks": "Resinya berubah? Buka detail paketnya, lalu klik Ganti Resi.",
-      "sorot": "Ganti Resi"
+      "sorot": "Ganti Resi",
+      "narasiDari": "[friendly] Resinya berubah? Buka detail paketnya, lalu klik Ganti Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/34.mp3"
     },
     {
-      "mulai": 138.28,
-      "selesai": 140.69,
-      "teks": "Gantinya sebelum paket dikirim, ya."
+      "mulai": 138.41,
+      "selesai": 140.99,
+      "teks": "Gantinya sebelum paket dikirim, ya.",
+      "narasiDari": "[warmly] Gantinya sebelum paket dikirim, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/35.mp3"
     },
     {
-      "mulai": 140.99,
-      "selesai": 146.02,
+      "mulai": 141.34,
+      "selesai": 145.82,
       "teks": "Kalau barangnya sudah lunas dari awal, pakai Request Kirim. Caranya sama.",
-      "sorot": "Request Kirim"
+      "sorot": "Request Kirim",
+      "narasiDari": "[friendly] Kalau barangnya sudah lunas dari awal, pakai Request Kirim. Caranya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/36.mp3"
     },
     {
-      "mulai": 146.32,
-      "selesai": 149.15,
-      "teks": "Sekali kirim bisa sampai dua puluh paket."
+      "mulai": 146.17,
+      "selesai": 148.84,
+      "teks": "Sekali kirim bisa sampai dua puluh paket.",
+      "narasiDari": "[friendly] Sekali kirim bisa sampai dua puluh paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/37.mp3"
     },
     {
-      "mulai": 149.45,
-      "selesai": 154.69,
-      "teks": "Jadi, resinya nggak perlu dikirim satu-satu lewat chat lagi. Selamat jualan!"
+      "mulai": 149.19,
+      "selesai": 154.1,
+      "teks": "Jadi, resinya nggak perlu dikirim satu-satu lewat chat lagi. Selamat jualan!",
+      "narasiDari": "[cheerfully] Jadi, resinya nggak perlu dikirim satu-satu lewat chat lagi. Selamat jualan! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/14-resi-marketplace-pdf/38.mp3"
     }
   ],
   "ringkasan": [
