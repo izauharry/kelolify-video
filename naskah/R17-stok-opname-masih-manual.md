@@ -1,6 +1,6 @@
 # R17 · Stok opname masih dicatat manual?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 10.55 WIB; suara disetujui 11.11 WIB; pratinjau disetujui 12.27 WIB; render penuh selesai, versi akhir menunggu persetujuan
+- **Status:** naskah disetujui pemilik 28 Des 2026 10.55 WIB; suara disetujui 11.11 WIB; pratinjau disetujui 12.27 WIB; render penuh selesai, versi akhir disetujui 14.19 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 17 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `StokOpnameMasihManual`
 - **Durasi:** 47,1 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps

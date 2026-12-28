@@ -1,6 +1,6 @@
 # R18 · Paling laris, paling untung?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 10.55 WIB; suara disetujui 11.11 WIB; pratinjau disetujui 12.27 WIB; render penuh selesai, versi akhir menunggu persetujuan
+- **Status:** naskah disetujui pemilik 28 Des 2026 10.55 WIB; suara disetujui 11.11 WIB; pratinjau disetujui 12.27 WIB; render penuh selesai, versi akhir disetujui 14.19 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 18 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `PalingLarisPalingUntung`
 - **Durasi:** 45,9 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
