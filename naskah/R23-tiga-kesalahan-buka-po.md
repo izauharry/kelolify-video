@@ -1,6 +1,6 @@
 # R23 · Tiga kesalahan saat buka PO
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), suara disetujui 28 Des 2026 22.18 WIB; animasi jadi, menunggu persetujuan pratinjau
+- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), suara disetujui 28 Des 2026 22.18 WIB; pratinjau disetujui 29 Des 2026 05.53 WIB, render penuh di AlbizaynPC
 - **Seri:** Sehari Jadi Admin PO, episode 23 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `TigaKesalahanBukaPo`
 - **Durasi:** ±51 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
