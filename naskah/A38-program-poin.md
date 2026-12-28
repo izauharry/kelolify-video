@@ -1,6 +1,6 @@
 # A38 · Program Poin
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 12.27 WIB, suara Laras (11:42) disetujui 12.49 WIB. Layar 22 langkah sudah direkam dan disusun; pratinjau menunggu persetujuan pemilik.
+- **Status:** naskah disetujui pemilik 28 Des 2026 12.27 WIB, suara Laras (11:42) disetujui 12.49 WIB. Layar 22 langkah sudah direkam dan disusun; pratinjau disetujui 14.19 WIB, versi penuh (11:53) disetujui 15.09 WIB.
 - **Data:** `naskah/tutorial/A38-program-poin.json`. Semua kalimat di sana; berkas ini memuat fakta dan rencana.
 - **Panjang:** 170 kalimat, 22 langkah, perkiraan 12 sampai 13 menit, layar HP 9:16.
 - **Batas isi:** hanya Program Poin. Membuat voucher ada di A13, izin admin di A15, Broadcast di A26.
