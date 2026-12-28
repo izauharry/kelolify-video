@@ -1,9 +1,9 @@
 # R24 · Dari 10 ke 100 reseller, siap?
 
-- **Status:** draf, menunggu persetujuan pemilik (dikirim 28 Des 2026)
+- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), menunggu persetujuan suara
 - **Seri:** Sehari Jadi Admin PO, episode 24 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `Dari10Ke100Reseller`
-- **Durasi:** ±48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Durasi:** ±43 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis
