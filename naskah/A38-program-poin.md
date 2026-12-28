@@ -1,6 +1,6 @@
 # A38 · Program Poin
 
-- **Status:** draf, menunggu persetujuan pemilik (28 Des 2026). Suara belum dibuat.
+- **Status:** naskah disetujui pemilik 28 Des 2026 12.27 WIB, suara Laras (11:42) disetujui 12.49 WIB. Layar 22 langkah sudah direkam dan disusun; pratinjau menunggu persetujuan pemilik.
 - **Data:** `naskah/tutorial/A38-program-poin.json`. Semua kalimat di sana; berkas ini memuat fakta dan rencana.
 - **Panjang:** 170 kalimat, 22 langkah, perkiraan 12 sampai 13 menit, layar HP 9:16.
 - **Batas isi:** hanya Program Poin. Membuat voucher ada di A13, izin admin di A15, Broadcast di A26.
@@ -36,7 +36,7 @@ Dicek ke kode Kelolify `main` e9e2986 (27 Des 2026) dan keempat tab di `contoh.k
 
 - Hanya melihat di `contoh.kelolify.com`. Semua isian dan data contoh memakai tiruan; semua tulisan ke server dicegat, jadi tidak ada setelan yang tersimpan.
 - Reward Lebaran direkam Terjadwal (tanggal 28 Des 2026); bagian Wulan memakai jam halaman bulan Januari 2027.
-- Langkah 5 dan 6 memakai kertas hitungan bergaya A36.
+- Langkah 1, 4, 5, 9, 10, dan 19 memakai kertas hitungan bergaya A36.
 - Browser memakai `LANG=id_ID.UTF-8` supaya kolom tanggal tampil hari/bulan/tahun.
 - Data lama toko contoh diganti tiruan; nomor HP disamarkan titik (SOP 5ah).
 
