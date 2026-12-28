@@ -144,8 +144,8 @@ module.exports = {
     await K(R, btn('Ready Stock'), 42, 'Ready', 'Ready Stock'); await S(R, ruas('Dihitung berdasarkan'), 43, 'Dihitung', 'Dihitung berdasarkan', { w2: 'pilihan.' }); await S(R, btn('Semua produk'), 44, 'Semua', 'Semua produk');
     const c = { css: 'input[placeholder^="Cari "]' };
     await K(R, btn('Produk tertentu'), 45, 'Produk', 'Produk tertentu', { muat: c }); await isi(R, c, 'gamis', 45, 'misalnya', 'hanya', 'Cari produk', { per: 0.1, tunggu: false }); await R.jeda(600); await R.diam({ k: 45, w: 'baru', label: 'hasil cari gamis', tempat: true });
-    await K(R, btn('Kategori tertentu'), 46, 'Kategori', 'Kategori tertentu', { muat: { css: 'input[placeholder^="Cari kategori"]' } }); await nilai(R, c, ''); await isi(R, c, 'khimar', 46, 'misalnya', 'hanya', 'Cari kategori', { per: 0.08 });
-    await K(R, btn('Merek tertentu'), 47, 'Merek', 'Merek tertentu', { muat: { css: 'input[placeholder^="Cari merek"]' } });
+    await nilai(R, c, ''); await K(R, btn('Kategori tertentu'), 46, 'Kategori', 'Kategori tertentu', { muat: { css: 'input[placeholder^="Cari kategori"]' } }); await isi(R, c, 'khimar', 46, 'misalnya', 'hanya', 'Cari kategori', { per: 0.08 });
+    await nilai(R, c, ''); await K(R, btn('Merek tertentu'), 47, 'Merek', 'Merek tertentu', { muat: { css: 'input[placeholder^="Cari merek"]' } });
     await isi(R, c, 'naura', 48, 'cari', 'namanya,', 'Cari merek', { per: 0.08 }); await K(R, btn('Naura Daily'), 48, 'klik.', 'Naura Daily', { muat: { css: 'span.inline-flex', t: 'Naura Daily' } }); await S(R, { css: 'span.inline-flex', t: 'Naura Daily' }, 48, 'lebih', 'merek terpilih');
   },
   s07: async (R) => {
