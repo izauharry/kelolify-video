@@ -1,6 +1,6 @@
 # T15 · Kirim ke banyak alamat sekali jalan (serial tutorial pembeli)
 
-- **Status:** draf, menunggu persetujuan pemilik. Diminta pemilik 29 Des 2026 (alur kirim baru).
+- **Status:** naskah disetujui pemilik 29 Des 2026 06.16 WIB. Diminta pemilik 29 Des 2026 (alur kirim baru).
 - **Usulan:** menggantikan episode 13 (Satu belanja, empat alamat). Yang tidak ikut pindah: Atur Kirim Langsung di tagihan lama dan Kredit DP PO.
 - **Data:** `naskah/tutorial/15-kirim-banyak-alamat.json`. SOP: skill `buat-episode` §7b. Sapaan kamu.
 

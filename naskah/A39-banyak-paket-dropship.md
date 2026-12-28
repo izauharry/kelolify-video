@@ -1,6 +1,6 @@
 # A39 · Banyak paket dropship, sekali kerja (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. Diminta pemilik 29 Des 2026 (alur kirim baru).
+- **Status:** naskah disetujui pemilik 29 Des 2026 06.16 WIB. Diminta pemilik 29 Des 2026 (alur kirim baru).
 - **Data:** `naskah/tutorial/A39-banyak-paket-dropship.json`. SOP: skill `buat-episode` §7b dan §9. Sapaan Anda.
 - **Halaman bertombol Tutorial (dari pemilik):** Tagihan, Detail Tagihan, Keep pelanggan, Detail Pengiriman.
 
@@ -12,6 +12,10 @@
 - [kode] Ganti Resi, lalu Simpan Resi, hanya sebelum paket dikirim; pelanggan juga bisa. Label lama tidak berlaku.
 - [kode] PDF resi dihapus otomatis 30 hari sesudah paket diterima.
 - [kode] Admin membuatkan lewat Keep pelanggan: Buat Tagihan + Kirim atau Request Kirim. Layar suksesnya punya Tagih via WhatsApp.
+
+- [layar] 29 Des 2026 06.18–06.27 WIB dicoba sampai tuntas dengan pelanggan UJI S75 1228 Rani: ajukan 3 paket, Setujui 3 tagihan sekaligus, Catat Pembayaran 3 tagihan, Cetak Label (3), Ganti Resi, Simpan Resi. Nama tombol cocok.
+- [layar] Sesudah dicetak, tombolnya jadi Cetak Ulang Resi dari Pembeli (PDF): rekam langkah 5 sebelum langkah 6.
+- [layar] Resi diganti dengan nomor saja: tombolnya jadi Cetak Label Resi 10×10. PDF yang siap cetak diunduh atau dibuka di tab baru.
 
 ## Persiapan toko contoh
 - Rekam sesudah T14: tiga tagihan contoh dari akun itu dipakai lagi di sini. Nama pelanggan contoh: Rani.

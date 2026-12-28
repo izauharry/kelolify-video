@@ -1,6 +1,6 @@
 # Pembaruan video lama untuk alur kirim baru (tayang 29 Des 2026)
 
-- **Status:** daftar dan kalimat pengganti menunggu persetujuan pemilik. Dicek dari naskah tiap video dan aplikasinya, MP4-nya belum ditonton ulang.
+- **Status:** daftar dan kalimat pengganti disetujui pemilik 29 Des 2026 06.16 WIB, termasuk mengganti episode 13. Dicek dari naskah tiap video dan aplikasinya, MP4-nya belum ditonton ulang.
 - JSON video lama belum diubah. Diganti sesudah disetujui, suara baru hanya untuk kalimat bertanda baru.
 
 ## Putusan per video

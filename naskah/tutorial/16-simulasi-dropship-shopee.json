@@ -1,0 +1,287 @@
+{
+  "id": "16-simulasi-dropship-shopee",
+  "status": "draf",
+  "catatan": "Simulasi satu pesanan Shopee dari awal sampai untung, diminta pemilik 29 Des 2026 06.22 WIB. Waktu masih perkiraan (huruf : 14,5). Fakta dan rencana rekam: naskah/T16-simulasi-dropship-shopee.md.",
+  "label": "Tutorial belanja · Episode 16",
+  "judul": "Simulasi dropship Shopee sampai untung",
+  "sorotJudul": "sampai untung",
+  "ilustrasi": null,
+  "rekaman": "rekaman/16-simulasi-dropship-shopee",
+  "potong": {
+    "mulai": 0,
+    "selesai": 180.74
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenalan sama ceritanya",
+      "mulai": 0.6
+    },
+    {
+      "nomor": 2,
+      "judul": "Hitung untungnya dulu",
+      "mulai": 23.27
+    },
+    {
+      "nomor": 3,
+      "judul": "Pesanan masuk di Shopee",
+      "mulai": 40.73
+    },
+    {
+      "nomor": 4,
+      "judul": "Amankan barangnya di Keep",
+      "mulai": 58.0
+    },
+    {
+      "nomor": 5,
+      "judul": "Ambil resinya di Shopee",
+      "mulai": 72.29
+    },
+    {
+      "nomor": 6,
+      "judul": "Kirim PDF resinya ke toko",
+      "mulai": 92.18
+    },
+    {
+      "nomor": 7,
+      "judul": "Bayar Tagihan ke toko",
+      "mulai": 119.14
+    },
+    {
+      "nomor": 8,
+      "judul": "Toko yang kirim barangnya",
+      "mulai": 133.0
+    },
+    {
+      "nomor": 9,
+      "judul": "Kalau ada kendala",
+      "mulai": 155.73
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.6,
+      "selesai": 4.26,
+      "teks": "Halo! Penasaran, dropship Shopee itu jalannya gimana?"
+    },
+    {
+      "mulai": 4.56,
+      "selesai": 9.11,
+      "teks": "Yuk, kita ikuti satu pesanan dari awal sampai kelihatan untungnya."
+    },
+    {
+      "mulai": 9.41,
+      "selesai": 13.2,
+      "teks": "Ceritanya, kamu jual Tunik Alnaira di toko Shopee kamu."
+    },
+    {
+      "mulai": 13.5,
+      "selesai": 18.19,
+      "teks": "Tuniknya nggak kamu simpan di rumah. Barangnya ada di toko supplier."
+    },
+    {
+      "mulai": 18.49,
+      "selesai": 22.77,
+      "teks": "Belum punya produk di Shopee? Tonton dulu episode sebelas, ya."
+    },
+    {
+      "mulai": 23.27,
+      "selesai": 27.54,
+      "teks": "Harga tunik dari toko Rp65.000. Di Shopee, kamu jual Rp91.000."
+    },
+    {
+      "mulai": 27.84,
+      "selesai": 32.19,
+      "teks": "Misalnya potongan Shopee Rp13.000, yang masuk ke kamu Rp78.000."
+    },
+    {
+      "mulai": 32.49,
+      "selesai": 35.87,
+      "teks": "Dikurangi harga toko Rp65.000, untungmu Rp13.000."
+    },
+    {
+      "mulai": 36.17,
+      "selesai": 40.23,
+      "teks": "Potongan Shopee bisa beda-beda, jadi cek dulu punya tokomu."
+    },
+    {
+      "mulai": 40.73,
+      "selesai": 44.67,
+      "teks": "Pagi ini ada pesanan. Dina dari Semarang beli satu tunik."
+    },
+    {
+      "mulai": 44.97,
+      "selesai": 49.17,
+      "teks": "Di Seller Centre, buka Pesanan Saya, lalu klik Perlu Dikirim.",
+      "sorot": "Perlu Dikirim"
+    },
+    {
+      "mulai": 49.47,
+      "selesai": 52.85,
+      "teks": "Cek dulu warna, ukuran, dan batas waktu kirimnya."
+    },
+    {
+      "mulai": 53.15,
+      "selesai": 57.5,
+      "teks": "Jangan atur pengirimannya dulu. Kita amankan barangnya di toko."
+    },
+    {
+      "mulai": 58.0,
+      "selesai": 60.96,
+      "teks": "Buka website toko, lalu cari Tunik Alnaira."
+    },
+    {
+      "mulai": 61.26,
+      "selesai": 64.92,
+      "teks": "Pilih warna dan ukuran yang sama dengan pesanan Dina."
+    },
+    {
+      "mulai": 65.22,
+      "selesai": 68.53,
+      "teks": "Klik Tambah ke Keranjang, lalu klik Keep Produk.",
+      "sorot": "Tambah ke Keranjang"
+    },
+    {
+      "mulai": 68.83,
+      "selesai": 71.79,
+      "teks": "Tuniknya sekarang sudah disimpan buat kamu."
+    },
+    {
+      "mulai": 72.29,
+      "selesai": 76.71,
+      "teks": "Sekarang balik ke Shopee. Di pesanan Dina, klik Atur Pengiriman.",
+      "sorot": "Atur Pengiriman"
+    },
+    {
+      "mulai": 77.01,
+      "selesai": 81.83,
+      "teks": "Mau dijemput kurir atau diantar ke counter? Tanya admin toko dulu, ya."
+    },
+    {
+      "mulai": 82.13,
+      "selesai": 86.96,
+      "teks": "Kalau dijemput, alamat pickup harus alamat toko, bukan alamat rumahmu."
+    },
+    {
+      "mulai": 87.26,
+      "selesai": 91.68,
+      "teks": "Setelah resinya keluar, cetak labelnya, lalu simpan sebagai PDF."
+    },
+    {
+      "mulai": 92.18,
+      "selesai": 97.21,
+      "teks": "Kembali ke Keep, centang tuniknya, lalu klik Buat Tagihan + Kirim Barang.",
+      "sorot": "Keep"
+    },
+    {
+      "mulai": 97.51,
+      "selesai": 101.1,
+      "teks": "Cek jumlahnya, klik Lanjut, lalu pilih Resi sendiri.",
+      "sorot": "Lanjut"
+    },
+    {
+      "mulai": 101.4,
+      "selesai": 105.19,
+      "teks": "Klik Unggah PDF resi, lalu pilih file dari Shopee tadi.",
+      "sorot": "Unggah PDF resi"
+    },
+    {
+      "mulai": 105.49,
+      "selesai": 109.97,
+      "teks": "Nama dan alamat Dina sudah ada di resi, jadi nggak perlu diketik."
+    },
+    {
+      "mulai": 110.27,
+      "selesai": 114.13,
+      "teks": "Ongkirnya sudah diurus Shopee, jadi pilih Sudah dibayar.",
+      "sorot": "Sudah dibayar"
+    },
+    {
+      "mulai": 114.43,
+      "selesai": 118.64,
+      "teks": "Klik Lanjut, cek sekali lagi, lalu klik Buat Tagihan + Kirim.",
+      "sorot": "Lanjut"
+    },
+    {
+      "mulai": 119.14,
+      "selesai": 123.49,
+      "teks": "Admin cek dulu tagihannya. Setelah itu, bayar Rp65.000 ke toko."
+    },
+    {
+      "mulai": 123.79,
+      "selesai": 128.75,
+      "teks": "Kok bayar duluan? Uang dari Shopee baru cair setelah pesanannya selesai."
+    },
+    {
+      "mulai": 129.05,
+      "selesai": 132.5,
+      "teks": "Jadi, siapkan modal buat beberapa pesanan pertama."
+    },
+    {
+      "mulai": 133.0,
+      "selesai": 137.07,
+      "teks": "Sudah lunas? Toko cetak resimu, kemas tuniknya, lalu kirim."
+    },
+    {
+      "mulai": 137.37,
+      "selesai": 141.64,
+      "teks": "Dina menerima paket atas nama tokomu, sesuai resi dari Shopee."
+    },
+    {
+      "mulai": 141.94,
+      "selesai": 145.6,
+      "teks": "Kamu bisa pantau paketnya di Keep, bagian Pengiriman.",
+      "sorot": "Pengiriman"
+    },
+    {
+      "mulai": 145.9,
+      "selesai": 151.14,
+      "teks": "Barangnya sampai dan pesanannya selesai? Uangnya masuk ke saldo Shopee kamu."
+    },
+    {
+      "mulai": 151.44,
+      "selesai": 155.23,
+      "teks": "Masuk Rp78.000, tadi bayar Rp65.000. Untungmu Rp13.000."
+    },
+    {
+      "mulai": 155.73,
+      "selesai": 160.15,
+      "teks": "Dina batal beli? Langsung kabari admin sebelum paketnya dikirim."
+    },
+    {
+      "mulai": 160.45,
+      "selesai": 165.9,
+      "teks": "Barangnya habis di toko? Hubungi Dina dulu, jangan langsung diganti warna lain."
+    },
+    {
+      "mulai": 166.2,
+      "selesai": 170.2,
+      "teks": "Biar jarang kejadian, rajin-rajin perbarui stok di Shopee."
+    },
+    {
+      "mulai": 170.5,
+      "selesai": 175.81,
+      "teks": "Kalau pesanannya sudah banyak, resinya bisa dikirim sekaligus dalam satu PDF."
+    },
+    {
+      "mulai": 176.11,
+      "selesai": 180.24,
+      "teks": "Coba satu pesanan dulu, nanti juga terbiasa. Selamat jualan!"
+    }
+  ],
+  "ringkasan": [
+    "Pesanan masuk? Order di website toko",
+    "Kirim PDF resi Shopee ke toko",
+    "Bayar tagihannya, toko yang kirim",
+    "Untung = uang masuk dikurangi harga toko"
+  ],
+  "salam": "Selamat jualan!",
+  "caption": {
+    "pembuka": "Gimana jalannya dropship Shopee dari pesanan masuk sampai untung? Ikuti satu pesanan dari awal: order ke toko, kirim resinya, bayar, lalu toko yang kirim.",
+    "tagar": [
+      "#dropship",
+      "#jualandishopee",
+      "#tutorialorder"
+    ]
+  }
+}
