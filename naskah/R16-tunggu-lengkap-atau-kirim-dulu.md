@@ -1,6 +1,6 @@
 # R16 · Tunggu lengkap atau kirim dulu?
 
-- **Status:** naskah menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 28 Des 2026 10.55 WIB; suara menunggu persetujuan
 - **Seri:** Sehari Jadi Admin PO, episode 16 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `TungguLengkapAtauKirimDulu`
 - **Durasi:** perkiraan 51 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -25,10 +25,10 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | # | Kalimat | Ucapan |
 |---|---|---|
 | 1 | Tunggu lengkap atau kirim dulu? | sama |
-| 2 | Butik Aisyah ikut tiga PO. Gamisnya sudah datang, khimarnya juga. Tuniknya masih dijahit. | Butik Aisyah ikut tiga p.o. Gamisnya sudah datang, khimarnya juga. Tuniknya masih dijahit. |
+| 2 | Butik Aisyah ikut tiga PO. Gamisnya sudah datang, khimarnya juga. Tuniknya masih dijahit. | Butik Aisyah ikut tiga pé-o Gamisnya sudah datang, khimarnya juga. Tuniknya masih dijahit. |
 | 3 | Kalau ditunggu lengkap, pembelinya tanya terus. Kalau dikirim satu-satu, ongkirnya bayar berkali-kali. | sama |
 | 4 | Di Kelolify, Butik Aisyah bisa lihat sendiri mana yang sudah ready, mana yang belum. | Di Kelolifai, Butik Aisyah bisa lihat sendiri mana yang sudah redi, mana yang belum. |
-| 5 | Yang sudah ready dan lunas tinggal dicentang, walaupun beda PO. Lalu klik Request Kirim. | Yang sudah redi dan lunas tinggal dicentang, walaupun beda p.o. Lalu klik Request Kirim. |
+| 5 | Yang sudah ready dan lunas tinggal dicentang, walaupun beda PO. Lalu klik Request Kirim. | Yang sudah redi dan lunas tinggal dicentang, walaupun beda pé-o Lalu klik Request Kirim. |
 | 6 | Gamis dan khimarnya masuk satu paket, ongkirnya cukup sekali. Tuniknya menyusul kalau sudah jadi. | sama |
 | 7 | Reseller Anda sering bingung, kirim sekarang atau nanti? Chat kami, demonya gratis. | sama |
 
