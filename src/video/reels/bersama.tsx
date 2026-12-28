@@ -38,8 +38,9 @@ export const BarisAjakan: React.FC<{ t: number; pada: number }> = ({ t, pada }) 
   );
 };
 
-export const Meja = memo(() => (
-  <div style={{ position: "absolute", left: -400, right: -400, top: MEJA_Y, height: 1400, backgroundColor: "#120E4A" }}>
+/** `kanan` = panjang meja melewati tepi kanan layar; perbesar bila adegannya keluar ke kiri tanpa meja pengganti. */
+export const Meja = memo<{ kanan?: number }>(({ kanan = 400 }) => (
+  <div style={{ position: "absolute", left: -400, right: -kanan, top: MEJA_Y, height: 1400, backgroundColor: "#120E4A" }}>
     <div style={{ height: 12, backgroundColor: warna.navyTerang }} />
     <div style={{ height: 36, backgroundColor: "#1D1870" }} />
   </div>

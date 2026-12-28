@@ -1,9 +1,9 @@
 # R16 · Tunggu lengkap atau kirim dulu?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 10.55 WIB; suara menunggu persetujuan
+- **Status:** naskah disetujui pemilik 28 Des 2026 10.55 WIB; suara disetujui 11.11 WIB; pratinjau animasi menunggu persetujuan
 - **Seri:** Sehari Jadi Admin PO, episode 16 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `TungguLengkapAtauKirimDulu`
-- **Durasi:** perkiraan 51 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Durasi:** 46,0 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis

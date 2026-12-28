@@ -8,7 +8,7 @@ import { AbsoluteFill, Audio, random, staticFile, useCurrentFrame } from "remoti
 import { detik, FPS, gayaBadan, gayaJudul, gayaSemiPadat, tintaPudar, warna } from "../brand";
 import { durasiDenganOutro, Kertas, Latar, LayarHP, SisipOutro } from "../komponen";
 import { Benda, BukuKecil, KartuNama, lintasan, maju01, Orang, type RautSari, taruh } from "../komponen/analogi";
-import { KartuAngka, MERAH } from "./reels/benda";
+import { KartuAngka, Koin, MERAH } from "./reels/benda";
 import { BarisAjakan, cepat, DaftarEfek, type EfekSuara, halus, Judul, KepalaToko, lurus, Meja, rp, SariPanggung, sentakan } from "./reels/bersama";
 
 /** Awal adegan dari waktu kata `R12-omzet-besar-untungnya-berapa-narasi-laras.mp3` (39,29 dtk). */
@@ -34,16 +34,6 @@ const TAGIHAN = [
 const URUT_RUGI = TAGIHAN.map((x, i) => ({ ...x, i })).filter((x) => x.laba < 0).sort((a, b) => a.laba - b.laba).map((x) => x.i);
 
 // ───────────────────────── Uang logam dan celengan ─────────────────────────
-
-const Koin = memo<{ s?: number }>(({ s = 62 }) => (
-  <svg width={s} height={s} viewBox="0 0 62 62" style={{ display: "block", overflow: "visible" }} aria-hidden>
-    <circle cx="31" cy="33" r="28" fill="#B59A00" />
-    <circle cx="31" cy="30" r="28" fill={warna.stabilo} />
-    <circle cx="31" cy="30" r="20" fill="none" stroke="#C9B000" strokeWidth="4" />
-    <text x="31" y="38" textAnchor="middle" fontFamily="Inter" fontWeight="800" fontSize="22" fill="#6E5E00">Rp</text>
-  </svg>
-));
-Koin.displayName = "Koin";
 
 const BADAN = "M118 62 C40 104 14 190 22 282 C30 390 92 462 230 462 C368 462 430 390 438 282 C446 190 420 104 342 62 Z";
 /** Dasar tumpukan: koin tersusun rapat per baris, digambar dari bawah; `isi` 0..1 menentukan berapa yang masih ada. */

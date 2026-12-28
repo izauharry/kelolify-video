@@ -56,3 +56,24 @@ export const Sakelar: React.FC<{ nyala: number }> = ({ nyala }) => (
     <div style={{ position: "absolute", top: 8, left: 8 + 56 * nyala, width: 60, height: 60, borderRadius: 30, backgroundColor: warna.kertas, boxShadow: "0 4px 10px rgba(8,6,40,0.35)" }} />
   </div>
 );
+
+/** Uang logam stabilo. */
+export const Koin = memo<{ s?: number }>(({ s = 62 }) => (
+  <svg width={s} height={s} viewBox="0 0 62 62" style={{ display: "block", overflow: "visible" }} aria-hidden>
+    <circle cx="31" cy="33" r="28" fill="#B59A00" />
+    <circle cx="31" cy="30" r="28" fill={warna.stabilo} />
+    <circle cx="31" cy="30" r="20" fill="none" stroke="#C9B000" strokeWidth="4" />
+    <text x="31" y="38" textAnchor="middle" fontFamily="Inter" fontWeight="800" fontSize="22" fill="#6E5E00">Rp</text>
+  </svg>
+));
+Koin.displayName = "Koin";
+
+/** Pelat keterangan satu baris; warnanya putih, stabilo (`sorot`), atau navy (`navy`). */
+export const Plakat: React.FC<{ w: number; h?: number; ukuran?: number; sorot?: boolean; navy?: boolean; merah?: boolean; children: React.ReactNode }> = ({ w, h = 110, ukuran = 52, sorot, navy, merah, children }) => (
+  <div style={{ ...gayaSemiPadat, fontWeight: 700, width: w, height: h, borderRadius: 16, boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center", gap: 18, whiteSpace: "nowrap", fontSize: ukuran, color: navy ? warna.kertas : merah ? MERAH : warna.tinta, backgroundColor: sorot ? warna.stabilo : navy ? warna.navyTerang : warna.kertas, boxShadow: "0 22px 36px -16px rgba(8,6,40,0.85)" }}>{children}</div>
+);
+
+/** Centang bulat hijau. */
+export const Centang: React.FC<{ s?: number }> = ({ s = 66 }) => (
+  <svg width={s} height={s} viewBox="0 0 66 66" style={{ display: "block", flexShrink: 0 }} aria-hidden><circle cx="33" cy="33" r="33" fill="#33723F" /><path d="M18 34 L29 45 L49 23" stroke={warna.kertas} strokeWidth="8" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
+);
