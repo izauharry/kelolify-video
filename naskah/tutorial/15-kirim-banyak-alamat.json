@@ -1,0 +1,315 @@
+{
+  "id": "15-kirim-banyak-alamat",
+  "status": "draf",
+  "catatan": "Naskah alur kirim baru (tayang 29 Des 2026). Waktu masih perkiraan (huruf : 14,5), dirapikan sesudah suara jadi. Fakta dan rencana rekam: naskah/T15-kirim-banyak-alamat.md. Diusulkan menggantikan episode 13.",
+  "label": "Tutorial belanja · Episode 15",
+  "judul": "Kirim ke banyak alamat sekali jalan",
+  "sorotJudul": "sekali jalan",
+  "ilustrasi": null,
+  "rekaman": "rekaman/15-kirim-banyak-alamat",
+  "potong": {
+    "mulai": 0,
+    "selesai": 182.73
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Siapkan daftar alamatnya",
+      "mulai": 0.6
+    },
+    {
+      "nomor": 2,
+      "judul": "Centang barang di Keep",
+      "mulai": 27.29
+    },
+    {
+      "nomor": 3,
+      "judul": "Tempel di Alamat Baru",
+      "mulai": 45.82
+    },
+    {
+      "nomor": 4,
+      "judul": "Kirim sebagai dropship",
+      "mulai": 72.74
+    },
+    {
+      "nomor": 5,
+      "judul": "Bagi barang di Isi Paket",
+      "mulai": 97.27
+    },
+    {
+      "nomor": 6,
+      "judul": "Pilih kurirnya sekali saja",
+      "mulai": 116.28
+    },
+    {
+      "nomor": 7,
+      "judul": "Cek sebelum dikirim",
+      "mulai": 136.11
+    },
+    {
+      "nomor": 8,
+      "judul": "Bayar Semua di Tagihan",
+      "mulai": 150.41
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.6,
+      "selesai": 5.36,
+      "teks": "Halo! Ada tiga pelanggan di tiga kota, semuanya mau dikirim hari ini?"
+    },
+    {
+      "mulai": 5.66,
+      "selesai": 10.62,
+      "teks": "Alamatnya bisa ditempel sekaligus, bayarnya juga sekali. Yuk, kita coba."
+    },
+    {
+      "mulai": 10.92,
+      "selesai": 14.99,
+      "teks": "Kumpulkan dulu alamatnya dari chat, misalnya di catatan HP."
+    },
+    {
+      "mulai": 15.29,
+      "selesai": 19.5,
+      "teks": "Tiap pelanggan ditulis nama, nomor HP, dan alamat lengkapnya."
+    },
+    {
+      "mulai": 19.8,
+      "selesai": 24.21,
+      "teks": "Antara satu alamat dan yang berikutnya, kasih satu baris kosong."
+    },
+    {
+      "mulai": 24.51,
+      "selesai": 26.79,
+      "teks": "Kalau sudah rapi, salin semuanya."
+    },
+    {
+      "mulai": 27.29,
+      "selesai": 31.15,
+      "teks": "Buka Keep, lalu centang barang buat tiga pelanggan tadi."
+    },
+    {
+      "mulai": 31.45,
+      "selesai": 34.42,
+      "teks": "Di contoh ini ada dua gamis dan satu tunik."
+    },
+    {
+      "mulai": 34.72,
+      "selesai": 36.99,
+      "teks": "Klik Buat Tagihan + Kirim Barang.",
+      "sorot": "Buat Tagihan + Kirim Barang"
+    },
+    {
+      "mulai": 37.29,
+      "selesai": 41.09,
+      "teks": "Pilih barang yang belum ditagih saja, lalu klik Lanjut.",
+      "sorot": "Lanjut"
+    },
+    {
+      "mulai": 41.39,
+      "selesai": 45.32,
+      "teks": "Barangnya sudah lunas? Pakai Request Kirim, caranya sama.",
+      "sorot": "Request Kirim"
+    },
+    {
+      "mulai": 45.82,
+      "selesai": 48.58,
+      "teks": "Pilih Kurir toko, lalu klik Alamat Baru.",
+      "sorot": "Kurir toko"
+    },
+    {
+      "mulai": 48.88,
+      "selesai": 52.26,
+      "teks": "Tempel daftar tadi di kolomnya, lalu klik Tempel.",
+      "sorot": "Tempel"
+    },
+    {
+      "mulai": 52.56,
+      "selesai": 55.59,
+      "teks": "Lihat, tiga alamat langsung jadi tiga paket."
+    },
+    {
+      "mulai": 55.89,
+      "selesai": 59.2,
+      "teks": "Nama, nomor HP, dan kecamatannya terisi sendiri."
+    },
+    {
+      "mulai": 59.5,
+      "selesai": 62.81,
+      "teks": "Tetap dicek dulu, ya. Ada yang salah? Klik Ubah.",
+      "sorot": "Ubah"
+    },
+    {
+      "mulai": 63.11,
+      "selesai": 67.25,
+      "teks": "Kalau kecamatannya belum terbaca, pilih dulu dari daftarnya."
+    },
+    {
+      "mulai": 67.55,
+      "selesai": 72.24,
+      "teks": "Ada paket buat rumahmu juga? Tempel alamat rumahmu di sini sekalian."
+    },
+    {
+      "mulai": 72.74,
+      "selesai": 77.7,
+      "teks": "Biar nama tokomu yang tertulis di paket, centang Kirim sebagai dropship.",
+      "sorot": "Kirim sebagai dropship"
+    },
+    {
+      "mulai": 78.0,
+      "selesai": 82.28,
+      "teks": "Isi nama toko dan nomor HP kamu. Ini berlaku buat semua paket."
+    },
+    {
+      "mulai": 82.58,
+      "selesai": 87.89,
+      "teks": "Ada satu paket yang pengirimnya beda? Tulis Pengirim di bawah alamatnya tadi."
+    },
+    {
+      "mulai": 88.19,
+      "selesai": 92.81,
+      "teks": "Ada pesanan Shopee juga? Klik Ada juga paket yang sudah punya resi.",
+      "sorot": "Ada juga paket yang sudah punya resi"
+    },
+    {
+      "mulai": 93.11,
+      "selesai": 96.77,
+      "teks": "Kali ini semuanya pakai kurir toko, jadi klik Lanjut.",
+      "sorot": "Lanjut"
+    },
+    {
+      "mulai": 97.27,
+      "selesai": 100.92,
+      "teks": "Sekarang bagi barangnya. Paket pertama buat Bu Sinta."
+    },
+    {
+      "mulai": 101.22,
+      "selesai": 104.81,
+      "teks": "Dia pesan satu gamis, jadi klik tanda tambah sekali."
+    },
+    {
+      "mulai": 105.11,
+      "selesai": 109.24,
+      "teks": "Klik Paket Berikutnya, lalu isi punya Bu Wati dan Mbak Dewi.",
+      "sorot": "Paket Berikutnya"
+    },
+    {
+      "mulai": 109.54,
+      "selesai": 112.92,
+      "teks": "Barang yang belum masuk paket tetap aman di Keep."
+    },
+    {
+      "mulai": 113.22,
+      "selesai": 115.78,
+      "teks": "Semua sudah terisi? Klik Pilih Kurir.",
+      "sorot": "Pilih Kurir"
+    },
+    {
+      "mulai": 116.28,
+      "selesai": 119.66,
+      "teks": "Mau yang paling hemat? Pilih Termurah tiap paket.",
+      "sorot": "Termurah tiap paket"
+    },
+    {
+      "mulai": 119.96,
+      "selesai": 124.99,
+      "teks": "Kurirnya bisa beda-beda, karena dicarikan yang termurah buat tiap alamat."
+    },
+    {
+      "mulai": 125.29,
+      "selesai": 129.15,
+      "teks": "Mau satu kurir buat semua? Pilih langsung nama kurirnya."
+    },
+    {
+      "mulai": 129.45,
+      "selesai": 133.11,
+      "teks": "Di Rinciannya, kamu bisa ganti kurir satu paket saja.",
+      "sorot": "Rinciannya"
+    },
+    {
+      "mulai": 133.41,
+      "selesai": 135.61,
+      "teks": "Kalau sudah pas, klik Cek Paket.",
+      "sorot": "Cek Paket"
+    },
+    {
+      "mulai": 136.11,
+      "selesai": 139.15,
+      "teks": "Cocokkan alamat, isi, dan ongkir tiap paket."
+    },
+    {
+      "mulai": 139.45,
+      "selesai": 142.55,
+      "teks": "Satu alamat jadi satu paket dan satu tagihan."
+    },
+    {
+      "mulai": 142.85,
+      "selesai": 146.92,
+      "teks": "Di bawah ada Total semua tagihan, sudah termasuk ongkirnya.",
+      "sorot": "Total semua tagihan"
+    },
+    {
+      "mulai": 147.22,
+      "selesai": 149.91,
+      "teks": "Sudah cocok? Klik Buat Tagihan + Kirim.",
+      "sorot": "Buat Tagihan + Kirim"
+    },
+    {
+      "mulai": 150.41,
+      "selesai": 154.62,
+      "teks": "Admin cek dulu tagihannya. Setelah itu, baru bisa kamu bayar."
+    },
+    {
+      "mulai": 154.92,
+      "selesai": 157.74,
+      "teks": "Buka menu Tagihan, lalu klik Bayar Semua.",
+      "sorot": "Bayar Semua"
+    },
+    {
+      "mulai": 158.04,
+      "selesai": 162.04,
+      "teks": "Transfer sesuai nominal yang muncul, lalu unggah buktinya."
+    },
+    {
+      "mulai": 162.34,
+      "selesai": 165.52,
+      "teks": "Setelah lunas, tiga paketnya disiapkan bareng."
+    },
+    {
+      "mulai": 165.82,
+      "selesai": 170.64,
+      "teks": "Tiap paket punya nomor resi sendiri, jadi lacaknya juga masing-masing."
+    },
+    {
+      "mulai": 170.94,
+      "selesai": 174.94,
+      "teks": "Oh iya, cara ini belum bisa pakai voucher ongkir atau COD."
+    },
+    {
+      "mulai": 175.24,
+      "selesai": 178.07,
+      "teks": "Sekali kirim bisa sampai dua puluh paket."
+    },
+    {
+      "mulai": 178.37,
+      "selesai": 182.23,
+      "teks": "Jadi, tiga pelanggan cukup sekali jalan. Selamat jualan!"
+    }
+  ],
+  "ringkasan": [
+    "Tempel semua alamat sekaligus",
+    "Isi barang tiap paket",
+    "Pilih Termurah tiap paket",
+    "Klik Bayar Semua, cukup sekali"
+  ],
+  "salam": "Selamat jualan!",
+  "caption": {
+    "pembuka": "Punya beberapa pelanggan di kota yang beda-beda? Tempel semua alamatnya sekaligus, bagi barangnya, lalu bayar sekali. Begini caranya:",
+    "tagar": [
+      "#dropship",
+      "#tutorialorder",
+      "#grosirfashion"
+    ]
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "id": "A39-banyak-paket-dropship",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Naskah alur kirim baru (tayang 29 Des 2026). Waktu masih perkiraan (huruf : 14,5), dirapikan sesudah suara jadi. Fakta dan rencana rekam: naskah/A39-banyak-paket-dropship.md.",
+  "label": "Tutorial admin · Episode 39",
+  "judul": "Banyak paket dropship, sekali kerja",
+  "sorotJudul": "sekali kerja",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A39-banyak-paket-dropship",
+  "potong": {
+    "mulai": 0,
+    "selesai": 213.53
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Tiga paket, satu pelanggan",
+      "mulai": 0.6
+    },
+    {
+      "nomor": 2,
+      "judul": "Setujui tagihan sekaligus",
+      "mulai": 21.03
+    },
+    {
+      "nomor": 3,
+      "judul": "Kalau ada yang tidak ikut",
+      "mulai": 50.09
+    },
+    {
+      "nomor": 4,
+      "judul": "Cari tanda Resi Sendiri",
+      "mulai": 74.62
+    },
+    {
+      "nomor": 5,
+      "judul": "Cetak Resi dari Pembeli",
+      "mulai": 89.86
+    },
+    {
+      "nomor": 6,
+      "judul": "Cetak Label sekaligus",
+      "mulai": 125.36
+    },
+    {
+      "nomor": 7,
+      "judul": "Klik Ganti Resi",
+      "mulai": 141.03
+    },
+    {
+      "nomor": 8,
+      "judul": "Kalau Anda yang membuatkan",
+      "mulai": 164.89
+    },
+    {
+      "nomor": 9,
+      "judul": "Urutan kerjanya",
+      "mulai": 203.29
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.6,
+      "selesai": 5.22,
+      "teks": "Halo! Ada pelanggan dropship yang sekali kirim langsung tiga paket?"
+    },
+    {
+      "mulai": 5.52,
+      "selesai": 10.76,
+      "teks": "Tagihannya tiga, resinya juga tiga. Tidak perlu Anda kerjakan satu per satu."
+    },
+    {
+      "mulai": 11.06,
+      "selesai": 15.68,
+      "teks": "Kita setujui tagihannya, cetak resinya, lalu ganti resi yang salah."
+    },
+    {
+      "mulai": 15.98,
+      "selesai": 20.53,
+      "teks": "Contohnya Rani. Dia mengirim PDF resi Shopee dari akunnya sendiri."
+    },
+    {
+      "mulai": 21.03,
+      "selesai": 24.07,
+      "teks": "Klik Tagihan, cari Rani, lalu klik kartunya."
+    },
+    {
+      "mulai": 24.37,
+      "selesai": 28.44,
+      "teks": "Di tab Perlu Tindakan, ada tiga tagihan yang menunggu Anda.",
+      "sorot": "Perlu Tindakan"
+    },
+    {
+      "mulai": 28.74,
+      "selesai": 31.36,
+      "teks": "Cek dulu barang, harga, dan ongkirnya."
+    },
+    {
+      "mulai": 31.66,
+      "selesai": 37.04,
+      "teks": "Rani memilih Sudah dibayar untuk ongkirnya, jadi ongkirnya tidak ditagih lagi.",
+      "sorot": "Sudah dibayar"
+    },
+    {
+      "mulai": 37.34,
+      "selesai": 40.92,
+      "teks": "Kalau sudah cocok, klik Setujui 3 tagihan sekaligus.",
+      "sorot": "Setujui 3 tagihan sekaligus"
+    },
+    {
+      "mulai": 41.22,
+      "selesai": 44.88,
+      "teks": "Muncul total ketiganya. Baca dulu, lalu klik Setujui.",
+      "sorot": "Setujui"
+    },
+    {
+      "mulai": 45.18,
+      "selesai": 49.59,
+      "teks": "Sekarang Rani sudah bisa membayar ketiganya dalam satu transfer."
+    },
+    {
+      "mulai": 50.09,
+      "selesai": 54.78,
+      "teks": "Tagihan yang harga atau ongkirnya masih kosong tidak ikut disetujui."
+    },
+    {
+      "mulai": 55.08,
+      "selesai": 59.43,
+      "teks": "Misalnya, pelanggan memilih Belum dibayar untuk ongkir resinya.",
+      "sorot": "Belum dibayar"
+    },
+    {
+      "mulai": 59.73,
+      "selesai": 64.21,
+      "teks": "Klik Lihat detail & aksi di tagihan itu, lalu isi dulu ongkirnya.",
+      "sorot": "Lihat detail & aksi"
+    },
+    {
+      "mulai": 64.51,
+      "selesai": 68.86,
+      "teks": "Setelah lengkap, klik ACC — Terbitkan Tagihan seperti biasanya.",
+      "sorot": "ACC — Terbitkan Tagihan"
+    },
+    {
+      "mulai": 69.16,
+      "selesai": 74.12,
+      "teks": "Tombol Setujui sekaligus muncul kalau minimal dua tagihan sudah lengkap."
+    },
+    {
+      "mulai": 74.62,
+      "selesai": 79.38,
+      "teks": "Rani sudah transfer? Cek mutasinya, lalu konfirmasi seperti biasanya."
+    },
+    {
+      "mulai": 79.68,
+      "selesai": 84.37,
+      "teks": "Setelah lunas, tiga paketnya masuk ke Pengiriman, di bagian Dikemas.",
+      "sorot": "Dikemas"
+    },
+    {
+      "mulai": 84.67,
+      "selesai": 89.36,
+      "teks": "Di kartunya ada tanda Resi Sendiri. Artinya, resinya dari pelanggan.",
+      "sorot": "Resi Sendiri"
+    },
+    {
+      "mulai": 89.86,
+      "selesai": 94.48,
+      "teks": "Buka Detail di salah satu paket, lalu lihat bagian Dokumen & Cetak.",
+      "sorot": "Dokumen & Cetak"
+    },
+    {
+      "mulai": 94.78,
+      "selesai": 97.19,
+      "teks": "Klik Cetak Resi dari Pembeli (PDF).",
+      "sorot": "Cetak Resi dari Pembeli (PDF)"
+    },
+    {
+      "mulai": 97.49,
+      "selesai": 102.11,
+      "teks": "PDF Rani berisi tiga resi, tapi yang tercetak hanya resi paket ini."
+    },
+    {
+      "mulai": 102.41,
+      "selesai": 106.62,
+      "teks": "Nama penerima, alamat, dan pengirimnya sudah ada di resi itu."
+    },
+    {
+      "mulai": 106.92,
+      "selesai": 110.3,
+      "teks": "Jadi Anda tidak perlu mencetak label alamat lagi."
+    },
+    {
+      "mulai": 110.6,
+      "selesai": 114.67,
+      "teks": "Sebelum ditempel, cocokkan dulu barangnya dengan isi paket."
+    },
+    {
+      "mulai": 114.97,
+      "selesai": 120.14,
+      "teks": "Pelanggan hanya mengirim nomor resi? Tombolnya jadi Cetak Label Resi 10×10.",
+      "sorot": "Cetak Label Resi 10×10"
+    },
+    {
+      "mulai": 120.44,
+      "selesai": 124.86,
+      "teks": "PDF resinya terhapus otomatis 30 hari setelah paketnya diterima."
+    },
+    {
+      "mulai": 125.36,
+      "selesai": 128.39,
+      "teks": "Tiga paket tidak perlu dibuka satu per satu."
+    },
+    {
+      "mulai": 128.69,
+      "selesai": 131.86,
+      "teks": "Kembali ke Pengiriman, lalu centang ketiganya."
+    },
+    {
+      "mulai": 132.16,
+      "selesai": 135.68,
+      "teks": "Klik Cetak Label. Ketiga resinya jadi satu cetakan.",
+      "sorot": "Cetak Label"
+    },
+    {
+      "mulai": 135.98,
+      "selesai": 140.53,
+      "teks": "Paket biasa juga bisa ikut dicentang. Yang keluar label alamatnya."
+    },
+    {
+      "mulai": 141.03,
+      "selesai": 144.96,
+      "teks": "Rani mengabari, satu resinya salah. Buka Detail paketnya."
+    },
+    {
+      "mulai": 145.26,
+      "selesai": 149.68,
+      "teks": "Klik Ganti Resi, lalu unggah PDF pengganti atau tempel nomornya.",
+      "sorot": "Ganti Resi"
+    },
+    {
+      "mulai": 149.98,
+      "selesai": 152.04,
+      "teks": "Setelah itu, klik Simpan Resi.",
+      "sorot": "Simpan Resi"
+    },
+    {
+      "mulai": 152.34,
+      "selesai": 156.41,
+      "teks": "Resi lama sudah tercetak? Buang, lalu cetak lagi yang baru."
+    },
+    {
+      "mulai": 156.71,
+      "selesai": 160.09,
+      "teks": "Rani juga bisa menggantinya sendiri dari akunnya."
+    },
+    {
+      "mulai": 160.39,
+      "selesai": 164.39,
+      "teks": "Resi hanya bisa diganti sebelum paketnya ditandai dikirim."
+    },
+    {
+      "mulai": 164.89,
+      "selesai": 169.72,
+      "teks": "Ada pelanggan yang mengirim resi atau daftar alamatnya lewat WhatsApp?"
+    },
+    {
+      "mulai": 170.02,
+      "selesai": 175.81,
+      "teks": "Anda bisa membuatkan pengirimannya. Buka Keep pelanggan itu, lalu centang barangnya."
+    },
+    {
+      "mulai": 176.11,
+      "selesai": 179.63,
+      "teks": "Barangnya belum ditagih? Klik Buat Tagihan + Kirim.",
+      "sorot": "Buat Tagihan + Kirim"
+    },
+    {
+      "mulai": 179.93,
+      "selesai": 183.24,
+      "teks": "Kalau barangnya sudah lunas, klik Request Kirim.",
+      "sorot": "Request Kirim"
+    },
+    {
+      "mulai": 183.54,
+      "selesai": 187.27,
+      "teks": "Ada PDF resi? Pilih Resi sendiri, lalu unggah filenya.",
+      "sorot": "Resi sendiri"
+    },
+    {
+      "mulai": 187.57,
+      "selesai": 192.88,
+      "teks": "Kalau daftar alamat, pilih Kurir toko, lalu tempel semua alamatnya sekaligus.",
+      "sorot": "Kurir toko"
+    },
+    {
+      "mulai": 193.18,
+      "selesai": 197.38,
+      "teks": "Isi barang tiap paket, lalu periksa lagi di layar Konfirmasi."
+    },
+    {
+      "mulai": 197.68,
+      "selesai": 202.79,
+      "teks": "Kalau tagihannya sudah jadi, klik Tagih via WhatsApp. Pesannya sudah siap.",
+      "sorot": "Tagih via WhatsApp"
+    },
+    {
+      "mulai": 203.29,
+      "selesai": 208.73,
+      "teks": "Jadi urutannya: setujui sekaligus, tunggu lunas, cetak resi, kemas, lalu kirim."
+    },
+    {
+      "mulai": 209.03,
+      "selesai": 213.03,
+      "teks": "Coba di pelanggan dropship Anda hari ini. Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Setujui semua tagihan sekaligus",
+    "Cetak Resi dari Pembeli (PDF)",
+    "Centang banyak, klik Cetak Label",
+    "Resi salah? Klik Ganti Resi"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Satu pelanggan dropship kirim banyak paket sekaligus? Setujui tagihannya sekali klik, cetak resi PDF dari pelanggan, dan ganti resi yang salah tanpa bolak-balik chat.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#dropship"
+    ]
+  }
+}

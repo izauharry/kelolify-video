@@ -5417,6 +5417,12 @@
     {
       "istilah": "Kelola poin & program poin",
       "tempat": "admin, Manajemen Admin"
-    }
+    },
+    {"istilah": "Setujui 3 tagihan sekaligus", "tempat": "admin, Tagihan › pelanggan › Perlu Tindakan (gambar Update Fitur 29 Des 2026)"},
+    {"istilah": "Dokumen & Cetak", "tempat": "admin, Detail Pengiriman"},
+    {"istilah": "Cetak Resi dari Pembeli (PDF)", "tempat": "admin, Detail Pengiriman (gambar Update Fitur 29 Des 2026)"},
+    {"istilah": "Cetak Label Resi 10×10", "tempat": "admin, Detail Pengiriman, resi tanpa PDF (dari kode, cek lagi saat rekam)"},
+    {"istilah": "Cetak Label", "tempat": "admin, Pengiriman, centang paket (dari kode; dulu Cetak Label Alamat)"},
+    {"istilah": "Ganti Resi", "tempat": "admin, Detail Pengiriman (dari kode, cek lagi saat rekam)"}
   ]
 }
