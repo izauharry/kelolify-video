@@ -9,7 +9,7 @@
   "rekaman": "rekaman/15-kirim-banyak-alamat",
   "potong": {
     "mulai": 0,
-    "selesai": 178.53
+    "selesai": 178.78
   },
   "langkah": [
     {
@@ -30,27 +30,27 @@
     {
       "nomor": 4,
       "judul": "Kirim sebagai dropship",
-      "mulai": 71.33
+      "mulai": 71.58
     },
     {
       "nomor": 5,
       "judul": "Bagi barang di Isi Paket",
-      "mulai": 94.09
+      "mulai": 94.34
     },
     {
       "nomor": 6,
       "judul": "Pilih kurirnya sekali saja",
-      "mulai": 112.17
+      "mulai": 112.42
     },
     {
       "nomor": 7,
       "judul": "Cek sebelum dikirim",
-      "mulai": 130.25
+      "mulai": 130.5
     },
     {
       "nomor": 8,
       "judul": "Bayar Semua di Tagihan",
-      "mulai": 145.44
+      "mulai": 145.69
     }
   ],
   "kalimat": [
@@ -144,244 +144,244 @@
     },
     {
       "mulai": 48.31,
-      "selesai": 51.64,
-      "teks": "Tempel daftar tadi di kolomnya, lalu klik Tempel.",
+      "selesai": 51.89,
+      "teks": "Tempel daftar yang tadi di kolomnya, lalu klik Tempel.",
       "sorot": "Tempel",
-      "narasiDari": "[friendly] Tempel daftar tadi di kolomnya, lalu klik Tempel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[friendly] Tempel daftar yang tadi di kolomnya, lalu klik Tempel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/13.mp3"
     },
     {
-      "mulai": 51.99,
-      "selesai": 55.1,
+      "mulai": 52.24,
+      "selesai": 55.35,
       "teks": "Lihat, tiga alamat langsung jadi tiga paket.",
       "narasiDari": "[cheerfully] Lihat, tiga alamat langsung jadi tiga paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/14.mp3"
     },
     {
-      "mulai": 55.45,
-      "selesai": 59.52,
+      "mulai": 55.7,
+      "selesai": 59.77,
       "teks": "Nama, nomor HP, dan kecamatannya terisi sendiri.",
       "narasiDari": "[warmly] Nama, nomor hapé, dan kecamatannya terisi sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/15.mp3"
     },
     {
-      "mulai": 59.87,
-      "selesai": 62.91,
+      "mulai": 60.12,
+      "selesai": 63.16,
       "teks": "Tetap dicek dulu, ya. Ada yang salah? Klik Ubah.",
       "sorot": "Ubah",
       "narasiDari": "[friendly] Tetap dicek dulu, ya. Ada yang salah? Klik Ubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/16.mp3"
     },
     {
-      "mulai": 63.26,
-      "selesai": 66.96,
+      "mulai": 63.51,
+      "selesai": 67.21,
       "teks": "Kalau kecamatannya belum terbaca, pilih dulu dari daftarnya.",
       "narasiDari": "[friendly] Kalau kecamatannya belum terbaca, pilih dulu dari daftarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/17.mp3"
     },
     {
-      "mulai": 67.31,
-      "selesai": 71.18,
+      "mulai": 67.56,
+      "selesai": 71.43,
       "teks": "Ada paket buat rumahmu juga? Tempel alamat rumahmu di sini sekalian.",
       "narasiDari": "[friendly] Ada paket buat rumahmu juga? Tempel alamat rumahmu di sini sekalian. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/18.mp3"
     },
     {
-      "mulai": 71.68,
-      "selesai": 76.04,
+      "mulai": 71.93,
+      "selesai": 76.29,
       "teks": "Biar nama tokomu yang tertulis di paket, centang Kirim sebagai dropship.",
       "sorot": "Kirim sebagai dropship",
       "narasiDari": "[warmly] Biar nama tokomu yang tertulis di paket, centang Kirim sebagai dropship. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/19.mp3"
     },
     {
-      "mulai": 76.39,
-      "selesai": 80.51,
+      "mulai": 76.64,
+      "selesai": 80.76,
       "teks": "Isi nama toko dan nomor HP kamu. Ini berlaku buat semua paket.",
       "narasiDari": "[friendly] Isi nama toko dan nomor hapé kamu. Ini berlaku buat semua paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/20.mp3"
     },
     {
-      "mulai": 80.86,
-      "selesai": 85.08,
+      "mulai": 81.11,
+      "selesai": 85.33,
       "teks": "Ada satu paket yang pengirimnya beda? Tulis Pengirim di bawah alamatnya tadi.",
       "narasiDari": "[friendly] Ada satu paket yang pengirimnya beda? Tulis Pengirim di bawah alamatnya tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/21.mp3"
     },
     {
-      "mulai": 85.43,
-      "selesai": 89.78,
+      "mulai": 85.68,
+      "selesai": 90.03,
       "teks": "Ada pesanan Shopee juga? Klik Ada juga paket yang sudah punya resi.",
       "sorot": "Ada juga paket yang sudah punya resi",
       "narasiDari": "[friendly] Ada pesanan Syopi juga? Klik Ada juga paket yang sudah punya resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/22.mp3"
     },
     {
-      "mulai": 90.13,
-      "selesai": 93.94,
+      "mulai": 90.38,
+      "selesai": 94.19,
       "teks": "Kali ini semuanya pakai kurir toko, jadi klik Lanjut.",
       "sorot": "Lanjut",
       "narasiDari": "[warmly] Kali ini semuanya pakai kurir toko, jadi klik Lanjut. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/23.mp3"
     },
     {
-      "mulai": 94.44,
-      "selesai": 97.83,
+      "mulai": 94.69,
+      "selesai": 98.08,
       "teks": "Sekarang bagi barangnya. Paket pertama buat Bu Sinta.",
       "narasiDari": "[friendly] Sekarang bagi barangnya. Paket pertama buat Bu Sinta. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/24.mp3"
     },
     {
-      "mulai": 98.18,
-      "selesai": 101.63,
+      "mulai": 98.43,
+      "selesai": 101.88,
       "teks": "Dia pesan satu gamis, jadi klik tanda tambah sekali.",
       "narasiDari": "[friendly] Dia pesan satu gamis, jadi klik tanda tambah sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/25.mp3"
     },
     {
-      "mulai": 101.98,
-      "selesai": 105.93,
+      "mulai": 102.23,
+      "selesai": 106.18,
       "teks": "Klik Paket Berikutnya, lalu isi punya Bu Wati dan Mbak Dewi.",
       "sorot": "Paket Berikutnya",
       "narasiDari": "[friendly] Klik Paket Berikutnya, lalu isi punya Bu Wati dan Mbak Dewi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/26.mp3"
     },
     {
-      "mulai": 106.28,
-      "selesai": 109.17,
+      "mulai": 106.53,
+      "selesai": 109.42,
       "teks": "Barang yang belum masuk paket tetap aman di Keep.",
       "narasiDari": "[warmly] Barang yang belum masuk paket tetap aman di kip. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/27.mp3"
     },
     {
-      "mulai": 109.52,
-      "selesai": 112.02,
+      "mulai": 109.77,
+      "selesai": 112.27,
       "teks": "Semua sudah terisi? Klik Pilih Kurir.",
       "sorot": "Pilih Kurir",
       "narasiDari": "[friendly] Semua sudah terisi? Klik Pilih Kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/28.mp3"
     },
     {
-      "mulai": 112.52,
-      "selesai": 115.26,
+      "mulai": 112.77,
+      "selesai": 115.51,
       "teks": "Mau yang paling hemat? Pilih Termurah tiap paket.",
       "sorot": "Termurah tiap paket",
       "narasiDari": "[friendly] Mau yang paling hemat? Pilih Termurah tiap paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/29.mp3"
     },
     {
-      "mulai": 115.61,
-      "selesai": 119.83,
+      "mulai": 115.86,
+      "selesai": 120.08,
       "teks": "Kurirnya bisa beda-beda, karena dicarikan yang termurah buat tiap alamat.",
       "narasiDari": "[friendly] Kurirnya bisa beda-beda, karena dicarikan yang termurah buat tiap alamat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/30.mp3"
     },
     {
-      "mulai": 120.18,
-      "selesai": 123.5,
+      "mulai": 120.43,
+      "selesai": 123.75,
       "teks": "Mau satu kurir buat semua? Pilih langsung nama kurirnya.",
       "narasiDari": "[warmly] Mau satu kurir buat semua? Pilih langsung nama kurirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/31.mp3"
     },
     {
-      "mulai": 123.85,
-      "selesai": 127.39,
+      "mulai": 124.1,
+      "selesai": 127.64,
       "teks": "Di Rinciannya, kamu bisa ganti kurir satu paket saja.",
       "sorot": "Rinciannya",
       "narasiDari": "[friendly] Di Rinciannya, kamu bisa ganti kurir satu paket saja. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/32.mp3"
     },
     {
-      "mulai": 127.74,
-      "selesai": 130.1,
+      "mulai": 127.99,
+      "selesai": 130.35,
       "teks": "Kalau sudah pas, klik Cek Paket.",
       "sorot": "Cek Paket",
       "narasiDari": "[friendly] Kalau sudah pas, klik Cek Paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/33.mp3"
     },
     {
-      "mulai": 130.6,
-      "selesai": 133.78,
+      "mulai": 130.85,
+      "selesai": 134.03,
       "teks": "Cocokkan alamat, isi, dan ongkir tiap paket.",
       "narasiDari": "[friendly] Cocokkan alamat, isi, dan ongkir tiap paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/34.mp3"
     },
     {
-      "mulai": 134.13,
-      "selesai": 137.62,
+      "mulai": 134.38,
+      "selesai": 137.87,
       "teks": "Satu alamat jadi satu paket dan satu tagihan.",
       "narasiDari": "[warmly] Satu alamat jadi satu paket dan satu tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/35.mp3"
     },
     {
-      "mulai": 137.97,
-      "selesai": 141.79,
+      "mulai": 138.22,
+      "selesai": 142.04,
       "teks": "Di bawah ada Total semua tagihan, sudah termasuk ongkirnya.",
       "sorot": "Total semua tagihan",
       "narasiDari": "[friendly] Di bawah ada Total semua tagihan, sudah termasuk ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/36.mp3"
     },
     {
-      "mulai": 142.14,
-      "selesai": 145.29,
+      "mulai": 142.39,
+      "selesai": 145.54,
       "teks": "Sudah cocok? Klik Buat Tagihan + Kirim.",
       "sorot": "Buat Tagihan + Kirim",
       "narasiDari": "[friendly] Sudah cocok? Klik Buat Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/37.mp3"
     },
     {
-      "mulai": 145.79,
-      "selesai": 150.0,
+      "mulai": 146.04,
+      "selesai": 150.25,
       "teks": "Admin cek dulu tagihannya. Setelah itu, baru bisa kamu bayar.",
       "narasiDari": "[friendly] Admin cek dulu tagihannya. Setelah itu, baru bisa kamu bayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/38.mp3"
     },
     {
-      "mulai": 150.35,
-      "selesai": 153.47,
+      "mulai": 150.6,
+      "selesai": 153.72,
       "teks": "Buka menu Tagihan, lalu klik Bayar Semua.",
       "sorot": "Bayar Semua",
       "narasiDari": "[warmly] Buka menu Tagihan, lalu klik Bayar Semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/39.mp3"
     },
     {
-      "mulai": 153.82,
-      "selesai": 157.44,
+      "mulai": 154.07,
+      "selesai": 157.69,
       "teks": "Transfer sesuai nominal yang muncul, lalu unggah buktinya.",
       "narasiDari": "[friendly] Transfer sesuai nominal yang muncul, lalu unggah buktinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/40.mp3"
     },
     {
-      "mulai": 157.79,
-      "selesai": 160.74,
+      "mulai": 158.04,
+      "selesai": 160.99,
       "teks": "Setelah lunas, tiga paketnya disiapkan bareng.",
       "narasiDari": "[friendly] Setelah lunas, tiga paketnya disiapkan bareng. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/41.mp3"
     },
     {
-      "mulai": 161.09,
-      "selesai": 165.45,
+      "mulai": 161.34,
+      "selesai": 165.7,
       "teks": "Tiap paket punya nomor resi sendiri, jadi lacaknya juga masing-masing.",
       "narasiDari": "[friendly] Tiap paket punya nomor resi sendiri, jadi lacaknya juga masing-masing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/42.mp3"
     },
     {
-      "mulai": 165.8,
-      "selesai": 170.27,
+      "mulai": 166.05,
+      "selesai": 170.52,
       "teks": "Oh iya, cara ini belum bisa pakai voucher ongkir atau COD.",
       "narasiDari": "[warmly] Oh iya, cara ini belum bisa pakai voucher ongkir atau c.o.d. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/43.mp3"
     },
     {
-      "mulai": 170.62,
-      "selesai": 173.29,
+      "mulai": 170.87,
+      "selesai": 173.54,
       "teks": "Sekali kirim bisa sampai dua puluh paket.",
       "narasiDari": "[friendly] Sekali kirim bisa sampai dua puluh paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/44.mp3"
     },
     {
-      "mulai": 173.64,
-      "selesai": 177.68,
+      "mulai": 173.89,
+      "selesai": 177.93,
       "teks": "Jadi, tiga pelanggan cukup sekali jalan. Selamat jualan!",
       "narasiDari": "[cheerfully] Jadi, tiga pelanggan cukup sekali jalan. Selamat jualan! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/15-kirim-banyak-alamat/45.mp3"
