@@ -1,6 +1,6 @@
 # R16 · Tunggu lengkap atau kirim dulu?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 10.55 WIB; suara disetujui 11.11 WIB; pratinjau animasi menunggu persetujuan
+- **Status:** naskah disetujui pemilik 28 Des 2026 10.55 WIB; suara disetujui 11.11 WIB; pratinjau disetujui 12.27 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 16 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `TungguLengkapAtauKirimDulu`
 - **Durasi:** 46,0 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
