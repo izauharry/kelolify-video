@@ -1,9 +1,9 @@
 # R20 · Salah ketik warna, sudah dipesan?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 28 Des 2026 18.37 WIB; suara sudah dibuat, menunggu persetujuan
 - **Seri:** Sehari Jadi Admin PO, episode 20 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SalahKetikWarnaSudahDipesan`
-- **Durasi:** ±50 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis
@@ -25,7 +25,7 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | # | Kalimat | Ucapan |
 |---|---|---|
 | 1 | Salah ketik warna, sudah dipesan? | sama |
-| 2 | Sari baru sadar, tulisan Navy di produknya kurang satu huruf. Padahal sudah dua puluh orang yang pesan. | sama |
+| 2 | Sari baru sadar, tulisan Navy di produknya kurang satu huruf. Padahal sudah dua puluh orang yang pesan. | Sari baru sadar, tulisan "Navy" di produknya kurang satu huruf. Padahal sudah dua puluh orang yang pesan. |
 | 3 | Mau dihapus, takut pesanannya ikut hilang. Kalau dibiarkan, tulisan di label barangnya ikut salah. | sama |
 | 4 | Di Kelolify, buka produknya, betulkan nama warnanya, lalu klik Simpan. | Di Kelolifai, buka produknya, betulkan nama warnanya, lalu klik Simpan. |
 | 5 | Dua puluh pesanan yang sudah masuk ikut berubah. Pemesannya tetap, jumlahnya juga tetap. | sama |

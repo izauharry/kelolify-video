@@ -1,9 +1,9 @@
 # R19 · Siapa sudah bayar berapa?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 28 Des 2026 18.37 WIB; suara sudah dibuat, menunggu persetujuan
 - **Seri:** Sehari Jadi Admin PO, episode 19 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SiapaSudahBayarBerapa`
-- **Durasi:** ±53 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Durasi:** ±47 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis

@@ -53,6 +53,7 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
 - Suara: satu kali buat untuk seluruh episode (nada menyambung, hemat batas 1.000 suara per hari), lalu jeda 0,45 dtk
   disisipkan di tiap pergantian adegan. Kalimat yang berakhir "d.p." diakhiri "dé-pé!" dan kalimat berikutnya jadi paragraf
   baru; tanpa itu "ditagih d.p. Sari hitung" terbaca tanpa jeda. Cocokkan hasilnya dengan `transkrip-whisper.mjs`.
+  Kata warna di tengah kalimat diberi tanda kutip (`tulisan "Navy" di`); tanpa kutip terdengar "Maybe" (R20).
 - Susunan: hook (0–3 dtk) → kerepotan Sari → balik arah → caranya di Kelolify → hasil → ajakan → outro.
 - **Bahasa gerak "meja kerja kertas":** satu panggung (meja Sari dari depan; `Sari`, `JamDinding`, `LampuMeja`), benda kertas dari `src/komponen/analogi/`.
   Masalah: gerak cepat dan menumpuk. Solusi: gerak tenang dan rapi. Benda masuk melambat ke tempatnya, status memakai
