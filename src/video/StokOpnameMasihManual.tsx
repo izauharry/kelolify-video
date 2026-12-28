@@ -194,9 +194,9 @@ const PindaiHp: React.FC<{ t: number }> = ({ t }) => {
                 {[[1, 1], [-1, 1], [1, -1], [-1, -1]].map(([a, b]) => <path key={`${a}${b}`} d={`M${317 - a * 150} ${330 - b * 90} L${317 - a * 150} ${330 - b * 150} L${317 - a * 90} ${330 - b * 150}`} stroke={warna.kertas} strokeWidth="14" fill="none" strokeLinecap="round" strokeLinejoin="round" />)}
                 <rect x="180" y={325 + 110 * Math.sin(t * 6)} width="274" height="9" rx="4" fill={warna.stabilo} />
               </svg>
-              <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 410, backgroundColor: warna.kertas, textAlign: "center" }}>
-                <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 48, paddingTop: 22 }}>Sudah discan</div>
-                <div style={{ ...gayaJudul, fontSize: 190, lineHeight: 1.1, color: warna.navy, transform: `scale(${1 + 0.18 * akhir})` }}>{n} pcs</div>
+              <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, top: 625, backgroundColor: warna.kertas, textAlign: "center" }}>
+                <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 46, paddingTop: 14 }}>Sudah discan</div>
+                <div style={{ ...gayaJudul, fontSize: 150, lineHeight: 1.1, color: warna.navy, transform: `scale(${1 + 0.18 * akhir})` }}>{n} pcs</div>
               </div>
             </div>
           </div>
@@ -252,9 +252,10 @@ const Hasil: React.FC<{ t: number }> = ({ t }) => {
   const p = lintasan(t, [[27.7, { x: 210, y: 2000, s: 0.95, r: 5 }], [28.35, { x: 210, y: 500, s: 0.95 }], [35.55, { x: 210, y: 500, s: 0.95 }], [36.05, { x: 210, y: 2100, s: 0.95, r: -5 }]]);
   const sudah = t > TERAP;
   const ganti = maju01(t, 34.2, 0.4, halus);
-  const angka = (judul: string, isi: string, pada: number, merah?: boolean) => {
+  const angka = (judul: string, isi: string, pada: number, disebut: number, merah?: boolean) => {
     const m = taruh(t, pada, 0.3);
-    return <div style={{ height: 168, borderRadius: 14, marginTop: 18, backgroundColor: merah && m > 0 ? warna.stabilo : warna.kertas, padding: "0 34px", display: "flex", alignItems: "center", justifyContent: "space-between", transform: `scale(${1 + 0.05 * Math.sin(Math.min(1, m) * Math.PI)})` }}><span style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 58 }}>{judul}</span><span style={{ ...gayaJudul, fontSize: 116, color: merah ? MERAH : warna.navy, transform: `scale(${m})` }}>{isi}</span></div>;
+    const denyut = Math.sin(maju01(t, disebut, 0.45, lurus) * Math.PI);
+    return <div style={{ height: 168, borderRadius: 14, marginTop: 18, backgroundColor: merah && m > 0 ? warna.stabilo : warna.kertas, padding: "0 34px", display: "flex", alignItems: "center", justifyContent: "space-between", transform: `scale(${1 + 0.06 * denyut})` }}><span style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 58 }}>{judul}</span><span style={{ ...gayaJudul, fontSize: 116, color: merah ? MERAH : warna.navy, transformOrigin: "100% 50%", transform: `scale(${m * (1 + 0.25 * denyut)})` }}>{isi}</span></div>;
   };
   return (
     <Benda z={3} p={p} w={660} h={1360} asal="0 0">
@@ -263,9 +264,9 @@ const Hasil: React.FC<{ t: number }> = ({ t }) => {
           <KepalaToko judul="Hasil Scan" />
           <div style={{ padding: "26px 28px" }}>
             <div style={{ ...gayaJudul, fontSize: 54 }}>Gamis Nayra</div>
-            {angka("Sistem", String(SISTEM), 29.95)}
-            {angka("Scan", String(ISI.length), 31.05)}
-            {angka("Selisih", "−1", 28.75, true)}
+            {angka("Sistem", String(SISTEM), 28.2, 29.95)}
+            {angka("Scan", String(ISI.length), 28.35, 31.05)}
+            {angka("Selisih", "−1", 28.75, 28.9, true)}
             <div style={{ position: "relative", marginTop: 26 }}>
               <TombolHP tinggi={136} aktif style={{ fontSize: 60, gap: 18, transform: `scale(${1 - 0.05 * Math.max(0, 1 - Math.abs(t - TERAP) / 0.12)})` }}>{sudah ? <><Centang s={62} />Diterapkan</> : "Terapkan"}</TombolHP>
               <div style={{ position: "absolute", left: 420, top: 74 }}><TitikKlik t={t} klik={TERAP} /></div>
