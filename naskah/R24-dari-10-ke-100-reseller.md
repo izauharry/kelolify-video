@@ -1,6 +1,6 @@
 # R24 · Dari 10 ke 100 reseller, siap?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), menunggu persetujuan suara
+- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), suara disetujui 28 Des 2026 22.18 WIB; animasi jadi, menunggu persetujuan pratinjau
 - **Seri:** Sehari Jadi Admin PO, episode 24 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `Dari10Ke100Reseller`
 - **Durasi:** ±43 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -32,17 +32,17 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | 7 | Reseller Anda sekarang ada berapa? Chat kami, demonya gratis. | sama |
 
 ## Adegan
-Waktu masih perkiraan (±14 huruf per detik); waktu final mengikuti suara jadi.
+Waktu mengikuti kata di suara jadi.
 
 | # | Waktu | Layar | Teks di layar |
 |---|---|---|---|
 | 1 | 0–3 dtk | **Hook.** Angka 10 berputar cepat jadi 100. Sari menengadah melihat angkanya membesar. | Dari 10 ke 100 reseller, siap? |
-| 2 | 3–9 dtk | **Awalnya.** Sepuluh orang duduk rapi di depan meja Sari. Satu HP, satu buku. | 10 reseller · 1 grup · 1 buku |
-| 3 | 9–16 dtk | **Masalah.** Antrean mengular sampai keluar layar. Chat menumpuk, bukunya kehabisan halaman. | 100 reseller · Pesan · Harga · Tagihan |
-| 4 | 16–24 dtk | **Kejutan.** Antreannya pecah. Seratus HP menyala bergelombang, tiga membesar dengan harga yang berbeda. | Pesan sendiri · Harga ikut level |
-| 5 | 24–30 dtk | **Caranya.** HP Butik Aisyah: tagihannya terbuka, lalu label barangnya berganti jadi Sedang Produksi. | Tagihan · Sedang Produksi |
-| 6 | 30–37 dtk | **Hasil.** Kertas pesanan mengalir dari semua HP ke satu tumpukan rapi di meja Sari. | 100 reseller, satu tempat |
-| 7 | 37–42 dtk | **Ajakan.** Kamera menjauh. Sari menutup buku lamanya, HP di belakangnya tetap menyala. | Reseller Anda ada berapa? |
+| 2 | 3–8 dtk | **Awalnya.** Sepuluh orang duduk rapi di depan meja Sari. Satu HP, satu buku. | 10 reseller · 1 grup · 1 buku |
+| 3 | 8–15 dtk | **Masalah.** Antrean mengular sampai keluar layar. Chat menumpuk, bukunya kehabisan halaman. | 100 reseller · Pesan · Harga · Tagihan |
+| 4 | 15–21 dtk | **Kejutan.** Antreannya pecah. Seratus HP menyala bergelombang, tiga membesar dengan harga yang berbeda. | Pesan sendiri · Harga ikut level |
+| 5 | 21–26 dtk | **Caranya.** HP Butik Aisyah: tagihannya terbuka, lalu label barangnya berganti jadi Sedang Produksi. | Tagihan · Sedang Produksi |
+| 6 | 26–32 dtk | **Hasil.** Kertas pesanan mengalir dari semua HP ke satu tumpukan rapi di meja Sari. | 100 reseller, satu tempat |
+| 7 | 32–37 dtk | **Ajakan.** Kamera menjauh. Sari menutup buku lamanya, HP di belakangnya tetap menyala. | Reseller Anda ada berapa? |
 | 8 | 6,4 dtk terakhir | **Outro merek** (`naskah/00-outro.md`, sonic logo) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com |
 
 ## Catatan untuk CapCut

@@ -1,6 +1,6 @@
 # R23 · Tiga kesalahan saat buka PO
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), menunggu persetujuan suara
+- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), suara disetujui 28 Des 2026 22.18 WIB; animasi jadi, menunggu persetujuan pratinjau
 - **Seri:** Sehari Jadi Admin PO, episode 23 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `TigaKesalahanBukaPo`
 - **Durasi:** ±51 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -34,18 +34,18 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | 8 | Dari tiga ini, mana yang pernah Anda alami? Chat kami, demonya gratis. | sama |
 
 ## Adegan
-Waktu masih perkiraan (±14 huruf per detik); waktu final mengikuti suara jadi.
+Waktu mengikuti kata di suara jadi.
 
 | # | Waktu | Layar | Teks di layar |
 |---|---|---|---|
-| 1 | 0–2 dtk | **Hook.** Menara balok bertulisan PO berdiri di meja Sari, sudah miring sedikit. | Tiga kesalahan saat buka PO |
-| 2 | 2–9 dtk | **Kesalahan 1.** Balok “Tanggal tutup” tercabut. Kertas pesanan terus berdatangan, mesin jahit diam. | 1. Tanggal tutup tidak jelas |
+| 1 | 0–3 dtk | **Hook.** Menara balok bertulisan PO berdiri di meja Sari, sudah miring sedikit. | Tiga kesalahan saat buka PO |
+| 2 | 3–9 dtk | **Kesalahan 1.** Balok “Tanggal tutup” tercabut. Kertas pesanan terus berdatangan, mesin jahit diam. | 1. Tanggal tutup tidak jelas |
 | 3 | 9–15 dtk | **Kesalahan 2.** Balok “DP” tercabut, menaranya bergoyang. Gamis jadi menggantung, kertas pesanannya terbang pergi. | 2. DP dibahas belakangan |
 | 4 | 15–21 dtk | **Kesalahan 3.** Balok “Rekap” tercabut, menaranya runtuh. Satu gantungan di rak kosong. | 3. Rekap disalin dari chat |
 | 5 | 21–28 dtk | **Kejutan.** Adegan berputar mundur. Balok pertama kembali saat tanggal terisi di HP Sari, stempel PO ditutup mendarat. | Tutup PO · 20 Januari · PO ditutup |
-| 6 | 28–36 dtk | **Caranya.** Label DP 50% tampil di halaman produk. Balok kedua mengunci, tagihan DP keluar beruntun. | DP 50% · Tagihan DP |
-| 7 | 36–42 dtk | **Caranya.** Balok ketiga mengunci. Lembar rekap meluncur ke mesin jahit, mesinnya mulai jalan. | Rekap Per Varian · Salin & Kirim WA |
-| 8 | 42–48 dtk | **Ajakan.** Kamera menjauh. Menaranya tegak, Sari menepuk puncaknya dan tidak bergoyang. | Nomor 1, 2, atau 3? |
+| 6 | 28–34 dtk | **Caranya.** Label DP 50% tampil di halaman produk. Balok kedua mengunci, tagihan DP keluar beruntun. | DP 50% · Tagihan DP |
+| 7 | 34–40 dtk | **Caranya.** Balok ketiga mengunci. Lembar rekap meluncur ke mesin jahit, mesinnya mulai jalan. | Rekap Per Varian · Salin & Kirim WA |
+| 8 | 40–44,5 dtk | **Ajakan.** Kamera menjauh. Menaranya tegak, Sari menepuk puncaknya dan tidak bergoyang. | Mana yang pernah Anda alami? |
 | 9 | 6,4 dtk terakhir | **Outro merek** (`naskah/00-outro.md`, sonic logo) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com |
 
 ## Catatan untuk CapCut

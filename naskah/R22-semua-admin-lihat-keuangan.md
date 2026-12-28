@@ -1,6 +1,6 @@
 # R22 · Semua admin bisa lihat keuangan?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), menunggu persetujuan suara
+- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), suara disetujui 28 Des 2026 22.18 WIB; animasi jadi, menunggu persetujuan pratinjau
 - **Seri:** Sehari Jadi Admin PO, episode 22 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SemuaAdminLihatKeuangan`
 - **Durasi:** ±46 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -33,17 +33,17 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | 7 | Di toko Anda, siapa saja yang bisa lihat omzet? Chat kami, demonya gratis. | sama |
 
 ## Adegan
-Waktu masih perkiraan (±14 huruf per detik); waktu final mengikuti suara jadi.
+Waktu mengikuti kata di suara jadi.
 
 | # | Waktu | Layar | Teks di layar |
 |---|---|---|---|
-| 1 | 0–3 dtk | **Hook.** Buku keuangan besar terbuka di meja. Tiga kepala admin mengintip dari baliknya. | Semua admin bisa lihat keuangan? |
-| 2 | 3–9 dtk | **Masalah.** Dewi datang membawa papan catatan. Rak stok dan tumpukan paket di kiri kanannya. | Dewi, admin gudang · Stok · Paket |
-| 3 | 9–16 dtk | **Puncak masalah.** Satu kunci besar berpindah ke tangan Dewi. Semua pintu di lorong terbuka, kertas omzet dan untung beterbangan keluar. | Satu akun dipakai berdua · Omzet · Untung |
-| 4 | 16–23 dtk | **Balik arah.** Kunci besar pecah jadi beberapa kunci kecil bernama. HP pemilik toko membuka Perizinan Admin. | Perizinan Admin · Sari · Dewi |
-| 5 | 23–31 dtk | **Caranya.** Centang stok dan pengiriman menyala, centang laporan dilepas. Tombol ditekan, pintu menutup beruntun. | Stok ✓ · Pengiriman ✓ · Simpan Perizinan |
-| 6 | 31–38 dtk | **Kejutan.** Pintu Laporan menutup tepat di depan Dewi. Ia berbalik ke pintu Stok dan lanjut bekerja. | Akses dibatasi |
-| 7 | 38–44 dtk | **Ajakan.** Kamera menjauh. Tiap admin memegang kuncinya sendiri, buku keuangan kembali ke laci pemilik toko. | Siapa boleh buka apa |
+| 1 | 0–2,5 dtk | **Hook.** Buku keuangan besar terbuka di meja. Tiga kepala admin mengintip dari baliknya. | Semua admin bisa lihat keuangan? |
+| 2 | 2,5–9 dtk | **Masalah.** Dewi datang membawa papan catatan. Rak stok dan tumpukan paket di kiri kanannya. | Dewi, admin gudang baru · Hitung stok, siapkan paket |
+| 3 | 9–15 dtk | **Puncak masalah.** Satu kunci besar berpindah ke tangan Dewi. Semua pintu di lorong terbuka, kertas omzet dan untung beterbangan keluar. | Dipinjami akun pemilik toko · Omzet dan untung ikut kelihatan |
+| 4 | 15–21 dtk | **Balik arah.** Kunci besar pecah jadi beberapa kunci kecil bernama. HP pemilik toko membuka Perizinan Admin. | Tiap admin, akunnya sendiri · Pemilik mencentang siapa buka apa |
+| 5 | 21–27 dtk | **Caranya.** Centang stok dan pengiriman menyala, centang laporan dilepas. Tombol ditekan, pintu menutup beruntun. | Dewi: stok dan pengiriman saja · Simpan Perizinan |
+| 6 | 27–34 dtk | **Kejutan.** Pintu Laporan menutup tepat di depan Dewi. Ia berbalik ke pintu Stok dan lanjut bekerja. | Pintu Laporan tertutup untuk Dewi · Akses dibatasi · Kerjaannya tetap jalan |
+| 7 | 34–40 dtk | **Ajakan.** Kamera menjauh. Tiap admin memegang kuncinya sendiri, buku keuangan kembali ke laci pemilik toko. | Di toko Anda, siapa bisa lihat omzet? |
 | 8 | 6,4 dtk terakhir | **Outro merek** (`naskah/00-outro.md`, sonic logo) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com |
 
 ## Catatan untuk CapCut
