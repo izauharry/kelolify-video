@@ -3,7 +3,7 @@ import { memo } from "react";
 import { Audio, Easing, Sequence, staticFile } from "remotion";
 import { detik, FPS, gayaBadan, gayaJudul, gayaSemiPadat, tintaPudar, warna } from "../../brand";
 import { TeksHook } from "../../komponen";
-import { Benda, maju01, type Pose, type RautSari, Sari, UKURAN_SARI } from "../../komponen/analogi";
+import { Benda, maju01, type Pose, type RautSari, Sari, UKURAN_SARI, type WarnaKain } from "../../komponen/analogi";
 
 /** Tepi atas meja di panggung 1080 × 1920. */
 export const MEJA_Y = 1120;
@@ -110,9 +110,9 @@ export const DaftarEfek: React.FC<{ daftar: EfekSuara[] }> = ({ daftar }) => (
 export const rp = (n: number) => `Rp${Math.round(n).toLocaleString("id-ID")}`;
 
 /** Sari di panggung: bernapas dan berkedip sendiri. `p.s` 1.35 = ukuran lazim di belakang meja. */
-export const SariPanggung: React.FC<{ t: number; p: Pose; raut: RautSari; lirik?: number; lirikY?: number; tepuk?: number; miring?: number }> = ({ t, p, raut, lirik, lirikY, tepuk, miring }) => (
+export const SariPanggung: React.FC<{ t: number; p: Pose; raut: RautSari; lirik?: number; lirikY?: number; tepuk?: number; miring?: number; kerudung?: WarnaKain; atasan?: WarnaKain }> = ({ t, p, raut, lirik, lirikY, tepuk, miring, kerudung, atasan }) => (
   <Benda p={{ ...p, y: p.y + Math.sin(t * 1.7) * 3 }} w={UKURAN_SARI.w} h={UKURAN_SARI.h} asal="0 0">
-    <Sari raut={raut} lirik={lirik} lirikY={lirikY} tepuk={tepuk} miring={miring} kedip={Math.max(0, 1 - Math.abs((t % 2.8) - 1.9) / 0.08)} />
+    <Sari raut={raut} lirik={lirik} lirikY={lirikY} tepuk={tepuk} miring={miring} kerudung={kerudung} atasan={atasan} kedip={Math.max(0, 1 - Math.abs((t % 2.8) - 1.9) / 0.08)} />
   </Benda>
 );
 

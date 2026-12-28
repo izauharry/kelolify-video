@@ -1,6 +1,6 @@
 import { memo } from "react";
 import { warna } from "../../brand";
-import { bahan, kain } from "./warnaBarang";
+import { bahan, kain, type WarnaKain } from "./warnaBarang";
 
 /** Raut Sari: `lelah` menyalin pesanan, `senang`, `kaget` ada yang ganti ukuran, `tidur`. */
 export type RautSari = "biasa" | "lelah" | "senang" | "kaget" | "tidur";
@@ -11,6 +11,7 @@ export const UKURAN_SARI = { w: 260, h: 340 } as const;
  * Sari, admin PO tokoh serial konten Reels ("Sehari Jadi Admin PO"), setengah badan 260 × 340.
  * Bajunya selalu sama di semua episode (hijab dusty, baju navy terang) supaya langsung dikenali.
  * `lirik` −1..1 = arah mata; `miring` = kemiringan kepala (derajat); `tepuk` 0..1 = tangan menepuk dahi;
+ * `kerudung` dan `atasan` hanya untuk tokoh lain, mis. Rani admin pengganti di episode 13.
  * `rebah` 0..1 = kepala turun ke lipatan tangan (tidur); `kedip` 0..1 = kelopak menutup.
  */
 export const Sari: React.FC<{
@@ -21,10 +22,12 @@ export const Sari: React.FC<{
   tepuk?: number;
   rebah?: number;
   kedip?: number;
-}> = memo(({ raut, lirik = 0, lirikY = 0, miring = 0, tepuk = 0, rebah = 0, kedip = 0 }) => {
-  const k = kain.dusty;
-  const baju = warna.navyTerang;
-  const bajuGelap = "#574FCB";
+  kerudung?: WarnaKain;
+  atasan?: WarnaKain;
+}> = memo(({ raut, lirik = 0, lirikY = 0, miring = 0, tepuk = 0, rebah = 0, kedip = 0, kerudung = "dusty", atasan }) => {
+  const k = kain[kerudung];
+  const baju = atasan ? kain[atasan].utama : warna.navyTerang;
+  const bajuGelap = atasan ? kain[atasan].gelap : "#574FCB";
   const garis = "#6B4A34";
   const tidur = raut === "tidur";
   const kaget = raut === "kaget";
