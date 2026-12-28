@@ -1,6 +1,6 @@
 # R13 · Admin sakit, siapa yang paham?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 03.33 WIB; suara disetujui 28 Des 2026 03.44 WIB; pratinjau disetujui 28 Des 2026 08.17 WIB; versi akhir sudah dirender
+- **Status:** naskah disetujui pemilik 28 Des 2026 03.33 WIB; suara disetujui 28 Des 2026 03.44 WIB; pratinjau disetujui 28 Des 2026 08.17 WIB; versi akhir disetujui 28 Des 2026 10.04 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 13 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `AdminSakitSiapaYangPaham`
 - **Durasi:** perkiraan 48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
