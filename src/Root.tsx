@@ -9,6 +9,9 @@ import { AdminSakitSiapaYangPaham, DURASI_ADMIN_SAKIT } from "./video/AdminSakit
 import { DURASI_PRODUKSI_GAGAL, ProduksiGagalRefundSatuSatu } from "./video/ProduksiGagalRefundSatuSatu";
 import { DURASI_SALAH_KETIK, SalahKetikWarnaSudahDipesan } from "./video/SalahKetikWarnaSudahDipesan";
 import { DURASI_SIAPA_SUDAH_BAYAR, SiapaSudahBayarBerapa } from "./video/SiapaSudahBayarBerapa";
+import { DURASI_SEMUA_ADMIN, SemuaAdminLihatKeuangan } from "./video/SemuaAdminLihatKeuangan";
+import { DURASI_TIGA_KESALAHAN, TigaKesalahanBukaPo } from "./video/TigaKesalahanBukaPo";
+import { Dari10Ke100Reseller, DURASI_DARI_10_KE_100 } from "./video/Dari10Ke100Reseller";
 import { DURASI_PALING_LARIS, PalingLarisPalingUntung } from "./video/PalingLarisPalingUntung";
 import { DURASI_STOK_OPNAME, StokOpnameMasihManual } from "./video/StokOpnameMasihManual";
 import { DURASI_TUNGGU_LENGKAP, TungguLengkapAtauKirimDulu } from "./video/TungguLengkapAtauKirimDulu";
@@ -93,6 +96,14 @@ export const RemotionRoot: React.FC = () => (
       height={TINGGI}
     />
     <Composition
+      id="Dari10Ke100Reseller"
+      component={Dari10Ke100Reseller}
+      durationInFrames={DURASI_DARI_10_KE_100}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
       id="SalahKetikWarnaSudahDipesan"
       component={SalahKetikWarnaSudahDipesan}
       durationInFrames={DURASI_SALAH_KETIK}
@@ -101,9 +112,25 @@ export const RemotionRoot: React.FC = () => (
       height={TINGGI}
     />
     <Composition
+      id="TigaKesalahanBukaPo"
+      component={TigaKesalahanBukaPo}
+      durationInFrames={DURASI_TIGA_KESALAHAN}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
       id="SiapaSudahBayarBerapa"
       component={SiapaSudahBayarBerapa}
       durationInFrames={DURASI_SIAPA_SUDAH_BAYAR}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="SemuaAdminLihatKeuangan"
+      component={SemuaAdminLihatKeuangan}
+      durationInFrames={DURASI_SEMUA_ADMIN}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}
