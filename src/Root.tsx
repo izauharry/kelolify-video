@@ -6,6 +6,9 @@ import { DURASI_REKAP_PO, RekapPoDariChat } from "./video/RekapPoDariChat";
 import { BarangReadyLupaDitagih, DURASI_BARANG_READY } from "./video/BarangReadyLupaDitagih";
 import { DURASI_RESELLER_FOTO, ResellerMintaFoto } from "./video/ResellerMintaFoto";
 import { AdminSakitSiapaYangPaham, DURASI_ADMIN_SAKIT } from "./video/AdminSakitSiapaYangPaham";
+import { DURASI_SEMUA_ADMIN, SemuaAdminLihatKeuangan } from "./video/SemuaAdminLihatKeuangan";
+import { DURASI_TIGA_KESALAHAN, TigaKesalahanBukaPo } from "./video/TigaKesalahanBukaPo";
+import { Dari10Ke100Reseller, DURASI_DARI_10_KE_100 } from "./video/Dari10Ke100Reseller";
 import { DURASI_PALING_LARIS, PalingLarisPalingUntung } from "./video/PalingLarisPalingUntung";
 import { DURASI_STOK_OPNAME, StokOpnameMasihManual } from "./video/StokOpnameMasihManual";
 import { DURASI_TUNGGU_LENGKAP, TungguLengkapAtauKirimDulu } from "./video/TungguLengkapAtauKirimDulu";
@@ -77,6 +80,30 @@ export const RemotionRoot: React.FC = () => (
       id="BarangReadyLupaDitagih"
       component={BarangReadyLupaDitagih}
       durationInFrames={DURASI_BARANG_READY}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="Dari10Ke100Reseller"
+      component={Dari10Ke100Reseller}
+      durationInFrames={DURASI_DARI_10_KE_100}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="TigaKesalahanBukaPo"
+      component={TigaKesalahanBukaPo}
+      durationInFrames={DURASI_TIGA_KESALAHAN}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="SemuaAdminLihatKeuangan"
+      component={SemuaAdminLihatKeuangan}
+      durationInFrames={DURASI_SEMUA_ADMIN}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}
