@@ -1,6 +1,6 @@
 # R24 · Dari 10 ke 100 reseller, siap?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), suara disetujui 28 Des 2026 22.18 WIB; pratinjau disetujui 29 Des 2026 05.53 WIB, render penuh di AlbizaynPC
+- **Status:** naskah disetujui pemilik 28 Des 2026 20.35 WIB; suara Laras sudah dibuat (jangan dibuat ulang), suara disetujui 28 Des 2026 22.18 WIB; pratinjau disetujui 29 Des 2026 05.53 WIB; versi akhir disetujui 29 Des 2026 06.16 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 24 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `Dari10Ke100Reseller`
 - **Durasi:** ±43 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
