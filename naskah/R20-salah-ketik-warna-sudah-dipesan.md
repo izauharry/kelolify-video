@@ -1,6 +1,6 @@
 # R20 · Salah ketik warna, sudah dipesan?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 18.37 WIB; suara sudah dibuat, menunggu persetujuan
+- **Status:** naskah disetujui pemilik 28 Des 2026 18.37 WIB; suara disetujui 28 Des 2026 18.54 WIB; pratinjau 1 dikirim
 - **Seri:** Sehari Jadi Admin PO, episode 20 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SalahKetikWarnaSudahDipesan`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps

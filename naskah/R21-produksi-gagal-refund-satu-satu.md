@@ -1,6 +1,6 @@
 # R21 · Produksi gagal, refund satu-satu?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 18.37 WIB; suara sudah dibuat, menunggu persetujuan
+- **Status:** naskah disetujui pemilik 28 Des 2026 18.37 WIB; suara disetujui 28 Des 2026 18.54 WIB; pratinjau 1 dikirim
 - **Seri:** Sehari Jadi Admin PO, episode 21 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `ProduksiGagalRefundSatuSatu`
 - **Durasi:** ±48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps

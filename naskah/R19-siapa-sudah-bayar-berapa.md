@@ -1,6 +1,6 @@
 # R19 · Siapa sudah bayar berapa?
 
-- **Status:** naskah disetujui pemilik 28 Des 2026 18.37 WIB; suara sudah dibuat, menunggu persetujuan
+- **Status:** naskah disetujui pemilik 28 Des 2026 18.37 WIB; suara disetujui 28 Des 2026 18.54 WIB; pratinjau 1 dikirim
 - **Seri:** Sehari Jadi Admin PO, episode 19 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SiapaSudahBayarBerapa`
 - **Durasi:** ±47 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
