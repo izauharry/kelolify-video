@@ -295,6 +295,9 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Nomor dokumen toko sendiri (`INV2612270001`, `KRM2612270001`) bukan data pribadi dan tidak dihitung cek-sop (A35). Email akun admin di menu Akun ikut disamarkan (A35), juga saat halamannya digulir.
 5ai-2. **Sorot potongan nomor memakai `rapat`** (A35, 27 Des 2026): sela antarhuruf ±1 px, sedangkan garis kotak ±3 px, jadi kotak biasa di "0001" pada INV2612270001 menutupi
    angka sebelahnya walaupun cek-sop lolos. Isi `kotak: {…, "rapat": true}` di `<EP>-geser.json` dengan letak huruf yang tepat: yang tampil hanya garis atas dan bawah.
+5ah-2. **Sesudah menyamarkan, OCR ulang semua potret hasilnya** (A16, 29 Des 2026): satu nomor resi (`JX0051209A`) lolos karena OCR pertama salah membacanya. Cari
+   juga pola campuran huruf dan angka, bukan hanya deret angka, lalu lihat lembar potret video jadinya sebelum dikirim. Tombol lama yang diganti lewat gambar dicari
+   dengan pencocokan gambar di semua posisi layar: "Cetak Label Alamat" di bab 9 dan 10 terlewat karena letaknya 156 px lebih bawah daripada di bab 13.
 5ai-3. **Aturan rekaman pemilik** (29 Des 2026): rekam hanya di contoh.kelolify.com; resi marketplace selalu PDF tiruan dan alamat selalu karangan (tetap disamarkan, 5ah);
    nama atau akun toko lain tidak boleh tampil karena video yang sama tayang di semua toko penyewa. Dicek dengan melihat potret tiap layar.
 5ag-2. **Judul pembuka utuh** (A20, 25 Des 2026): `sorotJudul` tidak bisa membungkus, jadi maksimal 18 huruf; sorot kata intinya saja (cek-sop). Lihat juga
