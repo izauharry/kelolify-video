@@ -1,6 +1,6 @@
 # T16 · Simulasi dropship Shopee sampai untung (serial tutorial pembeli)
 
-- **Status:** draf, menunggu persetujuan pemilik. Diminta pemilik 29 Des 2026 06.22 WIB ("1 video khusus untuk simulasi drop ship shopee").
+- **Status:** naskah disetujui pemilik 29 Des 2026 09.31 WIB; suara menunggu kredit ElevenLabs dan pengecekan istilah Seller Centre. Diminta pemilik 29 Des 2026 06.22 WIB ("1 video khusus untuk simulasi drop ship shopee").
 - **Data:** `naskah/tutorial/16-simulasi-dropship-shopee.json`. SOP: skill `buat-episode` §7b. Sapaan kamu.
 - **Batas isi:** ep11 = memasang produk di Shopee. Ep14 = tiga resi sekaligus dalam satu PDF. Ep16 = satu pesanan dari masuk sampai untung.
 

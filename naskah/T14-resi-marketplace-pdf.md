@@ -1,6 +1,6 @@
 # T14 · Punya resi Shopee? Kirim PDF-nya saja (serial tutorial pembeli)
 
-- **Status:** naskah disetujui pemilik 29 Des 2026 06.16 WIB. Diminta pemilik 29 Des 2026 (alur kirim baru). Suara dibuat 29 Des 2026 (Laras, eleven_v4), menunggu ACC pemilik; belum direkam.
+- **Status:** naskah disetujui pemilik 29 Des 2026 06.16 WIB. Diminta pemilik 29 Des 2026 (alur kirim baru). Suara dibuat 29 Des 2026 (Laras, eleven_v4), di-ACC pemilik 29 Des 09.31 WIB.
 - **Data:** `naskah/tutorial/14-resi-marketplace-pdf.json`. SOP: skill `buat-episode` §7b. Sapaan kamu.
 
 ## Cerita
