@@ -121,4 +121,25 @@ module.exports = {
     await S(R, { css: 'a, button', t: /^Dikemas/ }, 38, 'resinya', 'tiga paket');
   },
   cek: async (R) => { await R.foto('l6'); await R.teks(1600); },
+  /** Langkah terakhir ep11 (k52–k58) di jendela 600 × 540: UKURAN=600x540. Berhenti sebelum tagihan dibuat. */
+  ep11: async (R) => {
+    await R.page.setViewportSize({ width: 600, height: 540 });
+    await keep(R); await R.segmen('08');
+    await K(R, { css: 'label, button', t: 'Semua' }, 52, 'centang', 'Semua');
+    await K(R, b(/^Buat Tagihan \+ Kirim Barang/), 52, 'Buat', 'Buat Tagihan + Kirim Barang', { muat: async () => { await R.jeda(1200); await R.ketuk(b(/^Lanjut/)); await R.el(b(/^Resi sendiri/), 20000); await R.jeda(500); } });
+    await K(R, b(/^Resi sendiri/), 53, 'Resi', 'Resi sendiri'); await G(R, { css: 'label, button', t: /Unggah PDF resi/ }, 53, 'lalu', 300, 400);
+    await K(R, { css: 'label, button', t: /Unggah PDF resi/ }, 53, 'Unggah', 'Unggah PDF resi', { aksi: async () => {}, muat: () => unggah(R) });
+    const u = R.page.url();
+    await papan(R, `${kepala('resi-shopee.pdf', '3 halaman')}<div class="isi" style="max-width:420px;margin:0 auto">${[0, 1, 2].map((i) => `<div class="lembar">${resi(i)}</div>`).join('')}</div>`);
+    await R.diam({ k: 54, w: 'PDF', label: 'PDF resi' }); await S(R, { css: '.atas b' }, 54, 'PDF', 'resi-shopee.pdf', { w2: 'Shop.' });
+    await S(R, { css: '.tuju', n: 0 }, 55, 'Alamat', 'alamat pembeli', { w2: 'pembeli' }); await S(R, { css: '.kirim', n: 0 }, 55, 'nama', 'nama toko', { w2: 'situ.' });
+  },
+  ep11b: async (R) => {
+    await R.page.setViewportSize({ width: 600, height: 540 });
+    await keOngkir(R); await R.segmen('08', true); if (process.env.POTONG) R.potong(+process.env.POTONG);
+    await (await R.el({ t: 'Ongkir resinya' })).evaluate((e) => scrollTo(0, scrollY + e.getBoundingClientRect().top - 200)); await R.diam({ k: 56, w: 0.05, label: 'Ongkir resinya' });
+    await K(R, b(/^Sudah dibayar/), 56, 'Sudah#2', 'Sudah dibayar'); await R.foto('ongkir');
+    await K(R, b(/^Lanjut/), 57, 'fokus', 'Lanjut', { muat: () => R.el(b(/^Paket Berikutnya/), 20000) }); await R.foto('isi');
+    await R.page.setViewportSize({ width: 390, height: 844 });
+  },
 };
