@@ -1,0 +1,35 @@
+{
+ "07": {
+  "6": {
+   "gerak": "lebur"
+  }
+ },
+ "02": {
+  "4": {
+   "w": "tadi."
+  }
+ },
+ "04": {
+  "5": {
+   "w": "dan"
+  }
+ },
+ "08": {
+  "tambah": [
+   {
+    "no": 23,
+    "jenis": "sorot",
+    "label": "paket sekali jalan",
+    "nama": "paket sekali jalan",
+    "k": 45,
+    "w": "tiga",
+    "kotak": {
+     "x": 12,
+     "y": 264,
+     "w": 366,
+     "h": 411
+    }
+   }
+  ]
+ }
+}
