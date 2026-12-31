@@ -100,7 +100,7 @@ const Papannya: React.FC<{ t: number }> = ({ t }) => {
   const besok = t > 10.65;
   return (
     <>
-      <div style={{ position: "absolute", inset: 0, transform: `translateX(${1200 * (1 - m)}px) translateY(${-1300 * pergi}px)` }}>
+      <div style={{ position: "absolute", inset: 0, transform: `translateX(${1200 * (1 - m) - 1300 * pergi}px)` }}>
         <Benda p={{ x: PAPAN.x, y: PAPAN.y, r: rontok ? Math.sin(t * 40) * 1.6 * (1 - maju01(t, DENTANG, 0.6)) : 0 }} w={PAPAN.w} h={PAPAN.h}><Papan grup={taruh(t, 5.75, 0.35)} /></Benda>
         <Benda z={2} p={turun} w={620} h={400}><Pengumuman /></Benda>
       </div>

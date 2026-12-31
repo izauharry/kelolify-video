@@ -18,19 +18,20 @@ export const DURASI_DUA_BELAS_ALAMAT = durasiDenganOutro(DURASI_ISI);
 
 // ───────────────────────── Data: dua belas pembeli Butik Aisyah, sama di semua adegan (fiktif) ─────────────────────────
 
+/** Kecamatan disamarkan titik (SOP 5ah), walau alamatnya fiktif. */
 const PEMBELI: readonly { nama: string; kec: string; jenis: "baju" | "hijab"; kain: WarnaKain }[] = [
-  { nama: "Bu Sinta", kec: "Coblong", jenis: "baju", kain: "dusty" },
-  { nama: "Bu Wati", kec: "Tebet", jenis: "hijab", kain: "olive" },
-  { nama: "Mbak Dewi", kec: "Rungkut", jenis: "baju", kain: "sage" },
-  { nama: "Bu Rina", kec: "Laweyan", jenis: "baju", kain: "navy" },
-  { nama: "Mbak Ayu", kec: "Beji", jenis: "hijab", kain: "dusty" },
-  { nama: "Bu Lilis", kec: "Sukun", jenis: "baju", kain: "mocca" },
-  { nama: "Bu Nur", kec: "Cibiru", jenis: "hijab", kain: "krem" },
-  { nama: "Mbak Tika", kec: "Tembalang", jenis: "baju", kain: "maroon" },
-  { nama: "Bu Yuni", kec: "Jagakarsa", jenis: "hijab", kain: "sage" },
-  { nama: "Bu Endah", kec: "Klojen", jenis: "baju", kain: "olive" },
-  { nama: "Mbak Fitri", kec: "Gubeng", jenis: "hijab", kain: "navy" },
-  { nama: "Bu Ratna", kec: "Serpong", jenis: "baju", kain: "dusty" },
+  { nama: "Bu Sinta", kec: "Kec. ••••••", jenis: "baju", kain: "dusty" },
+  { nama: "Bu Wati", kec: "Kec. ••••", jenis: "hijab", kain: "olive" },
+  { nama: "Mbak Dewi", kec: "Kec. ••••••", jenis: "baju", kain: "sage" },
+  { nama: "Bu Rina", kec: "Kec. ••••••", jenis: "baju", kain: "navy" },
+  { nama: "Mbak Ayu", kec: "Kec. ••••", jenis: "hijab", kain: "dusty" },
+  { nama: "Bu Lilis", kec: "Kec. ••••", jenis: "baju", kain: "mocca" },
+  { nama: "Bu Nur", kec: "Kec. •••••", jenis: "hijab", kain: "krem" },
+  { nama: "Mbak Tika", kec: "Kec. •••••••", jenis: "baju", kain: "maroon" },
+  { nama: "Bu Yuni", kec: "Kec. •••••••", jenis: "hijab", kain: "sage" },
+  { nama: "Bu Endah", kec: "Kec. •••••", jenis: "baju", kain: "olive" },
+  { nama: "Mbak Fitri", kec: "Kec. •••••", jenis: "hijab", kain: "navy" },
+  { nama: "Bu Ratna", kec: "Kec. ••••••", jenis: "baju", kain: "dusty" },
 ];
 
 /** Baris titik: nomor HP dan alamat jalan selalu disamarkan. */

@@ -17,7 +17,7 @@ Dicek ke repo Kelolify `d9fc057` (31 Des 2026).
 - Nama dan nomor HP dipisah sendiri, kecamatannya ditebak dari direktori kecamatan dan bisa dikoreksi per alamat. Karena itu Sari diperlihatkan mengecek.
 - Barang dibagi di langkah **Isi Paket**, lalu langkah **Kurir**: satu kurir untuk semua paket, bisa diganti per paket.
 - Satu alamat = satu tagihan = satu paket, dibuat sekaligus (maksimal 20) dan dibayar sekali (`/orders/pay?inv=a,b,c`).
-- Beda dengan R15 (nama pengirim dropship). Nomor HP dan alamat di layar berupa titik. Nama dan jumlah fiktif.
+- Beda dengan R15 (nama pengirim dropship). Nomor HP, alamat, dan kecamatan di layar berupa titik (SOP 5ah). Nama dan jumlah fiktif.
 
 ## Narasi
 Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks layar tetap ejaan asli.
