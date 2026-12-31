@@ -1,6 +1,6 @@
 # R26 · Retur, buktinya di chat mana?
 
-- **Status:** naskah draf, menunggu persetujuan pemilik (https://claude.ai/artifact/3kHUFiVnfZzFC4feeSBmu7)
+- **Status:** naskah disetujui pemilik 31 Des 2026 07.15 WIB (https://claude.ai/artifact/3kHUFiVnfZzFC4feeSBmu7)
 - **Seri:** Sehari Jadi Admin PO, episode 26 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `ReturBuktinyaDiChatMana`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
