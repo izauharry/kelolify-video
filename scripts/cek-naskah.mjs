@@ -19,7 +19,7 @@ if (!berkas) {
 }
 const ep = JSON.parse(readFileSync(berkas, "utf8"));
 const kamus = JSON.parse(readFileSync("naskah/tutorial/kamus-istilah.json", "utf8"));
-const admin = ep.seri === "admin"; // serial admin: sapaan Anda + istilah layar admin
+const admin = ep.seri === "admin" || ep.seri === "affiliate"; // serial admin dan program affiliate: sapaan Anda + istilah layar admin
 const kamusAdmin = admin ? JSON.parse(readFileSync("naskah/tutorial/kamus-istilah-admin.json", "utf8")).layar : [];
 const istilah = [...kamus.layar, ...kamusAdmin].map((x) => x.istilah).concat(kamus.kosakata).map((s) => s.toLowerCase());
 const hasil = [];
