@@ -77,3 +77,11 @@ export const Plakat: React.FC<{ w: number; h?: number; ukuran?: number; sorot?: 
 export const Centang: React.FC<{ s?: number }> = ({ s = 66 }) => (
   <svg width={s} height={s} viewBox="0 0 66 66" style={{ display: "block", flexShrink: 0 }} aria-hidden><circle cx="33" cy="33" r="33" fill="#33723F" /><path d="M18 34 L29 45 L49 23" stroke={warna.kertas} strokeWidth="8" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
+
+/** Meja rendah serial Reels, tepi atasnya di `y`. `lebar` memanjang ke kiri dan kanan layar. */
+export const MejaRendah: React.FC<{ y?: number }> = ({ y = 1300 }) => (
+  <div style={{ position: "absolute", left: -500, width: 2100, top: y, height: 900, backgroundColor: "#120E4A" }}>
+    <div style={{ height: 12, backgroundColor: warna.navyTerang }} />
+    <div style={{ height: 32, backgroundColor: "#1D1870" }} />
+  </div>
+);
