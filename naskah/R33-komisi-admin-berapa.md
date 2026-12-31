@@ -1,6 +1,6 @@
 # R33 · Komisi admin bulan ini berapa?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** draf, menunggu persetujuan pemilik (https://claude.ai/artifact/YGutQk7Nu8jmravj4j6EnR)
 - **Seri:** Sehari Jadi Admin PO, episode 33 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `KomisiAdminBerapa`
 - **Durasi:** ±47 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
