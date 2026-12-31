@@ -271,7 +271,7 @@ const Hasil: React.FC<{ t: number }> = ({ t }) => {
         </div>
       </Benda>
       {ADMIN.map((a, i) => {
-        const p = lintasan(t, [[BAGIAN[i] - 0.1, { x: 345, y: 1000, s: 0.3 }], [BAGIAN[i] + 0.35, { x: i ? 648 : 42, y: 1190, s: 1, r: i ? 3 : -3 }, 160]]);
+        const p = lintasan(t, [[BAGIAN[i] - 0.1, { x: 345, y: 1000, s: 0.3 }], [BAGIAN[i] + 0.35, { x: i ? 622 : 66, y: 1236, s: 1, r: i ? 3 : -3 }, 160]]);
         return t > BAGIAN[i] - 0.1 ? <Benda key={a.nama} z={5} p={p} w={330} h={210}><Amplop nama={a.nama} isi={rp(komisi(a.jual))} /></Benda> : null;
       })}
     </div>
@@ -292,7 +292,7 @@ const Ajakan: React.FC<{ t: number }> = ({ t }) => {
       <SariPanggung t={t + 0.6} p={{ x: 344, y: 640, s: 1.3 }} raut="senang" {...PEMILIK} />
       <Benda p={{ x: 283, y: 1090 + 420 * simpan }} w={460} h={230}><Kalkulator layar="0" /></Benda>
       <MejaRendah y={MEJA_Y} />
-      {ADMIN.map((a, i) => <Benda key={a.nama} z={4} p={{ x: (i ? 700 : 20) - 12, y: 1130 - 26 * Math.sin(bagi * Math.PI), s: 0.88 * taruh(t, 35.6 + i * 0.15, 0.35), r: i ? 4 : -4 }} w={330} h={210}><Amplop nama={a.nama} isi={rp(komisi(a.jual))} /></Benda>)}
+      {ADMIN.map((a, i) => <Benda key={a.nama} z={4} p={{ x: i ? 636 : 46, y: 1130 - 26 * Math.sin(bagi * Math.PI), s: 0.88 * taruh(t, 35.6 + i * 0.15, 0.35), r: i ? 4 : -4 }} w={330} h={210}><Amplop nama={a.nama} isi={rp(komisi(a.jual))} /></Benda>)}
     </div>
   );
 };
