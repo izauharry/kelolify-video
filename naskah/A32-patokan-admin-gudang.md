@@ -1,5 +1,6 @@
 # A32 · Patokan kerja admin gudang (serial tutorial admin)
 
+- **Revisi 29 Des 2026:** sebagian kalimat diganti untuk alur kirim baru, lihat `naskah/revisi-alur-kirim-baru.md`. JSON-nya yang berlaku.
 - **Status:** naskah disetujui pemilik 25 Des 2026 22.32 WIB.
 - **Data:** `naskah/tutorial/A32-patokan-admin-gudang.json` (13 langkah, 121 kalimat, perkiraan 9,5 menit). SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** admin gudang dan pemilik toko penyewa, sapaan Anda.

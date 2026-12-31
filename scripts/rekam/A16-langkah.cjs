@@ -11,6 +11,7 @@ const isi = async (R, d, v) => { await (await R.el(d)).evaluate((e) => { e.focus
 const lepas = (R) => R.page.evaluate(() => document.activeElement?.blur());
 const cek = (R, n) => R.foto(`cek-${n}`);
 const D = (id) => `/admin/orders/pengiriman/${id}`, LIST = (s) => `/admin/orders?tab=pengiriman&sub=${s}`;
+const SINTA = 'f75e2fd2-2047-42a2-88a1-a56f4a02ec00', WATI = '4b3c4107-c991-477a-b3e4-1dd3c5d09379';
 const INTAN = '33886569-7b07-4ae6-90ff-09ab767966f4', SALWA = '7c405627-d17f-4dc3-99e7-9c4457891430', INTAN1 = '5ee6d50d-88b9-47d1-b4aa-080bd942ac76', INTAN2 = '3cb55cba-db1c-4048-b9ee-9e2cce444465', FIRA = '2c8a3efd-c7d6-4a9f-9869-dcd1f43b9c10', BELLA = 'ebe69956-446d-40a7-9cb5-86bf46bc99f3';
 /** Kartu paket di daftar (nomor kirim 8 huruf) dan elemen di dalamnya. */
 const kp = (id) => ({ t: new RegExp(`^No\\. Kirim: ?#${id.slice(0, 8)}`, 'i'), naik: 'kartu' }), di = (id, t, naik = 0) => ({ t, dalam: kp(id), naik });
@@ -504,5 +505,31 @@ await R.ketuk(b); await R.el(L('Ya, Kirim Duluan')); await R.jeda(1200); await s
     await R.klik(pb, { k: 167, w: 0.3, nama: 'Paket Belum Diterima', muat: ada(R, tb('Detail Pengiriman'), 2500) }); await cek(R, '19f'); await R.sorot({ t: /^Paket Dikirim 14 hari lalu/ }, { k: 167, w: '14', w2: -0.05, nama: '14 hari lebih', tepi: 5 });
     await daftar(R, 'dikemas', kp(INTAN)); await R.diam({ k: 168, w: 0.1, label: 'Dikemas' }); await R.klik(sub('Siap Kirim'), { k: 168, w: 'semua', nama: 'Siap Kirim', muat: async () => R.jeda(2500) }); await R.klik(sub('Sedang Dikirim'), { k: 168, w: 'jelas', nama: 'Sedang Dikirim', muat: ada(R, kp(FIRA), 1500) }); await cek(R, '19g');
     await R.gulir(kp(FIRA), 400, { k: 169, w: 0.2, ms: 1200 });
+  },
+  /** Pengganti alur kirim baru (29 Des 2026), paket Rani dari ep14 dan ep15. k = nomor kalimat SESUDAH tiga kalimat baru disisipkan (lama 140 = 143). */
+  gSiap: async (R) => { for (const id of [SINTA, WATI]) { await R.buka(D(id)); await R.ketuk(tb('Tandai Siap Kirim')); await R.jeda(3500); await cek(R, id.slice(0, 4)); } },
+  g13: async (R) => {
+    const cb = (id) => ({ css: 'input[type=checkbox]', dalam: kp(id) });
+    await daftar(R, 'siap-kirim', kp(SINTA)); await R.segmen('13'); await R.diam({ k: 118, w: 'Kembali', label: 'Siap Kirim' }); await R.gulir(kp(WATI), 330, { k: 118, w: 'Siap', ms: 500 });
+    await R.klik(cb(WATI), { k: 118, w: 'centang', nama: 'centang Bu Wati', muat: async () => R.jeda(700) }); await R.gulir(kp(SINTA), 330, { k: 119, w: 0, ms: 400 });
+    await R.klik(cb(SINTA), { k: 119, w: 'muncul', nama: 'centang Bu Sinta', muat: async () => R.jeda(700) });
+    await R.sorot({ css: 'button', t: /^Cetak Label/ }, { k: 119, w: 'Cetak', w2: -0.05, nama: 'Cetak Label (2)', tepi: 3 }); await cek(R, '13e');
+  },
+  g16: async (R) => {
+    const PDF = '686b0a42-39f7-4643-bc59-9259e4e262ef', NOMOR = 'b0068be0-bb5d-4854-b67b-bfa8d6910974', cr = tb(/^Cetak Resi dari Pembeli/), cl = tb(/^Cetak Label Resi 10/), gr = tb('Ganti Resi');
+    await daftar(R, 'dikemas', kp(PDF)); await keY(R, kp(PDF), 420); await R.segmen('16');
+    await R.sorot([di(PDF, 'Resi Sendiri')], { k: 137, w: 'caranya', w2: -0.05, nama: 'label khusus', tepi: 5 });
+    await R.sorot(di(PDF, 'Resi Sendiri'), { k: 138, w: 'Resi', w2: 'artinya', nama: 'Resi Sendiri', tepi: 5 }); await R.sorot(di(PDF, /^Ongkir/), { k: 138, w: 'memesan', w2: -0.05, nama: 'Ongkir dibayarkan pembeli', tepi: 4 }); await cek(R, '16a');
+    await R.klik({ css: 'main button,main a', t: 'Detail', dalam: kp(PDF) }, { k: 139, w: 'Detail,', nama: 'Detail', muat: ada(R, cr, 2000) });
+    await R.gulir(cr, 470, { k: 139, w: 'lalu', ms: 500 }); await R.sorot(cr, { k: 139, w: 'Cetak', w2: -0.05, nama: 'Cetak Resi dari Pembeli (PDF)', tepi: 4 }); await cek(R, '16b');
+    await buka(R, D(PDF), cr); await R.diam({ k: 140, w: 0.05, label: 'Tujuan Pengiriman' }); await R.sorot({ t: /^Nama penerima, alamat, dan pengirimnya/ }, { k: 140, w: 'sudah', w2: -0.05, nama: 'alamat ada di resi', tepi: 5 });
+    await buka(R, D(NOMOR), cl); await keY(R, cl, 470); await R.diam({ k: 141, w: 0.05, label: 'Detail paket bernomor resi' }); await R.sorot({ t: /^SPX•+04$/ }, { k: 141, w: 'nomor', w2: 'resinya,', nama: 'nomor resi', tepi: 5 }); await R.sorot(cl, { k: 141, w: 'Cetak', w2: -0.05, nama: 'Cetak Label Resi 10×10', tepi: 4 }); await cek(R, '16c');
+    await R.sorot(gr, { k: 142, w: 'Ganti', w2: -0.05, nama: 'Ganti Resi', tepi: 4 });
+  },
+  g19: async (R) => {
+    const cb = { css: 'input[type=checkbox]', dalam: kp(SINTA) }, bar = (t) => ({ css: 'button', t, n: -1 });
+    await daftar(R, 'siap-kirim', kp(SINTA)); await R.segmen('19'); await R.diam({ k: 166, w: 0.1, label: 'Siap Kirim' }); await R.sorot(tb('Rekap Produk'), { k: 166, w: 'ambil', w2: 'barangnya,', nama: 'Rekap Produk', tepi: 4 });
+    await R.klik(cb, { k: 166, w: 'kemas,', nama: 'centang Bu Sinta', muat: async () => R.jeda(900) }); await R.sorot(bar(/^Cetak Label/), { k: 166, w: 'cetak', w2: -0.05, nama: 'Cetak Label', tepi: 3 });
+    await R.sorot(bar(/^Tandai Sedang Dikirim/), { k: 167, w: 'tandai', w2: -0.05, nama: 'Tandai Sedang Dikirim', tepi: 4 }); await cek(R, '19b');
   },
 };
