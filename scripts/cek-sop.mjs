@@ -179,7 +179,8 @@ for (const t of rek.ketukan) {
 // 4e. Klik tidak terlambat dari narasinya (pemilik 22 Des, ep4 1:13: "animasinya terlambat"): tombol yang disebut
 // di kalimat (`sorot` = nama tombolnya) diklik paling lambat 1,0 dtk sesudah namanya selesai diucapkan. Saat
 // ucapan diperkirakan dari letak nama di kalimat (meleset ±0,1 dtk terhadap hening di audio ep4).
-for (const { k, akhir } of urut) {
+for (const { k, akhir: ujung } of urut) {
+  const akhir = k.narasiGabung ? k.selesai : ujung; // satu berkas suara untuk dua kalimat: ujung kalimat ini, bukan ujung berkasnya
   if (!k.sorot || !k.teks.includes(k.sorot)) continue;
   const lama = akhir - k.mulai;
   const ucap = k.mulai + 0.1 + ((lama - 0.35) * (k.teks.indexOf(k.sorot) + k.sorot.length)) / k.teks.length;
@@ -280,7 +281,7 @@ const zoomKetukan = new Map();
     // "Mencari…" di bawah kotak cari, "Menghitung ulang…", dan sejenisnya = keadaan menunggu, sama dengan "Memuat" (A03).
     // 4r. Data pribadi terbaca di layar (26 Des 2026: YouTube menghapus A12 karena nomor WA + password di chat contoh, TikTok menghapus ep13 karena
     // informasi pribadi, padahal datanya fiktif). Nomor HP, password, email, alamat jalan, kode pos, resi, dan rekening wajib jadi titik
-    // (samarkan-data.py, atau samarkan-rekaman.py untuk rekaman jadi). Titik kerap terbaca OCR sebagai 0000, 220 (A15), atau ..oooo: bukan temuan. Video jadi: cek-data-pribadi.py.
+    // (samarkan-data.py, atau samarkan-video.py untuk rekaman jadi). Titik kerap terbaca OCR sebagai 0000, 220 (A15), atau ..oooo: bukan temuan. Video jadi: cek-data-pribadi.py.
     // Nomor dokumen Kelolify (tahun 24-29, bulan, tanggal, 4 angka urut, mis. INV2612270001) yang huruf depannya terpisah di OCR = bukan data pribadi (A35).
     const DOKUMEN = /^2[4-9](?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])\d{4}$/;
     const PRIBADI = /(?<![\d.])(?:\+?62[ -]?|0)8\d{2}[ -]?\d{3,}|[\w.]+@[\w-]+\.\w+|\b[Pp]ass(?:word)?(?: ?:| (?:menjadi|adalah)) ?(?=\S*\d)\w{6,}|\bJ(?:l|alan)\.? [A-Z]\w+(?: \w+)? No\.? ?\d+|\bJ[XPT][A-Z]?\d{8,}|\bJNE(?=[O0]*[1-9])[\dO]{6,}|(?<![\d.])[1-9]\d{9,15}(?![\d.])|(?:Barat|Tengah|Timur|Jakarta|Banten|Bali|Yogyakarta)[.,]? \d{5}\b/g, terlihat = new Map();
