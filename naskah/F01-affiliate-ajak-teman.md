@@ -1,6 +1,6 @@
 # F01 · Program affiliate: ajak teman, dapat fee tiap bulan
 
-- **Status:** draf, menunggu persetujuan pemilik (31 Des 2026).
+- **Status:** naskah disetujui pemilik 31 Des 2026 21.49 WIB, ditambah versi promosi pendek di bawah 1 menit (kalimat langkah 1 dan ajakan penutup).
 - **Data:** `naskah/tutorial/F01-affiliate-ajak-teman.json` (semua kalimat). Berkas ini memuat fakta dan rencana.
 - **Panjang:** 93 kalimat, 13 langkah, perkiraan 6,5 menit, HP tegak 9:16, suara Laras.
 - **Penonton:** calon affiliator, sapaan Anda. Satu video: promosi, daftar, cara mengajak, dua cara tercatat, toko jadi, fee, tarik saldo.
