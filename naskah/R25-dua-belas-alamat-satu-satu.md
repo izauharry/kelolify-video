@@ -26,7 +26,7 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 |---|---|---|
 | 1 | Dua belas alamat, disalin satu-satu? | sama |
 | 2 | Butik Aisyah kirim daftarnya lewat chat. Dua belas pembeli, dua belas alamat. | sama |
-| 3 | Sari salin namanya, nomor HP-nya, lalu alamatnya. Baru sampai yang kelima, sudah ada yang tertukar. | Sari salin namanya, nomor hapé-nya, lalu alamatnya. Baru sampai yang kelima, sudah ada yang tertukar. |
+| 3 | Sari salin namanya, nomor HP-nya, lalu alamatnya. Baru sampai yang kelima, sudah ada yang tertukar. | Sari salin namanya, nomor hapénya, lalu alamatnya. Baru sampai yang kelima, sudah ada yang tertukar. |
 | 4 | Di Kelolify, semua alamat itu ditempel sekaligus di satu kotak. Nama, nomor HP, dan kecamatannya langsung terbaca. | Di Kelolifai, semua alamat itu ditempel sekaligus di satu kotak. Nama, nomor hapé, dan kecamatannya langsung terbaca. |
 | 5 | Sari cek sebentar, lalu bagi barangnya ke tiap paket. Kurirnya cukup dipilih sekali. | sama |
 | 6 | Dua belas paket, dua belas tagihan, jadinya sekaligus. Butik Aisyah cukup bayar sekali. | sama |
