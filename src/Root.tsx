@@ -14,6 +14,9 @@ import { DURASI_TIGA_KESALAHAN, TigaKesalahanBukaPo } from "./video/TigaKesalaha
 import { SatuTransferTagihanMana, DURASI_SATU_TRANSFER } from "./video/SatuTransferTagihanMana";
 import { UangLaciKurang, DURASI_UANG_LACI } from "./video/UangLaciKurang";
 import { KomisiAdminBerapa, DURASI_KOMISI_ADMIN } from "./video/KomisiAdminBerapa";
+import { DURASI_RESELLER_SETIA, ResellerSetiaDapatApa } from "./video/ResellerSetiaDapatApa";
+import { BolakBalikKeRak, DURASI_BOLAK_BALIK } from "./video/BolakBalikKeRak";
+import { DURASI_PO_BELUM_BUKA, PoBelumBukaSudahDitanya } from "./video/PoBelumBukaSudahDitanya";
 import { SudahDiumumkanAdaYangBaca, DURASI_SUDAH_DIUMUMKAN } from "./video/SudahDiumumkanAdaYangBaca";
 import { ReturBuktinyaDiChatMana, DURASI_RETUR_BUKTINYA } from "./video/ReturBuktinyaDiChatMana";
 import { DuaBelasAlamatSatuSatu, DURASI_DUA_BELAS_ALAMAT } from "./video/DuaBelasAlamatSatuSatu";
@@ -110,6 +113,14 @@ export const RemotionRoot: React.FC = () => (
       height={TINGGI}
     />
     <Composition
+      id="ResellerSetiaDapatApa"
+      component={ResellerSetiaDapatApa}
+      durationInFrames={DURASI_RESELLER_SETIA}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
       id="UangLaciKurang"
       component={UangLaciKurang}
       durationInFrames={DURASI_UANG_LACI}
@@ -118,9 +129,25 @@ export const RemotionRoot: React.FC = () => (
       height={TINGGI}
     />
     <Composition
+      id="BolakBalikKeRak"
+      component={BolakBalikKeRak}
+      durationInFrames={DURASI_BOLAK_BALIK}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
       id="KomisiAdminBerapa"
       component={KomisiAdminBerapa}
       durationInFrames={DURASI_KOMISI_ADMIN}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="PoBelumBukaSudahDitanya"
+      component={PoBelumBukaSudahDitanya}
+      durationInFrames={DURASI_PO_BELUM_BUKA}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}
