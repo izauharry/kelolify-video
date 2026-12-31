@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A39-banyak-paket-dropship",
   "potong": {
     "mulai": 0,
-    "selesai": 214.41
+    "selesai": 214.78
   },
   "langkah": [
     {
@@ -41,22 +41,22 @@
     {
       "nomor": 6,
       "judul": "Cetak Label sekaligus",
-      "mulai": 127.12
+      "mulai": 127.49
     },
     {
       "nomor": 7,
       "judul": "Klik Ganti Resi",
-      "mulai": 143.18
+      "mulai": 143.55
     },
     {
       "nomor": 8,
       "judul": "Kalau Anda yang membuatkan",
-      "mulai": 167.42
+      "mulai": 167.78
     },
     {
       "nomor": 9,
       "judul": "Urutan kerjanya",
-      "mulai": 203.53
+      "mulai": 203.9
     }
   ],
   "kalimat": [
@@ -248,163 +248,163 @@
     },
     {
       "mulai": 116.2,
-      "selesai": 121.42,
+      "selesai": 121.79,
       "teks": "Pelanggan hanya mengirim nomor resi? Tombolnya jadi Cetak Label Resi 10×10.",
       "sorot": "Cetak Label Resi 10×10",
-      "narasiDari": "[friendly] Pelanggan hanya mengirim nomor resi? Tombolnya jadi Cetak Label Resi sepuluh kali sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[friendly] Pelanggan hanya mengirim nomor resi? Tombolnya jadi, Cetak Label Resi, sepuluh kali sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/26.mp3"
     },
     {
-      "mulai": 121.77,
-      "selesai": 126.37,
+      "mulai": 122.14,
+      "selesai": 126.74,
       "teks": "PDF resinya terhapus otomatis 30 hari setelah paketnya diterima.",
       "narasiDari": "[warmly] Pe de ef resinya terhapus otomatis tiga puluh hari setelah paketnya diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/27.mp3"
     },
     {
-      "mulai": 127.12,
-      "selesai": 130.23,
+      "mulai": 127.49,
+      "selesai": 130.59,
       "teks": "Tiga paket tidak perlu dibuka satu per satu.",
       "narasiDari": "[friendly] Tiga paket tidak perlu dibuka satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/28.mp3"
     },
     {
-      "mulai": 130.58,
-      "selesai": 133.66,
+      "mulai": 130.94,
+      "selesai": 134.03,
       "teks": "Kembali ke Pengiriman, lalu centang ketiganya.",
       "narasiDari": "[friendly] Kembali ke Pengiriman, lalu centang ketiganya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/29.mp3"
     },
     {
-      "mulai": 134.01,
-      "selesai": 137.77,
+      "mulai": 134.38,
+      "selesai": 138.14,
       "teks": "Klik Cetak Label. Ketiga resinya jadi satu cetakan.",
       "sorot": "Cetak Label",
       "narasiDari": "[cheerfully] Klik Cetak Label. Ketiga resinya jadi satu cetakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/30.mp3"
     },
     {
-      "mulai": 138.12,
-      "selesai": 142.43,
+      "mulai": 138.49,
+      "selesai": 142.8,
       "teks": "Paket biasa juga bisa ikut dicentang. Yang keluar label alamatnya.",
       "narasiDari": "[friendly] Paket biasa juga bisa ikut dicentang. Yang keluar label alamatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/31.mp3"
     },
     {
-      "mulai": 143.18,
-      "selesai": 147.26,
+      "mulai": 143.55,
+      "selesai": 147.62,
       "teks": "Rani mengabari, satu resinya salah. Buka Detail paketnya.",
       "narasiDari": "[friendly] Rani mengabari, satu resinya salah. Buka Detail paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/32.mp3"
     },
     {
-      "mulai": 147.61,
-      "selesai": 152.39,
+      "mulai": 147.97,
+      "selesai": 152.75,
       "teks": "Klik Ganti Resi, lalu unggah PDF pengganti atau tempel nomornya.",
       "sorot": "Ganti Resi",
       "narasiDari": "[friendly] Klik Ganti Resi, lalu unggah pe de ef pengganti atau tempel nomornya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/33.mp3"
     },
     {
-      "mulai": 152.74,
-      "selesai": 155.14,
+      "mulai": 153.1,
+      "selesai": 155.51,
       "teks": "Setelah itu, klik Simpan Resi.",
       "sorot": "Simpan Resi",
       "narasiDari": "[friendly] Setelah itu, klik Simpan Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/34.mp3"
     },
     {
-      "mulai": 155.49,
-      "selesai": 159.41,
+      "mulai": 155.86,
+      "selesai": 159.78,
       "teks": "Resi lama sudah tercetak? Buang, lalu cetak lagi yang baru.",
       "narasiDari": "[friendly] Resi lama sudah tercetak? Buang, lalu cetak lagi yang baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/35.mp3"
     },
     {
-      "mulai": 159.76,
-      "selesai": 162.66,
+      "mulai": 160.13,
+      "selesai": 163.02,
       "teks": "Rani juga bisa menggantinya sendiri dari akunnya.",
       "narasiDari": "[warmly] Rani juga bisa menggantinya sendiri dari akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/36.mp3"
     },
     {
-      "mulai": 163.01,
-      "selesai": 166.67,
+      "mulai": 163.37,
+      "selesai": 167.03,
       "teks": "Resi hanya bisa diganti sebelum paketnya ditandai dikirim.",
       "narasiDari": "[friendly] Resi hanya bisa diganti sebelum paketnya ditandai dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/37.mp3"
     },
     {
-      "mulai": 167.42,
-      "selesai": 171.1,
+      "mulai": 167.78,
+      "selesai": 171.47,
       "teks": "Ada pelanggan yang mengirim resi atau daftar alamatnya lewat WhatsApp?",
       "narasiDari": "[friendly] Ada pelanggan yang mengirim resi atau daftar alamatnya lewat WhatsApp? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/38.mp3"
     },
     {
-      "mulai": 171.45,
-      "selesai": 176.67,
+      "mulai": 171.82,
+      "selesai": 177.04,
       "teks": "Anda bisa membuatkan pengirimannya. Buka Keep pelanggan itu, lalu centang barangnya.",
       "narasiDari": "[warmly] Anda bisa membuatkan pengirimannya. Buka kip pelanggan itu, lalu centang barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/39.mp3"
     },
     {
-      "mulai": 177.02,
-      "selesai": 180.47,
+      "mulai": 177.39,
+      "selesai": 180.84,
       "teks": "Barangnya belum ditagih? Klik Buat Tagihan + Kirim.",
       "sorot": "Buat Tagihan + Kirim",
       "narasiDari": "[friendly] Barangnya belum ditagih? Klik Buat Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/40.mp3"
     },
     {
-      "mulai": 180.82,
-      "selesai": 183.9,
+      "mulai": 181.19,
+      "selesai": 184.27,
       "teks": "Kalau barangnya sudah lunas, klik Request Kirim.",
       "sorot": "Request Kirim",
       "narasiDari": "[friendly] Kalau barangnya sudah lunas, klik Request Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/41.mp3"
     },
     {
-      "mulai": 184.25,
-      "selesai": 188.25,
+      "mulai": 184.62,
+      "selesai": 188.62,
       "teks": "Ada PDF resi? Pilih Resi sendiri, lalu unggah filenya.",
       "sorot": "Resi sendiri",
       "narasiDari": "[friendly] Ada pe de ef resi? Pilih Resi sendiri, lalu unggah filenya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/42.mp3"
     },
     {
-      "mulai": 188.6,
-      "selesai": 193.59,
+      "mulai": 188.97,
+      "selesai": 193.96,
       "teks": "Kalau daftar alamat, pilih Kurir toko, lalu tempel semua alamatnya sekaligus.",
       "sorot": "Kurir toko",
       "narasiDari": "[friendly] Kalau daftar alamat, pilih Kurir toko, lalu tempel semua alamatnya sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/43.mp3"
     },
     {
-      "mulai": 193.94,
-      "selesai": 197.7,
+      "mulai": 194.31,
+      "selesai": 198.07,
       "teks": "Isi barang tiap paket, lalu periksa lagi di layar Konfirmasi.",
       "narasiDari": "[friendly] Isi barang tiap paket, lalu periksa lagi di layar Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/44.mp3"
     },
     {
-      "mulai": 198.05,
-      "selesai": 202.78,
+      "mulai": 198.42,
+      "selesai": 203.15,
       "teks": "Kalau tagihannya sudah jadi, klik Tagih via WhatsApp. Pesannya sudah siap.",
       "sorot": "Tagih via WhatsApp",
       "narasiDari": "[warmly] Kalau tagihannya sudah jadi, klik Tagih via WhatsApp. Pesannya sudah siap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/45.mp3"
     },
     {
-      "mulai": 203.53,
-      "selesai": 209.98,
+      "mulai": 203.9,
+      "selesai": 210.35,
       "teks": "Jadi urutannya: setujui sekaligus, tunggu lunas, cetak resi, kemas, lalu kirim.",
       "narasiDari": "[friendly] Jadi urutannya: setujui sekaligus, tunggu lunas, cetak resi, kemas, lalu kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/46.mp3"
     },
     {
-      "mulai": 210.33,
-      "selesai": 213.91,
+      "mulai": 210.7,
+      "selesai": 214.28,
       "teks": "Coba di pelanggan dropship Anda hari ini. Selamat bekerja!",
       "narasiDari": "[cheerfully] Coba di pelanggan dropship Anda hari ini. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A39-banyak-paket-dropship/47.mp3"

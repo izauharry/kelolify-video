@@ -9,7 +9,7 @@
   "rekaman": "rekaman/16-simulasi-dropship-shopee",
   "potong": {
     "mulai": 0,
-    "selesai": 189.65
+    "selesai": 190.1
   },
   "langkah": [
     {
@@ -30,32 +30,32 @@
     {
       "nomor": 4,
       "judul": "Amankan barangnya di Keep",
-      "mulai": 64.26
+      "mulai": 64.52
     },
     {
       "nomor": 5,
       "judul": "Ambil resinya di Shopee",
-      "mulai": 78.68
+      "mulai": 78.94
     },
     {
       "nomor": 6,
       "judul": "Kirim PDF resinya ke toko",
-      "mulai": 98.74
+      "mulai": 99.0
     },
     {
       "nomor": 7,
       "judul": "Bayar Tagihan ke toko",
-      "mulai": 126.89
+      "mulai": 127.15
     },
     {
       "nomor": 8,
       "judul": "Toko yang kirim barangnya",
-      "mulai": 141.4
+      "mulai": 141.66
     },
     {
       "nomor": 9,
       "judul": "Kalau ada kendala",
-      "mulai": 166.52
+      "mulai": 166.96
     }
   ],
   "kalimat": [
@@ -124,226 +124,226 @@
     },
     {
       "mulai": 46.27,
-      "selesai": 50.5,
+      "selesai": 50.84,
       "teks": "Pagi ini ada pesanan. Dina dari Semarang beli satu tunik.",
-      "narasiDari": "[cheerfully] Pagi ini ada pesanan. Dina dari Semarang beli satu tunik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[cheerfully] Pagi ini, ada pesanan. Dina dari Semarang beli satu tunik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/10.mp3"
     },
     {
-      "mulai": 50.85,
-      "selesai": 55.37,
+      "mulai": 51.19,
+      "selesai": 55.63,
       "teks": "Di Seller Centre, buka Pesanan Saya, lalu klik Perlu Dikirim.",
       "sorot": "Perlu Dikirim",
-      "narasiDari": "[friendly] Di Seller Centre, buka Pesanan Saya, lalu klik Perlu Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[friendly] Di Seller Center, buka Pesanan Saya, lalu klik Perlu Dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/11.mp3"
     },
     {
-      "mulai": 55.72,
-      "selesai": 59.19,
+      "mulai": 55.98,
+      "selesai": 59.45,
       "teks": "Cek dulu warna, ukuran, dan batas waktu kirimnya.",
       "narasiDari": "[friendly] Cek dulu warna, ukuran, dan batas waktu kirimnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/12.mp3"
     },
     {
-      "mulai": 59.54,
-      "selesai": 63.51,
+      "mulai": 59.8,
+      "selesai": 63.77,
       "teks": "Jangan atur pengirimannya dulu. Kita amankan barangnya di toko.",
       "narasiDari": "[warmly] Jangan atur pengirimannya dulu. Kita amankan barangnya di toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/13.mp3"
     },
     {
-      "mulai": 64.26,
-      "selesai": 67.74,
+      "mulai": 64.52,
+      "selesai": 68.0,
       "teks": "Buka website toko, lalu cari Tunik Alnaira.",
       "narasiDari": "[friendly] Buka website toko, lalu cari Tunik Alnaira. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/14.mp3"
     },
     {
-      "mulai": 68.09,
-      "selesai": 71.27,
+      "mulai": 68.35,
+      "selesai": 71.54,
       "teks": "Pilih warna dan ukuran yang sama dengan pesanan Dina.",
       "narasiDari": "[friendly] Pilih warna dan ukuran yang sama dengan pesanan Dina. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/15.mp3"
     },
     {
-      "mulai": 71.62,
-      "selesai": 74.89,
+      "mulai": 71.89,
+      "selesai": 75.15,
       "teks": "Klik Tambah ke Keranjang, lalu klik Keep Produk.",
       "sorot": "Tambah ke Keranjang",
       "narasiDari": "[friendly] Klik Tambah ke Keranjang, lalu klik Kip Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/16.mp3"
     },
     {
-      "mulai": 75.24,
-      "selesai": 77.93,
+      "mulai": 75.5,
+      "selesai": 78.19,
       "teks": "Tuniknya sekarang sudah disimpan buat kamu.",
       "narasiDari": "[warmly] Tuniknya sekarang sudah disimpan buat kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/17.mp3"
     },
     {
-      "mulai": 78.68,
-      "selesai": 83.02,
+      "mulai": 78.94,
+      "selesai": 83.28,
       "teks": "Sekarang balik ke Shopee. Di pesanan Dina, klik Atur Pengiriman.",
       "sorot": "Atur Pengiriman",
       "narasiDari": "[friendly] Sekarang balik ke Syopi. Di pesanan Dina, klik Atur Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/18.mp3"
     },
     {
-      "mulai": 83.37,
-      "selesai": 87.65,
+      "mulai": 83.63,
+      "selesai": 87.91,
       "teks": "Mau dijemput kurir atau diantar ke counter? Tanya admin toko dulu, ya.",
       "narasiDari": "[friendly] Mau dijemput kurir atau diantar ke counter? Tanya admin toko dulu, ya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/19.mp3"
     },
     {
-      "mulai": 88.0,
-      "selesai": 93.07,
+      "mulai": 88.26,
+      "selesai": 93.33,
       "teks": "Kalau dijemput, alamat pickup harus alamat toko, bukan alamat rumahmu.",
       "narasiDari": "[warmly] Kalau dijemput, alamat pickup harus alamat toko, bukan alamat rumahmu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/20.mp3"
     },
     {
-      "mulai": 93.42,
-      "selesai": 97.99,
+      "mulai": 93.68,
+      "selesai": 98.25,
       "teks": "Setelah resinya keluar, cetak labelnya, lalu simpan sebagai PDF.",
       "narasiDari": "[friendly] Setelah resinya keluar, cetak labelnya, lalu simpan sebagai pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/21.mp3"
     },
     {
-      "mulai": 98.74,
-      "selesai": 103.76,
+      "mulai": 99.0,
+      "selesai": 104.02,
       "teks": "Kembali ke Keep, centang tuniknya, lalu klik Buat Tagihan + Kirim Barang.",
       "sorot": "Keep",
       "narasiDari": "[friendly] Kembali ke kip, centang tuniknya, lalu klik Buat Tagihan plus Kirim Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/22.mp3"
     },
     {
-      "mulai": 104.11,
-      "selesai": 107.76,
+      "mulai": 104.37,
+      "selesai": 108.02,
       "teks": "Cek jumlahnya, klik Lanjut, lalu pilih Resi sendiri.",
       "sorot": "Lanjut",
       "narasiDari": "[friendly] Cek jumlahnya, klik Lanjut, lalu pilih Resi sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/23.mp3"
     },
     {
-      "mulai": 108.11,
-      "selesai": 111.98,
+      "mulai": 108.37,
+      "selesai": 112.24,
       "teks": "Klik Unggah PDF resi, lalu pilih file dari Shopee tadi.",
       "sorot": "Unggah PDF resi",
       "narasiDari": "[friendly] Klik Unggah pe de ef resi, lalu pilih file dari Syopi tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/24.mp3"
     },
     {
-      "mulai": 112.33,
-      "selesai": 116.8,
+      "mulai": 112.59,
+      "selesai": 117.06,
       "teks": "Nama dan alamat Dina sudah ada di resi, jadi nggak perlu diketik.",
       "narasiDari": "[warmly] Nama dan alamat Dina sudah ada di resi, jadi nggak perlu diketik. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/25.mp3"
     },
     {
-      "mulai": 117.15,
-      "selesai": 121.01,
+      "mulai": 117.41,
+      "selesai": 121.27,
       "teks": "Ongkirnya sudah diurus Shopee, jadi pilih Sudah dibayar.",
       "sorot": "Sudah dibayar",
       "narasiDari": "[friendly] Ongkirnya sudah diurus Syopi, jadi pilih Sudah dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/26.mp3"
     },
     {
-      "mulai": 121.36,
-      "selesai": 126.14,
+      "mulai": 121.62,
+      "selesai": 126.4,
       "teks": "Klik Lanjut, cek sekali lagi, lalu klik Buat Tagihan + Kirim.",
       "sorot": "Lanjut",
       "narasiDari": "[friendly] Klik Lanjut, cek sekali lagi, lalu klik Buat Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/27.mp3"
     },
     {
-      "mulai": 126.89,
-      "selesai": 132.01,
+      "mulai": 127.15,
+      "selesai": 132.27,
       "teks": "Admin cek dulu tagihannya. Setelah itu, bayar Rp65.000 ke toko.",
       "narasiDari": "[friendly] Admin cek dulu tagihannya. Setelah itu, bayar enam puluh lima ribu rupiah ke toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/28.mp3"
     },
     {
-      "mulai": 132.36,
-      "selesai": 136.88,
+      "mulai": 132.62,
+      "selesai": 137.14,
       "teks": "Kok bayar duluan? Uang dari Shopee baru cair setelah pesanannya selesai.",
       "narasiDari": "[friendly] Kok bayar duluan? Uang dari Syopi baru cair setelah pesanannya selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/29.mp3"
     },
     {
-      "mulai": 137.23,
-      "selesai": 140.65,
+      "mulai": 137.49,
+      "selesai": 140.91,
       "teks": "Jadi, siapkan modal buat beberapa pesanan pertama.",
       "narasiDari": "[warmly] Jadi, siapkan modal buat beberapa pesanan pertama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/30.mp3"
     },
     {
-      "mulai": 141.4,
-      "selesai": 145.5,
+      "mulai": 141.66,
+      "selesai": 145.77,
       "teks": "Sudah lunas? Toko cetak resimu, kemas tuniknya, lalu kirim.",
       "narasiDari": "[friendly] Sudah lunas? Toko cetak resimu, kemas tuniknya, lalu kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/31.mp3"
     },
     {
-      "mulai": 145.85,
-      "selesai": 149.85,
+      "mulai": 146.12,
+      "selesai": 150.11,
       "teks": "Dina menerima paket atas nama tokomu, sesuai resi dari Shopee.",
       "narasiDari": "[friendly] Dina menerima paket atas nama tokomu, sesuai resi dari Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/32.mp3"
     },
     {
-      "mulai": 150.2,
-      "selesai": 153.41,
+      "mulai": 150.46,
+      "selesai": 153.68,
       "teks": "Kamu bisa pantau paketnya di Keep, bagian Pengiriman.",
       "sorot": "Pengiriman",
       "narasiDari": "[friendly] Kamu bisa pantau paketnya di kip, bagian Pengiriman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/33.mp3"
     },
     {
-      "mulai": 153.76,
-      "selesai": 158.68,
+      "mulai": 154.03,
+      "selesai": 159.12,
       "teks": "Barangnya sampai dan pesanannya selesai? Uangnya masuk ke saldo Shopee kamu.",
-      "narasiDari": "[cheerfully] Barangnya sampai dan pesanannya selesai? Uangnya masuk ke saldo Syopi kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasiDari": "[cheerfully] Barangnya sampai, dan pesanannya selesai? Uangnya masuk ke saldo Syopi kamu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/34.mp3"
     },
     {
-      "mulai": 159.03,
-      "selesai": 165.77,
+      "mulai": 159.47,
+      "selesai": 166.21,
       "teks": "Masuk Rp78.000, tadi bayar Rp65.000. Untungmu Rp13.000.",
       "narasiDari": "[cheerfully] Masuk tujuh puluh delapan ribu rupiah, tadi bayar enam puluh lima ribu rupiah. Untungmu tiga belas ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/35.mp3"
     },
     {
-      "mulai": 166.52,
-      "selesai": 170.3,
+      "mulai": 166.96,
+      "selesai": 170.75,
       "teks": "Dina batal beli? Langsung kabari admin sebelum paketnya dikirim.",
       "narasiDari": "[friendly] Dina batal beli? Langsung kabari admin sebelum paketnya dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/36.mp3"
     },
     {
-      "mulai": 170.65,
-      "selesai": 175.41,
+      "mulai": 171.1,
+      "selesai": 175.85,
       "teks": "Barangnya habis di toko? Hubungi Dina dulu, jangan langsung diganti warna lain.",
       "narasiDari": "[friendly] Barangnya habis di toko? Hubungi Dina dulu, jangan langsung diganti warna lain. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/37.mp3"
     },
     {
-      "mulai": 175.76,
-      "selesai": 179.73,
+      "mulai": 176.2,
+      "selesai": 180.17,
       "teks": "Biar jarang kejadian, rajin-rajin perbarui stok di Shopee.",
       "narasiDari": "[warmly] Biar jarang kejadian, rajin-rajin perbarui stok di Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/38.mp3"
     },
     {
-      "mulai": 180.08,
-      "selesai": 184.54,
+      "mulai": 180.52,
+      "selesai": 184.99,
       "teks": "Kalau pesanannya sudah banyak, resinya bisa dikirim sekaligus dalam satu PDF.",
       "narasiDari": "[friendly] Kalau pesanannya sudah banyak, resinya bisa dikirim sekaligus dalam satu pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/39.mp3"
     },
     {
-      "mulai": 184.89,
-      "selesai": 189.15,
+      "mulai": 185.34,
+      "selesai": 189.6,
       "teks": "Coba satu pesanan dulu, nanti juga terbiasa. Selamat jualan!",
       "narasiDari": "[cheerfully] Coba satu pesanan dulu, nanti juga terbiasa. Selamat jualan! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/16-simulasi-dropship-shopee/40.mp3"
