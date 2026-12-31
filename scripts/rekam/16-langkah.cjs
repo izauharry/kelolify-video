@@ -58,6 +58,11 @@ module.exports = {
     await K(R, b('Army'), 15, 'warna', 'Army', { muat: () => R.jeda(500) }); await K(R, b('XL'), 15, 'ukuran', 'XL', { muat: () => R.jeda(500) });
     await K(R, KRJ, 16, 'Tambah', 'Tambah ke Keranjang', { muat: () => R.jeda(1500) }); await G(R, b(/^Keep Produk/, -1), 16, 'Keranjang,', 460, 700);
   },
+  /** Potret hasil pencarian saja (disisipkan lewat "tambah" di 16-geser.json). */
+  l4d: async (R) => {
+    await R.buka('/'); await R.el({ css: ISI }, 25000); await R.jeda(2500); await R.segmen('04d'); await R.klik({ css: ISI }, { k: 14, w: 'lalu', nama: 'Cari produk' }); await R.ketik('Alnaira', { k: 14, w: 'cari', per: 0.06, tunggu: true });
+    await R.page.keyboard.press('Enter'); await R.el({ t: /^Hasil untuk/ }, 20000); await R.jeda(2500); await R.diam({ k: 14, w: 'Tunik', label: 'hasil pencarian' });
+  },
   /** SEKALI: Keep satu tunik. Lanjut dari l4 tanpa memuat ulang. */
   l4b: async (R) => {
     await R.segmen('04', true); await K(R, b(/^Keep Produk/, -1), 16, 'Keep', 'Keep Produk', { muat: () => R.jeda(4000) }); await R.foto('keep'); await R.teks(900);
