@@ -1,6 +1,6 @@
 # R25 · Dua belas alamat, disalin satu-satu?
 
-- **Status:** naskah disetujui pemilik 31 Des 2026 07.15 WIB (https://claude.ai/artifact/3kHUFiVnfZzFC4feeSBmu7)
+- **Status:** naskah disetujui pemilik 31 Des 2026 07.15 WIB, suara 07.40, pratinjau 07.52, versi akhir 19.57 WIB (https://claude.ai/artifact/3kHUFiVnfZzFC4feeSBmu7)
 - **Seri:** Sehari Jadi Admin PO, episode 25 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `DuaBelasAlamatSatuSatu`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
