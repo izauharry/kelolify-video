@@ -87,7 +87,8 @@ if (id >= "09") {
     ...(nas.caption?.tagar ?? []),
   ];
   for (const s of semuaTeks) if (/(nggak|tidak|tanpa) (perlu |usah )?(nunggu|menunggu|tunggu) admin/i.test(s)) GAGAL(`"${s}": tidak berlaku di semua toko (SOP 5s)`);
-  for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
+  // Program affiliate (F01) bicara ke calon affiliator tentang usaha temannya, bukan tentang level pembeli toko: "reseller" boleh (naskah di-ACC 31 Des 2026).
+  if (nas.seri !== "affiliate") for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
 }
 const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
 // Ep11 (pemilik 23 Des, SOP 5u): jualan lewat marketplace wajib mengingatkan alamat pickup = alamat toko supplier.
