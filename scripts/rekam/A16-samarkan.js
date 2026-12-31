@@ -4,7 +4,7 @@
   const WA = /wa\.me|whatsapp/i;
   document.addEventListener('click', (e) => { const a = e.target.closest?.('a[href]'); if (a && WA.test(a.href)) { e.preventDefault(); window.__wa = a.href; } }, true);
   const buka = window.open; window.open = (u, ...x) => { if (WA.test(String(u))) { window.__wa = String(u); return null; } return buka.call(window, u, ...x); };
-  const HP_KITA = /(?:0899000012|62899000012|08xx-xxxx-)243[2-5](?!\d)/;
+  const HP_KITA = /(?:0899000012|62899000012|08xx-xxxx-)(?:243[2-5]|2914)(?!\d)/;
   // Paket uji lama yang ikut tampil supaya tiap label punya contoh; hanya dilihat.
   const LAMA = { '8BBDED62': 'Nita', EFD6E65C: 'Yuli', CE499EAE: 'Nita', CB4B5894: 'Yuli', A84B9C3C: 'Wina', '5DCAEADB': 'Desi', '543E443B': 'Mega', '2B500AC6': 'Rika', '2F90DD81': 'Yanti', E7158FCC: 'Rina' };
   const KHUSUS = ['8BBDED62', 'EFD6E65C']; // COD dan Resi Sendiri: hanya tampil di langkah Paket khusus
@@ -43,6 +43,7 @@
     .replace(/\bUJI(?:RESI|T)?(?=[0-9A-Z]{6,}\b)/g, 'JX00').replace(/UJI [A-Z]+\d* ?\d{4} /g, '').replace(/\bPO ×/g, 'Gamis Aisyah ×').replace(/\[WL\] /g, '').replace(/UJI A16 Coba/g, 'Nita')
     .replace(/(?<![\d.#A-Z])0\d{9,15}(?!\d)/g, (n) => `08xx-xxxx-${n.slice(-4)}`).replace(/(?<![\d.#])62\d{9,13}(?!\d)/g, (n) => `628xx-xxxx-${n.slice(-4)}`)
     .replace(/Jl\. Uji Coba No\. 1 RT 01 RW 02( \(data uji, bukan alamat sungguhan\))?/g, 'Jl. Melati Raya No. 8 RT 01 RW 02, Kelurahan Sukamaju').replace(/ ?\(data uji, bukan alamat sungguhan\)/g, '')
+    .replace(/SPXID\d+?(\d{2})\b/g, 'SPX••••••••$1').replace(/(BCA )\d{6,}/g, '$1••••••••').replace(/Jl\. (Kenanga|Cempaka|Anggrek) No\. \d+, Kec\. \w+/g, 'Jl. ••••••••, Kec. ••••••')
     .replace(/[\w.]+@(kelolify\.com|mitrahub\.\w+)/g, 'admin@tokocontoh.id');
   let jalan = false;
   const sapu = () => {

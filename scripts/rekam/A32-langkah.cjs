@@ -163,7 +163,7 @@ module.exports = {
     await siap(R, { dicetak: [] }); await sambung(R, '10'); await buka(R, LIST, kp(VERA)); const cb = (id) => ({ css: 'input[type=checkbox]', dalam: kp(id) }), pilih = (id, nama) => kl(R, cb(id), 85, nama, `centang ${nama}`, async () => R.jeda(400));
     await keY(R, di(VERA, 'Vera'), 330); await di2(R, 85, 0, 'Siap Kirim'); await pilih(VERA, 'Vera'); await gu(R, di(DESI, 'Desi'), 330, 85, 'Desi', 300); await pilih(DESI, 'Desi'); await gu(R, di(TAMI, 'Tami'), 450, 85, 'Tami', 300); await pilih(TAMI, 'Tami');
     await gu(R, di(ROSA, 'Rosa'), 300, 86, 0, 400); await so(R, di(ROSA, 'Rosa'), 86, 'Rosa', 'Rosa tidak dicentang', 6);
-    await kl(R, { css: 'button', t: /^Cetak Label Alamat/ }, 87, 'Cetak', 'Cetak Label Alamat', bukaCetak(R)); await R.jeda(1500); await di2(R, 87, 'tempel', 'label alamat');
+    await kl(R, { css: 'button', t: /^Cetak Label/ }, 87, 'Cetak', 'Cetak Label', bukaCetak(R)); await R.jeda(1500); await di2(R, 87, 'tempel', 'label alamat');
     await soCetak(R, '.recipient', 88, 'nama', 'nama di label Vera', { tepi: 3 }); await soCetak(R, '.items', 88, 'isi', 'isi paket Vera', { tepi: 3 });
     R.D.dicetak = [VERA, DESI, TAMI]; await R.ketuk(tutupCetak); await R.jeda(1500); await di2(R, 89, 0, 'Siap Kirim');
     await kl(R, { css: 'button', t: /^Tandai Sedang Dikirim/, n: -1 }, 89, 'Tandai', 'Tandai Sedang Dikirim', { t: /^Ya, Tandai Dikirim/ }); await so(R, { t: /^Yang akan terjadi/, naik: 1 }, 90, 'keterangannya', 'yang akan terjadi', 2);

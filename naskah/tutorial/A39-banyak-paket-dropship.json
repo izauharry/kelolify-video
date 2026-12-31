@@ -1,0 +1,428 @@
+{
+  "id": "A39-banyak-paket-dropship",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Naskah alur kirim baru (tayang 29 Des 2026). Waktu masih perkiraan (huruf : 14,5), dirapikan sesudah suara jadi. Fakta dan rencana rekam: naskah/A39-banyak-paket-dropship.md.",
+  "label": "Tutorial admin · Episode 39",
+  "judul": "Banyak paket dropship, sekali kerja",
+  "sorotJudul": "sekali kerja",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A39-banyak-paket-dropship",
+  "potong": {
+    "mulai": 0,
+    "selesai": 213.18
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Tiga paket, satu pelanggan",
+      "mulai": 0.6
+    },
+    {
+      "nomor": 2,
+      "judul": "Setujui tagihan sekaligus",
+      "mulai": 20.49
+    },
+    {
+      "nomor": 3,
+      "judul": "Kalau ada yang tidak ikut",
+      "mulai": 50.59
+    },
+    {
+      "nomor": 4,
+      "judul": "Cari tanda Resi Sendiri",
+      "mulai": 74.82
+    },
+    {
+      "nomor": 5,
+      "judul": "Cetak Resi dari Pembeli",
+      "mulai": 90.0
+    },
+    {
+      "nomor": 6,
+      "judul": "Cetak Label sekaligus",
+      "mulai": 126.49
+    },
+    {
+      "nomor": 7,
+      "judul": "Klik Ganti Resi",
+      "mulai": 142.35
+    },
+    {
+      "nomor": 8,
+      "judul": "Kalau Anda yang membuatkan",
+      "mulai": 166.38
+    },
+    {
+      "nomor": 9,
+      "judul": "Urutan kerjanya",
+      "mulai": 202.3
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.6,
+      "selesai": 4.65,
+      "teks": "Halo! Ada pelanggan dropship yang sekali kirim langsung tiga paket?",
+      "narasiDari": "[cheerfully] Halo! Ada pelanggan dropship yang sekali kirim langsung tiga paket? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/01.mp3"
+    },
+    {
+      "mulai": 5.0,
+      "selesai": 10.15,
+      "teks": "Tagihannya tiga, resinya juga tiga. Tidak perlu Anda kerjakan satu per satu.",
+      "narasiDari": "[friendly] Tagihannya tiga, resinya juga tiga. Tidak perlu Anda kerjakan satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/02.mp3"
+    },
+    {
+      "mulai": 10.5,
+      "selesai": 15.14,
+      "teks": "Kita setujui tagihannya, cetak resinya, lalu ganti resi yang salah.",
+      "narasiDari": "[friendly] Kita setujui tagihannya, cetak resinya, lalu ganti resi yang salah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/03.mp3"
+    },
+    {
+      "mulai": 15.49,
+      "selesai": 19.94,
+      "teks": "Contohnya Rani. Dia mengirim PDF resi Shopee dari akunnya sendiri.",
+      "narasiDari": "[warmly] Contohnya Rani. Dia mengirim pe de ef resi Syopi dari akunnya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/04.mp3"
+    },
+    {
+      "mulai": 20.49,
+      "selesai": 24.09,
+      "teks": "Klik Tagihan, cari Rani, lalu klik kartunya.",
+      "narasiDari": "[friendly] Klik Tagihan, cari Rani, lalu klik kartunya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/05.mp3"
+    },
+    {
+      "mulai": 24.44,
+      "selesai": 28.02,
+      "teks": "Di tab Perlu Tindakan, ada tiga tagihan yang menunggu Anda.",
+      "sorot": "Perlu Tindakan",
+      "narasiDari": "[friendly] Di tab Perlu Tindakan, ada tiga tagihan yang menunggu Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/06.mp3"
+    },
+    {
+      "mulai": 28.37,
+      "selesai": 31.32,
+      "teks": "Cek dulu barang, harga, dan ongkirnya.",
+      "narasiDari": "[friendly] Cek dulu barang, harga, dan ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/07.mp3"
+    },
+    {
+      "mulai": 31.67,
+      "selesai": 37.0,
+      "teks": "Rani memilih Sudah dibayar untuk ongkirnya, jadi ongkirnya tidak ditagih lagi.",
+      "sorot": "Sudah dibayar",
+      "narasiDari": "[warmly] Rani memilih Sudah dibayar untuk ongkirnya, jadi ongkirnya tidak ditagih lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/08.mp3"
+    },
+    {
+      "mulai": 37.35,
+      "selesai": 41.19,
+      "teks": "Kalau sudah cocok, klik Setujui 3 tagihan sekaligus.",
+      "sorot": "Setujui 3 tagihan sekaligus",
+      "narasiDari": "[friendly] Kalau sudah cocok, klik Setujui tiga tagihan sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/09.mp3"
+    },
+    {
+      "mulai": 41.54,
+      "selesai": 45.62,
+      "teks": "Muncul total ketiganya. Baca dulu, lalu klik Setujui.",
+      "sorot": "Setujui",
+      "narasiDari": "[friendly] Muncul total ketiganya. Baca dulu, lalu klik Setujui. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/10.mp3"
+    },
+    {
+      "mulai": 45.97,
+      "selesai": 50.04,
+      "teks": "Sekarang Rani sudah bisa membayar ketiganya dalam satu transfer.",
+      "narasiDari": "[cheerfully] Sekarang Rani sudah bisa membayar ketiganya dalam satu transfer. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/11.mp3"
+    },
+    {
+      "mulai": 50.59,
+      "selesai": 54.77,
+      "teks": "Tagihan yang harga atau ongkirnya masih kosong tidak ikut disetujui.",
+      "narasiDari": "[friendly] Tagihan yang harga atau ongkirnya masih kosong tidak ikut disetujui. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/12.mp3"
+    },
+    {
+      "mulai": 55.12,
+      "selesai": 59.22,
+      "teks": "Misalnya, pelanggan memilih Belum dibayar untuk ongkir resinya.",
+      "sorot": "Belum dibayar",
+      "narasiDari": "[friendly] Misalnya, pelanggan memilih Belum dibayar untuk ongkir resinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/13.mp3"
+    },
+    {
+      "mulai": 59.57,
+      "selesai": 64.01,
+      "teks": "Klik Lihat detail & aksi di tagihan itu, lalu isi dulu ongkirnya.",
+      "sorot": "Lihat detail & aksi",
+      "narasiDari": "[friendly] Klik Lihat detail dan aksi di tagihan itu, lalu isi dulu ongkirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/14.mp3"
+    },
+    {
+      "mulai": 64.36,
+      "selesai": 69.09,
+      "teks": "Setelah lengkap, klik ACC — Terbitkan Tagihan seperti biasanya.",
+      "sorot": "ACC — Terbitkan Tagihan",
+      "narasiDari": "[friendly] Setelah lengkap, klik a.c.c., Terbitkan Tagihan, seperti biasanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/15.mp3"
+    },
+    {
+      "mulai": 69.44,
+      "selesai": 74.27,
+      "teks": "Tombol Setujui sekaligus muncul kalau minimal dua tagihan sudah lengkap.",
+      "narasiDari": "[warmly] Tombol Setujui sekaligus muncul kalau minimal dua tagihan sudah lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/16.mp3"
+    },
+    {
+      "mulai": 74.82,
+      "selesai": 79.37,
+      "teks": "Rani sudah transfer? Cek mutasinya, lalu konfirmasi seperti biasanya.",
+      "narasiDari": "[friendly] Rani sudah transfer? Cek mutasinya, lalu konfirmasi seperti biasanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/17.mp3"
+    },
+    {
+      "mulai": 79.72,
+      "selesai": 84.11,
+      "teks": "Setelah lunas, tiga paketnya masuk ke Pengiriman, di bagian Dikemas.",
+      "sorot": "Dikemas",
+      "narasiDari": "[friendly] Setelah lunas, tiga paketnya masuk ke Pengiriman, di bagian Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/18.mp3"
+    },
+    {
+      "mulai": 84.46,
+      "selesai": 89.45,
+      "teks": "Di kartunya ada tanda Resi Sendiri. Artinya, resinya dari pelanggan.",
+      "sorot": "Resi Sendiri",
+      "narasiDari": "[warmly] Di kartunya ada tanda Resi Sendiri. Artinya, resinya dari pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/19.mp3"
+    },
+    {
+      "mulai": 90.0,
+      "selesai": 94.62,
+      "teks": "Buka Detail di salah satu paket, lalu lihat bagian Dokumen & Cetak.",
+      "sorot": "Dokumen & Cetak",
+      "narasiDari": "[friendly] Buka Detail di salah satu paket, lalu lihat bagian Dokumen dan Cetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/20.mp3"
+    },
+    {
+      "mulai": 94.97,
+      "selesai": 97.66,
+      "teks": "Klik Cetak Resi dari Pembeli (PDF).",
+      "sorot": "Cetak Resi dari Pembeli (PDF)",
+      "narasiDari": "[friendly] Klik Cetak Resi dari Pembeli, pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/21.mp3"
+    },
+    {
+      "mulai": 98.01,
+      "selesai": 102.74,
+      "teks": "PDF Rani berisi tiga resi, tapi yang tercetak hanya resi paket ini.",
+      "narasiDari": "[friendly] Pe de ef Rani berisi tiga resi, tapi yang tercetak hanya resi paket ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/22.mp3"
+    },
+    {
+      "mulai": 103.09,
+      "selesai": 107.42,
+      "teks": "Nama penerima, alamat, dan pengirimnya sudah ada di resi itu.",
+      "narasiDari": "[warmly] Nama penerima, alamat, dan pengirimnya sudah ada di resi itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/23.mp3"
+    },
+    {
+      "mulai": 107.77,
+      "selesai": 111.04,
+      "teks": "Jadi Anda tidak perlu mencetak label alamat lagi.",
+      "narasiDari": "[friendly] Jadi Anda tidak perlu mencetak label alamat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/24.mp3"
+    },
+    {
+      "mulai": 111.39,
+      "selesai": 115.05,
+      "teks": "Sebelum ditempel, cocokkan dulu barangnya dengan isi paket.",
+      "narasiDari": "[friendly] Sebelum ditempel, cocokkan dulu barangnya dengan isi paket. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/25.mp3"
+    },
+    {
+      "mulai": 115.4,
+      "selesai": 120.99,
+      "teks": "Pelanggan hanya mengirim nomor resi? Tombolnya jadi Cetak Label Resi 10×10.",
+      "sorot": "Cetak Label Resi 10×10",
+      "narasiDari": "[friendly] Pelanggan hanya mengirim nomor resi? Tombolnya jadi, Cetak Label Resi, sepuluh kali sepuluh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/26.mp3"
+    },
+    {
+      "mulai": 121.34,
+      "selesai": 125.94,
+      "teks": "PDF resinya terhapus otomatis 30 hari setelah paketnya diterima.",
+      "narasiDari": "[warmly] Pe de ef resinya terhapus otomatis tiga puluh hari setelah paketnya diterima. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/27.mp3"
+    },
+    {
+      "mulai": 126.49,
+      "selesai": 129.59,
+      "teks": "Tiga paket tidak perlu dibuka satu per satu.",
+      "narasiDari": "[friendly] Tiga paket tidak perlu dibuka satu per satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/28.mp3"
+    },
+    {
+      "mulai": 129.94,
+      "selesai": 133.03,
+      "teks": "Kembali ke Pengiriman, lalu centang ketiganya.",
+      "narasiDari": "[friendly] Kembali ke Pengiriman, lalu centang ketiganya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/29.mp3"
+    },
+    {
+      "mulai": 133.38,
+      "selesai": 137.14,
+      "teks": "Klik Cetak Label. Ketiga resinya jadi satu cetakan.",
+      "sorot": "Cetak Label",
+      "narasiDari": "[cheerfully] Klik Cetak Label. Ketiga resinya jadi satu cetakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/30.mp3"
+    },
+    {
+      "mulai": 137.49,
+      "selesai": 141.8,
+      "teks": "Paket biasa juga bisa ikut dicentang. Yang keluar label alamatnya.",
+      "narasiDari": "[friendly] Paket biasa juga bisa ikut dicentang. Yang keluar label alamatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/31.mp3"
+    },
+    {
+      "mulai": 142.35,
+      "selesai": 146.42,
+      "teks": "Rani mengabari, satu resinya salah. Buka Detail paketnya.",
+      "narasiDari": "[friendly] Rani mengabari, satu resinya salah. Buka Detail paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/32.mp3"
+    },
+    {
+      "mulai": 146.77,
+      "selesai": 151.55,
+      "teks": "Klik Ganti Resi, lalu unggah PDF pengganti atau tempel nomornya.",
+      "sorot": "Ganti Resi",
+      "narasiDari": "[friendly] Klik Ganti Resi, lalu unggah pe de ef pengganti atau tempel nomornya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/33.mp3"
+    },
+    {
+      "mulai": 151.9,
+      "selesai": 154.31,
+      "teks": "Setelah itu, klik Simpan Resi.",
+      "sorot": "Simpan Resi",
+      "narasiDari": "[friendly] Setelah itu, klik Simpan Resi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/34.mp3"
+    },
+    {
+      "mulai": 154.66,
+      "selesai": 158.58,
+      "teks": "Resi lama sudah tercetak? Buang, lalu cetak lagi yang baru.",
+      "narasiDari": "[friendly] Resi lama sudah tercetak? Buang, lalu cetak lagi yang baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/35.mp3"
+    },
+    {
+      "mulai": 158.93,
+      "selesai": 161.82,
+      "teks": "Rani juga bisa menggantinya sendiri dari akunnya.",
+      "narasiDari": "[warmly] Rani juga bisa menggantinya sendiri dari akunnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/36.mp3"
+    },
+    {
+      "mulai": 162.17,
+      "selesai": 165.83,
+      "teks": "Resi hanya bisa diganti sebelum paketnya ditandai dikirim.",
+      "narasiDari": "[friendly] Resi hanya bisa diganti sebelum paketnya ditandai dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/37.mp3"
+    },
+    {
+      "mulai": 166.38,
+      "selesai": 170.07,
+      "teks": "Ada pelanggan yang mengirim resi atau daftar alamatnya lewat WhatsApp?",
+      "narasiDari": "[friendly] Ada pelanggan yang mengirim resi atau daftar alamatnya lewat WhatsApp? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/38.mp3"
+    },
+    {
+      "mulai": 170.42,
+      "selesai": 175.64,
+      "teks": "Anda bisa membuatkan pengirimannya. Buka Keep pelanggan itu, lalu centang barangnya.",
+      "narasiDari": "[warmly] Anda bisa membuatkan pengirimannya. Buka kip pelanggan itu, lalu centang barangnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/39.mp3"
+    },
+    {
+      "mulai": 175.99,
+      "selesai": 179.44,
+      "teks": "Barangnya belum ditagih? Klik Buat Tagihan + Kirim.",
+      "sorot": "Buat Tagihan + Kirim",
+      "narasiDari": "[friendly] Barangnya belum ditagih? Klik Buat Tagihan plus Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/40.mp3"
+    },
+    {
+      "mulai": 179.79,
+      "selesai": 182.87,
+      "teks": "Kalau barangnya sudah lunas, klik Request Kirim.",
+      "sorot": "Request Kirim",
+      "narasiDari": "[friendly] Kalau barangnya sudah lunas, klik Request Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/41.mp3"
+    },
+    {
+      "mulai": 183.22,
+      "selesai": 187.22,
+      "teks": "Ada PDF resi? Pilih Resi sendiri, lalu unggah filenya.",
+      "sorot": "Resi sendiri",
+      "narasiDari": "[friendly] Ada pe de ef resi? Pilih Resi sendiri, lalu unggah filenya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/42.mp3"
+    },
+    {
+      "mulai": 187.57,
+      "selesai": 192.56,
+      "teks": "Kalau daftar alamat, pilih Kurir toko, lalu tempel semua alamatnya sekaligus.",
+      "sorot": "Kurir toko",
+      "narasiDari": "[friendly] Kalau daftar alamat, pilih Kurir toko, lalu tempel semua alamatnya sekaligus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/43.mp3"
+    },
+    {
+      "mulai": 192.91,
+      "selesai": 196.67,
+      "teks": "Isi barang tiap paket, lalu periksa lagi di layar Konfirmasi.",
+      "narasiDari": "[friendly] Isi barang tiap paket, lalu periksa lagi di layar Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/44.mp3"
+    },
+    {
+      "mulai": 197.02,
+      "selesai": 201.75,
+      "teks": "Kalau tagihannya sudah jadi, klik Tagih via WhatsApp. Pesannya sudah siap.",
+      "sorot": "Tagih via WhatsApp",
+      "narasiDari": "[warmly] Kalau tagihannya sudah jadi, klik Tagih via WhatsApp. Pesannya sudah siap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/45.mp3"
+    },
+    {
+      "mulai": 202.3,
+      "selesai": 208.75,
+      "teks": "Jadi urutannya: setujui sekaligus, tunggu lunas, cetak resi, kemas, lalu kirim.",
+      "narasiDari": "[friendly] Jadi urutannya: setujui sekaligus, tunggu lunas, cetak resi, kemas, lalu kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/46.mp3"
+    },
+    {
+      "mulai": 209.1,
+      "selesai": 212.68,
+      "teks": "Coba di pelanggan dropship Anda hari ini. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Coba di pelanggan dropship Anda hari ini. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A39-banyak-paket-dropship/47.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Setujui semua tagihan sekaligus",
+    "Cetak Resi dari Pembeli (PDF)",
+    "Centang banyak, klik Cetak Label",
+    "Resi salah? Klik Ganti Resi"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Satu pelanggan dropship kirim banyak paket sekaligus? Setujui tagihannya sekali klik, cetak resi PDF dari pelanggan, dan ganti resi yang salah tanpa bolak-balik chat.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#dropship"
+    ]
+  }
+}

@@ -1,5 +1,6 @@
 # A16 · Kirim paket dari halaman Pengiriman (serial tutorial admin)
 
+- **Revisi 29 Des 2026:** sebagian kalimat diganti untuk alur kirim baru, lihat `naskah/revisi-alur-kirim-baru.md`. JSON-nya yang berlaku.
 - **Status:** naskah versi 2 disetujui pemilik 24 Des 2026 23.38 WIB. Versi 1 disetujui 23.11 WIB, lalu direvisi pemilik 23.28 WIB. Suara Laras 12:14 dikirim 24 Des 2026, DI-ACC pemilik 25 Des 2026 00.02 WIB. Layar 19 langkah direkam 25 Des 2026 (`scripts/rekam/A16-langkah.cjs`), pratinjau DI-OK pemilik 25 Des 06.36 WIB. Render penuh (12:25) selesai di PC 25 Des 09.18 WIB, versi akhir DI-OK pemilik 25 Des 10.47 WIB. SELESAI.
 - **Data:** `naskah/tutorial/A16-halaman-pengiriman.json` (19 langkah, 169 kalimat, 12:14). SOP: skill `buat-episode` §7b dan §9.
 - **Penonton:** pemilik dan admin toko penyewa, sapaan Anda.

@@ -12,12 +12,13 @@ const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const B = 'https://contoh.kelolify.com', PORT = Number(process.env.PORT_CDP || 9333), FPS = 60;
 // LAYAR=laptop: halaman laptop 1120 × 640 dengan tetikus (A06). Bawaan: HP 390 × 844 dengan sentuhan.
-const LAPTOP = process.env.LAYAR === 'laptop', VIEW = LAPTOP ? { width: 1120, height: 640 } : { width: 390, height: 844 }, DPR = LAPTOP ? 2 : 3;
+const LAPTOP = process.env.LAYAR === 'laptop', UK = (process.env.UKURAN || '').split('x').map(Number) /* mis. 600x540, jendela laptop ep11 */, VIEW = UK[1] ? { width: UK[0], height: UK[1] } : LAPTOP ? { width: 1120, height: 640 } : { width: 390, height: 844 }, DPR = LAPTOP ? 2 : 3;
 const DILARANG = /\/admin\/(langganan|backup|reset-data)/;
 
 // Salinan lokal: tanpa ini peramban tetap lewat proxy dan membuka situs ASLI walaupun alamatnya sudah dipetakan (terjadi di A28).
 const TANPA_PROXY = `${process.env.NO_PROXY || ''},contoh.kelolify.com,kelolify.com`;
 async function bukaPeramban() {
+  process.on('unhandledRejection', (e) => console.log(e.message)); // dialog yang sudah dijawab perekam membuat Playwright di sini melempar galat dan peramban ikut mati
   const c = await chromium.launchPersistentContext(process.env.PROFIL, { headless: true, args: [`--remote-debugging-port=${PORT}`, '--lang=id-ID', `--force-device-scale-factor=${DPR}`, ...(process.env.ARG_TAMBAHAN ? JSON.parse(process.env.ARG_TAMBAHAN) : [])], // ARG_TAMBAHAN: salinan aplikasi lokal (A28)
     env: { ...process.env, LANG: 'id_ID.UTF-8', LANGUAGE: 'id', ...(process.env.ARG_TAMBAHAN ? { NO_PROXY: TANPA_PROXY, no_proxy: TANPA_PROXY } : {}) }, ...(process.env.ARG_TAMBAHAN ? { serviceWorkers: 'block' } : {}), viewport: VIEW, deviceScaleFactor: DPR, isMobile: !LAPTOP, hasTouch: !LAPTOP, locale: 'id-ID', timezoneId: 'Asia/Jakarta' });
   if (process.env.SESI) await c.addCookies(JSON.parse(fs.readFileSync(process.env.SESI, 'utf8')).cookies);

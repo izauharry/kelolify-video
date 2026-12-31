@@ -25,7 +25,7 @@ p.add_argument('--segmen'); p.add_argument('--keluar', default='public/rekaman')
 A = p.parse_args(); KODE = os.environ.get('KODE_REKAM') or A.id.split('-')[0]  # KODE_REKAM: episode yang dibuat ulang dengan nomor sama (A20-harian), berkas lamanya tidak tertimpa
 # Ukuran layar dari perekamnya: HP 390 × 844 (video 976 × 2112) atau laptop 1120 × 640 (2240 × 1280, A06).
 _u = next((json.load(open(f'{A.reel}/{d}/reel.json')) for d in sorted(os.listdir(A.reel)) if os.path.exists(f'{A.reel}/{d}/reel.json')), {'lebar': 390, 'tinggi': 844})
-LCSS, TCSS = _u['lebar'], _u['tinggi']; LAPTOP = LCSS > 600; W, H = (LCSS * 2, TCSS * 2) if LAPTOP else (976, 2112)
+LCSS, TCSS = _u['lebar'], _u['tinggi']; LAPTOP = LCSS >= 600; W, H = (LCSS * 2, TCSS * 2) if LAPTOP else (976, 2112)
 N = json.load(open(f'naskah/tutorial/{A.id}.json')); KATA = json.load(open(f'scripts/rekam/{KODE}-waktu-kata.json')); KAL = N['kalimat']
 G = json.load(open(f)) if os.path.exists(f := f'scripts/rekam/{KODE}-geser.json') else {}
 bulat = lambda t: round(t * FPS) / FPS
