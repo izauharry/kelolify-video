@@ -10,7 +10,7 @@
  "rekaman": "rekaman/F01-affiliate-ajak-teman",
  "potong": {
   "mulai": 0,
-  "selesai": 364.67
+  "selesai": 364.87
  },
  "langkah": [
   {
@@ -21,62 +21,62 @@
   {
    "nomor": 2,
    "judul": "Daftar affiliate",
-   "mulai": 42.23
+   "mulai": 42.31
   },
   {
    "nomor": 3,
    "judul": "Pilih teman yang cocok",
-   "mulai": 69.49
+   "mulai": 69.57
   },
   {
    "nomor": 4,
    "judul": "Kirim pesan ajakan",
-   "mulai": 85.32
+   "mulai": 85.4
   },
   {
    "nomor": 5,
    "judul": "Kalau teman bertanya",
-   "mulai": 131.08
+   "mulai": 131.16
   },
   {
    "nomor": 6,
    "judul": "Cara 1: teman isi form",
-   "mulai": 150.4
+   "mulai": 150.6
   },
   {
    "nomor": 7,
    "judul": "Cara 2: Kenalkan teman",
-   "mulai": 195.18
+   "mulai": 195.38
   },
   {
    "nomor": 8,
    "judul": "Toko teman jadi",
-   "mulai": 230.46
+   "mulai": 230.66
   },
   {
    "nomor": 9,
    "judul": "Fee pertama masuk",
-   "mulai": 269.99
+   "mulai": 270.19
   },
   {
    "nomor": 10,
    "judul": "Fee tiap bulan",
-   "mulai": 290.84
+   "mulai": 291.04
   },
   {
    "nomor": 11,
    "judul": "Tarik saldo",
-   "mulai": 310.2
+   "mulai": 310.4
   },
   {
    "nomor": 12,
    "judul": "Aturan yang perlu tahu",
-   "mulai": 332.17
+   "mulai": 332.37
   },
   {
    "nomor": 13,
    "judul": "Mulai dari satu teman",
-   "mulai": 351.12
+   "mulai": 351.32
   }
  ],
  "kalimat": [
@@ -96,637 +96,637 @@
   },
   {
    "mulai": 8.74,
-   "selesai": 12.96,
+   "selesai": 13.04,
    "teks": "Kenalkan Kelolify ke dia. Kalau tokonya berlangganan, Anda dapat fee.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Kenalkan Kelolifai ke dia. Kalau tokonya berlangganan, Anda dapat fi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 13.31,
-   "selesai": 16.81,
+   "mulai": 13.39,
+   "selesai": 16.89,
    "teks": "Fee awalnya Rp200.000 dari setiap toko.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Fi awalnya dua ratus ribu rupiah dari setiap toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 17.16,
-   "selesai": 21.64,
+   "mulai": 17.24,
+   "selesai": 21.72,
    "teks": "Setelah itu, Anda dapat 2% dari setiap pembayaran langganan berikutnya.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Setelah itu, Anda dapat dua persen dari setiap pembayaran langganan berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 21.99,
-   "selesai": 25.22,
+   "mulai": 22.07,
+   "selesai": 25.3,
    "teks": "Fee bulanannya terus masuk selama toko itu berlangganan.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Fi bulanannya terus masuk selama toko itu berlangganan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 25.57,
-   "selesai": 30.21,
+   "mulai": 25.65,
+   "selesai": 30.29,
    "teks": "Misalnya lima toko berlangganan, fee awalnya sudah Rp1.000.000.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Misalnya lima toko berlangganan, fi awalnya sudah satu juta rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 30.56,
-   "selesai": 34.02,
+   "mulai": 30.64,
+   "selesai": 34.1,
    "teks": "Daftarnya gratis, dan Anda tidak harus punya toko.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Daftarnya gratis, dan Anda tidak harus punya toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 34.37,
-   "selesai": 39.03,
+   "mulai": 34.45,
+   "selesai": 39.11,
    "teks": "Tugas Anda mengenalkan. Tim Kelolify yang menjelaskan dan menyiapkan tokonya.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Tugas Anda mengenalkan. Tim Kelolifai yang menjelaskan dan menyiapkan tokonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 39.38,
-   "selesai": 41.58,
+   "mulai": 39.46,
+   "selesai": 41.66,
    "teks": "Yuk, kita mulai dari cara daftarnya.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Yuk, kita mulai dari cara daftarnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 42.23,
-   "selesai": 46.23,
+   "mulai": 42.31,
+   "selesai": 46.31,
    "teks": "Buka kelolify.com/affiliate di HP Anda.",
    "tampilan": "layar",
    "narasiDari": "[cheerfully] Buka kelolifai titik kom garis miring affiliate di hapé Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 46.58,
-   "selesai": 48.42,
+   "mulai": 46.66,
+   "selesai": 48.5,
    "teks": "Klik Daftar Affiliate Gratis.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Klik Daftar Affiliate Gratis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 48.77,
-   "selesai": 51.41,
+   "mulai": 48.85,
+   "selesai": 51.49,
    "teks": "Contohnya, kita daftar sebagai Maya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Contohnya, kita daftar sebagai Maya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 51.76,
-   "selesai": 54.24,
+   "mulai": 51.84,
+   "selesai": 54.32,
    "teks": "Isi nama dan nomor WhatsApp pribadi Anda.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Isi nama dan nomor WhatsApp pribadi Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 54.59,
-   "selesai": 59.08,
+   "mulai": 54.67,
+   "selesai": 59.16,
    "teks": "Buat password minimal 8 karakter, nanti dipakai untuk melihat saldo.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Buat password minimal delapan karakter, nanti dipakai untuk melihat saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 59.43,
-   "selesai": 61.41,
+   "mulai": 59.51,
+   "selesai": 61.49,
    "teks": "Lalu klik Ambil Link Saya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Lalu klik Ambil Link Saya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 61.76,
-   "selesai": 64.88,
+   "mulai": 61.84,
+   "selesai": 64.96,
    "teks": "Akun Maya sudah jadi, lengkap dengan link pribadinya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Akun Maya sudah jadi, lengkap dengan link pribadinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 65.23,
-   "selesai": 68.84,
+   "mulai": 65.31,
+   "selesai": 68.92,
    "teks": "Teman yang daftar lewat link ini tercatat sebagai ajakan Maya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Teman yang daftar lewat link ini tercatat sebagai ajakan Maya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 69.49,
-   "selesai": 73.11,
+   "mulai": 69.57,
+   "selesai": 73.19,
    "teks": "Sebelum kirim link, pilih dulu siapa yang mau diajak.",
    "tampilan": "animasi",
    "narasiDari": "[cheerfully] Sebelum kirim link, pilih dulu siapa yang mau diajak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 73.46,
-   "selesai": 77.52,
+   "mulai": 73.54,
+   "selesai": 77.6,
    "teks": "Pertama, pemilik online shop yang masih merekap pesanan dari chat.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Pertama, pemilik online shop yang masih merekap pesanan dari chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 77.87,
-   "selesai": 81.88,
+   "mulai": 77.95,
+   "selesai": 81.96,
    "teks": "Kedua, pemilik brand yang jualannya lewat reseller atau agen.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Kedua, pemilik brand yang jualannya lewat reseller atau agen. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 82.23,
-   "selesai": 84.67,
+   "mulai": 82.31,
+   "selesai": 84.75,
    "teks": "Mulai dari satu orang yang sudah Anda kenal.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Mulai dari satu orang yang sudah Anda kenal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 85.32,
-   "selesai": 88.42,
+   "mulai": 85.4,
+   "selesai": 88.5,
    "teks": "Pesan ajakannya sudah disiapkan di tab Bagikan.",
    "tampilan": "layar",
    "narasiDari": "[cheerfully] Pesan ajakannya sudah disiapkan di tab Bagikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 88.77,
-   "selesai": 92.46,
+   "mulai": 88.85,
+   "selesai": 92.54,
    "teks": "Gulir ke Ajak lewat WhatsApp, lalu pilih usaha teman Anda.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Gulir ke Ajak lewat WhatsApp, lalu pilih usaha teman Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 92.81,
-   "selesai": 95.17,
+   "mulai": 92.89,
+   "selesai": 95.25,
    "teks": "Untuk pemilik toko, pilih Online shop.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Untuk pemilik toko, pilih Online shop. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 95.52,
-   "selesai": 99.91,
+   "mulai": 95.6,
+   "selesai": 99.99,
    "teks": "Kalau dia punya brand, pilih Brand sendiri. Pesannya ikut berubah.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Kalau dia punya brand, pilih Brand sendiri. Pesannya ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 100.26,
-   "selesai": 103.36,
+   "mulai": 100.34,
+   "selesai": 103.44,
    "teks": "Klik Kirim ke WhatsApp, lalu pilih nama temannya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Klik Kirim ke WhatsApp, lalu pilih nama temannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 103.71,
-   "selesai": 106.76,
+   "mulai": 103.79,
+   "selesai": 106.84,
    "teks": "Sebelum dikirim, pesannya boleh Anda ubah dulu.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Sebelum dikirim, pesannya boleh Anda ubah dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 107.11,
-   "selesai": 111.18,
+   "mulai": 107.19,
+   "selesai": 111.26,
    "teks": "Sapa namanya, lalu sebut kerepotan yang pernah dia ceritakan.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Sapa namanya, lalu sebut kerepotan yang pernah dia ceritakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 111.53,
-   "selesai": 115.15,
+   "mulai": 111.61,
+   "selesai": 115.23,
    "teks": "Contohnya Ratih, yang sering begadang merekap pesanan gamis.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Contohnya Ratih, yang sering begadang merekap pesanan gamis. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 115.5,
-   "selesai": 118.47,
+   "mulai": 115.58,
+   "selesai": 118.55,
    "teks": "Maya mengubah pesannya jadi seperti ngobrol biasa.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Maya mengubah pesannya jadi seperti ngobrol biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 118.82,
-   "selesai": 122.39,
+   "mulai": 118.9,
+   "selesai": 122.47,
    "teks": "Yang penting, link-nya tetap ada dan jangan diubah.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Yang penting, link-nya tetap ada dan jangan diubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 122.74,
-   "selesai": 125.9,
+   "mulai": 122.82,
+   "selesai": 125.98,
    "teks": "Mau pasang di status? Pakai gambar yang ada QR-nya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Mau pasang di status? Pakai gambar yang ada kiu ar-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 126.25,
-   "selesai": 130.43,
+   "mulai": 126.33,
+   "selesai": 130.51,
    "teks": "Klik Bagikan Gambar. QR itu membuka link pribadi Anda.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Klik Bagikan Gambar. kiu ar itu membuka link pribadi Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 131.08,
-   "selesai": 134.08,
+   "mulai": 131.16,
+   "selesai": 134.16,
    "teks": "Ratih membalas, \"Coba gratisnya bagaimana?\"",
    "tampilan": "layar",
    "narasiDari": "[cheerfully] Ratih membalas, \"Coba gratisnya bagaimana?\" {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 134.43,
-   "selesai": 138.71,
+   "mulai": 134.51,
+   "selesai": 138.79,
    "teks": "Tenang, jawabannya ada di bagian Kalau teman bertanya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Tenang, jawabannya ada di bagian Kalau teman bertanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 139.06,
-   "selesai": 143.19,
+   "mulai": 139.14,
+   "selesai": 143.27,
    "teks": "Buka pertanyaannya, klik Salin Jawaban, lalu tempel di chat.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Buka pertanyaannya, klik Salin Jawaban, lalu tempel di chat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 143.54,
-   "selesai": 145.96,
+   "mulai": 143.62,
+   "selesai": 146.04,
    "teks": "Anda tidak perlu hafal semua fiturnya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Anda tidak perlu hafal semua fiturnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 146.31,
-   "selesai": 149.75,
+   "mulai": 146.39,
+   "selesai": 149.95,
    "teks": "Kalau dia mau tahu lebih banyak, tim Kelolify yang menjelaskan.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Kalau dia mau tahu lebih banyak, tim Kelolifai yang menjelaskan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 150.4,
-   "selesai": 154.75,
+   "mulai": 150.6,
+   "selesai": 154.95,
    "teks": "Ratih tertarik. Sekarang ada dua cara supaya dia tercatat.",
    "tampilan": "layar",
    "narasiDari": "[cheerfully] Ratih tertarik. Sekarang ada dua cara supaya dia tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 155.1,
-   "selesai": 158.51,
+   "mulai": 155.3,
+   "selesai": 158.71,
    "teks": "Cara pertama, Ratih mengisi formulirnya sendiri.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Cara pertama, Ratih mengisi formulirnya sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 158.86,
-   "selesai": 162.94,
+   "mulai": 159.06,
+   "selesai": 163.14,
    "teks": "Dia membuka link dari Maya, lalu klik Coba Gratis 30 Hari.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Dia membuka link dari Maya, lalu klik Coba Gratis tiga puluh hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 163.29,
-   "selesai": 166.82,
+   "mulai": 163.49,
+   "selesai": 167.02,
    "teks": "Dia mengisi nama, nama toko, dan nomor WhatsApp-nya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Dia mengisi nama, nama toko, dan nomor WhatsApp-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 167.17,
-   "selesai": 170.72,
+   "mulai": 167.37,
+   "selesai": 170.92,
    "teks": "Di bawahnya tertulis kode rekomendasi Maya ikut terkirim.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Di bawahnya tertulis kode rekomendasi Maya ikut terkirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 171.07,
-   "selesai": 174.59,
+   "mulai": 171.27,
+   "selesai": 174.79,
    "teks": "Kalau tulisan itu belum ada, minta dia buka link Anda lagi.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Kalau tulisan itu belum ada, minta dia buka link Anda lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 174.94,
-   "selesai": 178.95,
+   "mulai": 175.14,
+   "selesai": 179.15,
    "teks": "Setelah itu, Ratih klik Daftar & Jadwalkan Penyiapan.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Setelah itu, Ratih klik Daftar dan Jadwalkan Penyiapan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 179.3,
-   "selesai": 182.55,
+   "mulai": 179.5,
+   "selesai": 182.75,
    "teks": "Berikutnya, dia mengisi alamat toko yang dia mau.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Berikutnya, dia mengisi alamat toko yang dia mau. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 182.9,
-   "selesai": 186.14,
+   "mulai": 183.1,
+   "selesai": 186.34,
    "teks": "Email admin nanti dipakai untuk masuk ke tokonya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Email admin nanti dipakai untuk masuk ke tokonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 186.49,
-   "selesai": 190.21,
+   "mulai": 186.69,
+   "selesai": 190.41,
    "teks": "Logo boleh menyusul. Lalu klik Simpan Data Toko.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Logo boleh menyusul. Lalu klik Simpan Data Toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 190.56,
-   "selesai": 194.53,
+   "mulai": 190.76,
+   "selesai": 194.73,
    "teks": "Pendaftaran Ratih sudah diterima, tinggal tunggu kabar dari Kelolify.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Pendaftaran Ratih sudah diterima, tinggal tunggu kabar dari Kelolifai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 195.18,
-   "selesai": 198.4,
+   "mulai": 195.38,
+   "selesai": 198.6,
    "teks": "Cara kedua, Anda yang mengisikan data teman.",
    "tampilan": "layar",
    "narasiDari": "[cheerfully] Cara kedua, Anda yang mengisikan data teman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 198.75,
-   "selesai": 202.76,
+   "mulai": 198.95,
+   "selesai": 202.96,
    "teks": "Ini cocok kalau dia berminat, tapi belum sempat isi formulir.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Ini cocok kalau dia berminat, tapi belum sempat isi formulir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 203.11,
-   "selesai": 206.34,
+   "mulai": 203.31,
+   "selesai": 206.54,
    "teks": "Misalnya Bu Sari, pemilik brand hijab kenalan Maya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Misalnya Bu Sari, pemilik brand hijab kenalan Maya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 206.69,
-   "selesai": 210.31,
+   "mulai": 206.89,
+   "selesai": 210.51,
    "teks": "Minta izin dulu, \"Boleh nomornya dihubungi tim Kelolify?\"",
    "tampilan": "layar",
    "narasiDari": "[friendly] Minta izin dulu, \"Boleh nomornya dihubungi tim Kelolifai?\" {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 210.66,
-   "selesai": 215.17,
+   "mulai": 210.86,
+   "selesai": 215.37,
    "teks": "Kalau boleh, buka tab Bagikan, lalu gulir ke Kenalkan teman.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Kalau boleh, buka tab Bagikan, lalu gulir ke Kenalkan teman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 215.52,
-   "selesai": 219.03,
+   "mulai": 215.72,
+   "selesai": 219.23,
    "teks": "Isi nama Bu Sari, nama brand, dan nomor WhatsApp-nya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Isi nama Bu Sari, nama brand, dan nomor WhatsApp-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 219.38,
-   "selesai": 222.89,
+   "mulai": 219.58,
+   "selesai": 223.09,
    "teks": "Centang kalau dia setuju dihubungi, lalu klik Kirim.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Centang kalau dia setuju dihubungi, lalu klik Kirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 223.24,
-   "selesai": 226.97,
+   "mulai": 223.44,
+   "selesai": 227.17,
    "teks": "Bu Sari sudah tercatat, dan Kelolify yang akan menghubunginya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Bu Sari sudah tercatat, dan Kelolifai yang akan menghubunginya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 227.32,
-   "selesai": 229.81,
+   "mulai": 227.52,
+   "selesai": 230.01,
    "teks": "Satu teman cukup pakai salah satu cara.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Satu teman cukup pakai salah satu cara. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 230.46,
-   "selesai": 232.9,
+   "mulai": 230.66,
+   "selesai": 233.1,
    "teks": "Sekarang lihat hasilnya di tab Toko.",
    "tampilan": "layar",
    "narasiDari": "[cheerfully] Sekarang lihat hasilnya di tab Toko. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 233.25,
-   "selesai": 236.08,
+   "mulai": 233.45,
+   "selesai": 236.28,
    "teks": "Nama Ratih dan Bu Sari sudah ada di sini.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Nama Ratih dan Bu Sari sudah ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 236.43,
-   "selesai": 240.36,
+   "mulai": 236.63,
+   "selesai": 240.56,
    "teks": "Statusnya Belum membuka toko, karena tokonya masih disiapkan.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Statusnya Belum membuka toko, karena tokonya masih disiapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 240.71,
-   "selesai": 244.24,
+   "mulai": 240.91,
+   "selesai": 244.44,
    "teks": "Rekomendasi Anda berlaku 90 hari sejak tercatat.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Rekomendasi Anda berlaku sembilan puluh hari sejak tercatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 244.59,
-   "selesai": 248.14,
+   "mulai": 244.79,
+   "selesai": 248.34,
    "teks": "Tim Kelolify menghubungi mereka, lalu menyiapkan tokonya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Tim Kelolifai menghubungi mereka, lalu menyiapkan tokonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 248.49,
-   "selesai": 251.55,
+   "mulai": 248.69,
+   "selesai": 251.75,
    "teks": "Beberapa hari kemudian, toko Ratih sudah jadi.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Beberapa hari kemudian, toko Ratih sudah jadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 251.9,
-   "selesai": 256.36,
+   "mulai": 252.1,
+   "selesai": 256.56,
    "teks": "Website-nya memakai nama, logo, dan alamat pilihan Ratih sendiri.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Website-nya memakai nama, logo, dan alamat pilihan Ratih sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 256.71,
-   "selesai": 260.0,
+   "mulai": 256.91,
+   "selesai": 260.2,
    "teks": "Di akun Maya, statusnya berubah jadi Uji coba.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Di akun Maya, statusnya berubah jadi Uji coba. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 260.35,
-   "selesai": 264.64,
+   "mulai": 260.55,
+   "selesai": 264.84,
    "teks": "Ratih mencoba gratis 30 hari, jadi fee-nya belum masuk.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Ratih mencoba gratis tiga puluh hari, jadi fi-nya belum masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 264.99,
-   "selesai": 269.34,
+   "mulai": 265.19,
+   "selesai": 269.54,
    "teks": "Sambil menunggu, tanyakan kabarnya. Siapa tahu masih ada yang bingung.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Sambil menunggu, tanyakan kabarnya. Siapa tahu masih ada yang bingung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 269.99,
-   "selesai": 273.57,
+   "mulai": 270.19,
+   "selesai": 273.77,
    "teks": "Uji cobanya selesai, dan Ratih lanjut berlangganan.",
    "tampilan": "layar",
    "narasiDari": "[cheerfully] Uji cobanya selesai, dan Ratih lanjut berlangganan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 273.92,
-   "selesai": 278.06,
+   "mulai": 274.12,
+   "selesai": 278.26,
    "teks": "Setelah pembayarannya diterima Kelolify, statusnya jadi Berlangganan.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Setelah pembayarannya diterima Kelolifai, statusnya jadi Berlangganan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 278.41,
-   "selesai": 281.39,
+   "mulai": 278.61,
+   "selesai": 281.59,
    "teks": "Saldo Maya langsung bertambah Rp200.000.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Saldo Maya langsung bertambah dua ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 281.74,
-   "selesai": 286.3,
+   "mulai": 281.94,
+   "selesai": 286.5,
    "teks": "Bu Sari juga lanjut, jadi saldo Maya sekarang Rp400.000.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Bu Sari juga lanjut, jadi saldo Maya sekarang empat ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 286.65,
-   "selesai": 290.19,
+   "mulai": 286.85,
+   "selesai": 290.39,
    "teks": "Kalau teman berhenti saat uji coba, fee-nya tidak ada.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Kalau teman berhenti saat uji coba, fi-nya tidak ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 290.84,
-   "selesai": 294.68,
+   "mulai": 291.04,
+   "selesai": 294.88,
    "teks": "Bulan berikutnya, Ratih dan Bu Sari membayar langganan lagi.",
    "tampilan": "layar",
    "narasiDari": "[cheerfully] Bulan berikutnya, Ratih dan Bu Sari membayar langganan lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 295.03,
-   "selesai": 297.83,
+   "mulai": 295.23,
+   "selesai": 298.03,
    "teks": "Maya dapat 2% dari pembayaran keduanya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Maya dapat dua persen dari pembayaran keduanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 298.18,
-   "selesai": 301.62,
+   "mulai": 298.38,
+   "selesai": 301.82,
    "teks": "Saldonya bertambah sendiri, tanpa perlu mengajak ulang.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Saldonya bertambah sendiri, tanpa perlu mengajak ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 301.97,
-   "selesai": 305.36,
+   "mulai": 302.17,
+   "selesai": 305.56,
    "teks": "Bulan depannya masuk lagi, selama mereka masih berlangganan.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Bulan depannya masuk lagi, selama mereka masih berlangganan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 305.71,
-   "selesai": 309.55,
+   "mulai": 305.91,
+   "selesai": 309.75,
    "teks": "Kalau satu toko berhenti, fee dari toko lain tetap jalan.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Kalau satu toko berhenti, fi dari toko lain tetap jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 310.2,
-   "selesai": 313.18,
+   "mulai": 310.4,
+   "selesai": 313.38,
    "teks": "Saldo bisa ditarik mulai Rp100.000.",
    "tampilan": "layar",
    "narasiDari": "[cheerfully] Saldo bisa ditarik mulai seratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 313.53,
-   "selesai": 315.97,
+   "mulai": 313.73,
+   "selesai": 316.17,
    "teks": "Pertama kali, klik Isi Rekening.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Pertama kali, klik Isi Rekening. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 316.32,
-   "selesai": 320.54,
+   "mulai": 316.52,
+   "selesai": 320.74,
    "teks": "Isi bank atau dompet digital, nomornya, dan nama pemiliknya.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Isi bank atau dompet digital, nomornya, dan nama pemiliknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 320.89,
-   "selesai": 324.05,
+   "mulai": 321.09,
+   "selesai": 324.25,
    "teks": "Klik Simpan Rekening, lalu klik Tarik Saldo.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Klik Simpan Rekening, lalu klik Tarik Saldo. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 324.4,
-   "selesai": 328.02,
+   "mulai": 324.6,
+   "selesai": 328.22,
    "teks": "Cek nominalnya, lalu klik Tarik Saldo sekali lagi.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Cek nominalnya, lalu klik Tarik Saldo sekali lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 328.37,
-   "selesai": 331.52,
+   "mulai": 328.57,
+   "selesai": 331.72,
    "teks": "Kelolify mentransfernya paling lambat 7 hari.",
    "tampilan": "layar",
    "narasiDari": "[friendly] Kelolifai mentransfernya paling lambat tujuh hari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 332.17,
-   "selesai": 335.57,
+   "mulai": 332.37,
+   "selesai": 335.77,
    "teks": "Ada beberapa aturan supaya fee Anda tidak terlewat.",
    "tampilan": "animasi",
    "narasiDari": "[cheerfully] Ada beberapa aturan supaya fi Anda tidak terlewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 335.92,
-   "selesai": 338.27,
+   "mulai": 336.12,
+   "selesai": 338.47,
    "teks": "Toko milik Anda sendiri tidak dihitung.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Toko milik Anda sendiri tidak dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 338.62,
-   "selesai": 342.06,
+   "mulai": 338.82,
+   "selesai": 342.26,
    "teks": "Teman yang sudah pernah menghubungi Kelolify juga tidak dihitung.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Teman yang sudah pernah menghubungi Kelolifai juga tidak dihitung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 342.41,
-   "selesai": 346.27,
+   "mulai": 342.61,
+   "selesai": 346.47,
    "teks": "Kalau dua orang mengajak toko yang sama, yang tercatat duluan dapat.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Kalau dua orang mengajak toko yang sama, yang tercatat duluan dapat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 346.62,
-   "selesai": 350.47,
+   "mulai": 346.82,
+   "selesai": 350.67,
    "teks": "Besar fee bisa berubah, jadi cek angkanya di halaman affiliate.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Besar fi bisa berubah, jadi cek angkanya di halaman affiliate. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 351.12,
-   "selesai": 355.12,
+   "mulai": 351.32,
+   "selesai": 355.32,
    "teks": "Jadi, daftar dulu, lalu kirim link Anda ke satu teman.",
    "tampilan": "animasi",
    "narasiDari": "[cheerfully] Jadi, daftar dulu, lalu kirim link Anda ke satu teman. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 355.47,
-   "selesai": 358.8,
+   "mulai": 355.67,
+   "selesai": 359.0,
    "teks": "Setelah tokonya berlangganan, fee masuk ke saldo Anda.",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Setelah tokonya berlangganan, fi masuk ke saldo Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
   },
   {
-   "mulai": 359.15,
-   "selesai": 364.17,
+   "mulai": 359.35,
+   "selesai": 364.37,
    "teks": "Daftar sekarang di kelolify.com/affiliate. Selamat mencoba!",
    "tampilan": "animasi",
    "narasiDari": "[friendly] Daftar sekarang di kelolifai titik kom garis miring affiliate. Selamat mencoba! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
