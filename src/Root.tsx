@@ -11,6 +11,9 @@ import { DURASI_SALAH_KETIK, SalahKetikWarnaSudahDipesan } from "./video/SalahKe
 import { DURASI_SIAPA_SUDAH_BAYAR, SiapaSudahBayarBerapa } from "./video/SiapaSudahBayarBerapa";
 import { DURASI_SEMUA_ADMIN, SemuaAdminLihatKeuangan } from "./video/SemuaAdminLihatKeuangan";
 import { DURASI_TIGA_KESALAHAN, TigaKesalahanBukaPo } from "./video/TigaKesalahanBukaPo";
+import { SudahDiumumkanAdaYangBaca, DURASI_SUDAH_DIUMUMKAN } from "./video/SudahDiumumkanAdaYangBaca";
+import { ReturBuktinyaDiChatMana, DURASI_RETUR_BUKTINYA } from "./video/ReturBuktinyaDiChatMana";
+import { DuaBelasAlamatSatuSatu, DURASI_DUA_BELAS_ALAMAT } from "./video/DuaBelasAlamatSatuSatu";
 import { Dari10Ke100Reseller, DURASI_DARI_10_KE_100 } from "./video/Dari10Ke100Reseller";
 import { DURASI_PALING_LARIS, PalingLarisPalingUntung } from "./video/PalingLarisPalingUntung";
 import { DURASI_STOK_OPNAME, StokOpnameMasihManual } from "./video/StokOpnameMasihManual";
@@ -91,6 +94,30 @@ export const RemotionRoot: React.FC = () => (
       id="ProduksiGagalRefundSatuSatu"
       component={ProduksiGagalRefundSatuSatu}
       durationInFrames={DURASI_PRODUKSI_GAGAL}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="SudahDiumumkanAdaYangBaca"
+      component={SudahDiumumkanAdaYangBaca}
+      durationInFrames={DURASI_SUDAH_DIUMUMKAN}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="ReturBuktinyaDiChatMana"
+      component={ReturBuktinyaDiChatMana}
+      durationInFrames={DURASI_RETUR_BUKTINYA}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="DuaBelasAlamatSatuSatu"
+      component={DuaBelasAlamatSatuSatu}
+      durationInFrames={DURASI_DUA_BELAS_ALAMAT}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}
