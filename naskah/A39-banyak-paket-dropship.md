@@ -1,6 +1,6 @@
 # A39 · Banyak paket dropship, sekali kerja (serial tutorial admin)
 
-- **Status:** naskah disetujui pemilik 29 Des 2026 06.16 WIB. Diminta pemilik 29 Des 2026 (alur kirim baru).
+- **Status:** naskah disetujui pemilik 29 Des 2026 06.16 WIB; suara dibuat 31 Des 2026, menunggu persetujuan pemilik. Diminta pemilik 29 Des 2026 (alur kirim baru).
 - **Data:** `naskah/tutorial/A39-banyak-paket-dropship.json`. SOP: skill `buat-episode` §7b dan §9. Sapaan Anda.
 - **Halaman bertombol Tutorial (dari pemilik):** Tagihan, Detail Tagihan, Keep pelanggan, Detail Pengiriman.
 
