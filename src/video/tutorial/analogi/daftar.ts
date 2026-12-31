@@ -1,3 +1,4 @@
+import { AffAjak, AffAturan, AffMulai, AffPilih } from "./affiliate";
 import { AmbilDariRak, MasukKresek, PoDatang, TempelStiker } from "./barang";
 import type { Adegan } from "./bersama";
 import { Kirim, mejaRingkas, Ringkas } from "./kirim";
@@ -48,4 +49,9 @@ export const ADEGAN: Record<string, AdeganAnalogi> = {
   "nomor-romawi": { Isi: NomorRomawi },
   "nomor-perjalanan": { Isi: NomorPerjalanan },
   "nomor-ringkas": { Isi: NomorRingkas },
+  // F01 program affiliate: mejanya digambar di depan tokoh oleh adegannya sendiri
+  "aff-ajak": { Isi: AffAjak, meja: () => 0 },
+  "aff-pilih": { Isi: AffPilih, meja: () => 0 },
+  "aff-aturan": { Isi: AffAturan, meja: () => 0 },
+  "aff-mulai": { Isi: AffMulai, meja: () => 0 },
 };
