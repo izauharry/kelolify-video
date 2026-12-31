@@ -38,12 +38,12 @@ Waktu masih perkiraan; waktu final mengikuti kata di suara jadi.
 | # | Waktu | Layar | Teks di layar |
 |---|---|---|---|
 | 1 | 0–3 dtk | **Hook.** Sari menarik ujung meteran jahit dari tumpukan kain. Meterannya keluar terus dan mulai kusut. | DP ke konveksi sudah berapa? |
-| 2 | 3–8 dtk | **Awalnya.** Karung gamis datang di meja, chat konveksi masuk dari samping. | Kak, sisanya bisa dilunasi ya |
+| 2 | 3–8 dtk | **Awalnya.** Karung gamis datang di meja, chat konveksi masuk dari samping. | Gamis Raya 100 pcs · Kak, sisanya dilunasi ya |
 | 3 | 8–16 dtk | **Masalah.** Foto-foto di galeri HP digulir cepat. Meterannya melilit Sari dari kaki sampai bahu. | DP 1 ketemu · DP 2? |
 | 4 | 16–24 dtk | **Caranya.** HP Sari: dua catatan masuk ke kartu Biaya Produksi, tiap catatan dijepit bukti transfernya. | Biaya Produksi · DP 1 Rp3.000.000 · DP 2 Rp2.500.000 |
 | 5 | 24–31 dtk | **Kejutan.** Meterannya lepas dan tertarik lurus di atas meja. Dua bagian terwarnai, sisanya masih kosong. | Sudah Dibayarkan Rp5.500.000 · Kekurangan Rp3.500.000 |
 | 6 | 31–36 dtk | **Hasil.** Bagian yang kosong terisi sampai ujung, stempel mendarat, meterannya menggulung rapi. | Pelunasan · Lunas ke Vendor |
-| 7 | 36–42 dtk | **Ajakan.** Kamera menjauh. Gulungan meteran duduk di samping HP, Sari menggantung gamis. | Sisa bayar ke konveksi berapa? |
+| 7 | 36–42 dtk | **Ajakan.** Kamera menjauh. Gulungan meteran duduk rapi di meja, Sari menggantung gamis. | Sisa bayar ke konveksi berapa? |
 | 8 | 6,4 dtk terakhir | **Outro merek** (`naskah/00-outro.md`, sonic logo) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com |
 
 ## Catatan untuk CapCut
