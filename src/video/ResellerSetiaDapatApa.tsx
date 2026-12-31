@@ -302,8 +302,8 @@ const Program: React.FC<{ t: number }> = ({ t }) => {
 // ───────────────────────── Ajakan ─────────────────────────
 
 const Ajakan: React.FC<{ t: number }> = ({ t }) => {
-  if (t < 34.7) return null;
-  const m = maju01(t, 34.9, 0.5);
+  if (t < 35) return null;
+  const m = maju01(t, 35, 0.45);
   const lompat = Math.abs(Math.sin(t * 5)) * 14 * (1 - maju01(t, 37, 0.6));
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translateY(${1100 * (1 - m)}px)` }}>
@@ -360,7 +360,7 @@ export const ResellerSetiaDapatApa: React.FC = () => {
       <Judul t={t} dari={23.55} sampai={29.1} baris={["Lunas, poinnya", "masuk sendiri"]} stabilo="sendiri" ukuran={106} />
       <Judul t={t} dari={29.4} sampai={31.7} baris={["Tukar poin", "jadi khimar"]} ukuran={108} />
       <Judul t={t} dari={31.85} sampai={34.6} baris={["Langsung masuk", "Keep, sudah lunas"]} ukuran={98} />
-      <Judul t={t} dari={35.0} sampai={A.akhir + 1} baris={["Reseller Anda", "sudah dapat apa?"]} stabilo="apa?" ukuran={98} />
+      <Judul t={t} dari={35.1} sampai={A.akhir + 1} baris={["Reseller Anda", "sudah dapat apa?"]} stabilo="apa?" ukuran={98} />
       <BarisAjakan t={t} pada={38.05} />
       <Audio src={staticFile("suara/konten/R30-reseller-setia-dapat-apa-narasi-laras.mp3")} />
       <DaftarEfek daftar={EFEK} />

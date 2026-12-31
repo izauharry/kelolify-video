@@ -277,8 +277,8 @@ const Bangunan: React.FC<{ t: number }> = ({ t }) => {
 
 /** Sari dengan tehnya: kaget sebentar, lalu tersenyum; di akhir tokonya ramai. */
 const SariTeh: React.FC<{ t: number }> = ({ t }) => {
-  if (t < 34.9) return null;
-  const m = maju01(t, 35.15, 0.45);
+  if (t < 35.2) return null;
+  const m = maju01(t, 35.2, 0.45);
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translateY(${800 * (1 - m)}px)` }}>
       {[0, 1, 3].map((i, k) => <Benda key={i} z={1} p={{ x: [190, 640, 760][k], y: 1010 + Math.sin(t * 3 + k) * 5, s: 0.86 }} w={220} h={250}><Pembeli i={i} /></Benda>)}
