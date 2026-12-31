@@ -1,6 +1,6 @@
 # R30 · Reseller setia, dapat apa?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 31 Des 2026 23.09 WIB (https://claude.ai/artifact/X4mgqGVX5LHrevqzTvF8Kq)
 - **Seri:** Sehari Jadi Admin PO, episode 30 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `ResellerSetiaDapatApa`
 - **Durasi:** ±48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps

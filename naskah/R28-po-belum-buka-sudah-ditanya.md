@@ -1,6 +1,6 @@
 # R28 · PO belum buka, sudah ditanya terus?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 31 Des 2026 23.09 WIB (https://claude.ai/artifact/X4mgqGVX5LHrevqzTvF8Kq)
 - **Seri:** Sehari Jadi Admin PO, episode 28 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `PoBelumBukaSudahDitanya`
 - **Durasi:** ±47 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
