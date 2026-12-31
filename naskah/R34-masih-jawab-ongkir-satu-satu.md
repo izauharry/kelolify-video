@@ -1,9 +1,9 @@
 # R34 · Masih jawab ongkir satu-satu?
 
-- **Status:** naskah disetujui pemilik 1 Jan 2027 00.54 WIB (https://claude.ai/artifact/Ucv58H26YudxkW9LMPcMLo); suara Laras menunggu persetujuan
+- **Status:** naskah disetujui pemilik 1 Jan 2027 00.54 WIB (https://claude.ai/artifact/Ucv58H26YudxkW9LMPcMLo); suara Laras disetujui 1 Jan 2027 01.19 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 34 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `JawabOngkirSatuSatu`
-- **Durasi:** ±46 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Durasi:** ±44 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis
@@ -43,7 +43,7 @@ Waktu masih perkiraan; waktu final mengikuti kata di suara jadi.
 | 4 | 16–22 dtk | **Kejutan.** Pegas timbangan melontarkan semua chat. Tiap chat mendarat di HP pengirimnya, tombolnya menyala. | Akun Saya · Cek Ongkir |
 | 5 | 22–30 dtk | **Caranya.** HP Rumah Sekar membesar. Kecamatan dan berat terisi, tiga baris ongkir keluar satu per satu. | 2 kg · Hemat Rp28.000 Termurah · Reguler Rp34.000 · Cepat Rp52.000 |
 | 6 | 30–35 dtk | **Hasil.** Timbangannya kosong lagi. Sari menutup dus dan menaruhnya di tumpukan siap kirim. | Cek dulu, order kemudian |
-| 7 | 35–41 dtk | **Ajakan.** Kamera menjauh. Meja Sari rapi, HP-nya diam di samping dus. | Sudah jawab ongkir berapa kali? |
+| 7 | 35–41 dtk | **Ajakan.** Kamera menjauh. Meja Sari rapi, timbangannya jadi tempat cangkir teh. | Hari ini, jawab berapa kali? |
 | 8 | 6,4 dtk terakhir | **Outro merek** (`naskah/00-outro.md`, sonic logo) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com |
 
 ## Catatan untuk CapCut

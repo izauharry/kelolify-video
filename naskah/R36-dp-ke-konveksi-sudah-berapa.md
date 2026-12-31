@@ -1,9 +1,9 @@
 # R36 · DP ke konveksi sudah berapa?
 
-- **Status:** naskah disetujui pemilik 1 Jan 2027 00.54 WIB (https://claude.ai/artifact/Ucv58H26YudxkW9LMPcMLo); suara Laras menunggu persetujuan
+- **Status:** naskah disetujui pemilik 1 Jan 2027 00.54 WIB (https://claude.ai/artifact/Ucv58H26YudxkW9LMPcMLo); suara Laras disetujui 1 Jan 2027 01.19 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 36 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `DpKeKonveksiBerapa`
-- **Durasi:** ±46 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Durasi:** ±44 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis

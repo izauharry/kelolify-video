@@ -1,9 +1,9 @@
 # R35 · Stok lama, kok belum habis?
 
-- **Status:** naskah disetujui pemilik 1 Jan 2027 00.54 WIB (https://claude.ai/artifact/Ucv58H26YudxkW9LMPcMLo); suara Laras menunggu persetujuan
+- **Status:** naskah disetujui pemilik 1 Jan 2027 00.54 WIB (https://claude.ai/artifact/Ucv58H26YudxkW9LMPcMLo); suara Laras disetujui 1 Jan 2027 01.19 WIB
 - **Seri:** Sehari Jadi Admin PO, episode 35 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `StokLamaBelumHabis`
-- **Durasi:** ±46 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Durasi:** ±44 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis
@@ -44,7 +44,7 @@ Waktu masih perkiraan; waktu final mengikuti kata di suara jadi.
 | 4 | 15–22 dtk | **Kejutan.** Gamis menarik khimar dari rak. Debu dan sarang laba-laba rontok, pita melilit keduanya. | Bundling · Gamis Raya + Khimar Salma |
 | 5 | 22–27 dtk | **Harganya.** Dua label harga bergabung, angkanya turun, lalu label baru menggantung di pita. | Rp200.000 jadi Rp180.000 · Hemat Rp20.000 |
 | 6 | 27–33 dtk | **Hasil.** HP pembeli membuka halaman Gamis Raya, kartu paketnya naik dari bawah. | Lebih hemat dalam bundling |
-| 7 | 33–39 dtk | **Ajakan.** Kamera menjauh. Raknya bersih, laba-labanya pindah ke pojok sambil membawa koper kecil. | Barang apa yang paling lama diam? |
+| 7 | 33–39 dtk | **Ajakan.** Kamera menjauh. Raknya bersih, laba-labanya pindah sambil membawa koper kecil. | Barang apa yang paling lama diam? |
 | 8 | 6,4 dtk terakhir | **Outro merek** (`naskah/00-outro.md`, sonic logo) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com |
 
 ## Catatan untuk CapCut

@@ -11,6 +11,9 @@ import { DURASI_SALAH_KETIK, SalahKetikWarnaSudahDipesan } from "./video/SalahKe
 import { DURASI_SIAPA_SUDAH_BAYAR, SiapaSudahBayarBerapa } from "./video/SiapaSudahBayarBerapa";
 import { DURASI_SEMUA_ADMIN, SemuaAdminLihatKeuangan } from "./video/SemuaAdminLihatKeuangan";
 import { DURASI_TIGA_KESALAHAN, TigaKesalahanBukaPo } from "./video/TigaKesalahanBukaPo";
+import { DURASI_STOK_LAMA, StokLamaBelumHabis } from "./video/StokLamaBelumHabis";
+import { DpKeKonveksiBerapa, DURASI_DP_KONVEKSI } from "./video/DpKeKonveksiBerapa";
+import { DURASI_JAWAB_ONGKIR, JawabOngkirSatuSatu } from "./video/JawabOngkirSatuSatu";
 import { DURASI_RESELLER_SETIA, ResellerSetiaDapatApa } from "./video/ResellerSetiaDapatApa";
 import { BolakBalikKeRak, DURASI_BOLAK_BALIK } from "./video/BolakBalikKeRak";
 import { DURASI_PO_BELUM_BUKA, PoBelumBukaSudahDitanya } from "./video/PoBelumBukaSudahDitanya";
@@ -65,6 +68,30 @@ export const RemotionRoot: React.FC = () => (
       id="RekapPoDariChat"
       component={RekapPoDariChat}
       durationInFrames={DURASI_REKAP_PO}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="JawabOngkirSatuSatu"
+      component={JawabOngkirSatuSatu}
+      durationInFrames={DURASI_JAWAB_ONGKIR}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="StokLamaBelumHabis"
+      component={StokLamaBelumHabis}
+      durationInFrames={DURASI_STOK_LAMA}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="DpKeKonveksiBerapa"
+      component={DpKeKonveksiBerapa}
+      durationInFrames={DURASI_DP_KONVEKSI}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}
