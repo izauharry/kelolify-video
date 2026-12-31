@@ -154,7 +154,7 @@ const Penerima: React.FC<{ t: number }> = ({ t }) => {
       {RESELLER.slice(0, 24).map((r, i) => {
         const b = Math.floor(i / 6);
         const k = i % 6;
-        const p = taruh(t, 15.85 + k * 0.05 + b * 0.09, 0.35);
+        const p = maju01(t, 15.85 + k * 0.05 + b * 0.09, 0.35);
         if (p <= 0) return null;
         const nyala = mode === 0 ? maju01(t, 16.35 + Math.hypot(k - 2.5, b) * 0.14, 0.2) : (mode === 1 ? b === 1 : TERTENTU.includes(i)) ? 1 : 0;
         const x = 62 + k * 152;
@@ -238,7 +238,7 @@ const Hasil: React.FC<{ t: number }> = ({ t }) => {
       {RESELLER.map((r, i) => {
         const k = i % 10;
         const b = Math.floor(i / 10);
-        const p = taruh(t, 27.95 + k * 0.03 + b * 0.05, 0.35);
+        const p = maju01(t, 27.95 + k * 0.03 + b * 0.05, 0.35);
         if (p <= 0) return null;
         const sudah = giliran[i] < n;
         const baru = sudah ? 1 : 0;

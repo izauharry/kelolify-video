@@ -115,7 +115,7 @@ const Masalah: React.FC<{ t: number }> = ({ t }) => {
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translateX(${-1300 * pergi}px)` }}>
       {!dalam ? <Benda p={sari} w={260} h={340}><SariPanggung t={t} p={{ x: 0, y: 0 }} raut={t < MUNCUL ? (kaget || t > 7.2 ? "kaget" : t > 3 ? "biasa" : "lelah") : t > 11.5 ? "kaget" : "senang"} lirik={t < 3 ? 1 : t < 6 ? 0.9 : t > 11.5 && t < 12.6 ? 1 : 0} lirikY={t < MUNCUL && t > 1 ? 1.1 : t > 12.6 ? -0.6 : 0.4} /></Benda> : null}
-      <Meja />
+      <div style={{ position: "absolute", inset: 0, transform: `translate(${1300 * pergi}px, ${900 * pergi}px)` }}><Meja /></div>
       <Tumpukan t={t} dari={0} sampai={15} z={3} guncang={dalam ? 1 : 0} />
       {t < 3.1 ? <Benda z={2} p={{ x: 610, y: 470 - 1100 * gantung, r: Math.sin(t * 2.2) * 3 }} w={340} h={386} asal="50% 0"><GamisCacat w={340} /></Benda> : null}
       {t > 3.1 && t < 9 ? <Benda z={3} p={foto} w={380} h={430}><Foto w={380} h={430}><GamisCacat w={300} /></Foto></Benda> : null}

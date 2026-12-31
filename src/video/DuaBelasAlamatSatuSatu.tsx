@@ -258,7 +258,7 @@ const Isi: React.FC<{ t: number }> = ({ t }) => {
   const kolom = Math.floor(((t - 23.6) / 1.0) * 4);
   return (
     <>
-      <Benda z={1} p={{ x: 335, y: 1900 - 545 * intip, s: 1.35 }} w={260} h={340} asal="0 0"><SariPanggung t={t} p={{ x: 0, y: 0 }} raut={t > 26 ? "senang" : "biasa"} lirik={Math.sin(t * 7)} lirikY={-1.3} /></Benda>
+      <Benda z={1} p={{ x: 335, y: 1990 - 635 * intip, s: 1.35 }} w={260} h={340} asal="0 0"><SariPanggung t={t} p={{ x: 0, y: 0 }} raut={t > 26 ? "senang" : "biasa"} lirik={Math.sin(t * 7)} lirikY={-1.3} /></Benda>
       {PEMBELI.map((_, i) => {
         const q = kisi(i);
         const r = rak(i);
@@ -271,7 +271,7 @@ const Isi: React.FC<{ t: number }> = ({ t }) => {
           </Benda>
         );
       })}
-      <Benda z={9} p={{ x: 90, y: 1392 + 700 * (1 - maju01(t, 26.75, 0.35)) + 700 * maju01(t, 28.95, 0.35, cepat) }} w={840} h={106}>
+      <Benda z={9} p={{ x: 90, y: 1392 + 700 * (1 - maju01(t, 26.75, 0.35)) + 800 * maju01(t, 28.7, 0.3, cepat) }} w={840} h={106}>
         <div style={{ width: 840, height: 106, borderRadius: 16, boxSizing: "border-box", padding: "0 30px", display: "flex", alignItems: "center", gap: 24, backgroundColor: t > 27.6 ? warna.stabilo : warna.kertas, color: warna.tinta, boxShadow: "0 22px 36px -16px rgba(8,6,40,0.85)" }}>
           <IkonTruk s={74} /><span style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 52, whiteSpace: "nowrap" }}>Kurir: Reguler</span><span style={{ ...gayaBadan, fontWeight: 600, marginLeft: "auto", fontSize: 40, whiteSpace: "nowrap" }}>12 paket</span>
         </div>
@@ -305,7 +305,7 @@ const Hasil: React.FC<{ t: number }> = ({ t }) => {
   const penuh = Math.max(0, ...PEMBELI.map((_, i) => (t > naik(i) + 0.4 ? 1 - (t - naik(i) - 0.4) / 0.2 : 0)));
   return (
     <>
-      <div style={{ position: "absolute", inset: 0, transform: `translateY(${-700 * (1 - m) - 1000 * maju01(t, 37.7, 0.45, cepat)}px)` }}><PapanRak /></div>
+      <div style={{ position: "absolute", inset: 0, transform: `translateX(${1200 * (1 - m) - 1200 * maju01(t, 37.6, 0.4, cepat)}px)` }}><PapanRak /></div>
       <SariPanggung t={t} p={{ x: 30 + 330 * ganti, y: 780 + 900 * (1 - m), s: 1.2 }} raut={t > 30.5 ? "senang" : "biasa"} lirik={t < 34.8 ? 1 : jalan > 0 ? 1 : 0} lirikY={t < 32.6 ? 0.6 : 0} />
       <Benda p={{ x: 730 + 500 * (1 - maju01(t, 32.6, 0.4)) + 600 * ganti, y: 860 + (t > 34.1 ? -Math.abs(Math.sin((t - 34.1) * 8)) * 16 * (1 - ganti) : 0), s: 1.15 }} w={220} h={250} asal="0 0"><Orang warnaKain="olive" baju="krem" badan={200} /></Benda>
       <div style={{ position: "absolute", inset: 0, transform: `translateY(${900 * (1 - m)}px)` }}><Meja /></div>
