@@ -122,7 +122,7 @@ const Masalah: React.FC<{ t: number }> = ({ t }) => {
       <SariPanggung t={t} p={{ x: 28 - 420 * tepi + (rebut < 0 ? rebut * 0.15 : 0), y: 700, s: 1.08 }} raut={t < 5.5 ? "biasa" : t < 11.4 ? "lelah" : "kaget"} lirik={1} />
       <SariPanggung t={t + 1} p={{ x: 712 + 420 * tepi + (rebut > 0 ? rebut * 0.15 : 0), y: 700, s: 1.08 }} raut={t < 5.5 ? "biasa" : t < 11.4 ? "lelah" : "kaget"} lirik={-1} {...RANI} />
       {/* kalender di dinding */}
-      {t > 2.4 && t < 11 ? <Benda p={{ x: 760, y: 470 - 40 * (1 - maju01(t, 2.55, 0.35)), s: 1.0 * taruh(t, 2.55, 0.35) * (1 - maju01(t, 10.6, 0.25)) }} w={190} h={210}><Kalender kepala="DES" kini={{ hari: "30" }} berikut={{ hari: "31" }} sobek={maju01(t, 3.05, 0.42)} /></Benda> : null}
+      {t > 2.4 && t < 11 ? <Benda p={{ x: 760, y: 470 - 40 * (1 - maju01(t, 2.55, 0.35)), s: 1.0 * taruh(t, 2.55, 0.35) * (1 - maju01(t, 10.6, 0.25, cepat)) }} w={190} h={210}><Kalender kepala="DES" kini={{ hari: "30" }} berikut={{ hari: "31" }} sobek={maju01(t, 3.05, 0.42)} /></Benda> : null}
       {/* pemilik toko */}
       <div style={{ position: "absolute", inset: 0, transform: `translateX(${goyang}px) translateY(${900 * keSamping}px)` }}>
         <SariPanggung t={0.4} p={{ x: POSISI.x, y: POSISI.y, s }} raut={t < 5.8 ? "biasa" : t < 13.2 ? "lelah" : t < PUTUS ? "kaget" : "senang"} lirik={t > 13 && t < 17 ? Math.sin(t * 8) : 0} lirikY={t < 11 ? 1.4 : 0} {...PEMILIK} />
@@ -152,8 +152,8 @@ const Masalah: React.FC<{ t: number }> = ({ t }) => {
           </div>
         </Benda>
       ) : null}
-      {([["Sari?", 11.65, 60], ["Rani?", 12.3, 730]] as const).map(([teks, d, x], i) => <Benda key={teks} z={8} p={{ x, y: 560, s: taruh(t, d, 0.3) * (1 - maju01(t, 13.1, 0.2)), r: i ? 5 : -5 }} w={230} h={104}><Plakat w={230} h={104} ukuran={64}>{teks}</Plakat></Benda>)}
-      {t > 13.3 ? <Benda z={8} p={{ x: 640, y: 545, s: taruh(t, 13.45, 0.3) * (1 - maju01(t, 15.2, 0.2)), r: 5 }} w={330} h={104}><Plakat w={330} h={104} ukuran={48} merah>Sudah lunas?</Plakat></Benda> : null}
+      {([["Sari?", 11.65, 60], ["Rani?", 12.3, 730]] as const).map(([teks, d, x], i) => <Benda key={teks} z={8} p={{ x, y: 560, s: taruh(t, d, 0.3) * (1 - maju01(t, 13.1, 0.2, cepat)), r: i ? 5 : -5 }} w={230} h={104}><Plakat w={230} h={104} ukuran={64}>{teks}</Plakat></Benda>)}
+      {t > 13.3 ? <Benda z={8} p={{ x: 640, y: 545, s: taruh(t, 13.45, 0.3) * (1 - maju01(t, 15.2, 0.2, cepat)), r: 5 }} w={330} h={104}><Plakat w={330} h={104} ukuran={48} merah>Sudah lunas?</Plakat></Benda> : null}
     </div>
   );
 };
@@ -254,7 +254,7 @@ const Hasil: React.FC<{ t: number }> = ({ t }) => {
             <div style={{ padding: "26px 26px 0", color: warna.tinta }}>
               <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 42, margin: "4px 6px 22px" }}>1–31 Desember</div>
               {ADMIN.map((a, i) => {
-                const p = maju01(t, 30.9 + i * 0.25, 0.35);
+                const p = maju01(t, 29.8 + i * 0.2, 0.35);
                 const aktif = t > BAGIAN[i] && (i === 1 || t < BAGIAN[1]);
                 return (
                   <div key={a.nama} style={{ borderRadius: 18, backgroundColor: warna.kertas, padding: "26px 30px 30px", marginBottom: 26, opacity: p, transform: `translateY(${60 * (1 - p)}px)`, border: `8px solid ${aktif ? warna.navy : warna.kertas}` }}>
@@ -262,7 +262,7 @@ const Hasil: React.FC<{ t: number }> = ({ t }) => {
                     <div style={{ ...gayaSemiPadat, fontSize: 40, marginTop: 14, color: tintaPudar(0.75) }}>Total Tagihan</div>
                     <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 50 }}>{rp(a.jual)}</div>
                     <div style={{ ...gayaSemiPadat, fontSize: 40, marginTop: 14, color: tintaPudar(0.75) }}>Komisi {PERSEN}%</div>
-                    <div style={{ ...gayaJudul, fontSize: 88, lineHeight: 1.2, whiteSpace: "nowrap", color: warna.navy, fontVariantNumeric: "tabular-nums" }}>{rp(komisi(a.jual) * maju01(t, 31.4 + i * 0.25, 0.7, halus))}</div>
+                    <div style={{ ...gayaJudul, fontSize: 88, lineHeight: 1.2, whiteSpace: "nowrap", color: warna.navy, fontVariantNumeric: "tabular-nums" }}>{rp(komisi(a.jual) * maju01(t, 31.2 + i * 0.25, 0.7, halus))}</div>
                   </div>
                 );
               })}
@@ -316,7 +316,7 @@ const EFEK: EfekSuara[] = [
   ...LILIT.map((d, i) => ["kertas", d, 0.34, 1 + i * 0.05] as EfekSuara), ["bip", 11.7, 0.3, 0.9], ["bip", 12.35, 0.3, 1], ["salah", 13.45, 0.28], ["salah", 15.55, 0.3, 0.9],
   ["cap", PUTUS, 0.6, 0.85], ["kertas", PUTUS, 0.6, 1.2], ["sedot", PUTUS + 0.05, 0.4], ["sedot", 18.4, 0.18], ["jatuh", 19.98, 0.44, 1.1], ["bip", 20.05, 0.3, 1.2], ["kertas", 21.35, 0.28], ["kertas", 21.5, 0.28, 1.1], ...LABEL.map((d, i) => ["ketuk", d + 0.12, 0.42, 1 + i * 0.12] as EfekSuara),
   ["sedot", 23.35, 0.16], ...LUNAS.map((d, i) => ["cap", d, 0.55, 1 + i * 0.06] as EfekSuara), ...ADA.flatMap((d, i) => [["jatuh", d - 0.04, 0.34, 1.2 + i * 0.1], ["bip", d + 0.12, 0.28, 1.1 + i * 0.1]] as EfekSuara[]), ...KOIN.flatMap((d, i) => [["sedot", d, 0.2, 1.2], ["ketuk", d + 0.46, 0.44, 1.4 + i * 0.1]] as EfekSuara[]),
-  ["sedot", 28.9, 0.18], ["ketuk", 30.95, 0.26], ["ketuk", 31.2, 0.26, 1.1], ["bip", 32.05, 0.32, 1.2], ...BAGIAN.flatMap((d, i) => [["sedot", d, 0.2], ["jatuh", d + 0.3, 0.36, 1.2 + i * 0.08]] as EfekSuara[]),
+  ["sedot", 28.9, 0.18], ["ketuk", 29.9, 0.26], ["ketuk", 30.1, 0.26, 1.1], ["bip", 32.05, 0.32, 1.2], ...BAGIAN.flatMap((d, i) => [["sedot", d, 0.2], ["jatuh", d + 0.3, 0.36, 1.2 + i * 0.08]] as EfekSuara[]),
   ["sedot", 34.95, 0.18], ["ketuk", 35.7, 0.26], ["ketuk", 35.85, 0.26, 1.1], ["sedot", 37.9, 0.24, 0.9], ["saklar", 38.4, 0.36], ["ketuk", 38.85, 0.28],
 ];
 
