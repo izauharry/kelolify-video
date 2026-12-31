@@ -1,6 +1,6 @@
 # T16 · Simulasi dropship Shopee sampai untung (serial tutorial pembeli)
 
-- **Status:** naskah disetujui pemilik 29 Des 2026 09.31 WIB; suara dibuat 31 Des 2026, menunggu persetujuan pemilik. Diminta pemilik 29 Des 2026 06.22 WIB ("1 video khusus untuk simulasi drop ship shopee").
+- **Status:** naskah disetujui pemilik 29 Des 2026 09.31 WIB; suara dibuat 31 Des 2026, disetujui pemilik 31 Des 2026 07.41 WIB. Diminta pemilik 29 Des 2026 06.22 WIB ("1 video khusus untuk simulasi drop ship shopee").
 - **Data:** `naskah/tutorial/16-simulasi-dropship-shopee.json`. SOP: skill `buat-episode` §7b. Sapaan kamu.
 - **Batas isi:** ep11 = memasang produk di Shopee. Ep14 = tiga resi sekaligus dalam satu PDF. Ep16 = satu pesanan dari masuk sampai untung.
 
@@ -12,7 +12,7 @@
 - Biaya dropship toko bisa menambah tagihan. Toko contoh tidak memakainya saat direkam, supaya totalnya Rp65.000.
 
 ## Persiapan
-- Bagian Shopee: potret Seller Centre yang datanya diganti karangan, klik dibuat sebagai animasi (SOP akun seller, seperti ep11). Tidak ada tindakan di akun seller.
+- Bagian Shopee: papan netral berlabel "Tampilan contoh" dengan istilah Seller Centre (Pesanan Saya, Perlu Dikirim, Atur Pengiriman, pickup, counter), tanpa logo. Akun seller tidak dibuka.
 - Toko contoh: Tunik Alnaira ready, harga Rp65.000, beratnya terisi. PDF resi tiruan satu halaman atas nama Dina, data disamarkan (SOP 5ah).
 
 ## Tidak dibahas
