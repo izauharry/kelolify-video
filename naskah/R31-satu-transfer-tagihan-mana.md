@@ -1,6 +1,6 @@
 # R31 · Satu transfer, buat tagihan mana?
 
-- **Status:** draf, menunggu persetujuan pemilik (https://claude.ai/artifact/YGutQk7Nu8jmravj4j6EnR)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 00.01 WIB (https://claude.ai/artifact/YGutQk7Nu8jmravj4j6EnR)
 - **Seri:** Sehari Jadi Admin PO, episode 31 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `SatuTransferTagihanMana`
 - **Durasi:** ±47 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
