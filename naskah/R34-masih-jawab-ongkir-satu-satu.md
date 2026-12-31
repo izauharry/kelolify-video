@@ -1,6 +1,6 @@
 # R34 · Masih jawab ongkir satu-satu?
 
-- **Status:** draf, menunggu persetujuan pemilik (https://claude.ai/artifact/Ucv58H26YudxkW9LMPcMLo)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 00.54 WIB (https://claude.ai/artifact/Ucv58H26YudxkW9LMPcMLo); suara Laras menunggu persetujuan
 - **Seri:** Sehari Jadi Admin PO, episode 34 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `JawabOngkirSatuSatu`
 - **Durasi:** ±46 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
