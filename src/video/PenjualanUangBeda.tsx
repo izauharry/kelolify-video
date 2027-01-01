@@ -76,9 +76,9 @@ const Cocokkan: React.FC<{ t: number }> = ({ t }) => {
       <div style={{ position: "absolute", inset: 0, transform: `translateX(${1640 * (1 - geser)}px)` }}>
         <div style={{ position: "absolute", left: -200, top: -100, width: 1600, height: 2200, backgroundColor: "rgba(6,4,30,0.55)", opacity: malam }} />
         <Benda p={{ x: 110, y: 540, s: 1.15 }} w={210} h={210}><JamDinding jam={17 + 6 * malam} detik={t} /></Benda>
-        <Benda p={{ x: 700, y: 870, s: 1.1 }} w={240} h={420} asal="50% 100%"><LampuMeja nyala={malam} /></Benda>
-        <SariPanggung t={t} p={{ x: 385, y: 800, s: 1.45 }} raut="lelah" lirik={0.9 * Math.sin(t * 4)} lirikY={0.8} />
-        <MejaRendah y={1270} />
+        <Benda p={{ x: 700, y: 900, s: 1.1 }} w={240} h={420} asal="50% 100%"><LampuMeja nyala={malam} /></Benda>
+        <SariPanggung t={t} p={{ x: 385, y: 830, s: 1.45 }} raut="lelah" lirik={0.9 * Math.sin(t * 4)} lirikY={0.8} />
+        <MejaRendah y={1300} />
         {[0, 1, 2, 3, 4, 5].map((i) => {
           const d = 11.5 + i * 0.42;
           const p = lintasan(t, [[d, { x: i % 2 ? 1100 : -500, y: 1000, r: 20 }], [d + 0.35, { x: [60, 560, 190, 470, 110, 540][i], y: 1180 + (i % 3) * 30, r: [-7, 6, 4, -5, -3, 8][i] }, 80]]);

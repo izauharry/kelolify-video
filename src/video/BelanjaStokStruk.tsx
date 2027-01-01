@@ -51,11 +51,11 @@ const Belanja: React.FC<{ t: number }> = ({ t }) => (
     {t > 4.7 ? <Benda z={3} p={{ x: 430, y: 540, s: taruh(t, 4.8, 0.3) }} w={520} h={190}><KartuAngka judul="Total belanja" angka="Rp1.040.000" w={520} h={190} ukuran={80} sorot /></Benda> : null}
     {t > 6.6 ? <>
       <Benda z={4} p={{ x: 120 + 500 * (1 - taruh(t, 6.7, 0.35)) * -1, y: 1270, s: 1.3 }} w={220} h={120} asal="0 0"><div style={{ position: "relative" }}><div style={{ position: "absolute", left: 14, top: -14 }}><Uang nominal="100.000" /></div><Uang nominal="100.000" /></div></Benda>
-      <Benda z={4} p={{ x: 90, y: 1450 - 20, s: taruh(t, 6.9, 0.3) }} w={370} h={80}><Plakat w={370} h={80} ukuran={42}>Tunai Rp520.000</Plakat></Benda>
+      <Benda z={4} p={{ x: 90, y: 1410, s: taruh(t, 6.9, 0.3) }} w={370} h={80}><Plakat w={370} h={80} ukuran={42}>Tunai Rp520.000</Plakat></Benda>
     </> : null}
     {t > 7.4 ? <>
       <Benda z={4} p={{ x: 700 + 500 * (1 - taruh(t, 7.6, 0.35)), y: 1060, r: 4 }} w={190} h={330}><HpMini w={190} h={330}><div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 18, marginTop: 70 }}><Centang s={90} /><div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 32, color: warna.tinta }}>Terkirim</div></div></HpMini></Benda>
-      <Benda z={5} p={{ x: 520, y: 1430, s: taruh(t, 7.8, 0.3) }} w={430} h={80}><Plakat w={430} h={80} ukuran={42}>Transfer Rp520.000</Plakat></Benda>
+      <Benda z={5} p={{ x: 520, y: 1410, s: taruh(t, 7.8, 0.3) }} w={430} h={80}><Plakat w={430} h={80} ukuran={42}>Transfer Rp520.000</Plakat></Benda>
     </> : null}
   </Adegan>
 );

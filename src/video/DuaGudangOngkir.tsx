@@ -45,12 +45,12 @@ const BolakBalik: React.FC<{ t: number }> = ({ t }) => {
       <Benda p={{ x: 690, y: 664 }} w={300} h={270}><Gudang buka={taruh(t, 6.4, 0.5)} atap="#574FCB" isi="olive" papan={t > 6.95 ? "Solo" : undefined} /></Benda>
       {t > 5.3 ? <Benda z={3} p={{ x: 110, y: 760 + 40 * (1 - maju01(t, 5.35, 0.3)), s: taruh(t, 5.35, 0.35) }} w={190} h={215}><Gamis w={190} warnaKain="dusty" /></Benda> : null}
       {t > 6.4 ? <Benda z={3} p={{ x: 770, y: 820, s: 0.85 * taruh(t, 6.5, 0.35) }} w={150} h={118}><Hijab warnaKain="olive" /></Benda> : null}
-      <SariPanggung t={t} p={{ x, y: 1010 - (jalan ? 18 * Math.abs(Math.sin(t * 11)) : 0), s: 1.2 }} raut={t < 8 ? "biasa" : t < 13.8 ? "kaget" : "lelah"} lirik={t < 5.6 ? -0.7 : t < 8 ? 0.8 : x < 300 ? -0.6 : 0.6} lirikY={-0.6} />
-      <MejaRendah y={1370} />
-      {cari ? <Benda z={5} p={{ x: 90 + 700 * (1 - maju01(t, 8.15, 0.35)), y: 1400, o: 1 - maju01(t, 13.7, 0.2) }} w={520} h={170}><KertasPesanan w={520} nama="Butik Aisyah" isi="2 gamis + 2 khimar" /></Benda> : null}
-      {t > 11.5 ? <Benda z={6} p={{ x: 375, y: 960, r: -3, s: taruh(t, 11.55, 0.3) }} w={300} h={170}><KartuAngka judul="Ongkir Bandung" angka="18.000" w={300} h={170} ukuran={66} ukuranJudul={36} /></Benda> : null}
-      {t > 12.9 ? <Benda z={6} p={{ x: 375, y: 1150, r: 2, s: taruh(t, 12.95, 0.3) }} w={300} h={170}><KartuAngka judul="Ongkir Solo" angka="14.000" w={300} h={170} ukuran={66} ukuranJudul={36} /></Benda> : null}
-      {t > 13.7 ? <Benda z={8} p={{ x: 60, y: 1345 + 500 * (1 - taruh(t, 13.8, 0.35)), s: 1.1 }} w={460} h={230} asal="0 0"><Kalkulator layar={t < 14.4 ? "18.000+" : "18.000+14.000"} tekan={Math.floor(t * 6) % 9} /></Benda> : null}
+      <SariPanggung t={t} p={{ x, y: 940 - (jalan ? 18 * Math.abs(Math.sin(t * 11)) : 0), s: 1.2 }} raut={t < 8 ? "biasa" : t < 13.8 ? "kaget" : "lelah"} lirik={t < 5.6 ? -0.7 : t < 8 ? 0.8 : x < 300 ? -0.6 : 0.6} lirikY={-0.6} />
+      <MejaRendah y={1300} />
+      {cari ? <Benda z={5} p={{ x: 90 + 700 * (1 - maju01(t, 8.15, 0.35)), y: 1322, o: 1 - maju01(t, 13.7, 0.2) }} w={520} h={170}><KertasPesanan w={520} nama="Butik Aisyah" isi="2 gamis + 2 khimar" /></Benda> : null}
+      {t > 11.5 ? <Benda z={6} p={{ x: 375, y: 880, r: -3, s: taruh(t, 11.55, 0.3) }} w={300} h={170}><KartuAngka judul="Ongkir Bandung" angka="18.000" w={300} h={170} ukuran={66} ukuranJudul={36} /></Benda> : null}
+      {t > 12.9 ? <Benda z={6} p={{ x: 375, y: 1060, r: 2, s: taruh(t, 12.95, 0.3) }} w={300} h={170}><KartuAngka judul="Ongkir Solo" angka="14.000" w={300} h={170} ukuran={66} ukuranJudul={36} /></Benda> : null}
+      {t > 13.7 ? <Benda z={8} p={{ x: 60, y: 1242 + 500 * (1 - taruh(t, 13.8, 0.35)), s: 1.1 }} w={460} h={230} asal="0 0"><Kalkulator layar={t < 14.4 ? "18.000+" : "18.000+14.000"} tekan={Math.floor(t * 6) % 9} /></Benda> : null}
     </Adegan>
   );
 };
