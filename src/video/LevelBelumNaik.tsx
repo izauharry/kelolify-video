@@ -88,7 +88,7 @@ const Hitung: React.FC<{ t: number }> = ({ t }) => {
         <>
           <Bawah><Benda z={9} p={{ x: 600, y: -300 + 870 * nia + sentakan(t, 11.9, 9), s: 0.88 }} w={420} h={540} asal="0 0"><Kabin buka={maju01(t, 11.95, 0.4)} papan="Reseller" tali={700}><Penumpang warnaKain="dusty" baju="sage" kesal={t > 13.2} /></Kabin></Benda></Bawah>
           <Benda z={11} p={{ x: 330, y: 560, s: taruh(t, 12.1, 0.4) }} w={470} h={160} asal="100% 60%"><ChatBesar nama="Gamis Nia" pesan="Kak, aku kapan naik?" w={490} ukuran={42} /></Benda>
-          {t > 13.3 ? <Benda z={11} p={{ x: 172, y: 740, s: taruh(t, 13.35, 0.35), r: -4 }} w={280} h={96}><Plakat w={280} h={96} ukuran={38} merah>Belum dijawab</Plakat></Benda> : null}
+          {t > 13.3 ? <Benda z={11} p={{ x: 640, y: 1325, s: taruh(t, 13.35, 0.35), r: -4 }} w={280} h={96}><Plakat w={280} h={96} ukuran={38} merah>Belum dijawab</Plakat></Benda> : null}
         </>
       ) : null}
     </Adegan>

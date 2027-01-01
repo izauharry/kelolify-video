@@ -53,12 +53,12 @@ const Gulungan: React.FC<{ t: number }> = ({ t }) => {
       <MejaRendah y={1230} />
       {t < 5.6 ? <Benda z={6} p={{ x: 70, y: 620, s: taruh(t, 3.3, 0.35) }} w={700} h={180} asal="20% 100%"><ChatBesar pesan="Kak, cara jadi reseller?" w={700} ukuran={56} /></Benda> : null}
       {buka > 0 ? (
-        <Benda z={5} p={{ x: 380, y: 880 }} w={470} h={600}>
-          <div style={{ position: "absolute", left: 20, top: 24, width: 430, height: 560 * buka, overflow: "hidden", backgroundColor: warna.kertas, boxShadow: "0 30px 50px -16px rgba(8,6,40,0.85)" }}>
-            <div style={{ ...gayaJudul, fontSize: 54, color: warna.navy, padding: "40px 34px 6px" }}>Syarat</div>
-            {SYARAT.map(([s, d]) => <div key={s} style={{ ...gayaSemiPadat, fontWeight: 700, height: 126, display: "flex", alignItems: "center", gap: 18, padding: "0 30px", fontSize: 43, color: warna.tinta, whiteSpace: "nowrap", borderTop: `4px solid ${warna.mailerTua}`, backgroundColor: t > d && t < d + 1.15 ? warna.stabilo : undefined }}>{s}</div>)}
+        <Benda z={5} p={{ x: 380, y: 1018 }} w={470} h={600}>
+          <div style={{ position: "absolute", left: 20, top: 24, width: 430, height: 430 * buka, overflow: "hidden", backgroundColor: warna.kertas, boxShadow: "0 30px 50px -16px rgba(8,6,40,0.85)" }}>
+            <div style={{ ...gayaJudul, fontSize: 50, color: warna.navy, padding: "22px 34px 4px" }}>Syarat</div>
+            {SYARAT.map(([s, d]) => <div key={s} style={{ ...gayaSemiPadat, fontWeight: 700, height: 108, display: "flex", alignItems: "center", gap: 18, padding: "0 30px", fontSize: 43, color: warna.tinta, whiteSpace: "nowrap", borderTop: `4px solid ${warna.mailerTua}`, backgroundColor: t > d && t < d + 1.15 ? warna.stabilo : undefined }}>{s}</div>)}
           </div>
-          {[0, 24 + 560 * buka].map((y, i) => <div key={i} style={{ position: "absolute", left: 0, top: y - 10, width: 470, height: 40, borderRadius: 20, backgroundColor: "#CDA46B", borderBottom: "8px solid #A77C48", boxSizing: "border-box" }} />)}
+          {[0, 24 + 430 * buka].map((y, i) => <div key={i} style={{ position: "absolute", left: 0, top: y - 10, width: 470, height: 40, borderRadius: 20, backgroundColor: "#CDA46B", borderBottom: "8px solid #A77C48", boxSizing: "border-box" }} />)}
         </Benda>
       ) : null}
     </Adegan>

@@ -86,7 +86,7 @@ const Buku: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-const CHAT: [number, string, number, number, number][] = [[10.15, "Kak, ready?", 70, 980, -3], [10.5, "Ongkir berapa, Kak?", 330, 1090, 2], [10.85, "Resinya mana?", 120, 1200, -2], [11.15, "Kak, masih ada?", 380, 1300, 3]];
+const CHAT: [number, string, number, number, number][] = [[10.15, "Kak, ready?", 70, 1055, -3], [10.5, "Ongkir berapa, Kak?", 330, 1150, 2], [10.85, "Resinya mana?", 120, 1240, -2], [11.15, "Kak, masih ada?", 380, 1325, 3]];
 const Kontak: React.FC<{ t: number }> = ({ t }) => {
   const pergi = maju01(t, 12.6, 1.5, lurus);
   return (
@@ -108,7 +108,7 @@ const Kontak: React.FC<{ t: number }> = ({ t }) => {
 };
 
 /** Toko di peta: [nama, x, y dasar, detik berdiri, warna atap]. Koordinat di dalam peta. */
-const TOKO: [string, number, number, number, string][] = [["Rumah Sekar", 640, 236, 20.25, kain.dusty.utama], ["Butik Aisyah", 110, 262, 20.05, warna.navyTerang], ["Gamis Nia", 760, 640, 20.45, kain.olive.utama]];
+const TOKO: [string, number, number, number, string][] = [["Rumah Sekar", 640, 236, 20.25, kain.dusty.utama], ["Butik Aisyah", 110, 262, 20.05, warna.navyTerang], ["Gamis Nia", 715, 640, 20.45, kain.olive.utama]];
 const PX = 20;
 const PY = 760;
 

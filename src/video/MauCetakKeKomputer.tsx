@@ -154,7 +154,7 @@ const PipaUdara: React.FC<{ t: number }> = ({ t }) => {
   const ambil = maju01(t, 31.3, 0.4, halus);
   const keluar = [25.75, ...BERUNTUN.map((d) => d + 0.85)];
   const sudah = keluar.filter((d) => t > d + 0.1).length;
-  const sx = 150 + 500 * jalan;
+  const sx = 150 + 300 * jalan;
   return (
     <Adegan t={t} dari={22.05} sampai={33.35}>
       <Pipa />
@@ -164,13 +164,13 @@ const PipaUdara: React.FC<{ t: number }> = ({ t }) => {
       {BERUNTUN.map((d, i) => <Kapsul key={d} t={t} dari={d} lama={0.85} n={i + 2} />)}
       {/* HP di mulut pipa */}
       {!s6 || t < 29.7 ? <Benda z={8} p={{ x: 46, y: 1110, r: -4 }} w={150} h={210}><div style={{ width: 150, height: 210, borderRadius: 20, backgroundColor: warna.tinta, border: `5px solid ${warna.mailerTua}`, boxSizing: "border-box", padding: 8 }}><div style={{ height: "100%", borderRadius: 10, backgroundColor: warna.kertas, display: "flex", alignItems: "flex-end", padding: 8, boxSizing: "border-box", position: "relative" }}><TombolHP tinggi={66} style={{ width: "100%", fontSize: 30 }}>Cetak</TombolHP><div style={{ position: "absolute", left: 62, top: 145 }}><TitikKlik t={t} klik={23.0} /></div></div></div></Benda> : null}
-      {s6 ? <>{[0, 1, 2].map((i) => <Benda key={i} z={4 - i} p={{ x: 300 + i * 24, y: LANTAI - 140 - i * 92, s: 0.42 * taruh(t, 28.1 + i * 0.2, 0.3) }} w={440} h={360} asal="0 100%"><Kardus buka={0} judul="PAKET" isi="" /></Benda>)}</> : null}
+      {s6 ? <>{[0, 1, 2].map((i) => <Benda key={i} z={4 - i} p={{ x: 300 + i * 24, y: LANTAI - 190 - i * 92, s: 0.42 * taruh(t, 28.1 + i * 0.2, 0.3) }} w={440} h={360} asal="0 100%"><Kardus buka={0} judul="PAKET" isi="" /></Benda>)}</> : null}
       {keluar.map((d, i) => {
         const tumpuk = i === 0 ? 0 : i;
         const naik = maju01(t, d, 0.3);
-        return t > d ? <Benda key={i} z={4} p={{ x: 812 + (i % 3) * 5 - 60 * ambil, y: LANTAI - 105 - 145 * naik - tumpuk * 7 - 60 * ambil, s: 0.95 * (1 - 0.1 * (1 - naik)), r: i === 0 ? 0 : (i % 2 ? 2 : -2) }} w={150} h={190} asal="50% 100%"><SuratJalan w={150} n={i + 1} /></Benda> : null;
+        return t > d ? <Benda key={i} z={4} p={{ x: 812 + (i % 3) * 5, y: LANTAI - 105 - 145 * naik - tumpuk * 7 - 60 * ambil, s: 0.95 * (1 - 0.1 * (1 - naik)), r: i === 0 ? 0 : (i % 2 ? 2 : -2) }} w={150} h={190} asal="50% 100%"><SuratJalan w={150} n={i + 1} /></Benda> : null;
       })}
-      {ambil > 0 ? <LenganJangkau z={9} dari={[840, 1330]} ke={[790, 1150]} p={ambil} tebal={48} lengkung={-40} /> : null}
+      {ambil > 0 ? <LenganJangkau z={9} dari={[690, 1330]} ke={[835, 1165]} p={ambil} tebal={48} lengkung={40} /> : null}
       {t > 23.3 && t < 27.9 ? <Benda z={10} p={{ x: 385, y: 745, s: taruh(t, 23.5, 0.35) }} w={410} h={96}><Plakat w={410} h={96} ukuran={44} sorot={t > 25.8}>{t > 25.8 ? "Sudah dicetak" : "Terkirim"}</Plakat></Benda> : null}
       {t > 28.3 ? <Benda z={10} p={{ x: 385, y: 745, s: taruh(t, 28.45, 0.35) }} w={410} h={96}><Plakat w={410} h={96} ukuran={44} sorot={t > 30.2}>{t > 30.2 ? "Sekali jalan" : "10 paket beres"}</Plakat></Benda> : null}
     </Adegan>

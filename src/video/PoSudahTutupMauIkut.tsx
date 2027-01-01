@@ -192,7 +192,7 @@ const BukaLagi: React.FC<{ t: number }> = ({ t }) => {
       <Dermaga x={-60} w={780} />
       <Benda z={2} p={{ x: 130, y: 590, s: 1.5 }} w={320} h={340} asal="0 0"><Papan atas={buka ? "PO buka lagi" : "PO ditutup"} bawah={buka ? (tanggal ? "sampai 8 Jan" : "sampai …") : "tadi malam"} putar={putar < 0.04 ? 0.04 : putar} sorot={buka} /></Benda>
       {ROMBONGAN.map(([w, b], i) => <Benda key={w} z={3 + i} p={{ x: lintasan(t, [[27.9 + i * 0.22, { x: -300, y: 0 }], [28.7 + i * 0.22, { x: 420 - i * 200, y: 0 }]]).x, y: 950 - (t < 28.9 + i * 0.22 ? 20 * Math.abs(Math.sin(t * 11 + i)) : buka && t < 32.6 ? 34 * Math.abs(Math.sin(t * 8 + i)) : 0) }} w={220} h={250}><Nia w={w} b={b} kertas={t < 32.9} goyang={10 * Math.sin(t * 7 + i)} kesal={!buka && t > 28.9} /></Benda>)}
-      {t > 29.1 && t < 31.0 ? <Benda z={8} p={{ x: 560, y: 700, s: taruh(t, 29.2, 0.35) }} w={380} h={110}><Plakat w={390} h={110} ukuran={42}>DP belum dibayar</Plakat></Benda> : null}
+      {t > 29.1 && t < 31.0 ? <Benda z={8} p={{ x: 590, y: 705, s: taruh(t, 29.2, 0.35) }} w={370} h={96}><Plakat w={370} h={96} ukuran={40}>DP belum dibayar</Plakat></Benda> : null}
       {t > 30.9 && t < 34 ? <Benda z={8} p={{ x: 610, y: 690, s: taruh(t, 30.95, 0.3) }} w={340} h={120}><div style={{ position: "relative" }}><TombolHP tinggi={120} style={{ width: 340, fontSize: 42, border: `5px solid ${warna.kertas}`, boxSizing: "border-box" }}>Buka PO Lagi</TombolHP><div style={{ position: "absolute", left: 230, top: 70 }}><TitikKlik t={t} klik={31.3} /></div></div></Benda> : null}
       <Laut t={t} depan />
     </Adegan>
