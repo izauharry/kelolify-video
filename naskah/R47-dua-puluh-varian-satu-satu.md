@@ -43,7 +43,7 @@ Waktu masih perkiraan; waktu final mengikuti kata di suara jadi.
 | 3 | 10–18 dtk | **Masalah.** Jari Sari mengetik sampai berasap. Satu kotak bertulisan 18.500 bersembunyi di antara 185.000. | 185.000 · 18.500 · 185.000 |
 | 4 | 18–26 dtk | **Kejutan.** Tabelnya menutup jadi jaket. Ritsleting ditarik turun, angkanya terisi mengikuti tarikan. | Tarik ke bawah · 185.000 |
 | 5 | 26–33 dtk | **Caranya.** Jaketnya melipat sampai tinggal empat baris XXL. Satu tarikan pendek, harganya berganti. | XXL · 205.000 |
-| 6 | 33–38 dtk | **Hasil.** Satu gigi ritsleting menyala kuning di angka 18.500. Sari membetulkannya, ritsletingnya rapat. | Periksa · 18.500 jadi 185.000 |
+| 6 | 33–38 dtk | **Hasil.** Satu gigi ritsleting menyala kuning di angka 18.500. Sari membetulkannya, ritsletingnya rapat. | Periksa: kurang satu nol · 185.000, siap disimpan |
 | 7 | 38–43 dtk | **Ajakan.** Kamera menjauh. Dua puluh gamis keluar berjajar di gantungan, laptop Sari ditutup. | Biasanya berapa varian? |
 | 8 | 6,4 dtk terakhir | **Outro merek** (`naskah/00-outro.md`, sonic logo) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com |
 

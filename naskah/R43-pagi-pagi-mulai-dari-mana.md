@@ -38,7 +38,7 @@ Waktu masih perkiraan; waktu final mengikuti kata di suara jadi.
 
 | # | Waktu | Layar | Teks di layar |
 |---|---|---|---|
-| 1 | 0–3 dtk | **Hook.** Satu weker berdering di meja, lalu disusul sebelas lainnya. Sari menutup telinga. | Pagi-pagi, mulai dari mana? |
+| 1 | 0–3 dtk | **Hook.** Satu weker berdering di meja, lalu disusul sepuluh lainnya (yang kedua belas baru ketahuan di kolong). Sari menutup telinga. | Pagi-pagi, mulai dari mana? |
 | 2 | 3–10 dtk | **Awalnya.** Tiap weker punya label tugas. Semuanya melompat makin tinggi, Sari menoleh ke kiri dan kanan. | Cek transfer · Tagih · Siapkan paket |
 | 3 | 10–18 dtk | **Masalah.** Sari mengejar weker yang paling berisik. Di belakangnya, satu weker kecil berlabel Gamis Nia ada di kolong meja, sudah dari kemarin. | Paket Gamis Nia · dari kemarin |
 | 4 | 18–26 dtk | **Kejutan.** HP berdiri di tengah meja. Wekernya berhenti melompat dan turun berbaris di tiga jalur, yang di kolong ikut memanjat naik. | Pusat Tindakan · Perlu ditindak 12 |

@@ -3,6 +3,7 @@ import { DURASI_ORDER_MANUAL, OrderMasihManual } from "./video/OrderMasihManual"
 import { DURASI_KURANG_SATU, KakKokKurangSatu } from "./video/KakKokKurangSatu";
 import { DURASI_LUPA_POSTING, ProdukBaruLupaDiposting } from "./video/ProdukBaruLupaDiposting";
 import { DURASI_PO_DITUNDA, HargaBelumAdaPoDitunda } from "./video/HargaBelumAdaPoDitunda";
+import { DuaPuluhVarianSatuSatu, DURASI_DUA_PULUH } from "./video/DuaPuluhVarianSatuSatu";
 import { DURASI_PAGI_MULAI, PagiMulaiDariMana } from "./video/PagiMulaiDariMana";
 import { DURASI_MINTA_DISKON, ResellerMintaDiskon } from "./video/ResellerMintaDiskon";
 import { Composition, Still } from "remotion";
@@ -96,6 +97,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="KakKokKurangSatu" component={KakKokKurangSatu} durationInFrames={DURASI_KURANG_SATU} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="ProdukBaruLupaDiposting" component={ProdukBaruLupaDiposting} durationInFrames={DURASI_LUPA_POSTING} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="HargaBelumAdaPoDitunda" component={HargaBelumAdaPoDitunda} durationInFrames={DURASI_PO_DITUNDA} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="DuaPuluhVarianSatuSatu" component={DuaPuluhVarianSatuSatu} durationInFrames={DURASI_DUA_PULUH} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="ResellerMintaDiskon" component={ResellerMintaDiskon} durationInFrames={DURASI_MINTA_DISKON} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="OrderMasihManual" component={OrderMasihManual} durationInFrames={DURASI_ORDER_MANUAL} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition
