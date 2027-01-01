@@ -11,6 +11,9 @@ import { DURASI_SALAH_KETIK, SalahKetikWarnaSudahDipesan } from "./video/SalahKe
 import { DURASI_SIAPA_SUDAH_BAYAR, SiapaSudahBayarBerapa } from "./video/SiapaSudahBayarBerapa";
 import { DURASI_SEMUA_ADMIN, SemuaAdminLihatKeuangan } from "./video/SemuaAdminLihatKeuangan";
 import { DURASI_TIGA_KESALAHAN, TigaKesalahanBukaPo } from "./video/TigaKesalahanBukaPo";
+import { SatuTransferTagihanMana, DURASI_SATU_TRANSFER } from "./video/SatuTransferTagihanMana";
+import { UangLaciKurang, DURASI_UANG_LACI } from "./video/UangLaciKurang";
+import { KomisiAdminBerapa, DURASI_KOMISI_ADMIN } from "./video/KomisiAdminBerapa";
 import { DURASI_STOK_LAMA, StokLamaBelumHabis } from "./video/StokLamaBelumHabis";
 import { DpKeKonveksiBerapa, DURASI_DP_KONVEKSI } from "./video/DpKeKonveksiBerapa";
 import { DURASI_JAWAB_ONGKIR, JawabOngkirSatuSatu } from "./video/JawabOngkirSatuSatu";
@@ -130,6 +133,14 @@ export const RemotionRoot: React.FC = () => (
       height={TINGGI}
     />
     <Composition
+      id="SatuTransferTagihanMana"
+      component={SatuTransferTagihanMana}
+      durationInFrames={DURASI_SATU_TRANSFER}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
       id="ResellerSetiaDapatApa"
       component={ResellerSetiaDapatApa}
       durationInFrames={DURASI_RESELLER_SETIA}
@@ -138,9 +149,25 @@ export const RemotionRoot: React.FC = () => (
       height={TINGGI}
     />
     <Composition
+      id="UangLaciKurang"
+      component={UangLaciKurang}
+      durationInFrames={DURASI_UANG_LACI}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
       id="BolakBalikKeRak"
       component={BolakBalikKeRak}
       durationInFrames={DURASI_BOLAK_BALIK}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+    <Composition
+      id="KomisiAdminBerapa"
+      component={KomisiAdminBerapa}
+      durationInFrames={DURASI_KOMISI_ADMIN}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}
