@@ -23,7 +23,7 @@ import { pastikanLolos } from "./lolos-sop.mjs";
 const pilih = process.argv[2];
 const tanpaVideo = process.argv.includes("--tanpa-video");
 const semua = readdirSync("naskah/tutorial")
-  .filter((f) => /^A?\d{2}-.+\.json$/.test(f))
+  .filter((f) => /^[AF]?\d{2}-.+\.json$/.test(f))
   .map((f) => JSON.parse(readFileSync(`naskah/tutorial/${f}`, "utf8")));
 const daftar = pilih ? semua.filter((e) => e.id === pilih) : semua.filter((e) => e.status === "disetujui");
 if (!daftar.length) {
@@ -44,13 +44,13 @@ const captionUnggahan = (ep) =>
     ep.caption.pembuka,
     ...ep.ringkasan.map((l, i) => `${i + 1}. ${l}`),
     "",
-    ep.seri === "admin" ? "Halaman admin ini bagian dari Kelolify (kelolify.com)." : "Toko online ini dibuat dengan Kelolify (kelolify.com).",
+    ep.seri === "admin" ? "Halaman admin ini bagian dari Kelolify (kelolify.com)." : ep.seri === "affiliate" ? "Besar fee dan aturannya bisa berubah. Cek di kelolify.com/affiliate." : "Toko online ini dibuat dengan Kelolify (kelolify.com).",
     "",
     ep.caption.tagar.join(" "),
   ].join("\n");
 
 for (const ep of daftar) {
-  const folder = `out/${ep.seri === "admin" ? "tutorial-admin" : "tutorial"}/${ep.id}`;
+  const folder = `out/${ep.seri === "admin" ? "tutorial-admin" : ep.seri === "affiliate" ? "affiliate" : "tutorial"}/${ep.id}`;
   mkdirSync(folder, { recursive: true });
   if (!tanpaVideo) {
     jalankan("node", ["scripts/cek-naskah.mjs", `naskah/tutorial/${ep.id}.json`, "--rekaman"]);

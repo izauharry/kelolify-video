@@ -18,6 +18,7 @@ import { DURASI_RESELLER_SETIA, ResellerSetiaDapatApa } from "./video/ResellerSe
 import { BolakBalikKeRak, DURASI_BOLAK_BALIK } from "./video/BolakBalikKeRak";
 import { DURASI_PO_BELUM_BUKA, PoBelumBukaSudahDitanya } from "./video/PoBelumBukaSudahDitanya";
 import { SudahDiumumkanAdaYangBaca, DURASI_SUDAH_DIUMUMKAN } from "./video/SudahDiumumkanAdaYangBaca";
+import { AjakTemanDapatFee, DURASI_AJAK_TEMAN } from "./video/AjakTemanDapatFee";
 import { ReturBuktinyaDiChatMana, DURASI_RETUR_BUKTINYA } from "./video/ReturBuktinyaDiChatMana";
 import { DuaBelasAlamatSatuSatu, DURASI_DUA_BELAS_ALAMAT } from "./video/DuaBelasAlamatSatuSatu";
 import { Dari10Ke100Reseller, DURASI_DARI_10_KE_100 } from "./video/Dari10Ke100Reseller";
@@ -156,6 +157,14 @@ export const RemotionRoot: React.FC = () => (
       id="SudahDiumumkanAdaYangBaca"
       component={SudahDiumumkanAdaYangBaca}
       durationInFrames={DURASI_SUDAH_DIUMUMKAN}
+      fps={FPS}
+      width={LEBAR}
+      height={TINGGI}
+    />
+      <Composition
+      id="AjakTemanDapatFee"
+      component={AjakTemanDapatFee}
+      durationInFrames={DURASI_AJAK_TEMAN}
       fps={FPS}
       width={LEBAR}
       height={TINGGI}

@@ -40,7 +40,8 @@ def potongan():
         return [(a, b - 1, KAL[a - 1]['mulai'], KAL[b - 1]['mulai'] if b <= len(KAL) else akhir) for a, b in zip(awal, ujung)]
     for i, k in enumerate(KAL, 1):
         if k['tampilan'] != 'layar': continue
-        if hasil and hasil[-1][1] == i - 1: hasil[-1][1] = i
+        baru = N.get('potongPerLangkah') and any(abs(l['mulai'] - k['mulai']) < .01 for l in N['langkah'])  # F01: bagian layar yang panjang dipotong per langkah
+        if hasil and hasil[-1][1] == i - 1 and not baru: hasil[-1][1] = i
         else: hasil.append([i, i])
     akhir = lambda i: KAL[i]['mulai'] if i < len(KAL) else N['potong']['selesai']
     return [(a, b, KAL[a - 1]['mulai'], akhir(b)) for a, b in hasil]
