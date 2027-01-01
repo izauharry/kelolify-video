@@ -258,12 +258,12 @@ const HpOngkir: React.FC<{ t: number }> = ({ t }) => {
               <div key={nama} style={{ height: 150, marginBottom: 16, borderRadius: 16, boxSizing: "border-box", padding: "0 24px", display: "flex", alignItems: "center", justifyContent: "space-between", backgroundColor: warna.kertas, border: `6px solid ${pilih > 0 ? warna.navy : warna.kertas}`, opacity: p, transform: `translateX(${(1 - p) * 300}px)` }}>
                 <div>
                   <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 50, lineHeight: 1.2 }}>{nama}</div>
-                  <div style={{ display: "flex", alignItems: "center", gap: 14, whiteSpace: "nowrap" }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: 10, whiteSpace: "nowrap" }}>
                     <span style={{ ...gayaBadan, fontSize: 34, color: tintaPudar(0.7) }}>{lama}</span>
-                    {pilih > 0 ? <span style={{ ...gayaSemiPadat, fontWeight: 800, fontSize: 32, padding: "4px 10px", borderRadius: 6, backgroundColor: warna.stabilo, transform: `scale(${pilih})` }}>Termurah</span> : null}
+                    {pilih > 0 ? <span style={{ ...gayaSemiPadat, fontWeight: 800, fontSize: 28, padding: "5px 9px", borderRadius: 6, backgroundColor: warna.stabilo, transform: `scale(${pilih})` }}>Termurah</span> : null}
                   </div>
                 </div>
-                <div style={{ ...gayaJudul, fontSize: 46, color: warna.navy, whiteSpace: "nowrap" }}>{rp(n)}</div>
+                <div style={{ ...gayaJudul, fontSize: 44, color: warna.navy, whiteSpace: "nowrap" }}>{rp(n)}</div>
               </div>
             );
           })}
