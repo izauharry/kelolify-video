@@ -1,6 +1,6 @@
 # R65 · Produk supplier, diketik ulang semua?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 65 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `ProdukSupplierKetikUlang`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps

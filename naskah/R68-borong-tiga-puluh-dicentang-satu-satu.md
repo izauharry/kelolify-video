@@ -1,6 +1,6 @@
 # R68 · Borong tiga puluh, dicentang satu-satu?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 68 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `BorongTigaPuluh`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -25,7 +25,7 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 |---|---|---|
 | 1 | Borong tiga puluh, dicentang satu-satu? | sama |
 | 2 | Butik Aisyah datang ke toko, mau ambil sebagian keep-nya. Tiga puluh pcs, campur warna dan ukuran. | Butik Aisyah datang ke toko, mau ambil sebagian kipnya. Tiga puluh pis, campur warna dan ukuran. |
-| 3 | Sari pegang barangnya, lalu cari namanya di daftar. Navy L, Navy XL. Yang ini tadi sudah belum, ya? | Sari pegang barangnya, lalu cari namanya di daftar. Navy L, Navy eks el. Yang ini tadi sudah belum, ya? |
+| 3 | Sari pegang barangnya, lalu cari namanya di daftar. Navy L, Navy XL. Yang ini tadi sudah belum, ya? | Sari pegang barangnya, lalu cari namanya di daftar. "Navy" L, "Navy" eks-el. Yang ini tadi sudah belum, ya? |
 | 4 | Di Kelolify, klik Scan SKU waktu buat tagihan. Scan labelnya, jumlahnya terhitung sendiri. | Di Kelolifai, klik Sken s.k.u. waktu buat tagihan. Sken labelnya, jumlahnya terhitung sendiri. |
 | 5 | Kalau barangnya belum ada di pesanan dia, langsung muncul pemberitahuannya. Bisa ditambahkan saat itu juga. | sama |
 | 6 | Sudah tiga puluh, klik Masukkan ke Tagihan. Yang tidak di-scan tetap ada di keep. | Sudah tiga puluh, klik Masukkan ke Tagihan. Yang tidak di-sken tetap ada di kip. |

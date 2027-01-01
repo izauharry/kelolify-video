@@ -1,6 +1,6 @@
 # R61 · Ukuran XXL, harganya disamakan?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 61 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `UkuranXxlDisamakan`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -23,11 +23,11 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 
 | # | Kalimat | Ucapan |
 |---|---|---|
-| 1 | Ukuran XXL, harganya disamakan? | Ukuran eks eks el, harganya disamakan? |
-| 2 | Gamis ukuran XXL kainnya lebih banyak. Konveksi minta tambahan dua puluh ribu per pcs. | Gamis ukuran eks eks el kainnya lebih banyak. Konveksi minta tambahan dua puluh ribu per pis. |
-| 3 | Di toko Sari harganya masih sama semua. Yang XXL laku dua belas, untungnya malah paling tipis. | Di toko Sari harganya masih sama semua. Yang eks eks el laku dua belas, untungnya malah paling tipis. |
-| 4 | Di Kelolify, centang Harga tambahan di produknya. Isi dua puluh ribu, khusus untuk XXL. | Di Kelolifai, centang Harga tambahan di produknya. Isi dua puluh ribu, khusus untuk eks eks el. |
-| 5 | Pembeli langsung lihat, XXL tambah dua puluh ribu. Tidak perlu dijelaskan lagi di chat. | Pembeli langsung lihat, eks eks el tambah dua puluh ribu. Tidak perlu dijelaskan lagi di chat. |
+| 1 | Ukuran XXL, harganya disamakan? | Ukuran eks-eks-el, harganya disamakan? |
+| 2 | Gamis ukuran XXL kainnya lebih banyak. Konveksi minta tambahan dua puluh ribu per pcs. | Gamis ukuran eks-eks-el kainnya lebih banyak. Konveksi minta tambahan dua puluh ribu per pis. |
+| 3 | Di toko Sari harganya masih sama semua. Yang XXL laku dua belas, untungnya malah paling tipis. | Di toko Sari harganya masih sama semua. Yang eks-eks-el laku dua belas, untungnya malah paling tipis. |
+| 4 | Di Kelolify, centang Harga tambahan di produknya. Isi dua puluh ribu, khusus untuk XXL. | Di Kelolifai, centang Harga tambahan di produknya. Isi dua puluh ribu, khusus untuk eks-eks-el. |
+| 5 | Pembeli langsung lihat, XXL tambah dua puluh ribu. Tidak perlu dijelaskan lagi di chat. | Pembeli langsung lihat, eks-eks-el tambah dua puluh ribu. Tidak perlu dijelaskan lagi di chat. |
 | 6 | Waktu reseller dapat diskon, yang dipotong harga dasarnya saja. Tambahan dua puluh ribunya tetap utuh. | sama |
 | 7 | Ukuran besar di toko Anda, harganya sudah beda? Chat kami, demonya gratis. | sama |
 

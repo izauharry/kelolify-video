@@ -1,6 +1,6 @@
 # R70 · Toko libur, chat tetap ramai?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 70 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `TokoLiburChatRamai`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -25,11 +25,11 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | # | Kalimat | Ucapan |
 |---|---|---|
 | 1 | Toko libur, chat tetap ramai? | sama |
-| 2 | Sari libur tiga hari. Pengumumannya sudah dipasang di status WA. | Sari libur tiga hari. Pengumumannya sudah dipasang di status w.a.. |
+| 2 | Sari libur tiga hari. Pengumumannya sudah dipasang di status WA. | Sari libur tiga hari. Pengumumannya sudah dipasang di status w.a. |
 | 3 | Besoknya status itu hilang. Chat masuk lagi, Kak, hari ini kirim tidak? | sama |
-| 4 | Di Kelolify, buat Popup Toko. Tulis info liburnya, lalu isi tanggal mulai dan berakhirnya. | Di Kelolifai, buat Popup Toko. Tulis info liburnya, lalu isi tanggal mulai dan berakhirnya. |
+| 4 | Di Kelolify, buat Popup Toko. Tulis info liburnya, lalu isi tanggal mulai dan berakhirnya. | Di Kelolifai, buat Pop-ap Toko. Tulis info liburnya, lalu isi tanggal mulai dan berakhirnya. |
 | 5 | Yang buka toko online Sari langsung lihat infonya. Pesanan tetap bisa masuk seperti biasa. | sama |
-| 6 | Lewat tanggal berakhir, popupnya tidak tampil lagi. Sari tinggal kerja seperti biasa. | sama |
+| 6 | Lewat tanggal berakhir, popupnya tidak tampil lagi. Sari tinggal kerja seperti biasa. | Lewat tanggal berakhir, pop-apnya tidak tampil lagi. Sari tinggal kerja seperti biasa. |
 | 7 | Libur berikutnya, pembeli Anda tahunya dari mana? Chat kami, demonya gratis. | sama |
 
 ## Adegan

@@ -1,6 +1,6 @@
 # R63 · Kok penjualan dan uangnya beda?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 63 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `PenjualanUangBeda`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -27,7 +27,7 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | 2 | Akhir bulan, penjualan Sari enam puluh juta. Uang yang masuk malah tujuh puluh dua juta. | sama |
 | 3 | Selisih dua belas juta. Sari buka mutasi, buka tagihan, dicocokkan satu-satu sampai malam. | sama |
 | 4 | Di Kelolify, buka laporan Penjualan vs Uang Masuk. Di situ ditulis kenapa bedanya dua belas juta. | Di Kelolifai, buka laporan Penjualan versus Uang Masuk. Di situ ditulis kenapa bedanya dua belas juta. |
-| 5 | Tujuh juta itu DP. Lima juta lagi dari tagihan yang sudah lunas, tapi barang PO-nya belum datang. | Tujuh juta itu d.p.. Lima juta lagi dari tagihan yang sudah lunas, tapi barang p.o.-nya belum datang. |
+| 5 | Tujuh juta itu DP. Lima juta lagi dari tagihan yang sudah lunas, tapi barang PO-nya belum datang. | Tujuh juta itu dé-pé! Lima juta lagi dari tagihan yang sudah lunas, tapi barang p.o.-nya belum datang. |
 | 6 | Jadi uang lebih itu belum jadi penjualan. Masih ada pesanan yang harus Sari selesaikan. | sama |
 | 7 | Uang masuk Anda bulan lalu, sudah jadi penjualan semua? Chat kami, demonya gratis. | sama |
 

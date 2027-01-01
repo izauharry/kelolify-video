@@ -1,6 +1,6 @@
 # R66 · Harga berubah, siapa yang ubah?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 66 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `HargaBerubahSiapa`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
