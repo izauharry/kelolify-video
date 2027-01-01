@@ -82,8 +82,8 @@ const HpSari: React.FC<{ nyala: boolean; angka?: number }> = ({ nyala, angka = 0
 // ───────────────────────── Hook: pertanyaan yang sama dari segala arah ─────────────────────────
 
 const TANYA = [
-  ["Resinya mana?", -1, 50, 560, 400], ["Kak, resi?", -1, 590, 690, 340], ["Resiku mana?", 0.25, 560, 530, 380], ["Resinya mana?", 0.5, 44, 1130, 400], ["Kak?", 0.72, 720, 850, 220],
-  ["Nomor resinya?", 0.92, 540, 1150, 420], ["Resi ya, Kak", 1.1, 40, 720, 370], ["Resinya mana?", 1.28, 560, 1000, 400],
+  ["Resinya mana?", -1, 72, 560, 400], ["Kak, resi?", -1, 590, 690, 340], ["Resiku mana?", 0.25, 560, 530, 380], ["Resinya mana?", 0.5, 72, 1130, 400], ["Kak?", 0.72, 720, 850, 220],
+  ["Nomor resinya?", 0.92, 540, 1150, 420], ["Resi ya, Kak", 1.1, 72, 720, 370], ["Resinya mana?", 1.28, 560, 1000, 400],
 ] as const;
 const Hook: React.FC<{ t: number }> = ({ t }) => {
   if (t > 2.4) return null;
@@ -204,7 +204,7 @@ const Jadwal: React.FC<{ t: number }> = ({ t }) => {
   const sorot = t > 20.9 && t < 23.3 ? taruh(t, 21.9, 0.3) * (1 - maju01(t, 23.1, 0.2, cepat)) : 0;
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translateX(${-1300 * pergi}px)` }}>
-      <Benda z={2} p={{ x: 42, y: PY, s: 0.7 + 0.3 * buka, o: Math.min(1, buka * 1.4) }} w={PAPAN.w} h={PAPAN.h}>
+      <Benda z={2} p={{ x: 45, y: PY, s: 0.7 + 0.265 * buka, o: Math.min(1, buka * 1.4) }} w={PAPAN.w} h={PAPAN.h}>
         <Papan tampak={(i) => maju01(t, 17.55 + (i % 10) * 0.05 + Math.floor(i / 10) * 0.15, 0.3)} sorot={(i) => Math.sin(maju01(t, 19.75 + i * 0.085, 0.45, lurus) * Math.PI)} balik={(i) => maju01(t, 22.45 + i * 0.055, 0.3, lurus)} cek={(i) => taruh(t, 27.0 + i * 0.1, 0.28)} />
       </Benda>
       {TOMBOL.map(([isi, a, b, klik]) => {

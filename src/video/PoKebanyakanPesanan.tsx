@@ -92,7 +92,7 @@ const Jalur: React.FC<{ w: number; h: number; nama: string; warnaKain: WarnaKain
       <div style={{ position: "absolute", left: 0, right: 0, top: papan - 20, bottom: 0, backgroundColor: "#3A349F", borderLeft: `8px solid ${warna.navyTerang}`, borderRight: `8px solid ${warna.navyTerang}`, boxSizing: "border-box" }} />
       <div style={{ position: "absolute", left: -2, right: -2, top: 0, height: papan, borderRadius: 14, backgroundColor: sorot ? warna.stabilo : warna.kertas, color: warna.tinta, textAlign: "center", boxShadow: "0 16px 24px -12px rgba(8,6,40,0.9)", zIndex: 3, whiteSpace: "nowrap" }}>
         <div style={{ height: besar ? 24 : 14, borderRadius: "14px 14px 0 0", backgroundColor: kain[warnaKain].utama }} />
-        <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: besar ? 46 : 31, lineHeight: 1.3, marginTop: besar ? 8 : 4 }}>{nama}</div>
+        <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: besar ? 46 : 30, lineHeight: 1.3, marginTop: besar ? 8 : 4 }}>{nama}</div>
         <div style={{ ...gayaJudul, fontSize: besar ? 112 : 66, lineHeight: 1, color: sorot ? warna.tinta : warna.navy, fontVariantNumeric: "tabular-nums" }}>{angka}</div>
         <div style={{ ...gayaSemiPadat, fontSize: besar ? 34 : 24, lineHeight: 1.3 }}>{keterangan}</div>
       </div>
@@ -185,8 +185,8 @@ const Telp: React.FC<{ t: number }> = ({ t }) => {
 // ───────────────────────── Kejutan: enam jalur berpalang, lalu dekat ke satu jalur ─────────────────────────
 
 const KLIK = 20.5;
-const JX = (i: number) => 46 + i * 156;
-const JW = 144;
+const JX = (i: number) => 60 + i * 151;
+const JW = 143;
 const ISI_KUOTA = (i: number) => 23.2 + i * 0.22;
 
 const Jalurnya: React.FC<{ t: number }> = ({ t }) => {
@@ -197,8 +197,8 @@ const Jalurnya: React.FC<{ t: number }> = ({ t }) => {
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translateX(${1300 * (1 - m) - 1300 * pergi}px)` }}>
       <MejaRendah y={1420} />
-      <Benda z={6} p={{ x: 46, y: 510, s: 1 + 0.03 * Math.sin(maju01(t, KLIK, 0.3) * Math.PI) }} w={924} h={150}>
-        <div style={{ width: 924, height: 150, boxSizing: "border-box", borderRadius: 20, backgroundColor: warna.kertas, display: "flex", alignItems: "center", gap: 30, padding: "0 40px", color: warna.tinta, whiteSpace: "nowrap", boxShadow: "0 26px 44px -18px rgba(8,6,40,0.85)" }}>
+      <Benda z={6} p={{ x: 60, y: 510, s: 1 + 0.03 * Math.sin(maju01(t, KLIK, 0.3) * Math.PI) }} w={898} h={150}>
+        <div style={{ width: 898, height: 150, boxSizing: "border-box", borderRadius: 20, backgroundColor: warna.kertas, display: "flex", alignItems: "center", gap: 30, padding: "0 40px", color: warna.tinta, whiteSpace: "nowrap", boxShadow: "0 26px 44px -18px rgba(8,6,40,0.85)" }}>
           <div style={{ width: 84, height: 84, boxSizing: "border-box", borderRadius: 16, border: `7px solid ${warna.navy}`, backgroundColor: klik ? warna.navy : warna.kertas, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
             <svg width="62" height="62" viewBox="0 0 62 62" style={{ transform: `scale(${taruh(t, KLIK, 0.25)})` }} aria-hidden><path d="M12 32 L26 46 L50 16" fill="none" stroke={warna.kertas} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </div>
@@ -218,7 +218,7 @@ const Jalurnya: React.FC<{ t: number }> = ({ t }) => {
         const i = k % 6;
         const d = 24.9 + Math.floor(k / 6) * 0.6 + i * 0.05;
         const p = maju01(t, d, 1.9, lurus);
-        return p > 0 && p < 1 ? <Benda key={k} z={4} p={{ x: JX(i) + 17, y: 850 + 480 * p, s: 1, o: Math.min(1, (1 - p) * 8) }} w={110} h={132}><Lembar w={110} /></Benda> : null;
+        return p > 0 && p < 1 ? <Benda key={k} z={4} p={{ x: JX(i) + 17, y: 892 + 440 * p, s: 1, o: Math.min(1, (1 - p) * 8) }} w={110} h={132}><Lembar w={110} /></Benda> : null;
       }) : null}
     </div>
   );
@@ -237,7 +237,7 @@ const Dekat: React.FC<{ t: number }> = ({ t }) => {
   return (
     <div style={{ position: "absolute", inset: 0, transform: `translateX(${1300 * (1 - m) - 1300 * pergi}px)` }}>
       <MejaRendah y={1420} />
-      <Benda z={3} p={{ x: 50, y: 530, s: 1 }} w={370} h={890}><Jalur w={370} h={890} nama="Dusty L" warnaKain="dusty" angka={`${sisa}`} keterangan="sisa kuota" tutup={0} besar /></Benda>
+      <Benda z={3} p={{ x: 60, y: 530, s: 1 }} w={370} h={890}><Jalur w={370} h={890} nama="Dusty L" warnaKain="dusty" angka={`${sisa}`} keterangan="sisa kuota" tutup={0} besar /></Benda>
       {LEWAT.map((d, i) => {
         const p = maju01(t, d, 0.95, lurus);
         return p > 0 && p < 1 ? <Benda key={i} z={4} p={{ x: 130, y: 740 + 560 * p, s: 1.3, r: 4 * Math.sin(i * 2), o: Math.min(1, (1 - p) * 6) }} w={150} h={180}><Lembar /></Benda> : null;
