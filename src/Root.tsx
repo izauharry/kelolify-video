@@ -6,6 +6,16 @@ import { DURASI_ORDER_MANUAL, OrderMasihManual } from "./video/OrderMasihManual"
 import { DURASI_KURANG_SATU, KakKokKurangSatu } from "./video/KakKokKurangSatu";
 import { DURASI_LUPA_POSTING, ProdukBaruLupaDiposting } from "./video/ProdukBaruLupaDiposting";
 import { DURASI_PO_DITUNDA, HargaBelumAdaPoDitunda } from "./video/HargaBelumAdaPoDitunda";
+import { PromoSelesaiHargaLupa, DURASI_PROMO_SELESAI } from "./video/PromoSelesaiHargaLupa";
+import { HadiahKetinggalan, DURASI_HADIAH } from "./video/HadiahKetinggalan";
+import { MauCetakKeKomputer, DURASI_MAU_CETAK } from "./video/MauCetakKeKomputer";
+import { LevelBelumNaik, DURASI_LEVEL } from "./video/LevelBelumNaik";
+import { DiKotakuAdaReseller, DURASI_DI_KOTAKU } from "./video/DiKotakuAdaReseller";
+import { LinkBioCumaKeWa, DURASI_LINK_BIO } from "./video/LinkBioCumaKeWa";
+import { KelebihanTransfer, DURASI_KELEBIHAN } from "./video/KelebihanTransfer";
+import { PoSudahTutupMauIkut, DURASI_PO_TUTUP } from "./video/PoSudahTutupMauIkut";
+import { TigaTagihanTigaOngkir, DURASI_TIGA_TAGIHAN } from "./video/TigaTagihanTigaOngkir";
+import { TanyaSyaratReseller, DURASI_TANYA_SYARAT } from "./video/TanyaSyaratReseller";
 import { DuaPuluhVarianSatuSatu, DURASI_DUA_PULUH } from "./video/DuaPuluhVarianSatuSatu";
 import { DURASI_PAGI_MULAI, PagiMulaiDariMana } from "./video/PagiMulaiDariMana";
 import { DURASI_MINTA_DISKON, ResellerMintaDiskon } from "./video/ResellerMintaDiskon";
@@ -104,6 +114,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ProdukBaruLupaDiposting" component={ProdukBaruLupaDiposting} durationInFrames={DURASI_LUPA_POSTING} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="HargaBelumAdaPoDitunda" component={HargaBelumAdaPoDitunda} durationInFrames={DURASI_PO_DITUNDA} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="DuaPuluhVarianSatuSatu" component={DuaPuluhVarianSatuSatu} durationInFrames={DURASI_DUA_PULUH} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="PromoSelesaiHargaLupa" component={PromoSelesaiHargaLupa} durationInFrames={DURASI_PROMO_SELESAI} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="ResellerMintaDiskon" component={ResellerMintaDiskon} durationInFrames={DURASI_MINTA_DISKON} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="OrderMasihManual" component={OrderMasihManual} durationInFrames={DURASI_ORDER_MANUAL} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition
@@ -428,5 +439,14 @@ export const RemotionRoot: React.FC = () => (
           ]
         : []),
     ])}
+    <Composition id="HadiahKetinggalan" component={HadiahKetinggalan} durationInFrames={DURASI_HADIAH} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="MauCetakKeKomputer" component={MauCetakKeKomputer} durationInFrames={DURASI_MAU_CETAK} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="LevelBelumNaik" component={LevelBelumNaik} durationInFrames={DURASI_LEVEL} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="DiKotakuAdaReseller" component={DiKotakuAdaReseller} durationInFrames={DURASI_DI_KOTAKU} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="LinkBioCumaKeWa" component={LinkBioCumaKeWa} durationInFrames={DURASI_LINK_BIO} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="KelebihanTransfer" component={KelebihanTransfer} durationInFrames={DURASI_KELEBIHAN} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="PoSudahTutupMauIkut" component={PoSudahTutupMauIkut} durationInFrames={DURASI_PO_TUTUP} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="TigaTagihanTigaOngkir" component={TigaTagihanTigaOngkir} durationInFrames={DURASI_TIGA_TAGIHAN} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="TanyaSyaratReseller" component={TanyaSyaratReseller} durationInFrames={DURASI_TANYA_SYARAT} fps={FPS} width={LEBAR} height={TINGGI} />
   </>
 );
