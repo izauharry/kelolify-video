@@ -16,6 +16,9 @@ import { KelebihanTransfer, DURASI_KELEBIHAN } from "./video/KelebihanTransfer";
 import { PoSudahTutupMauIkut, DURASI_PO_TUTUP } from "./video/PoSudahTutupMauIkut";
 import { TigaTagihanTigaOngkir, DURASI_TIGA_TAGIHAN } from "./video/TigaTagihanTigaOngkir";
 import { TanyaSyaratReseller, DURASI_TANYA_SYARAT } from "./video/TanyaSyaratReseller";
+import { OrderLewatSpreadsheet, DURASI_ORDER_SPREADSHEET } from "./video/OrderLewatSpreadsheet";
+import { ResellerBingungJualApa, DURASI_BINGUNG_JUAL } from "./video/ResellerBingungJualApa";
+import { KodeDiskonBocor, DURASI_KODE_BOCOR } from "./video/KodeDiskonBocor";
 import { DuaPuluhVarianSatuSatu, DURASI_DUA_PULUH } from "./video/DuaPuluhVarianSatuSatu";
 import { DURASI_PAGI_MULAI, PagiMulaiDariMana } from "./video/PagiMulaiDariMana";
 import { DURASI_MINTA_DISKON, ResellerMintaDiskon } from "./video/ResellerMintaDiskon";
@@ -448,5 +451,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="PoSudahTutupMauIkut" component={PoSudahTutupMauIkut} durationInFrames={DURASI_PO_TUTUP} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="TigaTagihanTigaOngkir" component={TigaTagihanTigaOngkir} durationInFrames={DURASI_TIGA_TAGIHAN} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="TanyaSyaratReseller" component={TanyaSyaratReseller} durationInFrames={DURASI_TANYA_SYARAT} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="OrderLewatSpreadsheet" component={OrderLewatSpreadsheet} durationInFrames={DURASI_ORDER_SPREADSHEET} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="ResellerBingungJualApa" component={ResellerBingungJualApa} durationInFrames={DURASI_BINGUNG_JUAL} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="KodeDiskonBocor" component={KodeDiskonBocor} durationInFrames={DURASI_KODE_BOCOR} fps={FPS} width={LEBAR} height={TINGGI} />
   </>
 );
