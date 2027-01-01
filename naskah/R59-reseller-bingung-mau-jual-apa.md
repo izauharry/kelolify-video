@@ -1,6 +1,6 @@
 # R59 · Reseller bingung mau jual apa?
 
-- **Status:** naskah disetujui pemilik 1 Jan 2027 21.02 WIB (https://claude.ai/artifact/9azyKtTrfWkvgn5QLfihAw); suara disetujui 1 Jan 2027 21.21 WIB; animasi jadi, menunggu persetujuan pratinjau
+- **Status:** naskah disetujui pemilik 1 Jan 2027 21.02 WIB (https://claude.ai/artifact/9azyKtTrfWkvgn5QLfihAw); suara disetujui 1 Jan 2027 21.21 WIB; pratinjau disetujui 21.45 WIB; versi akhir disetujui 21.51 WIB, selesai
 - **Seri:** Sehari Jadi Admin PO, episode 59 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `ResellerBingungJualApa`
 - **Durasi:** ±46 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
