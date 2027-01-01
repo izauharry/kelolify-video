@@ -1,3 +1,6 @@
+import { DURASI_RESINYA_MANA, KakResinyaMana } from "./video/KakResinyaMana";
+import { DURASI_PO_KEBANYAKAN, PoKebanyakanPesanan } from "./video/PoKebanyakanPesanan";
+import { DURASI_FORMAT_ORDER, MasihKirimFormatOrder } from "./video/MasihKirimFormatOrder";
 import { DURASI_TAKUT_TIDAK_HABIS, StokTakutTidakHabis } from "./video/StokTakutTidakHabis";
 import { DURASI_ORDER_MANUAL, OrderMasihManual } from "./video/OrderMasihManual";
 import { DURASI_KURANG_SATU, KakKokKurangSatu } from "./video/KakKokKurangSatu";
@@ -92,6 +95,9 @@ export const RemotionRoot: React.FC = () => (
       width={LEBAR}
       height={TINGGI}
     />
+    <Composition id="PoKebanyakanPesanan" component={PoKebanyakanPesanan} durationInFrames={DURASI_PO_KEBANYAKAN} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="KakResinyaMana" component={KakResinyaMana} durationInFrames={DURASI_RESINYA_MANA} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="MasihKirimFormatOrder" component={MasihKirimFormatOrder} durationInFrames={DURASI_FORMAT_ORDER} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="StokTakutTidakHabis" component={StokTakutTidakHabis} durationInFrames={DURASI_TAKUT_TIDAK_HABIS} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="PagiMulaiDariMana" component={PagiMulaiDariMana} durationInFrames={DURASI_PAGI_MULAI} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="KakKokKurangSatu" component={KakKokKurangSatu} durationInFrames={DURASI_KURANG_SATU} fps={FPS} width={LEBAR} height={TINGGI} />
