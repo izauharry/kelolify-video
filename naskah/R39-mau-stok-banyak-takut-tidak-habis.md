@@ -1,6 +1,6 @@
 # R39 · Mau stok banyak, takut tidak habis?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 1 Jan 2027 14.34 WIB (https://claude.ai/artifact/8XjLMUwfZW1wodXvPSwHET)
 - **Seri:** Sehari Jadi Admin PO, episode 39 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `StokTakutTidakHabis`
 - **Durasi:** ±48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
