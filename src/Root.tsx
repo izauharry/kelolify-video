@@ -1,6 +1,9 @@
 import { DURASI_RESINYA_MANA, KakResinyaMana } from "./video/KakResinyaMana";
 import { DURASI_PO_KEBANYAKAN, PoKebanyakanPesanan } from "./video/PoKebanyakanPesanan";
 import { DURASI_FORMAT_ORDER, MasihKirimFormatOrder } from "./video/MasihKirimFormatOrder";
+import { DURASI_TAKUT_TIDAK_HABIS, StokTakutTidakHabis } from "./video/StokTakutTidakHabis";
+import { DURASI_ORDER_MANUAL, OrderMasihManual } from "./video/OrderMasihManual";
+import { DURASI_MINTA_DISKON, ResellerMintaDiskon } from "./video/ResellerMintaDiskon";
 import { Composition, Still } from "remotion";
 import { FPS, FPS_TUTORIAL, LEBAR, TINGGI, UKURAN_VIDEO } from "./brand";
 import { DURASI_OUTRO, OutroMandiri } from "./komponen";
@@ -90,6 +93,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="PoKebanyakanPesanan" component={PoKebanyakanPesanan} durationInFrames={DURASI_PO_KEBANYAKAN} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="KakResinyaMana" component={KakResinyaMana} durationInFrames={DURASI_RESINYA_MANA} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="MasihKirimFormatOrder" component={MasihKirimFormatOrder} durationInFrames={DURASI_FORMAT_ORDER} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="StokTakutTidakHabis" component={StokTakutTidakHabis} durationInFrames={DURASI_TAKUT_TIDAK_HABIS} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="ResellerMintaDiskon" component={ResellerMintaDiskon} durationInFrames={DURASI_MINTA_DISKON} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="OrderMasihManual" component={OrderMasihManual} durationInFrames={DURASI_ORDER_MANUAL} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition
       id="StokLamaBelumHabis"
       component={StokLamaBelumHabis}

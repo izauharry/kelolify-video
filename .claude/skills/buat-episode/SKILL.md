@@ -282,7 +282,8 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
    Sesudahnya lihat potret yang berubah (angka kelima bisa tersisa sepotong). Render ulang langkah itu DAN langkah sesudahnya (awal potongan masih memutar layar terakhir
    potongan sebelumnya ±0,5 detik, A08 dan A21; `--ulang` menambahkannya sendiri), atau semuanya: `--ulang semua`.
    Periksa **video jadi ukuran penuh**, bukan hanya rekamannya dan bukan pratinjau: `cek-data-pribadi.py <mp4> --fps 10` di ±1 dtk tiap sambungan, dan `--fps 1` untuk seluruh video.
-   Rekaman jadi yang bahan mentahnya tidak disusun ulang (ep13): `python3 scripts/rekam/samarkan-rekaman.py <masuk.mp4> <keluar.mp4>`; waktu dan suara tetap.
+   Rekaman jadi yang bahan mentahnya tidak disusun ulang (ep13): `python3 scripts/rekam/samarkan-video.py <masuk.mp4> <keluar.mp4> 0-85.6,149.8-224.9`; waktu dan suara tetap.
+   Rekaman lama yang dipakai lagi (ep3, ep7; 1 Jan 2027) sering masih memuat "Memuat…": buang dengan `tambal-memuat.py`. Halaman yang tetap kosong > 0,9 dtk sesudahnya ditutup dengan `--rentang a-b` (nomor bingkai), dan klik berikutnya dimajukan (ep3, 2 dtk). Mengganti bagian tengah video lama: `P2-sambung.py`.
    Video hasil render diperiksa lagi: `python3 scripts/cek-data-pribadi.py <video.mp4>` harus BERSIH.
    Narasi, subtitle, ringkasan, dan caption tidak menyebut nomor atau alamat lengkap, dan caption tidak menyuruh "kirim password" (tulis "kirim data login").
    Diperiksa cek-sop 4r (OCR tiap layar); rekamannya tetap dilihat sendiri, karena OCR bisa melewatkan tulisan separuh.
