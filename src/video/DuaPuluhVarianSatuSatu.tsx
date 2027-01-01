@@ -25,11 +25,11 @@ const angka = (n: number) => n.toLocaleString("id-ID");
 // ───────────────────────── Gulungan tabel kosong jatuh dari meja ─────────────────────────
 
 const Gulungan: React.FC<{ t: number }> = ({ t }) => {
-  if (t > 3.5) return null;
+  if (t > 3.05) return null;
   const turun = 180 + 1250 * maju01(t, -0.35, 2.5, halus);
-  const pergi = maju01(t, 2.8, 0.42, cepat);
+  const pergi = maju01(t, 2.58, 0.4, cepat);
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `translateY(${-1900 * pergi}px)` }}>
+    <div style={{ position: "absolute", inset: 0, transform: `translateY(${-2450 * pergi}px)` }}>
       <SariPanggung t={t} p={{ x: 370, y: 540, s: 1.1 }} raut="kaget" lirikY={1} />
       <MejaRendah y={850} />
       <div style={{ position: "absolute", left: 150, width: 720, top: 836, height: turun, overflow: "hidden", backgroundColor: warna.kertas, boxShadow: "0 30px 50px -10px rgba(8,6,40,0.8)" }}>
@@ -336,7 +336,7 @@ const Panggung: React.FC<{ t: number }> = ({ t }) => {
 };
 
 const EFEK: EfekSuara[] = [
-  ["kertas", 0.02, 0.45, 0.9], ["kertas", 0.55, 0.4], ["kertas", 1.1, 0.34, 1.1], ["jatuh", 1.95, 0.3, 1.2], ["sedot", 2.8, 0.22], ...KAIN.map((_, i) => ["ketuk", 3.55 + i * 0.16, 0.3, 1 + i * 0.07] as EfekSuara), ...SIZE.map((_, i) => ["ketuk", 4.88 + i * 0.13, 0.2, 1.3 + i * 0.06] as EfekSuara),
+  ["kertas", 0.02, 0.45, 0.9], ["kertas", 0.55, 0.4], ["kertas", 1.1, 0.34, 1.1], ["jatuh", 1.95, 0.3, 1.2], ["sedot", 2.58, 0.22], ...KAIN.map((_, i) => ["ketuk", 3.55 + i * 0.16, 0.3, 1 + i * 0.07] as EfekSuara), ...SIZE.map((_, i) => ["ketuk", 4.88 + i * 0.13, 0.2, 1.3 + i * 0.06] as EfekSuara),
   ...KOLOM.map(([, d], i) => ["kertas", d, 0.3, 1 + i * 0.08] as EfekSuara), ["cap", 8.15, 0.4], ["sedot", 9.8, 0.22], ...Array.from({ length: 19 }, (_, i) => ["ketuk", 10.42 + i * 0.122, 0.2, 1.25 + (i % 4) * 0.08] as EfekSuara), ["sedot", 12.95, 0.22, 0.9], ["salah", 13.5, 0.34], ["ketuk", 14.66, 0.3, 0.9],
   ["sedot", 16.4, 0.22], ["ketuk", 17.75, 0.42], ...Array.from({ length: 7 }, (_, i) => ["ketuk", 18.95 + i * 0.1, 0.16, 1.1 + i * 0.05] as EfekSuara), ...Array.from({ length: 6 }, (_, i) => ["ketuk", 22.0 + i * 0.08, 0.22, 1.4] as EfekSuara), ["sedot", 22.75, 0.26], ["jatuh", 23.18, 0.34, 1.2],
   ...Array.from({ length: 20 }, (_, i) => ["ketuk", 23.38 + i * 0.05, 0.15, 1.2 + i * 0.045] as EfekSuara), ["jatuh", 24.5, 0.34, 1.3], ["bip", 24.95, 0.3, 1.2], ["ketuk", 28.5, 0.42], ["sedot", 28.65, 0.24], ["ketuk", 31.35, 0.28, 1.3], ...Array.from({ length: 7 }, (_, i) => ["ketuk", 32.25 + i * 0.05, 0.17, 1.3 + i * 0.05] as EfekSuara), ["bip", 32.75, 0.26, 1.3],
@@ -348,7 +348,7 @@ export const DuaPuluhVarianSatuSatu: React.FC = () => {
   return (
     <Latar varian="navy">
       <Panggung t={t} />
-      <Judul t={t} dari={-1} sampai={2.75} baris={["Dua puluh varian,", "diisi satu-satu?"]} stabilo="satu-satu?" ukuran={100} />
+      <Judul t={t} dari={-1} sampai={2.55} baris={["Dua puluh varian,", "diisi satu-satu?"]} stabilo="satu-satu?" ukuran={100} />
       <Judul t={t} dari={3.02} sampai={5.65} baris={["Empat warna,", "lima ukuran"]} ukuran={106} />
       <Judul t={t} dari={5.79} sampai={9.75} baris={["Harga, modal,", "berat, dan stok"]} ukuran={104} />
       <Judul t={t} dari={10.0} sampai={12.7} baris={["Diketik", "dari atas"]} ukuran={106} />

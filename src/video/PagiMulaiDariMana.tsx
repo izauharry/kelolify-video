@@ -179,7 +179,7 @@ const Berangkat: React.FC<{ t: number }> = ({ t }) => {
   const dus = lintasan(t, [[34.95, { x: 560, y: 870, s: 0.64 }], [35.4, { x: 130, y: 470, s: 0.64 }, 60], [35.62, { x: 130, y: 800, s: 0.64 }]]);
   const masuk = t > 35.4;
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `translateX(${1300 * (1 - m)}px)` }}>
+    <div style={{ position: "absolute", inset: 0, transform: `translateX(${1300 * (1 - m + maju01(t, 37.1, 0.45))}px)` }}>
       <Benda p={{ x: 660, y: 560, s: 1.15 }} w={210} h={210}><JamDinding jam={14} detik={t} /></Benda>
       <MejaRendah y={1240} />
       <div style={{ position: "absolute", inset: 0, transform: `translateX(${1250 * jalan}px)` }}>
