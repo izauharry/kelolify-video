@@ -1,6 +1,6 @@
 # R53 · Link di bio cuma ke WA?
 
-- **Status:** draf 1 Jan 2027, menunggu persetujuan pemilik (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 18.21 WIB; suara Laras sudah dibuat, menunggu ACC (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
 - **Seri:** Sehari Jadi Admin PO, episode 53 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `LinkBioCumaKeWa`
 - **Durasi:** ±44 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -24,8 +24,8 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 
 | # | Kalimat | Ucapan |
 |---|---|---|
-| 1 | Link di bio cuma ke WA? | sama |
-| 2 | Bio Instagram Sari isinya link WA. Yang mau lihat katalog, chat. Yang mau ikut PO, chat juga. | Bio Instagram Sari isinya link WA. Yang mau lihat katalog, chat. Yang mau ikut p.o., chat juga. |
+| 1 | Link di bio cuma ke WA? | Link di bio cuma ke w.a.? |
+| 2 | Bio Instagram Sari isinya link WA. Yang mau lihat katalog, chat. Yang mau ikut PO, chat juga. | Bio Instagram Sari isinya link w.a. Yang mau lihat katalog, chat. Yang mau ikut p.o., chat juga. |
 | 3 | Jadi tiap hari balasannya itu lagi. Kirim katalog, kirim link PO, kirim katalog lagi. | Jadi tiap hari balasannya itu lagi. Kirim katalog, kirim link p.o., kirim katalog lagi. |
 | 4 | Di Kelolify, buka Link Bio. Susun tombolnya. Katalog, PO yang lagi buka, sama chat admin. | Di Kelolifai, buka Link Bio. Susun tombolnya. Katalog, p.o. yang lagi buka, sama chat admin. |
 | 5 | Klik Publikasikan, lalu pasang linknya di bio Instagram dan TikTok. | sama |

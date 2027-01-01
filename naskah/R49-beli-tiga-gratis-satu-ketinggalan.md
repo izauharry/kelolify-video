@@ -1,6 +1,6 @@
 # R49 · Beli tiga gratis satu, hadiahnya ketinggalan?
 
-- **Status:** draf 1 Jan 2027, menunggu persetujuan pemilik (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 18.21 WIB; suara Laras sudah dibuat, menunggu ACC (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
 - **Seri:** Sehari Jadi Admin PO, episode 49 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `HadiahKetinggalan`
 - **Durasi:** ±48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps

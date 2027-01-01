@@ -1,6 +1,6 @@
 # R57 · Mau jadi reseller, tanya syarat terus?
 
-- **Status:** draf 1 Jan 2027, menunggu persetujuan pemilik (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 18.21 WIB; suara Laras sudah dibuat, menunggu ACC (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
 - **Seri:** Sehari Jadi Admin PO, episode 57 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `TanyaSyaratReseller`
 - **Durasi:** ±48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -27,9 +27,9 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | 1 | Mau jadi reseller, tanya syarat terus? | sama |
 | 2 | Kak, cara jadi reseller bagaimana? Sari kirim syaratnya, tunggu datanya, lalu tunggu transfernya. | sama |
 | 3 | Hari ini tiga orang yang tanya. Datanya di tiga chat, yang satu malah lupa dibalas. | sama |
-| 4 | Di Kelolify, buka Grup Pelanggan, nyalakan Pendaftaran Mandiri. Isi syaratnya, misalnya top-up lima ratus ribu. | Di Kelolifai, buka Grup Pelanggan, nyalakan Pendaftaran Mandiri. Isi syaratnya, misalnya top-up lima ratus ribu. |
-| 5 | Calon resellernya daftar sendiri. Pilih level, isi alamat, kirim bukti top-up. | sama |
-| 6 | Sari cek uangnya, lalu setujui. Levelnya langsung aktif, dan top-upnya jadi saldo buat belanja. | sama |
+| 4 | Di Kelolify, buka Grup Pelanggan, nyalakan Pendaftaran Mandiri. Isi syaratnya, misalnya top-up lima ratus ribu. | Di Kelolifai, buka Grup Pelanggan, nyalakan Pendaftaran Mandiri. Isi syaratnya, misalnya top-ap lima ratus ribu. |
+| 5 | Calon resellernya daftar sendiri. Pilih level, isi alamat, kirim bukti top-up. | Calon resellernya daftar sendiri. Pilih level, isi alamat, kirim bukti top-ap. |
+| 6 | Sari cek uangnya, lalu setujui. Levelnya langsung aktif, dan top-upnya jadi saldo buat belanja. | Sari cek uangnya, lalu setujui. Levelnya langsung aktif, dan top-apnya jadi saldo buat belanja. |
 | 7 | Minggu ini, berapa orang yang tanya syarat ke Anda? Chat kami, demonya gratis. | sama |
 
 ## Adegan

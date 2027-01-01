@@ -1,6 +1,6 @@
 # R55 · PO sudah tutup, masih mau ikut?
 
-- **Status:** draf 1 Jan 2027, menunggu persetujuan pemilik (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 18.21 WIB; suara Laras sudah dibuat, menunggu ACC (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
 - **Seri:** Sehari Jadi Admin PO, episode 55 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `PoSudahTutupMauIkut`
 - **Durasi:** ±47 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -25,11 +25,11 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | # | Kalimat | Ucapan |
 |---|---|---|
 | 1 | PO sudah tutup, masih mau ikut? | p.o. sudah tutup, masih mau ikut? |
-| 2 | PO ditutup tadi malam. Paginya Gamis Nia chat, Kak, aku telat. Masih bisa tambah satu? | p.o. ditutup tadi malam. Paginya Gamis Nia chat, Kak, aku telat. Masih bisa tambah satu? |
+| 2 | PO ditutup tadi malam. Paginya Gamis Nia chat, Kak, aku telat. Masih bisa tambah satu? | p.o. ditutup tadi malam. Paginya, Gamis Nia chat. Kak, aku telat. Masih bisa tambah satu? |
 | 3 | Sari jawab bisa, lalu dicatat di chat. Waktu rekapnya dikirim ke konveksi, yang satu itu tidak ikut. | sama |
 | 4 | Di Kelolify, buka keep Gamis Nia, lalu tambah produk. PO yang sudah tutup masih bisa Sari pilih. | Di Kelolifai, buka kip Gamis Nia, lalu tambah produk. p.o. yang sudah tutup masih bisa Sari pilih. |
 | 5 | Selama belum masuk produksi, pesanannya ikut di rekap yang sama. | sama |
-| 6 | Kalau yang telat banyak dan DP-nya belum ada yang dibayar, klik Buka PO Lagi. Isi tanggal tutup yang baru. | Kalau yang telat banyak dan d.p.-nya belum ada yang dibayar, klik Buka p.o. Lagi. Isi tanggal tutup yang baru. |
+| 6 | Kalau yang telat banyak dan DP-nya belum ada yang dibayar, klik Buka PO Lagi. Isi tanggal tutup yang baru. | Kalau yang telat banyak, dan dé-pé-nya belum ada yang dibayar, klik Buka p.o. Lagi. Isi tanggal tutup yang baru. |
 | 7 | Yang telat ikut PO Anda, biasanya dicatat di mana? Chat kami, demonya gratis. | Yang telat ikut p.o. Anda, biasanya dicatat di mana? Chat kami, demonya gratis. |
 
 ## Adegan
