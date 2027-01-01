@@ -1,9 +1,9 @@
 # R59 · Reseller bingung mau jual apa?
 
-- **Status:** naskah disetujui pemilik 1 Jan 2027 21.02 WIB (https://claude.ai/artifact/9azyKtTrfWkvgn5QLfihAw)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 21.02 WIB (https://claude.ai/artifact/9azyKtTrfWkvgn5QLfihAw); suara disetujui 1 Jan 2027 21.21 WIB; animasi jadi, menunggu persetujuan pratinjau
 - **Seri:** Sehari Jadi Admin PO, episode 59 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `ResellerBingungJualApa`
-- **Durasi:** ±49 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
+- **Durasi:** ±46 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
 - **Penonton:** pemilik dan admin toko fashion PO, sapaan Anda
 - **Suara:** Laras (`eleven_v4`), satu suara utuh per episode, berkas di `video/konten-reels/suara/` (folder project)
 - **Ajakan:** Chat WA untuk demo gratis
@@ -42,7 +42,7 @@ Waktu masih perkiraan; waktu final mengikuti kata di suara jadi.
 | 3 | 10–18 dtk | **Masalah.** Gamis Nia memeluk setumpuk Gamis Raya. Di belakangnya orang-orang mengantre Tunik Alya. | Yang ramai malah Tunik Alya |
 | 4 | 18–26 dtk | **Kejutan.** Kabut di bola kristal hilang. Podium naik dari dalamnya, tiga produk melompat ke tempatnya. | Insight Produk · Produk Terlaris · 1 Tunik Alya |
 | 5 | 26–33 dtk | **Caranya.** HP besar: periodenya dipilih, tanda Naik muncul di samping Tunik Alya. | Bulan Ini · Naik |
-| 6 | 33–38 dtk | **Hasil.** Nama produknya diklik, Tunik Alya meluncur dari HP ke tangan Gamis Nia. | Tunik Alya · Keep Produk |
+| 6 | 33–38 dtk | **Hasil.** Nama produknya diklik, Tunik Alya meluncur dari HP ke tangan Gamis Nia. | Tunik Alya · Tambah ke Keranjang |
 | 7 | 38–43 dtk | **Ajakan.** Kamera menjauh. Bola kristalnya sekarang jadi lampu meja. | Reseller Anda pilih barang dari mana? |
 | 8 | 6,4 dtk terakhir | **Outro merek** (`naskah/00-outro.md`, sonic logo) | Kelola Pre-Order dan Ready Stock Lebih Mudah. Tim Kerja Lebih Ringan. · Chat WA untuk demo gratis · kelolify.com |
 
