@@ -338,6 +338,7 @@ Setiap butir ini pernah lolos dan ditegur pemilik. Cek semuanya, jangan hanya fo
   ditulis sesudah alurnya dibahas dengan pemilik. Pembuat halamannya: `git show 5fb285f:pratinjau/a03-analogi/bangun.mjs` (sudah dihapus dari folder kerja).
 - **Bergantian tiap langkah** (pilihan pemilik): analogi bergerak dulu, lalu layar Kelolify untuk hal yang sama. Tiap kalimat di JSON ditandai
   `"tampilan": "analogi"` atau `"layar"`, dan `"adegan"` = id di `src/video/tutorial/analogi/daftar.ts`.
+  Pengecualian: `"seri": "affiliate"` (F01, naskah disetujui 31 Des 2026) memakai animasi dan layar per langkah, tidak bergantian; `cek-sop.mjs` tahu ini.
 - **Layar Kelolify menunjukkan caranya, bukan cuma menampilkan halamannya** (pemilik: "Layar kelolify ya tunjukkan juga caranya"): tiap langkah
   didemokan dari klik pertama sampai hasilnya terlihat. Contoh dari pemilik: order lewat chat = pesanan manual, buat tagihan, tandai ready,
   cetak barcode. Tiap tombol yang diklik disebut namanya; isian yang banyak dipecah jadi beberapa kalimat supaya kliknya tidak menumpuk.

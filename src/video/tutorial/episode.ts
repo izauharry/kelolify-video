@@ -10,7 +10,7 @@ export type DataEpisode = {
   /** "draf" sampai pemilik menyetujui naskahnya. Narasi ElevenLabs hanya dibuat bila "disetujui". */
   status: "draf" | "disetujui";
   /** "admin" = serial tutorial admin toko (sapaan Anda, keluar di out/tutorial-admin/). Kosong = serial pembeli. */
-  seri?: "admin";
+  seri?: "admin" | "affiliate";
   /** Bentuk video yang dirender. Kosong = tegak saja. Bentuk mendatar jadi komposisi `Tutorial-<id>-mendatar`. */
   bentuk?: BentukVideo[];
   catatan?: string;

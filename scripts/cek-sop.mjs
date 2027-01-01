@@ -87,7 +87,8 @@ if (id >= "09") {
     ...(nas.caption?.tagar ?? []),
   ];
   for (const s of semuaTeks) if (/(nggak|tidak|tanpa) (perlu |usah )?(nunggu|menunggu|tunggu) admin/i.test(s)) GAGAL(`"${s}": tidak berlaku di semua toko (SOP 5s)`);
-  for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
+  // Program affiliate (F01) bicara ke calon affiliator tentang usaha temannya, bukan tentang level pembeli toko: "reseller" boleh (naskah di-ACC 31 Des 2026).
+  if (nas.seri !== "affiliate") for (const s of semuaTeks) if (/reseller/i.test(s)) GAGAL(`"${s}": tulis "mitra", bukan "reseller" (SOP 5r)`);
 }
 const nBegitu = nas.kalimat.filter((k) => /\bbegitu\b/i.test(k.teks)).length;
 // Ep11 (pemilik 23 Des, SOP 5u): jualan lewat marketplace wajib mengingatkan alamat pickup = alamat toko supplier.
@@ -154,7 +155,8 @@ if (nas.kalimat.some((k) => k.tampilan)) {
     if (!["analogi", "layar"].includes(k.tampilan)) GAGAL(`"${k.teks}": isi tampilan "analogi" atau "layar" (SOP 7c)`);
     if (k.tampilan === "layar" && /\bnota(nya)?\b/i.test(k.teks)) GAGAL(`"${k.teks}": di layar Kelolify tulis "tagihan", bukan "nota" (SOP 7c)`);
   }
-  nas.langkah.slice(0, -1).forEach((l, i) => {
+  // Seri affiliate (F01, naskah disetujui 31 Des 2026): animasi dan rekaman per langkah, bukan analogi lalu layar.
+  if (nas.seri !== "affiliate") nas.langkah.slice(0, -1).forEach((l, i) => {
     const isi = nas.kalimat.filter((k) => k.mulai >= l.mulai - 0.01 && k.mulai < nas.langkah[i + 1].mulai - 0.01);
     const urutan = isi.map((k) => (k.tampilan === "analogi" ? "a" : "l")).join("");
     if (!/^a+l+$/.test(urutan)) GAGAL(`Langkah ${l.nomor} "${l.judul}": urutannya harus analogi dulu, lalu layar Kelolify (SOP 7c)`);

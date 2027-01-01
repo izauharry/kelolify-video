@@ -43,7 +43,7 @@ const mesin = setelanMesin();
 const serentak = Number(isi("serentak") ?? mesin.serentak);
 const cacheVideo = Number(isi("cache-video") ?? mesin.cacheVideo); // MB; 0 = bawaan Remotion (sebagian dari RAM)
 const kerja = resolve(`out/.render/${id}${akhiran}-${pratinjau ? "pratinjau" : "penuh"}`);
-const keluar = resolve(pratinjau ? `out/pratinjau/${id}${akhiran}-pratinjau.mp4` : `out/${ep.seri === "admin" ? "tutorial-admin" : "tutorial"}/${id}/${id}${akhiran}.mp4`);
+const keluar = resolve(pratinjau ? `out/pratinjau/${id}${akhiran}-pratinjau.mp4` : `out/${ep.seri === "admin" ? "tutorial-admin" : ep.seri === "affiliate" ? "affiliate" : "tutorial"}/${id}/${id}${akhiran}.mp4`);
 
 /** Awal tiap potongan (detik rekaman). Bagian layar melebar 0,6 dtk supaya geseran masuk dan keluarnya ikut potongan layar. */
 function awalPotongan() {
