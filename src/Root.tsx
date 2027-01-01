@@ -19,6 +19,16 @@ import { TanyaSyaratReseller, DURASI_TANYA_SYARAT } from "./video/TanyaSyaratRes
 import { OrderLewatSpreadsheet, DURASI_ORDER_SPREADSHEET } from "./video/OrderLewatSpreadsheet";
 import { ResellerBingungJualApa, DURASI_BINGUNG_JUAL } from "./video/ResellerBingungJualApa";
 import { KodeDiskonBocor, DURASI_KODE_BOCOR } from "./video/KodeDiskonBocor";
+import { UkuranXxlDisamakan, DURASI_UKURAN_XXL } from "./video/UkuranXxlDisamakan";
+import { DuaGudangOngkir, DURASI_DUA_GUDANG } from "./video/DuaGudangOngkir";
+import { PenjualanUangBeda, DURASI_PENJUALAN_UANG } from "./video/PenjualanUangBeda";
+import { IklanJalanYangLaku, DURASI_IKLAN_JALAN } from "./video/IklanJalanYangLaku";
+import { TokoLiburChatRamai, DURASI_TOKO_LIBUR } from "./video/TokoLiburChatRamai";
+import { BelanjaStokStruk, DURASI_BELANJA_STOK } from "./video/BelanjaStokStruk";
+import { BorongTigaPuluh, DURASI_BORONG } from "./video/BorongTigaPuluh";
+import { ResellerKecewaDiam, DURASI_RESELLER_KECEWA } from "./video/ResellerKecewaDiam";
+import { ProdukSupplierKetikUlang, DURASI_PRODUK_SUPPLIER } from "./video/ProdukSupplierKetikUlang";
+import { HargaBerubahSiapa, DURASI_HARGA_BERUBAH } from "./video/HargaBerubahSiapa";
 import { DuaPuluhVarianSatuSatu, DURASI_DUA_PULUH } from "./video/DuaPuluhVarianSatuSatu";
 import { DURASI_PAGI_MULAI, PagiMulaiDariMana } from "./video/PagiMulaiDariMana";
 import { DURASI_MINTA_DISKON, ResellerMintaDiskon } from "./video/ResellerMintaDiskon";
@@ -454,5 +464,15 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="OrderLewatSpreadsheet" component={OrderLewatSpreadsheet} durationInFrames={DURASI_ORDER_SPREADSHEET} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="ResellerBingungJualApa" component={ResellerBingungJualApa} durationInFrames={DURASI_BINGUNG_JUAL} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="KodeDiskonBocor" component={KodeDiskonBocor} durationInFrames={DURASI_KODE_BOCOR} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="UkuranXxlDisamakan" component={UkuranXxlDisamakan} durationInFrames={DURASI_UKURAN_XXL} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="DuaGudangOngkir" component={DuaGudangOngkir} durationInFrames={DURASI_DUA_GUDANG} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="PenjualanUangBeda" component={PenjualanUangBeda} durationInFrames={DURASI_PENJUALAN_UANG} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="IklanJalanYangLaku" component={IklanJalanYangLaku} durationInFrames={DURASI_IKLAN_JALAN} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="TokoLiburChatRamai" component={TokoLiburChatRamai} durationInFrames={DURASI_TOKO_LIBUR} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="BelanjaStokStruk" component={BelanjaStokStruk} durationInFrames={DURASI_BELANJA_STOK} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="BorongTigaPuluh" component={BorongTigaPuluh} durationInFrames={DURASI_BORONG} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="ResellerKecewaDiam" component={ResellerKecewaDiam} durationInFrames={DURASI_RESELLER_KECEWA} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="ProdukSupplierKetikUlang" component={ProdukSupplierKetikUlang} durationInFrames={DURASI_PRODUK_SUPPLIER} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="HargaBerubahSiapa" component={HargaBerubahSiapa} durationInFrames={DURASI_HARGA_BERUBAH} fps={FPS} width={LEBAR} height={TINGGI} />
   </>
 );
