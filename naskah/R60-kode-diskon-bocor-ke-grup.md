@@ -1,6 +1,6 @@
 # R60 · Kode diskon bocor ke grup?
 
-- **Status:** draf, menunggu persetujuan pemilik (dikirim 1 Jan 2027)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 21.02 WIB (https://claude.ai/artifact/9azyKtTrfWkvgn5QLfihAw)
 - **Seri:** Sehari Jadi Admin PO, episode 60 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `KodeDiskonBocor`
 - **Durasi:** ±48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
