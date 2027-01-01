@@ -1,6 +1,6 @@
 # R48 · Promo selesai, harganya lupa dikembalikan?
 
-- **Status:** naskah disetujui pemilik 1 Jan 2027 18.21 WIB; suara Laras disetujui 1 Jan 2027 18.53 WIB; animasi jadi, pratinjau menunggu ACC (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 18.21 WIB; suara Laras disetujui 1 Jan 2027 18.53 WIB; pratinjau disetujui 20.33 WIB; versi akhir disetujui 21.23 WIB (https://claude.ai/artifact/79CJJpgQNGyE1yT3DRHdSi)
 - **Seri:** Sehari Jadi Admin PO, episode 48 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `PromoSelesaiHargaLupa`
 - **Durasi:** ±45 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
