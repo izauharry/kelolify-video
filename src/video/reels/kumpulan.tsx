@@ -17,7 +17,7 @@ export const LabelGantung: React.FC<{ isi: string; w?: number; ukuran?: number; 
       <circle cx={w / 2} cy="26" r="9" fill={warna.navyGelap} />
     </svg>
     {coret ? <div style={{ ...gayaSemiPadat, position: "absolute", left: 0, right: 0, top: 36, textAlign: "center", fontSize: ukuran * 0.62, lineHeight: 1, color: tintaPudar(0.65), textDecoration: "line-through" }}>{coret}</div> : null}
-    <div style={{ ...gayaJudul, position: "absolute", left: 0, right: 0, top: coret ? 70 : Math.min(50, 84 - ukuran * 0.55), textAlign: "center", fontSize: ukuran, lineHeight: 1.1, whiteSpace: "nowrap", color: merah ? MERAH : warna.tinta }}>{isi}</div>
+    <div style={{ ...gayaJudul, position: "absolute", left: 0, right: 0, top: coret ? 70 : Math.min(50, 77 - ukuran * 0.55), textAlign: "center", fontSize: ukuran, lineHeight: 1.1, whiteSpace: "nowrap", color: merah ? MERAH : warna.tinta }}>{isi}</div>
   </div>
 );
 
