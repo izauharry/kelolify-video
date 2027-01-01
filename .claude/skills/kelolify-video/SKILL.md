@@ -64,6 +64,10 @@ memakai skill pihak ketiga di `.claude/skills/` tanpa melanggar aturan itu, plus
   Benda yang jatuh datang dari samping, tidak melewati judul. Pratinjau `--scale=0.6` (0,667 ditolak: ukuran tidak bulat).
   Judul, meja, chat besar, tombol HP, dan efek suara bersama ada di `src/video/reels/bersama.tsx`; `qa-visual.mjs` mengenali `R01-…` (maks 60 dtk).
   Angka milik satu nama harus sama di semua adegan: ambil dari satu daftar, jangan diacak ulang (R02: pcs dan DP pernah berbeda).
+- Label kecil di meja atau kolong meja tetap di atas y = 1500 (batas bawah 420 px), termasuk sesudah bergerak: di R44 label "Saksi"
+  terlalu rendah dan bisa tertutup keterangan TikTok/IG.
+- Waktu tiap kata sudah ada di jawaban `creative_get_flow_run_status` (`media[].words`); Whisper cukup untuk mencocokkan ucapan.
+  Kerangka adegan, HP di panggung, isian, dan rakitan akhir ada di `src/video/reels/panggung.tsx` (dipakai sejak R48).
 - Skill: `viral-hooks` (hook), `explainer-video` (susunan), `motion-art-direction` dan `animation-principles` (gerak).
 - Bahan ide: konsep foto lama pemilik, ambil konteksnya saja. Cek ulang klaimnya ke repo Kelolify.
 
