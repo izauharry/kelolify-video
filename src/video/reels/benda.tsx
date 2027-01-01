@@ -1,6 +1,7 @@
 /** Benda bersama episode 10–15 serial konten Reels: gamis di gantungan, lengan yang menarik, kartu angka. */
 import { memo } from "react";
-import { gayaJudul, gayaSemiPadat, warna } from "../../brand";
+import { gayaBadan, gayaJudul, gayaSemiPadat, tintaPudar, warna } from "../../brand";
+import { Kertas } from "../../komponen";
 import { bahan, kain, type WarnaKain } from "../../komponen/analogi";
 
 /** Gamis panjang di gantungan (kotak 300 × 340), tanpa latar. `gantung` = false: gantungannya saja. */
@@ -84,4 +85,44 @@ export const MejaRendah: React.FC<{ y?: number }> = ({ y = 1300 }) => (
     <div style={{ height: 12, backgroundColor: warna.navyTerang }} />
     <div style={{ height: 32, backgroundColor: "#1D1870" }} />
   </div>
+);
+
+/** Tumpukan gamis terlipat dilihat dari samping, `w` × `n * tebal`. Lapis terbawah di dasar kotak. */
+export const Lipatan = memo<{ n: number; w?: number; tebal?: number; warnaKain?: WarnaKain }>(({ n, w = 300, tebal = 24, warnaKain = "dusty" }) => {
+  const k = kain[warnaKain];
+  return (
+    <svg width={w} height={n * tebal} viewBox={`0 0 ${w} ${n * tebal}`} style={{ display: "block", overflow: "visible" }} aria-hidden>
+      {Array.from({ length: n }, (_, i) => <rect key={i} x={i % 2 ? w * 0.025 : 0} y={(n - i - 1) * tebal} width={w * 0.975} height={tebal} rx={tebal * 0.42} fill={i % 2 ? k.utama : k.terang} stroke={k.gelap} strokeWidth="2.5" />)}
+    </svg>
+  );
+});
+Lipatan.displayName = "Lipatan";
+
+/** Lembar Rekap Per Varian, 620 × 560. Angka baris ke-`i` naik mengikuti `isi[i]` 0..1; total menyala saat `total` 0..1. */
+export const RekapVarian: React.FC<{ baris: { varian: string; pcs: number; warnaKain: WarnaKain }[]; isi: number[]; total: number; produk?: string }> = ({ baris, isi, total, produk = "Gamis Raya" }) => (
+  <Kertas style={{ position: "relative", width: 620, height: 560, boxSizing: "border-box", padding: "26px 34px" }}>
+    <div style={{ ...gayaJudul, fontSize: 56, lineHeight: 1.1, color: warna.navy, whiteSpace: "nowrap" }}>Rekap Per Varian</div>
+    <div style={{ ...gayaBadan, fontSize: 36, color: tintaPudar(0.75), marginBottom: 10 }}>{produk}</div>
+    {baris.map((b, i) => (
+      <div key={b.varian} style={{ ...gayaSemiPadat, height: 72, display: "flex", alignItems: "center", gap: 18, fontSize: 44, color: warna.tinta, borderTop: `3px solid ${warna.mailerTua}`, whiteSpace: "nowrap" }}>
+        <span style={{ width: 38, height: 38, borderRadius: 19, backgroundColor: kain[b.warnaKain].utama }} />
+        <span style={{ flex: 1 }}>{b.varian}</span>
+        <span style={{ fontWeight: 800, fontVariantNumeric: "tabular-nums", opacity: isi[i] > 0 ? 1 : 0 }}>{Math.round(b.pcs * isi[i])} pcs</span>
+      </div>
+    ))}
+    <div style={{ ...gayaJudul, height: 92, marginTop: 4, borderTop: `6px solid ${warna.navy}`, display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: 60, color: warna.navy, whiteSpace: "nowrap" }}>
+      <span>Total</span>
+      <span style={{ padding: "0 14px", borderRadius: 8, backgroundColor: total > 0.9 ? warna.stabilo : undefined, color: warna.tinta, transform: `scale(${1 + 0.16 * Math.sin(Math.min(1, total) * Math.PI)})`, fontVariantNumeric: "tabular-nums" }}>{baris.reduce((n, b, i) => n + Math.round(b.pcs * isi[i]), 0)} pcs</span>
+    </div>
+  </Kertas>
+);
+
+/** Tagihan DP satu pemesan, 440 × 186; `cek` 0..1 = centangnya. */
+export const TagihanDp: React.FC<{ nama: string; nominal: string; cek?: number }> = ({ nama, nominal, cek = 0 }) => (
+  <Kertas style={{ position: "relative", width: 440, height: 186, boxSizing: "border-box", padding: "18px 26px", borderLeft: `12px solid ${warna.navyTerang}`, whiteSpace: "nowrap" }}>
+    <div style={{ ...gayaSemiPadat, fontSize: 32, color: tintaPudar(0.7) }}>Tagihan DP</div>
+    <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 40, lineHeight: 1.2, color: warna.tinta }}>{nama}</div>
+    <div style={{ ...gayaJudul, fontSize: 48, lineHeight: 1.15, color: warna.navy }}>{nominal}</div>
+    {cek > 0 ? <div style={{ position: "absolute", right: 18, top: 16, transform: `scale(${cek})` }}><Centang s={66} /></div> : null}
+  </Kertas>
 );
