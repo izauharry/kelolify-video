@@ -1,6 +1,6 @@
 # R43 · Pagi-pagi, mulai dari mana?
 
-- **Status:** draf, menunggu persetujuan pemilik (https://claude.ai/artifact/6o6Qkz4coxBzU3ugXA1RdU)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 16.29 WIB (https://claude.ai/artifact/6o6Qkz4coxBzU3ugXA1RdU)
 - **Seri:** Sehari Jadi Admin PO, episode 43 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `PagiMulaiDariMana`
 - **Durasi:** ±52 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps

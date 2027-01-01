@@ -1,6 +1,6 @@
 # R46 · Harga belum ada, PO ditunda?
 
-- **Status:** draf, menunggu persetujuan pemilik (https://claude.ai/artifact/6o6Qkz4coxBzU3ugXA1RdU)
+- **Status:** naskah disetujui pemilik 1 Jan 2027 16.29 WIB (https://claude.ai/artifact/6o6Qkz4coxBzU3ugXA1RdU)
 - **Seri:** Sehari Jadi Admin PO, episode 46 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `HargaBelumAdaPoDitunda`
 - **Durasi:** ±48 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -26,7 +26,7 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 
 | # | Kalimat | Ucapan |
 |---|---|---|
-| 1 | Harga belum ada, PO ditunda? | sama |
+| 1 | Harga belum ada, PO ditunda? | Harga belum ada, p.o. ditunda? |
 | 2 | Model barunya sudah difoto, reseller sudah tanya. Tapi konveksi belum kasih harga. | sama |
 | 3 | Sari tunggu sehari, dua hari. Hari ketiga, Rumah Sekar sudah pesan di tempat lain. | sama |
 | 4 | Di Kelolify, pakai Buat Produk Cepat. PO dibuka dulu, harganya menyusul. Reseller sudah bisa pesan. | Di Kelolifai, pakai Buat Produk Cepat. p.o. dibuka dulu, harganya menyusul. Reseller sudah bisa pesan. |
