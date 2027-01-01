@@ -45,3 +45,23 @@ Rekamannya memakai layar yang sama dengan T14. Akun seller tidak dibuka lagi.
 
 ## Admin 32 (kalimat di 6:02)
 Klik **Cetak Label**, lalu tempel labelnya di tiap dus. (baru)
+
+## Prioritas 2, disetujui pemilik 31 Des 2026 23.45 WIB (kode: scripts/rekam/P2-sambung.py)
+
+### Pembeli 3, langkah 5 sampai 9 (menggantikan kalimat 20, 28–32)
+1. Langkah kedua, pilih cara kirimnya. Dikirim toko? Biarkan di Kurir toko.
+2. Alamat utamamu juga sudah terpilih.
+3. Sudah punya resi dari Shopee atau TikTok Shop? Klik Resi sendiri di atas.
+4. Unggah PDF resinya, atau tempel nomornya. Alamatnya nggak perlu diisi lagi.
+5. Cara lengkapnya ada di episode empat belas.
+6. Kali ini dikirim toko saja. Klik Kurir toko, lalu pilih J&T EZ.
+
+### Pembeli 7, langkah 7 sampai 9 (menggantikan kalimat 28, 35–36)
+1. Dikirim toko? Biarkan di Kurir toko. Alamat utamamu sudah terpilih.
+2. Pelanggannya baru? Klik Alamat Baru, lalu tempel alamatnya dari chat.
+3. Asal kecamatannya terisi, alamat itu otomatis tersimpan setelah Request Kirim.
+4. Alamatnya banyak? Bisa ditempel sekaligus, caranya ada di episode lima belas.
+
+### Admin 8, isi pengiriman (kalimat baru sesudah 123, pengganti 129)
+1. Kalau toko Anda yang mengirim, biarkan di Kurir toko.
+2. Kalau Tika punya resi dari Shopee, klik Resi sendiri, lalu unggah PDF-nya.
