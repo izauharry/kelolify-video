@@ -1,6 +1,6 @@
 # R42 · "Kak, resinya mana?"
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** draf, menunggu persetujuan pemilik (https://claude.ai/artifact/AtYqg24qN6mM8Eg9fSHmb6)
 - **Seri:** Sehari Jadi Admin PO, episode 42 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `KakResinyaMana`
 - **Durasi:** ±54 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
@@ -30,7 +30,7 @@ Kolom ucapan dipakai untuk teks suara (`naskah/tutorial/ejaan-bunyi.json`); teks
 | 3 | Sari cari namanya di tumpukan struk, lalu ketik nomornya satu-satu. Sekali salah angka, paketnya tidak bisa dilacak. | sama |
 | 4 | Di Kelolify, klik Ekspor Excel. Dua puluh paket tadi sudah ada di daftarnya. Isi nomor resinya, lalu klik Impor Resi. | Di Kelolifai, klik Ekspor Excel. Dua puluh paket tadi sudah ada di daftarnya. Isi nomor resinya, lalu klik Impor Resi. |
 | 5 | Cek sebentar, klik Simpan Resi. Dua puluh resi masuk sekaligus. | sama |
-| 6 | Reseller tinggal buka paketnya di toko online Sari, lalu salin nomornya. Mau dikabari lewat WhatsApp juga bisa, klik Kabari. | sama |
+| 6 | Reseller tinggal buka paketnya di toko online Sari, lalu salin nomornya. Mau kabari lewat WhatsApp juga? Klik Kabari. | sama |
 | 7 | Hari ini, berapa orang yang tanya resi ke Anda? Chat kami, demonya gratis. | sama |
 
 ## Adegan

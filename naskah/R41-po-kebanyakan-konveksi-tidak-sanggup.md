@@ -1,6 +1,6 @@
 # R41 · PO kebanyakan, konveksi tidak sanggup?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** draf, menunggu persetujuan pemilik (https://claude.ai/artifact/AtYqg24qN6mM8Eg9fSHmb6)
 - **Seri:** Sehari Jadi Admin PO, episode 41 (konten Reels dan TikTok, maksimal 1 menit)
 - **Komposisi:** `PoKebanyakanPesanan`
 - **Durasi:** ±54 detik termasuk outro 6,4 dtk · 1080 × 1920 · 30 fps
