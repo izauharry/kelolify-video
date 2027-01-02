@@ -17,11 +17,11 @@ export const DURASI_BELI_LAPTOP = durasiDenganOutro(detik(AKHIR));
 const LayarLaptop: React.FC = () => <div style={{ width: "100%", height: "100%", backgroundColor: warna.navyTerang, display: "flex", alignItems: "center", justifyContent: "center", ...gayaJudul, fontSize: 74, color: warna.kertas }}>Toko Sari</div>;
 
 /** Batang laba per bulan. */
-const Batang: React.FC<{ tinggi: number[]; y: number }> = ({ tinggi, y }) => <>{tinggi.map((h, i) => <div key={i} style={{ position: "absolute", left: 90 + i * 172, top: y - h, width: 136, height: h, borderRadius: "12px 12px 0 0", backgroundColor: i === 4 ? (h < 200 ? "#D4503E" : warna.stabilo) : warna.navyTerang }} />)}</>;
+const Batang: React.FC<{ tinggi: number[]; y: number }> = ({ tinggi, y }) => <>{tinggi.map((h, i) => <div key={i} style={{ position: "absolute", left: 70 + i * 156, top: y - h, width: 124, height: h, borderRadius: "12px 12px 0 0", backgroundColor: i === 4 ? (h < 200 ? "#D4503E" : warna.stabilo) : warna.navyTerang }} />)}</>;
 
 const Hook: React.FC<{ t: number }> = ({ t }) => {
   const KENA = 0.75;
-  const p = lintasan(t, [[-0.6, { x: 640, y: 560, r: -6, s: 0.62 }], [0.35, { x: 560, y: 570, r: -4, s: 0.62 }], [KENA, { x: 558, y: 990, r: 7, s: 0.62 }]]);
+  const p = lintasan(t, [[-0.6, { x: 500, y: 560, r: -6, s: 0.56 }], [0.35, { x: 450, y: 575, r: -4, s: 0.56 }], [KENA, { x: 446, y: 1003, r: 7, s: 0.56 }]]);
   const h = t < KENA - 0.12 ? 430 : 430 - 320 * maju01(t, KENA - 0.12, 0.14, lurus);
   return (
     <Adegan t={t} dari={-1} sampai={2.95}>
