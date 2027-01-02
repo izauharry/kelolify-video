@@ -38,6 +38,22 @@ Biaya kecil dibiarkan jadi koreksi, biaya besar dibuka kembali; biaya diberi tan
 ## Tidak dibahas
 Menutup bulan lama mundur sebelum buku pertama, dan Neraca akhir bulan.
 
+## Revisi sesudah aplikasi berubah (draf 2 Jan 2027, menunggu persetujuan)
+Kartu Tutup Buku dirombak (Kelolify PR 2590, 2591; `db8032a`): deretan bulan berstatus, satu tombol per bulan, setelan "Tutup buku otomatis" (bawaan menyala, khusus Super Admin), lembar tutup buku tanpa centang, catatan lewat "Tambah catatan", kotak "Periksa dulu" hanya bila ada yang kurang. Sudah dilihat di layar (salinan aplikasi, 2 Jan). Nomor di bawah = nomor kalimat versi 166.
+
+| Kalimat | Jadi |
+|---|---|
+| 11 | Tiap bulan punya kotak sendiri. Yang bergembok berarti sudah ditutup. / Yang kuning belum ditutup. Klik bulannya untuk melihat angkanya. / Di bawahnya ada Tutup buku otomatis, bawaannya sudah menyala. |
+| 112 | Kalau muncul kotak Periksa dulu, bereskan dulu isinya. |
+| 113 | Klik Tambah catatan, lalu tulis iklan dan lembur sudah lengkap. |
+| 114 | Kalau angkanya sudah pas, klik Tutup Buku. |
+| 120 | Di Tutup buku otomatis tertulis, menunggu Desember 2026 ditutup dulu. |
+| 153 | Bisa. Geser tombol Tutup buku otomatis, lalu klik Matikan. |
+| 154 | Setelah itu, Anda sendiri yang menutup bukunya tiap bulan. / Selama belum ditutup, laba dan komisi bulan itu masih bisa berubah. |
+| baru, sesudah 154 | Kenapa masih ada bulan lama yang kuning? / Bulan itu belum pernah ditutup, jadi angkanya masih bisa berubah. / Klik bulannya, cek angkanya, lalu klik Tutup Buku. / Kalau belum gilirannya, tertulis bulan mana yang ditutup dulu. |
+
+Kalimat 59, 85, 110, 125: tulisan nama bulan kini lengkap di tombol ("Desember 2026"), suaranya sudah begitu. Total jadi 173 kalimat, 14 suara baru.
+
 ## Bagian tanya jawab (disetujui 2 Jan 2027 12.07 WIB)
 Disisipkan sesudah langkah 21; rangkuman jadi langkah 25. Total jadi 166 kalimat, ±12 menit. Suara lama dipakai ulang, hanya 28 kalimat ini yang dibuat suaranya.
 
@@ -78,7 +94,7 @@ Disisipkan sesudah langkah 21; rangkuman jadi langkah 25. Total jadi 166 kalimat
 - Ikut. Perubahan sesudahnya masuk Koreksi Komisi Bulan Tertutup.
 - Kalau bukunya dibuka kembali, komisinya ikut dihitung ulang.
 
-Fakta **[kode]**: penjualan diakui saat pembayaran dikonfirmasi dan barang ada (`revenue_recognition_events`, 7640); marketplace menurut `settled_at` (10323); hapus/ubah biaya tidak ditolak di bulan tertutup, selisihnya koreksi (`pl_book_compose`); tutup/buka kembali tidak menulis saldo bank, biaya yang dihapus mengembalikan saldonya (`bank_on_operating_expense`); Laba Rugi dan tutup buku khusus Super Admin (7600); `accounting_auto_close` tidak membaca setelan apa pun (7630); buka kembali tanpa batas jumlah, alasan ≥ 5 huruf, pelakunya masuk Log Aktivitas (7600); Komisi Admin beku dan lepas bersama bulannya (8120).
+Fakta **[kode]**: penjualan diakui saat pembayaran dikonfirmasi dan barang ada (`revenue_recognition_events`, 7640); marketplace menurut `settled_at` (10323); hapus/ubah biaya tidak ditolak di bulan tertutup, selisihnya koreksi (`pl_book_compose`); tutup/buka kembali tidak menulis saldo bank, biaya yang dihapus mengembalikan saldonya (`bank_on_operating_expense`); Laba Rugi dan tutup buku khusus Super Admin (7600); tutup otomatis kini bisa dimatikan Super Admin (`stores.auto_close_books`, 10510 dan 10512); buka kembali tanpa batas jumlah, alasan ≥ 5 huruf, pelakunya masuk Log Aktivitas (7600); Komisi Admin beku dan lepas bersama bulannya (8120).
 
 ## Teks WA pengantar
 Halo Kak, ini video cara tutup buku tiap bulan: apa saja yang dicek sebelum tanggal 1, dan cara membereskan biaya bulan lalu yang ketinggalan. Ditonton pelan-pelan ya, bisa sambil dipraktikkan.

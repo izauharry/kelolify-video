@@ -485,6 +485,9 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
 - **Episode mendalam ditutup tanya jawab** (pemilik 2 Jan 2027, A40: "tambahkan FAQ juga agar lebih lengkap"): episode admin yang diminta rinci atau panjangnya di atas
   8 menit wajib punya bagian "Tanya jawab" sebelum rangkuman. Isinya pertanyaan yang belum dijawab di langkah sebelumnya, jawaban 1–3 kalimat, tiap jawaban dicek ke kode.
   Tulis sejak naskah pertama, supaya suara dan rekaman tidak tertahan. `cek-sop.mjs` memberi AWAS bila belum ada (mulai A40).
+- **Aplikasi bisa berubah di tengah pengerjaan** (pemilik 2 Jan 2027, A40: kartu Tutup Buku dirombak sesudah suaranya jadi): sebelum membuat suara dan sekali lagi
+  sebelum merekam, ambil `main` Kelolify terbaru dan bandingkan berkas fitur yang dibahas dengan commit acuan di naskah. Ada yang berubah: lihat layarnya, ganti hanya
+  kalimat yang tidak cocok, minta ACC. Commit acuannya ditulis di `naskah/<id>.md`.
 - **Pelajaran A37** (27 Des 2026): halaman yang dipakai bersama Shopee dan TikTok Shop punya tombol yang hanya muncul di salah satunya. Saat menulis naskah,
   cek syarat tampilnya di kode untuk marketplace yang dibahas, bukan hanya teks tombolnya. Klik tab yang berada di luar layar wajib didahului `gulir` ke tab itu;
   `x` + `w` kotak di `reel.json` tidak boleh melebihi 390.

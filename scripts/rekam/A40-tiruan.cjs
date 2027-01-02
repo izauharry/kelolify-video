@@ -57,9 +57,11 @@ module.exports = async function tiruan(page, awal = {}) {
     report_profit_loss_buku: (b) => {
       const ym = ymWib(b.p_start), t = tertutup(), akhir = t.at(-1).period, kosong = ym === '2026-12' && !sudah(3);
       const lag = D.tahan ? [{ period: '2026-12', alasan: 'dibuka_kembali' }, { period: '2027-01', alasan: 'belum' }] : sudah(6) && !sudah(9) ? [{ period: '2026-12', alasan: 'dibuka_kembali' }] : [];
-      return { buku: { ditutup: t, pertama: '2026-08', terakhir: akhir, tertinggal: lag, bisa_dibuka: akhir, bisa_ditutup: lag.length ? ['2026-12'] : [], bulan_berjalan: berjalan(), dibuka_kembali: sudah(6) ? [{ period: '2026-12', reopened_at: wib('2027-01-04', '10:15'), reopened_by_name: 'Sari Wijaya', reason: D.alasan }] : [], tanpa_otomatis: lag.length ? ['2026-12'] : [] },
+      return { buku: { ditutup: t, pertama: '2026-08', terakhir: akhir, tertinggal: lag, bisa_dibuka: akhir, bisa_ditutup: lag.length ? ['2026-12'] : [], bulan_berjalan: berjalan(), otomatis: D.otomatis !== false, mulai: '2026-08', dibuka_kembali: sudah(6) ? [{ period: '2026-12', reopened_at: wib('2027-01-04', '10:15'), reopened_by_name: 'Sari Wijaya', reason: D.alasan }] : [], tanpa_otomatis: lag.length ? ['2026-12'] : [] },
         months: [bulan(ym)], missing_hpp_products: kosong ? [RAISA] : [] };
     },
+    admin_set_accounting_auto_close: (b) => { D.otomatis = b.p_enabled; console.log(`  TIRUAN otomatis ${b.p_enabled}`); return { ok: true, otomatis: b.p_enabled, changed: true }; },
+    admin_mp_report_sources: () => null,
     admin_close_accounting_period: (b) => { kesalahan(b.p_period, '2026-12-01'); const r = { ok: true, alasan: null, period: '2026-12', arah: 'maju', month: bulan('2026-12'), koreksi: {} }; if (b.p_confirm) { D.catatan = b.p_note; lanjut(9); } return r; },
     admin_reopen_accounting_period: (b) => { kesalahan(b.p_period, '2026-12-01'); D.alasan = b.p_reason; lanjut(6); return { ok: true }; },
     report_pl_koreksi_detail: (b) => ({ period: String(b.p_period).slice(0, 7), sumber: 'terbuka', lengkap: true, rows: D.rincian ? [{ invoice_id: id(1001), invoice_code: 'INV-30817', status: 'paid', customer_name: 'Maya Safitri', amount: -240 * RB, hpp: -150 * RB }] : [], total_amount: D.rincian ? -240 * RB : 0, total_hpp: D.rincian ? -150 * RB : 0 }),
