@@ -10,7 +10,7 @@ const SAMAR = fs.readFileSync(path.join(__dirname, 'A01-samarkan.js'), 'utf8').s
 /** Dunia A31 dengan hari lain: isinya sama, hanya `KINI` yang digeser. */
 const dunia31 = (kini) => { const f = path.join(__dirname, 'A31-tiruan.cjs'), m = new Module(f, module); m.filename = f; m.paths = Module._nodeModulePaths(__dirname); m._compile(fs.readFileSync(f, 'utf8').replace('2026-12-26T08:30', kini), f); return m.exports; };
 const siap = async (R, awal, u) => { await R.page.context().addInitScript({ content: SAMAR }); R.D = await tiruan(R.page, awal); if (u) { await R.page.evaluate(() => { sessionStorage.clear(); localStorage.removeItem('galea-admin-recent-reports'); }).catch(() => {}); await R.buka(u); } };
-const siap31 = async (R, kini, awal) => { const m = dunia31(kini); await R.page.context().addInitScript({ content: SAMAR }); await R.page.context().unrouteAll({ behavior: 'ignoreErrors' }); R.D31 = await m(R.page, awal); await R.page.context().route(/tiruan-a31\/bukti-/, (r) => r.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, path: `${__dirname}/aset/A40/bukti-${kini < '2027' ? '30des' : '4jan'}.png` })); await R.page.evaluate(() => { for (const k of Object.keys(localStorage)) if (k.startsWith('kelolify:pusat-tindakan-ringkasan:')) localStorage.removeItem(k); }).catch(() => {}); return m; };
+const siap31 = async (R, kini, awal) => { const m = dunia31(kini); await R.page.context().addInitScript({ content: SAMAR }); await R.page.context().unrouteAll({ behavior: 'ignoreErrors' }); R.D31 = await m(R.page, awal); await R.page.context().route(/tiruan-a31\/bukti-/, (r) => r.request().method() !== 'GET' ? r.fallback() : r.fulfill({ status: 200, contentType: 'image/png', headers: { 'access-control-allow-origin': '*' }, path: `${__dirname}/aset/A40/bukti-${kini < '2027' ? '30des' : '4jan'}.png` })); await R.page.evaluate(() => { for (const k of Object.keys(localStorage)) if (k.startsWith('kelolify:pusat-tindakan-ringkasan:')) localStorage.removeItem(k); }).catch(() => {}); return m; };
 const Y = 380;
 const I = (p, n = 0) => ({ css: `input[placeholder^="${p}"], textarea[placeholder^="${p}"]`, n });
 const menu = (t) => ({ css: 'a', t: new RegExp(`^${t}`) });
@@ -97,7 +97,7 @@ module.exports = {
     const a30 = require('./A30-tiruan.cjs'); await R.page.context().unrouteAll({ behavior: 'ignoreErrors' }); await a30(R); await R.buka('/admin/preorder?tab=produksi&sub=dalam-produksi'); await R.el(tb('Semua Merek'), 20000); await R.jeda(600); await R.ketuk(tb('Merek Saya')); await R.el({ css: 'main *', t: 'Rok Aluna', n: -1 }, 20000); await R.jeda(700);
     await (await R.el({ css: 'main *', t: 'Rok Aluna', n: -1 })).tap(); await R.el('Rekap Varian', 20000); await R.jeda(1200); for (const v of ['M', 'L']) await R.ketuk({ css: `main [aria-label="Pilih varian ${v}"]` }); await R.jeda(500);
     await di(R, 30, 0.02, 'Produksi'); await so(R, tb(/^Tandai Ready/), 30, 'ditandai', 'Tandai Ready', 2);
-    await siap31(R, KINI, { raraLunas: true }); await R.buka('/admin/invoices'); await R.jeda(2000); await di(R, 31, 0.02, 'Tagihan');
+    await siap31(R, KINI, { raraLunas: true }); await R.buka('/admin/invoices'); await R.jeda(2000); await di(R, 31, 0.02, 'Tagihan'); await so(R, og('Yuli'), 31, 'barangnya', 'harus lunas dan tersedia');
   },
   s06: async (R) => {
     await siap(R, { kejadian: 0 }, BO); await R.segmen('06');
@@ -199,7 +199,7 @@ module.exports = {
   s18: async (R) => {
     await siap(R, { kejadian: 8 }, LR); await R.segmen('18'); const T = btn('Tutup Buku Desember 2026'), DL = { css: '.fixed dl' };
     await kl(R, chip('Bulan Lalu'), 110, 'Desember.', 'Bulan Lalu', ganti(R)); await gu(R, ringkas('Laba Kotor'), 400, 111, -0.35, 700); await so(R, ringkas('Biaya Operasional'), 111, 'Biaya', 'Biaya Operasional Rp5.950.000', 0, 'Rp5.950.000,'); await so(R, ringkas('Laba Bersih'), 111, 'Laba', 'Laba Bersih Rp4.450.000');
-    await gu(R, T, 400, 112, -0.2, 600); await kl(R, T, 112, 'Tutup', 'Tutup Buku Desember 2026', async () => { await R.el(DL, 20000); await R.jeda(1200); }); await so(R, DL, 113, 'ringkasan', 'ringkasan yang dikunci', 2);
+    await gu(R, T, 400, 112, -0.2, 600); await kl(R, T, 112, 'Tutup', 'Tutup Buku Desember 2026', async () => { await R.el(DL, 20000); await R.jeda(1200); }); await so(R, DL, 113, 'sini', 'ringkasan yang dikunci', 2);
     R.D.periksa = true; await des(R, T, 380); await R.ketuk(T); await R.el(DL, 20000); await R.jeda(1200); await di(R, 114, 0.02, 'Periksa dulu', true); await so(R, { css: '.fixed p', t: 'Periksa dulu', naik: 1 }, 114, 'muncul', 'Periksa dulu', 2);
     R.D.periksa = false; await des(R, T, 380); await R.ketuk(T); await R.el(DL, 20000); await R.jeda(1200); await di(R, 115, 0.02, 'lembar Tutup Buku', true); await kl(R, LB('Tambah catatan'), 115, 'Tambah', 'Tambah catatan', { css: '.fixed textarea' }); await R.ketuk({ css: '.fixed textarea' }); await R.ketik('iklan dan lembur sudah lengkap', { k: 115, w: 'tulis', per: 0.08 }); await lepas(R);
     await so(R, DL, 116, 'angkanya', 'angka sudah pas', 2, 1.5); await kl(R, LB('Tutup Buku'), 116, 'Tutup', 'Tutup Buku', ganti(R)); await gu(R, TB, 400, 117, 0, 400); await so(R, kotak('Desember 2026'), 117, 'terkunci', 'Desember terkunci lagi');
@@ -219,14 +219,15 @@ module.exports = {
   s21: async (R) => {
     await siap(R, { kejadian: 5, rincian: true }); await jan(R, KOR, 380); await R.segmen('21'); await so(R, barisKor, 130, 'koreksi', 'koreksi biaya'); const RK = btn('Rincian koreksi penjualan per tagihan'), IN = { css: '.fixed a, .fixed button', t: /^INV-30817/ };
     await gu(R, RK, 420, 131, 0, 900); await so(R, kotak('Januari 2027'), 131, 'modal', 'Januari masih berjalan'); await kl(R, RK, 132, 'Rincian', 'Rincian koreksi penjualan per tagihan', async () => { await R.el(IN, 20000); await R.jeda(900); });
-    await so(R, IN, 133, 'tagihan', 'tagihan yang berubah', 2); await so(R, { css: '.fixed *', t: /^Koreksi penjualan \(1 tagihan\)/ }, 134, 'laba', 'pengaruhnya ke laba', 4);
+    await so(R, IN, 133, 'situ', 'tagihan yang berubah', 2); await so(R, { css: '.fixed *', t: /^Koreksi penjualan \(1 tagihan\)/ }, 134, 'laba', 'pengaruhnya ke laba', 4);
   },
   s22: async (R) => {
     const KINI = '2027-01-04T10:00'; await siap(R, { kejadian: 4 }); await des(R, TB, 180); await R.segmen('22'); await so(R, TB, 135, 'pertanyaan', 'soal Tutup Buku'); await so(R, kotak('Desember 2026'), 136, 'ditutup,', 'Desember sudah ditutup');
     const m = await siap31(R, KINI, { raraLunas: false }); await R.buka('/admin/orders'); await R.jeda(2000); await di(R, 137, 0.02, 'Keep & Kirim'); await so(R, R.nav('Tagihan'), 137, 'Tagihan,', 'Tagihan', 0, 'dan'); await so(R, tb('Pengiriman'), 137, 'pengiriman,', 'Pengiriman', 2).catch(() => {});
-    const KON = tb('Konfirmasi'); await R.buka(`/admin/invoices/${m.tagihan('rara')}`); await R.el(KON, 20000); await R.jeda(1500); await taruh(R, { css: 'main img' }, 230); await di(R, 138, 0.02, 'tagihan Rara'); await so(R, { css: 'main img' }, 138, 'baru', 'baru dibayar', 3);
-    await gu(R, KON, 430, 139, 0.6, 600); await so(R, KON, 140, 'tanggal', 'tanggal dikonfirmasi', 2);
-    await siap(R, { kejadian: 4 }); await R.buka('/admin/marketplace/laporan'); await R.jeda(1200); await di(R, 141, 0.02, 'Laporan marketplace'); await so(R, btn('Tanggal Dana Diterima'), 142, 'Patokannya', 'Tanggal Dana Diterima', 3);
+    const KON = tb('Konfirmasi'); await R.buka(`/admin/invoices/${m.tagihan('rara')}`); await R.el(KON, 20000); await R.jeda(1500);
+    await R.page.evaluate(() => { const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); while (w.nextNode()) w.currentNode.nodeValue = w.currentNode.nodeValue.replace(/\b3 Jan 2027/, '29 Des 2026'); }); /* tagihan Desember (k138) */ await taruh(R, { css: 'main img' }, 230); await di(R, 138, 0.02, 'tagihan Rara'); await so(R, { css: 'main img' }, 138, 'baru', 'baru dibayar', 3);
+    await gu(R, KON, 430, 139, 0.6, 600); await so(R, { t: /^Rincian$/i, naik: 'kartu' }, 139, 'barangnya', 'barangnya sudah Ready'); await so(R, KON, 140, 'tanggal', 'tanggal dikonfirmasi', 2);
+    await siap(R, { kejadian: 4 }); await R.buka('/admin/marketplace/laporan'); await R.jeda(1200); await di(R, 141, 0.02, 'Laporan marketplace'); await so(R, P(/^1 Januari 2027 – 31 Januari 2027/), 141, 'dananya', 'dana diterima di Januari', 4); await so(R, btn('Tanggal Dana Diterima'), 142, 'Patokannya', 'Tanggal Dana Diterima', 3);
   },
   s23: async (R) => {
     await siap(R, { kejadian: 5 }); await daftar(R, true, catatan('listrik Desember'), 330); await R.segmen('23'); const LS = catatan('listrik Desember'); await so(R, LS, 143, 'salah', 'biaya yang salah catat');
@@ -241,7 +242,7 @@ module.exports = {
     await kl(R, SAKLAR, 155, 'saklar', 'saklar', LB('Matikan')); await kl(R, LB('Matikan'), 155, 'Matikan.', 'Matikan', async () => { await R.jeda(1500); }); await so(R, OTO, 156, 'sendiri', 'Anda tutup sendiri', 7);
     R.D.otomatis = false; await jan(R, ringkas('Penjualan Bersih'), 180); await di(R, 157, 0.02, 'laba'); await so(R, ringkas('Laba Bersih'), 157, 'laba', 'laba masih bisa berubah');
     await siap(R, { kejadian: 8, hari: '2027-02-01', tahan: true }); await jan(R, TB, 180); await di(R, 158, 0.02, 'bulan yang kuning', true); await so(R, [bln('Jan 2027'), bln('Des 2026')], 158, 'bulan', 'bulan yang kuning', 2); await so(R, [bln('Jan 2027'), bln('Des 2026')], 159, 'belum', 'belum pernah ditutup', 2);
-    await kl(R, bln('Des 2026'), 160, 'bulannya,', 'klik bulannya', ganti(R)); await so(R, btn('Tutup Buku Desember 2026'), 160, 'klik', 'Tutup Buku', 2); await kl(R, bln('Jan 2027'), 161, 'belum', 'Januari 2027', ganti(R)); await so(R, P(/^Tutup Desember 2026 dulu/), 161, 'tertulis', 'bulan yang ditutup dulu', 4);
+    await kl(R, bln('Des 2026'), 160, 'bulannya,', 'klik bulannya', ganti(R)); await so(R, btn('Tutup Buku Desember 2026'), 160, 'klik#2', 'Tutup Buku', 2); await kl(R, bln('Jan 2027'), 161, 'belum', 'Januari 2027', ganti(R)); await so(R, P(/^Tutup Desember 2026 dulu/), 161, 'tertulis', 'bulan yang ditutup dulu', 4);
     await siap(R, { kejadian: 4 }); await des(R, TB, 180); await di(R, 162, 0.02, 'Tutup Buku', true); const B = btn('Buka Kembali Desember 2026'); await so(R, B, 162, 'bukunya', 'Buka Kembali', 2); await kl(R, B, 163, 'dibatasi.', 'Buka Kembali', { css: '.fixed textarea' }); await so(R, { css: '.fixed textarea' }, 163, 'alasannya', 'alasan wajib diisi');
     R.D.kejadian = 9; await R.buka('/admin/settings/admin-management'); await R.ketuk(R.btn('Log Aktivitas')); await R.jeda(1200); const LG = P(/membuka kembali buku/); await taruh(R, LG, 380); await di(R, 164, 0.02, 'Log Aktivitas'); await so(R, LG, 164, 'tercatat,', 'siapa yang membuka', 5);
     R.D.kejadian = 4; await R.buka(`${LAP}/komisi-admin`); await R.ketuk(chip('Bulan Lalu')); await R.jeda(1200); await taruh(R, P(/^Rekap per Admin/i), 330); await di(R, 165, 0.02, 'Komisi Admin'); await so(R, [baris('Andi Pratama'), baris('Nia Kartika')], 165, 'Komisi', 'komisi Desember');
