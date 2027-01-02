@@ -1,8 +1,8 @@
 # A40 · Tutup buku tiap bulan (serial tutorial admin)
 
 - **Status:** naskah versi 1 disetujui pemilik 2 Jan 2027 11.23 WIB, termasuk dua saran di bawah. Nama tombol dan angka sudah dilihat di layar (salinan aplikasi, 2 Jan); satu kalimat disesuaikan: peringatan "Penutupan otomatis tertahan" langsung muncul begitu Desember dibuka kembali. Diminta pemilik 2 Jan 2027: khusus tutup buku, sebelum dan sesudah ditutup otomatis, termasuk biaya yang belum diinput.
-- **Tambahan FAQ:** suara 138 kalimat disetujui 11.59 WIB; 12.01 WIB pemilik meminta bagian tanya jawab. Draf 28 kalimat di bawah, **menunggu persetujuan**; perekaman ditahan.
-- **Data:** `naskah/tutorial/A40-tutup-buku.json` (22 langkah, 138 kalimat, ±10 menit). SOP: skill `buat-episode` §7b dan §9. Sapaan Anda.
+- **Tambahan FAQ:** suara 138 kalimat disetujui 11.59 WIB; 12.01 WIB pemilik meminta bagian tanya jawab. 28 kalimatnya disetujui 12.07 WIB dan suaranya sudah dibuat (menit 9:28 sampai 11:24), belum didengar pemilik. **Dijeda 12.14 WIB:** aplikasi bagian tutup buku sedang direvisi pemilik; cocokkan ulang dengan kode terbaru sebelum lanjut.
+- **Data:** `naskah/tutorial/A40-tutup-buku.json` (25 langkah, 166 kalimat, 11:51). SOP: skill `buat-episode` §7b dan §9. Sapaan Anda.
 - **Batas isi:** cara mencatat biaya dan membaca Laba Rugi secara umum di A23 (di sana Tutup Buku hanya 30 detik).
 
 ## Fakta yang dipegang naskah
@@ -38,7 +38,7 @@ Biaya kecil dibiarkan jadi koreksi, biaya besar dibuka kembali; biaya diberi tan
 ## Tidak dibahas
 Menutup bulan lama mundur sebelum buku pertama, dan Neraca akhir bulan.
 
-## Bagian tanya jawab (draf, menunggu persetujuan)
+## Bagian tanya jawab (disetujui 2 Jan 2027 12.07 WIB)
 Disisipkan sesudah langkah 21; rangkuman jadi langkah 25. Total jadi 166 kalimat, ±12 menit. Suara lama dipakai ulang, hanya 28 kalimat ini yang dibuat suaranya.
 
 ### 22. Tanya jawab: penjualan
