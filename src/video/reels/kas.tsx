@@ -73,13 +73,13 @@ export const Laptop: React.FC<{ children?: React.ReactNode }> = ({ children }) =
 );
 
 /** Kartu baris di layar HP: judul, keterangan kecil, nilai di kanan. */
-export const KartuHp: React.FC<{ judul: string; ket?: string; kanan?: React.ReactNode; tinggi?: number; aktif?: boolean; sorot?: boolean; muncul?: number; style?: React.CSSProperties }> = ({ judul, ket, kanan, tinggi = 130, aktif, sorot, muncul = 1, style }) => (
+export const KartuHp: React.FC<{ judul: string; ket?: string; kanan?: React.ReactNode; tinggi?: number; aktif?: boolean; sorot?: boolean; muncul?: number; ukuran?: number; style?: React.CSSProperties }> = ({ judul, ket, kanan, ukuran = 42, tinggi = 130, aktif, sorot, muncul = 1, style }) => (
   <div style={{ height: tinggi, boxSizing: "border-box", borderRadius: 14, marginBottom: 18, padding: "0 24px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 14, whiteSpace: "nowrap", backgroundColor: sorot ? warna.stabilo : warna.kertas, border: `5px solid ${aktif ? warna.navy : "transparent"}`, opacity: Math.min(1, muncul * 2), transform: `translateY(${(1 - muncul) * 40}px)`, ...style }}>
     <div>
-      <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 42, color: warna.tinta }}>{judul}</div>
+      <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: ukuran, color: warna.tinta }}>{judul}</div>
       {ket ? <div style={{ ...gayaBadan, fontWeight: 500, fontSize: 32, color: tintaPudar(0.75) }}>{ket}</div> : null}
     </div>
-    <div style={{ ...gayaSemiPadat, fontWeight: 800, fontSize: 42, color: warna.navy }}>{kanan}</div>
+    <div style={{ ...gayaSemiPadat, fontWeight: 800, fontSize: ukuran, color: warna.navy }}>{kanan}</div>
   </div>
 );
 

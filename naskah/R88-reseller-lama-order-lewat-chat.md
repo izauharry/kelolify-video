@@ -1,6 +1,6 @@
 # R88 · Reseller lama maunya lewat chat?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 88 (konten Reels dan TikTok, maksimal 1 menit)
 - **Fitur:** Tambah Pesanan Manual
 - **Komposisi:** `ResellerLamaOrderLewatChat`

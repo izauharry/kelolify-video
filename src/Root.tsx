@@ -42,6 +42,16 @@ import { HargaBerubahSiapa, DURASI_HARGA_BERUBAH } from "./video/HargaBerubahSia
 import { DuaPuluhVarianSatuSatu, DURASI_DUA_PULUH } from "./video/DuaPuluhVarianSatuSatu";
 import { DURASI_PAGI_MULAI, PagiMulaiDariMana } from "./video/PagiMulaiDariMana";
 import { DURASI_MINTA_DISKON, ResellerMintaDiskon } from "./video/ResellerMintaDiskon";
+import { DpMasukBolehDipakai, DURASI_DP_MASUK } from "./video/DpMasukBolehDipakai";
+import { TambahModalDikiraOmzet, DURASI_TAMBAH_MODAL } from "./video/TambahModalDikiraOmzet";
+import { SaldoBankDanCatatanBeda, DURASI_SALDO_BEDA } from "./video/SaldoBankDanCatatanBeda";
+import { GratisOngkirSiapaNanggung, DURASI_GRATIS_ONGKIR } from "./video/GratisOngkirSiapaNanggung";
+import { UangShopeeCairKokKurang, DURASI_UANG_SHOPEE } from "./video/UangShopeeCairKokKurang";
+import { PaketReturNumpukDiPojok, DURASI_PAKET_RETUR } from "./video/PaketReturNumpukDiPojok";
+import { LabaAdaUangnyaKeMana, DURASI_LABA_ADA } from "./video/LabaAdaUangnyaKeMana";
+import { ResellerLamaOrderLewatChat, DURASI_RESELLER_LAMA } from "./video/ResellerLamaOrderLewatChat";
+import { SudahDitagihBelumDibayar, DURASI_SUDAH_DITAGIH } from "./video/SudahDitagihBelumDibayar";
+import { LaptopRusakDataIkutHilang, DURASI_LAPTOP_RUSAK } from "./video/LaptopRusakDataIkutHilang";
 import { Composition, Still } from "remotion";
 import { FPS, FPS_TUTORIAL, LEBAR, TINGGI, UKURAN_VIDEO } from "./brand";
 import { DURASI_OUTRO, OutroMandiri } from "./komponen";
@@ -494,5 +504,15 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BeliLaptopLabaAnjlok" component={BeliLaptopLabaAnjlok} durationInFrames={DURASI_BELI_LAPTOP} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="ProdukSupplierKetikUlang" component={ProdukSupplierKetikUlang} durationInFrames={DURASI_PRODUK_SUPPLIER} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="HargaBerubahSiapa" component={HargaBerubahSiapa} durationInFrames={DURASI_HARGA_BERUBAH} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="DpMasukBolehDipakai" component={DpMasukBolehDipakai} durationInFrames={DURASI_DP_MASUK} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="TambahModalDikiraOmzet" component={TambahModalDikiraOmzet} durationInFrames={DURASI_TAMBAH_MODAL} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="SaldoBankDanCatatanBeda" component={SaldoBankDanCatatanBeda} durationInFrames={DURASI_SALDO_BEDA} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="GratisOngkirSiapaNanggung" component={GratisOngkirSiapaNanggung} durationInFrames={DURASI_GRATIS_ONGKIR} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="UangShopeeCairKokKurang" component={UangShopeeCairKokKurang} durationInFrames={DURASI_UANG_SHOPEE} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="PaketReturNumpukDiPojok" component={PaketReturNumpukDiPojok} durationInFrames={DURASI_PAKET_RETUR} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="LabaAdaUangnyaKeMana" component={LabaAdaUangnyaKeMana} durationInFrames={DURASI_LABA_ADA} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="ResellerLamaOrderLewatChat" component={ResellerLamaOrderLewatChat} durationInFrames={DURASI_RESELLER_LAMA} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="SudahDitagihBelumDibayar" component={SudahDitagihBelumDibayar} durationInFrames={DURASI_SUDAH_DITAGIH} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="LaptopRusakDataIkutHilang" component={LaptopRusakDataIkutHilang} durationInFrames={DURASI_LAPTOP_RUSAK} fps={FPS} width={LEBAR} height={TINGGI} />
   </>
 );

@@ -1,6 +1,6 @@
 # R83 · Saldo bank dan catatan, kok beda?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 83 (konten Reels dan TikTok, maksimal 1 menit)
 - **Fitur:** Saldo Bank / Kas, Rekonsiliasi Saldo
 - **Komposisi:** `SaldoBankDanCatatanBeda`

@@ -1,6 +1,6 @@
 # R86 · Paket retur numpuk di pojok gudang?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 86 (konten Reels dan TikTok, maksimal 1 menit)
 - **Fitur:** Retur Marketplace
 - **Komposisi:** `PaketReturNumpukDiPojok`
