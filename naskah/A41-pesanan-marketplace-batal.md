@@ -1,6 +1,6 @@
 # A41 · Pesanan batal? Jangan sampai terkirim (serial tutorial admin)
 
-- **Status:** naskah disetujui pemilik 2 Jan 2027 13.56 WIB. Suara Laras 56 kalimat sudah dibuat (4:01, flow ElevenLabs Vz94ClZwn1wCWSGiy4rH, jangan dibuat ulang), menunggu persetujuan. Layar belum direkam.
+- **Status:** naskah disetujui pemilik 2 Jan 2027 13.56 WIB. Suara Laras 56 kalimat sudah dibuat (4:01, flow ElevenLabs Vz94ClZwn1wCWSGiy4rH, jangan dibuat ulang), disetujui 14.44 WIB. Layar 9 langkah sudah direkam dari salinan aplikasi dengan data karangan (`A41-langkah.cjs`, `A41-rapi.sh`); pratinjau menyusul.
 - **Data:** `naskah/tutorial/A41-pesanan-marketplace-batal.json` (9 langkah, 56 kalimat, perkiraan 4 menit). SOP: skill `buat-episode` §7b dan §9. Sapaan Anda.
 - **Halaman bertombol Tutorial (dari pemilik):** Pesanan Marketplace (Shopee dan TikTok Shop) dan Retur.
 
