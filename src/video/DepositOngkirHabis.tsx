@@ -32,9 +32,9 @@ const Toples: React.FC<{ isi: number }> = ({ isi }) => {
 };
 
 /** Koin terbang dari mulut toples ke kanan. */
-const KoinPergi: React.FC<{ t: number; x: number; y: number; n?: number }> = ({ t, x, y, n = 6 }) => <>{Array.from({ length: n }, (_, i) => {
+const KoinPergi: React.FC<{ t: number; x: number; y: number; n?: number; busur?: number }> = ({ t, x, y, n = 6, busur = 620 }) => <>{Array.from({ length: n }, (_, i) => {
   const u = ((t + 2 + i * 0.3) % (n * 0.3)) / (n * 0.3);
-  return <Benda key={i} z={4} p={{ x: x + 560 * u, y: y - 620 * u * (1 - u) - 60 * u, r: 400 * u, o: u > 0.9 ? (1 - u) * 10 : 1 }} w={72} h={72}><Koin s={72} /></Benda>;
+  return <Benda key={i} z={4} p={{ x: x + 560 * u, y: y - busur * u * (1 - u) - 60 * u, r: 400 * u, o: u > 0.9 ? (1 - u) * 10 : 1 }} w={72} h={72}><Koin s={72} /></Benda>;
 })}</>;
 
 const Hook: React.FC<{ t: number }> = ({ t }) => (
@@ -53,12 +53,12 @@ const Isi: React.FC<{ t: number }> = ({ t }) => {
   return (
     <Adegan t={t} dari={2.75} sampai={9.0}>
       <Benda z={2} p={{ x: 90, y: 560, s: 1.25 }} w={190} h={210} asal="0 0"><Kalender kepala="HARI" kini={{ hari: "Senin" }} berikut={{ hari: "Jumat" }} sobek={maju01(t, 5.9, 0.45)} /></Benda>
-      <Benda z={2} p={{ x: 380, y: 575, s: t > 4.9 ? 1 : 0 }} w={570} h={235}><KartuAngka judul="Deposit kurir" angka={rp(t < 6.5 ? 1000000 * maju01(t, 4.9, 0.5) : angkaKe(t, 6.9, 1.2, 1000000, 380000))} w={570} h={235} ukuran={96} ukuranJudul={48} sorot={habis && t > 7.2} /></Benda>
+      <Benda z={2} p={{ x: 380, y: 575, s: t > 4.9 ? 1 : 0 }} w={570} h={235}><KartuAngka judul="Deposit kurir" angka={rp(t < 6.5 ? 1000000 * maju01(t, 4.9, 0.5) : angkaKe(t, 6.9, 1.2, 1000000, 380000))} w={570} h={235} ukuran={84} ukuranJudul={48} sorot={habis && t > 7.2} /></Benda>
       <SariPanggung t={t} p={{ x: 570, y: 920, s: 1.3 }} raut={habis ? "kaget" : "senang"} lirik={-0.8} lirikY={0.2} />
       <MejaRendah y={1330} />
       <Benda z={3} p={{ x: 110, y: 920 }} w={380} h={470}><Toples isi={Math.max(0, isi)} /></Benda>
       {t > 4.3 && t < 5.4 ? [0, 1, 2, 3, 4].map((i) => { const d = 4.35 + i * 0.12; return <Benda key={i} z={2} p={lintasan(t, [[d, { x: 520, y: 1000 }], [d + 0.45, { x: 260, y: 960, r: 200 }, 90]])} w={72} h={72}><Koin s={72} /></Benda>; }) : null}
-      {t > 6.55 && t < 8.1 ? <KoinPergi t={t} x={270} y={900} n={5} /> : null}
+      {t > 6.55 && t < 8.1 ? <KoinPergi t={t} x={270} y={925} n={5} busur={180} /> : null}
     </Adegan>
   );
 };
@@ -121,7 +121,7 @@ const Berangkat: React.FC<{ t: number }> = ({ t }) => {
   const daftar = taruh(t, 25.75, 0.4);
   return (
     <Adegan t={t} dari={21.8} sampai={27.6}>
-      <Benda z={2} p={{ x: 70, y: 545, s: 1 }} w={430} h={220}><KartuAngka judul="Saldo" angka={rp(1000000 - n * 20000)} w={430} h={220} ukuran={68} ukuranJudul={46} /></Benda>
+      <Benda z={2} p={{ x: 70, y: 545, s: 1 }} w={430} h={220}><KartuAngka judul="Saldo" angka={rp(1000000 - n * 20000)} w={430} h={220} ukuran={60} ukuranJudul={46} /></Benda>
       <Benda z={2} p={{ x: 530, y: 545, s: 1 }} w={430} h={220}><KartuAngka judul="Paket dikirim" angka={n} w={430} h={220} ukuran={96} ukuranJudul={46} /></Benda>
       <Benda z={3} p={{ x: 540 + 5 * Math.sin(t * 14), y: 1100, s: 0.84 }} w={560} h={320} asal="0 0"><MobilKurir putar={0} /></Benda>
       <div style={{ position: "absolute", left: -500, width: 2100, top: 1362, height: 900, backgroundColor: "#120E4A", zIndex: 2 }}><div style={{ height: 12, backgroundColor: warna.navyTerang }} /></div>

@@ -7,7 +7,7 @@ import { durasiDenganOutro } from "../komponen";
 import { Benda, Kalender, lintasan, maju01, taruh, TitikKlik } from "../komponen/analogi";
 import { KartuAngka, Lipatan, MejaRendah, Plakat } from "./reels/benda";
 import { ChatBesar, type EfekSuara, halus, KepalaToko, lurus, rp, SariPanggung, sentakan, TombolHP } from "./reels/bersama";
-import { angkaKe, Muncul, Pemilik } from "./reels/kas";
+import { angkaKe, KartuHp, Muncul, Pemilik } from "./reels/kas";
 import { Lembar } from "./reels/kumpulan";
 import { Adegan, HpDi, RakitReels } from "./reels/panggung";
 
@@ -56,8 +56,12 @@ const Ternyata: React.FC<{ t: number }> = ({ t }) => {
 const Form: React.FC<{ t: number }> = ({ t }) => (
   <Adegan t={t} dari={15.65} sampai={22.55} masuk="bawah">
     <HpDi x={205} y={505} s={0.93}>
-      <KepalaToko judul="Biaya Rutin" />
+      <KepalaToko judul={t > 17.6 ? "Biaya Rutin" : "Biaya"} />
       <div style={{ padding: "26px 32px", position: "relative" }}>
+        {t <= 17.6 ? <>
+          <KartuHp judul="Catat Biaya" /><KartuHp judul="Biaya Rutin" aktif={t > 16.7} sorot={t > 16.7} /><KartuHp judul="Prive / Ambil Pemilik" /><KartuHp judul="Anggaran" />
+          <div style={{ position: "absolute", left: 330, top: 230 }}><TitikKlik t={t} klik={17.5} /></div>
+        </> : <>
         {BIAYA.map(([n, rpn, tgl], i) => {
           const d = [19.0, 19.65, 20.2][i];
           const dt = 21.0 + i * 0.3;
@@ -71,6 +75,7 @@ const Form: React.FC<{ t: number }> = ({ t }) => (
         })}
         <TombolHP tinggi={116}>{t > 22.1 ? "Tersimpan" : "Simpan"}</TombolHP>
         <div style={{ position: "absolute", left: 330, top: 670 }}><TitikKlik t={t} klik={22.05} /></div>
+        </>}
       </div>
     </HpDi>
   </Adegan>
@@ -121,6 +126,7 @@ const Penutup: React.FC<{ t: number }> = ({ t }) => (
 );
 
 const EFEK: EfekSuara[] = [
+  ["ketuk", 17.5, 0.42],
   ["kertas", 0.1, 0.4], ["kertas", 0.45, 0.36, 1.1], ["kertas", 0.8, 0.36, 1.2], ["salah", 1.35, 0.26], ["sedot", 2.55, 0.2], ...[0, 1, 2, 3].map((i) => ["ketuk", 4.25 + i * 0.25, 0.22, 1.2 + i * 0.1] as EfekSuara), ["cap", 5.3, 0.36], ["jatuh", 7.9, 0.3], ["jatuh", 8.12, 0.3, 1.1], ["jatuh", 8.34, 0.3, 1.2], ["sedot", 9.05, 0.2], ["jatuh", 10.1, 0.5, 0.8], ["jatuh", 10.9, 0.5, 0.85], ["jatuh", 11.75, 0.5, 0.9], ["salah", 13.6, 0.3],
   ["sedot", 15.65, 0.22], ["ketuk", 19.0, 0.3], ["ketuk", 19.65, 0.3, 1.1], ["ketuk", 20.2, 0.3, 1.2], ["ketuk", 21.0, 0.26, 1.3], ["ketuk", 21.3, 0.26, 1.4], ["ketuk", 21.6, 0.26, 1.5], ["ketuk", 22.05, 0.44], ["sedot", 22.6, 0.2], ["kertas", 23.25, 0.44], ["cap", 23.9, 0.3], ["cap", 24.12, 0.3, 1.1], ["cap", 24.34, 0.3, 1.2], ["kertas", 25.1, 0.44], ["cap", 25.7, 0.3], ["cap", 25.92, 0.3, 1.1], ["cap", 26.14, 0.3, 1.2], ["sedot", 27.15, 0.2], ["sedot", 28.5, 0.34, 0.7], ["cap", 29.6, 0.4], ["jatuh", 31.95, 0.3], ["sedot", 32.8, 0.2], ["bip", 33.35, 0.26],
 ];

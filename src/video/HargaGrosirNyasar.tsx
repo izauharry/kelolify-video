@@ -98,7 +98,7 @@ const DuaHp: React.FC<{ t: number }> = ({ t }) => {
     const agen = i === 0;
     const buka = agen ? 24.55 : 26.95;
     return (
-      <Benda key={i} z={2} p={lintasan(t, [[20.9 + i * 0.15, { x: agen ? -460 : 1120, y: 700 }], [21.5 + i * 0.15, { x: agen ? 85 : 545, y: 700 }]])} w={400} h={740}>
+      <Benda key={i} z={2} p={lintasan(t, [[20.3 + i * 0.12, { x: agen ? 85 : 545, y: 2000 }], [20.85 + i * 0.12, { x: agen ? 85 : 545, y: 700 }]])} w={400} h={740}>
         <HpMini w={400} h={740}>
           <div style={{ ...gayaSemiPadat, fontWeight: 700, fontSize: 36, height: 84, display: "flex", alignItems: "center", justifyContent: "center", color: warna.kertas, backgroundColor: agen && t > 23.1 ? "#33723F" : warna.navy, whiteSpace: "nowrap" }}>{agen ? (t > 23.1 ? "Butik Aisyah" : "Toko Sari") : t > 25.7 ? "Belum masuk" : "Toko Sari"}</div>
           <div style={{ margin: "24px auto 0", width: 250, height: 290, borderRadius: 14, backgroundColor: warna.kertas, display: "flex", justifyContent: "center", alignItems: "center" }}><Gamis w={215} /></div>
@@ -114,7 +114,7 @@ const DuaHp: React.FC<{ t: number }> = ({ t }) => {
   };
   return (
     <Adegan t={t} dari={20.2} sampai={27.75}>
-      <Muncul t={t} d={20.75} x={190} y={535} w={640} h={104} z={5}><LinkToko /></Muncul>
+      <Muncul t={t} d={20.3} x={190} y={535} w={640} h={104} z={5}><LinkToko /></Muncul>
       <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }} aria-hidden>{[285, 745].map((x, i) => <path key={x} d={`M${i ? 620 : 400} 630 Q${x} 640 ${x} ${640 + 70 * maju01(t, 21.3, 0.4)}`} fill="none" stroke={warna.stabilo} strokeWidth="12" strokeDasharray="4 22" strokeLinecap="round" strokeDashoffset={-t * 60} opacity={maju01(t, 21.3, 0.3)} />)}</svg>
       {[0, 1].map(hp)}
       {t > 24.55 ? <Muncul t={t} d={24.75} x={170} y={1395} w={230} h={80} z={6}><Plakat w={230} h={80} ukuran={42}>Agen</Plakat></Muncul> : null}
@@ -155,7 +155,7 @@ const Penutup: React.FC<{ t: number }> = ({ t }) => (
 
 const EFEK: EfekSuara[] = [
   ["kertas", 0.05, 0.4], ["bip", 1.15, 0.34], ["salah", 1.35, 0.26], ["sedot", 2.8, 0.2], ["kertas", 3.6, 0.34], ["kertas", 3.9, 0.34, 1.1], ["ketuk", 5.0, 0.3], ["ketuk", 6.2, 0.3], ["sedot", 8.15, 0.2], ["kertas", 8.4, 0.4, 1.2], ["bip", 8.95, 0.3], ["bip", 10.1, 0.26, 1.2], ["bip", 11.9, 0.3], ["bip", 13.35, 0.3, 1.1],
-  ["sedot", 14.35, 0.22], ["ketuk", 15.35, 0.24, 1.2], ["ketuk", 15.65, 0.24, 1.2], ["ketuk", 15.95, 0.24, 1.2], ["ketuk", 17.4, 0.44], ["ketuk", 17.85, 0.24, 1.3], ["ketuk", 18.15, 0.24, 1.3], ["sedot", 20.2, 0.2], ["ketuk", 20.8, 0.34], ["bip", 23.1, 0.26, 1.3], ["cap", 24.6, 0.5], ["cap", 27.0, 0.34], ["sedot", 27.8, 0.2], ["bip", 29.0, 0.22, 1.2], ["kertas", 30.6, 0.4], ["jatuh", 31.15, 0.3], ["kertas", 31.0, 0.34], ["jatuh", 31.55, 0.3, 1.1], ["sedot", 32.55, 0.2],
+  ["sedot", 14.35, 0.22], ["ketuk", 15.35, 0.24, 1.2], ["ketuk", 15.65, 0.24, 1.2], ["ketuk", 15.95, 0.24, 1.2], ["ketuk", 17.4, 0.44], ["ketuk", 17.85, 0.24, 1.3], ["ketuk", 18.15, 0.24, 1.3], ["sedot", 20.2, 0.2], ["ketuk", 20.35, 0.34], ["bip", 23.1, 0.26, 1.3], ["cap", 24.6, 0.5], ["cap", 27.0, 0.34], ["sedot", 27.8, 0.2], ["bip", 29.0, 0.22, 1.2], ["kertas", 30.6, 0.4], ["jatuh", 31.15, 0.3], ["kertas", 31.0, 0.34], ["jatuh", 31.55, 0.3, 1.1], ["sedot", 32.55, 0.2],
 ];
 
 export const HargaGrosirNyasar: React.FC = () => (
