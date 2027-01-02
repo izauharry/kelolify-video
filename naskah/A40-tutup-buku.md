@@ -1,11 +1,11 @@
 # A40 · Tutup buku tiap bulan (serial tutorial admin)
 
-- **Status:** draf, menunggu persetujuan pemilik. Diminta pemilik 2 Jan 2027: khusus tutup buku, sebelum dan sesudah ditutup otomatis, termasuk biaya yang belum diinput.
+- **Status:** naskah versi 1 disetujui pemilik 2 Jan 2027 11.23 WIB, termasuk dua saran di bawah. Nama tombol dan angka sudah dilihat di layar (salinan aplikasi, 2 Jan); satu kalimat disesuaikan: peringatan "Penutupan otomatis tertahan" langsung muncul begitu Desember dibuka kembali. Diminta pemilik 2 Jan 2027: khusus tutup buku, sebelum dan sesudah ditutup otomatis, termasuk biaya yang belum diinput.
 - **Data:** `naskah/tutorial/A40-tutup-buku.json` (22 langkah, 138 kalimat, ±10 menit). SOP: skill `buat-episode` §7b dan §9. Sapaan Anda.
 - **Batas isi:** cara mencatat biaya dan membaca Laba Rugi secara umum di A23 (di sana Tutup Buku hanya 30 detik).
 
 ## Fakta yang dipegang naskah
-Semua **[kode]** dari repo Kelolify `a609ce4`; nama tombol dicek lagi di layar sebelum suara dibuat.
+Semua **[kode]** dari repo Kelolify `a609ce4`; nama tombol sudah dicocokkan di layar.
 - Tutup otomatis tanggal 1 pukul 00.05 WIB, berurutan dari bulan sesudah bulan tertutup terakhir, berhenti di bulan yang pernah dibuka kembali (`accounting_auto_close`, migrasi 7630).
 - Bulan berjalan tidak bisa ditutup; tombolnya tidak tampil (`accounting_period_close_core`, `bisa_ditutup`).
 - Hanya bulan tertutup terakhir yang bisa dibuka, alasan minimal 5 huruf, tercatat di Log Aktivitas, khusus Super Admin (`admin_reopen_accounting_period`, 7600).
@@ -32,7 +32,7 @@ Biaya awal: gaji 2.500.000, sewa 1.000.000, iklan 500.000, internet 350.000, ong
 - Membuka Biaya Rutin memanggil `admin_generate_recurring_expenses`: wajib dicegat.
 
 ## Saran di naskah yang bukan aturan aplikasi
-Biaya kecil dibiarkan jadi koreksi, biaya besar dibuka kembali; biaya diberi tanggal di bulan pemakaiannya. Perlu disetujui pemilik.
+Biaya kecil dibiarkan jadi koreksi, biaya besar dibuka kembali; biaya diberi tanggal di bulan pemakaiannya. Disetujui pemilik 2 Jan 2027.
 
 ## Tidak dibahas
 Menutup bulan lama mundur sebelum buku pertama, Neraca akhir bulan, dan Komisi Admin yang ikut beku.
