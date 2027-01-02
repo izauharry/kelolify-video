@@ -5423,6 +5423,14 @@
     {"istilah": "Cetak Resi dari Pembeli (PDF)", "tempat": "admin, Detail Pengiriman (gambar Update Fitur 29 Des 2026)"},
     {"istilah": "Cetak Label Resi 10×10", "tempat": "admin, Detail Pengiriman, resi tanpa PDF (dari kode, cek lagi saat rekam)"},
     {"istilah": "Cetak Label", "tempat": "admin, Pengiriman, centang paket (dari kode; dulu Cetak Label Alamat)"},
-    {"istilah": "Ganti Resi", "tempat": "admin, Detail Pengiriman (dari kode, cek lagi saat rekam)"}
+    {"istilah": "Ganti Resi", "tempat": "admin, Detail Pengiriman (dari kode, cek lagi saat rekam)"},
+    {"istilah": "Tolak Pembatalan", "tempat": "admin, Jawab Pembatalan, sesudah Tolak (kode 2 Jan 2027, cek lagi saat rekam)"},
+    {"istilah": "Simpan Gagal Kirim", "tempat": "admin, Pesanan Marketplace, Retur, Terima Barang (kode 2 Jan 2027, cek lagi saat rekam)"},
+    {"istilah": "Pembeli minta batal", "tempat": "admin, peringatan kuning panel kemas (kode 2 Jan 2027, cek lagi saat rekam)"},
+    {"istilah": "Pesanan dibatalkan pembeli. Jangan dikirim.", "tempat": "admin, peringatan merah panel kemas Shopee (kode 2 Jan 2027, cek lagi saat rekam)"},
+    {"istilah": "Pembeli minta batal, jangan dikirim dulu", "tempat": "admin, judul notifikasi (kode 2 Jan 2027, cek lagi saat rekam)"},
+    {"istilah": "Pesanan batal, jangan dikirim", "tempat": "admin, judul notifikasi (kode 2 Jan 2027, cek lagi saat rekam)"},
+    {"istilah": "Tidak jadi batal, paket boleh dikirim", "tempat": "admin, judul notifikasi (kode 2 Jan 2027, cek lagi saat rekam)"},
+    {"istilah": "Paket gagal kirim, tunggu barangnya kembali", "tempat": "admin, judul notifikasi (kode 2 Jan 2027, cek lagi saat rekam)"}
   ]
 }
