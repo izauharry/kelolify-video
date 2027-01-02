@@ -1,0 +1,835 @@
+{
+  "id": "A40-tutup-buku",
+  "status": "draf",
+  "seri": "admin",
+  "catatan": "Serial tutorial ADMIN, penonton pemilik toko (sapaan Anda). Waktu masih perkiraan, dirapikan sesudah suara jadi.",
+  "label": "Tutorial admin · Episode 40",
+  "judul": "Tutup buku tiap bulan",
+  "sorotJudul": "Tutup buku",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A40-tutup-buku",
+  "potong": {
+    "mulai": 0,
+    "selesai": 577.9
+  },
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Kenapa perlu tutup buku?",
+      "mulai": 0.45
+    },
+    {
+      "nomor": 2,
+      "judul": "Kenalan dengan Tutup Buku",
+      "mulai": 25.46
+    },
+    {
+      "nomor": 3,
+      "judul": "Ditutup, datanya ke mana?",
+      "mulai": 53.84
+    },
+    {
+      "nomor": 4,
+      "judul": "Keadaan 1: sebelum tanggal 1",
+      "mulai": 79.13
+    },
+    {
+      "nomor": 5,
+      "judul": "Cek pembayaran yang masuk",
+      "mulai": 100.69
+    },
+    {
+      "nomor": 6,
+      "judul": "Lengkapi lewat Catat Biaya",
+      "mulai": 127.38
+    },
+    {
+      "nomor": 7,
+      "judul": "Cek Biaya Rutin",
+      "mulai": 159.71
+    },
+    {
+      "nomor": 8,
+      "judul": "Isi modal yang masih kosong",
+      "mulai": 175.46
+    },
+    {
+      "nomor": 9,
+      "judul": "Cek Shopee, retur, dan stok",
+      "mulai": 200.61
+    },
+    {
+      "nomor": 10,
+      "judul": "Baca lagi Laba Bersih",
+      "mulai": 221.04
+    },
+    {
+      "nomor": 11,
+      "judul": "Keadaan 2: buku sudah ditutup",
+      "mulai": 255.4
+    },
+    {
+      "nomor": 12,
+      "judul": "Cara 1: jadi koreksi",
+      "mulai": 288.85
+    },
+    {
+      "nomor": 13,
+      "judul": "Lihat koreksi di Januari",
+      "mulai": 319.0
+    },
+    {
+      "nomor": 14,
+      "judul": "Cara 2: Buka Kembali",
+      "mulai": 341.61
+    },
+    {
+      "nomor": 15,
+      "judul": "Koreksi pindah ke Desember",
+      "mulai": 376.44
+    },
+    {
+      "nomor": 16,
+      "judul": "Betulkan tanggal biaya",
+      "mulai": 390.96
+    },
+    {
+      "nomor": 17,
+      "judul": "Catat biaya yang ketinggalan",
+      "mulai": 411.53
+    },
+    {
+      "nomor": 18,
+      "judul": "Tutup Buku sendiri",
+      "mulai": 446.53
+    },
+    {
+      "nomor": 19,
+      "judul": "Jangan lupa ditutup lagi",
+      "mulai": 482.8
+    },
+    {
+      "nomor": 20,
+      "judul": "Kalau sudah lewat dua bulan",
+      "mulai": 503.86
+    },
+    {
+      "nomor": 21,
+      "judul": "Bukan cuma biaya",
+      "mulai": 529.57
+    },
+    {
+      "nomor": 22,
+      "judul": "Kebiasaan tiap akhir bulan",
+      "mulai": 551.62
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.75,
+      "selesai": 5.4,
+      "teks": "Halo! Laba Desember kemarin lima juta, kok sekarang angkanya beda?"
+    },
+    {
+      "mulai": 5.75,
+      "selesai": 9.62,
+      "teks": "Biasanya karena ada biaya bulan lalu yang baru dicatat."
+    },
+    {
+      "mulai": 9.97,
+      "selesai": 14.13,
+      "teks": "Supaya laba tiap bulan tidak berubah terus, ada Tutup Buku."
+    },
+    {
+      "mulai": 14.48,
+      "selesai": 19.34,
+      "teks": "Kita bahas dua keadaan, sebelum dan sesudah bukunya ditutup otomatis."
+    },
+    {
+      "mulai": 19.69,
+      "selesai": 25.11,
+      "teks": "Termasuk kalau sudah Januari, tapi biaya Desember masih ada yang ketinggalan."
+    },
+    {
+      "mulai": 25.76,
+      "selesai": 29.56,
+      "teks": "Klik Akun, pilih Laporan, lalu buka Laporan Laba Rugi."
+    },
+    {
+      "mulai": 29.91,
+      "selesai": 32.94,
+      "teks": "Di atas kartu angka, ada bagian Tutup Buku."
+    },
+    {
+      "mulai": 33.29,
+      "selesai": 36.67,
+      "teks": "Tutup buku artinya angka laba bulan itu dikunci."
+    },
+    {
+      "mulai": 37.02,
+      "selesai": 41.31,
+      "teks": "Kelolify menutupnya otomatis tiap tanggal 1, pukul 00.05 WIB."
+    },
+    {
+      "mulai": 41.66,
+      "selesai": 46.24,
+      "teks": "Jadi buku Desember ditutup tanggal 1 Januari, lewat tengah malam."
+    },
+    {
+      "mulai": 46.59,
+      "selesai": 50.25,
+      "teks": "Di sini tertulis bulan mana saja yang sudah ditutup."
+    },
+    {
+      "mulai": 50.6,
+      "selesai": 53.49,
+      "teks": "Bagian ini hanya bisa dibuka Super Admin."
+    },
+    {
+      "mulai": 54.14,
+      "selesai": 58.51,
+      "teks": "Setelah ditutup, Anda tetap bisa mencatat biaya seperti biasa."
+    },
+    {
+      "mulai": 58.86,
+      "selesai": 61.96,
+      "teks": "Yang dikunci cuma angka Laba Rugi bulan itu."
+    },
+    {
+      "mulai": 62.31,
+      "selesai": 66.46,
+      "teks": "Kalau data Desember berubah, selisihnya dicatat di Januari."
+    },
+    {
+      "mulai": 66.81,
+      "selesai": 69.35,
+      "teks": "Selisih inilah yang namanya koreksi."
+    },
+    {
+      "mulai": 69.7,
+      "selesai": 74.27,
+      "teks": "Jadi uangnya tetap terhitung, hanya masuknya di bulan berikutnya."
+    },
+    {
+      "mulai": 74.62,
+      "selesai": 78.78,
+      "teks": "Makanya, paling enak semuanya dibereskan sebelum tanggal 1."
+    },
+    {
+      "mulai": 79.43,
+      "selesai": 83.72,
+      "teks": "Misalnya sekarang tanggal 30 Desember. Bukunya belum ditutup."
+    },
+    {
+      "mulai": 84.07,
+      "selesai": 88.44,
+      "teks": "Kita lihat dulu Laba Rugi Desember, lalu lengkapi yang kurang."
+    },
+    {
+      "mulai": 88.79,
+      "selesai": 92.52,
+      "teks": "Laba Bersih sekarang Rp6.300.000. Kelihatannya besar."
+    },
+    {
+      "mulai": 92.87,
+      "selesai": 96.61,
+      "teks": "Tapi belum tentu benar, karena datanya belum lengkap."
+    },
+    {
+      "mulai": 96.96,
+      "selesai": 100.34,
+      "teks": "Ada lima hal yang perlu dicek sebelum tanggal 1."
+    },
+    {
+      "mulai": 100.99,
+      "selesai": 104.58,
+      "teks": "Pertama, pembayaran pelanggan. Buka Pusat Tindakan."
+    },
+    {
+      "mulai": 104.93,
+      "selesai": 107.39,
+      "teks": "Klik Pembayaran Perlu Dikonfirmasi."
+    },
+    {
+      "mulai": 107.74,
+      "selesai": 112.39,
+      "teks": "Cocokkan dengan mutasi bank. Kalau uangnya masuk, klik Konfirmasi."
+    },
+    {
+      "mulai": 112.74,
+      "selesai": 117.53,
+      "teks": "Pembayaran yang belum dikonfirmasi belum dihitung sebagai penjualan."
+    },
+    {
+      "mulai": 117.88,
+      "selesai": 122.1,
+      "teks": "Barang PO yang sudah datang juga jangan lupa ditandai ready."
+    },
+    {
+      "mulai": 122.45,
+      "selesai": 127.03,
+      "teks": "Penjualan baru dihitung kalau barangnya lunas dan sudah tersedia."
+    },
+    {
+      "mulai": 127.68,
+      "selesai": 131.63,
+      "teks": "Kedua, biaya. Buka Biaya Operasional, lalu Daftar Biaya."
+    },
+    {
+      "mulai": 131.98,
+      "selesai": 135.43,
+      "teks": "Lihat dari atas ke bawah. Ada yang belum dicatat?"
+    },
+    {
+      "mulai": 135.78,
+      "selesai": 139.37,
+      "teks": "Di sini belum ada listrik dan perlengkapan packing."
+    },
+    {
+      "mulai": 139.72,
+      "selesai": 144.86,
+      "teks": "Klik Catat Biaya. Listriknya dibayar 28 Desember, jadi pilih tanggal itu."
+    },
+    {
+      "mulai": 145.21,
+      "selesai": 148.24,
+      "teks": "Pilih kategori Listrik, lalu isi Rp450.000."
+    },
+    {
+      "mulai": 148.59,
+      "selesai": 151.83,
+      "teks": "Pilih Sumber Dana BCA, lalu klik Simpan Biaya."
+    },
+    {
+      "mulai": 152.18,
+      "selesai": 156.05,
+      "teks": "Sekarang perlengkapan packing, Rp200.000, caranya sama."
+    },
+    {
+      "mulai": 156.4,
+      "selesai": 159.36,
+      "teks": "Total biaya Desember sekarang Rp5.350.000."
+    },
+    {
+      "mulai": 160.01,
+      "selesai": 161.81,
+      "teks": "Ketiga, buka Biaya Rutin."
+    },
+    {
+      "mulai": 162.16,
+      "selesai": 166.52,
+      "teks": "Gaji, sewa, dan internet harus tertulis Sudah masuk bulan ini."
+    },
+    {
+      "mulai": 166.87,
+      "selesai": 170.89,
+      "teks": "Masih ada yang Belum masuk bulan ini? Klik Buat Sekarang."
+    },
+    {
+      "mulai": 171.24,
+      "selesai": 175.11,
+      "teks": "Cek juga nominalnya. Siapa tahu gaji bulan ini berubah."
+    },
+    {
+      "mulai": 175.76,
+      "selesai": 179.42,
+      "teks": "Keempat, modal produk. Kembali ke Laporan Laba Rugi."
+    },
+    {
+      "mulai": 179.77,
+      "selesai": 183.93,
+      "teks": "Kalau muncul Modal produk belum lengkap, bereskan sekarang."
+    },
+    {
+      "mulai": 184.28,
+      "selesai": 188.08,
+      "teks": "Contohnya Rok Raisa, laku 10 pcs tapi modalnya kosong."
+    },
+    {
+      "mulai": 188.43,
+      "selesai": 192.94,
+      "teks": "Modal kosong dihitung nol, jadi labanya kelihatan terlalu besar."
+    },
+    {
+      "mulai": 193.29,
+      "selesai": 197.02,
+      "teks": "Klik nama produknya, isi modal Rp60.000, lalu simpan."
+    },
+    {
+      "mulai": 197.37,
+      "selesai": 200.26,
+      "teks": "Modal barang terjual bertambah Rp600.000."
+    },
+    {
+      "mulai": 200.91,
+      "selesai": 204.01,
+      "teks": "Kelima, hal lain yang mungkin belum selesai."
+    },
+    {
+      "mulai": 204.36,
+      "selesai": 208.02,
+      "teks": "Jualan di Shopee? Impor dulu laporan penghasilannya."
+    },
+    {
+      "mulai": 208.37,
+      "selesai": 212.17,
+      "teks": "Retur yang sudah disepakati, selesaikan di menu Retur."
+    },
+    {
+      "mulai": 212.52,
+      "selesai": 216.46,
+      "teks": "Habis stok opname? Pastikan selisihnya sudah diterapkan."
+    },
+    {
+      "mulai": 216.81,
+      "selesai": 220.69,
+      "teks": "Kalau toko Anda tidak pakai, bagian ini boleh dilewati."
+    },
+    {
+      "mulai": 221.34,
+      "selesai": 224.72,
+      "teks": "Semua sudah dicek. Buka lagi Laba Rugi Desember."
+    },
+    {
+      "mulai": 225.07,
+      "selesai": 228.8,
+      "teks": "Penjualan Bersih Rp26.000.000, modalnya Rp15.600.000."
+    },
+    {
+      "mulai": 229.15,
+      "selesai": 231.26,
+      "teks": "Biaya Operasional Rp5.350.000."
+    },
+    {
+      "mulai": 231.61,
+      "selesai": 234.99,
+      "teks": "Jadi Laba Bersih Rp5.050.000, bukan Rp6.300.000."
+    },
+    {
+      "mulai": 235.34,
+      "selesai": 239.43,
+      "teks": "Mau disimpan atau dikirim ke rekan usaha? Klik Export PDF."
+    },
+    {
+      "mulai": 239.78,
+      "selesai": 243.58,
+      "teks": "Selesai. Anda tidak perlu menekan tombol apa-apa lagi."
+    },
+    {
+      "mulai": 243.93,
+      "selesai": 247.59,
+      "teks": "Tombol Tutup Buku Des 2026 memang belum ada di sini."
+    },
+    {
+      "mulai": 247.94,
+      "selesai": 251.82,
+      "teks": "Bulan baru bisa ditutup setelah hari terakhirnya lewat."
+    },
+    {
+      "mulai": 252.17,
+      "selesai": 255.05,
+      "teks": "Tanggal 1 nanti, bukunya ditutup sendiri."
+    },
+    {
+      "mulai": 255.7,
+      "selesai": 259.08,
+      "teks": "Sekarang keadaan kedua. Sudah tanggal 4 Januari."
+    },
+    {
+      "mulai": 259.43,
+      "selesai": 262.11,
+      "teks": "Buka Laba Rugi, lalu pilih Bulan Lalu."
+    },
+    {
+      "mulai": 262.46,
+      "selesai": 265.84,
+      "teks": "Di rincian Desember sudah tertulis Buku ditutup."
+    },
+    {
+      "mulai": 266.19,
+      "selesai": 268.94,
+      "teks": "Laba Bersihnya terkunci di Rp5.050.000."
+    },
+    {
+      "mulai": 269.29,
+      "selesai": 272.95,
+      "teks": "Tapi masih ada tiga biaya Desember yang ketinggalan."
+    },
+    {
+      "mulai": 273.3,
+      "selesai": 278.23,
+      "teks": "Plastik packing Rp50.000 dan lembur karyawan Rp250.000, belum dicatat."
+    },
+    {
+      "mulai": 278.58,
+      "selesai": 283.51,
+      "teks": "Lalu iklan Desember Rp300.000, terlanjur dicatat di tanggal 2 Januari."
+    },
+    {
+      "mulai": 283.86,
+      "selesai": 288.5,
+      "teks": "Ada dua cara. Dibiarkan jadi koreksi, atau bukunya dibuka kembali."
+    },
+    {
+      "mulai": 289.15,
+      "selesai": 293.52,
+      "teks": "Cara pertama cocok untuk biaya kecil, seperti plastik packing."
+    },
+    {
+      "mulai": 293.87,
+      "selesai": 297.32,
+      "teks": "Klik Catat Biaya, lalu pilih tanggal 31 Desember."
+    },
+    {
+      "mulai": 297.67,
+      "selesai": 301.47,
+      "teks": "Muncul catatan kuning, Desember 2026 sudah tutup buku."
+    },
+    {
+      "mulai": 301.82,
+      "selesai": 305.91,
+      "teks": "Artinya biaya ini masuk Laba Rugi Januari sebagai koreksi."
+    },
+    {
+      "mulai": 306.26,
+      "selesai": 309.92,
+      "teks": "Tidak apa-apa. Isi Rp50.000, lalu klik Simpan Biaya."
+    },
+    {
+      "mulai": 310.27,
+      "selesai": 314.43,
+      "teks": "Di Daftar Biaya Desember, labelnya jadi Koreksi → Jan 2027."
+    },
+    {
+      "mulai": 314.78,
+      "selesai": 318.65,
+      "teks": "Label ini menandakan biayanya dihitung di laba Januari."
+    },
+    {
+      "mulai": 319.3,
+      "selesai": 322.54,
+      "teks": "Sekarang buka Laba Rugi, lalu pilih Bulan Ini."
+    },
+    {
+      "mulai": 322.89,
+      "selesai": 325.85,
+      "teks": "Turun ke Koreksi Bulan yang Sudah Ditutup."
+    },
+    {
+      "mulai": 326.2,
+      "selesai": 329.51,
+      "teks": "Ada biaya Rp50.000 tadi, asalnya dari Desember."
+    },
+    {
+      "mulai": 329.86,
+      "selesai": 332.67,
+      "teks": "Pengaruh ke laba bersih, minus Rp50.000."
+    },
+    {
+      "mulai": 333.02,
+      "selesai": 337.39,
+      "teks": "Angka ini sudah termasuk di laba Januari. Jangan dicatat lagi."
+    },
+    {
+      "mulai": 337.74,
+      "selesai": 341.26,
+      "teks": "Pilih Bulan Lalu. Laba Desember tetap Rp5.050.000."
+    },
+    {
+      "mulai": 341.91,
+      "selesai": 346.0,
+      "teks": "Cara kedua, kalau biayanya besar dan harus masuk Desember."
+    },
+    {
+      "mulai": 346.35,
+      "selesai": 350.01,
+      "teks": "Di contoh ini, iklan dan lembur jumlahnya Rp550.000."
+    },
+    {
+      "mulai": 350.36,
+      "selesai": 353.81,
+      "teks": "Di bagian Tutup Buku, klik Buka Kembali Des 2026."
+    },
+    {
+      "mulai": 354.16,
+      "selesai": 358.38,
+      "teks": "Baca dulu keterangannya. Angka Desember akan dihitung ulang."
+    },
+    {
+      "mulai": 358.73,
+      "selesai": 362.47,
+      "teks": "Setelah dibuka, Desember tidak ditutup otomatis lagi."
+    },
+    {
+      "mulai": 362.82,
+      "selesai": 365.63,
+      "teks": "Jadi nanti Anda sendiri yang menutupnya."
+    },
+    {
+      "mulai": 365.98,
+      "selesai": 370.14,
+      "teks": "Isi alasannya, misalnya biaya iklan dan lembur belum masuk."
+    },
+    {
+      "mulai": 370.49,
+      "selesai": 373.94,
+      "teks": "Alasan ini wajib, dan tersimpan di Log Aktivitas."
+    },
+    {
+      "mulai": 374.29,
+      "selesai": 376.09,
+      "teks": "Klik Buka Kembali."
+    },
+    {
+      "mulai": 376.74,
+      "selesai": 381.17,
+      "teks": "Desember sudah terbuka. Lihat Laba Bersihnya, jadi Rp5.000.000."
+    },
+    {
+      "mulai": 381.52,
+      "selesai": 385.68,
+      "teks": "Plastik packing Rp50.000 tadi otomatis kembali ke Desember."
+    },
+    {
+      "mulai": 386.03,
+      "selesai": 390.61,
+      "teks": "Koreksinya di Januari juga hilang, jadi tidak terhitung dua kali."
+    },
+    {
+      "mulai": 391.26,
+      "selesai": 394.71,
+      "teks": "Sekarang iklan yang terlanjur dicatat di Januari."
+    },
+    {
+      "mulai": 395.06,
+      "selesai": 397.8,
+      "teks": "Jangan dicatat ulang, nanti jadi dobel."
+    },
+    {
+      "mulai": 398.15,
+      "selesai": 401.89,
+      "teks": "Buka Daftar Biaya bulan ini, lalu klik gambar pensil."
+    },
+    {
+      "mulai": 402.24,
+      "selesai": 406.6,
+      "teks": "Ganti tanggalnya jadi 31 Desember, lalu klik Simpan Perubahan."
+    },
+    {
+      "mulai": 406.95,
+      "selesai": 411.18,
+      "teks": "Biayanya pindah ke Desember. Saldo bank tidak dipotong lagi."
+    },
+    {
+      "mulai": 411.83,
+      "selesai": 415.98,
+      "teks": "Berikutnya lembur karyawan, yang belum dicatat sama sekali."
+    },
+    {
+      "mulai": 416.33,
+      "selesai": 420.63,
+      "teks": "Lemburnya bulan Desember, tapi uangnya baru dibayar hari ini."
+    },
+    {
+      "mulai": 420.98,
+      "selesai": 425.7,
+      "teks": "Patokannya, biaya itu untuk bulan apa. Jadi tanggalnya 31 Desember."
+    },
+    {
+      "mulai": 426.05,
+      "selesai": 428.86,
+      "teks": "Pilih Gaji Karyawan, lalu isi Rp250.000."
+    },
+    {
+      "mulai": 429.21,
+      "selesai": 432.95,
+      "teks": "Di Catatan, tulis lembur Desember, dibayar 4 Januari."
+    },
+    {
+      "mulai": 433.3,
+      "selesai": 436.54,
+      "teks": "Pilih Sumber Dana BCA, lalu klik Simpan Biaya."
+    },
+    {
+      "mulai": 436.89,
+      "selesai": 441.39,
+      "teks": "Saldo BCA di catatan berkurang hari ini, sesuai hari dicatatnya."
+    },
+    {
+      "mulai": 441.74,
+      "selesai": 446.18,
+      "teks": "Catatan kuningnya tidak muncul, karena Desember sedang terbuka."
+    },
+    {
+      "mulai": 446.83,
+      "selesai": 450.63,
+      "teks": "Kalau semua sudah masuk, buka lagi Laba Rugi Desember."
+    },
+    {
+      "mulai": 450.98,
+      "selesai": 455.21,
+      "teks": "Biaya Operasional jadi Rp5.950.000, Laba Bersih Rp4.450.000."
+    },
+    {
+      "mulai": 455.56,
+      "selesai": 458.23,
+      "teks": "Sudah benar? Klik Tutup Buku Des 2026."
+    },
+    {
+      "mulai": 458.58,
+      "selesai": 461.82,
+      "teks": "Di sini ada ringkasan angka yang akan dikunci."
+    },
+    {
+      "mulai": 462.17,
+      "selesai": 466.54,
+      "teks": "Baca tanda kuningnya. Modal yang masih kosong disebut di sini."
+    },
+    {
+      "mulai": 466.89,
+      "selesai": 470.62,
+      "teks": "Isi Catatan, misalnya iklan dan lembur sudah lengkap."
+    },
+    {
+      "mulai": 470.97,
+      "selesai": 474.07,
+      "teks": "Centang Saya mengerti, lalu klik Tutup Buku."
+    },
+    {
+      "mulai": 474.42,
+      "selesai": 478.43,
+      "teks": "Desember terkunci lagi, sekarang dengan angka yang benar."
+    },
+    {
+      "mulai": 478.78,
+      "selesai": 482.45,
+      "teks": "Di Daftar Biaya, label koreksinya juga sudah hilang."
+    },
+    {
+      "mulai": 483.1,
+      "selesai": 486.9,
+      "teks": "Langkah terakhir tadi penting, jangan sampai terlewat."
+    },
+    {
+      "mulai": 487.25,
+      "selesai": 490.98,
+      "teks": "Selama Desember terbuka, angkanya masih bisa berubah."
+    },
+    {
+      "mulai": 491.33,
+      "selesai": 495.35,
+      "teks": "Tanggal 1 Februari, buku Januari juga tidak ikut ditutup."
+    },
+    {
+      "mulai": 495.7,
+      "selesai": 499.43,
+      "teks": "Nanti muncul peringatan, Penutupan otomatis tertahan."
+    },
+    {
+      "mulai": 499.78,
+      "selesai": 503.51,
+      "teks": "Tutup dulu Desember, nanti Januari bisa ditutup juga."
+    },
+    {
+      "mulai": 504.16,
+      "selesai": 507.75,
+      "teks": "Bagaimana kalau ketahuannya baru di bulan Februari?"
+    },
+    {
+      "mulai": 508.1,
+      "selesai": 510.99,
+      "teks": "Desember dan Januari sudah ditutup semua."
+    },
+    {
+      "mulai": 511.34,
+      "selesai": 515.99,
+      "teks": "Yang bisa dibuka hanya bulan terakhir yang ditutup, yaitu Januari."
+    },
+    {
+      "mulai": 516.34,
+      "selesai": 520.0,
+      "teks": "Jadi klik Buka Kembali Jan 2027 dulu, baru Desember."
+    },
+    {
+      "mulai": 520.35,
+      "selesai": 524.43,
+      "teks": "Betulkan biayanya, lalu tutup Desember dulu, baru Januari."
+    },
+    {
+      "mulai": 524.78,
+      "selesai": 529.22,
+      "teks": "Kalau selisihnya kecil, lebih praktis jadi koreksi di Februari."
+    },
+    {
+      "mulai": 529.87,
+      "selesai": 533.39,
+      "teks": "Yang jadi koreksi bukan cuma biaya yang terlambat."
+    },
+    {
+      "mulai": 533.74,
+      "selesai": 538.25,
+      "teks": "Refund, Batalkan Pelunasan, dan modal yang baru diisi juga sama."
+    },
+    {
+      "mulai": 538.6,
+      "selesai": 542.82,
+      "teks": "Untuk penjualan, klik Rincian koreksi penjualan per tagihan."
+    },
+    {
+      "mulai": 543.17,
+      "selesai": 546.91,
+      "teks": "Di situ kelihatan tagihan mana yang angkanya berubah."
+    },
+    {
+      "mulai": 547.26,
+      "selesai": 551.27,
+      "teks": "Jadi kalau laba Januari terasa aneh, cek koreksinya dulu."
+    },
+    {
+      "mulai": 551.92,
+      "selesai": 555.72,
+      "teks": "Kita rangkum. Tanggal 28 sampai 31, cek lima hal tadi."
+    },
+    {
+      "mulai": 556.07,
+      "selesai": 560.86,
+      "teks": "Pembayaran, biaya, Biaya Rutin, modal produk, lalu Shopee dan retur."
+    },
+    {
+      "mulai": 561.21,
+      "selesai": 565.37,
+      "teks": "Ada biaya kecil yang ketinggalan? Catat saja, jadi koreksi."
+    },
+    {
+      "mulai": 565.72,
+      "selesai": 570.01,
+      "teks": "Kalau besar, buka kembali bukunya, lengkapi, lalu tutup lagi."
+    },
+    {
+      "mulai": 570.36,
+      "selesai": 574.1,
+      "teks": "Jadi laba tiap bulan bisa dipercaya, bukan kira-kira."
+    },
+    {
+      "mulai": 574.45,
+      "selesai": 576.25,
+      "teks": "Selamat bekerja!"
+    }
+  ],
+  "ringkasan": [
+    "Lengkapi data sebelum tanggal 1",
+    "Biaya kecil: biarkan jadi koreksi",
+    "Biaya besar: Buka Kembali",
+    "Selesai dibetulkan, tutup lagi",
+    "Buka dari bulan yang terakhir"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Sudah ganti bulan, tapi biaya bulan lalu masih ada yang ketinggalan? Ini cara membereskannya, sebelum dan sesudah tutup buku otomatis.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#tokoonline"
+    ]
+  }
+}
