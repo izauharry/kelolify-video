@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A40-tutup-buku",
   "potong": {
     "mulai": 0,
-    "selesai": 711.31
+    "selesai": 745.06
   },
   "langkah": [
     {
@@ -26,117 +26,117 @@
     {
       "nomor": 3,
       "judul": "Ditutup, datanya ke mana?",
-      "mulai": 54.27
+      "mulai": 64.27
     },
     {
       "nomor": 4,
       "judul": "Keadaan 1: sebelum tanggal 1",
-      "mulai": 78.26
+      "mulai": 88.26
     },
     {
       "nomor": 5,
       "judul": "Cek pembayaran yang masuk",
-      "mulai": 99.5
+      "mulai": 109.5
     },
     {
       "nomor": 6,
       "judul": "Lengkapi lewat Catat Biaya",
-      "mulai": 123.37
+      "mulai": 133.37
     },
     {
       "nomor": 7,
       "judul": "Cek Biaya Rutin",
-      "mulai": 159.54
+      "mulai": 169.54
     },
     {
       "nomor": 8,
       "judul": "Isi modal yang masih kosong",
-      "mulai": 175.07
+      "mulai": 185.07
     },
     {
       "nomor": 9,
       "judul": "Cek Shopee, retur, dan stok",
-      "mulai": 201.13
+      "mulai": 211.13
     },
     {
       "nomor": 10,
       "judul": "Baca lagi Laba Bersih",
-      "mulai": 219.82
+      "mulai": 229.82
     },
     {
       "nomor": 11,
       "judul": "Keadaan 2: buku sudah ditutup",
-      "mulai": 260.27
+      "mulai": 270.27
     },
     {
       "nomor": 12,
       "judul": "Cara 1: jadi koreksi",
-      "mulai": 296.57
+      "mulai": 306.57
     },
     {
       "nomor": 13,
       "judul": "Lihat koreksi di Januari",
-      "mulai": 330.39
+      "mulai": 340.39
     },
     {
       "nomor": 14,
       "judul": "Cara 2: Buka Kembali",
-      "mulai": 354.5
+      "mulai": 364.5
     },
     {
       "nomor": 15,
       "judul": "Koreksi pindah ke Desember",
-      "mulai": 390.97
+      "mulai": 400.97
     },
     {
       "nomor": 16,
       "judul": "Betulkan tanggal biaya",
-      "mulai": 405.36
+      "mulai": 415.36
     },
     {
       "nomor": 17,
       "judul": "Catat biaya yang ketinggalan",
-      "mulai": 425.44
+      "mulai": 435.44
     },
     {
       "nomor": 18,
       "judul": "Tutup Buku sendiri",
-      "mulai": 462.33
+      "mulai": 472.33
     },
     {
       "nomor": 19,
       "judul": "Jangan lupa ditutup lagi",
-      "mulai": 501.53
+      "mulai": 511.66
     },
     {
       "nomor": 20,
       "judul": "Kalau sudah lewat dua bulan",
-      "mulai": 521.59
+      "mulai": 533.47
     },
     {
       "nomor": 21,
       "judul": "Bukan cuma biaya",
-      "mulai": 547.18
+      "mulai": 559.06
     },
     {
       "nomor": 22,
       "judul": "Tanya jawab: penjualan",
-      "mulai": 568.11
+      "mulai": 579.99
     },
     {
       "nomor": 23,
       "judul": "Tanya jawab: biaya dan saldo",
-      "mulai": 604.36
+      "mulai": 616.24
     },
     {
       "nomor": 24,
       "judul": "Tanya jawab: akses dan komisi",
-      "mulai": 642.9
+      "mulai": 654.78
     },
     {
       "nomor": 25,
       "judul": "Kebiasaan tiap akhir bulan",
-      "mulai": 684.05
+      "mulai": 717.8
     }
   ],
   "kalimat": [
@@ -212,1095 +212,1144 @@
     },
     {
       "mulai": 47.36,
-      "selesai": 50.59,
-      "teks": "Di sini tertulis bulan mana saja yang sudah ditutup.",
-      "narasiDari": "[friendly] Di sini tertulis bulan mana saja yang sudah ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/011.mp3"
+      "selesai": 51.81,
+      "teks": "Tiap bulan punya kotak sendiri. Yang bergembok berarti sudah ditutup.",
+      "narasi": "suara/tutorial/A40-tutup-buku/011.mp3",
+      "narasiDari": "[friendly] Tiap bulan punya kotak sendiri. Yang bergembok berarti sudah ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 50.97,
-      "selesai": 53.72,
+      "mulai": 52.19,
+      "selesai": 55.9,
+      "teks": "Yang kuning belum ditutup. Klik bulannya untuk melihat angkanya.",
+      "narasi": "suara/tutorial/A40-tutup-buku/012.mp3",
+      "narasiDari": "[friendly] Yang kuning belum ditutup. Klik bulannya untuk melihat angkanya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 56.28,
+      "selesai": 60.59,
+      "teks": "Di bawahnya ada saklar Tutup buku otomatis, bawaannya sudah menyala.",
+      "narasi": "suara/tutorial/A40-tutup-buku/013.mp3",
+      "narasiDari": "[friendly] Di bawahnya ada saklar Tutup buku otomatis, bawaannya sudah menyala. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 60.97,
+      "selesai": 63.72,
       "teks": "Bagian ini hanya bisa dibuka Super Admin.",
       "narasiDari": "[friendly] Bagian ini hanya bisa dibuka Super Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/012.mp3"
-    },
-    {
-      "mulai": 54.27,
-      "selesai": 58.25,
-      "teks": "Setelah ditutup, Anda tetap bisa mencatat biaya seperti biasa.",
-      "narasiDari": "[cheerfully] Setelah ditutup, Anda tetap bisa mencatat biaya seperti biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/013.mp3"
-    },
-    {
-      "mulai": 58.63,
-      "selesai": 61.38,
-      "teks": "Yang dikunci cuma angka Laba Rugi bulan itu.",
-      "narasiDari": "[friendly] Yang dikunci cuma angka Laba Rugi bulan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/014.mp3"
     },
     {
-      "mulai": 61.76,
-      "selesai": 65.65,
-      "teks": "Kalau data Desember berubah, selisihnya dicatat di Januari.",
-      "narasiDari": "[friendly] Kalau data Desember berubah, selisihnya dicatat di Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 64.27,
+      "selesai": 68.25,
+      "teks": "Setelah ditutup, Anda tetap bisa mencatat biaya seperti biasa.",
+      "narasiDari": "[cheerfully] Setelah ditutup, Anda tetap bisa mencatat biaya seperti biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/015.mp3"
     },
     {
-      "mulai": 66.03,
-      "selesai": 68.53,
-      "teks": "Selisih inilah yang namanya koreksi.",
-      "narasiDari": "[friendly] Selisih inilah yang namanya koreksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 68.63,
+      "selesai": 71.38,
+      "teks": "Yang dikunci cuma angka Laba Rugi bulan itu.",
+      "narasiDari": "[friendly] Yang dikunci cuma angka Laba Rugi bulan itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/016.mp3"
     },
     {
-      "mulai": 68.91,
-      "selesai": 72.94,
-      "teks": "Jadi uangnya tetap terhitung, hanya masuknya di bulan berikutnya.",
-      "narasiDari": "[friendly] Jadi uangnya tetap terhitung, hanya masuknya di bulan berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 71.76,
+      "selesai": 75.65,
+      "teks": "Kalau data Desember berubah, selisihnya dicatat di Januari.",
+      "narasiDari": "[friendly] Kalau data Desember berubah, selisihnya dicatat di Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/017.mp3"
     },
     {
-      "mulai": 73.32,
-      "selesai": 77.71,
-      "teks": "Makanya, paling enak semuanya dibereskan sebelum tanggal 1.",
-      "narasiDari": "[friendly] Makanya, paling enak semuanya dibereskan sebelum tanggal satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 76.03,
+      "selesai": 78.53,
+      "teks": "Selisih inilah yang namanya koreksi.",
+      "narasiDari": "[friendly] Selisih inilah yang namanya koreksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/018.mp3"
     },
     {
-      "mulai": 78.26,
-      "selesai": 82.57,
-      "teks": "Misalnya sekarang tanggal 30 Desember. Bukunya belum ditutup.",
-      "narasiDari": "[cheerfully] Misalnya sekarang tanggal tiga puluh Desember. Bukunya belum ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 78.91,
+      "selesai": 82.94,
+      "teks": "Jadi uangnya tetap terhitung, hanya masuknya di bulan berikutnya.",
+      "narasiDari": "[friendly] Jadi uangnya tetap terhitung, hanya masuknya di bulan berikutnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/019.mp3"
     },
     {
-      "mulai": 82.95,
-      "selesai": 86.83,
-      "teks": "Kita lihat dulu Laba Rugi Desember, lalu lengkapi yang kurang.",
-      "narasiDari": "[friendly] Kita lihat dulu Laba Rugi Desember, lalu lengkapi yang kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 83.32,
+      "selesai": 87.71,
+      "teks": "Makanya, paling enak semuanya dibereskan sebelum tanggal 1.",
+      "narasiDari": "[friendly] Makanya, paling enak semuanya dibereskan sebelum tanggal satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/020.mp3"
     },
     {
-      "mulai": 87.21,
-      "selesai": 91.9,
-      "teks": "Laba Bersih sekarang Rp6.300.000. Kelihatannya besar.",
-      "narasiDari": "[friendly] Laba Bersih sekarang enam juta tiga ratus ribu rupiah. Kelihatannya besar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 88.26,
+      "selesai": 92.57,
+      "teks": "Misalnya sekarang tanggal 30 Desember. Bukunya belum ditutup.",
+      "narasiDari": "[cheerfully] Misalnya sekarang tanggal tiga puluh Desember. Bukunya belum ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/021.mp3"
     },
     {
-      "mulai": 92.28,
-      "selesai": 95.6,
-      "teks": "Tapi belum tentu benar, karena datanya belum lengkap.",
-      "narasiDari": "[friendly] Tapi belum tentu benar, karena datanya belum lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 92.95,
+      "selesai": 96.83,
+      "teks": "Kita lihat dulu Laba Rugi Desember, lalu lengkapi yang kurang.",
+      "narasiDari": "[friendly] Kita lihat dulu Laba Rugi Desember, lalu lengkapi yang kurang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/022.mp3"
     },
     {
-      "mulai": 95.98,
-      "selesai": 98.95,
-      "teks": "Ada lima hal yang perlu dicek sebelum tanggal 1.",
-      "narasiDari": "[friendly] Ada lima hal yang perlu dicek sebelum tanggal satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 97.21,
+      "selesai": 101.9,
+      "teks": "Laba Bersih sekarang Rp6.300.000. Kelihatannya besar.",
+      "narasiDari": "[friendly] Laba Bersih sekarang enam juta tiga ratus ribu rupiah. Kelihatannya besar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/023.mp3"
     },
     {
-      "mulai": 99.5,
-      "selesai": 103.26,
-      "teks": "Pertama, pembayaran pelanggan. Buka Pusat Tindakan.",
-      "narasiDari": "[cheerfully] Pertama, pembayaran pelanggan. Buka Pusat Tindakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 102.28,
+      "selesai": 105.6,
+      "teks": "Tapi belum tentu benar, karena datanya belum lengkap.",
+      "narasiDari": "[friendly] Tapi belum tentu benar, karena datanya belum lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/024.mp3"
     },
     {
-      "mulai": 103.64,
-      "selesai": 105.92,
-      "teks": "Klik Pembayaran Perlu Dikonfirmasi.",
-      "narasiDari": "[friendly] Klik Pembayaran Perlu Dikonfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 105.98,
+      "selesai": 108.95,
+      "teks": "Ada lima hal yang perlu dicek sebelum tanggal 1.",
+      "narasiDari": "[friendly] Ada lima hal yang perlu dicek sebelum tanggal satu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/025.mp3"
     },
     {
-      "mulai": 106.3,
-      "selesai": 110.36,
-      "teks": "Cocokkan dengan mutasi bank. Kalau uangnya masuk, klik Konfirmasi.",
-      "narasiDari": "[friendly] Cocokkan dengan mutasi bank. Kalau uangnya masuk, klik Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 109.5,
+      "selesai": 113.26,
+      "teks": "Pertama, pembayaran pelanggan. Buka Pusat Tindakan.",
+      "narasiDari": "[cheerfully] Pertama, pembayaran pelanggan. Buka Pusat Tindakan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/026.mp3"
     },
     {
-      "mulai": 110.74,
-      "selesai": 114.61,
-      "teks": "Pembayaran yang belum dikonfirmasi belum dihitung sebagai penjualan.",
-      "narasiDari": "[friendly] Pembayaran yang belum dikonfirmasi belum dihitung sebagai penjualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 113.64,
+      "selesai": 115.92,
+      "teks": "Klik Pembayaran Perlu Dikonfirmasi.",
+      "narasiDari": "[friendly] Klik Pembayaran Perlu Dikonfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/027.mp3"
     },
     {
-      "mulai": 114.99,
-      "selesai": 118.58,
-      "teks": "Barang PO yang sudah datang juga jangan lupa ditandai ready.",
-      "narasiDari": "[friendly] Barang p.o. yang sudah datang juga jangan lupa ditandai redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 116.3,
+      "selesai": 120.36,
+      "teks": "Cocokkan dengan mutasi bank. Kalau uangnya masuk, klik Konfirmasi.",
+      "narasiDari": "[friendly] Cocokkan dengan mutasi bank. Kalau uangnya masuk, klik Konfirmasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/028.mp3"
     },
     {
-      "mulai": 118.96,
-      "selesai": 122.82,
-      "teks": "Penjualan baru dihitung kalau barangnya lunas dan sudah tersedia.",
-      "narasiDari": "[friendly] Penjualan baru dihitung kalau barangnya lunas dan sudah tersedia. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 120.74,
+      "selesai": 124.61,
+      "teks": "Pembayaran yang belum dikonfirmasi belum dihitung sebagai penjualan.",
+      "narasiDari": "[friendly] Pembayaran yang belum dikonfirmasi belum dihitung sebagai penjualan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/029.mp3"
     },
     {
-      "mulai": 123.37,
-      "selesai": 128.17,
-      "teks": "Kedua, biaya. Buka Biaya Operasional, lalu Daftar Biaya.",
-      "narasiDari": "[cheerfully] Kedua, biaya. Buka Biaya Operasional, lalu Daftar Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 124.99,
+      "selesai": 128.58,
+      "teks": "Barang PO yang sudah datang juga jangan lupa ditandai ready.",
+      "narasiDari": "[friendly] Barang p.o. yang sudah datang juga jangan lupa ditandai redi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/030.mp3"
     },
     {
-      "mulai": 128.55,
-      "selesai": 131.26,
-      "teks": "Lihat dari atas ke bawah. Ada yang belum dicatat?",
-      "narasiDari": "[friendly] Lihat dari atas ke bawah. Ada yang belum dicatat? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 128.96,
+      "selesai": 132.82,
+      "teks": "Penjualan baru dihitung kalau barangnya lunas dan sudah tersedia.",
+      "narasiDari": "[friendly] Penjualan baru dihitung kalau barangnya lunas dan sudah tersedia. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/031.mp3"
     },
     {
-      "mulai": 131.64,
-      "selesai": 134.54,
-      "teks": "Di sini belum ada listrik dan perlengkapan packing.",
-      "narasiDari": "[friendly] Di sini belum ada listrik dan perlengkapan packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 133.37,
+      "selesai": 138.17,
+      "teks": "Kedua, biaya. Buka Biaya Operasional, lalu Daftar Biaya.",
+      "narasiDari": "[cheerfully] Kedua, biaya. Buka Biaya Operasional, lalu Daftar Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/032.mp3"
     },
     {
-      "mulai": 134.92,
-      "selesai": 140.36,
-      "teks": "Klik Catat Biaya. Listriknya dibayar 28 Desember, jadi pilih tanggal itu.",
-      "narasiDari": "[friendly] Klik Catat Biaya. Listriknya dibayar dua puluh delapan Desember, jadi pilih tanggal itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 138.55,
+      "selesai": 141.26,
+      "teks": "Lihat dari atas ke bawah. Ada yang belum dicatat?",
+      "narasiDari": "[friendly] Lihat dari atas ke bawah. Ada yang belum dicatat? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/033.mp3"
     },
     {
-      "mulai": 140.74,
-      "selesai": 145.06,
-      "teks": "Pilih kategori Listrik, lalu isi Rp450.000.",
-      "narasiDari": "[friendly] Pilih kategori Listrik, lalu isi empat ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 141.64,
+      "selesai": 144.54,
+      "teks": "Di sini belum ada listrik dan perlengkapan packing.",
+      "narasiDari": "[friendly] Di sini belum ada listrik dan perlengkapan packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/034.mp3"
     },
     {
-      "mulai": 145.44,
-      "selesai": 149.36,
-      "teks": "Pilih Sumber Dana BCA, lalu klik Simpan Biaya.",
-      "narasiDari": "[friendly] Pilih Sumber Dana BCA, lalu klik Simpan Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 144.92,
+      "selesai": 150.36,
+      "teks": "Klik Catat Biaya. Listriknya dibayar 28 Desember, jadi pilih tanggal itu.",
+      "narasiDari": "[friendly] Klik Catat Biaya. Listriknya dibayar dua puluh delapan Desember, jadi pilih tanggal itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/035.mp3"
     },
     {
-      "mulai": 149.74,
-      "selesai": 153.97,
-      "teks": "Sekarang perlengkapan packing, Rp200.000, caranya sama.",
-      "narasiDari": "[friendly] Sekarang perlengkapan packing, dua ratus ribu rupiah, caranya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 150.74,
+      "selesai": 155.06,
+      "teks": "Pilih kategori Listrik, lalu isi Rp450.000.",
+      "narasiDari": "[friendly] Pilih kategori Listrik, lalu isi empat ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/036.mp3"
     },
     {
-      "mulai": 154.35,
-      "selesai": 158.99,
-      "teks": "Total biaya Desember sekarang Rp5.350.000.",
-      "narasiDari": "[friendly] Total biaya Desember sekarang lima juta tiga ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 155.44,
+      "selesai": 159.36,
+      "teks": "Pilih Sumber Dana BCA, lalu klik Simpan Biaya.",
+      "narasiDari": "[friendly] Pilih Sumber Dana BCA, lalu klik Simpan Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/037.mp3"
     },
     {
-      "mulai": 159.54,
-      "selesai": 161.97,
-      "teks": "Ketiga, buka Biaya Rutin.",
-      "narasiDari": "[cheerfully] Ketiga, buka Biaya Rutin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 159.74,
+      "selesai": 163.97,
+      "teks": "Sekarang perlengkapan packing, Rp200.000, caranya sama.",
+      "narasiDari": "[friendly] Sekarang perlengkapan packing, dua ratus ribu rupiah, caranya sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/038.mp3"
     },
     {
-      "mulai": 162.35,
-      "selesai": 166.84,
-      "teks": "Gaji, sewa, dan internet harus tertulis Sudah masuk bulan ini.",
-      "narasiDari": "[friendly] Gaji, sewa, dan internet harus tertulis Sudah masuk bulan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 164.35,
+      "selesai": 168.99,
+      "teks": "Total biaya Desember sekarang Rp5.350.000.",
+      "narasiDari": "[friendly] Total biaya Desember sekarang lima juta tiga ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/039.mp3"
     },
     {
-      "mulai": 167.22,
-      "selesai": 170.38,
-      "teks": "Masih ada yang Belum masuk bulan ini? Klik Buat Sekarang.",
-      "narasiDari": "[friendly] Masih ada yang Belum masuk bulan ini? Klik Buat Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 169.54,
+      "selesai": 171.97,
+      "teks": "Ketiga, buka Biaya Rutin.",
+      "narasiDari": "[cheerfully] Ketiga, buka Biaya Rutin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/040.mp3"
     },
     {
-      "mulai": 170.76,
-      "selesai": 174.52,
-      "teks": "Cek juga nominalnya. Siapa tahu gaji bulan ini berubah.",
-      "narasiDari": "[friendly] Cek juga nominalnya. Siapa tahu gaji bulan ini berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 172.35,
+      "selesai": 176.84,
+      "teks": "Gaji, sewa, dan internet harus tertulis Sudah masuk bulan ini.",
+      "narasiDari": "[friendly] Gaji, sewa, dan internet harus tertulis Sudah masuk bulan ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/041.mp3"
     },
     {
-      "mulai": 175.07,
-      "selesai": 178.87,
-      "teks": "Keempat, modal produk. Kembali ke Laporan Laba Rugi.",
-      "narasiDari": "[cheerfully] Keempat, modal produk. Kembali ke Laporan Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 177.22,
+      "selesai": 180.38,
+      "teks": "Masih ada yang Belum masuk bulan ini? Klik Buat Sekarang.",
+      "narasiDari": "[friendly] Masih ada yang Belum masuk bulan ini? Klik Buat Sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/042.mp3"
     },
     {
-      "mulai": 179.25,
-      "selesai": 182.48,
-      "teks": "Kalau muncul Modal produk belum lengkap, bereskan sekarang.",
-      "narasiDari": "[friendly] Kalau muncul Modal produk belum lengkap, bereskan sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 180.76,
+      "selesai": 184.52,
+      "teks": "Cek juga nominalnya. Siapa tahu gaji bulan ini berubah.",
+      "narasiDari": "[friendly] Cek juga nominalnya. Siapa tahu gaji bulan ini berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/043.mp3"
     },
     {
-      "mulai": 182.86,
-      "selesai": 187.22,
-      "teks": "Contohnya Rok Raisa, laku 10 pcs tapi modalnya kosong.",
-      "narasiDari": "[friendly] Contohnya Rok Raisa, laku sepuluh pis tapi modalnya kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 185.07,
+      "selesai": 188.87,
+      "teks": "Keempat, modal produk. Kembali ke Laporan Laba Rugi.",
+      "narasiDari": "[cheerfully] Keempat, modal produk. Kembali ke Laporan Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/044.mp3"
     },
     {
-      "mulai": 187.6,
-      "selesai": 192.03,
-      "teks": "Modal kosong dihitung nol, jadi labanya kelihatan terlalu besar.",
-      "narasiDari": "[friendly] Modal kosong dihitung nol, jadi labanya kelihatan terlalu besar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 189.25,
+      "selesai": 192.48,
+      "teks": "Kalau muncul Modal produk belum lengkap, bereskan sekarang.",
+      "narasiDari": "[friendly] Kalau muncul Modal produk belum lengkap, bereskan sekarang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/045.mp3"
     },
     {
-      "mulai": 192.41,
-      "selesai": 196.86,
-      "teks": "Klik nama produknya, isi modal Rp60.000, lalu simpan.",
-      "narasiDari": "[friendly] Klik nama produknya, isi modal enam puluh ribu rupiah, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 192.86,
+      "selesai": 197.22,
+      "teks": "Contohnya Rok Raisa, laku 10 pcs tapi modalnya kosong.",
+      "narasiDari": "[friendly] Contohnya Rok Raisa, laku sepuluh pis tapi modalnya kosong. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/046.mp3"
     },
     {
-      "mulai": 197.24,
-      "selesai": 200.58,
-      "teks": "Modal barang terjual bertambah Rp600.000.",
-      "narasiDari": "[friendly] Modal barang terjual bertambah enam ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 197.6,
+      "selesai": 202.03,
+      "teks": "Modal kosong dihitung nol, jadi labanya kelihatan terlalu besar.",
+      "narasiDari": "[friendly] Modal kosong dihitung nol, jadi labanya kelihatan terlalu besar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/047.mp3"
     },
     {
-      "mulai": 201.13,
-      "selesai": 204.2,
-      "teks": "Kelima, hal lain yang mungkin belum selesai.",
-      "narasiDari": "[cheerfully] Kelima, hal lain yang mungkin belum selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 202.41,
+      "selesai": 206.86,
+      "teks": "Klik nama produknya, isi modal Rp60.000, lalu simpan.",
+      "narasiDari": "[friendly] Klik nama produknya, isi modal enam puluh ribu rupiah, lalu simpan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/048.mp3"
     },
     {
-      "mulai": 204.58,
-      "selesai": 207.87,
-      "teks": "Jualan di Shopee? Impor dulu laporan penghasilannya.",
-      "narasiDari": "[friendly] Jualan di Shopee? Impor dulu laporan penghasilannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 207.24,
+      "selesai": 210.58,
+      "teks": "Modal barang terjual bertambah Rp600.000.",
+      "narasiDari": "[friendly] Modal barang terjual bertambah enam ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/049.mp3"
     },
     {
-      "mulai": 208.25,
-      "selesai": 211.41,
-      "teks": "Retur yang sudah disepakati, selesaikan di menu Retur.",
-      "narasiDari": "[friendly] Retur yang sudah disepakati, selesaikan di menu Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 211.13,
+      "selesai": 214.2,
+      "teks": "Kelima, hal lain yang mungkin belum selesai.",
+      "narasiDari": "[cheerfully] Kelima, hal lain yang mungkin belum selesai. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/050.mp3"
     },
     {
-      "mulai": 211.79,
-      "selesai": 215.39,
-      "teks": "Habis stok opname? Pastikan selisihnya sudah diterapkan.",
-      "narasiDari": "[friendly] Habis stok opname? Pastikan selisihnya sudah diterapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 214.58,
+      "selesai": 217.87,
+      "teks": "Jualan di Shopee? Impor dulu laporan penghasilannya.",
+      "narasiDari": "[friendly] Jualan di Shopee? Impor dulu laporan penghasilannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/051.mp3"
     },
     {
-      "mulai": 215.77,
-      "selesai": 219.27,
-      "teks": "Kalau toko Anda tidak pakai, bagian ini boleh dilewati.",
-      "narasiDari": "[friendly] Kalau toko Anda tidak pakai, bagian ini boleh dilewati. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 218.25,
+      "selesai": 221.41,
+      "teks": "Retur yang sudah disepakati, selesaikan di menu Retur.",
+      "narasiDari": "[friendly] Retur yang sudah disepakati, selesaikan di menu Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/052.mp3"
     },
     {
-      "mulai": 219.82,
-      "selesai": 222.99,
-      "teks": "Semua sudah dicek. Buka lagi Laba Rugi Desember.",
-      "narasiDari": "[cheerfully] Semua sudah dicek. Buka lagi Laba Rugi Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 221.79,
+      "selesai": 225.39,
+      "teks": "Habis stok opname? Pastikan selisihnya sudah diterapkan.",
+      "narasiDari": "[friendly] Habis stok opname? Pastikan selisihnya sudah diterapkan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/053.mp3"
     },
     {
-      "mulai": 223.37,
-      "selesai": 229.15,
-      "teks": "Penjualan Bersih Rp26.000.000, modalnya Rp15.600.000.",
-      "narasiDari": "[friendly] Penjualan Bersih dua puluh enam juta rupiah, modalnya lima belas juta enam ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 225.77,
+      "selesai": 229.27,
+      "teks": "Kalau toko Anda tidak pakai, bagian ini boleh dilewati.",
+      "narasiDari": "[friendly] Kalau toko Anda tidak pakai, bagian ini boleh dilewati. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/054.mp3"
     },
     {
-      "mulai": 229.53,
-      "selesai": 233.61,
-      "teks": "Biaya Operasional Rp5.350.000.",
-      "narasiDari": "[friendly] Biaya Operasional lima juta tiga ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 229.82,
+      "selesai": 232.99,
+      "teks": "Semua sudah dicek. Buka lagi Laba Rugi Desember.",
+      "narasiDari": "[cheerfully] Semua sudah dicek. Buka lagi Laba Rugi Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/055.mp3"
     },
     {
-      "mulai": 233.99,
-      "selesai": 239.63,
-      "teks": "Jadi Laba Bersih Rp5.050.000, bukan Rp6.300.000.",
-      "narasiDari": "[friendly] Jadi Laba Bersih lima juta lima puluh ribu rupiah, bukan enam juta tiga ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 233.37,
+      "selesai": 239.15,
+      "teks": "Penjualan Bersih Rp26.000.000, modalnya Rp15.600.000.",
+      "narasiDari": "[friendly] Penjualan Bersih dua puluh enam juta rupiah, modalnya lima belas juta enam ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/056.mp3"
     },
     {
-      "mulai": 240.01,
-      "selesai": 244.18,
-      "teks": "Mau disimpan atau dikirim ke rekan usaha? Klik Export PDF.",
-      "narasiDari": "[friendly] Mau disimpan atau dikirim ke rekan usaha? Klik Ekspor pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 239.53,
+      "selesai": 243.61,
+      "teks": "Biaya Operasional Rp5.350.000.",
+      "narasiDari": "[friendly] Biaya Operasional lima juta tiga ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/057.mp3"
     },
     {
-      "mulai": 244.56,
-      "selesai": 248.12,
-      "teks": "Selesai. Anda tidak perlu menekan tombol apa-apa lagi.",
-      "narasiDari": "[friendly] Selesai. Anda tidak perlu menekan tombol apa-apa lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 243.99,
+      "selesai": 249.63,
+      "teks": "Jadi Laba Bersih Rp5.050.000, bukan Rp6.300.000.",
+      "narasiDari": "[friendly] Jadi Laba Bersih lima juta lima puluh ribu rupiah, bukan enam juta tiga ratus ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/058.mp3"
     },
     {
-      "mulai": 248.5,
-      "selesai": 252.86,
-      "teks": "Tombol Tutup Buku Des 2026 memang belum ada di sini.",
-      "narasiDari": "[friendly] Tombol Tutup Buku Desember dua ribu dua puluh enam memang belum ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 250.01,
+      "selesai": 254.18,
+      "teks": "Mau disimpan atau dikirim ke rekan usaha? Klik Export PDF.",
+      "narasiDari": "[friendly] Mau disimpan atau dikirim ke rekan usaha? Klik Ekspor pe de ef. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/059.mp3"
     },
     {
-      "mulai": 253.24,
-      "selesai": 256.49,
-      "teks": "Bulan baru bisa ditutup setelah hari terakhirnya lewat.",
-      "narasiDari": "[friendly] Bulan baru bisa ditutup setelah hari terakhirnya lewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 254.56,
+      "selesai": 258.12,
+      "teks": "Selesai. Anda tidak perlu menekan tombol apa-apa lagi.",
+      "narasiDari": "[friendly] Selesai. Anda tidak perlu menekan tombol apa-apa lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/060.mp3"
     },
     {
-      "mulai": 256.87,
-      "selesai": 259.72,
-      "teks": "Tanggal 1 nanti, bukunya ditutup sendiri.",
-      "narasiDari": "[friendly] Tanggal satu nanti, bukunya ditutup sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 258.5,
+      "selesai": 262.86,
+      "teks": "Tombol Tutup Buku Desember 2026 memang belum ada di sini.",
+      "narasiDari": "[friendly] Tombol Tutup Buku Desember dua ribu dua puluh enam memang belum ada di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/061.mp3"
     },
     {
-      "mulai": 260.27,
-      "selesai": 263.99,
-      "teks": "Sekarang keadaan kedua. Sudah tanggal 4 Januari.",
-      "narasiDari": "[cheerfully] Sekarang keadaan kedua. Sudah tanggal empat Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 263.24,
+      "selesai": 266.49,
+      "teks": "Bulan baru bisa ditutup setelah hari terakhirnya lewat.",
+      "narasiDari": "[friendly] Bulan baru bisa ditutup setelah hari terakhirnya lewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/062.mp3"
     },
     {
-      "mulai": 264.37,
-      "selesai": 267.32,
-      "teks": "Buka Laba Rugi, lalu pilih Bulan Lalu.",
-      "narasiDari": "[friendly] Buka Laba Rugi, lalu pilih Bulan Lalu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 266.87,
+      "selesai": 269.72,
+      "teks": "Tanggal 1 nanti, bukunya ditutup sendiri.",
+      "narasiDari": "[friendly] Tanggal satu nanti, bukunya ditutup sendiri. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/063.mp3"
     },
     {
-      "mulai": 267.7,
-      "selesai": 271.08,
-      "teks": "Di rincian Desember sudah tertulis Buku ditutup.",
-      "narasiDari": "[friendly] Di rincian Desember sudah tertulis Buku ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 270.27,
+      "selesai": 273.99,
+      "teks": "Sekarang keadaan kedua. Sudah tanggal 4 Januari.",
+      "narasiDari": "[cheerfully] Sekarang keadaan kedua. Sudah tanggal empat Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/064.mp3"
     },
     {
-      "mulai": 271.46,
-      "selesai": 275.3,
-      "teks": "Laba Bersihnya terkunci di Rp5.050.000.",
-      "narasiDari": "[friendly] Laba Bersihnya terkunci di lima juta lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 274.37,
+      "selesai": 277.32,
+      "teks": "Buka Laba Rugi, lalu pilih Bulan Lalu.",
+      "narasiDari": "[friendly] Buka Laba Rugi, lalu pilih Bulan Lalu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/065.mp3"
     },
     {
-      "mulai": 275.68,
-      "selesai": 278.85,
-      "teks": "Tapi masih ada tiga biaya Desember yang ketinggalan.",
-      "narasiDari": "[friendly] Tapi masih ada tiga biaya Desember yang ketinggalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 277.7,
+      "selesai": 281.08,
+      "teks": "Di rincian Desember sudah tertulis Buku ditutup.",
+      "narasiDari": "[friendly] Di rincian Desember sudah tertulis Buku ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/066.mp3"
     },
     {
-      "mulai": 279.23,
-      "selesai": 285.22,
-      "teks": "Plastik packing Rp50.000 dan lembur karyawan Rp250.000, belum dicatat.",
-      "narasiDari": "[friendly] Plastik packing lima puluh ribu rupiah dan lembur karyawan dua ratus lima puluh ribu rupiah, belum dicatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 281.46,
+      "selesai": 285.3,
+      "teks": "Laba Bersihnya terkunci di Rp5.050.000.",
+      "narasiDari": "[friendly] Laba Bersihnya terkunci di lima juta lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/067.mp3"
     },
     {
-      "mulai": 285.6,
-      "selesai": 290.84,
-      "teks": "Lalu iklan Desember Rp300.000, terlanjur dicatat di tanggal 2 Januari.",
-      "narasiDari": "[friendly] Lalu iklan Desember tiga ratus ribu rupiah, terlanjur dicatat di tanggal dua Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 285.68,
+      "selesai": 288.85,
+      "teks": "Tapi masih ada tiga biaya Desember yang ketinggalan.",
+      "narasiDari": "[friendly] Tapi masih ada tiga biaya Desember yang ketinggalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/068.mp3"
     },
     {
-      "mulai": 291.22,
-      "selesai": 296.02,
-      "teks": "Ada dua cara. Dibiarkan jadi koreksi, atau bukunya dibuka kembali.",
-      "narasiDari": "[friendly] Ada dua cara. Dibiarkan jadi koreksi, atau bukunya dibuka kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 289.23,
+      "selesai": 295.22,
+      "teks": "Plastik packing Rp50.000 dan lembur karyawan Rp250.000, belum dicatat.",
+      "narasiDari": "[friendly] Plastik packing lima puluh ribu rupiah dan lembur karyawan dua ratus lima puluh ribu rupiah, belum dicatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/069.mp3"
     },
     {
-      "mulai": 296.57,
-      "selesai": 300.87,
-      "teks": "Cara pertama cocok untuk biaya kecil, seperti plastik packing.",
-      "narasiDari": "[cheerfully] Cara pertama cocok untuk biaya kecil, seperti plastik packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 295.6,
+      "selesai": 300.84,
+      "teks": "Lalu iklan Desember Rp300.000, terlanjur dicatat di tanggal 2 Januari.",
+      "narasiDari": "[friendly] Lalu iklan Desember tiga ratus ribu rupiah, terlanjur dicatat di tanggal dua Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/070.mp3"
     },
     {
-      "mulai": 301.25,
-      "selesai": 305.23,
-      "teks": "Klik Catat Biaya, lalu pilih tanggal 31 Desember.",
-      "narasiDari": "[friendly] Klik Catat Biaya, lalu pilih tanggal tiga puluh satu Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 301.22,
+      "selesai": 306.02,
+      "teks": "Ada dua cara. Dibiarkan jadi koreksi, atau bukunya dibuka kembali.",
+      "narasiDari": "[friendly] Ada dua cara. Dibiarkan jadi koreksi, atau bukunya dibuka kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/071.mp3"
     },
     {
-      "mulai": 305.61,
-      "selesai": 310.12,
-      "teks": "Muncul catatan kuning, Desember 2026 sudah tutup buku.",
-      "narasiDari": "[friendly] Muncul catatan kuning, Desember dua ribu dua puluh enam sudah tutup buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 306.57,
+      "selesai": 310.87,
+      "teks": "Cara pertama cocok untuk biaya kecil, seperti plastik packing.",
+      "narasiDari": "[cheerfully] Cara pertama cocok untuk biaya kecil, seperti plastik packing. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/072.mp3"
     },
     {
-      "mulai": 310.5,
-      "selesai": 314.84,
-      "teks": "Artinya biaya ini masuk Laba Rugi Januari sebagai koreksi.",
-      "narasiDari": "[friendly] Artinya, biaya ini masuk Laba Rugi Januari, sebagai koreksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 311.25,
+      "selesai": 315.23,
+      "teks": "Klik Catat Biaya, lalu pilih tanggal 31 Desember.",
+      "narasiDari": "[friendly] Klik Catat Biaya, lalu pilih tanggal tiga puluh satu Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/073.mp3"
     },
     {
-      "mulai": 315.22,
-      "selesai": 319.76,
-      "teks": "Tidak apa-apa. Isi Rp50.000, lalu klik Simpan Biaya.",
-      "narasiDari": "[friendly] Tidak apa-apa. Isi lima puluh ribu rupiah, lalu klik Simpan Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 315.61,
+      "selesai": 320.12,
+      "teks": "Muncul catatan kuning, Desember 2026 sudah tutup buku.",
+      "narasiDari": "[friendly] Muncul catatan kuning, Desember dua ribu dua puluh enam sudah tutup buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/074.mp3"
     },
     {
-      "mulai": 320.14,
-      "selesai": 325.7,
-      "teks": "Di Daftar Biaya Desember, labelnya jadi Koreksi → Jan 2027.",
-      "narasiDari": "[friendly] Di Daftar Biaya Desember, labelnya jadi Koreksi, Januari dua ribu dua puluh tujuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 320.5,
+      "selesai": 324.84,
+      "teks": "Artinya biaya ini masuk Laba Rugi Januari sebagai koreksi.",
+      "narasiDari": "[friendly] Artinya, biaya ini masuk Laba Rugi Januari, sebagai koreksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/075.mp3"
     },
     {
-      "mulai": 326.08,
-      "selesai": 329.84,
-      "teks": "Label ini menandakan biayanya dihitung di laba Januari.",
-      "narasiDari": "[friendly] Label ini menandakan biayanya dihitung di laba Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 325.22,
+      "selesai": 329.76,
+      "teks": "Tidak apa-apa. Isi Rp50.000, lalu klik Simpan Biaya.",
+      "narasiDari": "[friendly] Tidak apa-apa. Isi lima puluh ribu rupiah, lalu klik Simpan Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/076.mp3"
     },
     {
-      "mulai": 330.39,
-      "selesai": 334.02,
-      "teks": "Sekarang buka Laba Rugi, lalu pilih Bulan Ini.",
-      "narasiDari": "[cheerfully] Sekarang buka Laba Rugi, lalu pilih Bulan Ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 330.14,
+      "selesai": 335.7,
+      "teks": "Di Daftar Biaya Desember, labelnya jadi Koreksi → Jan 2027.",
+      "narasiDari": "[friendly] Di Daftar Biaya Desember, labelnya jadi Koreksi, Januari dua ribu dua puluh tujuh. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/077.mp3"
     },
     {
-      "mulai": 334.4,
-      "selesai": 336.76,
-      "teks": "Turun ke Koreksi Bulan yang Sudah Ditutup.",
-      "narasiDari": "[friendly] Turun ke Koreksi Bulan yang Sudah Ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 336.08,
+      "selesai": 339.84,
+      "teks": "Label ini menandakan biayanya dihitung di laba Januari.",
+      "narasiDari": "[friendly] Label ini menandakan biayanya dihitung di laba Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/078.mp3"
     },
     {
-      "mulai": 337.14,
-      "selesai": 340.98,
-      "teks": "Ada biaya Rp50.000 tadi, asalnya dari Desember.",
-      "narasiDari": "[friendly] Ada biaya lima puluh ribu rupiah tadi, asalnya dari Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 340.39,
+      "selesai": 344.02,
+      "teks": "Sekarang buka Laba Rugi, lalu pilih Bulan Ini.",
+      "narasiDari": "[cheerfully] Sekarang buka Laba Rugi, lalu pilih Bulan Ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/079.mp3"
     },
     {
-      "mulai": 341.36,
-      "selesai": 344.63,
-      "teks": "Pengaruh ke laba bersih, minus Rp50.000.",
-      "narasiDari": "[friendly] Pengaruh ke laba bersih, minus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 344.4,
+      "selesai": 346.76,
+      "teks": "Turun ke Koreksi Bulan yang Sudah Ditutup.",
+      "narasiDari": "[friendly] Turun ke Koreksi Bulan yang Sudah Ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/080.mp3"
     },
     {
-      "mulai": 345.01,
-      "selesai": 348.98,
-      "teks": "Angka ini sudah termasuk di laba Januari. Jangan dicatat lagi.",
-      "narasiDari": "[friendly] Angka ini sudah termasuk di laba Januari. Jangan dicatat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 347.14,
+      "selesai": 350.98,
+      "teks": "Ada biaya Rp50.000 tadi, asalnya dari Desember.",
+      "narasiDari": "[friendly] Ada biaya lima puluh ribu rupiah tadi, asalnya dari Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/081.mp3"
     },
     {
-      "mulai": 349.36,
-      "selesai": 353.95,
-      "teks": "Pilih Bulan Lalu. Laba Desember tetap Rp5.050.000.",
-      "narasiDari": "[friendly] Pilih Bulan Lalu. Laba Desember tetap lima juta lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 351.36,
+      "selesai": 354.63,
+      "teks": "Pengaruh ke laba bersih, minus Rp50.000.",
+      "narasiDari": "[friendly] Pengaruh ke laba bersih, minus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/082.mp3"
     },
     {
-      "mulai": 354.5,
-      "selesai": 358.65,
-      "teks": "Cara kedua, kalau biayanya besar dan harus masuk Desember.",
-      "narasiDari": "[cheerfully] Cara kedua, kalau biayanya besar dan harus masuk Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 355.01,
+      "selesai": 358.98,
+      "teks": "Angka ini sudah termasuk di laba Januari. Jangan dicatat lagi.",
+      "narasiDari": "[friendly] Angka ini sudah termasuk di laba Januari. Jangan dicatat lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/083.mp3"
     },
     {
-      "mulai": 359.03,
-      "selesai": 363.93,
-      "teks": "Di contoh ini, iklan dan lembur jumlahnya Rp550.000.",
-      "narasiDari": "[friendly] Di contoh ini, iklan dan lembur jumlahnya lima ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 359.36,
+      "selesai": 363.95,
+      "teks": "Pilih Bulan Lalu. Laba Desember tetap Rp5.050.000.",
+      "narasiDari": "[friendly] Pilih Bulan Lalu. Laba Desember tetap lima juta lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/084.mp3"
     },
     {
-      "mulai": 364.31,
-      "selesai": 369.02,
-      "teks": "Di bagian Tutup Buku, klik Buka Kembali Des 2026.",
-      "narasiDari": "[friendly] Di bagian Tutup Buku, klik Buka Kembali Desember dua ribu dua puluh enam. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 364.5,
+      "selesai": 368.65,
+      "teks": "Cara kedua, kalau biayanya besar dan harus masuk Desember.",
+      "narasiDari": "[cheerfully] Cara kedua, kalau biayanya besar dan harus masuk Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/085.mp3"
     },
     {
-      "mulai": 369.4,
-      "selesai": 373.24,
-      "teks": "Baca dulu keterangannya. Angka Desember akan dihitung ulang.",
-      "narasiDari": "[friendly] Baca dulu keterangannya. Angka Desember akan dihitung ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 369.03,
+      "selesai": 373.93,
+      "teks": "Di contoh ini, iklan dan lembur jumlahnya Rp550.000.",
+      "narasiDari": "[friendly] Di contoh ini, iklan dan lembur jumlahnya lima ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/086.mp3"
     },
     {
-      "mulai": 373.62,
-      "selesai": 377.13,
-      "teks": "Setelah dibuka, Desember tidak ditutup otomatis lagi.",
-      "narasiDari": "[friendly] Setelah dibuka, Desember tidak ditutup otomatis lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 374.31,
+      "selesai": 379.02,
+      "teks": "Di bagian Tutup Buku, klik Buka Kembali Desember 2026.",
+      "narasiDari": "[friendly] Di bagian Tutup Buku, klik Buka Kembali Desember dua ribu dua puluh enam. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/087.mp3"
     },
     {
-      "mulai": 377.51,
-      "selesai": 380.09,
-      "teks": "Jadi nanti Anda sendiri yang menutupnya.",
-      "narasiDari": "[friendly] Jadi nanti Anda sendiri yang menutupnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 379.4,
+      "selesai": 383.24,
+      "teks": "Baca dulu keterangannya. Angka Desember akan dihitung ulang.",
+      "narasiDari": "[friendly] Baca dulu keterangannya. Angka Desember akan dihitung ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/088.mp3"
     },
     {
-      "mulai": 380.47,
-      "selesai": 384.79,
-      "teks": "Isi alasannya, misalnya biaya iklan dan lembur belum masuk.",
-      "narasiDari": "[friendly] Isi alasannya, misalnya biaya iklan dan lembur belum masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 383.62,
+      "selesai": 387.13,
+      "teks": "Setelah dibuka, Desember tidak ditutup otomatis lagi.",
+      "narasiDari": "[friendly] Setelah dibuka, Desember tidak ditutup otomatis lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/089.mp3"
     },
     {
-      "mulai": 385.17,
-      "selesai": 388.66,
-      "teks": "Alasan ini wajib, dan tersimpan di Log Aktivitas.",
-      "narasiDari": "[friendly] Alasan ini wajib, dan tersimpan di Log Aktivitas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 387.51,
+      "selesai": 390.09,
+      "teks": "Jadi nanti Anda sendiri yang menutupnya.",
+      "narasiDari": "[friendly] Jadi nanti Anda sendiri yang menutupnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/090.mp3"
     },
     {
-      "mulai": 389.04,
-      "selesai": 390.59,
-      "teks": "Klik Buka Kembali.",
-      "narasiDari": "[friendly] Klik Buka Kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 390.47,
+      "selesai": 394.79,
+      "teks": "Isi alasannya, misalnya biaya iklan dan lembur belum masuk.",
+      "narasiDari": "[friendly] Isi alasannya, misalnya biaya iklan dan lembur belum masuk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/091.mp3"
     },
     {
-      "mulai": 390.97,
-      "selesai": 395.83,
-      "teks": "Desember sudah terbuka. Lihat Laba Bersihnya, jadi Rp5.000.000.",
-      "narasiDari": "[cheerfully] Desember sudah terbuka. Lihat Laba Bersihnya, jadi lima juta rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 395.17,
+      "selesai": 398.66,
+      "teks": "Alasan ini wajib, dan tersimpan di Log Aktivitas.",
+      "narasiDari": "[friendly] Alasan ini wajib, dan tersimpan di Log Aktivitas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/092.mp3"
     },
     {
-      "mulai": 396.21,
-      "selesai": 400.4,
-      "teks": "Plastik packing Rp50.000 tadi otomatis kembali ke Desember.",
-      "narasiDari": "[friendly] Plastik packing lima puluh ribu rupiah tadi otomatis kembali ke Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 399.04,
+      "selesai": 400.59,
+      "teks": "Klik Buka Kembali.",
+      "narasiDari": "[friendly] Klik Buka Kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/093.mp3"
     },
     {
-      "mulai": 400.78,
-      "selesai": 404.81,
-      "teks": "Koreksinya di Januari juga hilang, jadi tidak terhitung dua kali.",
-      "narasiDari": "[friendly] Koreksinya di Januari juga hilang, jadi tidak terhitung dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 400.97,
+      "selesai": 405.83,
+      "teks": "Desember sudah terbuka. Lihat Laba Bersihnya, jadi Rp5.000.000.",
+      "narasiDari": "[cheerfully] Desember sudah terbuka. Lihat Laba Bersihnya, jadi lima juta rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/094.mp3"
     },
     {
-      "mulai": 405.36,
-      "selesai": 408.57,
-      "teks": "Sekarang iklan yang terlanjur dicatat di Januari.",
-      "narasiDari": "[cheerfully] Sekarang iklan yang terlanjur dicatat di Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 406.21,
+      "selesai": 410.4,
+      "teks": "Plastik packing Rp50.000 tadi otomatis kembali ke Desember.",
+      "narasiDari": "[friendly] Plastik packing lima puluh ribu rupiah tadi otomatis kembali ke Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/095.mp3"
     },
     {
-      "mulai": 408.95,
-      "selesai": 411.97,
-      "teks": "Jangan dicatat ulang, nanti jadi dobel.",
-      "narasiDari": "[friendly] Jangan dicatat ulang, nanti jadi dobbel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 410.78,
+      "selesai": 414.81,
+      "teks": "Koreksinya di Januari juga hilang, jadi tidak terhitung dua kali.",
+      "narasiDari": "[friendly] Koreksinya di Januari juga hilang, jadi tidak terhitung dua kali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/096.mp3"
     },
     {
-      "mulai": 412.35,
-      "selesai": 415.87,
-      "teks": "Buka Daftar Biaya bulan ini, lalu klik gambar pensil.",
-      "narasiDari": "[friendly] Buka Daftar Biaya bulan ini, lalu klik gambar pensil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 415.36,
+      "selesai": 418.57,
+      "teks": "Sekarang iklan yang terlanjur dicatat di Januari.",
+      "narasiDari": "[cheerfully] Sekarang iklan yang terlanjur dicatat di Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/097.mp3"
     },
     {
-      "mulai": 416.25,
-      "selesai": 420.72,
-      "teks": "Ganti tanggalnya jadi 31 Desember, lalu klik Simpan Perubahan.",
-      "narasiDari": "[friendly] Ganti tanggalnya jadi tiga puluh satu Desember, lalu klik Simpan Perubahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 418.95,
+      "selesai": 421.97,
+      "teks": "Jangan dicatat ulang, nanti jadi dobel.",
+      "narasiDari": "[friendly] Jangan dicatat ulang, nanti jadi dobbel. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/098.mp3"
     },
     {
-      "mulai": 421.1,
-      "selesai": 424.89,
-      "teks": "Biayanya pindah ke Desember. Saldo bank tidak dipotong lagi.",
-      "narasiDari": "[friendly] Biayanya pindah ke Desember. Saldo bank tidak dipotong lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 422.35,
+      "selesai": 425.87,
+      "teks": "Buka Daftar Biaya bulan ini, lalu klik gambar pensil.",
+      "narasiDari": "[friendly] Buka Daftar Biaya bulan ini, lalu klik gambar pensil. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/099.mp3"
     },
     {
-      "mulai": 425.44,
-      "selesai": 429.33,
-      "teks": "Berikutnya lembur karyawan, yang belum dicatat sama sekali.",
-      "narasiDari": "[cheerfully] Berikutnya lembur karyawan, yang belum dicatat sama sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 426.25,
+      "selesai": 430.72,
+      "teks": "Ganti tanggalnya jadi 31 Desember, lalu klik Simpan Perubahan.",
+      "narasiDari": "[friendly] Ganti tanggalnya jadi tiga puluh satu Desember, lalu klik Simpan Perubahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/100.mp3"
     },
     {
-      "mulai": 429.71,
-      "selesai": 433.73,
-      "teks": "Lemburnya bulan Desember, tapi uangnya baru dibayar hari ini.",
-      "narasiDari": "[friendly] Lemburnya bulan Desember, tapi uangnya baru dibayar hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 431.1,
+      "selesai": 434.89,
+      "teks": "Biayanya pindah ke Desember. Saldo bank tidak dipotong lagi.",
+      "narasiDari": "[friendly] Biayanya pindah ke Desember. Saldo bank tidak dipotong lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/101.mp3"
     },
     {
-      "mulai": 434.11,
-      "selesai": 439.62,
-      "teks": "Patokannya, biaya itu untuk bulan apa. Jadi tanggalnya 31 Desember.",
-      "narasiDari": "[friendly] Patokannya, biaya itu untuk bulan apa. Jadi tanggalnya tiga puluh satu Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 435.44,
+      "selesai": 439.33,
+      "teks": "Berikutnya lembur karyawan, yang belum dicatat sama sekali.",
+      "narasiDari": "[cheerfully] Berikutnya lembur karyawan, yang belum dicatat sama sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/102.mp3"
     },
     {
-      "mulai": 440.0,
-      "selesai": 444.29,
-      "teks": "Pilih Gaji Karyawan, lalu isi Rp250.000.",
-      "narasiDari": "[friendly] Pilih Gaji Karyawan, lalu isi dua ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 439.71,
+      "selesai": 443.73,
+      "teks": "Lemburnya bulan Desember, tapi uangnya baru dibayar hari ini.",
+      "narasiDari": "[friendly] Lemburnya bulan Desember, tapi uangnya baru dibayar hari ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/103.mp3"
     },
     {
-      "mulai": 444.67,
-      "selesai": 448.74,
-      "teks": "Di Catatan, tulis lembur Desember, dibayar 4 Januari.",
-      "narasiDari": "[friendly] Di Catatan, tulis lembur Desember, dibayar empat Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 444.11,
+      "selesai": 449.62,
+      "teks": "Patokannya, biaya itu untuk bulan apa. Jadi tanggalnya 31 Desember.",
+      "narasiDari": "[friendly] Patokannya, biaya itu untuk bulan apa. Jadi tanggalnya tiga puluh satu Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/104.mp3"
     },
     {
-      "mulai": 449.12,
-      "selesai": 453.04,
-      "teks": "Pilih Sumber Dana BCA, lalu klik Simpan Biaya.",
-      "narasiDari": "[friendly] Pilih Sumber Dana BCA, lalu klik Simpan Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 450.0,
+      "selesai": 454.29,
+      "teks": "Pilih Gaji Karyawan, lalu isi Rp250.000.",
+      "narasiDari": "[friendly] Pilih Gaji Karyawan, lalu isi dua ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/105.mp3"
     },
     {
-      "mulai": 453.42,
-      "selesai": 457.71,
-      "teks": "Saldo BCA di catatan berkurang hari ini, sesuai hari dicatatnya.",
-      "narasiDari": "[friendly] Saldo BCA di catatan berkurang hari ini, sesuai hari dicatatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 454.67,
+      "selesai": 458.74,
+      "teks": "Di Catatan, tulis lembur Desember, dibayar 4 Januari.",
+      "narasiDari": "[friendly] Di Catatan, tulis lembur Desember, dibayar empat Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/106.mp3"
     },
     {
-      "mulai": 458.09,
-      "selesai": 461.78,
-      "teks": "Catatan kuningnya tidak muncul, karena Desember sedang terbuka.",
-      "narasiDari": "[friendly] Catatan kuningnya tidak muncul, karena Desember sedang terbuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 459.12,
+      "selesai": 463.04,
+      "teks": "Pilih Sumber Dana BCA, lalu klik Simpan Biaya.",
+      "narasiDari": "[friendly] Pilih Sumber Dana BCA, lalu klik Simpan Biaya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/107.mp3"
     },
     {
-      "mulai": 462.33,
-      "selesai": 465.97,
-      "teks": "Kalau semua sudah masuk, buka lagi Laba Rugi Desember.",
-      "narasiDari": "[cheerfully] Kalau semua sudah masuk, buka lagi Laba Rugi Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 463.42,
+      "selesai": 467.71,
+      "teks": "Saldo BCA di catatan berkurang hari ini, sesuai hari dicatatnya.",
+      "narasiDari": "[friendly] Saldo BCA di catatan berkurang hari ini, sesuai hari dicatatnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/108.mp3"
     },
     {
-      "mulai": 466.35,
-      "selesai": 474.06,
-      "teks": "Biaya Operasional jadi Rp5.950.000, Laba Bersih Rp4.450.000.",
-      "narasiDari": "[friendly] Biaya Operasional jadi lima juta sembilan ratus lima puluh ribu rupiah, Laba Bersih empat juta empat ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 468.09,
+      "selesai": 471.78,
+      "teks": "Catatan kuningnya tidak muncul, karena Desember sedang terbuka.",
+      "narasiDari": "[friendly] Catatan kuningnya tidak muncul, karena Desember sedang terbuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/109.mp3"
     },
     {
-      "mulai": 474.44,
-      "selesai": 478.17,
-      "teks": "Sudah benar? Klik Tutup Buku Des 2026.",
-      "narasiDari": "[friendly] Sudah benar? Klik Tutup Buku Desember dua ribu dua puluh enam. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 472.33,
+      "selesai": 475.97,
+      "teks": "Kalau semua sudah masuk, buka lagi Laba Rugi Desember.",
+      "narasiDari": "[cheerfully] Kalau semua sudah masuk, buka lagi Laba Rugi Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/110.mp3"
     },
     {
-      "mulai": 478.55,
-      "selesai": 481.58,
-      "teks": "Di sini ada ringkasan angka yang akan dikunci.",
-      "narasiDari": "[friendly] Di sini ada ringkasan angka yang akan dikunci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 476.35,
+      "selesai": 484.06,
+      "teks": "Biaya Operasional jadi Rp5.950.000, Laba Bersih Rp4.450.000.",
+      "narasiDari": "[friendly] Biaya Operasional jadi lima juta sembilan ratus lima puluh ribu rupiah, Laba Bersih empat juta empat ratus lima puluh ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/111.mp3"
     },
     {
-      "mulai": 481.96,
-      "selesai": 485.59,
-      "teks": "Baca tanda kuningnya. Modal yang masih kosong disebut di sini.",
-      "narasiDari": "[friendly] Baca tanda kuningnya. Modal yang masih kosong disebut di sini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 484.44,
+      "selesai": 488.17,
+      "teks": "Sudah benar? Klik Tutup Buku Desember 2026.",
+      "narasiDari": "[friendly] Sudah benar? Klik Tutup Buku Desember dua ribu dua puluh enam. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/112.mp3"
     },
     {
-      "mulai": 485.97,
-      "selesai": 489.65,
-      "teks": "Isi Catatan, misalnya iklan dan lembur sudah lengkap.",
-      "narasiDari": "[friendly] Isi Catatan, misalnya iklan dan lembur sudah lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 488.55,
+      "selesai": 491.58,
+      "teks": "Di sini ada ringkasan angka yang akan dikunci.",
+      "narasiDari": "[friendly] Di sini ada ringkasan angka yang akan dikunci. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/113.mp3"
     },
     {
-      "mulai": 490.03,
-      "selesai": 493.32,
-      "teks": "Centang Saya mengerti, lalu klik Tutup Buku.",
-      "narasiDari": "[friendly] Centang Saya mengerti, lalu klik Tutup Buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/114.mp3"
+      "mulai": 491.96,
+      "selesai": 495.6,
+      "teks": "Kalau muncul kotak Periksa dulu, bereskan dulu isinya.",
+      "narasi": "suara/tutorial/A40-tutup-buku/114.mp3",
+      "narasiDari": "[friendly] Kalau muncul kotak Periksa dulu, bereskan dulu isinya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 493.7,
-      "selesai": 497.28,
+      "mulai": 495.98,
+      "selesai": 500.37,
+      "teks": "Klik Tambah catatan, lalu tulis iklan dan lembur sudah lengkap.",
+      "narasi": "suara/tutorial/A40-tutup-buku/115.mp3",
+      "narasiDari": "[friendly] Klik Tambah Catatan, lalu tulis, iklan dan lembur sudah lengkap. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 500.75,
+      "selesai": 503.45,
+      "teks": "Kalau angkanya sudah pas, klik Tutup Buku.",
+      "narasi": "suara/tutorial/A40-tutup-buku/116.mp3",
+      "narasiDari": "[friendly] Kalau angkanya sudah pas, klik Tutup Buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 503.83,
+      "selesai": 507.41,
       "teks": "Desember terkunci lagi, sekarang dengan angka yang benar.",
       "narasiDari": "[friendly] Desember terkunci lagi, sekarang dengan angka yang benar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/115.mp3"
-    },
-    {
-      "mulai": 497.66,
-      "selesai": 500.98,
-      "teks": "Di Daftar Biaya, label koreksinya juga sudah hilang.",
-      "narasiDari": "[friendly] Di Daftar Biaya, label koreksinya juga sudah hilang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/116.mp3"
-    },
-    {
-      "mulai": 501.53,
-      "selesai": 504.85,
-      "teks": "Langkah terakhir tadi penting, jangan sampai terlewat.",
-      "narasiDari": "[cheerfully] Langkah terakhir tadi penting, jangan sampai terlewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/117.mp3"
     },
     {
-      "mulai": 505.23,
-      "selesai": 508.48,
-      "teks": "Selama Desember terbuka, angkanya masih bisa berubah.",
-      "narasiDari": "[friendly] Selama Desember terbuka, angkanya masih bisa berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 507.79,
+      "selesai": 511.11,
+      "teks": "Di Daftar Biaya, label koreksinya juga sudah hilang.",
+      "narasiDari": "[friendly] Di Daftar Biaya, label koreksinya juga sudah hilang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/118.mp3"
     },
     {
-      "mulai": 508.86,
-      "selesai": 512.57,
-      "teks": "Tanggal 1 Februari, buku Januari juga tidak ikut ditutup.",
-      "narasiDari": "[friendly] Tanggal satu Februari, buku Januari juga tidak ikut ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 511.66,
+      "selesai": 514.98,
+      "teks": "Langkah terakhir tadi penting, jangan sampai terlewat.",
+      "narasiDari": "[cheerfully] Langkah terakhir tadi penting, jangan sampai terlewat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/119.mp3"
     },
     {
-      "mulai": 512.95,
-      "selesai": 516.89,
-      "teks": "Di sini juga muncul peringatan, Penutupan otomatis tertahan.",
-      "narasiDari": "[friendly] Di sini juga muncul peringatan, Penutupan otomatis tertahan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 515.36,
+      "selesai": 518.61,
+      "teks": "Selama Desember terbuka, angkanya masih bisa berubah.",
+      "narasiDari": "[friendly] Selama Desember terbuka, angkanya masih bisa berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/120.mp3"
     },
     {
-      "mulai": 517.27,
-      "selesai": 521.04,
-      "teks": "Tutup dulu Desember, nanti Januari bisa ditutup juga.",
-      "narasiDari": "[friendly] Tutup dulu Desember, nanti Januari bisa ditutup juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 518.99,
+      "selesai": 522.7,
+      "teks": "Tanggal 1 Februari, buku Januari juga tidak ikut ditutup.",
+      "narasiDari": "[friendly] Tanggal satu Februari, buku Januari juga tidak ikut ditutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/121.mp3"
     },
     {
-      "mulai": 521.59,
-      "selesai": 524.87,
-      "teks": "Bagaimana kalau ketahuannya baru di bulan Februari?",
-      "narasiDari": "[cheerfully] Bagaimana kalau ketahuannya baru di bulan Februari? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/122.mp3"
+      "mulai": 523.08,
+      "selesai": 528.77,
+      "teks": "Di Tutup buku otomatis tertulis, menunggu Desember 2026 ditutup dulu.",
+      "narasi": "suara/tutorial/A40-tutup-buku/122.mp3",
+      "narasiDari": "[friendly] Di \"Tutup Buku Otomatis\", tertulis: menunggu Desember dua ribu dua puluh enam ditutup dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 525.25,
-      "selesai": 527.86,
-      "teks": "Desember dan Januari sudah ditutup semua.",
-      "narasiDari": "[friendly] Desember dan Januari sudah ditutup semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 529.15,
+      "selesai": 532.92,
+      "teks": "Tutup dulu Desember, nanti Januari bisa ditutup juga.",
+      "narasiDari": "[friendly] Tutup dulu Desember, nanti Januari bisa ditutup juga. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/123.mp3"
     },
     {
-      "mulai": 528.24,
-      "selesai": 532.33,
-      "teks": "Yang bisa dibuka hanya bulan terakhir yang ditutup, yaitu Januari.",
-      "narasiDari": "[friendly] Yang bisa dibuka hanya bulan terakhir yang ditutup, yaitu Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 533.47,
+      "selesai": 536.75,
+      "teks": "Bagaimana kalau ketahuannya baru di bulan Februari?",
+      "narasiDari": "[cheerfully] Bagaimana kalau ketahuannya baru di bulan Februari? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/124.mp3"
     },
     {
-      "mulai": 532.71,
-      "selesai": 537.72,
-      "teks": "Jadi klik Buka Kembali Jan 2027 dulu, baru Desember.",
-      "narasiDari": "[friendly] Jadi klik Buka Kembali Januari dua ribu dua puluh tujuh dulu, baru Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 537.13,
+      "selesai": 539.74,
+      "teks": "Desember dan Januari sudah ditutup semua.",
+      "narasiDari": "[friendly] Desember dan Januari sudah ditutup semua. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/125.mp3"
     },
     {
-      "mulai": 538.1,
-      "selesai": 542.23,
-      "teks": "Betulkan biayanya, lalu tutup Desember dulu, baru Januari.",
-      "narasiDari": "[friendly] Betulkan biayanya, lalu tutup Desember dulu, baru Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 540.12,
+      "selesai": 544.21,
+      "teks": "Yang bisa dibuka hanya bulan terakhir yang ditutup, yaitu Januari.",
+      "narasiDari": "[friendly] Yang bisa dibuka hanya bulan terakhir yang ditutup, yaitu Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/126.mp3"
     },
     {
-      "mulai": 542.61,
-      "selesai": 546.63,
-      "teks": "Kalau selisihnya kecil, lebih praktis jadi koreksi di Februari.",
-      "narasiDari": "[friendly] Kalau selisihnya kecil, lebih praktis jadi koreksi di Februari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 544.59,
+      "selesai": 549.6,
+      "teks": "Jadi klik Buka Kembali Januari 2027 dulu, baru Desember.",
+      "narasiDari": "[friendly] Jadi klik Buka Kembali Januari dua ribu dua puluh tujuh dulu, baru Desember. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/127.mp3"
     },
     {
-      "mulai": 547.18,
-      "selesai": 550.26,
-      "teks": "Yang jadi koreksi bukan cuma biaya yang terlambat.",
-      "narasiDari": "[cheerfully] Yang jadi koreksi bukan cuma biaya yang terlambat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 549.98,
+      "selesai": 554.11,
+      "teks": "Betulkan biayanya, lalu tutup Desember dulu, baru Januari.",
+      "narasiDari": "[friendly] Betulkan biayanya, lalu tutup Desember dulu, baru Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/128.mp3"
     },
     {
-      "mulai": 550.64,
-      "selesai": 555.13,
-      "teks": "Refund, Batalkan Pelunasan, dan modal yang baru diisi juga sama.",
-      "narasiDari": "[friendly] Refund, Batalkan Pelunasan, dan modal yang baru diisi juga sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 554.49,
+      "selesai": 558.51,
+      "teks": "Kalau selisihnya kecil, lebih praktis jadi koreksi di Februari.",
+      "narasiDari": "[friendly] Kalau selisihnya kecil, lebih praktis jadi koreksi di Februari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/129.mp3"
     },
     {
-      "mulai": 555.51,
-      "selesai": 559.34,
-      "teks": "Untuk penjualan, klik Rincian koreksi penjualan per tagihan.",
-      "narasiDari": "[friendly] Untuk penjualan, klik Rincian koreksi penjualan per tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 559.06,
+      "selesai": 562.14,
+      "teks": "Yang jadi koreksi bukan cuma biaya yang terlambat.",
+      "narasiDari": "[cheerfully] Yang jadi koreksi bukan cuma biaya yang terlambat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/130.mp3"
     },
     {
-      "mulai": 559.72,
-      "selesai": 563.06,
-      "teks": "Di situ kelihatan tagihan mana yang angkanya berubah.",
-      "narasiDari": "[friendly] Di situ kelihatan tagihan mana yang angkanya berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 562.52,
+      "selesai": 567.01,
+      "teks": "Refund, Batalkan Pelunasan, dan modal yang baru diisi juga sama.",
+      "narasiDari": "[friendly] Refund, Batalkan Pelunasan, dan modal yang baru diisi juga sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/131.mp3"
     },
     {
-      "mulai": 563.44,
-      "selesai": 567.56,
-      "teks": "Jadi kalau laba Januari terasa aneh, cek koreksinya dulu.",
-      "narasiDari": "[friendly] Jadi kalau laba Januari terasa aneh, cek koreksinya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "mulai": 567.39,
+      "selesai": 571.22,
+      "teks": "Untuk penjualan, klik Rincian koreksi penjualan per tagihan.",
+      "narasiDari": "[friendly] Untuk penjualan, klik Rincian koreksi penjualan per tagihan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A40-tutup-buku/132.mp3"
     },
     {
-      "mulai": 568.11,
-      "selesai": 572.06,
+      "mulai": 571.6,
+      "selesai": 574.94,
+      "teks": "Di situ kelihatan tagihan mana yang angkanya berubah.",
+      "narasiDari": "[friendly] Di situ kelihatan tagihan mana yang angkanya berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A40-tutup-buku/133.mp3"
+    },
+    {
+      "mulai": 575.32,
+      "selesai": 579.44,
+      "teks": "Jadi kalau laba Januari terasa aneh, cek koreksinya dulu.",
+      "narasiDari": "[friendly] Jadi kalau laba Januari terasa aneh, cek koreksinya dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A40-tutup-buku/134.mp3"
+    },
+    {
+      "mulai": 579.99,
+      "selesai": 583.94,
       "teks": "Sekarang kita jawab beberapa pertanyaan soal tutup buku.",
-      "narasi": "suara/tutorial/A40-tutup-buku/133.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/135.mp3",
       "narasiDari": "[cheerfully] Sekarang kita jawab beberapa pertanyaan soal tutup buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 572.44,
-      "selesai": 575.86,
+      "mulai": 584.32,
+      "selesai": 587.74,
       "teks": "Setelah ditutup, pesanan Desember masih bisa diproses?",
-      "narasi": "suara/tutorial/A40-tutup-buku/134.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/136.mp3",
       "narasiDari": "[friendly] Setelah ditutup, pesanan Desember masih bisa diproses? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 576.24,
-      "selesai": 580.72,
+      "mulai": 588.12,
+      "selesai": 592.6,
       "teks": "Bisa. Tagihan, pengiriman, dan stok tetap jalan seperti biasa.",
-      "narasi": "suara/tutorial/A40-tutup-buku/135.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/137.mp3",
       "narasiDari": "[friendly] Bisa. Tagihan, pengiriman, dan stok tetap jalan seperti biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 581.1,
-      "selesai": 585.29,
+      "mulai": 592.98,
+      "selesai": 597.17,
       "teks": "Tagihan Desember baru dibayar Januari. Masuk laba bulan apa?",
-      "narasi": "suara/tutorial/A40-tutup-buku/136.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/138.mp3",
       "narasiDari": "[friendly] Tagihan Desember baru dibayar Januari. Masuk laba bulan apa? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 585.67,
-      "selesai": 589.26,
+      "mulai": 597.55,
+      "selesai": 601.14,
       "teks": "Masuk Januari, asalkan barangnya juga sudah tersedia.",
-      "narasi": "suara/tutorial/A40-tutup-buku/137.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/139.mp3",
       "narasiDari": "[friendly] Masuk Januari, asalkan barangnya juga sudah tersedia. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 589.64,
-      "selesai": 594.88,
+      "mulai": 601.52,
+      "selesai": 606.76,
       "teks": "Patokannya tanggal pembayaran itu Anda konfirmasi. Jadi ini bukan koreksi.",
-      "narasi": "suara/tutorial/A40-tutup-buku/138.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/140.mp3",
       "narasiDari": "[friendly] Patokannya tanggal pembayaran itu Anda konfirmasi. Jadi ini bukan koreksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 595.26,
-      "selesai": 599.21,
+      "mulai": 607.14,
+      "selesai": 611.09,
       "teks": "Kalau pesanan Shopee bulan Desember, dananya baru cair Januari?",
-      "narasi": "suara/tutorial/A40-tutup-buku/139.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/141.mp3",
       "narasiDari": "[friendly] Kalau pesanan Shopee bulan Desember, dananya baru cair Januari? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 599.59,
-      "selesai": 603.81,
+      "mulai": 611.47,
+      "selesai": 615.69,
       "teks": "Sama, masuk Januari. Patokannya tanggal dananya cair.",
-      "narasi": "suara/tutorial/A40-tutup-buku/140.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/142.mp3",
       "narasiDari": "[friendly] Sama, masuk Januari. Patokannya tanggal dananya cair. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 604.36,
-      "selesai": 609.3,
+      "mulai": 616.24,
+      "selesai": 621.18,
       "teks": "Biaya Desember salah catat, tapi bukunya sudah ditutup. Harus bagaimana?",
-      "narasi": "suara/tutorial/A40-tutup-buku/141.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/143.mp3",
       "narasiDari": "[cheerfully] Biaya Desember salah catat, tapi bukunya sudah ditutup. Harus bagaimana? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 609.68,
-      "selesai": 613.31,
+      "mulai": 621.56,
+      "selesai": 625.19,
       "teks": "Betulkan di Daftar Biaya, atau hapus kalau memang tidak ada.",
-      "narasi": "suara/tutorial/A40-tutup-buku/142.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/144.mp3",
       "narasiDari": "[friendly] Betulkan di Daftar Biaya, atau hapus kalau memang tidak ada. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 613.69,
-      "selesai": 617.83,
+      "mulai": 625.57,
+      "selesai": 629.71,
       "teks": "Laba Desember tidak berubah. Selisihnya jadi koreksi di Januari.",
-      "narasi": "suara/tutorial/A40-tutup-buku/143.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/145.mp3",
       "narasiDari": "[friendly] Laba Desember tidak berubah. Selisihnya jadi koreksi di Januari. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 618.21,
-      "selesai": 620.59,
+      "mulai": 630.09,
+      "selesai": 632.47,
       "teks": "Apakah tutup buku mengubah Saldo Bank?",
-      "narasi": "suara/tutorial/A40-tutup-buku/144.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/146.mp3",
       "narasiDari": "[friendly] Apakah tutup buku mengubah Saldo Bank? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 620.97,
-      "selesai": 625.59,
+      "mulai": 632.85,
+      "selesai": 637.47,
       "teks": "Tidak. Menutup atau membuka buku tidak menyentuh saldo sama sekali.",
-      "narasi": "suara/tutorial/A40-tutup-buku/145.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/147.mp3",
       "narasiDari": "[friendly] Tidak. Menutup atau membuka buku tidak menyentuh saldo sama sekali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 625.97,
-      "selesai": 630.19,
+      "mulai": 637.85,
+      "selesai": 642.07,
       "teks": "Saldo hanya berubah kalau ada uang masuk atau keluar yang dicatat.",
-      "narasi": "suara/tutorial/A40-tutup-buku/146.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/148.mp3",
       "narasiDari": "[friendly] Saldo hanya berubah kalau ada uang masuk atau keluar yang dicatat. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 630.57,
-      "selesai": 634.7,
+      "mulai": 642.45,
+      "selesai": 646.58,
       "teks": "PDF sudah dikirim ke rekan usaha, lalu bukunya dibuka lagi?",
-      "narasi": "suara/tutorial/A40-tutup-buku/147.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/149.mp3",
       "narasiDari": "[friendly] Pe de ef sudah dikirim ke rekan usaha, lalu bukunya dibuka lagi? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 635.08,
-      "selesai": 637.37,
+      "mulai": 646.96,
+      "selesai": 649.25,
       "teks": "PDF yang lama tidak ikut berubah.",
-      "narasi": "suara/tutorial/A40-tutup-buku/148.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/150.mp3",
       "narasiDari": "[friendly] Pe de ef yang lama tidak ikut berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 637.75,
-      "selesai": 642.35,
+      "mulai": 649.63,
+      "selesai": 654.23,
       "teks": "Setelah bukunya ditutup lagi, klik Export PDF dan kirim yang baru.",
-      "narasi": "suara/tutorial/A40-tutup-buku/149.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/151.mp3",
       "narasiDari": "[friendly] Setelah bukunya ditutup lagi, klik Ekspor pe de ef dan kirim yang baru. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 642.9,
-      "selesai": 646.0,
+      "mulai": 654.78,
+      "selesai": 657.88,
       "teks": "Kenapa Laporan Laba Rugi tidak ada di akun admin saya?",
-      "narasi": "suara/tutorial/A40-tutup-buku/150.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/152.mp3",
       "narasiDari": "[cheerfully] Kenapa Laporan Laba Rugi tidak ada di akun admin saya? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 646.38,
-      "selesai": 650.38,
+      "mulai": 658.26,
+      "selesai": 662.26,
       "teks": "Laporan itu khusus Super Admin, termasuk tombol Tutup Buku.",
-      "narasi": "suara/tutorial/A40-tutup-buku/151.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/153.mp3",
       "narasiDari": "[friendly] Laporan itu khusus Super Admin, termasuk tombol Tutup Buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 650.76,
-      "selesai": 653.35,
+      "mulai": 662.64,
+      "selesai": 665.23,
       "teks": "Tutup buku otomatisnya bisa dimatikan?",
-      "narasi": "suara/tutorial/A40-tutup-buku/152.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/154.mp3",
       "narasiDari": "[friendly] Tutup buku otomatisnya bisa dimatikan? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 653.73,
-      "selesai": 656.03,
-      "teks": "Belum ada tombol untuk mematikannya.",
-      "narasi": "suara/tutorial/A40-tutup-buku/153.mp3",
-      "narasiDari": "[friendly] Belum ada tombol untuk mematikannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "mulai": 656.41,
-      "selesai": 660.18,
-      "teks": "Kalau ada yang ketinggalan, pilih koreksi atau Buka Kembali.",
-      "narasi": "suara/tutorial/A40-tutup-buku/154.mp3",
-      "narasiDari": "[friendly] Kalau ada yang ketinggalan, pilih koreksi atau Buka Kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-    },
-    {
-      "mulai": 660.56,
-      "selesai": 662.88,
-      "teks": "Berapa kali bukunya boleh dibuka kembali?",
+      "mulai": 665.61,
+      "selesai": 670.03,
+      "teks": "Bisa. Geser saklar Tutup buku otomatis, lalu klik Matikan.",
       "narasi": "suara/tutorial/A40-tutup-buku/155.mp3",
+      "narasiDari": "[friendly] Bisa. Geser saklar Tutup buku otomatis, lalu klik Matikan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 670.41,
+      "selesai": 673.89,
+      "teks": "Setelah itu, Anda sendiri yang menutup bukunya tiap bulan.",
+      "narasi": "suara/tutorial/A40-tutup-buku/156.mp3",
+      "narasiDari": "[friendly] Setelah itu, Anda sendiri yang menutup bukunya tiap bulan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 674.27,
+      "selesai": 678.6,
+      "teks": "Selama belum ditutup, laba dan komisi bulan itu masih bisa berubah.",
+      "narasi": "suara/tutorial/A40-tutup-buku/157.mp3",
+      "narasiDari": "[friendly] Selama belum ditutup, laba dan komisi bulan itu masih bisa berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 678.98,
+      "selesai": 681.22,
+      "teks": "Kenapa masih ada bulan lama yang kuning?",
+      "narasi": "suara/tutorial/A40-tutup-buku/158.mp3",
+      "narasiDari": "[friendly] Kenapa masih ada bulan lama yang kuning? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 681.6,
+      "selesai": 685.69,
+      "teks": "Bulan itu belum pernah ditutup, jadi angkanya masih bisa berubah.",
+      "narasi": "suara/tutorial/A40-tutup-buku/159.mp3",
+      "narasiDari": "[friendly] Bulan itu belum pernah ditutup, jadi angkanya masih bisa berubah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 686.07,
+      "selesai": 690.03,
+      "teks": "Klik bulannya, cek angkanya, lalu klik Tutup Buku.",
+      "narasi": "suara/tutorial/A40-tutup-buku/160.mp3",
+      "narasiDari": "[friendly] Klik bulannya, cek angkanya, lalu klik Tutup Buku. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 690.41,
+      "selesai": 693.93,
+      "teks": "Kalau belum gilirannya, tertulis bulan mana yang ditutup dulu.",
+      "narasi": "suara/tutorial/A40-tutup-buku/161.mp3",
+      "narasiDari": "[friendly] Kalau belum gilirannya, tertulis bulan mana yang ditutup dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
+    },
+    {
+      "mulai": 694.31,
+      "selesai": 696.63,
+      "teks": "Berapa kali bukunya boleh dibuka kembali?",
+      "narasi": "suara/tutorial/A40-tutup-buku/162.mp3",
       "narasiDari": "[friendly] Berapa kali bukunya boleh dibuka kembali? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 663.26,
-      "selesai": 668.02,
+      "mulai": 697.01,
+      "selesai": 701.77,
       "teks": "Tidak dibatasi. Tapi tiap kali dibuka, alasannya wajib diisi.",
-      "narasi": "suara/tutorial/A40-tutup-buku/156.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/163.mp3",
       "narasiDari": "[friendly] Tidak dibatasi. Tapi tiap kali dibuka, alasannya wajib diisi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 668.4,
-      "selesai": 672.03,
+      "mulai": 702.15,
+      "selesai": 705.78,
       "teks": "Namanya juga tercatat, jadi ketahuan siapa yang membuka.",
-      "narasi": "suara/tutorial/A40-tutup-buku/157.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/164.mp3",
       "narasiDari": "[friendly] Namanya juga tercatat, jadi ketahuan siapa yang membuka. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 672.41,
-      "selesai": 675.13,
+      "mulai": 706.16,
+      "selesai": 708.88,
       "teks": "Komisi Admin bulan itu ikut dikunci juga?",
-      "narasi": "suara/tutorial/A40-tutup-buku/158.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/165.mp3",
       "narasiDari": "[friendly] Komisi Admin bulan itu ikut dikunci juga? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 675.51,
-      "selesai": 679.51,
+      "mulai": 709.26,
+      "selesai": 713.26,
       "teks": "Ikut. Perubahan sesudahnya masuk Koreksi Komisi Bulan Tertutup.",
-      "narasi": "suara/tutorial/A40-tutup-buku/159.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/166.mp3",
       "narasiDari": "[friendly] Ikut. Perubahan sesudahnya masuk Koreksi Komisi Bulan Tertutup. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 679.89,
-      "selesai": 683.5,
+      "mulai": 713.64,
+      "selesai": 717.25,
       "teks": "Kalau bukunya dibuka kembali, komisinya ikut dihitung ulang.",
-      "narasi": "suara/tutorial/A40-tutup-buku/160.mp3",
+      "narasi": "suara/tutorial/A40-tutup-buku/167.mp3",
       "narasiDari": "[friendly] Kalau bukunya dibuka kembali, komisinya ikut dihitung ulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
     },
     {
-      "mulai": 684.05,
-      "selesai": 689.15,
+      "mulai": 717.8,
+      "selesai": 722.9,
       "teks": "Kita rangkum. Tanggal 28 sampai 31, cek lima hal tadi.",
       "narasiDari": "[cheerfully] Kita rangkum. Tanggal dua puluh delapan sampai tiga puluh satu, cek lima hal tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/161.mp3"
+      "narasi": "suara/tutorial/A40-tutup-buku/168.mp3"
     },
     {
-      "mulai": 689.53,
-      "selesai": 695.47,
+      "mulai": 723.28,
+      "selesai": 729.22,
       "teks": "Pembayaran, biaya, Biaya Rutin, modal produk, lalu Shopee dan retur.",
       "narasiDari": "[friendly] Pembayaran, biaya, Biaya Rutin, modal produk, lalu Shopee dan retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/162.mp3"
+      "narasi": "suara/tutorial/A40-tutup-buku/169.mp3"
     },
     {
-      "mulai": 695.85,
-      "selesai": 699.56,
+      "mulai": 729.6,
+      "selesai": 733.31,
       "teks": "Ada biaya kecil yang ketinggalan? Catat saja, jadi koreksi.",
       "narasiDari": "[friendly] Ada biaya kecil yang ketinggalan? Catat saja, jadi koreksi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/163.mp3"
+      "narasi": "suara/tutorial/A40-tutup-buku/170.mp3"
     },
     {
-      "mulai": 699.94,
-      "selesai": 704.59,
+      "mulai": 733.69,
+      "selesai": 738.34,
       "teks": "Kalau besar, buka kembali bukunya, lengkapi, lalu tutup lagi.",
       "narasiDari": "[friendly] Kalau besar, buka kembali bukunya, lengkapi, lalu tutup lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/164.mp3"
+      "narasi": "suara/tutorial/A40-tutup-buku/171.mp3"
     },
     {
-      "mulai": 704.97,
-      "selesai": 708.88,
+      "mulai": 738.72,
+      "selesai": 742.63,
       "teks": "Jadi laba tiap bulan bisa dipercaya, bukan kira-kira.",
       "narasiDari": "[friendly] Jadi laba tiap bulan bisa dipercaya, bukan kira-kira. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/165.mp3"
+      "narasi": "suara/tutorial/A40-tutup-buku/172.mp3"
     },
     {
-      "mulai": 709.26,
-      "selesai": 710.81,
+      "mulai": 743.01,
+      "selesai": 744.56,
       "teks": "Selamat bekerja!",
       "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
-      "narasi": "suara/tutorial/A40-tutup-buku/166.mp3"
+      "narasi": "suara/tutorial/A40-tutup-buku/173.mp3"
     }
   ],
   "ringkasan": [

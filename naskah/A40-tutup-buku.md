@@ -38,7 +38,7 @@ Biaya kecil dibiarkan jadi koreksi, biaya besar dibuka kembali; biaya diberi tan
 ## Tidak dibahas
 Menutup bulan lama mundur sebelum buku pertama, dan Neraca akhir bulan.
 
-## Revisi sesudah aplikasi berubah (draf 2 Jan 2027, menunggu persetujuan)
+## Revisi sesudah aplikasi berubah (DISETUJUI pemilik 2 Jan 2027 14.06 WIB)
 Kartu Tutup Buku dirombak (Kelolify PR 2590, 2591; `db8032a`): deretan bulan berstatus, satu tombol per bulan, setelan "Tutup buku otomatis" (bawaan menyala, khusus Super Admin), lembar tutup buku tanpa centang, catatan lewat "Tambah catatan", kotak "Periksa dulu" hanya bila ada yang kurang. Sudah dilihat di layar (salinan aplikasi, 2 Jan). Nomor di bawah = nomor kalimat versi 166.
 
 | Kalimat | Jadi |
