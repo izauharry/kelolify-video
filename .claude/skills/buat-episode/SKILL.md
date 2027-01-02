@@ -464,6 +464,9 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   Peramban butuh `LANG=id_ID.UTF-8`, kalau tidak kolom tanggal tampil mm/dd/yyyy. (b) Kartu angka di laporan disorot satu kartu penuh, bukan judulnya saja.
   (c) Tabel yang bisa digeser menyamping: geser dulu sampai kolom yang disebut terlihat; `reel.cjs` memotong kotak baris di tepi wadahnya.
   (d) Kalimat yang dibuat ulang sesudah suara disetujui disebut menitnya saat mengirim pratinjau, supaya pemilik bisa mendengarnya.
+- **Pelajaran A40** (2 Jan 2027): (a) di halaman dengan tombol melayang (Catat Biaya), gulir dulu sampai baris yang disorot jauh dari tombolnya, supaya kotak tombol tidak
+  memotong tulisan di bawahnya. (b) Gambar di dalam layar (bukti transfer) ikut menampilkan nomor rekening: pakai gambar yang rekeningnya sudah bertitik, karena penyamaran halaman
+  tidak menjangkau isi gambar. (c) Kalau aplikasinya direvisi di tengah jalan, bandingkan kodenya dengan commit acuan naskah, ganti hanya kalimat yang berubah, minta ACC, baru rekam.
 - **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
   belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
   dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
