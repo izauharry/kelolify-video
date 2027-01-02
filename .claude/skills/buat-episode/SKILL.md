@@ -487,6 +487,8 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   `x` + `w` kotak di `reel.json` tidak boleh melebihi 390.
 - **Pelajaran A32** (26 Des 2026): kotak sorot di bagian bawah layar kamera membuat label QR di atasnya tertutup bar judul langkah. Beri `"fokusY"` di `<kode>-geser.json`
   supaya label dan pesannya terlihat bersamaan. Beberapa nama yang disebut cepat berurutan ("Vera, Desi, dan Rosa") disorot dari satu posisi gulir, bukan digulir untuk tiap nama.
+- **Pelajaran A41** (2 Jan 2027): layar kunci HP berisi notifikasi dibuat mockup tanpa merek (`kunci()` di `A41-langkah.cjs`), jamnya sama dengan bilah status (09.41), dan
+  bilah statusnya ikut navy lewat `bilahStatus` (`A41-rapi.sh`). Tombol lembar bawah diklik sesudah lembarnya berhenti bergerak (jeda ±0,6 dtk), kalau tidak kliknya meleset.
 - **Pelajaran A29** (25 Des 2026): daftar pilihan (Sumber Dana) atau pemilih foto yang dibuka dari lembar bawah dibaca `susun-reel.py` sebagai "lembar turun",
   sehingga layarnya berkedip gelap ±0,2 dtk. Beri `"gerak": "lebur"` di `<kode>-geser.json` untuk klik itu. `cek-hasil.py` tidak menandainya: lihat baris "lembar turun"
   di keluaran `susun-reel.py --cek`, tiap barisnya harus benar-benar menutup lembar.
