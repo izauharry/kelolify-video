@@ -71,7 +71,7 @@ module.exports = {
     R.D.kejadian = 4; await jan(R, TB, 180); await di(R, 13, 0.02, 'Tutup Buku', true); await so(R, OTO, 13, 'saklar', 'Tutup buku otomatis', 7); await so(R, TB, 14, 'hanya', 'khusus Super Admin');
   },
   s03: async (R) => {
-    await siap(R, { kejadian: 4 }); await daftar(R, true); await R.segmen('03');
+    await siap(R, { kejadian: 4 }); await daftar(R, true); await R.page.evaluate(() => scrollTo(0, 104)); await R.jeda(300); await R.segmen('03');
     await so(R, { css: 'a', t: 'Catat Biaya' }, 15, 'mencatat', 'Catat Biaya', 2);
     await des(R, P(/^Rincian Desember 2026/i), 520); await di(R, 16, 0.02, 'Laporan Laba Rugi'); await so(R, ringkas('Laba Bersih'), 16, 'angka', 'angka yang dikunci');
     R.D.kejadian = 5; await jan(R, KOR, 380); await di(R, 17, 0.02, 'Laba Rugi Januari'); await so(R, barisKor, 17, 'selisihnya', 'dicatat di Januari'); await so(R, KOR, 18, 'Selisih', 'Koreksi Bulan yang Sudah Ditutup', 2);
@@ -153,7 +153,7 @@ module.exports = {
     R.D.kejadian = 4; await des(R, TB, 180); await di(R, 71, 0.02, 'Tutup Buku'); await so(R, kotak('Desember 2026'), 71, 'Dibiarkan', 'tetap ditutup', 0, 'koreksi,'); await so(R, btn('Buka Kembali Desember 2026'), 71, 'bukunya', 'Buka Kembali', 2);
   },
   s12: async (R) => {
-    await siap(R, { kejadian: 4 }); await daftar(R, true); await R.segmen('12'); const KN = P(/^Desember 2026 sudah tutup buku/);
+    await siap(R, { kejadian: 4 }); await daftar(R, true); await R.page.evaluate(() => scrollTo(0, 104)); await R.jeda(300); await R.segmen('12'); const KN = P(/^Desember 2026 sudah tutup buku/);
     await so(R, { css: 'a', t: 'Catat Biaya' }, 72, 'kecil,', 'biaya kecil', 2); await kl(R, { css: 'a', t: 'Catat Biaya' }, 73, 'Catat', 'Catat Biaya', 'Simpan Biaya'); await isiTanggal(R, '2026-12-31', 73, '31', 'Tanggal');
     await so(R, KN, 74, 'catatan', 'Desember 2026 sudah tutup buku', 2); await so(R, KN, 75, 'masuk', 'masuk Laba Rugi Januari', 2);
     await R.ketuk(chip('Perlengkapan Packing')); await (await R.el({ css: 'select' })).selectOption({ label: 'BCA' }); await R.page.locator('textarea, input[placeholder^="Mis"]').first().fill('plastik packing'); await lepas(R); await taruh(R, I('0'), 400); await di(R, 76, 0.02, 'kategori dan catatan diisi', true);
@@ -187,7 +187,7 @@ module.exports = {
     await daftar(R, true, IK, 330); await di(R, 101, 0.1, 'Daftar Biaya Desember'); await so(R, IK, 101, 'pindah', 'iklan di 31 Desember');
   },
   s17: async (R) => {
-    await siap(R, { kejadian: 7 }); await daftar(R, true); await R.segmen('17'); const KT = P(/^Tanggal$/);
+    await siap(R, { kejadian: 7 }); await daftar(R, true); await R.page.evaluate(() => scrollTo(0, 104)); await R.jeda(300); await R.segmen('17'); const KT = P(/^Tanggal$/);
     await so(R, baris0('Gaji Karyawan'), 102, 'lembur', 'lembur belum dicatat', 4); await kl(R, { css: 'a', t: 'Catat Biaya' }, 103, 'Lemburnya', 'Catat Biaya', 'Simpan Biaya'); await so(R, { css: 'input[type=date]' }, 103, 'dibayar', 'Tanggal', 3);
     await isiTanggal(R, '2026-12-31', 104, '31', 'Tanggal');
     await kl(R, chip('Gaji Karyawan'), 105, 'Gaji', 'Gaji Karyawan'); await gu(R, I('0'), 400, 105, 1.3, 350); await kl(R, I('0'), 105, 'isi', 'Nominal'); await R.ketik('250000', { k: 105, w: 'Rp250.000.' });
