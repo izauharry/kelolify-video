@@ -336,21 +336,24 @@ module.exports = {
     await R.gulir(P(/^Tagihan yang jadi penjualan/i), 200, { k: 146, w: 0, ms: 900 });
     await R.sorot([baris('#30810'), baris('#30824')], { k: 146, w: 'daftar', nama: 'daftar tagihan', tepi: 0 });
   },
+  // Kartu Tutup Buku tampilan 2 Jan 2027: pilih bulannya dulu, tindakannya baru muncul di bawahnya.
   s18: async (R) => {
-    await siap(R, { kejadian: 12 }, `${LAP}/penjualan-vs-uang-masuk`); await R.segmen('18'); const TB = P('Tutup Buku');
+    await siap(R, { kejadian: 12 }, `${LAP}/penjualan-vs-uang-masuk`); await R.segmen('18'); const TB = { css: 'h2', t: 'Tutup Buku', naik: 2 };
+    const bulan = (t) => ({ css: '[aria-label="Pilih bulan"] button', t: new RegExp(`^${t} `) }), li = (n) => ({ css: '.fixed li', n });
     await R.buka(LR); await R.diam({ k: 147, w: 0.1, label: 'Laporan Laba Rugi' });
-    await R.gulir(TB, 250, { k: 147, w: 'atas', ms: 550 });
-    await R.sorot(TB, { k: 147, w: 'Tutup', nama: 'Tutup Buku', tepi: 6 });
-    await R.sorot(P(/^Otomatis tiap tanggal 1/), { k: 148, w: 'tanggal', nama: 'otomatis tiap tanggal 1', tepi: 5 });
-    await R.sorot(P(/^Buku ditutup Agustus/), { k: 149, w: 'ditutup,', nama: 'bulan yang ditutup', tepi: 5 });
+    await R.gulir(TB, 312, { k: 147, w: 'atas', ms: 550 });
+    await R.sorot(TB, { k: 147, w: 'Tutup', nama: 'Tutup Buku', tepi: 0 });
+    await R.sorot({ css: 'p', t: 'Tutup buku otomatis', naik: 2 }, { k: 148, w: 'tanggal', nama: 'otomatis tiap tanggal 1', tepi: 7 });
+    await R.sorot(bulan('Nov 2026'), { k: 149, w: 'ditutup,', nama: 'bulan yang ditutup', tepi: 0 });
     await R.gulir(ringkas('Biaya Operasional'), 420, { k: 150, w: 0, ms: 700 });
     await R.sorot(ringkas('Biaya Operasional'), { k: 150, w: 'biaya', nama: 'lengkapi biaya', tepi: 0 });
     await R.sorot(ringkas('Modal Barang Terjual'), { k: 150, w: 'modal', nama: 'lengkapi modal', tepi: 0 });
-    await R.gulir(TB, 250, { k: 151, w: 0, ms: 600 });
-    await R.sorot(R.btn('Rincian koreksi penjualan per tagihan'), { k: 151, w: 'Selisihnya', nama: 'masuk Koreksi', tepi: 3 });
-    await R.klik(R.btn('Buka Kembali Nov 2026'), { k: 152, w: 'Buka', nama: 'Buka Kembali', muat: { css: '.fixed textarea' } });
+    await R.gulir(TB, 312, { k: 151, w: 0, ms: 600 });
+    await R.sorot({ t: /^Desember 2026 masih/, naik: 1 }, { k: 151, w: 'Selisihnya', nama: 'masuk bulan berikutnya', tepi: 0 });
+    await R.klik(bulan('Nov 2026'), { k: 152, w: 'bulannya,', nama: 'bulannya', muat: { css: 'button', t: /^Buka Kembali November 2026$/ } });
+    await R.klik({ css: 'button', t: /^Buka Kembali November 2026$/ }, { k: 152, w: 'Kembali.', nama: 'Buka Kembali', muat: { css: '.fixed textarea' } });
     await R.sorot({ css: '.fixed textarea' }, { k: 153, w: 'Alasannya', nama: 'alasan wajib diisi', tepi: 0 });
-    await R.sorot(P(/^Mesin otomatis tidak akan/), { k: 153, w: 'ditutup', nama: 'tutup manual lagi', tepi: 5 });
+    await R.sorot(li(1), { k: 153, w: 'ditutup', nama: 'tutup manual lagi', tepi: 10 });
   },
   s19: async (R) => {
     await siap(R, { kejadian: 12 }, LR); await R.segmen('19'); const salma = (n) => ({ css: 'tr', t: /^Khimar Salma/, n });

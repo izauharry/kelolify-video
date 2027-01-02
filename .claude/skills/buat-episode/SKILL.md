@@ -464,6 +464,9 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   Peramban butuh `LANG=id_ID.UTF-8`, kalau tidak kolom tanggal tampil mm/dd/yyyy. (b) Kartu angka di laporan disorot satu kartu penuh, bukan judulnya saja.
   (c) Tabel yang bisa digeser menyamping: geser dulu sampai kolom yang disebut terlihat; `reel.cjs` memotong kotak baris di tepi wadahnya.
   (d) Kalimat yang dibuat ulang sesudah suara disetujui disebut menitnya saat mengirim pratinjau, supaya pemilik bisa mendengarnya.
+- **Pelajaran A40** (2 Jan 2027): (a) di halaman dengan tombol melayang (Catat Biaya), gulir dulu sampai baris yang disorot jauh dari tombolnya, supaya kotak tombol tidak
+  memotong tulisan di bawahnya. (b) Gambar di dalam layar (bukti transfer) ikut menampilkan nomor rekening: pakai gambar yang rekeningnya sudah bertitik, karena penyamaran halaman
+  tidak menjangkau isi gambar. (c) Kalau aplikasinya direvisi di tengah jalan, bandingkan kodenya dengan commit acuan naskah, ganti hanya kalimat yang berubah, minta ACC, baru rekam.
 - **Urutan naskah mengikuti kerja toko, bukan urutan tombol** (pemilik 24 Des 2026, A16): label di layar belum tentu berarti boleh dikerjakan. Siap Packing
   belum tentu dikirim (pelanggan minta tanggal tertentu, menunggu barang lain ready), jadi paket dipilah dulu di Dikemas, yang pasti dikirim ditandai Siap Kirim,
   dan Siap Kirim jadi patokan. Baru sesudah dikemas dan alamatnya dicetak, paket ditandai dikirim. Dicek dengan membaca naskah (tidak bisa dihitung cek-sop).
@@ -482,6 +485,12 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   dan dikabari besok paginya, bukan sore itu juga. Berlaku untuk semua naskah yang menyebut jam kerja atau resi. Dicek dengan membaca naskah.
 - **Barang datang dibagi lewat label** (pemilik 25 Des 2026, A30/A31): label barcode memuat nama pelanggan dan nama adminnya. Barang disortir per nama admin, lalu
   admin pembeli membaginya per nama pelanggan. Jangan menulis cara absen "produk ini siapa yang pesan". Dicek dengan membaca naskah.
+- **Episode mendalam ditutup tanya jawab** (pemilik 2 Jan 2027, A40: "tambahkan FAQ juga agar lebih lengkap"): episode admin yang diminta rinci atau panjangnya di atas
+  8 menit wajib punya bagian "Tanya jawab" sebelum rangkuman. Isinya pertanyaan yang belum dijawab di langkah sebelumnya, jawaban 1–3 kalimat, tiap jawaban dicek ke kode.
+  Tulis sejak naskah pertama, supaya suara dan rekaman tidak tertahan. `cek-sop.mjs` memberi AWAS bila belum ada (mulai A40).
+- **Aplikasi bisa berubah di tengah pengerjaan** (pemilik 2 Jan 2027, A40: kartu Tutup Buku dirombak sesudah suaranya jadi): sebelum membuat suara dan sekali lagi
+  sebelum merekam, ambil `main` Kelolify terbaru dan bandingkan berkas fitur yang dibahas dengan commit acuan di naskah. Ada yang berubah: lihat layarnya, ganti hanya
+  kalimat yang tidak cocok, minta ACC. Commit acuannya ditulis di `naskah/<id>.md`.
 - **Pelajaran A37** (27 Des 2026): halaman yang dipakai bersama Shopee dan TikTok Shop punya tombol yang hanya muncul di salah satunya. Saat menulis naskah,
   cek syarat tampilnya di kode untuk marketplace yang dibahas, bukan hanya teks tombolnya. Klik tab yang berada di luar layar wajib didahului `gulir` ke tab itu;
   `x` + `w` kotak di `reel.json` tidak boleh melebihi 390.

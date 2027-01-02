@@ -304,8 +304,9 @@ const zoomKetukan = new Map();
       // "Gagal dikirim ke Shopee" = baris di Ringkasan Shopee, dan tombol "Sedang memeriksa…" sesudah Periksa Semua Sekarang, keduanya diterangkan narasi (A37).
       // "pratinjau tidak memuat katalog", isi panduan kode akses Meta, dan status Gagal yang diterangkan narasi (A28), bukan pesan error.
       // Tab "Pengiriman Gagal" dan label pesanan "Gagal diatur", "Gagal dijemput" di Pesanan Marketplace, diterangkan narasi (A20 baru), bukan pesan error.
+      // "Rentang yang tidak memuat tanggal 1 tidak memuat koreksinya" = keterangan tetap di Komisi Admin, disorot narasi (A40), bukan layar yang belum terisi.
       const m = isi.replace(/perlu konfirmasi \(\d+\)\s*(dikonfirmasi\s*)?(ditolak\s*)?gagal\b/gi, "").replace(/gagal\s*[(\[{]\s*[\dOo]+\s*[)\]}]/gi, "").replace(/(gagal produksi|gagal kirim|pengiriman gagal|gagal (diatur|dijemp\w*)|(bila|kalau) tinjauan gagal|(batalkan|tandai) gagal|tandai ready,? gagal|porsi yang gagal|pcs gagal dibanding|detail produksi\s+gagal\b)/gi, "").replace(/\d+ baris tidak ditemukan/gi, "").replace(/halaman tidak ditemukan(?=\s*alamat ini tidak ada)/gi, "").replace(/(brand|kategori|segmen) tidak ditemukan(?=.{0,20}buat \1)/gi, "")
-          .replace(/bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|gagal bila saldo merek|masih\s+memuat|memuat\s+(lebih banyak|alamat penerima)|memuat\s+katalog\.|memuat halaman dan akun instagram|portofolio bisnis yang\s+memuat|kini memuat ketiga aset|kalau gagal|gagal\s+foto produk ini tidak bisa|gagal dikirim ke|sedang memeriksa ?(stok|\.|…)/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
+          .replace(/memuat\s+tanggal 1|tidak\s+memuat\s+koreksi|bukan pesan gagal di|harus memuat minimal satu barang|pilih minimal 2 produk|mengetik untuk mencari|gagal bila saldo merek|masih\s+memuat|memuat\s+(lebih banyak|alamat penerima)|memuat\s+katalog\.|memuat halaman dan akun instagram|portofolio bisnis yang\s+memuat|kini memuat ketiga aset|kalau gagal|gagal\s+foto produk ini tidak bisa|gagal dikirim ke|sedang memeriksa ?(stok|\.|…)/gi, "").replace(/\bError ?[\dOo]\b/g, "").replace(/Baris \d+ ?\W ?Error(?=.{0,12}kolom)/g, "").match(POLA);
       if (m) GAGAL(`${komp(t)} dtk: layar memuat "${m[0]}" (tampilan error/belum terisi): buang bingkainya (BUANG) atau rekam ulang`);
     }
   }
@@ -480,6 +481,9 @@ if (/<Stabilo/.test(sub)) GAGAL("caption memakai sapuan stabilo kuning (dilarang
 const ep = readFileSync("src/video/tutorial/EpisodeTutorial.tsx", "utf8");
 if (!/saatNarasi=\{VOLUME_MUSIK_TUTORIAL\}/.test(ep)) GAGAL("musik latar tidak rata (saatNarasi harus = VOLUME_MUSIK_TUTORIAL)");
 if (!/potongLagu=/.test(ep)) GAGAL("musik latar diulang tanpa potongLagu: ada lubang hening di titik ulang");
+// Episode admin mendalam (> 8 menit) ditutup bagian tanya jawab (pemilik 2 Jan 2027, A40).
+if (nas.seri === "admin" && Number(/^A(\d+)/.exec(nas.id)?.[1]) >= 40 && nas.potong?.selesai > 480 && !nas.langkah.some((l) => /tanya jawab/i.test(l.judul)))
+  AWAS('episode admin di atas 8 menit belum punya langkah "Tanya jawab" sebelum rangkuman (SOP §9)');
 // Salam di narasi terakhir = salam di layar penutup (ep5, 23 Des 2026: suara "jualan", layar "belanja").
 const salamSuara = narasi.at(-1)?.teks.match(/Selamat \p{L}+/iu)?.[0].toLowerCase();
 const salamLayar = (nas.salam ?? "Selamat belanja!").toLowerCase();

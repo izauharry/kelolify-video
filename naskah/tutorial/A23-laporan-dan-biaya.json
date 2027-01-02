@@ -10,7 +10,7 @@
   "rekaman": "rekaman/A23-laporan-dan-biaya",
   "potong": {
     "mulai": 0,
-    "selesai": 758.54
+    "selesai": 760.19
   },
   "langkah": [
     {
@@ -106,22 +106,22 @@
     {
       "nomor": 19,
       "judul": "Analisa Laba per Produk",
-      "mulai": 648.411
+      "mulai": 650.061
     },
     {
       "nomor": 20,
       "judul": "Produk Terlaris dan Piutang",
-      "mulai": 679.221
+      "mulai": 680.871
     },
     {
       "nomor": 21,
       "judul": "Arus Kas dan Neraca",
-      "mulai": 701.381
+      "mulai": 703.031
     },
     {
       "nomor": 22,
       "judul": "Izin dan kebiasaan rutin",
-      "mulai": 729.391
+      "mulai": 731.041
     }
   ],
   "kalimat": [
@@ -1184,210 +1184,210 @@
     },
     {
       "mulai": 640.491,
-      "selesai": 643.521,
-      "teks": "Kalau memang harus dibetulkan, klik Buka Kembali.",
-      "narasiDari": "[friendly] Kalau memang harus dibetulkan, klik Buka Kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "selesai": 645.141,
+      "teks": "Kalau memang harus dibetulkan, klik bulannya, lalu klik Buka Kembali.",
+      "narasiDari": "[friendly] Kalau memang harus dibetulkan, klik bulannya, lalu klik Buka Kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/152.mp3"
     },
     {
-      "mulai": 643.821,
-      "selesai": 648.311,
+      "mulai": 645.471,
+      "selesai": 649.961,
       "teks": "Alasannya wajib diisi, dan bulan itu harus ditutup manual lagi.",
       "narasiDari": "[friendly] Alasannya wajib diisi, dan bulan itu harus ditutup manual lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/153.mp3"
     },
     {
-      "mulai": 648.761,
-      "selesai": 652.831,
+      "mulai": 650.411,
+      "selesai": 654.481,
       "teks": "Toko untung, tapi belum tentu semua produknya untung.",
       "narasiDari": "[cheerfully] Toko untung, tapi belum tentu semua produknya untung. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/154.mp3"
     },
     {
-      "mulai": 653.131,
-      "selesai": 656.991,
+      "mulai": 654.781,
+      "selesai": 658.641,
       "teks": "Kembali ke Laporan, lalu buka Analisa Laba per Produk.",
       "narasiDari": "[friendly] Kembali ke Laporan, lalu buka Analisa Laba per Produk. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/155.mp3"
     },
     {
-      "mulai": 657.291,
-      "selesai": 660.511,
+      "mulai": 658.941,
+      "selesai": 662.161,
       "teks": "Yang dijual di bawah modal ada di urutan paling atas.",
       "narasiDari": "[friendly] Yang dijual di bawah modal ada di urutan paling atas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/156.mp3"
     },
     {
-      "mulai": 660.811,
-      "selesai": 666.981,
+      "mulai": 662.461,
+      "selesai": 668.631,
       "teks": "Contohnya Khimar Salma. Modalnya Rp60.000, dijual Rp55.000.",
       "narasiDari": "[friendly] Contohnya Khimar Salma. Modalnya enam puluh ribu rupiah, dijual lima puluh lima ribu rupiah. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/157.mp3"
     },
     {
-      "mulai": 667.281,
-      "selesai": 671.371,
+      "mulai": 668.931,
+      "selesai": 673.021,
       "teks": "Laku 10 pcs, jadi rugi Rp50.000 tanpa terasa.",
       "narasiDari": "[friendly] Laku sepuluh pis, jadi rugi lima puluh ribu rupiah tanpa terasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/158.mp3"
     },
     {
-      "mulai": 671.671,
-      "selesai": 675.221,
+      "mulai": 673.321,
+      "selesai": 676.871,
       "teks": "Cek harga jual, diskon level, atau promonya.",
       "narasiDari": "[warmly] Cek harga jual, diskon level, atau promonya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/159.mp3"
     },
     {
-      "mulai": 675.521,
-      "selesai": 679.121,
+      "mulai": 677.171,
+      "selesai": 680.771,
       "teks": "Kalau ingin lihat per tagihan, buka Laba per Tagihan Lunas.",
       "narasiDari": "[friendly] Kalau ingin lihat per tagihan, buka Laba per Tagihan Lunas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/160.mp3"
     },
     {
-      "mulai": 679.571,
-      "selesai": 683.401,
+      "mulai": 681.221,
+      "selesai": 685.051,
       "teks": "Mau menambah stok atau PO lagi? Lihat Produk Terlaris dulu.",
       "narasiDari": "[cheerfully] Mau menambah stok atau p.o. lagi? Lihat Produk Terlaris dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/161.mp3"
     },
     {
-      "mulai": 683.701,
-      "selesai": 687.621,
+      "mulai": 685.351,
+      "selesai": 689.271,
       "teks": "Urutkan menurut Pcs atau Nilai, lalu buka untuk lihat variannya.",
       "narasiDari": "[friendly] Urutkan menurut pis atau Nilai, lalu buka untuk lihat variannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/162.mp3"
     },
     {
-      "mulai": 687.921,
-      "selesai": 690.841,
+      "mulai": 689.571,
+      "selesai": 692.491,
       "teks": "Untuk menagih, buka Piutang per Pelanggan.",
       "narasiDari": "[friendly] Untuk menagih, buka Piutang per Pelanggan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/163.mp3"
     },
     {
-      "mulai": 691.141,
-      "selesai": 694.841,
+      "mulai": 692.791,
+      "selesai": 696.491,
       "teks": "Di sini kelihatan siapa yang belum lunas, dan berapa.",
       "narasiDari": "[friendly] Di sini kelihatan siapa yang belum lunas, dan berapa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/164.mp3"
     },
     {
-      "mulai": 695.141,
-      "selesai": 699.591,
+      "mulai": 696.791,
+      "selesai": 701.241,
       "teks": "Pilih Sudah terkirim. Ini barang yang dikirim tapi belum dibayar.",
       "narasiDari": "[friendly] Pilih Sudah terkirim. Ini barang yang dikirim tapi belum dibayar. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/165.mp3"
     },
     {
-      "mulai": 699.891,
-      "selesai": 701.411,
+      "mulai": 701.541,
+      "selesai": 703.061,
       "teks": "Tagih yang ini duluan.",
       "narasiDari": "[friendly] Tagih yang ini duluan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/166.mp3"
     },
     {
-      "mulai": 701.731,
-      "selesai": 705.231,
+      "mulai": 703.381,
+      "selesai": 706.881,
       "teks": "Dua laporan lagi untuk pemilik, Arus Kas dan Neraca.",
       "narasiDari": "[cheerfully] Dua laporan lagi untuk pemilik, Arus Kas dan Neraca. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/167.mp3"
     },
     {
-      "mulai": 705.531,
-      "selesai": 709.431,
+      "mulai": 707.181,
+      "selesai": 711.081,
       "teks": "Arus Kas menunjukkan uang masuk dan keluar di satu periode.",
       "narasiDari": "[warmly] Arus Kas menunjukkan uang masuk dan keluar di satu periode. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/168.mp3"
     },
     {
-      "mulai": 709.731,
-      "selesai": 713.131,
+      "mulai": 711.381,
+      "selesai": 714.781,
       "teks": "Kalau hasilnya minus, uang yang keluar lebih banyak.",
       "narasiDari": "[friendly] Kalau hasilnya minus, uang yang keluar lebih banyak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/169.mp3"
     },
     {
-      "mulai": 713.431,
-      "selesai": 716.251,
+      "mulai": 715.081,
+      "selesai": 717.901,
       "teks": "Neraca menunjukkan kekayaan toko saat ini.",
       "narasiDari": "[friendly] Neraca menunjukkan kekayaan toko saat ini. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/170.mp3"
     },
     {
-      "mulai": 716.551,
-      "selesai": 720.911,
+      "mulai": 718.201,
+      "selesai": 722.561,
       "teks": "Total Aset berisi uang, stok, dan barang seperti etalase tadi.",
       "narasiDari": "[friendly] Total Aset berisi uang, stok, dan barang seperti etalase tadi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/171.mp3"
     },
     {
-      "mulai": 721.211,
-      "selesai": 725.591,
+      "mulai": 722.861,
+      "selesai": 727.241,
       "teks": "Total Kewajiban berisi titipan pelanggan, seperti saldo dan DP.",
       "narasiDari": "[friendly] Total Kewajiban berisi titipan pelanggan, seperti saldo dan dé-pé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/172.mp3"
     },
     {
-      "mulai": 725.891,
-      "selesai": 729.291,
+      "mulai": 727.541,
+      "selesai": 730.941,
       "teks": "Selisihnya Ekuitas, yang benar-benar milik Anda.",
       "narasiDari": "[friendly] Selisihnya Ekuitas, yang benar-benar milik Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/173.mp3"
     },
     {
-      "mulai": 729.741,
-      "selesai": 733.941,
+      "mulai": 731.391,
+      "selesai": 735.591,
       "teks": "Laba Rugi, Arus Kas, dan Neraca hanya untuk Super Admin.",
       "narasiDari": "[cheerfully] Laba Rugi, Arus Kas, dan Neraca hanya untuk Super Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/174.mp3"
     },
     {
-      "mulai": 734.241,
-      "selesai": 738.311,
+      "mulai": 735.891,
+      "selesai": 739.961,
       "teks": "Admin yang mencatat biaya cukup diberi izin Biaya Operasional.",
       "narasiDari": "[friendly] Admin yang mencatat biaya cukup diberi izin Biaya Operasional. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/175.mp3"
     },
     {
-      "mulai": 738.611,
-      "selesai": 740.441,
+      "mulai": 740.261,
+      "selesai": 742.091,
       "teks": "Aturnya di Manajemen Admin.",
       "narasiDari": "[friendly] Aturnya di Manajemen Admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/176.mp3"
     },
     {
-      "mulai": 740.741,
-      "selesai": 744.271,
+      "mulai": 742.391,
+      "selesai": 745.921,
       "teks": "Biar tidak menumpuk, catat biaya di hari yang sama.",
       "narasiDari": "[warmly] Biar tidak menumpuk, catat biaya di hari yang sama. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/177.mp3"
     },
     {
-      "mulai": 744.571,
-      "selesai": 747.921,
+      "mulai": 746.221,
+      "selesai": 749.571,
       "teks": "Seminggu sekali, lihat Daftar Biaya dan Anggaran.",
       "narasiDari": "[friendly] Seminggu sekali, lihat Daftar Biaya dan Anggaran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/178.mp3"
     },
     {
-      "mulai": 748.221,
-      "selesai": 751.871,
+      "mulai": 749.871,
+      "selesai": 753.521,
       "teks": "Akhir bulan, cek modal produk, lalu baca Laba Rugi.",
       "narasiDari": "[friendly] Akhir bulan, cek modal produk, lalu baca Laba Rugi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/179.mp3"
     },
     {
-      "mulai": 752.171,
-      "selesai": 756.181,
+      "mulai": 753.821,
+      "selesai": 757.831,
       "teks": "Jadi Anda tahu untungnya berapa, bukan cuma omzetnya.",
       "narasiDari": "[cheerfully] Jadi Anda tahu untungnya berapa, bukan cuma omsetnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/180.mp3"
     },
     {
-      "mulai": 756.481,
-      "selesai": 758.001,
+      "mulai": 758.131,
+      "selesai": 759.651,
       "teks": "Selamat bekerja!",
       "narasiDari": "[cheerfully] Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
       "narasi": "suara/tutorial/A23-laporan-dan-biaya/181.mp3"

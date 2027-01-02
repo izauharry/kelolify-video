@@ -2,6 +2,11 @@
   "catatan": "Penggantian teks KHUSUS untuk narasi suara (ElevenLabs), supaya suara AI mengucapkan istilah dengan benar. Subtitle tetap memakai ejaan asli. Entri bertanda dengar=false belum didengar pemilik: dengarkan contoh narasinya, lalu ubah jadi true atau perbaiki ejaannya.",
   "ganti": [
     {
+      "tulisan": "dobel",
+      "ucapan": "dobbel",
+      "dengar": false
+    },
+    {
       "tulisan": "Kelolify",
       "ucapan": "Kelolifai",
       "dengar": false
