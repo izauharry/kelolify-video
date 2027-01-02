@@ -1,6 +1,6 @@
 # R72 · Harga grosir nyasar ke pembeli biasa?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 72 (konten Reels dan TikTok, maksimal 1 menit)
 - **Fitur:** Harga per level pelanggan
 - **Komposisi:** `HargaGrosirNyasar`

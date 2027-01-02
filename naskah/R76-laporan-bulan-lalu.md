@@ -1,6 +1,6 @@
 # R76 · Laporan bulan lalu, kok berubah?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 76 (konten Reels dan TikTok, maksimal 1 menit)
 - **Fitur:** Tutup Buku
 - **Komposisi:** `LaporanBulanLalu`

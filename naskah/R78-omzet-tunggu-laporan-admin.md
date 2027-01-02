@@ -1,6 +1,6 @@
 # R78 · Mau tahu omzet, tunggu laporan admin?
 
-- **Status:** draf, menunggu persetujuan pemilik
+- **Status:** naskah disetujui pemilik 2 Jan 2027
 - **Seri:** Sehari Jadi Admin PO, episode 78 (konten Reels dan TikTok, maksimal 1 menit)
 - **Fitur:** Integrasi AI
 - **Komposisi:** `OmzetTungguLaporanAdmin`
