@@ -43,12 +43,12 @@ Kartu Tutup Buku dirombak (Kelolify PR 2590, 2591; `db8032a`): deretan bulan ber
 
 | Kalimat | Jadi |
 |---|---|
-| 11 | Tiap bulan punya kotak sendiri. Yang bergembok berarti sudah ditutup. / Yang kuning belum ditutup. Klik bulannya untuk melihat angkanya. / Di bawahnya ada Tutup buku otomatis, bawaannya sudah menyala. |
+| 11 | Tiap bulan punya kotak sendiri. Yang bergembok berarti sudah ditutup. / Yang kuning belum ditutup. Klik bulannya untuk melihat angkanya. / Di bawahnya ada saklar Tutup buku otomatis, bawaannya sudah menyala. |
 | 112 | Kalau muncul kotak Periksa dulu, bereskan dulu isinya. |
 | 113 | Klik Tambah catatan, lalu tulis iklan dan lembur sudah lengkap. |
 | 114 | Kalau angkanya sudah pas, klik Tutup Buku. |
 | 120 | Di Tutup buku otomatis tertulis, menunggu Desember 2026 ditutup dulu. |
-| 153 | Bisa. Geser tombol Tutup buku otomatis, lalu klik Matikan. |
+| 153 | Bisa. Geser saklar Tutup buku otomatis, lalu klik Matikan. |
 | 154 | Setelah itu, Anda sendiri yang menutup bukunya tiap bulan. / Selama belum ditutup, laba dan komisi bulan itu masih bisa berubah. |
 | baru, sesudah 154 | Kenapa masih ada bulan lama yang kuning? / Bulan itu belum pernah ditutup, jadi angkanya masih bisa berubah. / Klik bulannya, cek angkanya, lalu klik Tutup Buku. / Kalau belum gilirannya, tertulis bulan mana yang ditutup dulu. |
 
