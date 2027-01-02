@@ -1,6 +1,6 @@
 # A41 · Pesanan batal? Jangan sampai terkirim (serial tutorial admin)
 
-- **Status:** naskah draf, menunggu persetujuan pemilik. Diminta pemilik 2 Jan 2027.
+- **Status:** naskah disetujui pemilik 2 Jan 2027 13.56 WIB. Suara Laras 56 kalimat sudah dibuat (4:01, flow ElevenLabs Vz94ClZwn1wCWSGiy4rH, jangan dibuat ulang), menunggu persetujuan. Layar belum direkam.
 - **Data:** `naskah/tutorial/A41-pesanan-marketplace-batal.json` (9 langkah, 56 kalimat, perkiraan 4 menit). SOP: skill `buat-episode` §7b dan §9. Sapaan Anda.
 - **Halaman bertombol Tutorial (dari pemilik):** Pesanan Marketplace (Shopee dan TikTok Shop) dan Retur.
 
@@ -9,7 +9,8 @@
 - **A21 (Cetak label barang dan Scan Packing): biarkan.** Tidak menyebut pesanan Shopee, TikTok Shop, atau pesanan batal. Scan Packing di sana untuk pesanan website.
 
 ## Fakta yang dipegang naskah
-Dibaca dari kode Kelolify `main` db8032a (PR 2587 dan 2589), belum dilihat di layar. Cek lagi sebelum suara dibuat.
+Dibaca dari kode Kelolify `main` db8032a (PR 2587 dan 2589), lalu dilihat di layar salinan aplikasi dengan `scripts/rekam/A41-tiruan.cjs` sebelum suara dibuat. Hanya tulisan TikTok Shop dan tombol Selesai Dikemas › Catat Manual yang belum dilihat.
+- Yang diganti sesudah melihat layar: kalimat 8 (Notifikasi HP (Push) ada di halaman Notifikasi, tab Pengaturan) dan kalimat 10 (di Pesanan Marketplace tidak ada tombol Scan Kemas, hanya kolom scan; tombol itu di Rekap Produk).
 - Judul notifikasi: `marketplace_cancel_alert_text` di migrasi 10511. Terkirim hanya untuk pesanan yang sudah diatur atau dikemas.
 - Ditolak lalu status Shopee kembali jalan = notifikasi "Tidak jadi batal, paket boleh dikirim" (`marketplace_cancel_alert_kind`, jenis `lanjut`).
 - Peringatan panel kemas: `shopeePackUi.ts` (`packBanner`), `packTtUi.ts`. Cek langsung saat dibuka dan saat Selesai Dikemas: `packLive.ts`. Marketplace tidak menjawab 5 detik = kemas tetap bisa, dengan catatan kuning.
@@ -20,7 +21,7 @@ Dibaca dari kode Kelolify `main` db8032a (PR 2587 dan 2589), belum dilihat di la
 
 ## Rencana rekam (sesudah naskah dan suara disetujui)
 - Toko contoh tidak tersambung ke marketplace: rekam dari salinan aplikasi terbaru dengan data tiruan A20 (`scripts/rekam/A20h-tiruan.cjs`), semua tulisan ke server dicegat.
-- Tambahan tiruan: `/api/admin/marketplace/orders/status`, daftar notifikasi lonceng, dan layar kunci HP berisi notifikasi (mockup tanpa merek ponsel, SOP 5q).
+- Tambahan tiruan: `/api/admin/marketplace/orders/status` dan daftar notifikasi lonceng sudah ada di `A41-tiruan.cjs`; yang belum: layar kunci HP berisi notifikasi (mockup tanpa merek ponsel, SOP 5q).
 - Maya: 1 Gamis Aruna Navy L, sudah diatur, resi dicetak, belum dikemas, minta batal. Dewi: 1 Gamis Aruna Navy L, batal sesudah diambil kurir. Langkah 4 dan 5 memakai keadaan awal Maya yang sama.
 - Nama toko: Toko Contoh Utama. Nomor pesanan karangan, resi disamarkan (SOP 5ah).
 

@@ -1,435 +1,491 @@
 {
- "id": "A41-pesanan-marketplace-batal",
- "status": "draf",
- "seri": "admin",
- "catatan": "Naskah peringatan pesanan marketplace batal (tayang 2 Jan 2027). Waktu masih perkiraan (huruf : 14,5), dirapikan sesudah suara jadi. Fakta dan rencana rekam: naskah/A41-pesanan-marketplace-batal.md.",
- "label": "Tutorial admin · Episode 41",
- "judul": "Pesanan batal? Jangan sampai terkirim",
- "sorotJudul": "Jangan sampai",
- "ilustrasi": null,
- "rekaman": "rekaman/A41-pesanan-marketplace-batal",
- "potong": {
-  "mulai": 0,
-  "selesai": 246.35
- },
- "langkah": [
-  {
-   "nomor": 1,
-   "judul": "Notifikasi di HP",
-   "mulai": 0.6
+  "id": "A41-pesanan-marketplace-batal",
+  "status": "disetujui",
+  "seri": "admin",
+  "catatan": "Disetujui pemilik 2 Jan 2027 13.56 WIB. Kalimat 8 dan 10 disesuaikan dengan layar sesudahnya. Fakta dan rencana rekam: naskah/A41-pesanan-marketplace-batal.md.",
+  "label": "Tutorial admin · Episode 41",
+  "judul": "Pesanan batal? Jangan sampai terkirim",
+  "sorotJudul": "Jangan sampai",
+  "ilustrasi": null,
+  "rekaman": "rekaman/A41-pesanan-marketplace-batal",
+  "potong": {
+    "mulai": 0,
+    "selesai": 241.6
   },
-  {
-   "nomor": 2,
-   "judul": "Scan Kemas dulu",
-   "mulai": 40.05
-  },
-  {
-   "nomor": 3,
-   "judul": "Jawab Pembatalan",
-   "mulai": 58.03
-  },
-  {
-   "nomor": 4,
-   "judul": "Terima Pembatalan",
-   "mulai": 77.46
-  },
-  {
-   "nomor": 5,
-   "judul": "Tolak Pembatalan",
-   "mulai": 104.82
-  },
-  {
-   "nomor": 6,
-   "judul": "Merah: jangan dikirim",
-   "mulai": 126.46
-  },
-  {
-   "nomor": 7,
-   "judul": "Atur Pengiriman, Cetak Resi",
-   "mulai": 163.97
-  },
-  {
-   "nomor": 8,
-   "judul": "Telanjur dibawa kurir",
-   "mulai": 177.46
-  },
-  {
-   "nomor": 9,
-   "judul": "Sebelum kurir datang",
-   "mulai": 225.68
+  "langkah": [
+    {
+      "nomor": 1,
+      "judul": "Notifikasi di HP",
+      "mulai": 0.6
+    },
+    {
+      "nomor": 2,
+      "judul": "Scan paketnya dulu",
+      "mulai": 38.91
+    },
+    {
+      "nomor": 3,
+      "judul": "Jawab Pembatalan",
+      "mulai": 55.46
+    },
+    {
+      "nomor": 4,
+      "judul": "Terima Pembatalan",
+      "mulai": 76.02
+    },
+    {
+      "nomor": 5,
+      "judul": "Tolak Pembatalan",
+      "mulai": 101.13
+    },
+    {
+      "nomor": 6,
+      "judul": "Merah: jangan dikirim",
+      "mulai": 123.05
+    },
+    {
+      "nomor": 7,
+      "judul": "Atur Pengiriman, Cetak Resi",
+      "mulai": 159.48
+    },
+    {
+      "nomor": 8,
+      "judul": "Telanjur dibawa kurir",
+      "mulai": 172.31
+    },
+    {
+      "nomor": 9,
+      "judul": "Sebelum kurir datang",
+      "mulai": 219.82
+    }
+  ],
+  "kalimat": [
+    {
+      "mulai": 0.6,
+      "selesai": 5.09,
+      "teks": "Halo! Pernah telanjur kirim paket, padahal pesanannya sudah batal?",
+      "narasiDari": "[cheerfully] Halo! Pernah telanjur kirim paket, padahal pesanannya sudah batal? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/001.mp3"
+    },
+    {
+      "mulai": 5.47,
+      "selesai": 9.49,
+      "teks": "Barangnya dibawa kurir, dan Anda harus menunggu paketnya pulang.",
+      "narasiDari": "[friendly] Barangnya dibawa kurir, dan Anda harus menunggu paketnya pulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/002.mp3"
+    },
+    {
+      "mulai": 9.87,
+      "selesai": 12.41,
+      "teks": "Yuk, kita cegah sebelum kurirnya datang.",
+      "narasiDari": "[warmly] Yuk, kita cegah sebelum kurirnya datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/003.mp3"
+    },
+    {
+      "mulai": 12.79,
+      "selesai": 16.16,
+      "teks": "Contohnya Maya, yang pesan satu gamis Navy di Shopee.",
+      "narasiDari": "[friendly] Contohnya Maya, yang pesan satu gamis Navy di Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/004.mp3"
+    },
+    {
+      "mulai": 16.54,
+      "selesai": 20.03,
+      "teks": "Resinya sudah dicetak, dan paketnya sedang dibungkus.",
+      "narasiDari": "[friendly] Resinya sudah dicetak, dan paketnya sedang dibungkus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/005.mp3"
+    },
+    {
+      "mulai": 20.41,
+      "selesai": 24.56,
+      "teks": "Lalu HP Anda bunyi: Pembeli minta batal, jangan dikirim dulu.",
+      "sorot": "Pembeli minta batal, jangan dikirim dulu",
+      "narasiDari": "[cheerfully] Lalu hapé Anda bunyi: Pembeli minta batal, jangan dikirim dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/006.mp3"
+    },
+    {
+      "mulai": 24.94,
+      "selesai": 28.56,
+      "teks": "Notifikasi yang sama juga masuk ke lonceng di halaman admin.",
+      "narasiDari": "[friendly] Notifikasi yang sama juga masuk ke lonceng di halaman admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/007.mp3"
+    },
+    {
+      "mulai": 28.94,
+      "selesai": 34.81,
+      "teks": "HP-nya tidak bunyi? Di Notifikasi, klik Pengaturan, lalu aktifkan Notifikasi HP (Push).",
+      "sorot": "Notifikasi HP (Push)",
+      "narasiDari": "[warmly] Hapénya tidak bunyi? Di Notifikasi, klik Pengaturan, lalu aktifkan Notifikasi hapé. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/008.mp3"
+    },
+    {
+      "mulai": 35.19,
+      "selesai": 38.36,
+      "teks": "Tahan dulu paket Maya, jangan diserahkan ke kurir.",
+      "narasiDari": "[friendly] Tahan dulu paket Maya, jangan diserahkan ke kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/009.mp3"
+    },
+    {
+      "mulai": 38.91,
+      "selesai": 43.39,
+      "teks": "Buka Pesanan Marketplace, klik kolom scan, lalu scan label paketnya.",
+      "sorot": "kolom scan",
+      "narasiDari": "[friendly] Buka Pesanan Marketplace, klik kolom scan, lalu scan label paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/010.mp3"
+    },
+    {
+      "mulai": 43.77,
+      "selesai": 47.08,
+      "teks": "Kelolify langsung menanyakan status terbarunya ke Shopee.",
+      "narasiDari": "[friendly] Kelolifai langsung menanyakan status terbarunya ke Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/011.mp3"
+    },
+    {
+      "mulai": 47.46,
+      "selesai": 50.66,
+      "teks": "Muncul peringatan kuning: Pembeli minta batal.",
+      "sorot": "Pembeli minta batal",
+      "narasiDari": "[cheerfully] Muncul peringatan kuning: Pembeli minta batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/012.mp3"
+    },
+    {
+      "mulai": 51.04,
+      "selesai": 54.91,
+      "teks": "Selama permintaannya belum dijawab, paket ini tidak bisa dikemas.",
+      "narasiDari": "[friendly] Selama permintaannya belum dijawab, paket ini tidak bisa dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/013.mp3"
+    },
+    {
+      "mulai": 55.46,
+      "selesai": 58.46,
+      "teks": "Di bagian Pengiriman, klik Jawab Pembatalan.",
+      "sorot": "Jawab Pembatalan",
+      "narasiDari": "[friendly] Di bagian Pengiriman, klik Jawab Pembatalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/014.mp3"
+    },
+    {
+      "mulai": 58.84,
+      "selesai": 62.33,
+      "teks": "Baca dulu alasan pembelinya. Maya berubah pikiran.",
+      "narasiDari": "[friendly] Baca dulu alasan pembelinya. Maya berubah pikiran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/015.mp3"
+    },
+    {
+      "mulai": 62.71,
+      "selesai": 65.51,
+      "teks": "Ada dua pilihan: Terima atau Tolak.",
+      "narasiDari": "[friendly] Ada dua pilihan: Terima atau Tolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/016.mp3"
+    },
+    {
+      "mulai": 65.89,
+      "selesai": 70.06,
+      "teks": "Pikirkan dulu, karena jawabannya tidak bisa diubah lagi.",
+      "narasiDari": "[warmly] Pikirkan dulu, karena jawabannya tidak bisa diubah lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/017.mp3"
+    },
+    {
+      "mulai": 70.44,
+      "selesai": 75.47,
+      "teks": "Jangan dibiarkan juga. Lewat 24 jam, Shopee membatalkan pesanannya.",
+      "narasiDari": "[friendly] Jangan dibiarkan juga. Lewat dua puluh empat jam, Syopi membatalkan pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/018.mp3"
+    },
+    {
+      "mulai": 76.02,
+      "selesai": 80.16,
+      "teks": "Kalau setuju batal, klik Terima, lalu klik Terima Pembatalan.",
+      "sorot": "Terima Pembatalan",
+      "narasiDari": "[friendly] Kalau setuju batal, klik Terima, lalu klik Terima Pembatalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/019.mp3"
+    },
+    {
+      "mulai": 80.54,
+      "selesai": 83.93,
+      "teks": "Kalau Maya sudah membayar, uangnya dikembalikan oleh Shopee.",
+      "narasiDari": "[friendly] Kalau Maya sudah membayar, uangnya dikembalikan oleh Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/020.mp3"
+    },
+    {
+      "mulai": 84.31,
+      "selesai": 88.11,
+      "teks": "Stoknya kembali otomatis, karena paketnya belum selesai dikemas.",
+      "narasiDari": "[friendly] Stoknya kembali otomatis, karena paketnya belum selesai dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/021.mp3"
+    },
+    {
+      "mulai": 88.49,
+      "selesai": 92.03,
+      "teks": "Tinggal buka bungkusnya, lalu kembalikan gamisnya ke rak.",
+      "narasiDari": "[cheerfully] Tinggal buka bungkusnya, lalu kembalikan gamisnya ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/022.mp3"
+    },
+    {
+      "mulai": 92.41,
+      "selesai": 96.22,
+      "teks": "Kalau tadi sudah klik Selesai Dikemas, stoknya belum kembali.",
+      "sorot": "Selesai Dikemas",
+      "narasiDari": "[friendly] Kalau tadi sudah klik Selesai Dikemas, stoknya belum kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/023.mp3"
+    },
+    {
+      "mulai": 96.6,
+      "selesai": 100.58,
+      "teks": "Bongkar paketnya, lalu batalkan pesanannya di Catat Manual.",
+      "sorot": "Catat Manual",
+      "narasiDari": "[friendly] Bongkar paketnya, lalu batalkan pesanannya di Catat Manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/024.mp3"
+    },
+    {
+      "mulai": 101.13,
+      "selesai": 105.47,
+      "teks": "Kalau tetap mau dikirim, klik Tolak, lalu klik Tolak Pembatalan.",
+      "sorot": "Tolak Pembatalan",
+      "narasiDari": "[friendly] Kalau tetap mau dikirim, klik Tolak, lalu klik Tolak Pembatalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/025.mp3"
+    },
+    {
+      "mulai": 105.85,
+      "selesai": 108.86,
+      "teks": "Di TikTok Shop, pilih dulu alasan menolaknya.",
+      "narasiDari": "[friendly] Di TikTok Shop, pilih dulu alasan menolaknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/026.mp3"
+    },
+    {
+      "mulai": 109.24,
+      "selesai": 113.26,
+      "teks": "Pesanan Maya jalan terus, dan paketnya wajib dikirim.",
+      "narasiDari": "[friendly] Pesanan Maya jalan terus, dan paketnya wajib dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/027.mp3"
+    },
+    {
+      "mulai": 113.64,
+      "selesai": 118.31,
+      "teks": "Nanti ada notifikasi lagi: Tidak jadi batal, paket boleh dikirim.",
+      "sorot": "Tidak jadi batal, paket boleh dikirim",
+      "narasiDari": "[cheerfully] Nanti ada notifikasi lagi: Tidak jadi batal, paket boleh dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/028.mp3"
+    },
+    {
+      "mulai": 118.69,
+      "selesai": 122.5,
+      "teks": "Setelah itu, selesaikan kemasnya, lalu serahkan ke kurir.",
+      "narasiDari": "[friendly] Setelah itu, selesaikan kemasnya, lalu serahkan ke kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/029.mp3"
+    },
+    {
+      "mulai": 123.05,
+      "selesai": 126.65,
+      "teks": "Kadang pesanannya langsung batal, tanpa perlu Anda jawab.",
+      "narasiDari": "[friendly] Kadang pesanannya langsung batal, tanpa perlu Anda jawab. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/030.mp3"
+    },
+    {
+      "mulai": 127.03,
+      "selesai": 130.68,
+      "teks": "Judul notifikasinya: Pesanan batal, jangan dikirim.",
+      "sorot": "Pesanan batal, jangan dikirim",
+      "narasiDari": "[friendly] Judul notifikasinya: Pesanan batal, jangan dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/031.mp3"
+    },
+    {
+      "mulai": 131.06,
+      "selesai": 136.4,
+      "teks": "Kalau di-scan, peringatannya merah: Pesanan dibatalkan pembeli. Jangan dikirim.",
+      "sorot": "Pesanan dibatalkan pembeli. Jangan dikirim.",
+      "narasiDari": "[friendly] Kalau di-scan, peringatannya merah: Pesanan dibatalkan pembeli. Jangan dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/032.mp3"
+    },
+    {
+      "mulai": 136.78,
+      "selesai": 141.38,
+      "teks": "Di TikTok Shop, tulisannya: Pesanan dibatalkan. Jangan dikirim.",
+      "narasiDari": "[friendly] Di TikTok Shop, tulisannya: Pesanan dibatalkan. Jangan dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/033.mp3"
+    },
+    {
+      "mulai": 141.76,
+      "selesai": 145.7,
+      "teks": "Kalau sudah dibungkus, ambil lagi paketnya sebelum kurir datang.",
+      "narasiDari": "[warmly] Kalau sudah dibungkus, ambil lagi paketnya sebelum kurir datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/034.mp3"
+    },
+    {
+      "mulai": 146.08,
+      "selesai": 150.01,
+      "teks": "Statusnya dicek sekali lagi waktu Anda klik Selesai Dikemas.",
+      "sorot": "Selesai Dikemas",
+      "narasiDari": "[friendly] Statusnya dicek sekali lagi waktu Anda klik Selesai Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/035.mp3"
+    },
+    {
+      "mulai": 150.39,
+      "selesai": 154.18,
+      "teks": "Jadi, pesanan yang baru saja batal juga ketahuan.",
+      "narasiDari": "[cheerfully] Jadi, pesanan yang baru saja batal juga ketahuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/036.mp3"
+    },
+    {
+      "mulai": 154.56,
+      "selesai": 158.93,
+      "teks": "Muncul tulisan status terbarunya belum bisa dicek? Lihat Seller Centre dulu.",
+      "narasiDari": "[friendly] Muncul tulisan status terbarunya belum bisa dicek? Lihat Seller Centre dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/037.mp3"
+    },
+    {
+      "mulai": 159.48,
+      "selesai": 164.09,
+      "teks": "Di Atur Pengiriman, pesanan batal atau minta batal otomatis dilewati.",
+      "sorot": "Atur Pengiriman",
+      "narasiDari": "[friendly] Di Atur Pengiriman, pesanan batal atau minta batal otomatis dilewati. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/038.mp3"
+    },
+    {
+      "mulai": 164.47,
+      "selesai": 168.02,
+      "teks": "Cetak Resi juga sama. Resinya tidak ikut dicetak.",
+      "sorot": "Cetak Resi",
+      "narasiDari": "[friendly] Cetak Resi juga sama. Resinya tidak ikut dicetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/039.mp3"
+    },
+    {
+      "mulai": 168.4,
+      "selesai": 171.76,
+      "teks": "Pesanan lain yang Anda pilih tetap diproses seperti biasa.",
+      "narasiDari": "[friendly] Pesanan lain yang Anda pilih tetap diproses seperti biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/040.mp3"
+    },
+    {
+      "mulai": 172.31,
+      "selesai": 175.46,
+      "teks": "Bagaimana kalau batalnya setelah paket dibawa kurir?",
+      "narasiDari": "[cheerfully] Bagaimana kalau batalnya setelah paket dibawa kurir? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/041.mp3"
+    },
+    {
+      "mulai": 175.84,
+      "selesai": 181.4,
+      "teks": "Contohnya paket Dewi. Notifikasinya: Paket gagal kirim, tunggu barangnya kembali.",
+      "sorot": "Paket gagal kirim, tunggu barangnya kembali",
+      "narasiDari": "[friendly] Contohnya paket Dewi. Notifikasinya: Paket gagal kirim, tunggu barangnya kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/042.mp3"
+    },
+    {
+      "mulai": 181.78,
+      "selesai": 185.26,
+      "teks": "Stoknya belum kembali, karena barangnya masih di jalan.",
+      "narasiDari": "[friendly] Stoknya belum kembali, karena barangnya masih di jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/043.mp3"
+    },
+    {
+      "mulai": 185.64,
+      "selesai": 188.77,
+      "teks": "Setelah paketnya sampai di toko, klik notifikasi itu.",
+      "narasiDari": "[friendly] Setelah paketnya sampai di toko, klik notifikasi itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/044.mp3"
+    },
+    {
+      "mulai": 189.15,
+      "selesai": 192.1,
+      "teks": "Anda langsung dibawa ke pesanan Dewi di tab Retur.",
+      "sorot": "Retur",
+      "narasiDari": "[friendly] Anda langsung dibawa ke pesanan Dewi di tab Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/045.mp3"
+    },
+    {
+      "mulai": 192.48,
+      "selesai": 196.83,
+      "teks": "Tandanya: Paket kembali (gagal kirim). Klik Terima Barang.",
+      "sorot": "Terima Barang",
+      "narasiDari": "[friendly] Tandanya: Paket kembali, gagal kirim. Klik Terima Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/046.mp3"
+    },
+    {
+      "mulai": 197.21,
+      "selesai": 201.34,
+      "teks": "Buka paketnya, cek kondisinya, lalu scan label SKU-nya.",
+      "narasiDari": "[friendly] Buka paketnya, cek kondisinya, lalu scan label s.k.u.-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/047.mp3"
+    },
+    {
+      "mulai": 201.72,
+      "selesai": 206.4,
+      "teks": "Kalau bagus, masuk Layak. Kalau rusak, tambah satu di Rusak.",
+      "narasiDari": "[friendly] Kalau bagus, masuk Layak. Kalau rusak, tambah satu di Rusak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/048.mp3"
+    },
+    {
+      "mulai": 206.78,
+      "selesai": 211.13,
+      "teks": "Klik Simpan Gagal Kirim. Stok yang layak langsung masuk lagi.",
+      "sorot": "Simpan Gagal Kirim",
+      "narasiDari": "[cheerfully] Klik Simpan Gagal Kirim. Stok yang layak langsung masuk lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/049.mp3"
+    },
+    {
+      "mulai": 211.51,
+      "selesai": 215.53,
+      "teks": "Lewat 14 hari belum diterima, Kelolify mengingatkan Anda.",
+      "narasiDari": "[friendly] Lewat empat belas hari belum diterima, Kelolifai mengingatkan Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/050.mp3"
+    },
+    {
+      "mulai": 215.91,
+      "selesai": 219.27,
+      "teks": "Kalau paketnya memang belum sampai, tanyakan ke kurirnya.",
+      "narasiDari": "[warmly] Kalau paketnya memang belum sampai, tanyakan ke kurirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/051.mp3"
+    },
+    {
+      "mulai": 219.82,
+      "selesai": 223.87,
+      "teks": "Jadi, sebelum paket diserahkan ke kurir, biasakan dua hal.",
+      "narasiDari": "[friendly] Jadi, sebelum paket diserahkan ke kurir, biasakan dua hal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/052.mp3"
+    },
+    {
+      "mulai": 224.25,
+      "selesai": 229.57,
+      "teks": "Satu, lihat notifikasi di HP atau lonceng. Dua, scan paketnya.",
+      "narasiDari": "[friendly] Satu, lihat notifikasi di hapé atau lonceng. Dua, scan paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/053.mp3"
+    },
+    {
+      "mulai": 229.95,
+      "selesai": 234.39,
+      "teks": "Kuning: tahan, lalu jawab. Merah: jangan dikirim.",
+      "narasiDari": "[friendly] Kuning: tahan, lalu jawab. Merah: jangan dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/054.mp3"
+    },
+    {
+      "mulai": 234.77,
+      "selesai": 237.95,
+      "teks": "Yang telanjur dibawa kurir, terima nanti di tab Retur.",
+      "narasiDari": "[friendly] Yang telanjur dibawa kurir, terima nanti di tab Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/055.mp3"
+    },
+    {
+      "mulai": 238.33,
+      "selesai": 241.1,
+      "teks": "Mulai dari paket hari ini, ya. Selamat bekerja!",
+      "narasiDari": "[cheerfully] Mulai dari paket hari ini, ya. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}",
+      "narasi": "suara/tutorial/A41-pesanan-marketplace-batal/056.mp3"
+    }
+  ],
+  "ringkasan": [
+    "Lihat notifikasi HP atau lonceng",
+    "Scan dulu sebelum diserahkan",
+    "Kuning: tahan, lalu jawab",
+    "Merah: jangan dikirim"
+  ],
+  "salam": "Selamat bekerja!",
+  "caption": {
+    "pembuka": "Pesanan Shopee atau TikTok Shop batal, tapi paketnya sudah dibungkus? Ini cara tahu dari HP, mengecek dengan scan, menjawab pembatalan, dan menerima paket yang telanjur dibawa kurir.",
+    "tagar": [
+      "#kelolify",
+      "#tutorialadmin",
+      "#shopee",
+      "#tiktokshop"
+    ]
   }
- ],
- "kalimat": [
-  {
-   "mulai": 0.6,
-   "selesai": 5.15,
-   "teks": "Halo! Pernah telanjur kirim paket, padahal pesanannya sudah batal?",
-   "narasiDari": "[cheerfully] Halo! Pernah telanjur kirim paket, padahal pesanannya sudah batal? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 5.5,
-   "selesai": 9.92,
-   "teks": "Barangnya dibawa kurir, dan Anda harus menunggu paketnya pulang.",
-   "narasiDari": "[friendly] Barangnya dibawa kurir, dan Anda harus menunggu paketnya pulang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 10.27,
-   "selesai": 13.02,
-   "teks": "Yuk, kita cegah sebelum kurirnya datang.",
-   "narasiDari": "[warmly] Yuk, kita cegah sebelum kurirnya datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 13.37,
-   "selesai": 17.03,
-   "teks": "Contohnya Maya, yang pesan satu gamis Navy di Shopee.",
-   "narasiDari": "[friendly] Contohnya Maya, yang pesan satu gamis Navy di Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 17.38,
-   "selesai": 21.03,
-   "teks": "Resinya sudah dicetak, dan paketnya sedang dibungkus.",
-   "narasiDari": "[friendly] Resinya sudah dicetak, dan paketnya sedang dibungkus. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 21.38,
-   "selesai": 25.59,
-   "teks": "Lalu HP Anda bunyi: Pembeli minta batal, jangan dikirim dulu.",
-   "sorot": "Pembeli minta batal, jangan dikirim dulu",
-   "narasiDari": "[cheerfully] Lalu hapé Anda bunyi: Pembeli minta batal, jangan dikirim dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 25.94,
-   "selesai": 30.08,
-   "teks": "Notifikasi yang sama juga masuk ke lonceng di halaman admin.",
-   "narasiDari": "[friendly] Notifikasi yang sama juga masuk ke lonceng di halaman admin. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 30.43,
-   "selesai": 35.6,
-   "teks": "HP-nya tidak bunyi? Aktifkan Notifikasi HP (Push) di Pengaturan Notifikasi.",
-   "sorot": "Notifikasi HP (Push)",
-   "narasiDari": "[warmly] hapénya tidak bunyi? Aktifkan Notifikasi hapé di Pengaturan Notifikasi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 35.95,
-   "selesai": 39.4,
-   "teks": "Tahan dulu paket Maya, jangan diserahkan ke kurir.",
-   "narasiDari": "[friendly] Tahan dulu paket Maya, jangan diserahkan ke kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 40.05,
-   "selesai": 44.74,
-   "teks": "Buka Pesanan Marketplace, klik Scan Kemas, lalu scan label paketnya.",
-   "sorot": "Scan Kemas",
-   "narasiDari": "[friendly] Buka Pesanan Marketplace, klik Scan Kemas, lalu scan label paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 45.09,
-   "selesai": 49.02,
-   "teks": "Kelolify langsung menanyakan status terbarunya ke Shopee.",
-   "narasiDari": "[friendly] Kelolifai langsung menanyakan status terbarunya ke Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 49.37,
-   "selesai": 52.54,
-   "teks": "Muncul peringatan kuning: Pembeli minta batal.",
-   "sorot": "Pembeli minta batal",
-   "narasiDari": "[cheerfully] Muncul peringatan kuning: Pembeli minta batal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 52.89,
-   "selesai": 57.38,
-   "teks": "Selama permintaannya belum dijawab, paket ini tidak bisa dikemas.",
-   "narasiDari": "[friendly] Selama permintaannya belum dijawab, paket ini tidak bisa dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 58.03,
-   "selesai": 61.06,
-   "teks": "Di bagian Pengiriman, klik Jawab Pembatalan.",
-   "sorot": "Jawab Pembatalan",
-   "narasiDari": "[friendly] Di bagian Pengiriman, klik Jawab Pembatalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 61.41,
-   "selesai": 64.86,
-   "teks": "Baca dulu alasan pembelinya. Maya berubah pikiran.",
-   "narasiDari": "[friendly] Baca dulu alasan pembelinya. Maya berubah pikiran. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 65.21,
-   "selesai": 67.62,
-   "teks": "Ada dua pilihan: Terima atau Tolak.",
-   "narasiDari": "[friendly] Ada dua pilihan: Terima atau Tolak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 67.97,
-   "selesai": 71.83,
-   "teks": "Pikirkan dulu, karena jawabannya tidak bisa diubah lagi.",
-   "narasiDari": "[warmly] Pikirkan dulu, karena jawabannya tidak bisa diubah lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 72.18,
-   "selesai": 76.81,
-   "teks": "Jangan dibiarkan juga. Lewat 24 jam, Shopee membatalkan pesanannya.",
-   "narasiDari": "[friendly] Jangan dibiarkan juga. Lewat dua puluh empat jam, Syopi membatalkan pesanannya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 77.46,
-   "selesai": 81.66,
-   "teks": "Kalau setuju batal, klik Terima, lalu klik Terima Pembatalan.",
-   "sorot": "Terima Pembatalan",
-   "narasiDari": "[friendly] Kalau setuju batal, klik Terima, lalu klik Terima Pembatalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 82.01,
-   "selesai": 86.15,
-   "teks": "Kalau Maya sudah membayar, uangnya dikembalikan oleh Shopee.",
-   "narasiDari": "[friendly] Kalau Maya sudah membayar, uangnya dikembalikan oleh Syopi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 86.5,
-   "selesai": 90.91,
-   "teks": "Stoknya kembali otomatis, karena paketnya belum selesai dikemas.",
-   "narasiDari": "[friendly] Stoknya kembali otomatis, karena paketnya belum selesai dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 91.26,
-   "selesai": 95.19,
-   "teks": "Tinggal buka bungkusnya, lalu kembalikan gamisnya ke rak.",
-   "narasiDari": "[cheerfully] Tinggal buka bungkusnya, lalu kembalikan gamisnya ke rak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 95.54,
-   "selesai": 99.75,
-   "teks": "Kalau tadi sudah klik Selesai Dikemas, stoknya belum kembali.",
-   "sorot": "Selesai Dikemas",
-   "narasiDari": "[friendly] Kalau tadi sudah klik Selesai Dikemas, stoknya belum kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 100.1,
-   "selesai": 104.17,
-   "teks": "Bongkar paketnya, lalu batalkan pesanannya di Catat Manual.",
-   "sorot": "Catat Manual",
-   "narasiDari": "[friendly] Bongkar paketnya, lalu batalkan pesanannya di Catat Manual. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 104.82,
-   "selesai": 109.23,
-   "teks": "Kalau tetap mau dikirim, klik Tolak, lalu klik Tolak Pembatalan.",
-   "sorot": "Tolak Pembatalan",
-   "narasiDari": "[friendly] Kalau tetap mau dikirim, klik Tolak, lalu klik Tolak Pembatalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 109.58,
-   "selesai": 112.69,
-   "teks": "Di TikTok Shop, pilih dulu alasan menolaknya.",
-   "narasiDari": "[friendly] Di TikTok Shop, pilih dulu alasan menolaknya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 113.04,
-   "selesai": 116.69,
-   "teks": "Pesanan Maya jalan terus, dan paketnya wajib dikirim.",
-   "narasiDari": "[friendly] Pesanan Maya jalan terus, dan paketnya wajib dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 117.04,
-   "selesai": 121.53,
-   "teks": "Nanti ada notifikasi lagi: Tidak jadi batal, paket boleh dikirim.",
-   "sorot": "Tidak jadi batal, paket boleh dikirim",
-   "narasiDari": "[cheerfully] Nanti ada notifikasi lagi: Tidak jadi batal, paket boleh dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 121.88,
-   "selesai": 125.81,
-   "teks": "Setelah itu, selesaikan kemasnya, lalu serahkan ke kurir.",
-   "narasiDari": "[friendly] Setelah itu, selesaikan kemasnya, lalu serahkan ke kurir. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 126.46,
-   "selesai": 130.39,
-   "teks": "Kadang pesanannya langsung batal, tanpa perlu Anda jawab.",
-   "narasiDari": "[friendly] Kadang pesanannya langsung batal, tanpa perlu Anda jawab. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 130.74,
-   "selesai": 134.26,
-   "teks": "Judul notifikasinya: Pesanan batal, jangan dikirim.",
-   "sorot": "Pesanan batal, jangan dikirim",
-   "narasiDari": "[friendly] Judul notifikasinya: Pesanan batal, jangan dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 134.61,
-   "selesai": 140.05,
-   "teks": "Kalau di-scan, peringatannya merah: Pesanan dibatalkan pembeli. Jangan dikirim.",
-   "sorot": "Pesanan dibatalkan pembeli. Jangan dikirim.",
-   "narasiDari": "[friendly] Kalau di-scan, peringatannya merah: Pesanan dibatalkan pembeli. Jangan dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 140.4,
-   "selesai": 144.75,
-   "teks": "Di TikTok Shop, tulisannya: Pesanan dibatalkan. Jangan dikirim.",
-   "narasiDari": "[friendly] Di TikTok Shop, tulisannya: Pesanan dibatalkan. Jangan dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 145.1,
-   "selesai": 149.51,
-   "teks": "Kalau sudah dibungkus, ambil lagi paketnya sebelum kurir datang.",
-   "narasiDari": "[warmly] Kalau sudah dibungkus, ambil lagi paketnya sebelum kurir datang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 149.86,
-   "selesai": 154.0,
-   "teks": "Statusnya dicek sekali lagi waktu Anda klik Selesai Dikemas.",
-   "sorot": "Selesai Dikemas",
-   "narasiDari": "[friendly] Statusnya dicek sekali lagi waktu Anda klik Selesai Dikemas. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 154.35,
-   "selesai": 157.73,
-   "teks": "Jadi, pesanan yang baru saja batal juga ketahuan.",
-   "narasiDari": "[cheerfully] Jadi, pesanan yang baru saja batal juga ketahuan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 158.08,
-   "selesai": 163.32,
-   "teks": "Muncul tulisan status terbarunya belum bisa dicek? Lihat Seller Centre dulu.",
-   "narasiDari": "[friendly] Muncul tulisan status terbarunya belum bisa dicek? Lihat Seller Centre dulu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 163.97,
-   "selesai": 168.73,
-   "teks": "Di Atur Pengiriman, pesanan batal atau minta batal otomatis dilewati.",
-   "sorot": "Atur Pengiriman",
-   "narasiDari": "[friendly] Di Atur Pengiriman, pesanan batal atau minta batal otomatis dilewati. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 169.08,
-   "selesai": 172.46,
-   "teks": "Cetak Resi juga sama. Resinya tidak ikut dicetak.",
-   "sorot": "Cetak Resi",
-   "narasiDari": "[friendly] Cetak Resi juga sama. Resinya tidak ikut dicetak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 172.81,
-   "selesai": 176.81,
-   "teks": "Pesanan lain yang Anda pilih tetap diproses seperti biasa.",
-   "narasiDari": "[friendly] Pesanan lain yang Anda pilih tetap diproses seperti biasa. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 177.46,
-   "selesai": 181.04,
-   "teks": "Bagaimana kalau batalnya setelah paket dibawa kurir?",
-   "narasiDari": "[cheerfully] Bagaimana kalau batalnya setelah paket dibawa kurir? {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 181.39,
-   "selesai": 186.98,
-   "teks": "Contohnya paket Dewi. Notifikasinya: Paket gagal kirim, tunggu barangnya kembali.",
-   "sorot": "Paket gagal kirim, tunggu barangnya kembali",
-   "narasiDari": "[friendly] Contohnya paket Dewi. Notifikasinya: Paket gagal kirim, tunggu barangnya kembali. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 187.33,
-   "selesai": 191.12,
-   "teks": "Stoknya belum kembali, karena barangnya masih di jalan.",
-   "narasiDari": "[friendly] Stoknya belum kembali, karena barangnya masih di jalan. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 191.47,
-   "selesai": 195.13,
-   "teks": "Setelah paketnya sampai di toko, klik notifikasi itu.",
-   "narasiDari": "[friendly] Setelah paketnya sampai di toko, klik notifikasi itu. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 195.48,
-   "selesai": 198.93,
-   "teks": "Anda langsung dibawa ke pesanan Dewi di tab Retur.",
-   "sorot": "Retur",
-   "narasiDari": "[friendly] Anda langsung dibawa ke pesanan Dewi di tab Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 199.28,
-   "selesai": 203.28,
-   "teks": "Tandanya: Paket kembali (gagal kirim). Klik Terima Barang.",
-   "sorot": "Terima Barang",
-   "narasiDari": "[friendly] Tandanya: Paket kembali, gagal kirim. Klik Terima Barang. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 203.63,
-   "selesai": 207.42,
-   "teks": "Buka paketnya, cek kondisinya, lalu scan label SKU-nya.",
-   "narasiDari": "[friendly] Buka paketnya, cek kondisinya, lalu scan label s.k.u.-nya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 207.77,
-   "selesai": 211.91,
-   "teks": "Kalau bagus, masuk Layak. Kalau rusak, tambah satu di Rusak.",
-   "narasiDari": "[friendly] Kalau bagus, masuk Layak. Kalau rusak, tambah satu di Rusak. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 212.26,
-   "selesai": 216.47,
-   "teks": "Klik Simpan Gagal Kirim. Stok yang layak langsung masuk lagi.",
-   "sorot": "Simpan Gagal Kirim",
-   "narasiDari": "[cheerfully] Klik Simpan Gagal Kirim. Stok yang layak langsung masuk lagi. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 216.82,
-   "selesai": 220.75,
-   "teks": "Lewat 14 hari belum diterima, Kelolify mengingatkan Anda.",
-   "narasiDari": "[friendly] Lewat empat belas hari belum diterima, Kelolifai mengingatkan Anda. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 221.1,
-   "selesai": 225.03,
-   "teks": "Kalau paketnya memang belum sampai, tanyakan ke kurirnya.",
-   "narasiDari": "[warmly] Kalau paketnya memang belum sampai, tanyakan ke kurirnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 225.68,
-   "selesai": 229.68,
-   "teks": "Jadi, sebelum paket diserahkan ke kurir, biasakan dua hal.",
-   "narasiDari": "[friendly] Jadi, sebelum paket diserahkan ke kurir, biasakan dua hal. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 230.03,
-   "selesai": 234.3,
-   "teks": "Satu, lihat notifikasi di HP atau lonceng. Dua, scan paketnya.",
-   "narasiDari": "[friendly] Satu, lihat notifikasi di hapé atau lonceng. Dua, scan paketnya. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 234.65,
-   "selesai": 238.03,
-   "teks": "Kuning: tahan, lalu jawab. Merah: jangan dikirim.",
-   "narasiDari": "[friendly] Kuning: tahan, lalu jawab. Merah: jangan dikirim. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 238.38,
-   "selesai": 242.11,
-   "teks": "Yang telanjur dibawa kurir, terima nanti di tab Retur.",
-   "narasiDari": "[friendly] Yang telanjur dibawa kurir, terima nanti di tab Retur. {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  },
-  {
-   "mulai": 242.46,
-   "selesai": 245.7,
-   "teks": "Mulai dari paket hari ini, ya. Selamat bekerja!",
-   "narasiDari": "[cheerfully] Mulai dari paket hari ini, ya. Selamat bekerja! {\"model\":\"eleven_v4\",\"suara\":\"laras\"}"
-  }
- ],
- "ringkasan": [
-  "Lihat notifikasi HP atau lonceng",
-  "Scan dulu sebelum diserahkan",
-  "Kuning: tahan, lalu jawab",
-  "Merah: jangan dikirim"
- ],
- "salam": "Selamat bekerja!",
- "caption": {
-  "pembuka": "Pesanan Shopee atau TikTok Shop batal, tapi paketnya sudah dibungkus? Ini cara tahu dari HP, mengecek dengan scan, menjawab pembatalan, dan menerima paket yang telanjur dibawa kurir.",
-  "tagar": [
-   "#kelolify",
-   "#tutorialadmin",
-   "#shopee",
-   "#tiktokshop"
-  ]
- }
 }
