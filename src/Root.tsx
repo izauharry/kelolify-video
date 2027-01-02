@@ -27,6 +27,16 @@ import { TokoLiburChatRamai, DURASI_TOKO_LIBUR } from "./video/TokoLiburChatRama
 import { BelanjaStokStruk, DURASI_BELANJA_STOK } from "./video/BelanjaStokStruk";
 import { BorongTigaPuluh, DURASI_BORONG } from "./video/BorongTigaPuluh";
 import { ResellerKecewaDiam, DURASI_RESELLER_KECEWA } from "./video/ResellerKecewaDiam";
+import { UangTokoBelanjaPribadi, DURASI_UANG_TOKO } from "./video/UangTokoBelanjaPribadi";
+import { HargaGrosirNyasar, DURASI_HARGA_NYASAR } from "./video/HargaGrosirNyasar";
+import { DepositOngkirHabis, DURASI_DEPOSIT_ONGKIR } from "./video/DepositOngkirHabis";
+import { DiskonSemuaMerekSama, DURASI_DISKON_MEREK } from "./video/DiskonSemuaMerekSama";
+import { EndorseLupaStok, DURASI_ENDORSE } from "./video/EndorseLupaStok";
+import { LaporanBulanLalu, DURASI_LAPORAN_LALU } from "./video/LaporanBulanLalu";
+import { GajiSewaLupaDihitung, DURASI_GAJI_SEWA } from "./video/GajiSewaLupaDihitung";
+import { OmzetTungguLaporanAdmin, DURASI_OMZET_TUNGGU } from "./video/OmzetTungguLaporanAdmin";
+import { BiayaPackingJebol, DURASI_BIAYA_PACKING } from "./video/BiayaPackingJebol";
+import { BeliLaptopLabaAnjlok, DURASI_BELI_LAPTOP } from "./video/BeliLaptopLabaAnjlok";
 import { ProdukSupplierKetikUlang, DURASI_PRODUK_SUPPLIER } from "./video/ProdukSupplierKetikUlang";
 import { HargaBerubahSiapa, DURASI_HARGA_BERUBAH } from "./video/HargaBerubahSiapa";
 import { DuaPuluhVarianSatuSatu, DURASI_DUA_PULUH } from "./video/DuaPuluhVarianSatuSatu";
@@ -472,6 +482,16 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BelanjaStokStruk" component={BelanjaStokStruk} durationInFrames={DURASI_BELANJA_STOK} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="BorongTigaPuluh" component={BorongTigaPuluh} durationInFrames={DURASI_BORONG} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="ResellerKecewaDiam" component={ResellerKecewaDiam} durationInFrames={DURASI_RESELLER_KECEWA} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="UangTokoBelanjaPribadi" component={UangTokoBelanjaPribadi} durationInFrames={DURASI_UANG_TOKO} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="HargaGrosirNyasar" component={HargaGrosirNyasar} durationInFrames={DURASI_HARGA_NYASAR} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="DepositOngkirHabis" component={DepositOngkirHabis} durationInFrames={DURASI_DEPOSIT_ONGKIR} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="DiskonSemuaMerekSama" component={DiskonSemuaMerekSama} durationInFrames={DURASI_DISKON_MEREK} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="EndorseLupaStok" component={EndorseLupaStok} durationInFrames={DURASI_ENDORSE} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="LaporanBulanLalu" component={LaporanBulanLalu} durationInFrames={DURASI_LAPORAN_LALU} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="GajiSewaLupaDihitung" component={GajiSewaLupaDihitung} durationInFrames={DURASI_GAJI_SEWA} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="OmzetTungguLaporanAdmin" component={OmzetTungguLaporanAdmin} durationInFrames={DURASI_OMZET_TUNGGU} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="BiayaPackingJebol" component={BiayaPackingJebol} durationInFrames={DURASI_BIAYA_PACKING} fps={FPS} width={LEBAR} height={TINGGI} />
+    <Composition id="BeliLaptopLabaAnjlok" component={BeliLaptopLabaAnjlok} durationInFrames={DURASI_BELI_LAPTOP} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="ProdukSupplierKetikUlang" component={ProdukSupplierKetikUlang} durationInFrames={DURASI_PRODUK_SUPPLIER} fps={FPS} width={LEBAR} height={TINGGI} />
     <Composition id="HargaBerubahSiapa" component={HargaBerubahSiapa} durationInFrames={DURASI_HARGA_BERUBAH} fps={FPS} width={LEBAR} height={TINGGI} />
   </>
