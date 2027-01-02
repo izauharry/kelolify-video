@@ -482,6 +482,9 @@ Semua aturan di atas tetap berlaku, kecuali yang disebut di sini.
   dan dikabari besok paginya, bukan sore itu juga. Berlaku untuk semua naskah yang menyebut jam kerja atau resi. Dicek dengan membaca naskah.
 - **Barang datang dibagi lewat label** (pemilik 25 Des 2026, A30/A31): label barcode memuat nama pelanggan dan nama adminnya. Barang disortir per nama admin, lalu
   admin pembeli membaginya per nama pelanggan. Jangan menulis cara absen "produk ini siapa yang pesan". Dicek dengan membaca naskah.
+- **Episode mendalam ditutup tanya jawab** (pemilik 2 Jan 2027, A40: "tambahkan FAQ juga agar lebih lengkap"): episode admin yang diminta rinci atau panjangnya di atas
+  8 menit wajib punya bagian "Tanya jawab" sebelum rangkuman. Isinya pertanyaan yang belum dijawab di langkah sebelumnya, jawaban 1–3 kalimat, tiap jawaban dicek ke kode.
+  Tulis sejak naskah pertama, supaya suara dan rekaman tidak tertahan. `cek-sop.mjs` memberi AWAS bila belum ada (mulai A40).
 - **Pelajaran A37** (27 Des 2026): halaman yang dipakai bersama Shopee dan TikTok Shop punya tombol yang hanya muncul di salah satunya. Saat menulis naskah,
   cek syarat tampilnya di kode untuk marketplace yang dibahas, bukan hanya teks tombolnya. Klik tab yang berada di luar layar wajib didahului `gulir` ke tab itu;
   `x` + `w` kotak di `reel.json` tidak boleh melebihi 390.

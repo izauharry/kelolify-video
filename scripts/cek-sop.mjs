@@ -480,6 +480,9 @@ if (/<Stabilo/.test(sub)) GAGAL("caption memakai sapuan stabilo kuning (dilarang
 const ep = readFileSync("src/video/tutorial/EpisodeTutorial.tsx", "utf8");
 if (!/saatNarasi=\{VOLUME_MUSIK_TUTORIAL\}/.test(ep)) GAGAL("musik latar tidak rata (saatNarasi harus = VOLUME_MUSIK_TUTORIAL)");
 if (!/potongLagu=/.test(ep)) GAGAL("musik latar diulang tanpa potongLagu: ada lubang hening di titik ulang");
+// Episode admin mendalam (> 8 menit) ditutup bagian tanya jawab (pemilik 2 Jan 2027, A40).
+if (nas.seri === "admin" && Number(/^A(\d+)/.exec(nas.id)?.[1]) >= 40 && nas.potong?.selesai > 480 && !nas.langkah.some((l) => /tanya jawab/i.test(l.judul)))
+  AWAS('episode admin di atas 8 menit belum punya langkah "Tanya jawab" sebelum rangkuman (SOP §9)');
 // Salam di narasi terakhir = salam di layar penutup (ep5, 23 Des 2026: suara "jualan", layar "belanja").
 const salamSuara = narasi.at(-1)?.teks.match(/Selamat \p{L}+/iu)?.[0].toLowerCase();
 const salamLayar = (nas.salam ?? "Selamat belanja!").toLowerCase();

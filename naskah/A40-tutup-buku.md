@@ -1,6 +1,7 @@
 # A40 · Tutup buku tiap bulan (serial tutorial admin)
 
 - **Status:** naskah versi 1 disetujui pemilik 2 Jan 2027 11.23 WIB, termasuk dua saran di bawah. Nama tombol dan angka sudah dilihat di layar (salinan aplikasi, 2 Jan); satu kalimat disesuaikan: peringatan "Penutupan otomatis tertahan" langsung muncul begitu Desember dibuka kembali. Diminta pemilik 2 Jan 2027: khusus tutup buku, sebelum dan sesudah ditutup otomatis, termasuk biaya yang belum diinput.
+- **Tambahan FAQ:** suara 138 kalimat disetujui 11.59 WIB; 12.01 WIB pemilik meminta bagian tanya jawab. Draf 28 kalimat di bawah, **menunggu persetujuan**; perekaman ditahan.
 - **Data:** `naskah/tutorial/A40-tutup-buku.json` (22 langkah, 138 kalimat, ±10 menit). SOP: skill `buat-episode` §7b dan §9. Sapaan Anda.
 - **Batas isi:** cara mencatat biaya dan membaca Laba Rugi secara umum di A23 (di sana Tutup Buku hanya 30 detik).
 
@@ -35,7 +36,49 @@ Biaya awal: gaji 2.500.000, sewa 1.000.000, iklan 500.000, internet 350.000, ong
 Biaya kecil dibiarkan jadi koreksi, biaya besar dibuka kembali; biaya diberi tanggal di bulan pemakaiannya. Disetujui pemilik 2 Jan 2027.
 
 ## Tidak dibahas
-Menutup bulan lama mundur sebelum buku pertama, Neraca akhir bulan, dan Komisi Admin yang ikut beku.
+Menutup bulan lama mundur sebelum buku pertama, dan Neraca akhir bulan.
+
+## Bagian tanya jawab (draf, menunggu persetujuan)
+Disisipkan sesudah langkah 21; rangkuman jadi langkah 25. Total jadi 166 kalimat, ±12 menit. Suara lama dipakai ulang, hanya 28 kalimat ini yang dibuat suaranya.
+
+### 22. Tanya jawab: penjualan
+
+- Sekarang kita jawab beberapa pertanyaan soal tutup buku.
+- Setelah ditutup, pesanan Desember masih bisa diproses?
+- Bisa. Tagihan, pengiriman, dan stok tetap jalan seperti biasa.
+- Tagihan Desember baru dibayar Januari. Masuk laba bulan apa?
+- Masuk Januari, asalkan barangnya juga sudah tersedia.
+- Patokannya tanggal pembayaran itu Anda konfirmasi. Jadi ini bukan koreksi.
+- Kalau pesanan Shopee bulan Desember, dananya baru cair Januari?
+- Sama, masuk Januari. Patokannya tanggal dananya cair.
+
+### 23. Tanya jawab: biaya dan saldo
+
+- Biaya Desember salah catat, tapi bukunya sudah ditutup. Harus bagaimana?
+- Betulkan di Daftar Biaya, atau hapus kalau memang tidak ada.
+- Laba Desember tidak berubah. Selisihnya jadi koreksi di Januari.
+- Apakah tutup buku mengubah Saldo Bank?
+- Tidak. Menutup atau membuka buku tidak menyentuh saldo sama sekali.
+- Saldo hanya berubah kalau ada uang masuk atau keluar yang dicatat.
+- PDF sudah dikirim ke rekan usaha, lalu bukunya dibuka lagi?
+- PDF yang lama tidak ikut berubah.
+- Setelah bukunya ditutup lagi, klik Export PDF dan kirim yang baru.
+
+### 24. Tanya jawab: akses dan komisi
+
+- Kenapa Laporan Laba Rugi tidak ada di akun admin saya?
+- Laporan itu khusus Super Admin, termasuk tombol Tutup Buku.
+- Tutup buku otomatisnya bisa dimatikan?
+- Belum ada tombol untuk mematikannya.
+- Kalau ada yang ketinggalan, pilih koreksi atau Buka Kembali.
+- Berapa kali bukunya boleh dibuka kembali?
+- Tidak dibatasi. Tapi tiap kali dibuka, alasannya wajib diisi.
+- Namanya juga tercatat, jadi ketahuan siapa yang membuka.
+- Komisi Admin bulan itu ikut dikunci juga?
+- Ikut. Perubahan sesudahnya masuk Koreksi Komisi Bulan Tertutup.
+- Kalau bukunya dibuka kembali, komisinya ikut dihitung ulang.
+
+Fakta **[kode]**: penjualan diakui saat pembayaran dikonfirmasi dan barang ada (`revenue_recognition_events`, 7640); marketplace menurut `settled_at` (10323); hapus/ubah biaya tidak ditolak di bulan tertutup, selisihnya koreksi (`pl_book_compose`); tutup/buka kembali tidak menulis saldo bank, biaya yang dihapus mengembalikan saldonya (`bank_on_operating_expense`); Laba Rugi dan tutup buku khusus Super Admin (7600); `accounting_auto_close` tidak membaca setelan apa pun (7630); buka kembali tanpa batas jumlah, alasan ≥ 5 huruf, pelakunya masuk Log Aktivitas (7600); Komisi Admin beku dan lepas bersama bulannya (8120).
 
 ## Teks WA pengantar
 Halo Kak, ini video cara tutup buku tiap bulan: apa saja yang dicek sebelum tanggal 1, dan cara membereskan biaya bulan lalu yang ketinggalan. Ditonton pelan-pelan ya, bisa sambil dipraktikkan.
