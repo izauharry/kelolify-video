@@ -27,6 +27,7 @@ module.exports = async function tiruan(page, awal = {}) {
   const biaya = () => {
     const b = [['2026-12-25', 'Gaji Karyawan', 2500, 'gaji 2 karyawan', 'BCA', 501], ['2026-12-05', 'Sewa Toko', 1000, null, 'BCA', 503], ['2026-12-10', 'Internet', 350, 'internet toko', 'BCA', 502],
       ['2026-12-08', 'Biaya Iklan', 500, 'iklan koleksi baru', 'BCA'], ['2026-12-19', 'Beban Ongkir Penjualan', 350, 'bayar ongkir kurir', 'Tunai'], ['2026-11-25', 'Gaji Karyawan', 2500, 'gaji 2 karyawan', 'BCA'], ['2026-11-05', 'Sewa Toko', 1000, null, 'BCA'], ['2026-11-10', 'Internet', 350, 'internet toko', 'BCA'], ['2026-11-28', 'Listrik', 430, 'listrik November', 'BCA']];
+    if (D.tanpaInternet) b.splice(b.findIndex((x) => x[5] === 502), 1);
     if (sudah(1)) b.push(['2026-12-28', 'Listrik', 450, 'listrik Desember', 'BCA', null, wib('2026-12-30', '10:05')]);
     if (sudah(2)) b.push(['2026-12-30', 'Perlengkapan Packing', 200, 'lakban dan kardus', 'BCA', null, wib('2026-12-30', '10:07')]);
     if (sudah(4)) b.push([sudah(7) ? '2026-12-31' : '2027-01-02', 'Biaya Iklan', 300, 'iklan Desember', 'BCA', null, wib('2027-01-02', '09:10'), 430]);
@@ -61,12 +62,25 @@ module.exports = async function tiruan(page, awal = {}) {
         months: [bulan(ym)], missing_hpp_products: kosong ? [RAISA] : [] };
     },
     admin_set_accounting_auto_close: (b) => { D.otomatis = b.p_enabled; console.log(`  TIRUAN otomatis ${b.p_enabled}`); return { ok: true, otomatis: b.p_enabled, changed: true }; },
+    admin_save_product_variants: () => { lanjut(3); return null; },
     admin_mp_report_sources: () => null,
-    admin_close_accounting_period: (b) => { kesalahan(b.p_period, '2026-12-01'); const r = { ok: true, alasan: null, period: '2026-12', arah: 'maju', month: bulan('2026-12'), koreksi: {} }; if (b.p_confirm) { D.catatan = b.p_note; lanjut(9); } return r; },
+    admin_close_accounting_period: (b) => { kesalahan(b.p_period, '2026-12-01'); const r = { ok: true, alasan: null, period: '2026-12', arah: 'maju', month: { ...bulan('2026-12'), ...(D.periksa ? { missing_hpp_reseller: 2 } : {}) }, koreksi: {} }; if (b.p_confirm) { D.catatan = b.p_note; lanjut(9); } return r; },
     admin_reopen_accounting_period: (b) => { kesalahan(b.p_period, '2026-12-01'); D.alasan = b.p_reason; lanjut(6); return { ok: true }; },
+    // Komisi Admin: Desember beku sejak ditutup, satu koreksi kecil di Januari (k165-167).
+    admin_get_commission_settings: () => ({ enabled: true, mode: 'total', rate: 1, updated_at: wib('2026-08-01'), updated_by_name: 'Sari Wijaya' }),
+    report_admin_commission_v5: (b) => {
+      const ym = String(b.p_start).slice(0, 7), c = tertutup().find((x) => x.period === ym), A = [['Andi Pratama', 710, 3], ['Nia Kartika', 711, 2]];
+      const bagian = ym === '2026-12' ? [[30790, 'Rina Marlina', 0, 2400, '12-08'], [30796, 'Lita Anjani', 1, 1850, '12-12'], [30803, 'Maya Safitri', 0, sudah(6) ? 2860 : 3100, '12-17'], [30811, 'Hesti Utami', 1, 1400, '12-22'], [30817, 'Yuli Astuti', 0, 2250, '12-27']] : [[30828, 'Rina Marlina', 0, 1300, '01-02'], [30831, 'Hesti Utami', 1, 950, '01-03']];
+      const r = bagian.map(([no, nama, a, rb, t], i) => ({ jenis: 'bagian', kanal: 'tagihan', sumber: c ? 'beku' : 'hidup', tanggal: `${ym.slice(0, 4)}-${t}`, commission_id: id(600 + i), invoice_id: id(620 + i), invoice_label: `#${no}`, customer_name: nama, admin_id: id(A[a][1]), admin_name: A[a][0], paid_at: wib(`${ym.slice(0, 4)}-${t}`), mode: 'total', rate: 1, pcs: 8, sales: rb * RB, cost: rb * 600, komisi: rb * 10, pending: false }));
+      if (ym === '2027-01' && !sudah(6)) r.push({ ...r[0], jenis: 'koreksi', tanggal: '2027-01-01', commission_id: id(640), invoice_id: id(641), invoice_label: '#30803', customer_name: 'Maya Safitri', paid_at: wib('2026-12-17'), pcs: -1, sales: -240 * RB, cost: -150 * RB, komisi: -2400 });
+      return { rows: r, bulan: [{ bulan: ym, status: c ? 'beku' : 'terbuka', koreksi_berjalan: !c }] };
+    },
+    admin_activity_feed: () => [[1, '10:40', 'accounting_period_closed', { note: D.catatan ?? 'iklan dan lembur sudah lengkap' }, 9], [2, '10:15', 'accounting_period_reopened', { reason: D.alasan }, 6]].filter((x) => sudah(x[4]))
+      .map(([n, jam, action, meta]) => ({ id: id(660 + n), created_at: wib('2027-01-04', jam), action, severity: 'sensitive', admin_id: id(700), admin_name: 'Sari Wijaya', admin_deleted: false, target_type: 'accounting_period', target_id: null, target_label: 'Desember 2026', customer_id: null, meta })),
     report_pl_koreksi_detail: (b) => ({ period: String(b.p_period).slice(0, 7), sumber: 'terbuka', lengkap: true, rows: D.rincian ? [{ invoice_id: id(1001), invoice_code: 'INV-30817', status: 'paid', customer_name: 'Maya Safitri', amount: -240 * RB, hpp: -150 * RB }] : [], total_amount: D.rincian ? -240 * RB : 0, total_hpp: D.rincian ? -150 * RB : 0 }),
   };
   const TULIS = {
+    product_variants: () => lanjut(3),
     operating_expenses: (b, m) => {
       if (m === 'PATCH') { kesalahan([b.expense_date, b.amount], ['2026-12-31', 300 * RB]); return lanjut(7); }
       const isi = [b.category_label, b.amount, b.expense_date, b.payment_account_id];
@@ -77,6 +91,8 @@ module.exports = async function tiruan(page, awal = {}) {
     const q = r.request(), u = new URL(q.url()), m = q.method(), p = u.pathname, f = (k) => u.searchParams.get(k) || '';
     if (m === 'OPTIONS') return r.fallback();
     if (/\/storage\/v1\//.test(p)) { if (m === 'GET') return r.fallback(); const k = p.replace(/^.*\/storage\/v1\/object\//, ''); console.log(`  TIRUAN unggah ${k}`); return jawab(r, { Id: id(990), Key: k }); }
+    // Produk contoh yang modalnya kosong (Gamis Aruna) tampil sebagai Rok Raisa; menyimpannya = kejadian 3.
+    if (/\/rest\/v1\/(admin_)?products$/.test(p) && m === 'GET' && f('id') === `eq.${RAISA.id}`) { const h = await r.fetch(); return r.fulfill({ response: h, body: (await h.text()).replaceAll('Gamis Aruna', RAISA.name) }); }
     const rest = p.match(/\/rest\/v1\/(rpc\/)?([\w]+)$/);
     if (!rest) { if (u.host === 'contoh.kelolify.com' && !['GET', 'HEAD'].includes(m)) { console.log(`  DIBLOKIR ${m} ${p}`); return jawab(r, { ok: true }); } return r.fallback(); }
     const [, rpc, t] = rest;
@@ -91,7 +107,7 @@ module.exports = async function tiruan(page, awal = {}) {
     }
     if (t === 'profiles' && /admin_permissions/.test(f('select')) && /^eq\./.test(f('id'))) {
       const h = await r.fetch(), b = await h.json(), a = Array.isArray(b) ? b[0] : b; if (!a?.id) return r.fulfill({ response: h, json: b });
-      const z = { ...a, full_name: 'Sari Wijaya', phone: '081200001500', is_super_admin: true, admin_role: 'super_admin' }; return r.fulfill({ response: h, json: Array.isArray(b) ? [z] : z });
+      const z = { ...a, full_name: 'Sari Wijaya', phone: '081200001500', is_super_admin: true, admin_role: 'super_admin', ...(D.biasa ? { full_name: 'Andi Pratama', is_super_admin: false, admin_role: 'admin_umum', admin_permissions: D.biasa } : {}) }; return r.fulfill({ response: h, json: Array.isArray(b) ? [z] : z });
     }
     const tgl = (isi, k) => isi.filter((x) => u.searchParams.getAll(k).every((w) => { const [, o, v] = w.match(/^(gte|lte|lt|gt|eq)\.(.*)$/) || []; return o === 'gte' ? x[k] >= v : o === 'lte' ? x[k] <= v : o === 'lt' ? x[k] < v : o === 'gt' ? x[k] > v : x[k] === v; }));
     const satu = (isi) => (/^eq\./.test(f('id')) ? isi.filter((x) => `eq.${x.id}` === f('id')) : isi);
